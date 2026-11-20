@@ -1,0 +1,49 @@
+{
+  "backend": "ollama",
+  "model": "qwen2.5:3b",
+  "report": {
+    "source_row_id": "1208371",
+    "description": "I paid for 4 lanterns that I paid for and only received 1"
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "payment_event",
+        "type": "Event",
+        "label": "paid for 4 lanterns",
+        "status": "completed",
+        "evidence": "I paid for 4 lanterns that I paid for and only received 1"
+      },
+      {
+        "id": "received_event",
+        "type": "Event",
+        "label": "received 1 lantern",
+        "status": "completed",
+        "evidence": "I paid for 4 lanterns that I paid for and only received 1"
+      },
+      {
+        "id": "unfulfilled_event",
+        "type": "Event",
+        "label": "unfulfilled promise of 4 lanterns",
+        "status": "unknown",
+        "evidence": "I paid for 4 lanterns that I paid for and only received 1"
+      }
+    ],
+    "edges": [
+      {
+        "source": "payment_event",
+        "target": "received_event",
+        "relation": "conditioned_on",
+        "polarity": "negated",
+        "evidence": "I paid for 4 lanterns that I paid for and only received 1"
+      },
+      {
+        "source": "payment_event",
+        "target": "unfulfilled_event",
+        "relation": "conditioned_on",
+        "polarity": "negated",
+        "evidence": "I paid for 4 lanterns that I paid for and only received 1"
+      }
+    ]
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "backend": "ollama",
+  "model": "qwen2.5:3b",
+  "report": {
+    "source_row_id": "1129884",
+    "description": "Hi David, This is Mia with ATO. Following up about your personal loan request. Trying to connect you with our loan officer regarding your approval. Txt END to opt out. Otherwise, can I call you now? If the loan is no longer needed, let me know."
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "1",
+        "type": "Actor",
+        "label": "ATO (Authority and Impersonation)",
+        "status": "requested",
+        "evidence": "This is Mia with ATO. Following up about your personal loan request."
+      },
+      {
+        "id": "2",
+        "type": "Event",
+        "label": "Trying to connect with loan officer",
+        "status": "requested",
+        "evidence": "Trying to connect you with our loan officer regarding your approval."
+      },
+      {
+        "id": "3",
+        "type": "Claim",
+        "label": "Loan approval",
+        "status": "promised",
+        "evidence": "Following up about your personal loan request."
+      },
+      {
+        "id": "4",
+        "type": "Action",
+        "label": "Call",
+        "status": "promised",
+        "evidence": "If the loan is no longer needed, let me know."
+      },
+      {
+        "id": "5",
+        "type": "PsychologicalTactic",
+        "label": "Authority and Impersonation",
+        "status": "requested",
+        "evidence": "This is Mia with ATO. Following up about your personal loan request."
+      },
+      {
+        "id": "6",
+        "type": "PsychologicalTactic",
+        "label": "Pretext and Trust",
+        "status": "requested",
+        "evidence": "Following up about your personal loan request."
+      },
+      {
+        "id": "7",
+        "type": "PsychologicalTactic",
+        "label": "Reciprocity",
+        "status": "requested",
+        "evidence": "If the loan is no longer needed, let me know."
+      }
+    ],
+    "edges": [
+      {
+        "source": "1",
+        "target": "3",
+        "relation": "promises_benefit",
+        "polarity": "affirmed",
+        "evidence": "Following up about your personal loan request."
+      },
+      {
+        "source": "1",
+        "target": "4",
+        "relation": "requests_action",
+        "polarity": "affirmed",
+        "evidence": "If the loan is no longer needed, let me know."
+      },
+      {
+        "source": "5",
+        "target": "4",
+        "relation": "motivates_action",
+        "polarity": "affirmed",
+        "evidence": "Following up about your personal loan request."
+      },
+      {
+        "source": "5",
+        "target": "4",
+        "relation": "motivates_action",
+        "polarity": "affirmed",
+        "evidence": "If the loan is no longer needed, let me know."
+      },
+      {
+        "source": "6",
+        "target": "4",
+        "relation": "motivates_action",
+        "polarity": "affirmed",
+        "evidence": "Following up about your personal loan request."
+      },
+      {
+        "source": "6",
+        "target": "4",
+        "relation": "motivates_action",
+        "polarity": "affirmed",
+        "evidence": "If the loan is no longer needed, let me know."
+      },
+      {
+        "source": "7",
+        "target": "4",
+        "relation": "motivates_action",
+        "polarity": "affirmed",
+        "evidence": "If the loan is no longer needed, let me know."
+      }
+    ]
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "backend": "ollama",
+  "model": "qwen2.5:3b",
+  "report": {
+    "source_row_id": "786148",
+    "description": "This is what was sent in text.\nBranch Banking And Trust: Did you attempt $750.00 (Pending) ZELLE? on 12/10 Reply YES/NO/HELP. Don\u2019t want fraud txts? Reply REMOVE."
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "1",
+        "type": "Actor",
+        "label": "Branch Banking And Trust",
+        "status": "unknown",
+        "evidence": "Branch Banking And Trust: Did you attempt $750.00 (Pending) ZELLE? on 12/10 Reply YES/NO/HELP. Don\u2019t want fraud txts? Reply REMOVE."
+      },
+      {
+        "id": "2",
+        "type": "Event",
+        "label": "Attempt ZELLE payment",
+        "status": "unknown",
+        "evidence": "Branch Banking And Trust: Did you attempt $750.00 (Pending) ZELLE? on 12/10 Reply YES/NO/HELP. Don\u2019t want fraud txts? Reply REMOVE."
+      },
+      {
+        "id": "3",
+        "type": "PsychologicalTactic",
+        "label": "Urgency and Scarcity",
+        "status": "unknown",
+        "evidence": "Branch Banking And Trust: Did you attempt $750.00 (Pending) ZELLE? on 12/10 Reply YES/NO/HELP. Don\u2019t want fraud txts? Reply REMOVE."
+      },
+      {
+        "id": "4",
+        "type": "Action",
+        "label": "Reply YES/NO/HELP",
+        "status": "unknown",
+        "evidence": "Reply YES/NO/HELP. Don\u2019t want fraud txts? Reply REMOVE."
+      },
+      {
+        "id": "5",
+        "type": "Action",
+        "label": "Remove text message",
+        "status": "unknown",
+        "evidence": "Reply REMOVE."
+      }
+    ],
+    "edges": [
+      {
+        "source": "1",
+        "target": "2",
+        "relation": "initiates",
+        "polarity": "negated",
+        "evidence": "Branch Banking And Trust: Did you attempt $750.00 (Pending) ZELLE? on 12/10 Reply YES/NO/HELP. Don\u2019t want fraud txts? Reply REMOVE."
+      },
+      {
+        "source": "2",
+        "target": "3",
+        "relation": "expresses_tactic",
+        "polarity": "negated",
+        "evidence": "Branch Banking And Trust: Did you attempt $750.00 (Pending) ZELLE? on 12/10 Reply YES/NO/HELP. Don\u2019t want fraud txts? Reply REMOVE."
+      },
+      {
+        "source": "3",
+        "target": "4",
+        "relation": "motivates_action",
+        "polarity": "negated",
+        "evidence": "Branch Banking And Trust: Did you attempt $750.00 (Pending) ZELLE? on 12/10 Reply YES/NO/HELP. Don\u2019t want fraud txts? Reply REMOVE."
+      },
+      {
+        "source": "4",
+        "target": "5",
+        "relation": "prerequisite_for",
+        "polarity": "negated",
+        "evidence": "Reply REMOVE."
+      }
+    ]
+  }
+}

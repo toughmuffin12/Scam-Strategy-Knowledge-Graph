@@ -1,0 +1,126 @@
+{
+  "backend": "ollama",
+  "model": "qwen2.5:3b",
+  "report": {
+    "source_row_id": "1186884",
+    "description": "I received a VM that stated:\nHello, this message is intended for (a computerized voice inputs my name and location). My name is Bruce Eckford. This is your official notification that you have been placed on my schedule to be served court seal documents. You will be served either at your place of employment or place of residence. At this time, a signature and 2 forms of identification will need to be presented. for questions or to place a stop action. Press one to connect to an operator or contact your filing party at 650-292-2407"
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "1",
+        "type": "Actor",
+        "label": "Bruce Eckford (the sender of the message)",
+        "status": "unknown",
+        "evidence": "Hello, this message is intended for (a computerized voice inputs my name and location). My name is Bruce Eckford."
+      },
+      {
+        "id": "2",
+        "type": "Claim",
+        "label": "You have been placed on my schedule to be served court seal documents.",
+        "status": "unknown",
+        "evidence": "My name is Bruce Eckford. This is your official notification that you have been placed on my schedule to be served court seal documents."
+      },
+      {
+        "id": "3",
+        "type": "Event",
+        "label": "Notification of court seal document service",
+        "status": "unknown",
+        "evidence": "My name is Bruce Eckford. This is your official notification that you have been placed on my schedule to be served court seal documents."
+      },
+      {
+        "id": "4",
+        "type": "Action",
+        "label": "Provide signature and forms of identification",
+        "status": "unknown",
+        "evidence": "At this time, a signature and 2 forms of identification will need to be presented."
+      },
+      {
+        "id": "5",
+        "type": "Event",
+        "label": "Request for information or action",
+        "status": "unknown",
+        "evidence": "for questions or to place a stop action."
+      },
+      {
+        "id": "6",
+        "type": "Action",
+        "label": "Connect to operator or contact filing party",
+        "status": "unknown",
+        "evidence": "Press one to connect to an operator or contact your filing party at 650-292-2407"
+      }
+    ],
+    "edges": [
+      {
+        "source": "2",
+        "target": "3",
+        "relation": "conditioned_on",
+        "polarity": "uncertain",
+        "evidence": "My name is Bruce Eckford. This is your official notification that you have been placed on my schedule to be served court seal documents."
+      },
+      {
+        "source": "3",
+        "target": "4",
+        "relation": "conditioned_on",
+        "polarity": "uncertain",
+        "evidence": "At this time, a signature and 2 forms of identification will need to be presented."
+      },
+      {
+        "source": "4",
+        "target": "5",
+        "relation": "conditioned_on",
+        "polarity": "uncertain",
+        "evidence": "for questions or to place a stop action."
+      },
+      {
+        "source": "5",
+        "target": "6",
+        "relation": "conditioned_on",
+        "polarity": "uncertain",
+        "evidence": "Press one to connect to an operator or contact your filing party at 650-292-2407"
+      },
+      {
+        "source": "2",
+        "target": "6",
+        "relation": "conditioned_on",
+        "polarity": "uncertain",
+        "evidence": "Press one to connect to an operator or contact your filing party at 650-292-2407"
+      },
+      {
+        "source": "1",
+        "target": "2",
+        "relation": "promises_benefit",
+        "polarity": "uncertain",
+        "evidence": "Hello, this message is intended for (a computerized voice inputs my name and location). My name is Bruce Eckford."
+      },
+      {
+        "source": "2",
+        "target": "3",
+        "relation": "conditioned_on",
+        "polarity": "uncertain",
+        "evidence": "My name is Bruce Eckford. This is your official notification that you have been placed on my schedule to be served court seal documents."
+      },
+      {
+        "source": "3",
+        "target": "4",
+        "relation": "conditioned_on",
+        "polarity": "uncertain",
+        "evidence": "At this time, a signature and 2 forms of identification will need to be presented."
+      },
+      {
+        "source": "4",
+        "target": "5",
+        "relation": "conditioned_on",
+        "polarity": "uncertain",
+        "evidence": "for questions or to place a stop action."
+      },
+      {
+        "source": "5",
+        "target": "6",
+        "relation": "conditioned_on",
+        "polarity": "uncertain",
+        "evidence": "Press one to connect to an operator or contact your filing party at 650-292-2407"
+      }
+    ]
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "backend": "ollama",
+  "model": "qwen2.5:3b",
+  "report": {
+    "source_row_id": "1123471",
+    "description": "Automated voicemail message stating, \"Hello, this is Anthony Parker calling from loan underwriting. I tried reaching you before the holidays and wasn't able to connect. So I wanted to give you a quick update on your personal loan file. From what I'm seeing, you're very close to being approved. It's lined up for about $60,000 on a 72 month term, which comes out to roughly 1117 a month. We just need to go over a couple of small details with you before I can send the documents over to review. If you have a minute, um, go ahead and press one to speak with me or your signed underwriter, or you can call us back at 844-509-3177. If you'd rather not get updates anymore, just press 9. Again, it's Anthony Parker from loan underwriting, calling about your personal loan for 60,000 on the 72 month term...\""
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "LoanUnderwritingCall",
+        "type": "Event",
+        "label": "Loan Underwriting Call",
+        "status": "unknown",
+        "evidence": "Hello, this is Anthony Parker calling from loan underwriting. I tried reaching you before the holidays and wasn't able to connect. So I wanted to give you a quick update on your personal loan file."
+      },
+      {
+        "id": "LoanApprovalUpdate",
+        "type": "Claim",
+        "label": "Loan Approval Update",
+        "status": "unknown",
+        "evidence": "From what I'm seeing, you're very close to being approved. It's lined up for about $60,000 on a 72 month term, which comes out to roughly 1117 a month."
+      },
+      {
+        "id": "LoanDetailsDiscussion",
+        "type": "Event",
+        "label": "Loan Details Discussion",
+        "status": "unknown",
+        "evidence": "We just need to go over a couple of small details with you before I can send the documents over to review."
+      },
+      {
+        "id": "LoanUnderwritingCallResponse",
+        "type": "Action",
+        "label": "Response to Loan Underwriting Call",
+        "status": "unknown",
+        "evidence": "If you have a minute, um, go ahead and press one to speak with me or your signed underwriter, or you can call us back at 844-509-3177. If you'd rather not get updates anymore, just press 9."
+      }
+    ],
+    "edges": [
+      {
+        "source": "LoanUnderwritingCall",
+        "target": "LoanApprovalUpdate",
+        "relation": "prerequisite_for",
+        "polarity": "uncertain",
+        "evidence": "Hello, this is Anthony Parker calling from loan underwriting. I tried reaching you before the holidays and wasn't able to connect. So I wanted to give you a quick update on your personal loan file."
+      },
+      {
+        "source": "LoanApprovalUpdate",
+        "target": "LoanDetailsDiscussion",
+        "relation": "conditioned_on",
+        "polarity": "uncertain",
+        "evidence": "From what I'm seeing, you're very close to being approved. It's lined up for about $60,000 on a 72 month term, which comes out to roughly 1117 a month."
+      },
+      {
+        "source": "LoanDetailsDiscussion",
+        "target": "LoanUnderwritingCallResponse",
+        "relation": "conditioned_on",
+        "polarity": "uncertain",
+        "evidence": "We just need to go over a couple of small details with you before I can send the documents over to review."
+      }
+    ]
+  }
+}

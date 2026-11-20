@@ -1,0 +1,91 @@
+{
+  "backend": "ollama",
+  "model": "qwen2.5:3b",
+  "report": {
+    "source_row_id": "363332",
+    "description": "This site poses as an online art store. The product ordered was never received though payment was taken. The site has not sent any other communication regarding shipment and they have not responded to my emails. This site should be taken down and not allowed to scam other buyers."
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "N1",
+        "type": "Actor",
+        "label": "Online Art Store",
+        "status": "unknown",
+        "evidence": "This site poses as an online art store. The product ordered was never received though payment was taken."
+      },
+      {
+        "id": "N2",
+        "type": "Event",
+        "label": "Payment Taken",
+        "status": "completed",
+        "evidence": "The product ordered was never received though payment was taken."
+      },
+      {
+        "id": "N3",
+        "type": "Event",
+        "label": "No Communication Regarding Shipment",
+        "status": "unknown",
+        "evidence": "The site has not sent any other communication regarding shipment and they have not responded to my emails."
+      },
+      {
+        "id": "N4",
+        "type": "Event",
+        "label": "Not Responded to Emails",
+        "status": "unknown",
+        "evidence": "The site has not sent any other communication regarding shipment and they have not responded to my emails."
+      },
+      {
+        "id": "N5",
+        "type": "Claim",
+        "label": "The site should be taken down and not allowed to scam other buyers",
+        "status": "promised",
+        "evidence": "This site should be taken down and not allowed to scam other buyers."
+      }
+    ],
+    "edges": [
+      {
+        "source": "N1",
+        "target": "N2",
+        "relation": "initiates",
+        "polarity": "negated",
+        "evidence": "This site poses as an online art store. The product ordered was never received though payment was taken."
+      },
+      {
+        "source": "N1",
+        "target": "N3",
+        "relation": "initiates",
+        "polarity": "negated",
+        "evidence": "The site has not sent any other communication regarding shipment and they have not responded to my emails."
+      },
+      {
+        "source": "N1",
+        "target": "N4",
+        "relation": "initiates",
+        "polarity": "negated",
+        "evidence": "The site has not sent any other communication regarding shipment and they have not responded to my emails."
+      },
+      {
+        "source": "N5",
+        "target": "N2",
+        "relation": "conditioned_on",
+        "polarity": "negated",
+        "evidence": "This site should be taken down and not allowed to scam other buyers."
+      },
+      {
+        "source": "N5",
+        "target": "N3",
+        "relation": "conditioned_on",
+        "polarity": "negated",
+        "evidence": "This site should be taken down and not allowed to scam other buyers."
+      },
+      {
+        "source": "N5",
+        "target": "N4",
+        "relation": "conditioned_on",
+        "polarity": "negated",
+        "evidence": "This site should be taken down and not allowed to scam other buyers."
+      }
+    ]
+  }
+}

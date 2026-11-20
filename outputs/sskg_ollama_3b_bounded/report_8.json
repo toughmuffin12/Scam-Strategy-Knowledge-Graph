@@ -1,0 +1,77 @@
+{
+  "backend": "ollama",
+  "model": "qwen2.5:3b",
+  "report": {
+    "source_row_id": "901403",
+    "description": "Call from 740-235-2386 David left message with claim 095-00369. Return call 714-793-9873. Said it was from 5/3 bank and I owed debt, was going to be served and the court date was filed. Would not give any info. I asked if it was a scam because I have never used 5/3 and she got upset and said when I get served I will know it's true and hung up."
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "0",
+        "type": "Actor",
+        "label": "David",
+        "status": "unknown",
+        "evidence": "Call from 740-235-2386 David left message with claim 095-00369. Return call 714-793-9873."
+      },
+      {
+        "id": "1",
+        "type": "Event",
+        "label": "Initiates call",
+        "status": "unknown",
+        "evidence": "Call from 740-235-2386 David left message with claim 095-00369."
+      },
+      {
+        "id": "2",
+        "type": "Event",
+        "label": "Returns call",
+        "status": "unknown",
+        "evidence": "Return call 714-793-9873."
+      },
+      {
+        "id": "3",
+        "type": "PsychologicalTactic",
+        "label": "Fear and Intimidation",
+        "status": "unknown",
+        "evidence": "Said it was from 5/3 bank and I owed debt, was going to be served and the court date was filed. Would not give any info."
+      },
+      {
+        "id": "4",
+        "type": "Action",
+        "label": "Requests action",
+        "status": "unknown",
+        "evidence": "I asked if it was a scam because I have never used 5/3 and she got upset and said when I get served I will know it's true and hung up."
+      }
+    ],
+    "edges": [
+      {
+        "source": "0",
+        "target": "1",
+        "relation": "initiates",
+        "polarity": "negated",
+        "evidence": "Call from 740-235-2386 David left message with claim 095-00369."
+      },
+      {
+        "source": "1",
+        "target": "2",
+        "relation": "prerequisite_for",
+        "polarity": "negated",
+        "evidence": "Return call 714-793-9873."
+      },
+      {
+        "source": "2",
+        "target": "3",
+        "relation": "expresses_tactic",
+        "polarity": "negated",
+        "evidence": "Said it was from 5/3 bank and I owed debt, was going to be served and the court date was filed. Would not give any info."
+      },
+      {
+        "source": "3",
+        "target": "4",
+        "relation": "motivates_action",
+        "polarity": "negated",
+        "evidence": "I asked if it was a scam because I have never used 5/3 and she got upset and said when I get served I will know it's true and hung up."
+      }
+    ]
+  }
+}

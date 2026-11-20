@@ -1,0 +1,84 @@
+{
+  "backend": "ollama",
+  "model": "qwen2.5:3b",
+  "report": {
+    "source_row_id": "824087",
+    "description": "He stated that I had won a large amount of money and a car. If I would only give him $350 processing fee that\u2019s when I knew it was a scam."
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "N1",
+        "type": "Claim",
+        "label": "I had won a large amount of money and a car",
+        "status": "promised",
+        "evidence": "He stated that I had won a large amount of money and a car."
+      },
+      {
+        "id": "N2",
+        "type": "Action",
+        "label": "give $350 processing fee",
+        "status": "requested",
+        "evidence": "If I would only give him $350 processing fee that\u2019s when I knew it was a scam."
+      },
+      {
+        "id": "N3",
+        "type": "Claim",
+        "label": "I had won a large amount of money and a car",
+        "status": "promised",
+        "evidence": "He stated that I had won a large amount of money and a car."
+      },
+      {
+        "id": "N4",
+        "type": "PsychologicalTactic",
+        "label": "Phantom Riches",
+        "status": "promised",
+        "evidence": "He stated that I had won a large amount of money and a car."
+      },
+      {
+        "id": "N5",
+        "type": "Action",
+        "label": "promised $350 processing fee",
+        "status": "promised",
+        "evidence": "If I would only give him $350 processing fee that\u2019s when I knew it was a scam."
+      },
+      {
+        "id": "N6",
+        "type": "Action",
+        "label": "knew it was a scam",
+        "status": "completed",
+        "evidence": "If I would only give him $350 processing fee that\u2019s when I knew it was a scam."
+      }
+    ],
+    "edges": [
+      {
+        "source": "N1",
+        "target": "N5",
+        "relation": "conditioned_on",
+        "polarity": "negated",
+        "evidence": "If I would only give him $350 processing fee that\u2019s when I knew it was a scam."
+      },
+      {
+        "source": "N2",
+        "target": "N6",
+        "relation": "conditioned_on",
+        "polarity": "negated",
+        "evidence": "If I would only give him $350 processing fee that\u2019s when I knew it was a scam."
+      },
+      {
+        "source": "N4",
+        "target": "N6",
+        "relation": "motivates_action",
+        "polarity": "negated",
+        "evidence": "If I would only give him $350 processing fee that\u2019s when I knew it was a scam."
+      },
+      {
+        "source": "N2",
+        "target": "N5",
+        "relation": "conditioned_on",
+        "polarity": "negated",
+        "evidence": "If I would only give him $350 processing fee that\u2019s when I knew it was a scam."
+      }
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "backend": "ollama",
+  "model": "qwen2.5:3b",
+  "report": {
+    "source_row_id": "235732",
+    "description": "\"Can you hear me\" call was from Veterans Affairs regarding inquiry about disability benefits."
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "1",
+        "type": "Actor",
+        "label": "Veterans Affairs",
+        "status": "promised",
+        "evidence": "Can you hear me"
+      },
+      {
+        "id": "2",
+        "type": "Event",
+        "label": "Call",
+        "status": "promised",
+        "evidence": "Can you hear me"
+      },
+      {
+        "id": "3",
+        "type": "PsychologicalTactic",
+        "label": "Pretext and Trust",
+        "status": "promised",
+        "evidence": "Can you hear me"
+      }
+    ],
+    "edges": [
+      {
+        "source": "2",
+        "target": "3",
+        "relation": "expresses_tactic",
+        "polarity": "negated",
+        "evidence": "Can you hear me"
+      },
+      {
+        "source": "1",
+        "target": "2",
+        "relation": "initiates",
+        "polarity": "negated",
+        "evidence": "Can you hear me"
+      }
+    ]
+  }
+}

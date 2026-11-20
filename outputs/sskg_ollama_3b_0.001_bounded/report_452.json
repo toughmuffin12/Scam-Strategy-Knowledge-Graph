@@ -1,0 +1,84 @@
+{
+  "backend": "ollama",
+  "model": "qwen2.5:3b",
+  "report": {
+    "source_row_id": "898444",
+    "description": "This is a cryptocurrency scam that tried to convince you to invest in cryptocurrency. It then sends you a statement showing very high returns but says you can\u2019t withdraw the money until you may some kind of \u201ctax.\u201d If you pay the tax, you are told what you off be a few dollars and the payment must be exact and they demand more money. You will never actually get your money back."
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "PS1",
+        "type": "PsychologicalTactic",
+        "label": "Urgency and Scarcity",
+        "status": "promised",
+        "evidence": "If you pay the tax, you are told what you off be a few dollars and the payment must be exact and they demand more money."
+      },
+      {
+        "id": "PS2",
+        "type": "PsychologicalTactic",
+        "label": "Urgency and Scarcity",
+        "status": "promised",
+        "evidence": "You will never actually get your money back."
+      },
+      {
+        "id": "A1",
+        "type": "Actor",
+        "label": "Cryptocurrency Scam",
+        "status": "promised",
+        "evidence": "It then sends you a statement showing very high returns but says you can\u2019t withdraw the money until you may some kind of \u201ctax.\u201d"
+      },
+      {
+        "id": "E1",
+        "type": "Event",
+        "label": "Sending Statement",
+        "status": "promised",
+        "evidence": "It then sends you a statement showing very high returns but says you can\u2019t withdraw the money until you may some kind of \u201ctax.\u201d"
+      },
+      {
+        "id": "A2",
+        "type": "Actor",
+        "label": "Cryptocurrency Scam",
+        "status": "promised",
+        "evidence": "You will never actually get your money back."
+      },
+      {
+        "id": "E2",
+        "type": "Event",
+        "label": "Demanding Payment",
+        "status": "promised",
+        "evidence": "You will never actually get your money back."
+      },
+      {
+        "id": "PS3",
+        "type": "PsychologicalTactic",
+        "label": "Urgency and Scarcity",
+        "status": "promised",
+        "evidence": "You will never actually get your money back."
+      }
+    ],
+    "edges": [
+      {
+        "source": "A1",
+        "target": "E1",
+        "relation": "initiates",
+        "polarity": "negated",
+        "evidence": "It then sends you a statement showing very high returns but says you can\u2019t withdraw the money until you may some kind of \u201ctax.\u201d"
+      },
+      {
+        "source": "A2",
+        "target": "E2",
+        "relation": "initiates",
+        "polarity": "negated",
+        "evidence": "You will never actually get your money back."
+      },
+      {
+        "source": "A1",
+        "target": "E2",
+        "relation": "initiates",
+        "polarity": "negated",
+        "evidence": "You will never actually get your money back."
+      }
+    ]
+  }
+}

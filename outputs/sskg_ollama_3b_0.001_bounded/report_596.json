@@ -1,0 +1,42 @@
+{
+  "backend": "ollama",
+  "model": "qwen2.5:3b",
+  "report": {
+    "source_row_id": "439189",
+    "description": "This company tried to hack into my paypal account upon payment attempt! They actually had my password changed and locked me out!\nAnother unamerican attack on people that don't believe the same as them."
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "attack_on_paypal_account",
+        "type": "Event",
+        "label": "Phantom Riches",
+        "status": "unknown",
+        "evidence": "This company tried to hack into my paypal account upon payment attempt! They actually had my password changed and locked me out!"
+      },
+      {
+        "id": "unamerican_attack",
+        "type": "Event",
+        "label": "Authority and Impersonation",
+        "status": "unknown",
+        "evidence": "Another unamerican attack on people that don't believe the same as them."
+      }
+    ],
+    "edges": [
+      {
+        "source": "attack_on_paypal_account",
+        "target": "unamerican_attack",
+        "relation": "conditioned_on",
+        "polarity": "uncertain",
+        "evidence": "Another unamerican attack on people that don't believe the same as them."
+      },
+      {
+        "source": "attack_on_paypal_account",
+        "target": "unamerican_attack",
+        "relation": "precedes",
+        "polarity": "uncertain",
+        "evidence": "This company tried to hack into my paypal account upon payment attempt! They actually had my password changed and locked me out!"
+      }
+    ]
+  }
+}

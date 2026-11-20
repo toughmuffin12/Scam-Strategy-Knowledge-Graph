@@ -1,0 +1,56 @@
+{
+  "backend": "ollama",
+  "model": "qwen2.5:3b",
+  "report": {
+    "source_row_id": "1117336",
+    "description": "I received a letter saying FINAL NOTICE asking me to call the company regarding my mortgage.  It includes a home owner ID and the name of my actual mortgage lender.\nI am not planning to call so I don't know what and how much money they would ask for."
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "1",
+        "type": "Actor",
+        "label": "I",
+        "status": "unknown",
+        "evidence": "I received a letter saying FINAL NOTICE asking me to call the company regarding my mortgage."
+      },
+      {
+        "id": "2",
+        "type": "PsychologicalTactic",
+        "label": "Pretext and Trust",
+        "status": "unknown",
+        "evidence": "It includes a home owner ID and the name of my actual mortgage lender."
+      },
+      {
+        "id": "3",
+        "type": "Event",
+        "label": "Receives Letter",
+        "status": "unknown",
+        "evidence": "I received a letter saying FINAL NOTICE asking me to call the company regarding my mortgage."
+      },
+      {
+        "id": "4",
+        "type": "Action",
+        "label": "Does Not Call",
+        "status": "unknown",
+        "evidence": "I am not planning to call so I don't know what and how much money they would ask for."
+      }
+    ],
+    "edges": [
+      {
+        "source": "1",
+        "target": "3",
+        "relation": "initiates",
+        "polarity": "negated",
+        "evidence": "I am not planning to call so I don't know what and how much money they would ask for."
+      },
+      {
+        "source": "3",
+        "target": "2",
+        "relation": "expresses_tactic",
+        "polarity": "uncertain",
+        "evidence": "It includes a home owner ID and the name of my actual mortgage lender."
+      }
+    ]
+  }
+}

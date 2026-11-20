@@ -1,0 +1,91 @@
+{
+  "backend": "ollama",
+  "model": "qwen2.5:3b",
+  "report": {
+    "source_row_id": "901403",
+    "description": "Call from 740-235-2386 David left message with claim 095-00369. Return call 714-793-9873. Said it was from 5/3 bank and I owed debt, was going to be served and the court date was filed. Would not give any info. I asked if it was a scam because I have never used 5/3 and she got upset and said when I get served I will know it's true and hung up."
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "01",
+        "type": "Actor",
+        "label": "David",
+        "status": "completed",
+        "evidence": "Call from 740-235-2386 David left message with claim 095-00369. Return call 714-793-9873."
+      },
+      {
+        "id": "02",
+        "type": "Event",
+        "label": "Initiates call",
+        "status": "completed",
+        "evidence": "Call from 740-235-2386 David left message with claim 095-00369. Return call 714-793-9873."
+      },
+      {
+        "id": "03",
+        "type": "PsychologicalTactic",
+        "label": "Fear and Intimidation",
+        "status": "completed",
+        "evidence": "Said it was from 5/3 bank and I owed debt, was going to be served and the court date was filed. Would not give any info. I asked if it was a scam because I have never used 5/3 and she got upset and said when I get served I will know it's true and hung up."
+      },
+      {
+        "id": "04",
+        "type": "Action",
+        "label": "Promises benefit",
+        "status": "completed",
+        "evidence": "Would not give any info. I asked if it was a scam because I have never used 5/3 and she got upset and said when I get served I will know it's true and hung up."
+      },
+      {
+        "id": "05",
+        "type": "Claim",
+        "label": "Debt owed",
+        "status": "completed",
+        "evidence": "Said it was from 5/3 bank and I owed debt, was going to be served and the court date was filed."
+      },
+      {
+        "id": "06",
+        "type": "PsychologicalTactic",
+        "label": "Urgency and Scarcity",
+        "status": "completed",
+        "evidence": "Said it was from 5/3 bank and I owed debt, was going to be served and the court date was filed."
+      }
+    ],
+    "edges": [
+      {
+        "source": "01",
+        "target": "02",
+        "relation": "initiates",
+        "polarity": "negated",
+        "evidence": "Call from 740-235-2386 David left message with claim 095-00369. Return call 714-793-9873."
+      },
+      {
+        "source": "02",
+        "target": "03",
+        "relation": "expresses_tactic",
+        "polarity": "negated",
+        "evidence": "Said it was from 5/3 bank and I owed debt, was going to be served and the court date was filed."
+      },
+      {
+        "source": "03",
+        "target": "04",
+        "relation": "motivates_action",
+        "polarity": "negated",
+        "evidence": "Would not give any info. I asked if it was a scam because I have never used 5/3 and she got upset and said when I get served I will know it's true and hung up."
+      },
+      {
+        "source": "04",
+        "target": "05",
+        "relation": "prerequisite_for",
+        "polarity": "negated",
+        "evidence": "Said it was from 5/3 bank and I owed debt, was going to be served and the court date was filed."
+      },
+      {
+        "source": "05",
+        "target": "06",
+        "relation": "expresses_tactic",
+        "polarity": "negated",
+        "evidence": "Said it was from 5/3 bank and I owed debt, was going to be served and the court date was filed."
+      }
+    ]
+  }
+}

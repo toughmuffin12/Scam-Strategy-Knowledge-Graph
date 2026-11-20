@@ -1,0 +1,49 @@
+{
+  "backend": "ollama",
+  "model": "qwen2.5:3b",
+  "report": {
+    "source_row_id": "256324",
+    "description": "I cancelled my services over a month ago because they neglected to contact me or my landlord for verification of on time payments. Again, the account was cancelled but my credit card has been charged again. If this issue isn't resolved I will alert BBB and my bank for fraudulent charges after an account was ordered closed and told/verified it was closed."
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "1",
+        "type": "Claim",
+        "label": "Account was cancelled but credit card was charged again.",
+        "status": "unknown",
+        "evidence": "I cancelled my services over a month ago because they neglected to contact me or my landlord for verification of on time payments. Again, the account was cancelled but my credit card has been charged again."
+      },
+      {
+        "id": "2",
+        "type": "Event",
+        "label": "Account was ordered closed",
+        "status": "unknown",
+        "evidence": "I cancelled my services over a month ago because they neglected to contact me or my landlord for verification of on time payments. Again, the account was cancelled but my credit card has been charged again."
+      },
+      {
+        "id": "3",
+        "type": "Action",
+        "label": "Alert BBB and bank for fraudulent charges",
+        "status": "unknown",
+        "evidence": "If this issue isn't resolved I will alert BBB and my bank for fraudulent charges after an account was ordered closed and told/verified it was closed."
+      }
+    ],
+    "edges": [
+      {
+        "source": "1",
+        "target": "2",
+        "relation": "conditioned_on",
+        "polarity": "negated",
+        "evidence": "I cancelled my services over a month ago because they neglected to contact me or my landlord for verification of on time payments. Again, the account was cancelled but my credit card has been charged again."
+      },
+      {
+        "source": "2",
+        "target": "3",
+        "relation": "prerequisite_for",
+        "polarity": "negated",
+        "evidence": "If this issue isn't resolved I will alert BBB and my bank for fraudulent charges after an account was ordered closed and told/verified it was closed."
+      }
+    ]
+  }
+}

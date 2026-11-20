@@ -1,0 +1,49 @@
+{
+  "backend": "ollama",
+  "model": "qwen2.5:3b",
+  "report": {
+    "source_row_id": "1273850",
+    "description": "Order items and amount was taken from account. A month later I still haven\u2019t received anything. There\u2019s no information for contact to get a refund"
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "1",
+        "type": "Event",
+        "label": "Order items and amount was taken from account",
+        "status": "unknown",
+        "evidence": "Order items and amount was taken from account. A month later I still haven\u2019t received anything. There\u2019s no information for contact to get a refund"
+      },
+      {
+        "id": "2",
+        "type": "Event",
+        "label": "Still haven\u2019t received anything",
+        "status": "unknown",
+        "evidence": "A month later I still haven\u2019t received anything. There\u2019s no information for contact to get a refund"
+      },
+      {
+        "id": "3",
+        "type": "Event",
+        "label": "No information for contact to get a refund",
+        "status": "unknown",
+        "evidence": "A month later I still haven\u2019t received anything. There\u2019s no information for contact to get a refund"
+      }
+    ],
+    "edges": [
+      {
+        "source": "1",
+        "target": "2",
+        "relation": "precedes",
+        "polarity": "negated",
+        "evidence": "A month later I still haven\u2019t received anything. There\u2019s no information for contact to get a refund"
+      },
+      {
+        "source": "2",
+        "target": "3",
+        "relation": "precedes",
+        "polarity": "negated",
+        "evidence": "A month later I still haven\u2019t received anything. There\u2019s no information for contact to get a refund"
+      }
+    ]
+  }
+}

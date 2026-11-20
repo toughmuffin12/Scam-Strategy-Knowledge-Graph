@@ -1,0 +1,63 @@
+{
+  "backend": "ollama",
+  "model": "qwen2.5:3b",
+  "report": {
+    "source_row_id": "1275593",
+    "description": "I bought 24 different color summer outfits on 3/23/26. After receiving bogus email updates on my package, one stating it's been delivered,  I contacted them. They stated they were in touch with my mail courier...yeah ok. They stated they will resend my package and will receive it in 7-15 business days...again, yeah right."
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "0",
+        "type": "Event",
+        "label": "bought 24 different color summer outfits on 3/23/26",
+        "status": "completed",
+        "evidence": "I bought 24 different color summer outfits on 3/23/26."
+      },
+      {
+        "id": "1",
+        "type": "Event",
+        "label": "received bogus email updates on my package",
+        "status": "completed",
+        "evidence": "After receiving bogus email updates on my package"
+      },
+      {
+        "id": "2",
+        "type": "Event",
+        "label": "contacted them",
+        "status": "completed",
+        "evidence": "I contacted them."
+      },
+      {
+        "id": "3",
+        "type": "PsychologicalTactic",
+        "label": "Urgency and Scarcity",
+        "status": "completed",
+        "evidence": "They stated they will resend my package and will receive it in 7-15 business days...again, yeah right."
+      }
+    ],
+    "edges": [
+      {
+        "source": "0",
+        "target": "1",
+        "relation": "precedes",
+        "polarity": "negated",
+        "evidence": "After receiving bogus email updates on my package"
+      },
+      {
+        "source": "1",
+        "target": "2",
+        "relation": "prerequisite_for",
+        "polarity": "negated",
+        "evidence": "I contacted them."
+      },
+      {
+        "source": "2",
+        "target": "3",
+        "relation": "expresses_tactic",
+        "polarity": "negated",
+        "evidence": "They stated they will resend my package and will receive it in 7-15 business days...again, yeah right."
+      }
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "backend": "ollama",
+  "model": "qwen2.5:3b",
+  "report": {
+    "source_row_id": "1186884",
+    "description": "I received a VM that stated:\nHello, this message is intended for (a computerized voice inputs my name and location). My name is Bruce Eckford. This is your official notification that you have been placed on my schedule to be served court seal documents. You will be served either at your place of employment or place of residence. At this time, a signature and 2 forms of identification will need to be presented. for questions or to place a stop action. Press one to connect to an operator or contact your filing party at 650-292-2407"
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "BruceEckfordNotification",
+        "type": "Event",
+        "label": "Notification",
+        "status": "unknown",
+        "evidence": "Hello, this message is intended for (a computerized voice inputs my name and location). My name is Bruce Eckford. This is your official notification that you have been placed on my schedule to be served court seal documents. You will be served either at your place of employment or place of residence. At this time, a signature and 2 forms of identification will need to be presented. for questions or to place a stop action. Press one to connect to an operator or contact your filing party at 650-292-2407"
+      },
+      {
+        "id": "BruceEckfordAuthority",
+        "type": "PsychologicalTactic",
+        "label": "Authority and Impersonation",
+        "status": "promised",
+        "evidence": "My name is Bruce Eckford. This is your official notification that you have been placed on my schedule to be served court seal documents."
+      },
+      {
+        "id": "BruceEckfordUrgency",
+        "type": "PsychologicalTactic",
+        "label": "Urgency and Scarcity",
+        "status": "promised",
+        "evidence": "You will be served either at your place of employment or place of residence. At this time, a signature and 2 forms of identification will need to be presented. for questions or to place a stop action. Press one to connect to an operator or contact your filing party at 650-292-2407"
+      }
+    ],
+    "edges": [
+      {
+        "source": "BruceEckfordNotification",
+        "target": "BruceEckfordAuthority",
+        "relation": "expresses_tactic",
+        "polarity": "uncertain",
+        "evidence": "My name is Bruce Eckford. This is your official notification that you have been placed on my schedule to be served court seal documents."
+      },
+      {
+        "source": "BruceEckfordNotification",
+        "target": "BruceEckfordUrgency",
+        "relation": "expresses_tactic",
+        "polarity": "uncertain",
+        "evidence": "You will be served either at your place of employment or place of residence. At this time, a signature and 2 forms of identification will need to be presented. for questions or to place a stop action. Press one to connect to an operator or contact your filing party at 650-292-2407"
+      }
+    ]
+  }
+}

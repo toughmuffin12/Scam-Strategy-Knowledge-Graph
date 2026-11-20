@@ -1,0 +1,70 @@
+{
+  "backend": "ollama",
+  "model": "qwen2.5:3b",
+  "report": {
+    "source_row_id": "1047793",
+    "description": "\u201cAn in-depth investigation is being conducted on your case file and in accordance with federal law we are required to notify you at least 72 hours prior to petitioning for an injunction You or your attorney have a very brief window to address this matter with our offices directly to provide a final statement for the record in your defense Simply hit redial to be connected directly to our offices. It would serve your best interest to contact our offices before close of business today or immediately upon receipt of this message please act accordingly.\u2026\u201d"
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "N01",
+        "type": "Actor",
+        "label": "Federal Law Enforcement",
+        "status": "requested",
+        "evidence": "An in-depth investigation is being conducted on your case file and in accordance with federal law we are required to notify you at least 72 hours prior to petitioning for an injunction"
+      },
+      {
+        "id": "N02",
+        "type": "Event",
+        "label": "Notification of Injunction Petition",
+        "status": "promised",
+        "evidence": "You or your attorney have a very brief window to address this matter with our offices directly to provide a final statement for the record in your defense"
+      },
+      {
+        "id": "N03",
+        "type": "Action",
+        "label": "Contact Federal Law Enforcement",
+        "status": "requested",
+        "evidence": "It would serve your best interest to contact our offices before close of business today or immediately upon receipt of this message please act accordingly."
+      },
+      {
+        "id": "N04",
+        "type": "PsychologicalTactic",
+        "label": "Urgency and Scarcity",
+        "status": "promised",
+        "evidence": "You or your attorney have a very brief window to address this matter with our offices directly to provide a final statement for the record in your defense"
+      }
+    ],
+    "edges": [
+      {
+        "source": "N01",
+        "target": "N02",
+        "relation": "initiates",
+        "polarity": "negated",
+        "evidence": "An in-depth investigation is being conducted on your case file and in accordance with federal law we are required to notify you at least 72 hours prior to petitioning for an injunction"
+      },
+      {
+        "source": "N02",
+        "target": "N03",
+        "relation": "requests_action",
+        "polarity": "negated",
+        "evidence": "You or your attorney have a very brief window to address this matter with our offices directly to provide a final statement for the record in your defense"
+      },
+      {
+        "source": "N03",
+        "target": "N04",
+        "relation": "expresses_tactic",
+        "polarity": "negated",
+        "evidence": "You or your attorney have a very brief window to address this matter with our offices directly to provide a final statement for the record in your defense"
+      },
+      {
+        "source": "N04",
+        "target": "N03",
+        "relation": "motivates_action",
+        "polarity": "negated",
+        "evidence": "You or your attorney have a very brief window to address this matter with our offices directly to provide a final statement for the record in your defense"
+      }
+    ]
+  }
+}

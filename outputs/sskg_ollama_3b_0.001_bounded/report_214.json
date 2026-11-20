@@ -1,0 +1,63 @@
+{
+  "backend": "ollama",
+  "model": "qwen2.5:3b",
+  "report": {
+    "source_row_id": "750993",
+    "description": "They displayed a false hiring procedure; They asked me for a valid ID and my address, birthdate and full name. I did give my bank name, but not my account number."
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "node1",
+        "type": "Actor",
+        "label": "They",
+        "status": "completed",
+        "evidence": "They displayed a false hiring procedure; They asked me for a valid ID and my address, birthdate and full name. I did give my bank name, but not my account number."
+      },
+      {
+        "id": "node2",
+        "type": "PsychologicalTactic",
+        "label": "Pretext and Trust",
+        "status": "completed",
+        "evidence": "They asked me for a valid ID and my address, birthdate and full name."
+      },
+      {
+        "id": "node3",
+        "type": "Action",
+        "label": "Requested Information",
+        "status": "completed",
+        "evidence": "They asked me for a valid ID and my address, birthdate and full name. I did give my bank name, but not my account number."
+      },
+      {
+        "id": "node4",
+        "type": "PsychologicalTactic",
+        "label": "Reciprocity",
+        "status": "completed",
+        "evidence": "I did give my bank name, but not my account number."
+      }
+    ],
+    "edges": [
+      {
+        "source": "node1",
+        "target": "node3",
+        "relation": "requests_action",
+        "polarity": "affirmed",
+        "evidence": "They asked me for a valid ID and my address, birthdate and full name. I did give my bank name, but not my account number."
+      },
+      {
+        "source": "node3",
+        "target": "node4",
+        "relation": "expresses_tactic",
+        "polarity": "affirmed",
+        "evidence": "I did give my bank name, but not my account number."
+      },
+      {
+        "source": "node2",
+        "target": "node3",
+        "relation": "motivates_action",
+        "polarity": "affirmed",
+        "evidence": "They asked me for a valid ID and my address, birthdate and full name."
+      }
+    ]
+  }
+}

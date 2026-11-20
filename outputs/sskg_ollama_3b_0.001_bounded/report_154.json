@@ -1,0 +1,98 @@
+{
+  "backend": "ollama",
+  "model": "qwen2.5:3b",
+  "report": {
+    "source_row_id": "738812",
+    "description": "Hello. An email came to my startmail address at 6:50 a.m. today, August 3. The sender used serensriconat gmail.com, but the billing says it's for Webroot (a virus program). Since I already have Norton 360 for my protection I would not have signed up or accepted an offer. First the email said my personal subscription term ends today. Then \"your chosen plan will initiate an automatic renewal of your subscription.\" I did not ever have this service. So far I have not been billed, but this is a little concerning. Thanks for listening."
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "1",
+        "type": "Actor",
+        "label": "sender",
+        "status": "unknown",
+        "evidence": "The sender used serensriconat gmail.com, but the billing says it's for Webroot (a virus program)."
+      },
+      {
+        "id": "2",
+        "type": "Event",
+        "label": "email_received",
+        "status": "unknown",
+        "evidence": "An email came to my startmail address at 6:50 a.m. today, August 3."
+      },
+      {
+        "id": "3",
+        "type": "Action",
+        "label": "accepts_offer",
+        "status": "unknown",
+        "evidence": "I would not have signed up or accepted an offer."
+      },
+      {
+        "id": "4",
+        "type": "Claim",
+        "label": "subscription_term_ends_today",
+        "status": "unknown",
+        "evidence": "First the email said my personal subscription term ends today."
+      },
+      {
+        "id": "5",
+        "type": "Claim",
+        "label": "chosen_plan_initiates_automatic_renewal",
+        "status": "unknown",
+        "evidence": "your chosen plan will initiate an automatic renewal of your subscription."
+      },
+      {
+        "id": "6",
+        "type": "Event",
+        "label": "email_received",
+        "status": "unknown",
+        "evidence": "An email came to my startmail address at 6:50 a.m. today, August 3."
+      },
+      {
+        "id": "7",
+        "type": "Action",
+        "label": "does_not_have_service",
+        "status": "unknown",
+        "evidence": "So far I have not been billed, but this is a little concerning."
+      }
+    ],
+    "edges": [
+      {
+        "source": "1",
+        "target": "2",
+        "relation": "initiates",
+        "polarity": "negated",
+        "evidence": "An email came to my startmail address at 6:50 a.m. today, August 3."
+      },
+      {
+        "source": "2",
+        "target": "3",
+        "relation": "requests_action",
+        "polarity": "negated",
+        "evidence": "I would not have signed up or accepted an offer."
+      },
+      {
+        "source": "3",
+        "target": "4",
+        "relation": "prerequisite_for",
+        "polarity": "negated",
+        "evidence": "First the email said my personal subscription term ends today."
+      },
+      {
+        "source": "4",
+        "target": "5",
+        "relation": "promises_benefit",
+        "polarity": "negated",
+        "evidence": "your chosen plan will initiate an automatic renewal of your subscription."
+      },
+      {
+        "source": "5",
+        "target": "6",
+        "relation": "conditioned_on",
+        "polarity": "negated",
+        "evidence": "So far I have not been billed, but this is a little concerning."
+      }
+    ]
+  }
+}

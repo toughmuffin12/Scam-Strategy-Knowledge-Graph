@@ -1,0 +1,56 @@
+{
+  "backend": "ollama",
+  "model": "qwen2.5:3b",
+  "report": {
+    "source_row_id": "317328",
+    "description": "Sent a fake invoice for $3,495.00 for a listing in a directory we've never heard of and definitely didn't order. They sent it to the finance department with the CMO listed as an approver."
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "invoice_request",
+        "type": "Event",
+        "label": "Requests Action",
+        "status": "unknown",
+        "evidence": "Sent a fake invoice for $3,495.00 for a listing in a directory we've never heard of and definitely didn't order."
+      },
+      {
+        "id": "approver",
+        "type": "Actor",
+        "label": "CMO",
+        "status": "unknown",
+        "evidence": "They sent it to the finance department with the CMO listed as an approver."
+      }
+    ],
+    "edges": [
+      {
+        "source": "invoice_request",
+        "target": "invoice_request",
+        "relation": "precedes",
+        "polarity": "negated",
+        "evidence": "Sent a fake invoice for $3,495.00 for a listing in a directory we've never heard of and definitely didn't order."
+      },
+      {
+        "source": "invoice_request",
+        "target": "invoice_request",
+        "relation": "conditioned_on",
+        "polarity": "negated",
+        "evidence": "Sent a fake invoice for $3,495.00 for a listing in a directory we've never heard of and definitely didn't order."
+      },
+      {
+        "source": "approver",
+        "target": "invoice_request",
+        "relation": "initiates",
+        "polarity": "negated",
+        "evidence": "They sent it to the finance department with the CMO listed as an approver."
+      },
+      {
+        "source": "approver",
+        "target": "invoice_request",
+        "relation": "initiates",
+        "polarity": "negated",
+        "evidence": "They sent it to the finance department with the CMO listed as an approver."
+      }
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "backend": "ollama",
+  "model": "qwen2.5:3b",
+  "report": {
+    "source_row_id": "648581",
+    "description": "Text thanked me for my purchase (which I didn\u2019t make) then went on to say \u201cif not you call\u201d. See copied text: Thanks for Shopping: id-#OYZ65068753V for ROG Strix G10 Gam.. Amt of USD 1199.99 will be Charged-from your a/c. Not you? report here: +18882792981"
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "OYZ65068753V",
+        "type": "Claim",
+        "label": "Thanked for Purchase",
+        "status": "unknown",
+        "evidence": "Thanks for Shopping: id-#OYZ65068753V for ROG Strix G10 Gam.. Amt of USD 1199.99 will be Charged-from your a/c. Not you? report here: +18882792981"
+      },
+      {
+        "id": "call",
+        "type": "Action",
+        "label": "Request Action",
+        "status": "unknown",
+        "evidence": "if not you call"
+      }
+    ],
+    "edges": [
+      {
+        "source": "OYZ65068753V",
+        "target": "call",
+        "relation": "conditioned_on",
+        "polarity": "uncertain",
+        "evidence": "Thanks for Shopping: id-#OYZ65068753V for ROG Strix G10 Gam.. Amt of USD 1199.99 will be Charged-from your a/c. Not you? report here: +18882792981"
+      },
+      {
+        "source": "call",
+        "target": "OYZ65068753V",
+        "relation": "prerequisite_for",
+        "polarity": "uncertain",
+        "evidence": "if not you call"
+      }
+    ]
+  }
+}

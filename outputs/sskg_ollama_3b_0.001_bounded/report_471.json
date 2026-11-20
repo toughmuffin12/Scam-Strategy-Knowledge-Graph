@@ -1,0 +1,56 @@
+{
+  "backend": "ollama",
+  "model": "qwen2.5:3b",
+  "report": {
+    "source_row_id": "561197",
+    "description": "He took advance $1,500 for my backyard concert work telling me that he need to book the truck and $500 for labor deposit.\nIt's now 3 months!!! he never returned and also, when called the phone, he never pick up or return a text response. And if he is returning response he lies like -- coming in 20minutes.\nHe also left an incomplete job on two other items on the house (Painting $800 and Pergola $5000) for which he took full payment. He never returned any receipts of the materials."
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "0",
+        "type": "Event",
+        "label": "took advance $1,500 for my backyard concert work",
+        "status": "unknown",
+        "evidence": "He took advance $1,500 for my backyard concert work telling me that he need to book the truck and $500 for labor deposit."
+      },
+      {
+        "id": "1",
+        "type": "Event",
+        "label": "left incomplete job on two other items",
+        "status": "unknown",
+        "evidence": "He also left an incomplete job on two other items on the house (Painting $800 and Pergola $5000) for which he took full payment."
+      },
+      {
+        "id": "2",
+        "type": "Event",
+        "label": "never returned",
+        "status": "unknown",
+        "evidence": "It's now 3 months!!! he never returned and also, when called the phone, he never pick up or return a text response."
+      }
+    ],
+    "edges": [
+      {
+        "source": "0",
+        "target": "2",
+        "relation": "conditioned_on",
+        "polarity": "negated",
+        "evidence": "It's now 3 months!!! he never returned and also, when called the phone, he never pick up or return a text response."
+      },
+      {
+        "source": "0",
+        "target": "1",
+        "relation": "prerequisite_for",
+        "polarity": "negated",
+        "evidence": "He also left an incomplete job on two other items on the house (Painting $800 and Pergola $5000) for which he took full payment."
+      },
+      {
+        "source": "1",
+        "target": "2",
+        "relation": "conditioned_on",
+        "polarity": "negated",
+        "evidence": "It's now 3 months!!! he never returned and also, when called the phone, he never pick up or return a text response."
+      }
+    ]
+  }
+}

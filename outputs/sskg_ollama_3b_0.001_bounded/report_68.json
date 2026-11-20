@@ -1,0 +1,35 @@
+{
+  "backend": "ollama",
+  "model": "qwen2.5:3b",
+  "report": {
+    "source_row_id": "271693",
+    "description": "They requested I pay $1,000 immediately--and only with my credit card."
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "request_payment",
+        "type": "Event",
+        "label": "requests_action",
+        "status": "unknown",
+        "evidence": "They requested I pay $1,000 immediately--and only with my credit card."
+      },
+      {
+        "id": "pay_with_credit_card",
+        "type": "Action",
+        "label": "prerequisite_for",
+        "status": "unknown",
+        "evidence": "They requested I pay $1,000 immediately--and only with my credit card."
+      }
+    ],
+    "edges": [
+      {
+        "source": "request_payment",
+        "target": "pay_with_credit_card",
+        "relation": "conditioned_on",
+        "polarity": "negated",
+        "evidence": "They requested I pay $1,000 immediately--and only with my credit card."
+      }
+    ]
+  }
+}

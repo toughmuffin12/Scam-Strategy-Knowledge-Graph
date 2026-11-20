@@ -1,0 +1,77 @@
+{
+  "backend": "ollama",
+  "model": "qwen2.5:3b",
+  "report": {
+    "source_row_id": "954826",
+    "description": "I clicked on an ad on facebook for an item, went through the order process, paid for the item, and never received it. I have emailed the company multiple times since December and keep getting the same response, that refund is being processed."
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "1",
+        "type": "Actor",
+        "label": "I",
+        "status": "unknown",
+        "evidence": "I clicked on an ad on facebook for an item, went through the order process, paid for the item, and never received it. I have emailed the company multiple times since December and keep getting the same response, that refund is being processed."
+      },
+      {
+        "id": "2",
+        "type": "PsychologicalTactic",
+        "label": "Urgency and Scarcity",
+        "status": "promised",
+        "evidence": "I have emailed the company multiple times since December and keep getting the same response, that refund is being processed."
+      },
+      {
+        "id": "3",
+        "type": "Action",
+        "label": "Order Item",
+        "status": "completed",
+        "evidence": "I clicked on an ad on facebook for an item, went through the order process, paid for the item, and never received it."
+      },
+      {
+        "id": "4",
+        "type": "Event",
+        "label": "Email Company",
+        "status": "completed",
+        "evidence": "I have emailed the company multiple times since December and keep getting the same response, that refund is being processed."
+      },
+      {
+        "id": "5",
+        "type": "Claim",
+        "label": "Refund Being Processed",
+        "status": "promised",
+        "evidence": "I have emailed the company multiple times since December and keep getting the same response, that refund is being processed."
+      }
+    ],
+    "edges": [
+      {
+        "source": "1",
+        "target": "3",
+        "relation": "performs",
+        "polarity": "negated",
+        "evidence": "I clicked on an ad on facebook for an item, went through the order process, paid for the item, and never received it."
+      },
+      {
+        "source": "1",
+        "target": "4",
+        "relation": "initiates",
+        "polarity": "negated",
+        "evidence": "I have emailed the company multiple times since December and keep getting the same response, that refund is being processed."
+      },
+      {
+        "source": "3",
+        "target": "5",
+        "relation": "prerequisite_for",
+        "polarity": "negated",
+        "evidence": "I have emailed the company multiple times since December and keep getting the same response, that refund is being processed."
+      },
+      {
+        "source": "5",
+        "target": "2",
+        "relation": "expresses_tactic",
+        "polarity": "negated",
+        "evidence": "I have emailed the company multiple times since December and keep getting the same response, that refund is being processed."
+      }
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "backend": "ollama",
+  "model": "qwen2.5:3b",
+  "report": {
+    "source_row_id": "657215",
+    "description": "Called and first thing they asked is to confirm her Social Security Number. We asked for them to tell us the number they had and they hung up."
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "1",
+        "type": "Actor",
+        "label": "Caller",
+        "status": "unknown",
+        "evidence": "Called and first thing they asked is to confirm her Social Security Number."
+      },
+      {
+        "id": "2",
+        "type": "Claim",
+        "label": "Confirm Social Security Number",
+        "status": "promised",
+        "evidence": "Called and first thing they asked is to confirm her Social Security Number."
+      },
+      {
+        "id": "3",
+        "type": "Event",
+        "label": "Hang Up",
+        "status": "completed",
+        "evidence": "We asked for them to tell us the number they had and they hung up."
+      }
+    ],
+    "edges": [
+      {
+        "source": "1",
+        "target": "2",
+        "relation": "promises_benefit",
+        "polarity": "negated",
+        "evidence": "Called and first thing they asked is to confirm her Social Security Number."
+      },
+      {
+        "source": "1",
+        "target": "3",
+        "relation": "initiates",
+        "polarity": "negated",
+        "evidence": "We asked for them to tell us the number they had and they hung up."
+      }
+    ]
+  }
+}

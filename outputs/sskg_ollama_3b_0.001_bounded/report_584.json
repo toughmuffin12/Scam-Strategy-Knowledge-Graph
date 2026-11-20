@@ -1,0 +1,49 @@
+{
+  "backend": "ollama",
+  "model": "qwen2.5:3b",
+  "report": {
+    "source_row_id": "918465",
+    "description": "I purchased a perlite Christmas tree on 11/2/24 after seeing this on TikTok. As of 12/5/24 I have received nothing. I am working to try to dispute the purchase."
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "purchase_event",
+        "type": "Event",
+        "label": "initiates",
+        "status": "unknown",
+        "evidence": "I purchased a perlite Christmas tree on 11/2/24 after seeing this on TikTok."
+      },
+      {
+        "id": "dispute_event",
+        "type": "Event",
+        "label": "expresses_tactic",
+        "status": "unknown",
+        "evidence": "I am working to try to dispute the purchase."
+      },
+      {
+        "id": "no_delivery_event",
+        "type": "Event",
+        "label": "conditioned_on",
+        "status": "unknown",
+        "evidence": "As of 12/5/24 I have received nothing."
+      }
+    ],
+    "edges": [
+      {
+        "source": "purchase_event",
+        "target": "no_delivery_event",
+        "relation": "precedes",
+        "polarity": "negated",
+        "evidence": "I have received nothing."
+      },
+      {
+        "source": "purchase_event",
+        "target": "dispute_event",
+        "relation": "precedes",
+        "polarity": "negated",
+        "evidence": "I am working to try to dispute the purchase."
+      }
+    ]
+  }
+}

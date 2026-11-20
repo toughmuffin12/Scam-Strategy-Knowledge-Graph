@@ -1,0 +1,49 @@
+{
+  "backend": "ollama",
+  "model": "qwen2.5:3b",
+  "report": {
+    "source_row_id": "291627",
+    "description": "Called from a variety of toll free numbers tell you your social security number is suspended due to a suspicious occurrence"
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "SSSuspensionNotification",
+        "type": "Event",
+        "label": "Urgency and Scarcity",
+        "status": "promised",
+        "evidence": "Called from a variety of toll free numbers tell you your social security number is suspended due to a suspicious occurrence"
+      },
+      {
+        "id": "SuspensionNotificationActor",
+        "type": "Actor",
+        "label": "Authority and Impersonation",
+        "status": "promised",
+        "evidence": "Called from a variety of toll free numbers tell you your social security number is suspended due to a suspicious occurrence"
+      }
+    ],
+    "edges": [
+      {
+        "source": "SSSuspensionNotification",
+        "target": "SSSuspensionNotification",
+        "relation": "precedes",
+        "polarity": "negated",
+        "evidence": "Called from a variety of toll free numbers tell you your social security number is suspended due to a suspicious occurrence"
+      },
+      {
+        "source": "SuspensionNotificationActor",
+        "target": "SSSuspensionNotification",
+        "relation": "initiates",
+        "polarity": "negated",
+        "evidence": "Called from a variety of toll free numbers tell you your social security number is suspended due to a suspicious occurrence"
+      },
+      {
+        "source": "SSSuspensionNotification",
+        "target": "SSSuspensionNotification",
+        "relation": "conditioned_on",
+        "polarity": "negated",
+        "evidence": "Called from a variety of toll free numbers tell you your social security number is suspended due to a suspicious occurrence"
+      }
+    ]
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "backend": "ollama",
+  "model": "qwen2.5:3b",
+  "report": {
+    "source_row_id": "1076939",
+    "description": "Called 5x in one day leaving a Voicemail stating declined purchase at target.com and to call a different 800 number each time."
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "N1",
+        "type": "Event",
+        "label": "Called 5x in one day leaving a Voicemail",
+        "status": "completed",
+        "evidence": "Called 5x in one day leaving a Voicemail"
+      },
+      {
+        "id": "N2",
+        "type": "Claim",
+        "label": "Declined purchase at target.com",
+        "status": "completed",
+        "evidence": "Called 5x in one day leaving a Voicemail"
+      },
+      {
+        "id": "N3",
+        "type": "Action",
+        "label": "Call a different 800 number",
+        "status": "completed",
+        "evidence": "Called 5x in one day leaving a Voicemail"
+      },
+      {
+        "id": "N4",
+        "type": "PsychologicalTactic",
+        "label": "Urgency and Scarcity",
+        "status": "completed",
+        "evidence": "Called 5x in one day leaving a Voicemail"
+      }
+    ],
+    "edges": [
+      {
+        "source": "N1",
+        "target": "N2",
+        "relation": "prerequisite_for",
+        "polarity": "affirmed",
+        "evidence": "Called 5x in one day leaving a Voicemail"
+      },
+      {
+        "source": "N2",
+        "target": "N3",
+        "relation": "conditioned_on",
+        "polarity": "affirmed",
+        "evidence": "Called 5x in one day leaving a Voicemail"
+      },
+      {
+        "source": "N3",
+        "target": "N4",
+        "relation": "expresses_tactic",
+        "polarity": "affirmed",
+        "evidence": "Called 5x in one day leaving a Voicemail"
+      },
+      {
+        "source": "N4",
+        "target": "N3",
+        "relation": "motivates_action",
+        "polarity": "affirmed",
+        "evidence": "Called 5x in one day leaving a Voicemail"
+      },
+      {
+        "source": "N1",
+        "target": "N4",
+        "relation": "expresses_tactic",
+        "polarity": "affirmed",
+        "evidence": "Called 5x in one day leaving a Voicemail"
+      }
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "backend": "ollama",
+  "model": "qwen2.5:3b",
+  "report": {
+    "source_row_id": "1251975",
+    "description": "I signed a contract for the contractor to install a patio cover attached to my house with shingles and and electric package for 52,742.00 dollars. I gave Construction Kings a cashier check for 26371.00 dollars. They never started the install on this contract. I tried reaching them but they have not returned my calls and appeared to have disconnected their contact number."
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "N1",
+        "type": "Actor",
+        "label": "I",
+        "status": "unknown",
+        "evidence": "I signed a contract for the contractor to install a patio cover attached to my house with shingles and and electric package for 52,742.00 dollars. I gave Construction Kings a cashier check for 26371.00 dollars."
+      },
+      {
+        "id": "N2",
+        "type": "PsychologicalTactic",
+        "label": "Urgency and Scarcity",
+        "status": "unknown",
+        "evidence": "I tried reaching them but they have not returned my calls and appeared to have disconnected their contact number."
+      },
+      {
+        "id": "N3",
+        "type": "Action",
+        "label": "gave Construction Kings a cashier check for 26371.00 dollars",
+        "status": "completed",
+        "evidence": "I gave Construction Kings a cashier check for 26371.00 dollars."
+      },
+      {
+        "id": "N4",
+        "type": "Event",
+        "label": "Construction Kings never started the install on this contract",
+        "status": "unknown",
+        "evidence": "They never started the install on this contract."
+      }
+    ],
+    "edges": [
+      {
+        "source": "N1",
+        "target": "N3",
+        "relation": "performs",
+        "polarity": "negated",
+        "evidence": "I gave Construction Kings a cashier check for 26371.00 dollars."
+      },
+      {
+        "source": "N1",
+        "target": "N4",
+        "relation": "initiates",
+        "polarity": "negated",
+        "evidence": "I tried reaching them but they have not returned my calls and appeared to have disconnected their contact number."
+      }
+    ]
+  }
+}

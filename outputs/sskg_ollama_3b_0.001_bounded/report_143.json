@@ -1,0 +1,91 @@
+{
+  "backend": "ollama",
+  "model": "qwen2.5:3b",
+  "report": {
+    "source_row_id": "290308",
+    "description": "I purchased a vacation package from Velstar Inc. that may be a scam.\u00a0 Velstar requested my credit card information and a copy of my birth certificate which I gave to them.\u00a0 When I contracted the resort to confirm my reservation, they never heard about me, and I can no longer reach anyone at Velstar.\u00a0 I hope my identity has not been compromised."
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "0",
+        "type": "Actor",
+        "label": "Purchaser",
+        "status": "unknown",
+        "evidence": "I purchased a vacation package from Velstar Inc."
+      },
+      {
+        "id": "1",
+        "type": "PsychologicalTactic",
+        "label": "Pretext and Trust",
+        "status": "promised",
+        "evidence": "Velstar requested my credit card information and a copy of my birth certificate which I gave to them."
+      },
+      {
+        "id": "2",
+        "type": "PsychologicalTactic",
+        "label": "Urgency and Scarcity",
+        "status": "promised",
+        "evidence": "When I contracted the resort to confirm my reservation, they never heard about me, and I can no longer reach anyone at Velstar."
+      },
+      {
+        "id": "3",
+        "type": "Event",
+        "label": "Purchase",
+        "status": "completed",
+        "evidence": "I purchased a vacation package from Velstar Inc."
+      },
+      {
+        "id": "4",
+        "type": "Event",
+        "label": "Request Information",
+        "status": "completed",
+        "evidence": "Velstar requested my credit card information and a copy of my birth certificate which I gave to them."
+      },
+      {
+        "id": "5",
+        "type": "Event",
+        "label": "Reservation Confirmation",
+        "status": "unknown",
+        "evidence": "When I contracted the resort to confirm my reservation, they never heard about me, and I can no longer reach anyone at Velstar."
+      }
+    ],
+    "edges": [
+      {
+        "source": "0",
+        "target": "3",
+        "relation": "initiates",
+        "polarity": "negated",
+        "evidence": "I purchased a vacation package from Velstar Inc."
+      },
+      {
+        "source": "3",
+        "target": "1",
+        "relation": "expresses_tactic",
+        "polarity": "negated",
+        "evidence": "Velstar requested my credit card information and a copy of my birth certificate which I gave to them."
+      },
+      {
+        "source": "3",
+        "target": "2",
+        "relation": "expresses_tactic",
+        "polarity": "negated",
+        "evidence": "When I contracted the resort to confirm my reservation, they never heard about me, and I can no longer reach anyone at Velstar."
+      },
+      {
+        "source": "4",
+        "target": "1",
+        "relation": "expresses_tactic",
+        "polarity": "negated",
+        "evidence": "Velstar requested my credit card information and a copy of my birth certificate which I gave to them."
+      },
+      {
+        "source": "5",
+        "target": "2",
+        "relation": "expresses_tactic",
+        "polarity": "negated",
+        "evidence": "When I contracted the resort to confirm my reservation, they never heard about me, and I can no longer reach anyone at Velstar."
+      }
+    ]
+  }
+}

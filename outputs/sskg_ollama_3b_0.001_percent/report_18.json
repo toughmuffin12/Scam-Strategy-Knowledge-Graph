@@ -1,0 +1,49 @@
+{
+  "backend": "ollama",
+  "model": "qwen2.5:3b",
+  "report": {
+    "source_row_id": "824087",
+    "description": "He stated that I had won a large amount of money and a car. If I would only give him $350 processing fee that\u2019s when I knew it was a scam."
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "0",
+        "type": "Claim",
+        "label": "He stated that I had won a large amount of money and a car.",
+        "status": "unknown",
+        "evidence": "He stated that I had won a large amount of money and a car."
+      },
+      {
+        "id": "1",
+        "type": "Action",
+        "label": "I would only give him $350 processing fee",
+        "status": "unknown",
+        "evidence": "I would only give him $350 processing fee"
+      },
+      {
+        "id": "2",
+        "type": "Claim",
+        "label": "that\u2019s when I knew it was a scam",
+        "status": "unknown",
+        "evidence": "that\u2019s when I knew it was a scam"
+      }
+    ],
+    "edges": [
+      {
+        "source": "0",
+        "target": "1",
+        "relation": "conditioned_on",
+        "polarity": "negated",
+        "evidence": "He stated that I had won a large amount of money and a car. If I would only give him $350 processing fee that\u2019s when I knew it was a scam."
+      },
+      {
+        "source": "1",
+        "target": "2",
+        "relation": "prerequisite_for",
+        "polarity": "negated",
+        "evidence": "I would only give him $350 processing fee that\u2019s when I knew it was a scam."
+      }
+    ]
+  }
+}

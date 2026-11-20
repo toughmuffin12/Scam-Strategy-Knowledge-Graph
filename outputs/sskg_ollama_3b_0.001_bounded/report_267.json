@@ -1,0 +1,105 @@
+{
+  "backend": "ollama",
+  "model": "qwen2.5:3b",
+  "report": {
+    "source_row_id": "396752",
+    "description": "I got a call yesterday morning from a man, who had my name. He said he had good news for me. He said he was trying to send money to his daughter, but it was sent to my account. He said there was $200 sent to me by Patricia Jones. I checked my email, and saw an email which said Paypal transfer. I didn't push the link. I called my bank."
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "1",
+        "type": "Actor",
+        "label": "Man who called",
+        "status": "unknown",
+        "evidence": "I got a call yesterday morning from a man, who had my name."
+      },
+      {
+        "id": "2",
+        "type": "Claim",
+        "label": "Patricia Jones sent $200 to the caller's account",
+        "status": "unknown",
+        "evidence": "He said he had good news for me. He said he was trying to send money to his daughter, but it was sent to my account. He said there was $200 sent to me by Patricia Jones."
+      },
+      {
+        "id": "3",
+        "type": "PsychologicalTactic",
+        "label": "Authority and Impersonation",
+        "status": "unknown",
+        "evidence": "He said he had good news for me. He said he was trying to send money to his daughter, but it was sent to my account. He said there was $200 sent to me by Patricia Jones."
+      },
+      {
+        "id": "4",
+        "type": "Event",
+        "label": "Call",
+        "status": "unknown",
+        "evidence": "I got a call yesterday morning from a man, who had my name."
+      },
+      {
+        "id": "5",
+        "type": "Action",
+        "label": "Check email",
+        "status": "unknown",
+        "evidence": "I checked my email, and saw an email which said Paypal transfer."
+      },
+      {
+        "id": "6",
+        "type": "Event",
+        "label": "Call bank",
+        "status": "unknown",
+        "evidence": "I called my bank."
+      },
+      {
+        "id": "7",
+        "type": "Action",
+        "label": "Don't push link",
+        "status": "unknown",
+        "evidence": "I didn't push the link."
+      }
+    ],
+    "edges": [
+      {
+        "source": "1",
+        "target": "4",
+        "relation": "initiates",
+        "polarity": "uncertain",
+        "evidence": "I got a call yesterday morning from a man, who had my name."
+      },
+      {
+        "source": "1",
+        "target": "5",
+        "relation": "requests_action",
+        "polarity": "uncertain",
+        "evidence": "I called my bank."
+      },
+      {
+        "source": "1",
+        "target": "6",
+        "relation": "initiates",
+        "polarity": "uncertain",
+        "evidence": "I called my bank."
+      },
+      {
+        "source": "1",
+        "target": "7",
+        "relation": "requests_action",
+        "polarity": "uncertain",
+        "evidence": "I didn't push the link."
+      },
+      {
+        "source": "2",
+        "target": "3",
+        "relation": "expresses_tactic",
+        "polarity": "uncertain",
+        "evidence": "He said he had good news for me. He said he was trying to send money to his daughter, but it was sent to my account. He said there was $200 sent to me by Patricia Jones."
+      },
+      {
+        "source": "3",
+        "target": "5",
+        "relation": "motivates_action",
+        "polarity": "uncertain",
+        "evidence": "He said he had good news for me. He said he was trying to send money to his daughter, but it was sent to my account. He said there was $200 sent to me by Patricia Jones."
+      }
+    ]
+  }
+}

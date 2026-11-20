@@ -1,0 +1,49 @@
+{
+  "backend": "ollama",
+  "model": "qwen2.5:3b",
+  "report": {
+    "source_row_id": "723939",
+    "description": "I received a text message from the HR team at Medallion in regard to a data entry remote position. The request is for a Microsoft Office Teams link to talk to Thomas Nabib for an interview. Don't trust anyone that asks for an interview via text."
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "1",
+        "type": "Actor",
+        "label": "Medallion HR Team",
+        "status": "unknown",
+        "evidence": "I received a text message from the HR team at Medallion in regard to a data entry remote position."
+      },
+      {
+        "id": "2",
+        "type": "Event",
+        "label": "Request for Microsoft Office Teams link",
+        "status": "unknown",
+        "evidence": "The request is for a Microsoft Office Teams link to talk to Thomas Nabib for an interview."
+      },
+      {
+        "id": "3",
+        "type": "PsychologicalTactic",
+        "label": "Authority and Impersonation",
+        "status": "unknown",
+        "evidence": "Don't trust anyone that asks for an interview via text."
+      }
+    ],
+    "edges": [
+      {
+        "source": "1",
+        "target": "2",
+        "relation": "initiates",
+        "polarity": "negated",
+        "evidence": "I received a text message from the HR team at Medallion in regard to a data entry remote position. The request is for a Microsoft Office Teams link to talk to Thomas Nabib for an interview."
+      },
+      {
+        "source": "2",
+        "target": "3",
+        "relation": "expresses_tactic",
+        "polarity": "negated",
+        "evidence": "Don't trust anyone that asks for an interview via text."
+      }
+    ]
+  }
+}

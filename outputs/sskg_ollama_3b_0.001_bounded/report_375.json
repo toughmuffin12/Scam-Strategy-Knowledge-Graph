@@ -1,0 +1,63 @@
+{
+  "backend": "ollama",
+  "model": "qwen2.5:3b",
+  "report": {
+    "source_row_id": "1209793",
+    "description": "Hi Mhairi, This is Stephanie with ATO. Following up about your personal loan request. Trying to connect you with a loan officer regarding your approval. Text END to opt out. Otherwise can I call you now? If the loan is no longer needed, let me know."
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "1",
+        "type": "Actor",
+        "label": "Stephanie with ATO",
+        "status": "unknown",
+        "evidence": "This is Stephanie with ATO. Following up about your personal loan request. Trying to connect you with a loan officer regarding your approval. Text END to opt out. Otherwise can I call you now?"
+      },
+      {
+        "id": "2",
+        "type": "Event",
+        "label": "Trying to connect you with a loan officer regarding your approval",
+        "status": "unknown",
+        "evidence": "Following up about your personal loan request. Trying to connect you with a loan officer regarding your approval."
+      },
+      {
+        "id": "3",
+        "type": "Action",
+        "label": "Calling",
+        "status": "unknown",
+        "evidence": "If the loan is no longer needed, let me know."
+      },
+      {
+        "id": "4",
+        "type": "PsychologicalTactic",
+        "label": "Urgency and Scarcity",
+        "status": "unknown",
+        "evidence": "Text END to opt out. Otherwise can I call you now?"
+      }
+    ],
+    "edges": [
+      {
+        "source": "1",
+        "target": "2",
+        "relation": "initiates",
+        "polarity": "uncertain",
+        "evidence": "Following up about your personal loan request. Trying to connect you with a loan officer regarding your approval."
+      },
+      {
+        "source": "2",
+        "target": "4",
+        "relation": "expresses_tactic",
+        "polarity": "negated",
+        "evidence": "Text END to opt out. Otherwise can I call you now?"
+      },
+      {
+        "source": "4",
+        "target": "3",
+        "relation": "motivates_action",
+        "polarity": "uncertain",
+        "evidence": "Text END to opt out. Otherwise can I call you now?"
+      }
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "backend": "ollama",
+  "model": "qwen2.5:3b",
+  "report": {
+    "source_row_id": "647528",
+    "description": "Scammer said we won 1.2 million dollars and a new vehicle. Send money in mail 300 for your car to be delivered."
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "N01",
+        "type": "Claim",
+        "label": "We won 1.2 million dollars and a new vehicle.",
+        "status": "unknown",
+        "evidence": "Scammer said we won 1.2 million dollars and a new vehicle."
+      },
+      {
+        "id": "N02",
+        "type": "Action",
+        "label": "Send money in mail 300 for your car to be delivered.",
+        "status": "unknown",
+        "evidence": "Scammer said we won 1.2 million dollars and a new vehicle. Send money in mail 300 for your car to be delivered."
+      },
+      {
+        "id": "N03",
+        "type": "PsychologicalTactic",
+        "label": "Phantom Riches",
+        "status": "unknown",
+        "evidence": "Scammer said we won 1.2 million dollars and a new vehicle."
+      }
+    ],
+    "edges": [
+      {
+        "source": "N01",
+        "target": "N02",
+        "relation": "conditioned_on",
+        "polarity": "negated",
+        "evidence": "Scammer said we won 1.2 million dollars and a new vehicle. Send money in mail 300 for your car to be delivered."
+      },
+      {
+        "source": "N03",
+        "target": "N02",
+        "relation": "motivates_action",
+        "polarity": "negated",
+        "evidence": "Scammer said we won 1.2 million dollars and a new vehicle. Send money in mail 300 for your car to be delivered."
+      }
+    ]
+  }
+}

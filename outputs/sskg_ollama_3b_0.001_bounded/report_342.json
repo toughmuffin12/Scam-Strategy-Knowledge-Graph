@@ -1,0 +1,63 @@
+{
+  "backend": "ollama",
+  "model": "qwen2.5:3b",
+  "report": {
+    "source_row_id": "240714",
+    "description": "I received a call this morning warning me I would be getting a court summons notice between 3 and 5 pm. They gave me a phone number to call and a reference number to find out what the summons was for. It is a paid debt from 12 years ago. I called a local attorney and she said that she's been called three times this morning inquiring about the same call and that it was a scam."
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "call_warning",
+        "type": "Event",
+        "label": "Urgency and Scarcity",
+        "status": "unknown",
+        "evidence": "I received a call this morning warning me I would be getting a court summons notice between 3 and 5 pm."
+      },
+      {
+        "id": "reference_number",
+        "type": "Resource",
+        "label": "Urgency and Scarcity",
+        "status": "unknown",
+        "evidence": "They gave me a phone number to call and a reference number to find out what the summons was for."
+      },
+      {
+        "id": "attorney_call",
+        "type": "Event",
+        "label": "Urgency and Scarcity",
+        "status": "unknown",
+        "evidence": "I called a local attorney and she said that she's been called three times this morning inquiring about the same call and that it was a scam."
+      }
+    ],
+    "edges": [
+      {
+        "source": "call_warning",
+        "target": "attorney_call",
+        "relation": "precedes",
+        "polarity": "negated",
+        "evidence": "I called a local attorney and she said that she's been called three times this morning inquiring about the same call and that it was a scam."
+      },
+      {
+        "source": "call_warning",
+        "target": "call_warning",
+        "relation": "precedes",
+        "polarity": "negated",
+        "evidence": "I received a call this morning warning me I would be getting a court summons notice between 3 and 5 pm."
+      },
+      {
+        "source": "call_warning",
+        "target": "call_warning",
+        "relation": "precedes",
+        "polarity": "negated",
+        "evidence": "I received a call this morning warning me I would be getting a court summons notice between 3 and 5 pm."
+      },
+      {
+        "source": "call_warning",
+        "target": "call_warning",
+        "relation": "precedes",
+        "polarity": "negated",
+        "evidence": "I received a call this morning warning me I would be getting a court summons notice between 3 and 5 pm."
+      }
+    ]
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "backend": "ollama",
+  "model": "qwen2.5:3b",
+  "report": {
+    "source_row_id": "946945",
+    "description": "The Accounting Department is requesting your payment information to add you to the payroll.\nA Shopping and Shipping Assistant is paid a base rate of $2,900 (depending on the number of days in a particular month) + $20 bonus for every package. The approximate monthly income is $3,200. At the end of the year, employees will receive a W-2 Form in order to file their tax return.\nMake sure you don't have any delayed packages before a paycheck is issued every month. Delayed packages may cause your pay to be placed on hold. The first payment is issued after 30 or 31 days from the date the first package has been shipped out. You will be notified via email when your payday is set.\n1. Download and complete your Payroll Form: https://bit.ly/3EfPWzB\n2. Download and complete your Form-W-4: https://bit.ly/3Wrj0uv\n3. Email both forms to accounting@clearsky-logistics.com.\nAn email will be sent confirming both forms have been received and that you've been added to the payroll.\nClearSky Logistics LLC\n2362 Russell St #2b, Detroit MI 48207\nMain: (888) 707-8145\nMon-Fri 09:00 AM - 06:00 PM EST\nSat-Sun Closed\nThey sent me to fill out w4\nJames Smith | Shipping Department\nCLEARSKY LOGISTICS LLC\n2362 Russell St #2b, Detroit MI 48207"
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "1",
+        "type": "Actor",
+        "label": "James Smith | Shipping Department",
+        "status": "requested",
+        "evidence": "They sent me to fill out w4"
+      },
+      {
+        "id": "2",
+        "type": "Actor",
+        "label": "ClearSky Logistics LLC",
+        "status": "promised",
+        "evidence": "An email will be sent confirming both forms have been received and that you've been added to the payroll."
+      },
+      {
+        "id": "3",
+        "type": "Claim",
+        "label": "Payment Information",
+        "status": "requested",
+        "evidence": "The Accounting Department is requesting your payment information to add you to the payroll."
+      },
+      {
+        "id": "4",
+        "type": "PsychologicalTactic",
+        "label": "Consistency",
+        "status": "promised",
+        "evidence": "An email will be sent confirming both forms have been received and that you've been added to the payroll."
+      },
+      {
+        "id": "5",
+        "type": "PsychologicalTactic",
+        "label": "Urgency and Scarcity",
+        "status": "promised",
+        "evidence": "The first payment is issued after 30 or 31 days from the date the first package has been shipped out."
+      }
+    ],
+    "edges": [
+      {
+        "source": "1",
+        "target": "3",
+        "relation": "promises_benefit",
+        "polarity": "negated",
+        "evidence": "They sent me to fill out w4"
+      },
+      {
+        "source": "3",
+        "target": "4",
+        "relation": "expresses_tactic",
+        "polarity": "negated",
+        "evidence": "The Accounting Department is requesting your payment information to add you to the payroll."
+      },
+      {
+        "source": "3",
+        "target": "5",
+        "relation": "expresses_tactic",
+        "polarity": "negated",
+        "evidence": "The Accounting Department is requesting your payment information to add you to the payroll."
+      }
+    ]
+  }
+}

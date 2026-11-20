@@ -1,0 +1,35 @@
+{
+  "backend": "ollama",
+  "model": "qwen2.5:3b",
+  "report": {
+    "source_row_id": "1295093",
+    "description": "I received a slip for postage due for $7.50 with USPS.  I did not order from scammer Dave Garzaz."
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "received_postage_slip",
+        "type": "Event",
+        "label": "received_postage_slip",
+        "status": "unknown",
+        "evidence": "I received a slip for postage due for $7.50 with USPS."
+      },
+      {
+        "id": "did_not_order_from_scammer",
+        "type": "Claim",
+        "label": "did_not_order_from_scammer",
+        "status": "unknown",
+        "evidence": "I did not order from scammer Dave Garzaz."
+      }
+    ],
+    "edges": [
+      {
+        "source": "received_postage_slip",
+        "target": "did_not_order_from_scammer",
+        "relation": "prerequisite_for",
+        "polarity": "negated",
+        "evidence": "I did not order from scammer Dave Garzaz."
+      }
+    ]
+  }
+}

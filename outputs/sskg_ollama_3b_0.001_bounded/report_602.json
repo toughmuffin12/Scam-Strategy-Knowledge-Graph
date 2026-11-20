@@ -1,0 +1,42 @@
+{
+  "backend": "ollama",
+  "model": "qwen2.5:3b",
+  "report": {
+    "source_row_id": "1290258",
+    "description": "Just went ahead and charged my debit account. Not sure at all how they got my information"
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "chargeDebitAccount",
+        "type": "Action",
+        "label": "initiates",
+        "status": "completed",
+        "evidence": "Just went ahead and charged my debit account. Not sure at all how they got my information"
+      },
+      {
+        "id": "uncertainty",
+        "type": "Event",
+        "label": "expresses_tactic",
+        "status": "completed",
+        "evidence": "Not sure at all how they got my information"
+      }
+    ],
+    "edges": [
+      {
+        "source": "chargeDebitAccount",
+        "target": "uncertainty",
+        "relation": "precedes",
+        "polarity": "negated",
+        "evidence": "Just went ahead and charged my debit account. Not sure at all how they got my information"
+      },
+      {
+        "source": "uncertainty",
+        "target": "chargeDebitAccount",
+        "relation": "conditioned_on",
+        "polarity": "negated",
+        "evidence": "Not sure at all how they got my information"
+      }
+    ]
+  }
+}

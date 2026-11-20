@@ -1,0 +1,42 @@
+{
+  "backend": "ollama",
+  "model": "qwen2.5:3b",
+  "report": {
+    "source_row_id": "667163",
+    "description": "Called posing as the student loan support. After a few questions, they hung up on me. Zero dollars I spent."
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "0",
+        "type": "Actor",
+        "label": "Called posing as the student loan support",
+        "status": "completed",
+        "evidence": "Called posing as the student loan support"
+      },
+      {
+        "id": "1",
+        "type": "Event",
+        "label": "hung up on me",
+        "status": "completed",
+        "evidence": "After a few questions, they hung up on me. Zero dollars I spent."
+      }
+    ],
+    "edges": [
+      {
+        "source": "0",
+        "target": "1",
+        "relation": "initiates",
+        "polarity": "negated",
+        "evidence": "Called posing as the student loan support. After a few questions, they hung up on me. Zero dollars I spent."
+      },
+      {
+        "source": "1",
+        "target": "1",
+        "relation": "prerequisite_for",
+        "polarity": "negated",
+        "evidence": "After a few questions, they hung up on me. Zero dollars I spent."
+      }
+    ]
+  }
+}

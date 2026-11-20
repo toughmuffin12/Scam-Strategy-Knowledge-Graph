@@ -1,0 +1,77 @@
+{
+  "backend": "ollama",
+  "model": "qwen2.5:3b",
+  "report": {
+    "source_row_id": "558615",
+    "description": "I tried to purchase an advent calendar like the one shown in the movie National Lampoon's Christmas Vacation as a gift for my sister. I ordered this item on 9/27/21. I was provided with a confirmation email, shipment tracking, etc. I kept tabs on the tracking and it eventually reached the US and last known tracking information update was on 10/25/21 in Gainesville, Florida. Since then there has been no update to my shipment tracking, and any attempts to contact this company result in a response email with the tracking information I already have. This is unacceptable to me."
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "1",
+        "type": "Actor",
+        "label": "I",
+        "status": "unknown",
+        "evidence": "I tried to purchase an advent calendar like the one shown in the movie National Lampoon's Christmas Vacation as a gift for my sister."
+      },
+      {
+        "id": "2",
+        "type": "PsychologicalTactic",
+        "label": "Urgency and Scarcity",
+        "status": "unknown",
+        "evidence": "I kept tabs on the tracking and it eventually reached the US and last known tracking information update was on 10/25/21 in Gainesville, Florida. Since then there has been no update to my shipment tracking, and any attempts to contact this company result in a response email with the tracking information I already have."
+      },
+      {
+        "id": "3",
+        "type": "Action",
+        "label": "Contacted the company",
+        "status": "unknown",
+        "evidence": "any attempts to contact this company result in a response email with the tracking information I already have."
+      },
+      {
+        "id": "4",
+        "type": "Event",
+        "label": "Tracking update",
+        "status": "completed",
+        "evidence": "last known tracking information update was on 10/25/21 in Gainesville, Florida."
+      },
+      {
+        "id": "5",
+        "type": "Event",
+        "label": "No further tracking updates",
+        "status": "unknown",
+        "evidence": "Since then there has been no update to my shipment tracking, and any attempts to contact this company result in a response email with the tracking information I already have."
+      }
+    ],
+    "edges": [
+      {
+        "source": "1",
+        "target": "4",
+        "relation": "initiates",
+        "polarity": "negated",
+        "evidence": "I kept tabs on the tracking and it eventually reached the US and last known tracking information update was on 10/25/21 in Gainesville, Florida."
+      },
+      {
+        "source": "4",
+        "target": "2",
+        "relation": "expresses_tactic",
+        "polarity": "negated",
+        "evidence": "I kept tabs on the tracking and it eventually reached the US and last known tracking information update was on 10/25/21 in Gainesville, Florida."
+      },
+      {
+        "source": "2",
+        "target": "3",
+        "relation": "motivates_action",
+        "polarity": "negated",
+        "evidence": "any attempts to contact this company result in a response email with the tracking information I already have."
+      },
+      {
+        "source": "3",
+        "target": "5",
+        "relation": "precedes",
+        "polarity": "negated",
+        "evidence": "Since then there has been no update to my shipment tracking, and any attempts to contact this company result in a response email with the tracking information I already have."
+      }
+    ]
+  }
+}

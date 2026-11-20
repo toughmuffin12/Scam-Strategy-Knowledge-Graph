@@ -1,0 +1,49 @@
+{
+  "backend": "ollama",
+  "model": "qwen2.5:3b",
+  "report": {
+    "source_row_id": "397460",
+    "description": "Just wanted to let you know I was scammed by Readymadeso.com. They have charged my credit card. I have not received any products from them."
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "scam_occurrence",
+        "type": "Event",
+        "label": "I was scammed by Readymadeso.com",
+        "status": "unknown",
+        "evidence": "Just wanted to let you know I was scammed by Readymadeso.com. They have charged my credit card. I have not received any products from them."
+      },
+      {
+        "id": "credit_card_charge",
+        "type": "Action",
+        "label": "charged my credit card",
+        "status": "unknown",
+        "evidence": "They have charged my credit card."
+      },
+      {
+        "id": "no_products_received",
+        "type": "Event",
+        "label": "I have not received any products",
+        "status": "unknown",
+        "evidence": "I have not received any products from them."
+      }
+    ],
+    "edges": [
+      {
+        "source": "scam_occurrence",
+        "target": "credit_card_charge",
+        "relation": "requests_action",
+        "polarity": "negated",
+        "evidence": "Just wanted to let you know I was scammed by Readymadeso.com. They have charged my credit card. I have not received any products from them."
+      },
+      {
+        "source": "scam_occurrence",
+        "target": "no_products_received",
+        "relation": "conditioned_on",
+        "polarity": "negated",
+        "evidence": "Just wanted to let you know I was scammed by Readymadeso.com. They have charged my credit card. I have not received any products from them."
+      }
+    ]
+  }
+}

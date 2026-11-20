@@ -1,0 +1,49 @@
+{
+  "backend": "ollama",
+  "model": "qwen2.5:3b",
+  "report": {
+    "source_row_id": "756716",
+    "description": "They call all hours of the day and night, spam calls. I've asked them repeatedly to not call, but they will call literally 12 times within one minute. They are very harassing, but never leave a voice-mail."
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "N1",
+        "type": "Event",
+        "label": "spam calls",
+        "status": "unknown",
+        "evidence": "They call all hours of the day and night, spam calls."
+      },
+      {
+        "id": "N2",
+        "type": "Action",
+        "label": "asked to stop calling",
+        "status": "unknown",
+        "evidence": "I've asked them repeatedly to not call, but they will call literally 12 times within one minute."
+      },
+      {
+        "id": "N3",
+        "type": "Event",
+        "label": "harassing calls",
+        "status": "unknown",
+        "evidence": "They are very harassing, but never leave a voice-mail."
+      }
+    ],
+    "edges": [
+      {
+        "source": "N1",
+        "target": "N2",
+        "relation": "requests_action",
+        "polarity": "negated",
+        "evidence": "I've asked them repeatedly to not call, but they will call literally 12 times within one minute."
+      },
+      {
+        "source": "N1",
+        "target": "N3",
+        "relation": "precedes",
+        "polarity": "negated",
+        "evidence": "They are very harassing, but never leave a voice-mail."
+      }
+    ]
+  }
+}

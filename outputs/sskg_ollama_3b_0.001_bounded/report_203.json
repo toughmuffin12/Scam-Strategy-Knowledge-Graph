@@ -1,0 +1,49 @@
+{
+  "backend": "ollama",
+  "model": "qwen2.5:3b",
+  "report": {
+    "source_row_id": "1109905",
+    "description": "Called continuously about a loan offer i never applied for. dialed in to be placed in do not call list but calls and voicemails continue"
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "N1",
+        "type": "Event",
+        "label": "Called continuously about a loan offer i never applied for",
+        "status": "unknown",
+        "evidence": "Called continuously about a loan offer i never applied for."
+      },
+      {
+        "id": "N2",
+        "type": "Action",
+        "label": "dialed in to be placed in do not call list",
+        "status": "completed",
+        "evidence": "dialed in to be placed in do not call list"
+      },
+      {
+        "id": "N3",
+        "type": "Event",
+        "label": "calls and voicemails continue",
+        "status": "unknown",
+        "evidence": "calls and voicemails continue"
+      }
+    ],
+    "edges": [
+      {
+        "source": "N1",
+        "target": "N2",
+        "relation": "precedes",
+        "polarity": "uncertain",
+        "evidence": "Called continuously about a loan offer i never applied for."
+      },
+      {
+        "source": "N2",
+        "target": "N3",
+        "relation": "precedes",
+        "polarity": "uncertain",
+        "evidence": "calls and voicemails continue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "backend": "ollama",
+  "model": "qwen2.5:3b",
+  "report": {
+    "source_row_id": "470375",
+    "description": "They take all your passport, drivers license, address, employment information and pretend to be the government website. Then they try and take your credit card details and make you pay."
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "0",
+        "type": "Actor",
+        "label": "Scammer",
+        "status": "unknown",
+        "evidence": "They take all your passport, drivers license, address, employment information and pretend to be the government website."
+      },
+      {
+        "id": "1",
+        "type": "PsychologicalTactic",
+        "label": "Authority and Impersonation",
+        "status": "promised",
+        "evidence": "They take all your passport, drivers license, address, employment information and pretend to be the government website."
+      },
+      {
+        "id": "2",
+        "type": "Action",
+        "label": "Take Information",
+        "status": "promised",
+        "evidence": "They take all your passport, drivers license, address, employment information and pretend to be the government website."
+      },
+      {
+        "id": "3",
+        "type": "Action",
+        "label": "Request Payment",
+        "status": "unknown",
+        "evidence": "Then they try and take your credit card details and make you pay."
+      },
+      {
+        "id": "4",
+        "type": "PsychologicalTactic",
+        "label": "Phantom Riches",
+        "status": "promised",
+        "evidence": "Then they try and take your credit card details and make you pay."
+      }
+    ],
+    "edges": [
+      {
+        "source": "0",
+        "target": "2",
+        "relation": "requests_action",
+        "polarity": "negated",
+        "evidence": "They take all your passport, drivers license, address, employment information and pretend to be the government website."
+      },
+      {
+        "source": "2",
+        "target": "3",
+        "relation": "conditioned_on",
+        "polarity": "negated",
+        "evidence": "Then they try and take your credit card details and make you pay."
+      },
+      {
+        "source": "1",
+        "target": "2",
+        "relation": "motivates_action",
+        "polarity": "negated",
+        "evidence": "They take all your passport, drivers license, address, employment information and pretend to be the government website."
+      },
+      {
+        "source": "2",
+        "target": "4",
+        "relation": "expresses_tactic",
+        "polarity": "negated",
+        "evidence": "Then they try and take your credit card details and make you pay."
+      }
+    ]
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "backend": "ollama",
+  "model": "qwen2.5:3b",
+  "report": {
+    "source_row_id": "1117056",
+    "description": "While searching for the On shoes brand, I discovered a website advertising two pairs of shoes for $99. During the payment process, however, my transaction was repeatedly declined. Upon contacting my bank, I was advised that the activity was deemed suspicious, as there were attempts to link my card to a Google digital wallet."
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "1",
+        "type": "Actor",
+        "label": "User",
+        "status": "completed",
+        "evidence": "While searching for the On shoes brand, I discovered a website advertising two pairs of shoes for $99. During the payment process, however, my transaction was repeatedly declined. Upon contacting my bank, I was advised that the activity was deemed suspicious, as there were attempts to link my card to a Google digital wallet."
+      },
+      {
+        "id": "2",
+        "type": "PsychologicalTactic",
+        "label": "Fear and Intimidation",
+        "status": "promised",
+        "evidence": "Upon contacting my bank, I was advised that the activity was deemed suspicious, as there were attempts to link my card to a Google digital wallet."
+      },
+      {
+        "id": "3",
+        "type": "Action",
+        "label": "Transaction Declined",
+        "status": "completed",
+        "evidence": "During the payment process, however, my transaction was repeatedly declined."
+      },
+      {
+        "id": "4",
+        "type": "Event",
+        "label": "Bank Advice",
+        "status": "completed",
+        "evidence": "Upon contacting my bank, I was advised that the activity was deemed suspicious, as there were attempts to link my card to a Google digital wallet."
+      }
+    ],
+    "edges": [
+      {
+        "source": "1",
+        "target": "3",
+        "relation": "requests_action",
+        "polarity": "negated",
+        "evidence": "During the payment process, however, my transaction was repeatedly declined."
+      },
+      {
+        "source": "1",
+        "target": "4",
+        "relation": "initiates",
+        "polarity": "negated",
+        "evidence": "Upon contacting my bank, I was advised that the activity was deemed suspicious, as there were attempts to link my card to a Google digital wallet."
+      },
+      {
+        "source": "4",
+        "target": "2",
+        "relation": "expresses_tactic",
+        "polarity": "negated",
+        "evidence": "Upon contacting my bank, I was advised that the activity was deemed suspicious, as there were attempts to link my card to a Google digital wallet."
+      }
+    ]
+  }
+}

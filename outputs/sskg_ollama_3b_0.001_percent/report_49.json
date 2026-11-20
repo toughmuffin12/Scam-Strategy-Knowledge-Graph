@@ -1,0 +1,63 @@
+{
+  "backend": "ollama",
+  "model": "qwen2.5:3b",
+  "report": {
+    "source_row_id": "340603",
+    "description": "Just received a call from\nSomeone claiming to be a hearing administrator.  They asked me if i could hear them ok and when I said yes, they hung up.  I was stupid for responding yes and immediately realized what happened."
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "call_from_hearing_administrator",
+        "type": "Event",
+        "label": "Received a call from Someone claiming to be a hearing administrator",
+        "status": "unknown",
+        "evidence": "Someone claiming to be a hearing administrator.  They asked me if i could hear them ok and when I said yes, they hung up.  I was stupid for responding yes and immediately realized what happened."
+      },
+      {
+        "id": "claim_to_be_hearing_administrator",
+        "type": "PsychologicalTactic",
+        "label": "Authority and Impersonation",
+        "status": "promised",
+        "evidence": "Someone claiming to be a hearing administrator."
+      },
+      {
+        "id": "response_to_call",
+        "type": "Event",
+        "label": "Responded to the call by saying 'yes'",
+        "status": "unknown",
+        "evidence": "I was stupid for responding yes and immediately realized what happened."
+      },
+      {
+        "id": "realization_of_scam",
+        "type": "Event",
+        "label": "Realized what happened",
+        "status": "unknown",
+        "evidence": "I was stupid for responding yes and immediately realized what happened."
+      }
+    ],
+    "edges": [
+      {
+        "source": "call_from_hearing_administrator",
+        "target": "response_to_call",
+        "relation": "prerequisite_for",
+        "polarity": "negated",
+        "evidence": "Someone claiming to be a hearing administrator.  They asked me if i could hear them ok and when I said yes, they hung up."
+      },
+      {
+        "source": "response_to_call",
+        "target": "realization_of_scam",
+        "relation": "precedes",
+        "polarity": "negated",
+        "evidence": "I was stupid for responding yes and immediately realized what happened."
+      },
+      {
+        "source": "response_to_call",
+        "target": "call_from_hearing_administrator",
+        "relation": "precedes",
+        "polarity": "negated",
+        "evidence": "Someone claiming to be a hearing administrator.  They asked me if i could hear them ok and when I said yes, they hung up."
+      }
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "backend": "ollama",
+  "model": "qwen2.5:3b",
+  "report": {
+    "source_row_id": "868858",
+    "description": "purchased an electric spa bed but the bed had multiple defects including no back support, fabric wrinkling with little weight, tape peeling off, slow up and down speed and no back support. You have to scrunch down in the chair to rest your head on the pillow. I requested a return but they refused to send a return label, physical address or phone number. Per their own return policy you can return a policy within 60 days if you are not 100 percent satisfied."
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "1",
+        "type": "Event",
+        "label": "requested return",
+        "status": "unknown",
+        "evidence": "I requested a return but they refused to send a return label, physical address or phone number."
+      },
+      {
+        "id": "2",
+        "type": "Action",
+        "label": "return",
+        "status": "unknown",
+        "evidence": "Per their own return policy you can return a policy within 60 days if you are not 100 percent satisfied."
+      },
+      {
+        "id": "3",
+        "type": "PsychologicalTactic",
+        "label": "Urgency and Scarcity",
+        "status": "unknown",
+        "evidence": "Per their own return policy you can return a policy within 60 days if you are not 100 percent satisfied."
+      }
+    ],
+    "edges": [
+      {
+        "source": "1",
+        "target": "3",
+        "relation": "expresses_tactic",
+        "polarity": "negated",
+        "evidence": "I requested a return but they refused to send a return label, physical address or phone number."
+      },
+      {
+        "source": "3",
+        "target": "2",
+        "relation": "motivates_action",
+        "polarity": "negated",
+        "evidence": "Per their own return policy you can return a policy within 60 days if you are not 100 percent satisfied."
+      }
+    ]
+  }
+}

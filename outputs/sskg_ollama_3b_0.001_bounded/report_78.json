@@ -1,0 +1,49 @@
+{
+  "backend": "ollama",
+  "model": "qwen2.5:3b",
+  "report": {
+    "source_row_id": "991617",
+    "description": "Left voice mail:\nHi this is Patrice branch calling from national asset management in regards to a civil matter that has been filed against either you your social or someone associated with this phone number I need an immediate callback from either you or your legal representative today at 833-894-3205 I repeat 8338943205 good luck\nMultiple messages"
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "N1",
+        "type": "Actor",
+        "label": "Patrice Branch",
+        "status": "requested",
+        "evidence": "Hi this is Patrice branch calling from national asset management in regards to a civil matter that has been filed against either you your social or someone associated with this phone number I need an immediate callback from either you or your legal representative today at 833-894-3205 I repeat 8338943205 good luck"
+      },
+      {
+        "id": "N2",
+        "type": "Event",
+        "label": "Initiates Contact",
+        "status": "requested",
+        "evidence": "Hi this is Patrice branch calling from national asset management in regards to a civil matter that has been filed against either you your social or someone associated with this phone number I need an immediate callback from either you or your legal representative today at 833-894-3205 I repeat 8338943205 good luck"
+      },
+      {
+        "id": "N3",
+        "type": "PsychologicalTactic",
+        "label": "Urgency and Scarcity",
+        "status": "requested",
+        "evidence": "I need an immediate callback from either you or your legal representative today at 833-894-3205 I repeat 8338943205 good luck"
+      }
+    ],
+    "edges": [
+      {
+        "source": "N1",
+        "target": "N2",
+        "relation": "initiates",
+        "polarity": "negated",
+        "evidence": "Hi this is Patrice branch calling from national asset management in regards to a civil matter that has been filed against either you your social or someone associated with this phone number I need an immediate callback from either you or your legal representative today at 833-894-3205 I repeat 8338943205 good luck"
+      },
+      {
+        "source": "N2",
+        "target": "N3",
+        "relation": "expresses_tactic",
+        "polarity": "affirmed",
+        "evidence": "I need an immediate callback from either you or your legal representative today at 833-894-3205 I repeat 8338943205 good luck"
+      }
+    ]
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "backend": "ollama",
+  "model": "qwen2.5:3b",
+  "report": {
+    "source_row_id": "615633",
+    "description": "My husband ordered pearl earrings from this company.  They were fake pearls and the phone number rings once and hangs up.  We're contacting our credit card company to get our money back.  DO NOT ORDER FROM THIS SCAM COMPANY that we found out is in China."
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "N01",
+        "type": "Actor",
+        "label": "We",
+        "status": "unknown",
+        "evidence": "We're contacting our credit card company to get our money back."
+      },
+      {
+        "id": "N02",
+        "type": "PsychologicalTactic",
+        "label": "Urgency and Scarcity",
+        "status": "unknown",
+        "evidence": "DO NOT ORDER FROM THIS SCAM COMPANY that we found out is in China."
+      },
+      {
+        "id": "N03",
+        "type": "Action",
+        "label": "Contact Credit Card Company",
+        "status": "unknown",
+        "evidence": "We're contacting our credit card company to get our money back."
+      },
+      {
+        "id": "N04",
+        "type": "Action",
+        "label": "Order Pearl Earrings",
+        "status": "unknown",
+        "evidence": "My husband ordered pearl earrings from this company."
+      },
+      {
+        "id": "N05",
+        "type": "PsychologicalTactic",
+        "label": "Fear and Intimidation",
+        "status": "unknown",
+        "evidence": "DO NOT ORDER FROM THIS SCAM COMPANY that we found out is in China."
+      }
+    ],
+    "edges": [
+      {
+        "source": "N01",
+        "target": "N03",
+        "relation": "requests_action",
+        "polarity": "negated",
+        "evidence": "We're contacting our credit card company to get our money back."
+      },
+      {
+        "source": "N04",
+        "target": "N05",
+        "relation": "expresses_tactic",
+        "polarity": "negated",
+        "evidence": "DO NOT ORDER FROM THIS SCAM COMPANY that we found out is in China."
+      },
+      {
+        "source": "N05",
+        "target": "N04",
+        "relation": "motivates_action",
+        "polarity": "negated",
+        "evidence": "DO NOT ORDER FROM THIS SCAM COMPANY that we found out is in China."
+      }
+    ]
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "backend": "ollama",
+  "model": "qwen2.5:3b",
+  "report": {
+    "source_row_id": "350417",
+    "description": "I received a voicemail from this company claiming that I was the defendant of a lawsuit and that if I didn't contact them within 72 hours, I would forfeit my rights. They did not use any identifying information. I called the number given to see what would happen. A real person answered the phone and said he worked for an arbitration company called Dawson Webber. SInce I didn't have a case number, he asked for my name and social security number. When I confronted him about it being a scam, he threatened that when I get a follow up call I'll know it isn't a scam. Then he hung up."
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "1",
+        "type": "Actor",
+        "label": "I",
+        "status": "unknown",
+        "evidence": "I received a voicemail from this company claiming that I was the defendant of a lawsuit and that if I didn't contact them within 72 hours, I would forfeit my rights."
+      },
+      {
+        "id": "2",
+        "type": "PsychologicalTactic",
+        "label": "Fear and Intimidation",
+        "status": "promised",
+        "evidence": "A real person answered the phone and said he worked for an arbitration company called Dawson Webber. SInce I didn't have a case number, he asked for my name and social security number. When I confronted him about it being a scam, he threatened that when I get a follow up call I'll know it isn't a scam."
+      },
+      {
+        "id": "3",
+        "type": "Action",
+        "label": "Called the number given",
+        "status": "completed",
+        "evidence": "I called the number given to see what would happen."
+      },
+      {
+        "id": "4",
+        "type": "Actor",
+        "label": "Dawson Webber",
+        "status": "unknown",
+        "evidence": "A real person answered the phone and said he worked for an arbitration company called Dawson Webber."
+      },
+      {
+        "id": "5",
+        "type": "PsychologicalTactic",
+        "label": "Pretext and Trust",
+        "status": "promised",
+        "evidence": "A real person answered the phone and said he worked for an arbitration company called Dawson Webber. SInce I didn't have a case number, he asked for my name and social security number."
+      },
+      {
+        "id": "6",
+        "type": "Action",
+        "label": "Provided personal information",
+        "status": "completed",
+        "evidence": "SInce I didn't have a case number, he asked for my name and social security number."
+      }
+    ],
+    "edges": [
+      {
+        "source": "1",
+        "target": "3",
+        "relation": "requests_action",
+        "polarity": "negated",
+        "evidence": "I called the number given to see what would happen."
+      },
+      {
+        "source": "3",
+        "target": "2",
+        "relation": "expresses_tactic",
+        "polarity": "negated",
+        "evidence": "A real person answered the phone and said he worked for an arbitration company called Dawson Webber. SInce I didn't have a case number, he asked for my name and social security number. When I confronted him about it being a scam, he threatened that when I get a follow up call I'll know it isn't a scam."
+      },
+      {
+        "source": "3",
+        "target": "4",
+        "relation": "intended_actor",
+        "polarity": "negated",
+        "evidence": "SInce I didn't have a case number, he asked for my name and social security number."
+      }
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "backend": "ollama",
+  "model": "qwen2.5:3b",
+  "report": {
+    "source_row_id": "575891",
+    "description": "I, as well as over 20 women have several open orders that we have not received.\nWhen the owner shut down her little Facebook shop, she also changed her phone number, deactivated her Facebook account, and any other means of contact for her customers to reach her. She stated in her post that she was done with making clothes, however she would get our orders out to us when it was convenient for her. This lady owes me probably over $2k worth of open orders. I just want my money back."
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "0",
+        "type": "Actor",
+        "label": "Customer",
+        "status": "unknown",
+        "evidence": "I, as well as over 20 women have several open orders that we have not received."
+      },
+      {
+        "id": "1",
+        "type": "PsychologicalTactic",
+        "label": "Urgency and Scarcity",
+        "status": "unknown",
+        "evidence": "When the owner shut down her little Facebook shop, she also changed her phone number, deactivated her Facebook account, and any other means of contact for her customers to reach her. She stated in her post that she was done with making clothes, however she would get our orders out to us when it was convenient for her."
+      },
+      {
+        "id": "2",
+        "type": "Claim",
+        "label": "Owing money for open orders",
+        "status": "unknown",
+        "evidence": "I just want my money back."
+      }
+    ],
+    "edges": [
+      {
+        "source": "0",
+        "target": "2",
+        "relation": "asserts_claim",
+        "polarity": "negated",
+        "evidence": "I, as well as over 20 women have several open orders that we have not received."
+      },
+      {
+        "source": "2",
+        "target": "1",
+        "relation": "expresses_tactic",
+        "polarity": "negated",
+        "evidence": "When the owner shut down her little Facebook shop, she also changed her phone number, deactivated her Facebook account, and any other means of contact for her customers to reach her. She stated in her post that she was done with making clothes, however she would get our orders out to us when it was convenient for her."
+      },
+      {
+        "source": "2",
+        "target": "1",
+        "relation": "expresses_tactic",
+        "polarity": "negated",
+        "evidence": "I just want my money back."
+      }
+    ]
+  }
+}
