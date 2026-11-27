@@ -1,0 +1,9 @@
+Independently review an EventRAG candidate knowledge graph against the COMPLETE original report below. Use only narrative-supported assertions. This is a correction stage, not a semantic-fidelity prompt experiment. Check unsupported assertions and important omissions; actor and assertion-source attribution; claims versus facts; performed communicative acts versus requested/promised actions; status, negation, and refusal; relation meaning, direction, and endpoints. You may retain, delete, revise, or add nodes/edges only when supportable from the report. Do not infer causality, intention, chronology, payment, clicking, or action completion. Preserve original predicates where meaning is supported. Keep separate event instances for distinct interactions. Use node types Actor, Action, Event, Result, Tool, Entity, Claim; statuses include expected; speech acts include offer. For each assertion use a short exact verbatim evidence quote. Output complete reviewed nodes and edges, not a patch. Reuse candidate node IDs for retained/revised instances; new node IDs must be unique report-local strings. Each edge endpoint must name a node in your output. REQUESTS_ACTION must connect a performed request Event to a requested Action; PROMISES_ACTION a performed promise Event to a promised Action; ASSERTS_CLAIM targets Claim. For every change, include correction_log operation, target ID, reason, and evidence quote (empty only for deletion when no positive evidence exists). If candidate extraction failed={{failed}}, build a proposed graph directly from report and set fallback_used=true. Otherwise set false. Do not claim human verification. Return only the requested JSON object.
+
+REPORT_ID: {{report_id}}
+COMPLETE ORIGINAL REPORT:
+{{narrative}}
+
+CANDIDATE STATUS: {{candidate_status}}
+CANDIDATE GRAPH JSON:
+{{candidate_graph_json}}

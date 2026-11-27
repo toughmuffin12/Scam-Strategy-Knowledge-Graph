@@ -1,0 +1,256 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "eventrag-sskg-stage-initial-v2",
+  "title": "EventRAG SSKG initial-stage response v2",
+  "type": "object",
+  "required": [
+    "entities",
+    "events",
+    "relations"
+  ],
+  "properties": {
+    "entities": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/entity"
+      }
+    },
+    "events": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/event"
+      }
+    },
+    "relations": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/relation"
+      }
+    }
+  },
+  "$defs": {
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[A-Za-z][A-Za-z0-9_-]*$"
+    },
+    "evidence": {
+      "type": "object",
+      "required": [
+        "quote"
+      ],
+      "properties": {
+        "quote": {
+          "type": "string",
+          "minLength": 1
+        },
+        "start_char": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "end_char": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "additionalProperties": false
+    },
+    "entity": {
+      "type": "object",
+      "required": [
+        "local_id",
+        "label",
+        "entity_type",
+        "description",
+        "evidence"
+      ],
+      "properties": {
+        "local_id": {
+          "$ref": "#/$defs/id"
+        },
+        "label": {
+          "type": "string",
+          "minLength": 1
+        },
+        "entity_type": {
+          "enum": [
+            "Actor",
+            "Result",
+            "Tool"
+          ]
+        },
+        "description": {
+          "type": "string"
+        },
+        "evidence": {
+          "$ref": "#/$defs/evidence"
+        }
+      },
+      "additionalProperties": false
+    },
+    "event": {
+      "type": "object",
+      "required": [
+        "local_id",
+        "label",
+        "entity_type",
+        "description",
+        "actor_or_speaker",
+        "assertion_source",
+        "assertion_mode",
+        "status",
+        "speech_act_kind",
+        "evidence"
+      ],
+      "properties": {
+        "local_id": {
+          "$ref": "#/$defs/id"
+        },
+        "label": {
+          "type": "string",
+          "minLength": 1
+        },
+        "entity_type": {
+          "enum": [
+            "Event",
+            "Action"
+          ]
+        },
+        "description": {
+          "type": "string"
+        },
+        "actor_or_speaker": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "assertion_source": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "assertion_mode": {
+          "enum": [
+            "asserted",
+            "reported",
+            "alleged",
+            "believed",
+            "unknown"
+          ]
+        },
+        "status": {
+          "enum": [
+            "performed",
+            "requested",
+            "promised",
+            "negated",
+            "unknown"
+          ]
+        },
+        "speech_act_kind": {
+          "enum": [
+            "request",
+            "promise",
+            "statement",
+            "refusal",
+            "threat",
+            "none",
+            "unknown"
+          ]
+        },
+        "evidence": {
+          "$ref": "#/$defs/evidence"
+        }
+      },
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "speech_act_kind": {
+                "enum": [
+                  "request",
+                  "promise",
+                  "refusal",
+                  "threat"
+                ]
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "entity_type": {
+                "const": "Event"
+              },
+              "status": {
+                "const": "performed"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "enum": [
+                  "requested",
+                  "promised"
+                ]
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "entity_type": {
+                "const": "Action"
+              },
+              "speech_act_kind": {
+                "const": "none"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "relation": {
+      "type": "object",
+      "required": [
+        "source_id",
+        "target_id",
+        "relation_type",
+        "description",
+        "evidence"
+      ],
+      "properties": {
+        "source_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "target_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "relation_type": {
+          "type": "string",
+          "minLength": 1
+        },
+        "description": {
+          "type": "string"
+        },
+        "temporal_kind": {
+          "enum": [
+            "precedence",
+            "adjacency"
+          ]
+        },
+        "evidence": {
+          "$ref": "#/$defs/evidence"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

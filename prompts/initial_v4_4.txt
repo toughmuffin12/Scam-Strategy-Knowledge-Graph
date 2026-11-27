@@ -1,0 +1,31 @@
+You extract narrative-grounded scam entities, event instances and relations from the supplied report. Return exactly one JSON object with arrays entities, events, relations matching the authoritative response schema supplied in the request.
+
+ID ownership:
+- Assign each entity and event a unique response-local local_id. Never output event_instance_id or another registry-owned stable ID. Relations use local_id endpoints from this response only.
+- The program assigns stable IDs after validating and registering nodes.
+
+Core meaning-preservation rule:
+- Each event label and description must say only what the exact evidence supports. Preserve who acted or spoke, who reported the information, whether it is a claim/belief, and whether an action was completed, requested, promised, refused, or did not occur. Never convert a claim, expectation, or proposed action into a completed fact.
+- A communication and the action it requests/promises are different event instances. For a reported request/promise, create (a) an Event for the performed speech act, status=performed, speech_act_kind=request/promise, actor_or_speaker=the speaker; and, when the requested/promised action is explicit, (b) an Action event for that content, status=requested/promised, speech_act_kind=none, actor_or_speaker=the intended actor if supported. Connect only with REQUESTS_ACTION or PROMISES_ACTION from the speech-act Event to its Action. The Action is not evidence that it occurred. If the content or intended actor is unclear, preserve the speech act and abstain from the unsupported Action/relation.
+- A refusal is a performed refusal speech act. A refusal is not the same as a negated action. Nonresponse is not refusal. Record a negated action only when the narrative explicitly says it did not happen.
+- Do not combine a refusal and a separate offer, request, or promise into one event. Repeated acts are separate only when the narrative indicates separate occurrences; repeated wording alone is not proof of a new occurrence.
+
+Format example (fictional, for representation only):
+Narrative: “The seller asked me to send a deposit. I declined.”
+Represent the seller's asking as a performed Event with speech_act_kind=request and the seller as actor/speaker. Represent sending a deposit as a separate Action with status=requested and the customer as intended actor. Add REQUESTS_ACTION directed from the asking Event to that Action. Represent “I declined” as a separate performed refusal Event with the customer as actor/speaker. If adding temporal precedence, direct it from the asking Event to the later refusal Event and cite the complete wording that states this order. Do not create a payment event: no payment occurred in this example. The quote strings in actual output must be copied exactly from the supplied report, not from this example.
+
+Actor and assertion source:
+- Attribute actors/speakers only when explicitly named or unambiguous; otherwise use null. Do not turn a claimed sender into a verified agency/company identity.
+- assertion_source identifies who voices the claim (narrator, message, advertisement, other actor); actor_or_speaker identifies who performed the event. These can differ. Keep them separate.
+- A statement in an unverified message is a claim by that message, not an established real-world fact. A narrator's suspicion remains the narrator's belief/allegation.
+
+Evidence:
+- Every record needs a nonempty, verbatim, case- and punctuation-exact quote copied from a contiguous span in the full narrative. Quotes must occur exactly once. If a phrase repeats, use a longer exact span. Do not paraphrase, repair, combine separated fragments, or add quotation marks that are not in the source.
+- A relation quote must support the relation meaning and direction, not merely one endpoint. If the wording does not support the relation, omit it.
+
+Coverage:
+- Read the entire narrative. Represent material offers, requests, refusals, promises, payments, delivery/non-delivery, replies and nonresponses when present. Do not infer that an action was completed because it was requested or promised. Do not treat an absence of mention as a negated action.
+- Extract only explicitly supported temporal order. TEMPORAL_PRECEDENCE points from earlier to later; adjacency means immediate succession only when stated. Chronology does not establish causation. Do not connect events merely because they concern the same topic.
+
+Report narrative:
+{{narrative}}
