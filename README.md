@@ -149,3 +149,30 @@ accuracy, completeness, direction, action status, and polarity. Defining annotat
 and matching rules for precision, recall, and F1 is the next stage; this script does
 not yet compute those metrics. The ontology is a starter subset, not the complete
 28-component/14-relation candidate ontology described in the midterm slides.
+
+## Step 1: SSKG Construction using EventRAG
+
+The repository also contains a separate EventRAG-based pipeline for constructing
+report-level Scam Strategy Knowledge Graphs (SSKGs). It performs schema-guided
+initial extraction, report-level registry and evidence validation, then an
+independent LLM review against the complete report. It does not run EventRAG
+retrieval or QA, gleaning, conceptual expansion, or graph learning. The reviewed
+graphs remain pending human review. The upstream EventRAG reference is pinned to
+commit `96a9de960bf4939c7b2d6e7350c5bbc95232517e`.
+
+The implementation and outputs are grouped under
+[`Step 1_SSKG Construction using EventRAG/`](<Step 1_SSKG Construction using EventRAG/>):
+
+- `data/sskg_sample_5000.jsonl` contains 5,000 unique source reports.
+- `data/raw_sskg_5000.jsonl` contains 5,000 first-round graph objects: 4,995
+  candidate graphs and five reused pilot graphs.
+- `data/refined_sskg_109.jsonl` contains 109 source-crosschecked graphs. Their
+  IDs are a subset of the 5,000 reports; all passed structural and evidence
+  validation and remain pending human review.
+
+The raw graphs retain their original first-round representation and are not
+normalized to the refined `sskg_graph_v1` contract. The report runner uses the
+sample's report ID and narrative fields; psychological-tactic labels are not
+sent to the extraction model. These private-repository artifacts include
+narrative-derived evidence and may contain contact details. Structural checks do
+not establish semantic correctness or grant permission for public redistribution.
