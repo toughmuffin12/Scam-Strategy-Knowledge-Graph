@@ -11,7 +11,7 @@ from typing import Any
 
 STEP2_ROOT = pathlib.Path(__file__).resolve().parents[1]
 REPO_ROOT = STEP2_ROOT.parent
-STEP1_DATA = REPO_ROOT / "Step 1_SSKG Construction using EventRAG" / "data"
+STEP1_DATA = REPO_ROOT / "Step 1_SSKG Construction" / "sample_release" / "data"
 DEFAULT_INPUT = STEP1_DATA / "refined_sskg_109.jsonl"
 DEFAULT_OUTPUT = STEP2_ROOT / "results" / "refined_sskg_109_embeddings.jsonl"
 DEFAULT_MODEL = "minishlab/potion-base-8M"

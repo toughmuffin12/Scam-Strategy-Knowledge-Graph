@@ -94,7 +94,7 @@ class PilotBWorkflow:
                 if not set(d.get('evidence_context_ids',[]))<=supplied:raise ValueError('definition_evidence_context_not_supplied')
                 found[d['context_key']]=d
         if set(found)!={x['context_key'] for x in items}:raise ValueError('definition_coverage_mismatch')
-        result={'definitions':[found[k] for k in sorted(found)],'contexts':contexts};self.save(prefix+'/semantic_definition_registry.json',result);self.save(prefix+'/definition_reference_normalization_audit.json',normalization_audit);return result
+        result={'definitions':[found[k] for k in sorted(found)],'contexts':contexts};self.save(prefix+'/semantic_definition_registry.json',result);self.save(prefix+'/def_reference_norm_audit.json',normalization_audit);return result
     def canonicalize(self,definitions,existing_mappings=None,existing_canonical=None,prefix='stage3',replace_keys=None):
         prior=list(existing_mappings or []);canonical=list(existing_canonical or []);replace_keys=set(replace_keys or [])
         prior_keys={m['context_key'] for m in prior}-replace_keys
@@ -173,7 +173,7 @@ class PilotBWorkflow:
             newmap.append({'context_key':raw,'raw_label':d['raw_label'],'semantic_class':d['semantic_class'],'decision':dec['decision'],'canonical_id':cid,'rationale':dec['rationale'],'review_status':'proposed'})
         mappings=[m for m in prior if m['context_key'] not in {x['context_key'] for x in newmap}]+newmap
         canonical=list(canon_by_id.values());registry={'schema_version':'sskg_canonical_schema_v0.1','types':[x for x in canonical if x['semantic_class']!='relation_predicate'],'predicates':[x for x in canonical if x['semantic_class']=='relation_predicate'],'mappings':mappings}
-        self.save(prefix+'/canonicalization_decision_normalization_audit.json',decision_audit)
+        self.save(prefix+'/canon_decision_norm_audit.json',decision_audit)
         self.save(prefix+'/canonical_vocabulary.json',registry);self.save(prefix+'/semantic_mapping_registry.json',mappings)
         return {'canonical':canonical,'mappings':mappings}
     def refine_and_finalize(self,graphs,narratives,definitions,mapping_result):

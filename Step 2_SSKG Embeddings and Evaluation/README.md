@@ -13,8 +13,7 @@ combined features.
 - `results/refined_sskg_109_modality_metrics.json`: the cross-validation
   comparison, including aggregate and per-tactic metrics.
 
-The source graphs and narratives remain in Step 1 and are read without
-modification from `../Step 1_SSKG Construction using EventRAG/data/`.
+The source graphs and narratives remain in [Step 1](<../Step 1_SSKG Construction/sample_release/data/>) and are read without modification.
 
 ## Reproduce
 

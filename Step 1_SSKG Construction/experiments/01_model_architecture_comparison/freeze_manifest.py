@@ -50,7 +50,7 @@ def static_validate(config: dict) -> dict:
 
 def controlled_files(config: dict) -> list[pathlib.Path]:
     paths = [CONFIG_PATH, HERE / "model_adapters.py", HERE / "standard_client.py", HERE / "uncapped_usage.py", HERE / "run_comparison.py", HERE / "freeze_manifest.py",
-             HERE / "prepare_evaluation_templates.py", HERE / "estimate_cost.py", HERE / "cost_estimate.json", HERE / "README.md",
+             HERE / "prepare_templates.py", HERE / "estimate_cost.py", HERE / "cost_estimate.json", HERE / "README.md",
              HERE / "MODEL_AND_PRICING_VERIFICATION.md", HERE / "COST_ESTIMATE.md",
              HERE / "PILOT_A_MODEL_COMPARISON_PREPARATION_REPORT.md", HERE / "REGRESSION_TEST_RESULTS.md",
              HERE / "tests/test_pilot_a_uncapped.py",
@@ -62,7 +62,7 @@ def controlled_files(config: dict) -> list[pathlib.Path]:
     paths += sorted((ROOT / "schemas").glob("*.json"))
     paths += sorted((ROOT / "src/sskg_construction").glob("*.py"))
     paths += sorted((ROOT / "tests").glob("test_*.py"))
-    template_dir = HERE / "evaluation_templates"
+    template_dir = HERE / "templates"
     if template_dir.exists():
         paths += [p for p in template_dir.rglob("*") if p.is_file()]
     return sorted({p.resolve() for p in paths})

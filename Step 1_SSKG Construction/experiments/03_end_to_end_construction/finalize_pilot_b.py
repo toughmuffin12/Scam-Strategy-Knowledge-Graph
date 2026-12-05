@@ -87,8 +87,8 @@ def main():
  with (OUT/'RELATION_CHANGE_INVENTORY.csv').open('w',newline='',encoding='utf-8') as f:
   w=csv.DictWriter(f,fieldnames=['report_id','edge_id','change_kind','before','after','refinement_status']);w.writeheader();w.writerows(changes)
  decisions=readj(OUT/'FINAL_CANONICAL_SCHEMA.json').get('mappings',[]);dc=Counter(x.get('decision') for x in decisions)
- def_audit=readj(OUT/'stage2/definition_reference_normalization_audit.json')
- can_audit=readj(OUT/'stage3/canonicalization_decision_normalization_audit.json')
+ def_audit=readj(OUT/'stage2/def_reference_norm_audit.json')
+ can_audit=readj(OUT/'stage3/canon_decision_norm_audit.json')
  # Request usage by stage uses already-reserved per-attempt accounting and observed token usage.
  with (OUT/'COST_COMPARISON.csv').open('w',newline='',encoding='utf-8') as f:
   w=csv.DictWriter(f,fieldnames=['stage','http_attempts','prompt_tokens_known','completion_tokens_known','known_usage_attempts','unknown_usage_attempts','actual_cost_usd','reserved_unknown_cost_usd']);w.writeheader()
