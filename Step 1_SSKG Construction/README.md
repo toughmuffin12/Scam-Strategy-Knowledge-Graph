@@ -19,6 +19,8 @@ flowchart LR
   G --> X[Downstream graph-learning export]
 ```
 
+The repository root retains the original pre-consolidation project files. All SSKG construction and evaluation materials added by this project are grouped under this directory. The downstream embedding/evaluation implementation is included in [`Step 2_SSKG Embeddings and Evaluation`](Step%202_SSKG%20Embeddings%20and%20Evaluation/README.md).
+
 The graph-learning interface is a downstream data interface, not a fifth construction stage. Stage 1 is EventRAG-inspired in its event-centric graph representation; the project does **not** run EventRAG's RAG retrieval/QA pipeline. Stages 2 and 3 are EDC-inspired; the official EDC source code is not embedded in this repository. The exact Event Frame and relation contracts are documented in [graph representation](docs/graph_representation.md) and enforced by `schemas/`.
 
 The current extractor separates report-specific Event instances from Entities. It records assertion source, realization, modality, polarity, exact evidence, and provenance. Performed communication acts (such as requests and promises) are distinguished from the actions they request or promise. The implemented Two-Pass architecture extracts an event/entity inventory first and constructs directed relations against accepted IDs second. The process-aware Joint prompt is retained as a separately evaluated single-call variant.
