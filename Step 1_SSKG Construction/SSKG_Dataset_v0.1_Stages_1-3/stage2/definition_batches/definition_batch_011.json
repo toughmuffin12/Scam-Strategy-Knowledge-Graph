@@ -1,0 +1,899 @@
+{
+  "definitions": [
+    {
+      "definition_id": "entity_type::phone_number::",
+      "semantic_class": "entity_type",
+      "raw_label": "phone_number",
+      "definition": "A telephone number mentioned as an identifier for a call or text, a number to call, or a number supplied to or blocked by the narrator. The evidence does not establish that a displayed or supplied number identifies the actual caller.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A number the narrator says a call came from.",
+        "A number a message instructed the narrator to call."
+      ],
+      "near_miss_distinctions": [
+        "Unlike phone_number_collection or phone_number_group, this label is used for an individual number, not a set or related series.",
+        "A number associated with a call is not necessarily proof of the caller's identity."
+      ],
+      "evidence_context_ids": [
+        "entity:0600f427455a5905b8f7cad696bc6f60",
+        "entity:659fcfbce92e5b979a91e2ce8a103925",
+        "entity:d4faf56490275d96b57d07857579dce8",
+        "entity:f3d45ac002a256f2b56a7c0807188106",
+        "entity:c821f1fec5f25e238fd0f08d83d4294c",
+        "entity:44fc640d93995706ad8eef85ea360798",
+        "entity:1edf1fc43c085581848b86c02b665c07",
+        "entity:1e498bafde6958a3b66763a1cd62a386"
+      ],
+      "uncertainty": "low",
+      "context_key": "entity_type::phone_number::"
+    },
+    {
+      "definition_id": "entity_type::phone_number_collection::",
+      "semantic_class": "entity_type",
+      "raw_label": "phone_number_collection",
+      "definition": "A collection of multiple telephone numbers presented together as numbers associated with a caller. The observed instance is a long list; the evidence does not specify whether the collection is exhaustive or formally organized.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A list of many numbers described as associated with a caller."
+      ],
+      "near_miss_distinctions": [
+        "Unlike phone_number, this label refers to multiple numbers together rather than one number.",
+        "Unlike phone_number_group, the observed use is a listed collection and does not establish that the numbers share a pattern or relationship."
+      ],
+      "evidence_context_ids": [
+        "entity:cb651cd434ba567589b0dbb75b9354c2"
+      ],
+      "uncertainty": "medium",
+      "context_key": "entity_type::phone_number_collection::"
+    },
+    {
+      "definition_id": "entity_type::phone_number_group::",
+      "semantic_class": "entity_type",
+      "raw_label": "phone_number_group",
+      "definition": "A set of telephone numbers discussed together because they share a characteristic or are used in a related calling pattern, such as a shared prefix or numbers close to a previously blocked number.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Changing numbers with the same initial digits.",
+        "Callback numbers said to differ by one or two digits from a blocked number."
+      ],
+      "near_miss_distinctions": [
+        "Unlike phone_number_collection, the observed group is characterized by a shared or related pattern, not merely listed together.",
+        "Unlike phone_number, the label covers related multiple numbers."
+      ],
+      "evidence_context_ids": [
+        "entity:afdbb3f6997f5429ab12ad211f00f787",
+        "entity:d87efc084e3358b58a04fffeccccadde"
+      ],
+      "uncertainty": "medium",
+      "context_key": "entity_type::phone_number_group::"
+    },
+    {
+      "definition_id": "entity_type::phone_number_or_caller::",
+      "semantic_class": "entity_type",
+      "raw_label": "phone_number_or_caller",
+      "definition": "An ambiguously identified caller entity associated with a telephone number. The observed description concerns unidentified caller or callers linked to calls and voicemails, while the label itself leaves open whether the referent is a number or the person or people calling.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Unidentified caller or callers associated with a number and voicemail messages."
+      ],
+      "near_miss_distinctions": [
+        "Unlike phone_number, the observed referent may be the caller rather than the number itself.",
+        "Unlike a clearly identified caller entity, this usage does not resolve whether the label denotes a number, one caller, or multiple callers."
+      ],
+      "evidence_context_ids": [
+        "entity:adc355edf3985c72be11df55bd8fd107"
+      ],
+      "uncertainty": "high",
+      "context_key": "entity_type::phone_number_or_caller::"
+    },
+    {
+      "definition_id": "entity_type::physical_object::",
+      "semantic_class": "entity_type",
+      "raw_label": "physical_object",
+      "definition": "A tangible object or material structure mentioned in the report, including items handled, received, or shipped and a constructed part of a property.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A driveway described as paved and later deteriorating.",
+        "Packages or envelopes handled, received, or shipped."
+      ],
+      "near_miss_distinctions": [
+        "Unlike product, the observed use does not require the object to be offered, purchased, or sold as a product.",
+        "A physical object may be a package or container involved in handling goods, rather than the goods inside it."
+      ],
+      "evidence_context_ids": [
+        "entity:65cabf71df1f566799f29f1b0a6b954e",
+        "entity:6cecfcfdfd0657329d604e20be2b44c7",
+        "entity:7740affbc13c5e3bbc8cfd2ab982f088",
+        "entity:8922ad4b86b45f5e88862021a357bc79",
+        "entity:f2434446185552a18cb8cf24d6bbd398"
+      ],
+      "uncertainty": "low",
+      "context_key": "entity_type::physical_object::"
+    },
+    {
+      "definition_id": "entity_type::place::",
+      "semantic_class": "entity_type",
+      "raw_label": "place",
+      "definition": "A location or area referred to as the setting, source, destination, or site of an activity, business, institution, or event. The observed examples include geographic areas, workplaces, offices, stores, and countries.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A geographic area where work occurred.",
+        "A store someone was told to enter.",
+        "An office or workplace mentioned as a location."
+      ],
+      "near_miss_distinctions": [
+        "Unlike place_or_business, the observed label does not require the place to be identified as a business.",
+        "Unlike place_or_event, it is not specifically an event described as a place.",
+        "The observed label applies broadly and may include both geographic and organizational locations."
+      ],
+      "evidence_context_ids": [
+        "entity:e20ec772bc895481b400bb8b3e6531c9",
+        "entity:4baa14daac2e584ca9a651428a516592",
+        "entity:4013244e09b65d32b368f1055d6745fe",
+        "entity:e5d4a1a7d3985d85a44446c11eb876be",
+        "entity:da0c8d7c1d0a5c56afd22273c595c6ba",
+        "entity:4f6701af26825365a8272a53884608dd",
+        "entity:e9637100bc995e1aa02f2a521ef409dc",
+        "entity:b3f2660685f45bff8fe19acfaa430aee"
+      ],
+      "uncertainty": "medium",
+      "context_key": "entity_type::place::"
+    },
+    {
+      "definition_id": "entity_type::place_or_authority::",
+      "semantic_class": "entity_type",
+      "raw_label": "place_or_authority",
+      "definition": "A referent ambiguously framed as a place or an authority. In the observed use, USA is named as the purported source of a new law, but the evidence does not clarify whether the intended referent is the country, its government, or both.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "USA cited as the source of a purported new law."
+      ],
+      "near_miss_distinctions": [
+        "Unlike place, this label explicitly leaves open an authority reading in addition to a geographic or political place.",
+        "The claim about the law's source is reported speech, not independent confirmation."
+      ],
+      "evidence_context_ids": [
+        "entity:6844799c416a5a9391c4fd1c37e3f691"
+      ],
+      "uncertainty": "high",
+      "context_key": "entity_type::place_or_authority::"
+    },
+    {
+      "definition_id": "entity_type::place_or_business::",
+      "semantic_class": "entity_type",
+      "raw_label": "place_or_business",
+      "definition": "A referent described as a place or business, with the observed instance being a building or business location identified by looking up an address. The evidence does not settle whether the referent is the premises, the business operating there, or both.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "An address lookup described as a small building with a liquor-store front."
+      ],
+      "near_miss_distinctions": [
+        "Unlike place, this label specifically allows a business interpretation as well as a physical-location interpretation.",
+        "Unlike a clearly identified business, the observed description focuses on a building and its storefront."
+      ],
+      "evidence_context_ids": [
+        "entity:b3faf5f4efe0594994093b0015c4e9e2"
+      ],
+      "uncertainty": "high",
+      "context_key": "entity_type::place_or_business::"
+    },
+    {
+      "definition_id": "entity_type::place_or_event::",
+      "semantic_class": "entity_type",
+      "raw_label": "place_or_event",
+      "definition": "A referent ambiguously labeled as a place or event; the observed instance is a game a person was attending, which supports an event reading but gives no basis for a place reading.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A game mentioned as something the girlfriend was attending."
+      ],
+      "near_miss_distinctions": [
+        "Unlike place, the observed referent is an activity or occasion rather than clearly a location.",
+        "The label retains an unresolved place-versus-event ambiguity; the evidence supports the event interpretation more directly."
+      ],
+      "evidence_context_ids": [
+        "entity:b3af924db8b3517e85b2f9465c1b0d46"
+      ],
+      "uncertainty": "high",
+      "context_key": "entity_type::place_or_event::"
+    },
+    {
+      "definition_id": "entity_type::place_or_service_location::",
+      "semantic_class": "entity_type",
+      "raw_label": "place_or_service_location",
+      "definition": "A location identified by the service or business available there. The observed instance is a store where someone was directed to make a MoneyGram transfer and report on the service.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A MoneyGram store designated as the location for a transfer."
+      ],
+      "near_miss_distinctions": [
+        "Unlike place, this label specifically connects the location to a service activity.",
+        "Unlike postal_service, it denotes the location where a service is performed, not the service or delivery method itself."
+      ],
+      "evidence_context_ids": [
+        "entity:5b8774dfb4e15d6ca14187a5fcdfa431"
+      ],
+      "uncertainty": "low",
+      "context_key": "entity_type::place_or_service_location::"
+    },
+    {
+      "definition_id": "entity_type::plan::",
+      "semantic_class": "entity_type",
+      "raw_label": "plan",
+      "definition": "A named or described plan associated with an offer or proposed activity. In the observed instance, callers wanted the narrator to download a virus-protection plan; its exact nature and legitimacy are not established.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A virus-protection plan callers wanted the narrator to download."
+      ],
+      "near_miss_distinctions": [
+        "Unlike program, the observed referent is specifically called a plan, not a broader program or scheme.",
+        "The reported plan is distinct from the caller's request or the act of downloading it."
+      ],
+      "evidence_context_ids": [
+        "entity:5d47f0e568415fa699fe6cb387c132f7"
+      ],
+      "uncertainty": "medium",
+      "context_key": "entity_type::plan::"
+    },
+    {
+      "definition_id": "entity_type::platform::",
+      "semantic_class": "entity_type",
+      "raw_label": "platform",
+      "definition": "An online site, service, or digital venue on which advertisements, offers, posts, listings, or job searches appear or occur. The examples include social-media, classified-ad, and job-search platforms.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A social-media site hosting an offer post or advertisements.",
+        "A classified or job-search site where an offer or job search appears."
+      ],
+      "near_miss_distinctions": [
+        "Unlike place, this label refers to an online venue or service rather than a physical location.",
+        "Unlike product, it is the medium hosting content or activity, not the item offered."
+      ],
+      "evidence_context_ids": [
+        "entity:3667a485362e543885ea0ea965e2d1e8",
+        "entity:082e98efae5b53ea810d42203eb05cb1",
+        "entity:208b02ba417f5c96a83607c6129219d3",
+        "entity:1ff61a2d40b3567d9dc50cb9d65c75c3",
+        "entity:84235754711c5d0b80877dea80149541",
+        "entity:b73dbc598e1f5359afd8df90b4b5322e",
+        "entity:32a18e43e7ff5a04bfa0aa54114ca018",
+        "entity:36ef1b5b9acf50f99fce42d6aa3df9d3"
+      ],
+      "uncertainty": "low",
+      "context_key": "entity_type::platform::"
+    },
+    {
+      "definition_id": "entity_type::policy::",
+      "semantic_class": "entity_type",
+      "raw_label": "policy",
+      "definition": "A stated organizational rule, commitment, or set of terms governing matters such as warranty, refunds, or remedies for late or missing deliveries. The reports describe policies as asserted or experienced by the narrator; they do not independently establish their terms or enforceability.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A warranty or refund policy a company allegedly would not honor.",
+        "A stated entitlement to a refund for a late or undelivered item."
+      ],
+      "near_miss_distinctions": [
+        "Unlike policy_or_rule, the observed cases concern organizational terms or practices rather than regulations cited as rules.",
+        "A policy described in a report is not by itself proof that the organization followed or legally owed it."
+      ],
+      "evidence_context_ids": [
+        "entity:dcab1c41a2455e48b1d88f1573be7a09",
+        "entity:34357dc80de75505af62b673e25ff123",
+        "entity:349dedb824c253cca95f70fc7927bf18"
+      ],
+      "uncertainty": "low",
+      "context_key": "entity_type::policy::"
+    },
+    {
+      "definition_id": "entity_type::policy_or_rule::",
+      "semantic_class": "entity_type",
+      "raw_label": "policy_or_rule",
+      "definition": "A rule or regulation cited in a report as a reason for a company requiring an upfront payment. The observed example is attributed to the company; the narrative does not independently establish that the rules exist or apply.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Purported SPCA rules and regulations cited to justify an upfront payment."
+      ],
+      "near_miss_distinctions": [
+        "Unlike policy, this use concerns purported rules or regulations rather than customer-facing warranty or refund terms.",
+        "The explanation is reported as a company's claim and should not be treated as verified law or regulation."
+      ],
+      "evidence_context_ids": [
+        "entity:8d592c18cc755a70a23cf2d5bad5810c"
+      ],
+      "uncertainty": "high",
+      "context_key": "entity_type::policy_or_rule::"
+    },
+    {
+      "definition_id": "entity_type::pool::",
+      "semantic_class": "entity_type",
+      "raw_label": "pool",
+      "definition": "A pool described as being hosted by a named person and having a stated goal. The evidence does not specify the kind of pool, so the label's precise sense remains uncertain.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A pool hosted by Scott Freeman with a stated goal of 100k."
+      ],
+      "near_miss_distinctions": [
+        "The context does not establish whether pool means a prize pool, betting pool, funding pool, or another kind; do not infer a specific sense.",
+        "Unlike prize, the observed word names the pool itself, not necessarily a prize awarded from it."
+      ],
+      "evidence_context_ids": [
+        "entity:e21b4e73020c5216862546f82696cec3"
+      ],
+      "uncertainty": "high",
+      "context_key": "entity_type::pool::"
+    },
+    {
+      "definition_id": "entity_type::position::",
+      "semantic_class": "entity_type",
+      "raw_label": "position",
+      "definition": "A job role or employment opening described as offered, advertised, or available, sometimes with a title or full-time and part-time options.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "An online service manager role offered by email.",
+        "A project-manager opening to establish a new office."
+      ],
+      "near_miss_distinctions": [
+        "Unlike program, the observed referent is a job role or opening, not a training or service program.",
+        "The label denotes the position, not the person occupying it or the process of applying."
+      ],
+      "evidence_context_ids": [
+        "entity:4f5d351409be5fd28d4c03c8334117b1",
+        "entity:c3b4671cf28e54ac8ce3912f4a10944b",
+        "entity:c1dd56f25c2f507b9dd22cc6ead2eaf2"
+      ],
+      "uncertainty": "low",
+      "context_key": "entity_type::position::"
+    },
+    {
+      "definition_id": "entity_type::post_office::",
+      "semantic_class": "entity_type",
+      "raw_label": "post_office",
+      "definition": "A post office visited in connection with mailing or returning a package. The observed use denotes the postal-service location, not a particular mail service or address.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A post office the narrator went to while returning a package."
+      ],
+      "near_miss_distinctions": [
+        "Unlike postal_service, this is a location or institution rather than a delivery service.",
+        "Unlike postal_address, it is not an address written on a package or letter."
+      ],
+      "evidence_context_ids": [
+        "entity:35ffa92812f3599a9f6e68b318a6e40a"
+      ],
+      "uncertainty": "low",
+      "context_key": "entity_type::post_office::"
+    },
+    {
+      "definition_id": "entity_type::postal_address::",
+      "semantic_class": "entity_type",
+      "raw_label": "postal_address",
+      "definition": "A mailing address, including a street address or post-office box, reported as appearing on a package, letter, website, or other mailing-related material. Some examples include a recipient or business name and additional contact details.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A return address on a letter.",
+        "An address reported as appearing on a package or with a check."
+      ],
+      "near_miss_distinctions": [
+        "Unlike place, this label denotes address information used to identify a mailing destination or return location, not simply a location mentioned in prose.",
+        "Unlike post_office, it is an address rather than a postal facility."
+      ],
+      "evidence_context_ids": [
+        "entity:599dc190cf445348a056e06dc699215c",
+        "entity:d64bb9c6174654168ff12787a91b9290",
+        "entity:97e5dc743f2b5d71ab4b44b0db220408",
+        "entity:db6a06cd14215de9a97d3b4e07ed8891",
+        "entity:85ac7e91b80059789f72bd4401854bc8",
+        "entity:276bf5c0faeb533a878cd3a86bf82215"
+      ],
+      "uncertainty": "low",
+      "context_key": "entity_type::postal_address::"
+    },
+    {
+      "definition_id": "entity_type::postal_service::",
+      "semantic_class": "entity_type",
+      "raw_label": "postal_service",
+      "definition": "A mail-delivery service or service class identified as the means by which a packet was delivered. The observed example is priority mail.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Priority mail used to deliver a packet."
+      ],
+      "near_miss_distinctions": [
+        "Unlike post_office, this is a delivery service, not the location where postal business is conducted.",
+        "Unlike postal_address, it does not identify where an item is sent."
+      ],
+      "evidence_context_ids": [
+        "entity:aff3ed898bed50b192d227f0c84c9825"
+      ],
+      "uncertainty": "low",
+      "context_key": "entity_type::postal_service::"
+    },
+    {
+      "definition_id": "entity_type::price::",
+      "semantic_class": "entity_type",
+      "raw_label": "price",
+      "definition": "The amount or pricing of a company's offering, referred to generally without a specific amount in the observed instance.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A company's price that a narrator warns readers not to be misled by."
+      ],
+      "near_miss_distinctions": [
+        "Unlike product, this denotes the cost or pricing aspect rather than the item offered.",
+        "The evidence does not specify whether it is a list price, sale price, or amount actually paid."
+      ],
+      "evidence_context_ids": [
+        "entity:75ea4da1e17c5fb0901189cbedabb1df"
+      ],
+      "uncertainty": "medium",
+      "context_key": "entity_type::price::"
+    },
+    {
+      "definition_id": "entity_type::prize::",
+      "semantic_class": "entity_type",
+      "raw_label": "prize",
+      "definition": "An item, money, or other reward that a letter, caller, or offer claims a recipient has won or will receive. The examples include monetary awards, a car, and an unspecified free prize; the claims are reported, not verified.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A claimed cash award described as winnings.",
+        "A car or other item claimed as a prize."
+      ],
+      "near_miss_distinctions": [
+        "Unlike prize_or_document, this label concerns the claimed reward itself rather than a document representing it.",
+        "Unlike prize_or_funds, it can cover non-monetary rewards as well as money.",
+        "A reported prize claim does not establish that the recipient won or will receive it."
+      ],
+      "evidence_context_ids": [
+        "entity:5f6ebe1e0dd35f5dacea9d1156243434",
+        "entity:082090364c1754bf8318ad57e5f4e5cd",
+        "entity:eab2e8f7d61258dfb9038c9e8bbe2a1d",
+        "entity:227c11328a0250d7b4cd6916d78ebaa9",
+        "entity:ac8cfe8a893a5c5788798e699c96a259",
+        "entity:1e5896d945705aafb257e2c6a5ff5804",
+        "entity:17c0e66a95925bb0b1ff6edc78ef83d0"
+      ],
+      "uncertainty": "low",
+      "context_key": "entity_type::prize::"
+    },
+    {
+      "definition_id": "entity_type::prize_or_document::",
+      "semantic_class": "entity_type",
+      "raw_label": "prize_or_document",
+      "definition": "An ambiguously classified referent that is a claimed winning check: a document representing or conveying a purported prize. The observed instance is specifically the check, not an independently confirmed award.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A check described as a winning check, with shipping payment requested."
+      ],
+      "near_miss_distinctions": [
+        "Unlike prize, the observed referent is the check document rather than clearly the award it represents.",
+        "Unlike a generic document, it is linked to a claimed prize; the label retains ambiguity between the prize and its documentary representation."
+      ],
+      "evidence_context_ids": [
+        "entity:077a056a8c545258b8e574fb3c4fb480"
+      ],
+      "uncertainty": "high",
+      "context_key": "entity_type::prize_or_document::"
+    },
+    {
+      "definition_id": "entity_type::prize_or_funds::",
+      "semantic_class": "entity_type",
+      "raw_label": "prize_or_funds",
+      "definition": "An ambiguously framed monetary reward: money described as the narrator's winnings and said to be deliverable. The evidence does not distinguish the claimed prize from the funds supposedly resulting from it.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Winnings people using a phone number said they would deliver."
+      ],
+      "near_miss_distinctions": [
+        "Unlike prize, the observed referent is specifically money or funds, while the label leaves open whether it is the award or its proceeds.",
+        "Unlike prize_or_document, no check or other document is the referent in this instance."
+      ],
+      "evidence_context_ids": [
+        "entity:ee6d141bb82f51289d6caf6a1672f654"
+      ],
+      "uncertainty": "high",
+      "context_key": "entity_type::prize_or_funds::"
+    },
+    {
+      "definition_id": "entity_type::problem::",
+      "semantic_class": "entity_type",
+      "raw_label": "problem",
+      "definition": "An issue or difficulty that a message or caller claims can be fixed or resolved. The observed cases do not specify the problem's nature, except one claim that Apple products had been hacked.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Unspecified problems a message says its speakers will fix.",
+        "A problem a caller claims can be resolved, associated with an alleged device hack."
+      ],
+      "near_miss_distinctions": [
+        "Unlike procedure or process, this is the issue to be addressed, not a series of steps or an ongoing method.",
+        "The claimed problem or proposed fix is reported speech and is not independently verified."
+      ],
+      "evidence_context_ids": [
+        "entity:471ac2178e0d5eef92378ef500269409",
+        "entity:1cf358f034355f4bb79373a733d3a7d1"
+      ],
+      "uncertainty": "medium",
+      "context_key": "entity_type::problem::"
+    },
+    {
+      "definition_id": "entity_type::procedure::",
+      "semantic_class": "entity_type",
+      "raw_label": "procedure",
+      "definition": "A formal or organized action or filing, or a specified check, undertaken or described for a purpose. Observed instances include a background check and a consumer proposal or filing that can be completed online.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A background check sought through an application.",
+        "A consumer proposal filing described as available online."
+      ],
+      "near_miss_distinctions": [
+        "Unlike process, the observed uses identify a discrete check or filing rather than an ongoing sequence or operating system.",
+        "Unlike program, a procedure here is an action or formal filing rather than an offered service or initiative."
+      ],
+      "evidence_context_ids": [
+        "entity:320a59ae5608517694ee18b0b6b57408",
+        "entity:501722fd086154a5a29ca58b1996d1fe",
+        "entity:4a2e1529d17a5029a169dd15b1089e0d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "entity_type::procedure::"
+    },
+    {
+      "definition_id": "entity_type::process::",
+      "semantic_class": "entity_type",
+      "raw_label": "process",
+      "definition": "An ongoing or multi-step course of activity, including a time-bounded period or an organization's way of carrying out a task. The examples include escrow, collections, and verification.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "An escrow period during which a buyer is allegedly sought.",
+        "A collections or verification process."
+      ],
+      "near_miss_distinctions": [
+        "Unlike procedure, the observed referents are ongoing periods or operational sequences, rather than a discrete check or filing.",
+        "Unlike program, the label describes a course or method of activity rather than a named initiative or offering."
+      ],
+      "evidence_context_ids": [
+        "entity:af10d28382e15b64ae9fe19ce235c463",
+        "entity:3625c63e761853bf90a1572b320ab6f9",
+        "entity:21bf7ca618bc5a489123a3ed78e2e011"
+      ],
+      "uncertainty": "medium",
+      "context_key": "entity_type::process::"
+    },
+    {
+      "definition_id": "entity_type::product::",
+      "semantic_class": "entity_type",
+      "raw_label": "product",
+      "definition": "A specific tangible or digital item offered, purchased, ordered, requested, or received in a commercial or promotional context. The observed items range from gift cards and clothing to a quilt, sound system, and phone case.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Gift cards a caller instructed someone to purchase.",
+        "A garment or household item ordered from a seller.",
+        "A free phone case offered for promotion."
+      ],
+      "near_miss_distinctions": [
+        "Unlike product_category, this label refers to a product or item rather than a broad kind of products.",
+        "Unlike product_collection or product_group, it does not denote multiple products collectively.",
+        "The examples do not require that an offered product was genuine, delivered, or satisfactory."
+      ],
+      "evidence_context_ids": [
+        "entity:6d2a9228dc9b52a9ba8747dfa8d6958f",
+        "entity:d8135166e8e05fccb0182da13b4497c0",
+        "entity:e621f32f43c45c3990709eda80c3c1b5",
+        "entity:2f1d71ba188e54da9bd2808c3bf6320f",
+        "entity:f96d29b07e845f8b90d36c5fa626ce55",
+        "entity:7573f2ca5c9b57b6afcc79f828f61b3f",
+        "entity:be1f54d80a5f5c9da2e1871ce3e20166",
+        "entity:cb468576438c53e6931740f7bac61f35"
+      ],
+      "uncertainty": "low",
+      "context_key": "entity_type::product::"
+    },
+    {
+      "definition_id": "entity_type::product_category::",
+      "semantic_class": "entity_type",
+      "raw_label": "product_category",
+      "definition": "A category or branded class of products discussed collectively, rather than one individual item. The observed instance refers generally to Viewlex products.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Viewlex products discussed in general claims about advertising, quality, and marked value."
+      ],
+      "near_miss_distinctions": [
+        "Unlike product, the observed referent is a class of products, not a particular item.",
+        "Unlike product_collection, the evidence suggests a general product class rather than a specific set of items."
+      ],
+      "evidence_context_ids": [
+        "entity:15842209197f59bea9b785844510af48"
+      ],
+      "uncertainty": "medium",
+      "context_key": "entity_type::product_category::"
+    },
+    {
+      "definition_id": "entity_type::product_collection::",
+      "semantic_class": "entity_type",
+      "raw_label": "product_collection",
+      "definition": "A collection of products referred to collectively, such as a seller's online offerings or a customer's set of devices. The examples do not establish that the items form a formally curated collection.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A seller's products offered online.",
+        "A person's Apple products discussed collectively."
+      ],
+      "near_miss_distinctions": [
+        "Unlike product, this denotes multiple products together rather than an individual item.",
+        "Unlike product_category, it can refer to a particular seller's offerings or a particular person's items, not only a general class."
+      ],
+      "evidence_context_ids": [
+        "entity:4327cfc578a651798f78b25940c2c18e",
+        "entity:a62056d53cf65e0ca541eafb33144740"
+      ],
+      "uncertainty": "medium",
+      "context_key": "entity_type::product_collection::"
+    },
+    {
+      "definition_id": "entity_type::product_container::",
+      "semantic_class": "entity_type",
+      "raw_label": "product_container",
+      "definition": "A container associated with a product or shipment. The observed instance is described as boxes sent to the narrator; the evidence does not identify their contents or establish whether the boxes themselves are products.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Boxes sent after a different product, including additional boxes mentioned later."
+      ],
+      "near_miss_distinctions": [
+        "Unlike product, the observed referent is the box or container rather than clearly the item inside it.",
+        "Unlike physical_object, this label specifically frames the object as a container for product or shipment."
+      ],
+      "evidence_context_ids": [
+        "entity:5bddaf5aecb55a6084cebc8af1238ce2"
+      ],
+      "uncertainty": "medium",
+      "context_key": "entity_type::product_container::"
+    },
+    {
+      "definition_id": "entity_type::product_group::",
+      "semantic_class": "entity_type",
+      "raw_label": "product_group",
+      "definition": "Multiple products referred to collectively as a group for comparison. The observed group consists of other products whose prices are compared with the narrator's purchased product.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Other products considered together when comparing prices."
+      ],
+      "near_miss_distinctions": [
+        "Unlike product, this denotes multiple items collectively.",
+        "Unlike product_collection, the observed emphasis is a comparison group rather than a seller's offerings or a person's inventory."
+      ],
+      "evidence_context_ids": [
+        "entity:0b74b1c5ca82535e86499120a28feecd"
+      ],
+      "uncertainty": "medium",
+      "context_key": "entity_type::product_group::"
+    },
+    {
+      "definition_id": "entity_type::product_or_sample::",
+      "semantic_class": "entity_type",
+      "raw_label": "product_or_sample",
+      "definition": "A product or sample described ambiguously as a sample offered by a vendor, with the report disputing whether the samples represent the item actually delivered.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Samples advertised by a vendor that the narrator says did not represent the delivered product."
+      ],
+      "near_miss_distinctions": [
+        "Unlike product, the label preserves uncertainty over whether the referent is the sample or the product it is meant to represent.",
+        "Unlike product_set, it concerns an ambiguous sample/product referent, not a defined group of items."
+      ],
+      "evidence_context_ids": [
+        "entity:da993cd42c43543a86bea1804317299e"
+      ],
+      "uncertainty": "high",
+      "context_key": "entity_type::product_or_sample::"
+    },
+    {
+      "definition_id": "entity_type::product_or_service::",
+      "semantic_class": "entity_type",
+      "raw_label": "product_or_service",
+      "definition": "An ambiguously classified offering that may be a product or a service. The observed instance is an inmate care package that the narrator says they ordered; the evidence does not clarify whether it is a physical package, a service, or a combination.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "An inmate care package reported as ordered."
+      ],
+      "near_miss_distinctions": [
+        "Unlike product, the label explicitly leaves open whether the offering is a physical item or a service.",
+        "Unlike postal_service, no particular delivery service is identified as the referent."
+      ],
+      "evidence_context_ids": [
+        "entity:8ea31a403e425ff5a33dc9b79d62a0d5"
+      ],
+      "uncertainty": "high",
+      "context_key": "entity_type::product_or_service::"
+    },
+    {
+      "definition_id": "entity_type::product_set::",
+      "semantic_class": "entity_type",
+      "raw_label": "product_set",
+      "definition": "A defined set of multiple products described together in relation to an order or receipt. The observed set consists of four sunglasses ordered, and a corresponding set of four received pairs described as incorrect.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A specified list of four sunglasses products ordered.",
+        "Four received pairs discussed together as the items delivered."
+      ],
+      "near_miss_distinctions": [
+        "Unlike product, this label covers a collection of multiple products as a set.",
+        "Unlike product_group, the observed set is tied to particular order and receipt contents rather than merely a comparison group."
+      ],
+      "evidence_context_ids": [
+        "entity:9210a5be98d552dfb650de957a2fa030",
+        "entity:b9c738db5ba85de0baf6d18b14fa3c9e"
+      ],
+      "uncertainty": "low",
+      "context_key": "entity_type::product_set::"
+    },
+    {
+      "definition_id": "entity_type::professional identity::",
+      "semantic_class": "entity_type",
+      "raw_label": "professional identity",
+      "definition": "A professional credential, role, or occupational identity that a person is said to claim. The observed instance is a claimed LMHP identity; its validity is not established by the evidence.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A signer said to be claiming an LMHP professional identity."
+      ],
+      "near_miss_distinctions": [
+        "Unlike position, this denotes a claimed professional identity or qualification, not a particular job opening.",
+        "The observed claim does not verify that the person holds the credential."
+      ],
+      "evidence_context_ids": [
+        "entity:ef9ea760ebf357a69d488ceb798c0d91"
+      ],
+      "uncertainty": "medium",
+      "context_key": "entity_type::professional identity::"
+    },
+    {
+      "definition_id": "entity_type::program::",
+      "semantic_class": "entity_type",
+      "raw_label": "program",
+      "definition": "A named or described organized offering, initiative, or scheme, including customer-identification, employment-training, forgiveness, grant, and other programs. The examples span unrelated senses, and some are only described as claimed or discussed by a party in the report.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A customer identification program intended to verify identity.",
+        "A management training or forgiveness program.",
+        "A program a company said a customer had signed up for."
+      ],
+      "near_miss_distinctions": [
+        "Unlike position, it refers to an initiative or offering rather than a job role.",
+        "Unlike process, it denotes a named or framed program rather than simply an ongoing sequence of activity.",
+        "The examples do not establish that every claimed program is genuine or that the narrator enrolled."
+      ],
+      "evidence_context_ids": [
+        "entity:394f42ab15705f6aa78b3f28eef0457e",
+        "entity:fc282695edad534ca2b571a562c34dd5",
+        "entity:69b83365fb535dfb9b1ab1b96eaa3756",
+        "entity:7388cff6d4a854af92b0480ee3b3a221",
+        "entity:3bd44a88cbf352fabb8d3002ca52c3f9",
+        "entity:9af79a2a7cd454f4a571b1082112944d",
+        "entity:cf2d0989d50852f29ec5c9d347d338fa",
+        "entity:9db40346a73b514c9a560e52218e362d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "entity_type::program::"
+    },
+    {
+      "definition_id": "entity_type::program_or_role::",
+      "semantic_class": "entity_type",
+      "raw_label": "program_or_role",
+      "definition": "An assignment or activity ambiguously framed as a program or a role. The observed instance is a Walmart Secret Shopper assignment described in a survey and instructions; the relationship to Walmart is only claimed in the narrative.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A Secret Shopper assignment described in survey instructions and said to be for Walmart."
+      ],
+      "near_miss_distinctions": [
+        "Unlike program, this label leaves open whether the referent is an organized program or an individual role or assignment.",
+        "Unlike position, the evidence describes an assignment rather than a clearly defined employment opening."
+      ],
+      "evidence_context_ids": [
+        "entity:92eb45a197f65045acfb841a61533c00"
+      ],
+      "uncertainty": "high",
+      "context_key": "entity_type::program_or_role::"
+    },
+    {
+      "definition_id": "entity_type::promo_code::",
+      "semantic_class": "entity_type",
+      "raw_label": "promo_code",
+      "definition": "A promotional code that a recipient is instructed to provide. The observed example is a specific alphanumeric code; the context does not establish what offer it activates.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A recipient told to give a specified promo code."
+      ],
+      "near_miss_distinctions": [
+        "Unlike promotional offer, this is a code used in connection with an offer, not the offer itself.",
+        "Unlike price, it is an identifier or token rather than a monetary amount."
+      ],
+      "evidence_context_ids": [
+        "entity:76b54b771ea85ec7ba18433795ca0f0c"
+      ],
+      "uncertainty": "low",
+      "context_key": "entity_type::promo_code::"
+    },
+    {
+      "definition_id": "entity_type::promotional offer::",
+      "semantic_class": "entity_type",
+      "raw_label": "promotional offer",
+      "definition": "A promotional benefit or inducement offered to a contacted person. The observed instance is a coupon for free shipping.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A coupon providing free shipping."
+      ],
+      "near_miss_distinctions": [
+        "Unlike promo_code, this is the benefit or offer itself rather than a code to present.",
+        "Unlike product, the observed referent is a discount or shipping benefit, not a good being sold."
+      ],
+      "evidence_context_ids": [
+        "entity:f68a09ff2e6d59fba29c006bf21abb0d"
+      ],
+      "uncertainty": "low",
+      "context_key": "entity_type::promotional offer::"
+    },
+    {
+      "definition_id": "entity_type::property::",
+      "semantic_class": "entity_type",
+      "raw_label": "property",
+      "definition": "Real estate or premises referred to as owned, available for sale or rent, advertised, or subject to a threatened lien. The examples range from a particular yard or house to properties collectively; not every usage specifies ownership or legal status.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A house or yard discussed in connection with a threatened lien or service.",
+        "Properties expected to sell or allegedly offered for resale.",
+        "A home advertised for rent or sublease."
+      ],
+      "near_miss_distinctions": [
+        "Unlike place, this label frames the referent as property or real estate rather than merely a location.",
+        "Unlike postal_address, an address may identify a property, but the address alone is not the property itself.",
+        "Claims about liens, ownership, offers, or listings are reported narrative claims and are not independently verified."
+      ],
+      "evidence_context_ids": [
+        "entity:32962bb0f59e54bb97b726452d378d97",
+        "entity:e7bbed9c23f257098d66c9e053072086",
+        "entity:2d0db72322e85eaaaf4e10db85f9ed94",
+        "entity:3279ec42a3545fb7b059d002e958f3eb",
+        "entity:6f1086ff37ff5f9f8e72ef9a64121947",
+        "entity:e197178b5e6c50218cf727b486c0b4e5",
+        "entity:390cce0a846d5454b3584e505d600c11",
+        "entity:576dbc448500532387714d29e273173a"
+      ],
+      "uncertainty": "medium",
+      "context_key": "entity_type::property::"
+    }
+  ]
+}

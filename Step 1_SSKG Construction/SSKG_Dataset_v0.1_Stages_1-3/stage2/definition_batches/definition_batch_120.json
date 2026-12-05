@@ -1,0 +1,1705 @@
+{
+  "definitions": [
+    {
+      "definition_id": "d1",
+      "semantic_class": "relation_predicate",
+      "raw_label": "offer precedes booking",
+      "definition": "Links an offer event (source) to the later booking event (target) made in the context of that offer; direction is offer → booking. It does not assert that the booking was completed beyond the narrated booking.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Justfly offered online airline tickets at discounted price. Booked flights"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a relation that merely associates an offer with terms, this label specifically expresses the offer-before-booking sequence."
+      ],
+      "evidence_context_ids": [
+        "edge:c8fe342ded4c5e3791a6953c86fadc28"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::offer precedes booking::Event>Event"
+    },
+    {
+      "definition_id": "d2",
+      "semantic_class": "relation_predicate",
+      "raw_label": "offer was made for a promise of",
+      "definition": "Links an offer to join (source) to the promise of lucrative internet income associated with its terms (target); direction is offer → promised benefit. It does not establish that the income was received.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "I was offered to join this company network for a promise to lucrative internet income."
+      ],
+      "near_miss_distinctions": [
+        "The target is a promised benefit presented as part of the offer, not a verified payment."
+      ],
+      "evidence_context_ids": [
+        "edge:9bd231648dac5f36870c6eb6301bb158"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::offer was made for a promise of::Event>Event"
+    },
+    {
+      "definition_id": "d3",
+      "semantic_class": "relation_predicate",
+      "raw_label": "offer_described_by_work_arrangement",
+      "definition": "Links a job offer (source) to its described work arrangement (target), here work from home and a later possible local business location; direction is offer → arrangement. It does not assert that the arrangement occurred.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "I was offered a too good to be true, work from home job",
+        "I was told I would work at home until they opened a business near me."
+      ],
+      "near_miss_distinctions": [
+        "Distinct from a relation to pay terms: the target here is how or where work would be done."
+      ],
+      "evidence_context_ids": [
+        "edge:f31bd929dfaa585d8ca1a85849a47e79"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::offer_described_by_work_arrangement::Event>Event"
+    },
+    {
+      "definition_id": "d4",
+      "semantic_class": "relation_predicate",
+      "raw_label": "offer_included_pay_terms",
+      "definition": "Links a job offer (source) to the stated compensation terms (target); direction is offer → pay terms. The relation records terms associated with an offer, not payment made.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "I was offered a too good to be true, work from home job",
+        "I would be paid $20/hr while training and $30/hr after."
+      ],
+      "near_miss_distinctions": [
+        "Unlike an actual payment relation, this concerns stated prospective pay."
+      ],
+      "evidence_context_ids": [
+        "edge:cc3575f3e54d5320aca159083c7ea0d0"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::offer_included_pay_terms::Event>Event"
+    },
+    {
+      "definition_id": "d5",
+      "semantic_class": "relation_predicate",
+      "raw_label": "offer_rejected",
+      "definition": "Links an offer event (source) to the recipient's event of declining it (target); direction is offer → rejection. In the example, the offer is a partial refund and the narrator declines it.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "They then offered a partial refund of 70%, which I declined"
+      ],
+      "near_miss_distinctions": [
+        "The relation indicates rejection, not acceptance or completion of the offered refund."
+      ],
+      "evidence_context_ids": [
+        "edge:b15118227f8c5bb79b6f049c0c1fa7f0"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::offer_rejected::Event>Event"
+    },
+    {
+      "definition_id": "d6",
+      "semantic_class": "relation_predicate",
+      "raw_label": "offered as an option",
+      "definition": "Links an offered choice (source) to the action presented as an available option (target); direction is offer/choice → option. The observed options are calling the source back and staying on the line for support.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "or calling them back.",
+        "I was given an option of staying on the line for support"
+      ],
+      "near_miss_distinctions": [
+        "The label concerns an option being made available, not necessarily selected or carried out."
+      ],
+      "evidence_context_ids": [
+        "edge:bb263dda77955e118785176dfe7b9719",
+        "edge:07b22cfae7a8591a8bfdd6598639771a"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::offered as an option::Event>Event"
+    },
+    {
+      "definition_id": "d7",
+      "semantic_class": "relation_predicate",
+      "raw_label": "offered before the narrator ordered",
+      "definition": "Links a website's offer (source) to the narrator's subsequent order (target), which is made in the context of that offer; direction is offer → order.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "This website offered $15 halloween costumes",
+        "I ordered my costume on September 11, 2018."
+      ],
+      "near_miss_distinctions": [
+        "This label includes temporal order and contextual connection; it does not state that the offer was fulfilled."
+      ],
+      "evidence_context_ids": [
+        "edge:6f3f5cd8f74259ceb341ce6abfd43c54"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::offered before the narrator ordered::Event>Event"
+    },
+    {
+      "definition_id": "d8",
+      "semantic_class": "relation_predicate",
+      "raw_label": "offered case was not received by the narrator",
+      "definition": "Links an offer involving a case (source) to the later reported nonreceipt of that case by the narrator (target); direction is offer → nonreceipt. The example mentions the case as an exchange item but does not establish why it was not received.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "in exchange for a free iPhone case.",
+        "I have not received a case from them."
+      ],
+      "near_miss_distinctions": [
+        "The target is reported nonreceipt, not proof that the case was never sent."
+      ],
+      "evidence_context_ids": [
+        "edge:9586756dbca057baa237d604c56b70fc"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::offered case was not received by the narrator::Event>Event"
+    },
+    {
+      "definition_id": "d9",
+      "semantic_class": "relation_predicate",
+      "raw_label": "offered money is stated as prerequisite to recipient's payment",
+      "definition": "Links an offer to send money (source) to the recipient's later payment event (target), where receipt of the offered money is stated as a prerequisite; direction is offer → conditional payment. The offer does not establish that money was sent or received.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Our director just offered to our accountants to send the money to you",
+        "After receiving the money from our accountants, you should pay $1500 CAD"
+      ],
+      "near_miss_distinctions": [
+        "The prerequisite is stated conditionally; this is not a relation asserting that either transfer occurred."
+      ],
+      "evidence_context_ids": [
+        "edge:1dd201fad8ec5c3a9b737734bfba1e60"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::offered money is stated as prerequisite to recipient's payment::Event>Event"
+    },
+    {
+      "definition_id": "d10",
+      "semantic_class": "relation_predicate",
+      "raw_label": "offered terms for the position applied for",
+      "definition": "Links the offered wage terms (source) to the position the narrator applied for (target); direction is terms → position to which they apply. The example identifies front desk/security work at Trinity Advancement Group.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "I applied to Trinity Advancement Group for employment.",
+        "They was offering $16-22 an hour for Front desk/security for the position I applied for."
+      ],
+      "near_miss_distinctions": [
+        "This associates terms with the applied-for position; it does not say that the narrator accepted or began the job."
+      ],
+      "evidence_context_ids": [
+        "edge:98290bd1a01c5fb6b62319228d022c27"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::offered terms for the position applied for::Event>Event"
+    },
+    {
+      "definition_id": "d11",
+      "semantic_class": "relation_predicate",
+      "raw_label": "offered without a way to implement",
+      "definition": "Links an offer to sell an extended warranty (source) to the stated lack of a means to implement it (target); direction is offer → limitation. It records the narrator's characterization, not an independent determination that implementation was impossible.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "They are only offering to sell an extended warranty without any such way to implement it."
+      ],
+      "near_miss_distinctions": [
+        "The relation describes a stated limitation of the offer, not a separate event of failed implementation."
+      ],
+      "evidence_context_ids": [
+        "edge:c994e7a78dc75ebe9607dd0299958869"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::offered without a way to implement::Event>Event"
+    },
+    {
+      "definition_id": "d12",
+      "semantic_class": "relation_predicate",
+      "raw_label": "offered",
+      "definition": "Links an offer event (source) to its proposed content (target), such as a service or work arrangement. The supplied examples show assistance cutting grass and a regional representative position; the label itself does not specify terms, acceptance, or fulfillment.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "he offer me to help cut the grass",
+        "They offered 80k a year to work part time, outside of normal business hours",
+        "wanted me to be their regional representative"
+      ],
+      "near_miss_distinctions": [
+        "Narrowly, this is the general offer-to-content association; more specific labels state pay, conditions, alternatives, or subsequent outcomes."
+      ],
+      "evidence_context_ids": [
+        "edge:635cb9020003537f8227332bb5b57f87",
+        "edge:0ea8ad39ece75738bf4aee30905dca32"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::offered::Event>Event"
+    },
+    {
+      "definition_id": "d13",
+      "semantic_class": "relation_predicate",
+      "raw_label": "offers a possible explanation for",
+      "definition": "Links a proposed explanation event (source) to the event it may explain (target); direction is possible explanation → event. The example presents a wrong-number call as a possibility for a received phone call, not as an established cause.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "They may have called the wrong number.",
+        "Phone call was received."
+      ],
+      "near_miss_distinctions": [
+        "The explanation is explicitly uncertain and must not be treated as a confirmed cause."
+      ],
+      "evidence_context_ids": [
+        "edge:536cb338e1395b45ab08b078d1f443d6"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::offers a possible explanation for::Event>Event"
+    },
+    {
+      "definition_id": "d14",
+      "semantic_class": "relation_predicate",
+      "raw_label": "offers an alternative if the recipient declines the exchange",
+      "definition": "Links an exchange offer (source) to the alternative of passing that offer to another interested person (target), conditional on the recipient declining to promote the page; direction is original offer → conditional alternative.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Please only take one if you're willing to follow or shout us out.",
+        "If not, there's no hard feelings :) but I'd appreciate if you could pass this offer to someone who may be interested."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a generic alternative, this example specifies the condition that the recipient declines the exchange."
+      ],
+      "evidence_context_ids": [
+        "edge:041f93eba59258278b8c801900f79e4d"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::offers an alternative if the recipient declines the exchange::Event>Event"
+    },
+    {
+      "definition_id": "d15",
+      "semantic_class": "relation_predicate",
+      "raw_label": "offers as an alternative",
+      "definition": "Links an initial offer or resolution (source) to another proposed means of resolving the matter (target); direction is initial proposal → alternative. Here, direct deposit that day is the alternative.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "or they could deposit the money directly into her account that day"
+      ],
+      "near_miss_distinctions": [
+        "The target is an alternative proposal, not a stated completed deposit."
+      ],
+      "evidence_context_ids": [
+        "edge:afa3a54e791555dbb1c1f72eaf701a06"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::offers as an alternative::Event>Event"
+    },
+    {
+      "definition_id": "d16",
+      "semantic_class": "relation_predicate",
+      "raw_label": "offers as compensation",
+      "definition": "Links an employment offer (source) to income presented as compensation within it (target); direction is offer → compensation. The example states monthly income of $8,000.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "They offer you a monthly income",
+        "of $8,000.00 dollars"
+      ],
+      "near_miss_distinctions": [
+        "The stated compensation is prospective and is not evidence of payment received."
+      ],
+      "evidence_context_ids": [
+        "edge:da7eefdc704755c893a1bcfa16dc4893"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::offers as compensation::Event>Event"
+    },
+    {
+      "definition_id": "d17",
+      "semantic_class": "relation_predicate",
+      "raw_label": "offers as one alternative",
+      "definition": "Links an offer or proposed resolution (source) to one option among alternatives (target); direction is proposal → one offered alternative. Here the option is sending a check.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "they could send her a check"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a label about the alternatives collectively, this identifies a particular option; it does not say that the check was sent."
+      ],
+      "evidence_context_ids": [
+        "edge:1f840363e494547b85af96289bbd22d3"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::offers as one alternative::Event>Event"
+    },
+    {
+      "definition_id": "d18",
+      "semantic_class": "relation_predicate",
+      "raw_label": "offers as one requested alternative",
+      "definition": "Links a request or inquiry (source) to one option it asks the recipient to choose or provide (target); direction is request → proposed option. The example asks about giving a bank account number as one of two possible ways to receive money.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "She asked if I wanted to give my bank account number or go to a Western Union location"
+      ],
+      "near_miss_distinctions": [
+        "The evidence is a question proposing an option, not confirmation that the recipient chose or provided it."
+      ],
+      "evidence_context_ids": [
+        "edge:cde1319486115000a98a5f45e7f32e1b"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::offers as one requested alternative::Event>Event"
+    },
+    {
+      "definition_id": "d19",
+      "semantic_class": "relation_predicate",
+      "raw_label": "offers as rationale for demand",
+      "definition": "Links a stated rationale (source) to the demand for extra payment it is presented to support (target); direction is rationale → demand. The example connects a shipping claim with an additional-payment demand.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "force you to pay extra again claiming that your puchased product is already shipped"
+      ],
+      "near_miss_distinctions": [
+        "This records a claimed justification, not the truth of the shipping claim or the legitimacy of the demand."
+      ],
+      "evidence_context_ids": [
+        "edge:9002a18fe38453098477f0dfad3f3ec3"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::offers as rationale for demand::Event>Event"
+    },
+    {
+      "definition_id": "d20",
+      "semantic_class": "relation_predicate",
+      "raw_label": "offers as the alternative to providing a bank account number",
+      "definition": "Links the proposal to provide a bank account number (source) to the alternative of going to a Western Union location (target) to receive money; direction is first option → alternative option.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "give my bank account number or go to a Western Union location to receive my money"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a generic option relation, the target is specifically framed as the alternative to providing bank details."
+      ],
+      "evidence_context_ids": [
+        "edge:99e4c10d9c8f5cb7a5e2872ad63ff7e0"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::offers as the alternative to providing a bank account number::Event>Event"
+    },
+    {
+      "definition_id": "d21",
+      "semantic_class": "relation_predicate",
+      "raw_label": "offers content of",
+      "definition": "Links an offer event (source) to the content offered (target); direction is offer → offered content. Here, the content is a token bonus, described as about 20% of the investment.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "they offered a good token bonus",
+        "bonus that as like 20% of the investment"
+      ],
+      "near_miss_distinctions": [
+        "The relation identifies what the offer consists of and does not assert delivery of the bonus."
+      ],
+      "evidence_context_ids": [
+        "edge:21cd594cb5e65e85833be44f21db2e8a"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::offers content of::Event>Event"
+    },
+    {
+      "definition_id": "d22",
+      "semantic_class": "relation_predicate",
+      "raw_label": "offers employment subject to probation",
+      "definition": "Links an employment offer (source) to its condition that employment follows a two-week probation period (target); direction is offer → probation condition.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "offer you a monthly income ,thru employement",
+        "after a 2 week period of being on probation"
+      ],
+      "near_miss_distinctions": [
+        "The probation period is a condition described in the offer, not proof that employment began or probation was completed."
+      ],
+      "evidence_context_ids": [
+        "edge:c9062dc59a1b5c6a98f60ed2bb3f92dd"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::offers employment subject to probation::Event>Event"
+    },
+    {
+      "definition_id": "d23",
+      "semantic_class": "relation_predicate",
+      "raw_label": "offers employment with the stated terms",
+      "definition": "Links an employment offer (source) to the stated pay and work-duration terms (target); direction is offer → employment terms.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "offering employment as an administrative assistant making $620/wk for 3 hours of work"
+      ],
+      "near_miss_distinctions": [
+        "The relation concerns terms communicated with the offer, not employment actually performed or wages paid."
+      ],
+      "evidence_context_ids": [
+        "edge:e6527e45156554d3991c84b5b89f7b60"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::offers employment with the stated terms::Event>Event"
+    },
+    {
+      "definition_id": "d24",
+      "semantic_class": "relation_predicate",
+      "raw_label": "offers help subject to the stated payment condition",
+      "definition": "Links an offer of help (source) to the stated condition that a fee be paid through Money Gram (target); direction is offered help → payment condition. The evidence does not establish that the fee was paid.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "they would help pay for the fee but it had to be paid via Money Gram"
+      ],
+      "near_miss_distinctions": [
+        "The target is a payment condition attached to help, not the payment itself."
+      ],
+      "evidence_context_ids": [
+        "edge:bdf0813b3c6754cabd8259e5dea4d189"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::offers help subject to the stated payment condition::Event>Event"
+    },
+    {
+      "definition_id": "d25",
+      "semantic_class": "relation_predicate",
+      "raw_label": "offers on the basis of conditional provision",
+      "definition": "Links an offer event (source) to the item provision described as conditional on meeting the offer's conditions (target); direction is offer → conditional provision. Here a free case is offered subject to stated conditions, whose details are not fully specified in this instance.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "in exchange for a free iPhone case",
+        "You can visit our website to get one case of your choice free."
+      ],
+      "near_miss_distinctions": [
+        "This captures conditional provision generally; it does not independently identify the specific exchange activity as the condition."
+      ],
+      "evidence_context_ids": [
+        "edge:1019193422385d4eb8e4076784d343bf"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::offers on the basis of conditional provision::Event>Event"
+    },
+    {
+      "definition_id": "d26",
+      "semantic_class": "relation_predicate",
+      "raw_label": "offers the case in exchange for the requested promotion",
+      "definition": "Links the offer of a free case (source) to the requested follow or shoutout (target) as the exchange condition; direction is offer → requested promotional action.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "giving us a follow and/or shoutout on your page in exchange for a free iPhone case."
+      ],
+      "near_miss_distinctions": [
+        "Unlike merely offering an item conditionally, this identifies the requested promotion as the exchange counterpart."
+      ],
+      "evidence_context_ids": [
+        "edge:c0b7fca262c25d28b2379947509a47e9"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::offers the case in exchange for the requested promotion::Event>Event"
+    },
+    {
+      "definition_id": "d27",
+      "semantic_class": "relation_predicate",
+      "raw_label": "offers the proposed sublease",
+      "definition": "Links an offer event (source) to the proposed sublease of the speaker's place (target); direction is offer → proposed sublease.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "offered to sublease my place"
+      ],
+      "near_miss_distinctions": [
+        "The label identifies the proposal's content, not an accepted or completed sublease."
+      ],
+      "evidence_context_ids": [
+        "edge:f175629b1cae5fef901d1f35ccc86e8a"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::offers the proposed sublease::Event>Event"
+    },
+    {
+      "definition_id": "d28",
+      "semantic_class": "relation_predicate",
+      "raw_label": "offers the proposition that a vacation is available at Hyatt",
+      "definition": "Links a vacation offer (source) to the proposition that a vacation at a Hyatt Hotel is available (target); direction is offer → proposition/content.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "offering a vacation to a Hyatt Hotel."
+      ],
+      "near_miss_distinctions": [
+        "The label represents what the offer proposes, not confirmation that a vacation was booked or available."
+      ],
+      "evidence_context_ids": [
+        "edge:2d9bfda8c4345b79b66e05beac224c93"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::offers the proposition that a vacation is available at Hyatt::Event>Event"
+    },
+    {
+      "definition_id": "d29",
+      "semantic_class": "relation_predicate",
+      "raw_label": "offers",
+      "definition": "Links an offer or proposal (source) to the event or proposed arrangement it makes available (target). In the sole example, adding the report cost to the motorcycle price is presented as an available arrangement; the label is too general here to imply acceptance or completion.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "you can add cost of the report to the bike price."
+      ],
+      "near_miss_distinctions": [
+        "This instance supports only a general offer/proposal association; it does not specify the offer's broader scope or whether the proposal was taken."
+      ],
+      "evidence_context_ids": [
+        "edge:791a9fb3917559bf8c9c78e5c06102cc"
+      ],
+      "uncertainty": "high",
+      "context_key": "relation_predicate::offers::Event>Event"
+    },
+    {
+      "definition_id": "d30",
+      "semantic_class": "relation_predicate",
+      "raw_label": "offers_conditional_performance_of",
+      "definition": "Links an offer of assistance or provision (source) to the performance offered (target), with performance conditional on a stated need or request; direction is offer → conditional performance. Examples include assisting if further information is needed and providing files if needed.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "I will be glad to assist if there is further information you require to investigate this matter with us.",
+        "i have all the pdf files if you need them"
+      ],
+      "near_miss_distinctions": [
+        "The relation is an offer to perform conditionally, not a report that the assistance or files were actually provided."
+      ],
+      "evidence_context_ids": [
+        "edge:57ade72a48815ce8b92304acef16e194",
+        "edge:bd8e46f1ef005782b88ce74f689bdac7"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::offers_conditional_performance_of::Event>Event"
+    },
+    {
+      "definition_id": "d31",
+      "semantic_class": "relation_predicate",
+      "raw_label": "offers_to_perform",
+      "definition": "Links an offer event (source) to an action the offeror proposes to perform (target); direction is offer → proposed action. The example is an offer to obtain a lower interest rate for the narrator.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "offered to get me a lower interest rate"
+      ],
+      "near_miss_distinctions": [
+        "The action is proposed, not necessarily performed."
+      ],
+      "evidence_context_ids": [
+        "edge:e544964e58765d57af3fabdc94cae01f"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::offers_to_perform::Event>Event"
+    },
+    {
+      "definition_id": "d32",
+      "semantic_class": "relation_predicate",
+      "raw_label": "office call enabled phone payment",
+      "definition": "Links a call to an office (source) to the phone payment made through that call (target); direction is office call → enabled payment. In this example, the customer called and paid by credit card via phone.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "We called the office and made the payment with my credit card via phone."
+      ],
+      "near_miss_distinctions": [
+        "This describes a procedural enabling connection, not merely that a call and payment occurred at unrelated times."
+      ],
+      "evidence_context_ids": [
+        "edge:9890874f684550b48fb8a4cf486963c2"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::office call enabled phone payment::Event>Event"
+    },
+    {
+      "definition_id": "d33",
+      "semantic_class": "relation_predicate",
+      "raw_label": "omits mention of",
+      "definition": "Links a communication or response event (source) to the subject not mentioned in it (target); direction is communication → omitted subject. Here, the response email makes no mention of the Craigslist listing.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "They make no mention of the Craigslist ad"
+      ],
+      "near_miss_distinctions": [
+        "The relation is omission from the response, not denial or refutation of the Craigslist listing."
+      ],
+      "evidence_context_ids": [
+        "edge:df93cea704c5591cba3d3bb83f3ee1da"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::omits mention of::Event>Event"
+    },
+    {
+      "definition_id": "d34",
+      "semantic_class": "relation_predicate",
+      "raw_label": "ongoing dryer problem prompted call to Sears",
+      "definition": "Links the continuing dryer malfunction (source) to the narrator's subsequent call to Sears asking for another inspection (target); direction is problem → prompted call.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "the dryer was still not working properly. Thinking that something was wrong with the machine itself and not the ducts, I called Sears"
+      ],
+      "near_miss_distinctions": [
+        "The label expresses the narrated reason for the call, not proof that the dryer problem objectively caused it."
+      ],
+      "evidence_context_ids": [
+        "edge:a07cfb9c76a55451aee87f7ab62dece0"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::ongoing dryer problem prompted call to Sears::Event>Event"
+    },
+    {
+      "definition_id": "d35",
+      "semantic_class": "relation_predicate",
+      "raw_label": "ongoing refund effort follows unavailable cancellation option",
+      "definition": "Links discovery that a cancellation option was unavailable (source) to the subsequent ongoing effort to obtain a refund through PayPal (target); direction is unavailable option → later refund effort.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "the option was unavailable",
+        "I am currently working to get my refund through Paypal."
+      ],
+      "near_miss_distinctions": [
+        "The target is an ongoing effort, not an already obtained refund."
+      ],
+      "evidence_context_ids": [
+        "edge:bd2a4e3dd9f255c9b068a71dece0dc3c"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::ongoing refund effort follows unavailable cancellation option::Event>Event"
+    },
+    {
+      "definition_id": "d36",
+      "semantic_class": "relation_predicate",
+      "raw_label": "online error offered as basis for fee allegation",
+      "definition": "Links the reported online computer error (source) to the narrator's allegation concerning cancellation fees (target), which is presented as based on that error; direction is error → stated basis for allegation. This records the narrator's rationale, not an independently established cause or wrongdoing.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "the webpage added a different middle name initial",
+        "fraudulent of the cancellation fees for their online computer errors"
+      ],
+      "near_miss_distinctions": [
+        "The causal connection is attributed to the narrator's allegation and is not verified by this relation."
+      ],
+      "evidence_context_ids": [
+        "edge:80eca84f952d518a9396a7fe163da1c5"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::online error offered as basis for fee allegation::Event>Event"
+    },
+    {
+      "definition_id": "d37",
+      "semantic_class": "relation_predicate",
+      "raw_label": "online viewing presents proposition about people getting scammed",
+      "definition": "Links the narrator's online viewing (source) to the proposition encountered that people were getting scammed (target); direction is viewing → proposition seen. It does not establish the proposition independently.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "when I went online I saw that people were getting scammed"
+      ],
+      "near_miss_distinctions": [
+        "This is a source-of-information relation, not direct evidence that the narrator witnessed the scams."
+      ],
+      "evidence_context_ids": [
+        "edge:fa59384127dd5f7e9705949bfc71f436"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::online viewing presents proposition about people getting scammed::Event>Event"
+    },
+    {
+      "definition_id": "d38",
+      "semantic_class": "relation_predicate",
+      "raw_label": "online_bot_of",
+      "definition": "Links an online bot (source) to the organization it is identified as belonging to or being associated with (target); direction is bot → associated organization. The sole example identifies the bot as Folsom & Co's.",
+      "domain": [
+        "Entity"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "their online bot"
+      ],
+      "near_miss_distinctions": [
+        "The evidence supports association/ownership phrasing only; it does not specify the bot's function or technical relationship."
+      ],
+      "evidence_context_ids": [
+        "edge:e7ca97a45f135076b156ad81b57756c0"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::online_bot_of::Entity>Entity"
+    },
+    {
+      "definition_id": "d39",
+      "semantic_class": "relation_predicate",
+      "raw_label": "opened",
+      "definition": "Links a click event (source) to the page it caused to open or display (target); direction is click → resulting page display. The example says the link took the narrator to a Facebook page.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Clicked the link which took me to a FB page for Tom Charles Sr."
+      ],
+      "near_miss_distinctions": [
+        "In this instance, the label describes a resulting page display, not necessarily a deliberate act of opening a physical object."
+      ],
+      "evidence_context_ids": [
+        "edge:0f9c89e3e34d51e59ae8ac5802b72fd3"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::opened::Event>Event"
+    },
+    {
+      "definition_id": "d40",
+      "semantic_class": "relation_predicate",
+      "raw_label": "opening preceded taking pictures",
+      "definition": "Links opening a shipping container (source) to the later taking of pictures (target); direction is opening → picture-taking, with temporal precedence in the described workflow.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "opened the shipping container, took pictures"
+      ],
+      "near_miss_distinctions": [
+        "The label indicates sequence, not that opening caused or required the pictures."
+      ],
+      "evidence_context_ids": [
+        "edge:989e994e4d105be193c6fef63582a0fd"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::opening preceded taking pictures::Event>Event"
+    },
+    {
+      "definition_id": "d41",
+      "semantic_class": "relation_predicate",
+      "raw_label": "opens the conversation with",
+      "definition": "Links a conversation-initiation event (source) to the greeting or opening content with which the conversation begins (target); direction is conversation opening → greeting. Here, contact through Facebook Messenger begins with “Hello, How are you?”",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "I was contacted by the scammer through FB Messenger",
+        "The conversation began with Hello, How are you?"
+      ],
+      "near_miss_distinctions": [
+        "This identifies the beginning content of the conversation, not necessarily who sent every subsequent message."
+      ],
+      "evidence_context_ids": [
+        "edge:2c646780a9cf5a7b9c2e5541246cb13f"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::opens the conversation with::Event>Event"
+    },
+    {
+      "definition_id": "d42",
+      "semantic_class": "relation_predicate",
+      "raw_label": "operator hung up after giving directive",
+      "definition": "Links the operator's directive to hang up/get off the line (source) to the operator ending the call (target); direction is directive → subsequent hang-up.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "the operator said if I was not going to verify my identity then I needed to \"Get off my line\" and he hung up."
+      ],
+      "near_miss_distinctions": [
+        "The source is the directive, not the narrator's refusal, and the target is the operator's actual hang-up."
+      ],
+      "evidence_context_ids": [
+        "edge:5ce2064c2d3c5da3a0f9792288f8d1c9"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::operator hung up after giving directive::Event>Event"
+    },
+    {
+      "definition_id": "d43",
+      "semantic_class": "relation_predicate",
+      "raw_label": "operator responded to narrator's refusal with conditional directive",
+      "definition": "Links the narrator's refusal or discomfort about verification (source) to the operator's conditional directive to get off the line if verification would not occur (target); direction is refusal → response.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "When I said that I was not comfortable doing that, the operator said if I was not going to verify my identity then I needed to \"Get off my line\""
+      ],
+      "near_miss_distinctions": [
+        "This captures the response to the refusal; unlike the related hang-up label, it does not itself describe the call ending."
+      ],
+      "evidence_context_ids": [
+        "edge:e3a28f097ab055f4bb1ef9b2ddd593fa"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::operator responded to narrator's refusal with conditional directive::Event>Event"
+    },
+    {
+      "definition_id": "d44",
+      "semantic_class": "relation_predicate",
+      "raw_label": "operators ask customers to pay in connection with the remote-session activity",
+      "definition": "Links remote-session activity (source) to operators' requests that customers pay (target), describing payment requests as part of that interaction; direction is remote-session activity → associated request to pay. The example is an allegation about a pattern of conduct.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "they scam lot of customers by remote session ask them to pay by check"
+      ],
+      "near_miss_distinctions": [
+        "The relation describes the narrator's reported association, not an independently verified practice."
+      ],
+      "evidence_context_ids": [
+        "edge:10872634b41e54bf89d081fc4515baae"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::operators ask customers to pay in connection with the remote-session activity::Event>Event"
+    },
+    {
+      "definition_id": "d45",
+      "semantic_class": "relation_predicate",
+      "raw_label": "order associated with expenditure",
+      "definition": "Links an order event (source) to an expenditure associated with it (target); direction is order → expenditure. In the examples, $90 spent is associated with quilt orders, but its division among orders is unspecified.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "I ordered a second quilt 3 days later",
+        "I spent $90",
+        "I decided to order one"
+      ],
+      "near_miss_distinctions": [
+        "The relation does not specify allocation of a total expenditure to an individual order."
+      ],
+      "evidence_context_ids": [
+        "edge:489e6fe5c2b65448aa288606458fd67d",
+        "edge:d91671edd8bc5221a738e1d4e7b89716"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::order associated with expenditure::Event>Event"
+    },
+    {
+      "definition_id": "d46",
+      "semantic_class": "relation_predicate",
+      "raw_label": "order placement preceded receipt of order number",
+      "definition": "Links placement of an order (source) to the subsequent receipt of an order number (target); direction is order placement → receipt of number.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Placed an order on website for a product that they advertised. Received an order number"
+      ],
+      "near_miss_distinctions": [
+        "Receipt of an order number is not the same as confirmation of fulfillment or shipment."
+      ],
+      "evidence_context_ids": [
+        "edge:df55696c4d495e49915d7c911c68b3a3"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::order placement preceded receipt of order number::Event>Event"
+    },
+    {
+      "definition_id": "d47",
+      "semantic_class": "relation_predicate",
+      "raw_label": "order placement precedes the reported charge",
+      "definition": "Links an order placement (source) to the charge reported in the account of that purchase (target); direction is order → charge, as narrated. The evidence does not give more detailed transaction timing.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "I placed an order May 1, 2019 for a dog collar. I was charged $59.94."
+      ],
+      "near_miss_distinctions": [
+        "This captures narrated sequence and association, not necessarily a measured interval or processing chronology."
+      ],
+      "evidence_context_ids": [
+        "edge:6387e78c83de516cb1e2925fca861835"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::order placement precedes the reported charge::Event>Event"
+    },
+    {
+      "definition_id": "d48",
+      "semantic_class": "relation_predicate",
+      "raw_label": "order placement precedes the seller taking the money",
+      "definition": "Links placement of an order (source) to the seller's taking of the money associated with it (target); direction is order → taking payment, as reported.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Placed an order for two products. They took my money"
+      ],
+      "near_miss_distinctions": [
+        "The label does not specify whether the money was taken immediately or by what payment mechanism."
+      ],
+      "evidence_context_ids": [
+        "edge:e71587fd866d5eb79482747c63af4721"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::order placement precedes the seller taking the money::Event>Event"
+    },
+    {
+      "definition_id": "d49",
+      "semantic_class": "relation_predicate",
+      "raw_label": "order preceded nonreceipt",
+      "definition": "Links an order event (source) to a later period or report of not receiving the ordered item (target); direction is order → nonreceipt. The example reports no item after a couple of weeks.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "I ordered one along with extra letters",
+        "A couple weeks went by and I hadn't received the item."
+      ],
+      "near_miss_distinctions": [
+        "Nonreceipt is a reported outcome and does not by itself establish permanent non-delivery."
+      ],
+      "evidence_context_ids": [
+        "edge:3322cf5b84ef5dc6abcff654940d613d"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::order preceded nonreceipt::Event>Event"
+    },
+    {
+      "definition_id": "d50",
+      "semantic_class": "relation_predicate",
+      "raw_label": "order preceded order confirmation",
+      "definition": "Links placing an order (source) to the later sending of its confirmation (target); direction is order → confirmation.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "I placed an order at the beginning of December",
+        "I was sent confirmation"
+      ],
+      "near_miss_distinctions": [
+        "The relation concerns confirmation being sent, not whether the order was fulfilled."
+      ],
+      "evidence_context_ids": [
+        "edge:089fc2cba5645b629b3169295a348d0f"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::order preceded order confirmation::Event>Event"
+    },
+    {
+      "definition_id": "d51",
+      "semantic_class": "relation_predicate",
+      "raw_label": "order preceded shipping information",
+      "definition": "Links an order event (source) to the later sending of shipping information (target); direction is order → shipping information.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "I placed an order",
+        "I was sent confirmation and shipping"
+      ],
+      "near_miss_distinctions": [
+        "Shipping information being sent does not establish that the product shipped."
+      ],
+      "evidence_context_ids": [
+        "edge:4f0c93403fd2510c927c60d2ad06afdc"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::order preceded shipping information::Event>Event"
+    },
+    {
+      "definition_id": "d52",
+      "semantic_class": "relation_predicate",
+      "raw_label": "order preceded the charge associated with it",
+      "definition": "Links an order event (source) to the charge associated with that order (target); direction is order → charge. The evidence narrates the order before a credit-card charge in July.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "the Havaianas I ordered",
+        "They charged my credit card in July"
+      ],
+      "near_miss_distinctions": [
+        "This is a temporal and transactional association; it does not specify the charge amount or exact placement date."
+      ],
+      "evidence_context_ids": [
+        "edge:263ab896b2af56dca3e12f919d233664"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::order preceded the charge associated with it::Event>Event"
+    },
+    {
+      "definition_id": "d53",
+      "semantic_class": "relation_predicate",
+      "raw_label": "order preceded the period of nonreceipt",
+      "definition": "Links an order event (source) to the subsequent period during which the ordered quilt had not been received (target); direction is order → nonreceipt period.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "After 2 months & not receiving the quilt",
+        "immediately ordered"
+      ],
+      "near_miss_distinctions": [
+        "The target is an interval of nonreceipt, not necessarily a final determination that the item would never arrive."
+      ],
+      "evidence_context_ids": [
+        "edge:8ef847514c7252eeace5c13a1d70446b"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::order preceded the period of nonreceipt::Event>Event"
+    },
+    {
+      "definition_id": "d54",
+      "semantic_class": "relation_predicate",
+      "raw_label": "order precedes nonreceipt by Christmas",
+      "definition": "Links an order for a Christmas gift (source) to the reported nonreceipt by Christmas (target); direction is order → deadline-specific nonreceipt.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "I decided to order one for my aunt for Christmas.",
+        "I still have not received my quotes by Christmas"
+      ],
+      "near_miss_distinctions": [
+        "The time qualification “by Christmas” is part of this usage; it does not necessarily imply permanent nonreceipt."
+      ],
+      "evidence_context_ids": [
+        "edge:d2d4cf7589ab561086cb4ffad633b17a"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::order precedes nonreceipt by Christmas::Event>Event"
+    },
+    {
+      "definition_id": "d55",
+      "semantic_class": "relation_predicate",
+      "raw_label": "order precedes nonreceipt",
+      "definition": "Links an order event (source) to a reported failure to receive the ordered item (target); direction is order → nonreceipt. The instance is a general statement that a quilt was ordered and not received.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "I ordered a quilt and did not receive it."
+      ],
+      "near_miss_distinctions": [
+        "Unlike variants specifying a duration or deadline, this label states nonreceipt without further timing detail."
+      ],
+      "evidence_context_ids": [
+        "edge:6d1b77eee6965ef5858a0ffeb2d60b78"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::order precedes nonreceipt::Event>Event"
+    },
+    {
+      "definition_id": "d56",
+      "semantic_class": "relation_predicate",
+      "raw_label": "order process includes submitting payment and address information",
+      "definition": "Links an order-process event (source) to entering credit-card and home-address information as a component of that process (target); direction is order process → information submission. It does not assert a separate payment outcome or shipment.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "ordered 8 items typed my credit card information and home address"
+      ],
+      "near_miss_distinctions": [
+        "The target is information entry within ordering, not necessarily successful payment processing."
+      ],
+      "evidence_context_ids": [
+        "edge:1ef406a76a2a57a998b6862aa77a9ea3"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::order process includes submitting payment and address information::Event>Event"
+    },
+    {
+      "definition_id": "d57",
+      "semantic_class": "relation_predicate",
+      "raw_label": "order remained unfulfilled as of today",
+      "definition": "Links an order (source) to its still-unfulfilled status as of the narrator's present reference time (target); direction is order → reported outstanding outcome. Here, the quilt had not arrived by “today.”",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "ordered it back the end of November and as of today,  NO QUILT"
+      ],
+      "near_miss_distinctions": [
+        "This is a status reported at a particular time, not a claim about the eventual outcome."
+      ],
+      "evidence_context_ids": [
+        "edge:70d367d4971d57c89e5fb848deafb775"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::order remained unfulfilled as of today::Event>Event"
+    },
+    {
+      "definition_id": "d58",
+      "semantic_class": "relation_predicate",
+      "raw_label": "order submission was prerequisite for requested order number",
+      "definition": "Links submission of the purchase (source) to the requested provision of an order number (target), with submission stated as a prerequisite; direction is purchase submission → condition for order-number request.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "give them the order number once I had submitted my purchase"
+      ],
+      "near_miss_distinctions": [
+        "The relation describes a stated prerequisite and request, not proof that an order number was provided."
+      ],
+      "evidence_context_ids": [
+        "edge:837a88dc6f71555484e8725e9badacad"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::order submission was prerequisite for requested order number::Event>Event"
+    },
+    {
+      "definition_id": "d59",
+      "semantic_class": "relation_predicate",
+      "raw_label": "order was charged to payment instrument",
+      "definition": "Links an order event (source) to the charge for it on a payment instrument (target); direction is order → charge. The instance specifically says the credit card was charged for the quilt.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "I promptly ordered this quilt",
+        "My credit card was charged $64.90 for the quilt"
+      ],
+      "near_miss_distinctions": [
+        "This ties a charge to an order; it is not merely an order followed by an unrelated account charge."
+      ],
+      "evidence_context_ids": [
+        "edge:ee8dab36a9e95ed28fe9482384e1384c"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::order was charged to payment instrument::Event>Event"
+    },
+    {
+      "definition_id": "d60",
+      "semantic_class": "relation_predicate",
+      "raw_label": "order was later reported not to have arrived",
+      "definition": "Links an order placement (source) to a later report that the ordered item had not arrived (target); direction is order → later nonarrival report.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "I placed an order",
+        "when it didn’t arrived"
+      ],
+      "near_miss_distinctions": [
+        "This concerns a later report of nonarrival, not an assertion that the item never arrived afterward."
+      ],
+      "evidence_context_ids": [
+        "edge:a0627d07fa8253679d59685531b1bb20"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::order was later reported not to have arrived::Event>Event"
+    },
+    {
+      "definition_id": "d61",
+      "semantic_class": "relation_predicate",
+      "raw_label": "order was not followed by a confirmation being sent",
+      "definition": "Links an order or purchase event (source) to the reported absence of a sent confirmation (target); direction is order → missing confirmation. The label expresses that no confirmation was sent, not a later confirmation.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Placed an order for two products.",
+        "sent no confirmation of order or purchase"
+      ],
+      "near_miss_distinctions": [
+        "Unlike “order preceded order confirmation,” this instance specifically records that confirmation was not sent."
+      ],
+      "evidence_context_ids": [
+        "edge:82ab4d2d58315b368f14e205fec00c43"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::order was not followed by a confirmation being sent::Event>Event"
+    },
+    {
+      "definition_id": "d62",
+      "semantic_class": "relation_predicate",
+      "raw_label": "order_was_not_fulfilled_by_shipment",
+      "definition": "Links an order (source) to its reported failure to be fulfilled through shipment of the product (target); direction is order → nonfulfillment by shipment. The order had been processed, but the product was never shipped according to the report.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "They processed my order",
+        "never shipped the product"
+      ],
+      "near_miss_distinctions": [
+        "This specifies shipment failure, rather than nonreceipt with the shipping status unknown."
+      ],
+      "evidence_context_ids": [
+        "edge:be9cf3959cb25d2e862679544774faa5"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::order_was_not_fulfilled_by_shipment::Event>Event"
+    },
+    {
+      "definition_id": "d63",
+      "semantic_class": "relation_predicate",
+      "raw_label": "ordered before telling",
+      "definition": "Links a friend's order event (source) to the friend's later telling the narrator about free shipping (target); direction is ordering → telling.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "My best friend ordered one, and told me that shipping was also free"
+      ],
+      "near_miss_distinctions": [
+        "The label expresses sequence, not that the telling caused the order."
+      ],
+      "evidence_context_ids": [
+        "edge:df2ead542b5a5bdc8008c5c6c25d2457"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::ordered before telling::Event>Event"
+    },
+    {
+      "definition_id": "d64",
+      "semantic_class": "relation_predicate",
+      "raw_label": "ordered goods were never received",
+      "definition": "Links the ordering of goods (source) to the reported continuing nonreceipt of those goods (target); direction is order → nonreceipt. The instance concerns two hats ordered on April 25, 2018.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "I ordered 2 hats on April 25, 2018.  I have never received the hats"
+      ],
+      "near_miss_distinctions": [
+        "The target is specifically a report of never receiving the ordered goods, not merely delayed receipt."
+      ],
+      "evidence_context_ids": [
+        "edge:4d4a20b44d595ca3b3d298fce38c8c46"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::ordered goods were never received::Event>Event"
+    },
+    {
+      "definition_id": "d65",
+      "semantic_class": "relation_predicate",
+      "raw_label": "ordered item subsequently arrived",
+      "definition": "Links an order event (source) to the later arrival of the item ordered (target); direction is order → arrival. The pillow ordered in November came in January.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "November 14th we ordered a pillow",
+        "Unfortunately, it came in January."
+      ],
+      "near_miss_distinctions": [
+        "Unlike nonreceipt labels, this instance reports eventual arrival after a delay."
+      ],
+      "evidence_context_ids": [
+        "edge:986bd3099dc757dfa226da5f5b2a0190"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::ordered item subsequently arrived::Event>Event"
+    },
+    {
+      "definition_id": "d66",
+      "semantic_class": "relation_predicate",
+      "raw_label": "ordered tags were never received",
+      "definition": "Links an order for tags (source) to the report that the tags were never received (target); direction is order → nonreceipt.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Also we ordered 2 cat tags.",
+        "we never received the cat tags."
+      ],
+      "near_miss_distinctions": [
+        "The nonreceipt concerns the tags, distinct from the pillow in the same broader account."
+      ],
+      "evidence_context_ids": [
+        "edge:767d1ed5ddce56ea917e870d9b550693"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::ordered tags were never received::Event>Event"
+    },
+    {
+      "definition_id": "d67",
+      "semantic_class": "relation_predicate",
+      "raw_label": "overlapped discovery that the money was gone",
+      "definition": "Links a checkout event (source) to the concurrent discovery that the gift-card money was gone (target); direction is checkout → overlapping discovery. The money was gone by the time checkout occurred.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "By the time I got to the store and was checking out the money was gone."
+      ],
+      "near_miss_distinctions": [
+        "The relation indicates temporal overlap/co-occurrence, not that checkout caused the money to disappear."
+      ],
+      "evidence_context_ids": [
+        "edge:ede2ebaaad595830917e32b932a2718f"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::overlapped discovery that the money was gone::Event>Event"
+    },
+    {
+      "definition_id": "d68",
+      "semantic_class": "relation_predicate",
+      "raw_label": "overlapped with repeated contacts during the unresolved period",
+      "definition": "Links the unresolved loan-correction period (source) to repeated weekly contacts occurring during it (target); direction is unresolved period → overlapping contacts. The account says the loan remained uncorrected for almost two months while contact occurred every week.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "almost 2 months later our loan has not been corrected",
+        "We've contracted this company every week for these 2 months"
+      ],
+      "near_miss_distinctions": [
+        "The relation asserts temporal overlap, not that the repeated contacts caused the unresolved state."
+      ],
+      "evidence_context_ids": [
+        "edge:92c1272924d45bb69dc316f8f6311e32"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::overlapped with repeated contacts during the unresolved period::Event>Event"
+    },
+    {
+      "definition_id": "d69",
+      "semantic_class": "relation_predicate",
+      "raw_label": "overlapped with review of prior call notes",
+      "definition": "Links the customer's explanation of an issue (source) to a representative's review of prior call notes occurring during that explanation (target); direction is explanation → overlapping review.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "I tried to explain",
+        "she looked into the notes that the last rep had put in on our previous call"
+      ],
+      "near_miss_distinctions": [
+        "The relation indicates the two activities occurred at the same time, not that one caused the other."
+      ],
+      "evidence_context_ids": [
+        "edge:7a0a60563cba5542b293514c8e3ad6c4"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::overlapped with review of prior call notes::Event>Event"
+    },
+    {
+      "definition_id": "d70",
+      "semantic_class": "relation_predicate",
+      "raw_label": "overlapped with reviewing the account online",
+      "definition": "Links reviewing phone information (source) to the narrator's concurrent review of the account online (target); direction is first review → overlapping online account review.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "look on the screen of my phone",
+        "at the same time I was reviewing my account on line with Center Point Energy"
+      ],
+      "near_miss_distinctions": [
+        "The relation is temporal overlap, not a causal or evidential connection between the two reviews."
+      ],
+      "evidence_context_ids": [
+        "edge:662ee2c373765f6badd41d682b2e4548"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::overlapped with reviewing the account online::Event>Event"
+    },
+    {
+      "definition_id": "d71",
+      "semantic_class": "relation_predicate",
+      "raw_label": "overlapped with the text sent at the end of the texting period",
+      "definition": "Links the approximately two-week texting period (source) to a text sent near its end (target); direction is texting period → overlapping text event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "We texted for about two weeks, when he sent me a text"
+      ],
+      "near_miss_distinctions": [
+        "The text occurs within or at the end of the period; the evidence does not establish exact timing beyond that."
+      ],
+      "evidence_context_ids": [
+        "edge:7814ea45bb4256799ca257f39e22bcdb"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::overlapped with the text sent at the end of the texting period::Event>Event"
+    },
+    {
+      "definition_id": "d72",
+      "semantic_class": "relation_predicate",
+      "raw_label": "overlapped with",
+      "definition": "Links a broadly described event (source) to another event occurring in the same time or situational interval (target). The examples range from van driving in the context of an approach, to conversation during application of a mixture, and dialogue boxes appearing while research was underway; the exact overlap relation is underspecified.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The scammers approached me in a parking lot. They were driving a van",
+        "began to apply the \"professional mixture\"",
+        "kept talking to me as if to distract me from what was going on",
+        "While researching this company and if they were truly BBB accreditated dialogue boxes appeared on my phone"
+      ],
+      "near_miss_distinctions": [
+        "The examples do not establish a more specific causal relation; preserve this as temporal or situational co-occurrence."
+      ],
+      "evidence_context_ids": [
+        "edge:28cb9fa4d4505688ace8dcc16b72b2a1",
+        "edge:3bbeb988b0b65e78ba5ee7176246eabe",
+        "edge:61d473a14cf55a329192e8d2dce3e657"
+      ],
+      "uncertainty": "high",
+      "context_key": "relation_predicate::overlapped with::Event>Event"
+    }
+  ]
+}

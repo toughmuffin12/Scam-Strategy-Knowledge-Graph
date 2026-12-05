@@ -1,0 +1,1141 @@
+{
+  "definitions": [
+    {
+      "definition_id": "event_type::website_state::",
+      "semantic_class": "event_type",
+      "raw_label": "website_state",
+      "definition": "A reported condition or feature of a website, such as being under construction, displaying pop-ups, or not prompting users for information. This label covers varied states and does not by itself imply that the site is unavailable.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "it says its under construction",
+        "contains a lot of pop-ups",
+        "does not have any prompts"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish from website_status or website_unavailability, which concern whether a site is active or reachable."
+      ],
+      "evidence_context_ids": [
+        "event:5ba6227778e65925b583f52339227f22",
+        "event:bd6dfa8530bc5346a9c0ff9e6eb03214",
+        "event:abbee54f3b5c5d20a907eea9abe1dc32"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::website_state::"
+    },
+    {
+      "definition_id": "event_type::website_status::",
+      "semantic_class": "event_type",
+      "raw_label": "website_status",
+      "definition": "A report that a website is currently operating, down, gone, or taken down; it describes availability or continued existence at a stated time.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "still up and running",
+        "is now down",
+        "their website is gone",
+        "still active",
+        "their site is taken down"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish from website_state, which can describe site features without indicating availability, and website_takedown, which describes a request or action to remove a site."
+      ],
+      "evidence_context_ids": [
+        "event:b6b3f68f0e805a7f8e9a0c65fcc4d289",
+        "event:38b4d95ef45051cfa1b7ede1c00273d7",
+        "event:aed5896980ad58759f570bd5dc081687",
+        "event:51300efa901c52fabe05ca94b2bf6d90",
+        "event:efb1c7a3ca8a5c16afe4080c02b6618f"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::website_status::"
+    },
+    {
+      "definition_id": "event_type::website_takedown::",
+      "semantic_class": "event_type",
+      "raw_label": "website_takedown",
+      "definition": "A request or wish that a website be taken offline or removed. The observed examples do not establish that the requested removal occurred.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "pull them offline",
+        "take down his website"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish from website_status and website_unavailability, which report an existing site condition rather than a request for removal."
+      ],
+      "evidence_context_ids": [
+        "event:d037ccc28c295bf396ddb9725a7a67ec",
+        "event:37ac4848eff65889aae336cff319be94"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::website_takedown::"
+    },
+    {
+      "definition_id": "event_type::website_testimonials::",
+      "semantic_class": "event_type",
+      "raw_label": "website_testimonials",
+      "definition": "A report evaluating or describing testimonials appearing on a website, including their content or quality.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "the supposed testimonials on the website are vague, poorly written"
+      ],
+      "near_miss_distinctions": [
+        "This concerns website testimonial content, not the act of visiting a website or the website's operating status."
+      ],
+      "evidence_context_ids": [
+        "event:c90a51e2294454549fdb9a91f83df602"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::website_testimonials::"
+    },
+    {
+      "definition_id": "event_type::website_unavailability::",
+      "semantic_class": "event_type",
+      "raw_label": "website_unavailability",
+      "definition": "A report that a website became unavailable, remained down, was gone, or had been taken down.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "the website went down for a long time",
+        "there website is gone",
+        "their site has been taken down"
+      ],
+      "near_miss_distinctions": [
+        "Compared with website_status, these examples emphasize inability to access or continued absence; they do not identify who caused it."
+      ],
+      "evidence_context_ids": [
+        "event:fbc0709d0639546c9839a6d161a83627",
+        "event:5ce734599ff255cf8b4ec18740ccec5c",
+        "event:1ce3398981f7587c90bb624ef4e82303"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::website_unavailability::"
+    },
+    {
+      "definition_id": "event_type::website_update_status::",
+      "semantic_class": "event_type",
+      "raw_label": "website_update_status",
+      "definition": "A report about whether or when a website has been updated, including a stated period without updates.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "has not updated their website since December 7, 2018"
+      ],
+      "near_miss_distinctions": [
+        "Concerns recency of site updates, not whether the site is reachable or active."
+      ],
+      "evidence_context_ids": [
+        "event:bbab43c1382c5878bda7734594328c46"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::website_update_status::"
+    },
+    {
+      "definition_id": "event_type::website_visit::",
+      "semantic_class": "event_type",
+      "raw_label": "website_visit",
+      "definition": "An actual or described act of going to or visiting a website, sometimes for a stated purpose. One instance is merely an instruction to go to a site and does not establish that a visit occurred.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "I went to their website",
+        "I was lead to the website Alesift",
+        "Went to the website to contact the merchant"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish from website_visit_request, which records a request to visit without a reported visit."
+      ],
+      "evidence_context_ids": [
+        "event:724b107332095df887a172bc94f82711",
+        "event:daa29ff9c6a354adb5bed70c0acd951c",
+        "event:36ddaa32fb64563db8d1c07e36355aff",
+        "event:29b074e5653650219b1e0c73886b16a7",
+        "event:b61665aa19755b8da3dcc756a17d1b47"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::website_visit::"
+    },
+    {
+      "definition_id": "event_type::website_visit_request::",
+      "semantic_class": "event_type",
+      "raw_label": "website_visit_request",
+      "definition": "A request or instruction for someone to visit a website, without evidence in the instance that the visit occurred.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "They asked me to visit vincheckelites.com"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish from website_visit, which describes an actual visit."
+      ],
+      "evidence_context_ids": [
+        "event:810903b50dc05499a0f69983de8fe699"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::website_visit_request::"
+    },
+    {
+      "definition_id": "event_type::willingness::",
+      "semantic_class": "event_type",
+      "raw_label": "willingness",
+      "definition": "A person's stated or attributed readiness to do an action; willingness does not establish that the action occurred.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "he was willing to FaceTime"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish from performance of the offered action, which is not established here."
+      ],
+      "evidence_context_ids": [
+        "event:dc63e07349e55648bc71a0b34757f838"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::willingness::"
+    },
+    {
+      "definition_id": "event_type::willingness_to_provide_media::",
+      "semantic_class": "event_type",
+      "raw_label": "willingness_to_provide_media",
+      "definition": "A person's willingness to send photos or videos, without asserting that the media was actually sent.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "more than willing to send multiple photos, videos"
+      ],
+      "near_miss_distinctions": [
+        "More specific than willingness generally; distinguish readiness to send from completed sending."
+      ],
+      "evidence_context_ids": [
+        "event:557f53d6ca815a1abc5d2bf659f60f8a"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::willingness_to_provide_media::"
+    },
+    {
+      "definition_id": "event_type::winner_claim::",
+      "semantic_class": "event_type",
+      "raw_label": "winner_claim",
+      "definition": "A communicated claim that a recipient was selected as a winner or won a stated prize; the claim's truth is not established by the report.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "You are one of our lucky random winner",
+        "You won $3000",
+        "you won $5,000"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish from winner_selection, which focuses on the assertion of having been picked, and winning, which is the communicated proposition that a win occurred."
+      ],
+      "evidence_context_ids": [
+        "event:8e2bafd06cbf559f877c9fbea1aff618",
+        "event:a0db7bd064ca501d9c5988cb36b1f235"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::winner_claim::"
+    },
+    {
+      "definition_id": "event_type::winner_selection::",
+      "semantic_class": "event_type",
+      "raw_label": "winner_selection",
+      "definition": "An attributed statement that a person or group was picked or selected as a winner; the selection is not independently verified.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "we were picked as a winner"
+      ],
+      "near_miss_distinctions": [
+        "Narrowly concerns being picked; broader winner claims may also assert a prize or monetary win."
+      ],
+      "evidence_context_ids": [
+        "event:f50cc95e621f513bb35cf4325f798884"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::winner_selection::"
+    },
+    {
+      "definition_id": "event_type::winning::",
+      "semantic_class": "event_type",
+      "raw_label": "winning",
+      "definition": "The content of a claim or proposition that someone has won a prize, money, or an award; the narrative does not establish that the win actually occurred.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "she had won $2.6 million",
+        "I have won a consumer sweepstakes",
+        "you have won Publisher Clearing house and a car"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish from winner_selection, which specifically asserts that someone was picked, and winning_numbers_claim, which concerns a claim about lottery numbers."
+      ],
+      "evidence_context_ids": [
+        "event:b9671ff801a157258911852ef39dd78c",
+        "event:ccc64df4d6ba5914b2fa2aa06f1352ad",
+        "event:79b6886024db5649b70ebb608689087f",
+        "event:057ce267a45057d39ea9e7f64a68688b"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::winning::"
+    },
+    {
+      "definition_id": "event_type::winning_numbers_claim::",
+      "semantic_class": "event_type",
+      "raw_label": "winning_numbers_claim",
+      "definition": "A written claim that a lottery slip or ticket associated with a recipient produced specified winning numbers.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "drew the lucky winning numbers 0824317596"
+      ],
+      "near_miss_distinctions": [
+        "Unlike winning, this specifically concerns a claim about number results and an associated lottery slip."
+      ],
+      "evidence_context_ids": [
+        "event:35c64547a33257a1ab10d9b9b96dedac"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::winning_numbers_claim::"
+    },
+    {
+      "definition_id": "event_type::wire_funds::",
+      "semantic_class": "event_type",
+      "raw_label": "wire_funds",
+      "definition": "An instruction or proposed action to wire funds; the example does not establish that the transfer was made.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "wire the funds less 300.00"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish from wire_transfer, which includes descriptions of transfers as transactions or proposed transfers."
+      ],
+      "evidence_context_ids": [
+        "event:07ff893a9ff65cbdb236e16ed33d2e8c"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::wire_funds::"
+    },
+    {
+      "definition_id": "event_type::wire_reversal_attempt::",
+      "semantic_class": "event_type",
+      "raw_label": "wire_reversal_attempt",
+      "definition": "An attempt to reverse a wire transfer, with no evidence that reversal succeeded.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "currently trying to reverse the wire transfer"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish from wire_transfer, which concerns sending or proposing a transfer rather than trying to undo one."
+      ],
+      "evidence_context_ids": [
+        "event:6c334e3d54a4527cbaae3db15e379f05"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::wire_reversal_attempt::"
+    },
+    {
+      "definition_id": "event_type::wire_transfer::",
+      "semantic_class": "event_type",
+      "raw_label": "wire_transfer",
+      "definition": "A wire transfer of money, including completed transfers, proposed or requested transfers, and transfers mentioned as a condition. Completion is not entailed by the label in these instances.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "wire them back the amount of 850",
+        "wire $300.00 by Western Union",
+        "wire transfer from bank to bank"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish from wire_reversal_attempt, which concerns trying to reverse a transfer; distinguish from wire_funds, whose example is specifically an instruction."
+      ],
+      "evidence_context_ids": [
+        "event:03356ed116435efca6dd7709a06a2135",
+        "event:48f724eeb12f5ffbb31cad8ae3c34846",
+        "event:30a69631215f51548aca0726d73338d8",
+        "event:b1dc73bc5e1b5f67b931c8c265d7fd63",
+        "event:489ae3becda05935ba6dad49facf628b",
+        "event:4984cb653eb357d5a026895ce4add86e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::wire_transfer::"
+    },
+    {
+      "definition_id": "event_type::wish::",
+      "semantic_class": "event_type",
+      "raw_label": "wish",
+      "definition": "An expression of hope or desire for a possible outcome.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Hopefully no one else gets suckered"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish from wish_to_stop, which specifically expresses a desire that a party be stopped."
+      ],
+      "evidence_context_ids": [
+        "event:fa011fe794ac596b90e40d6aaa359c6d"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::wish::"
+    },
+    {
+      "definition_id": "event_type::wish_to_stop::",
+      "semantic_class": "event_type",
+      "raw_label": "wish_to_stop",
+      "definition": "An expression of desire that a person or organization be stopped; no stopping action is thereby asserted.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "I wish they could be stopped"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a request or completed intervention, this records a wish only."
+      ],
+      "evidence_context_ids": [
+        "event:672b54e5a1b75fd098d3af934ab0033c"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::wish_to_stop::"
+    },
+    {
+      "definition_id": "event_type::wish_writing::",
+      "semantic_class": "event_type",
+      "raw_label": "wish_writing",
+      "definition": "Writing down or stating wishes on a paper, described as a requested action whose completion is not established.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "stated 3 wishes on a paper"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish from wish, which is an expressed desire rather than the act of recording wishes."
+      ],
+      "evidence_context_ids": [
+        "event:092c5228314f569286f6b1240b7653ad"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::wish_writing::"
+    },
+    {
+      "definition_id": "event_type::withdrawal::",
+      "semantic_class": "event_type",
+      "raw_label": "withdrawal",
+      "definition": "Removal of money or assets from an account, including money taken out by another party, by the narrator, or as a requested or reported action. The examples vary in agency and completion.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "withdrawn from my account",
+        "they took more out",
+        "had me withdraw it",
+        "emptied my account"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish from withdrawal_attempt, which explicitly marks an attempt without asserting completion, and withdrawal_confirmation, which concerns confirmation of a withdrawal."
+      ],
+      "evidence_context_ids": [
+        "event:099174dc25ff5f0bbaf306aa417aa517",
+        "event:55b68112a0f55a1c9ce6715f2e0fb015",
+        "event:8db612b8bcf75695b67a1e3fe794ca70",
+        "event:a73348c56dba52bd979782c3036412da",
+        "event:cbc32a8a7b6a53768828761f29a00850",
+        "event:a2e548beeb53517f8d5dd7dbcc7532f4",
+        "event:ae46246246695fba9efc7bce4ccac5ca",
+        "event:e5b7f62abcac56b9862634ad97897d2c"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::withdrawal::"
+    },
+    {
+      "definition_id": "event_type::withdrawal_attempt::",
+      "semantic_class": "event_type",
+      "raw_label": "withdrawal_attempt",
+      "definition": "An effort to withdraw assets, with completion not asserted.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "when I tried to withdraw all my coins"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish from withdrawal, which may describe a completed removal."
+      ],
+      "evidence_context_ids": [
+        "event:05894d03b0a650f5bd5d0d6abfedb6c4"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::withdrawal_attempt::"
+    },
+    {
+      "definition_id": "event_type::withdrawal_confirmation::",
+      "semantic_class": "event_type",
+      "raw_label": "withdrawal_confirmation",
+      "definition": "A report about the confirmation process for withdrawals, including its duration or reliability.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "it takes weeks to confirm! and it fails all the time"
+      ],
+      "near_miss_distinctions": [
+        "Concerns confirmation of a withdrawal, not the withdrawal transaction itself."
+      ],
+      "evidence_context_ids": [
+        "event:38ae3a486a075952859af2ed5cb5f0bb"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::withdrawal_confirmation::"
+    },
+    {
+      "definition_id": "event_type::withholding information::",
+      "semantic_class": "event_type",
+      "raw_label": "withholding information",
+      "definition": "A party does not provide detailed information pending a condition, here the narrator's identity verification. The label describes non-disclosure in that exchange, not necessarily a refusal without cause.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "would not give me detailed information until I verified my identity"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish from withholding_evidence, which concerns not providing proof, and from instances where the narrator rather than the other party withholds information."
+      ],
+      "evidence_context_ids": [
+        "event:e8d539140e385df48c8aed9e750f941e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::withholding information::"
+    },
+    {
+      "definition_id": "event_type::withholding_evidence::",
+      "semantic_class": "event_type",
+      "raw_label": "withholding_evidence",
+      "definition": "A person does not provide requested proof or evidence, in this instance proof that they had puppies.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "would not provide any proof that they even had the puppies"
+      ],
+      "near_miss_distinctions": [
+        "More specifically concerns proof, rather than information generally."
+      ],
+      "evidence_context_ids": [
+        "event:6d401bf5e1e85ab4b072e837c41daf07"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::withholding_evidence::"
+    },
+    {
+      "definition_id": "event_type::withholding_information::",
+      "semantic_class": "event_type",
+      "raw_label": "withholding_information",
+      "definition": "Failure or refusal to provide information, or the narrator's decision not to provide requested personal information. The examples vary as to which party withholds it and whether the information is volunteered or requested.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "wouldn't answer",
+        "wouldn't give me a tracking number",
+        "wouldn't give them the info",
+        "They wouldn't give any further information"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish from withholding_evidence, which concerns proof, and withholding information, whose example is specifically conditional on identity verification."
+      ],
+      "evidence_context_ids": [
+        "event:08ce2ed818e55d1091de09b9d0212ce0",
+        "event:b2d2fc0c988c5d728515ffa8545113ff",
+        "event:0fd661adf5855d878c11304b91bece54",
+        "event:1b334d4f2ba159038f08745863976b81",
+        "event:60cd40d7df7b5ed388e10e517c5d7256",
+        "event:d305b8092035557f9e4b9c4994da1b12",
+        "event:a4bff13514ac56c396c28136ccc0d507"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::withholding_information::"
+    },
+    {
+      "definition_id": "event_type::withholding_opportunity::",
+      "semantic_class": "event_type",
+      "raw_label": "withholding_opportunity",
+      "definition": "A person prevents or avoids giving another person an opportunity to ask for something; the example does not say the other person made or attempted the request.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "I didn't give him a chance to ask for money"
+      ],
+      "near_miss_distinctions": [
+        "This concerns withholding an opportunity, not withholding information or evidence."
+      ],
+      "evidence_context_ids": [
+        "event:3a32d241113c5d21ae1e002228ebab69"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::withholding_opportunity::"
+    },
+    {
+      "definition_id": "event_type::withholding_or_inability_to_provide_information::",
+      "semantic_class": "event_type",
+      "raw_label": "withholding_or_inability_to_provide_information",
+      "definition": "A report that a party could not provide information about a subject; the example does not resolve whether this was deliberate withholding or inability.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "they couldn't tell me any information about it"
+      ],
+      "near_miss_distinctions": [
+        "Unlike the other withholding labels, this explicitly leaves open inability rather than intentional refusal."
+      ],
+      "evidence_context_ids": [
+        "event:8ecf42dd420b5730bab7105a4a2e352d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::withholding_or_inability_to_provide_information::"
+    },
+    {
+      "definition_id": "event_type::wondering::",
+      "semantic_class": "event_type",
+      "raw_label": "wondering",
+      "definition": "A person considers or questions how something happened or why an action is being taken.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "wondered how she got involved",
+        "wondered why they are pushing this"
+      ],
+      "near_miss_distinctions": [
+        "A mental inquiry or uncertainty, not necessarily an explicit question asked of another person."
+      ],
+      "evidence_context_ids": [
+        "event:13039f32f51f585392a4e4c9a237525c",
+        "event:0884117ce30e54da8535f14f79695808"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::wondering::"
+    },
+    {
+      "definition_id": "event_type::work::",
+      "semantic_class": "event_type",
+      "raw_label": "work",
+      "definition": "Performing or undertaking work, or being expected or intended to do work. Instances include past employment, labor for a company, a proposed job, and work on a property; not all describe completed work.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Ive work for them for Month and two weeks",
+        "the money that I worked for",
+        "They want you to work from home",
+        "owner was there working on it"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish from work_period, which specifies duration, work_absence, which is missing work, and work_relationship_start, which marks beginning work with an organization."
+      ],
+      "evidence_context_ids": [
+        "event:b87aecc60ecb50c28d8bb790a966bfac",
+        "event:9daacc5652225d43a599332a8758d6c7",
+        "event:33968aeaab465f05a12f827de721ab0e",
+        "event:c797df82992b56aa94e35303e924826e",
+        "event:84004842a58352b1a9787170b3812069",
+        "event:4192758a457a57c1ac73d69a98ea2939"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::work::"
+    },
+    {
+      "definition_id": "event_type::work_absence::",
+      "semantic_class": "event_type",
+      "raw_label": "work_absence",
+      "definition": "Missing or being absent from work, as reported after an incident.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "I missed work"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish from work, which describes work performed or proposed."
+      ],
+      "evidence_context_ids": [
+        "event:309fec2e6c5e5e41a6fb2ae4b5d9ba11"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::work_absence::"
+    },
+    {
+      "definition_id": "event_type::work_availability_requirement::",
+      "semantic_class": "event_type",
+      "raw_label": "work_availability_requirement",
+      "definition": "A requirement that a worker be available during specified hours and days for a position.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "available from 9-6 Monday through Friday"
+      ],
+      "near_miss_distinctions": [
+        "Describes required availability, not actual work performed or a work-location arrangement."
+      ],
+      "evidence_context_ids": [
+        "event:8befb0085ea55e87baa1dc1050940cd0"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::work_availability_requirement::"
+    },
+    {
+      "definition_id": "event_type::work_location_arrangement::",
+      "semantic_class": "event_type",
+      "raw_label": "work_location_arrangement",
+      "definition": "A stated or proposed arrangement attaching a worker to an office at their location, conditional here on preference and the office being established.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "attached to work from if preferred"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish from work_location_choice, which explicitly offers a choice between office and home working."
+      ],
+      "evidence_context_ids": [
+        "event:cce4ee907cfd5e3f9d68f55a99e5cc96"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::work_location_arrangement::"
+    },
+    {
+      "definition_id": "event_type::work_location_choice::",
+      "semantic_class": "event_type",
+      "raw_label": "work_location_choice",
+      "definition": "A stated option for a worker to choose between working in an office and continuing to work from home.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "either chose to work in the office or continue working from home"
+      ],
+      "near_miss_distinctions": [
+        "Unlike work_location_arrangement, this explicitly presents alternatives for the worker."
+      ],
+      "evidence_context_ids": [
+        "event:07668aec76a657c8852fd157ade2ff49"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::work_location_choice::"
+    },
+    {
+      "definition_id": "event_type::work_order_claim::",
+      "semantic_class": "event_type",
+      "raw_label": "work_order_claim",
+      "definition": "An attributed claim that a work order exists or was held, here for disconnecting service; its validity is not independently established.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "he had a work order to disconnect service"
+      ],
+      "near_miss_distinctions": [
+        "Concerns a claim about authorization or paperwork, not the work itself being performed."
+      ],
+      "evidence_context_ids": [
+        "event:03e9e1efb5cd5e0eb97c2e79cfad25ae"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::work_order_claim::"
+    },
+    {
+      "definition_id": "event_type::work_period::",
+      "semantic_class": "event_type",
+      "raw_label": "work_period",
+      "definition": "A stated duration during which work was done.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "I did it for about a month",
+        "this whole 30 days"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish from work, which describes working without requiring a duration."
+      ],
+      "evidence_context_ids": [
+        "event:a2705617450e5fb3936e68a57d32d0e2"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::work_period::"
+    },
+    {
+      "definition_id": "event_type::work_process_claim::",
+      "semantic_class": "event_type",
+      "raw_label": "work_process_claim",
+      "definition": "A general allegation describing how a person carries out work, including which tasks they do or delegate; not necessarily a specific dated work event.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "only the design in photoshop ... hires some programmer"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish from work, which can refer to labor or employment without making a claim about a process."
+      ],
+      "evidence_context_ids": [
+        "event:c9f382e3168a59b0aa3b3f3c0d3c36fb"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::work_process_claim::"
+    },
+    {
+      "definition_id": "event_type::work_relationship_start::",
+      "semantic_class": "event_type",
+      "raw_label": "work_relationship_start",
+      "definition": "The beginning of a person's work relationship with a named company.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "I began working with this company"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish from work, which does not itself mark the start of a relationship."
+      ],
+      "evidence_context_ids": [
+        "event:0fdbd632c18d59e19d61d97fd5b83aef"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::work_relationship_start::"
+    },
+    {
+      "definition_id": "event_type::worry::",
+      "semantic_class": "event_type",
+      "raw_label": "worry",
+      "definition": "A person's reported state of concern or anxiety in response to a situation.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "To that I was worried"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish from wondering, which expresses questioning or curiosity rather than reported concern."
+      ],
+      "evidence_context_ids": [
+        "event:682fc3e094b85b6e9b24159e4f5bb969"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::worry::"
+    },
+    {
+      "definition_id": "event_type::writing::",
+      "semantic_class": "event_type",
+      "raw_label": "writing",
+      "definition": "A communication or act of writing, including a reported absence of a written message. The sole example is phrased as a negative assertion that someone did not write through Facebook Messenger.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "she did not write or contact me through Facebook messenger"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish from writing_down, which is recording information, and written_communication, which describes a particular communication sent to a recipient."
+      ],
+      "evidence_context_ids": [
+        "event:bc50f9c9101f5075b524ba76e92aa656"
+      ],
+      "uncertainty": "high",
+      "context_key": "event_type::writing::"
+    },
+    {
+      "definition_id": "event_type::writing_down::",
+      "semantic_class": "event_type",
+      "raw_label": "writing_down",
+      "definition": "Recording information in writing, here writing a phone number down.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "I wrote this number down"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish from writing as communication and from written_assurance, which concerns a written statement or commitment."
+      ],
+      "evidence_context_ids": [
+        "event:ed6fb9e0478b52d09f53c92571833b0c"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::writing_down::"
+    },
+    {
+      "definition_id": "event_type::written_assurance::",
+      "semantic_class": "event_type",
+      "raw_label": "written_assurance",
+      "definition": "A reported written statement assuring or promising a condition, here that no further fees would be charged.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "I have it in writing that there will be no more fees"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish from written_communication, which need not contain an assurance or promise."
+      ],
+      "evidence_context_ids": [
+        "event:24545b7a18175b77a43853f142690c5e"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::written_assurance::"
+    },
+    {
+      "definition_id": "event_type::written_communication::",
+      "semantic_class": "event_type",
+      "raw_label": "written_communication",
+      "definition": "A person writes to a recipient, here following an advertisement and reporting an incident.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "prompted me to write to you"
+      ],
+      "near_miss_distinctions": [
+        "Unlike writing_down, this is communication to another person; unlike written_assurance, it need not state a promise."
+      ],
+      "evidence_context_ids": [
+        "event:e77a3453783a5518a0bc9258713f1476"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::written_communication::"
+    },
+    {
+      "definition_id": "event_type::written_explanation::",
+      "semantic_class": "event_type",
+      "raw_label": "written_explanation",
+      "definition": "An explanation provided in written form; the example refers to a written story explaining why a truck was being handled by an auto transport company.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "a story written ... of why the truck is being handled"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish from written_assurance, which specifically provides an assurance, and written_communication, which need not explain anything."
+      ],
+      "evidence_context_ids": [
+        "event:51011848cb2a58ef906678f70f86e222"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::written_explanation::"
+    },
+    {
+      "definition_id": "event_type::zelle_login::",
+      "semantic_class": "event_type",
+      "raw_label": "zelle_login",
+      "definition": "Logging into the Zelle service.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "after logging into Zelle"
+      ],
+      "near_miss_distinctions": [
+        "This is a service login, not a payment or transfer through the service."
+      ],
+      "evidence_context_ids": [
+        "event:b773c885913c54ac921ec79262ea7972"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::zelle_login::"
+    },
+    {
+      "definition_id": "relation_predicate::15% offer repeated after 25% offer::Event>Event",
+      "semantic_class": "relation_predicate",
+      "raw_label": "15% offer repeated after 25% offer",
+      "definition": "Relates an earlier 25% offer event (source) to a later repeated 15% offer event (target), expressing that the 15% offer occurred afterward.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "offered 25% off. Then turned around and offered the 15% again."
+      ],
+      "near_miss_distinctions": [
+        "Direction is earlier 25% offer to later repeated 15% offer; distinguish from the relation where the 25% offer follows an initial 15% refund offer."
+      ],
+      "evidence_context_ids": [
+        "edge:844e718641df5ccfaf6c9ff9bb7c627d"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::15% offer repeated after 25% offer::Event>Event"
+    },
+    {
+      "definition_id": "relation_predicate::15% refund offered after many emails::Event>Event",
+      "semantic_class": "relation_predicate",
+      "raw_label": "15% refund offered after many emails",
+      "definition": "Relates the many-email exchange event (source) to the subsequent initial 15% refund offer event (target).",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "After many emails, I was offered a15% refund."
+      ],
+      "near_miss_distinctions": [
+        "Direction runs from the preceding email exchange to the offer; this is not the later repeated 15% offer after a 25% offer."
+      ],
+      "evidence_context_ids": [
+        "edge:22e492291c385aa0a264ffa6e5aa067d"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::15% refund offered after many emails::Event>Event"
+    },
+    {
+      "definition_id": "relation_predicate::25% acceptance followed repeated 15% offer::Event>Event",
+      "semantic_class": "relation_predicate",
+      "raw_label": "25% acceptance followed repeated 15% offer",
+      "definition": "Relates the repeated 15% offer event (source) to the narrator's later acceptance of the 25% offer (target), as described in the account.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "offered the 15% again",
+        "I went back to the 25% email and took that"
+      ],
+      "near_miss_distinctions": [
+        "The observed direction is repeated 15% offer to 25% acceptance; distinguish from the relation that simply marks the initial 15% offer before the 25% offer."
+      ],
+      "evidence_context_ids": [
+        "edge:b350dfb1f86e5886a9865c6e1fce03ba"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::25% acceptance followed repeated 15% offer::Event>Event"
+    },
+    {
+      "definition_id": "relation_predicate::25% offer accepted::Event>Event",
+      "semantic_class": "relation_predicate",
+      "raw_label": "25% offer accepted",
+      "definition": "Relates the 25% offer event (source) to the narrator's acceptance event (target), indicating that the narrator accepted that offer rather than the repeated 15% offer.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "offered 25% off",
+        "I went back to the 25% email and took that"
+      ],
+      "near_miss_distinctions": [
+        "Unlike the temporal offer-order relations, this specifically links the 25% offer with its acceptance."
+      ],
+      "evidence_context_ids": [
+        "edge:f624a1328b2f5af58716b1261a56ba29"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::25% offer accepted::Event>Event"
+    },
+    {
+      "definition_id": "relation_predicate::25% offer came after initial 15% refund offer::Event>Event",
+      "semantic_class": "relation_predicate",
+      "raw_label": "25% offer came after initial 15% refund offer",
+      "definition": "Relates the initial 15% refund offer event (source) to the later 25% offer event (target), expressing their sequence.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "I was offered a15% refund",
+        "Eventually the person ( or computer) offered 25% off"
+      ],
+      "near_miss_distinctions": [
+        "Direction is initial 15% offer to later 25% offer; distinguish from the subsequent repeated 15% offer after the 25% offer."
+      ],
+      "evidence_context_ids": [
+        "edge:9f399db3938556d19c11786047d15801"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::25% offer came after initial 15% refund offer::Event>Event"
+    },
+    {
+      "definition_id": "relation_predicate::Alex called the narrator about the grant eligibility claim::Event>Event",
+      "semantic_class": "relation_predicate",
+      "raw_label": "Alex called the narrator about the grant eligibility claim",
+      "definition": "Relates Alex's call event (source) to the grant-eligibility claim event (target), indicating that the claim was the subject of the call.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Alex called me about that I qualified for a $9000 grant"
+      ],
+      "near_miss_distinctions": [
+        "This marks the topic of the call; distinguish from the separate relation that Alex stated fees had to be paid during the call."
+      ],
+      "evidence_context_ids": [
+        "edge:245956eb769b54abba58a5765854d735"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::Alex called the narrator about the grant eligibility claim::Event>Event"
+    },
+    {
+      "definition_id": "relation_predicate::Alex stated during the call that fees had to be paid::Event>Event",
+      "semantic_class": "relation_predicate",
+      "raw_label": "Alex stated during the call that fees had to be paid",
+      "definition": "Relates Alex's call event (source) to the communication that fees had to be paid to receive a grant (target), indicating that the fee requirement was stated during the call.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Alex called me",
+        "he said ... I have to pay fees to receive a grant"
+      ],
+      "near_miss_distinctions": [
+        "Unlike the call-about relation, this links the call to a statement made during it, not merely its topic."
+      ],
+      "evidence_context_ids": [
+        "edge:8b2acca096c45ef5ad902b482529cb12"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::Alex stated during the call that fees had to be paid::Event>Event"
+    },
+    {
+      "definition_id": "relation_predicate::Alondra communicated partial refund offer::Event>Event",
+      "semantic_class": "relation_predicate",
+      "raw_label": "Alondra communicated partial refund offer",
+      "definition": "Relates Alondra's interaction or conversation with the narrator (source) to her communication of a partial refund offer (target), specifically 50% within 7–10 days.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "I spoke with Alondra",
+        "would only refund me 50% in 7-10 days"
+      ],
+      "near_miss_distinctions": [
+        "This concerns communicating a partial refund offer; distinguish from the separate relation linking Alondra's refusal of supervisor access to the conversation."
+      ],
+      "evidence_context_ids": [
+        "edge:7e3a8a37fe24557299222497378ff70c"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::Alondra communicated partial refund offer::Event>Event"
+    },
+    {
+      "definition_id": "relation_predicate::Alondra refused supervisor access during conversation::Event>Event",
+      "semantic_class": "relation_predicate",
+      "raw_label": "Alondra refused supervisor access during conversation",
+      "definition": "Relates the conversation with Alondra (source) to her refusal to let the narrator speak to a supervisor (target), locating that refusal within the conversation.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "I spoke with Alondra",
+        "would not let me seak to a supervisor"
+      ],
+      "near_miss_distinctions": [
+        "This concerns refusal of access to a supervisor, not the partial refund offer communicated during the interaction."
+      ],
+      "evidence_context_ids": [
+        "edge:e34fdf991fd250aeb25adfdc23230e2b"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::Alondra refused supervisor access during conversation::Event>Event"
+    }
+  ]
+}

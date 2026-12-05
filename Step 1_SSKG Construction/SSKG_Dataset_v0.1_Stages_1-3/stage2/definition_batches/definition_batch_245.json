@@ -1,0 +1,1685 @@
+{
+  "definitions": [
+    {
+      "definition_id": "semantic_role::transfer_method::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "transfer_method",
+      "definition": "An Entity indicating the means or channel by which the transfer event is carried out, such as a payment network or digital currency. This describes how the transfer occurs, not who provides the service.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "through moneygram",
+        "and Bitcoin",
+        "money transferred Walmart to Walmart"
+      ],
+      "near_miss_distinctions": [
+        "transfer_service identifies a named provider or service; this label can describe a medium or means."
+      ],
+      "evidence_context_ids": [
+        "edge:3e5402af4bc95fdabf1c9d5055a08531",
+        "edge:1522bbfc15f255debff5d2286bfecc12",
+        "edge:f3ab46c9bac95458a8e465945c4deea1"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::transfer_method::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::transfer_recipient::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "transfer_recipient",
+      "definition": "The Entity that is the intended recipient or destination of a transfer event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "to BRAD in accounting"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from transferor, the party initiating or making the transfer."
+      ],
+      "evidence_context_ids": [
+        "edge:9a34d681cee45d25b66dfcdf04c488d7"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::transfer_recipient::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::transfer_service::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "transfer_service",
+      "definition": "An Entity identifying a service or provider used to carry out a transfer event, such as a money-transfer company or service.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "through tick master",
+        "via money gram",
+        "by Western Union"
+      ],
+      "near_miss_distinctions": [
+        "transfer_method can identify a means or medium rather than the service provider."
+      ],
+      "evidence_context_ids": [
+        "edge:3463bbe036275608b9152653b4e9798a",
+        "edge:3e3eefa82d8f5cd0902058412da42f46",
+        "edge:f88750c760e05083a92c4631288d0918",
+        "edge:7ede7212fae15feab017fdcdcec8a336",
+        "edge:c8ce2f57f5f55436ab423c0d03edeee2"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::transfer_service::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::transfer_subject::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "transfer_subject",
+      "definition": "The Entity that is the thing being transferred or intended to be transferred; the examples suggest money, but the label alone does not establish a narrower type.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "money which was never transferred",
+        "money to transfer to money"
+      ],
+      "near_miss_distinctions": [
+        "More general than transferred_funds, which specifically identifies funds."
+      ],
+      "evidence_context_ids": [
+        "edge:bd9a0fd0d9b15341a58d0f124c91579d",
+        "edge:9d72b445268a5bfbaf369c94295b271e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::transfer_subject::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::transferor::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "transferor",
+      "definition": "The Entity that makes or initiates the transfer, as indicated by the party described as transferring something.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "he would transfer me the tickets"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from the recipient, who receives the transferred entity."
+      ],
+      "evidence_context_ids": [
+        "edge:05f90ce64ba55649add5024e96224c0c"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::transferor::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::transferred_document::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "transferred_document",
+      "definition": "A document Entity that is transferred in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "transferred the deed"
+      ],
+      "near_miss_distinctions": [
+        "More specific than a generic transferred item: the example identifies a document."
+      ],
+      "evidence_context_ids": [
+        "edge:0c364250cac55bfbb68ffe53e5b42511"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::transferred_document::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::transferred_funds::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "transferred_funds",
+      "definition": "Funds or money Entity sent or otherwise transferred in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "sent money"
+      ],
+      "near_miss_distinctions": [
+        "More specific than a generic transferred item or transfer subject."
+      ],
+      "evidence_context_ids": [
+        "edge:acd13fa4ae495e5b96b355b851691bde"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::transferred_funds::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::transferred_item::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "transferred_item",
+      "definition": "An Entity treated as the item or thing sent or transferred in the event; the limited evidence includes both an ID and money.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "sent in my id",
+        "send some money. So i did."
+      ],
+      "near_miss_distinctions": [
+        "Unlike transferred_document or transferred_funds, this label does not specify a particular item type."
+      ],
+      "evidence_context_ids": [
+        "edge:3087a463fab853a2b109aeb29002474e",
+        "edge:e68ed3d5f43c54c096da7117c5f78dc1"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::transferred_item::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::transferred_person::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "transferred_person",
+      "definition": "A person Entity who is moved or transferred in the event, rather than an object or funds.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they transferred me"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from transferred_item, which denotes a non-person item in the observed usage."
+      ],
+      "evidence_context_ids": [
+        "edge:28370d54772a588e9fb513c9baee4ef7"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::transferred_person::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::transferrer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "transferrer",
+      "definition": "The Entity performing or arranging the transfer; the examples include an agent who will get someone over and a person transferring a call, so the exact transfer type varies.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I will get you right over",
+        "she could transfer the call"
+      ],
+      "near_miss_distinctions": [
+        "The label concerns the acting party, not the transferred object or transfer method."
+      ],
+      "evidence_context_ids": [
+        "edge:8737367031e956c58afeddd26f3dea8d",
+        "edge:fa2ad5278bb057bea8ec0a69463a1623"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::transferrer::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::transferring_party::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "transferring_party",
+      "definition": "The party Entity that carries out or initiates a transfer event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they transferred me"
+      ],
+      "near_miss_distinctions": [
+        "Overlaps with transferor and transferring_person in naming the acting party; this single example does not establish a finer distinction."
+      ],
+      "evidence_context_ids": [
+        "edge:be585ca4a0fb54dea27e958f4942ac91"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::transferring_party::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::transferring_person::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "transferring_person",
+      "definition": "A person Entity who performs the transfer event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "He then transfers"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a transferred_person, this is the person acting rather than the person moved; its exact distinction from transferrer is not established."
+      ],
+      "evidence_context_ids": [
+        "edge:6b3a80cf826d5f50ac3a5313d3fc0842"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::transferring_person::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::transport_mode::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "transport_mode",
+      "definition": "An Entity naming the means of transport used for a transport event, including an aircraft or airline-associated mode in the examples.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "flight",
+        "via airplane",
+        "shipped here via airline"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from transporting_party, which identifies an actor or organization involved in transport."
+      ],
+      "evidence_context_ids": [
+        "edge:a5f3ab60adbf5748b5a91bf911f9c461",
+        "edge:81c5aed3d9e5580eb60aa4db0fb5a836",
+        "edge:a821889113b35e11af1eb4fd50710143"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::transport_mode::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::transporting_party::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "transporting_party",
+      "definition": "The Entity acting as the party that transports or takes something in the transport event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "We have since taken our computer"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from transport_mode, which identifies how transport occurs."
+      ],
+      "evidence_context_ids": [
+        "edge:76096f09cc5056b397cd88cc2ff3b0e9"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::transporting_party::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::travel_context_animal::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "travel_context_animal",
+      "definition": "An animal Entity accompanying or otherwise involved in the travel event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "for travel with my cat"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from traveler, which identifies the traveling person."
+      ],
+      "evidence_context_ids": [
+        "edge:b1abd13fe85657ffada48cfbd9600fbf"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::travel_context_animal::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::travel_destination::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "travel_destination",
+      "definition": "The place Entity to which the travel event proceeds or is directed.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "flown to New York"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from traveler, the participant who travels."
+      ],
+      "evidence_context_ids": [
+        "edge:d0b87de6331f56f1b4665effb9e41612"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::travel_destination::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::traveler::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "traveler",
+      "definition": "A person Entity who undertakes or is involved in the travel event; the examples include a person seeking a visa, going to a store, traveling with a companion, and being flown to a destination.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "we start seeking visa to come over",
+        "I got to the store",
+        "with my fiancee",
+        "You are then flown to New York"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from travel_destination and travel_context_animal, which identify destination and accompanying animal."
+      ],
+      "evidence_context_ids": [
+        "edge:4e1bb96bb11258718663fa7963b7675a",
+        "edge:80e2d58eca2d5845aafe9c209caa0ce7",
+        "edge:7de32f4fb4b858f3b3c9300b5e3a5f57",
+        "edge:1ff12b61e35452a08cb234c58242db33"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::traveler::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::trees::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "trees",
+      "definition": "Tree Entities affected by the event, observed as trees being cut down; the precise affected-participant role is inferred narrowly from the examples.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "cutting down several mature trees behind my house",
+        "my trees"
+      ],
+      "near_miss_distinctions": [
+        "The examples point to trees involved in a cutting/removal event, not a general location or actor."
+      ],
+      "evidence_context_ids": [
+        "edge:74ffff516bdb56e4b757497ea1e8f114",
+        "edge:5ce323397e1357768a0aee9b679917e1"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::trees::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::trial_customer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "trial_customer",
+      "definition": "The Entity undertaking or starting a trial period, apparently a customer in the observed example.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I started my free trial"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from trial_item, which identifies what is being tried or the trial offering."
+      ],
+      "evidence_context_ids": [
+        "edge:bd6d93c99d4859178b2dc6e7f45c62a6"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::trial_customer::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::trial_item::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "trial_item",
+      "definition": "The trial offering or trial period Entity associated with the trial event; the only evidence describes a 14-day trial.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "It was a 14 day trial"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from trial_customer, the participant undertaking the trial."
+      ],
+      "evidence_context_ids": [
+        "edge:4268fc1215db5d93b0068f16b4770848"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::trial_item::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::triggering_interaction::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "triggering_interaction",
+      "definition": "An interaction Entity that triggers or immediately precedes the event being described.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "As soon as I called the person out"
+      ],
+      "near_miss_distinctions": [
+        "This labels the precipitating interaction, not necessarily an event participant."
+      ],
+      "evidence_context_ids": [
+        "edge:50b2be82a56a519580ee49526d8a12ee"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::triggering_interaction::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::trusted_party::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "trusted_party",
+      "definition": "The Entity, apparently a person or group, that is trusted in the event or state.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "trusted them"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from the trust-holder, which is not identified by this label in the example."
+      ],
+      "evidence_context_ids": [
+        "edge:7bf97c2592c5516aace2bea6e7d20ced"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::trusted_party::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::typed_address::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "typed_address",
+      "definition": "The address or web address Entity entered by typing during the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I typed in webstorejobs.org"
+      ],
+      "near_miss_distinctions": [
+        "The example is a typed web address, not necessarily a recipient or destination of communication."
+      ],
+      "evidence_context_ids": [
+        "edge:0cbd476169f650cbb517bb873d92242a"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::typed_address::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::unable_party::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "unable_party",
+      "definition": "The Entity unable to perform or complete the action associated with the event; the example identifies accountants unable to make payments.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "our accountants are unable to make payments"
+      ],
+      "near_miss_distinctions": [
+        "Unlike unable_to_contact, this concerns inability to carry out an action, not inability to reach someone."
+      ],
+      "evidence_context_ids": [
+        "edge:ce9e070d9b775171b9d4fd654004a636"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::unable_party::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::unable_to_contact::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "unable_to_contact",
+      "definition": "The Entity that cannot be contacted or reached in the event context.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "cannot reach a soul"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from unable_to_locate, which concerns finding rather than contacting an Entity."
+      ],
+      "evidence_context_ids": [
+        "edge:bfd5422ac6ff5161915085f2f9a805a6"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::unable_to_contact::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::unable_to_locate::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "unable_to_locate",
+      "definition": "The Entity that cannot be found or located in the event context.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they just suddenly can’t find"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from unable_to_contact, which concerns reaching an Entity."
+      ],
+      "evidence_context_ids": [
+        "edge:e5aff7b215625ecaa0e76d2e109adfc5"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::unable_to_locate::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::unanswered_call_recipient::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "unanswered_call_recipient",
+      "definition": "The intended recipient Entity of a call that receives no answer.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "no one answers"
+      ],
+      "near_miss_distinctions": [
+        "unanswered_call_target may identify the place or target called; recipient is the intended receiver."
+      ],
+      "evidence_context_ids": [
+        "edge:39b78b927a415c6f9173eb956d0cbfc3"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::unanswered_call_recipient::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::unanswered_call_target::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "unanswered_call_target",
+      "definition": "The person, organization, or place Entity being called in an unanswered-call event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "calling the place"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from unanswered_call_recipient when the evidence refers to the target/place rather than the party answering."
+      ],
+      "evidence_context_ids": [
+        "edge:4795d3affcb45df7bb37fb30b37d9d09"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::unanswered_call_target::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::unanswered_channel::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "unanswered_channel",
+      "definition": "A communication channel or route through which an attempt received no answer.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "no answer from any number"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from unanswered_call_target, which identifies whom or what was called rather than the channel."
+      ],
+      "evidence_context_ids": [
+        "edge:69cb1f93abc3583f97919c7e0a736f6d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::unanswered_channel::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::unanswered_communication::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "unanswered_communication",
+      "definition": "A communication or requested interaction that receives no response.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I asked for a face to face meeting. I got no answer."
+      ],
+      "near_miss_distinctions": [
+        "Unlike unanswered_contact, which may identify the contact attempt or channel, this example foregrounds the unanswered request/communication."
+      ],
+      "evidence_context_ids": [
+        "edge:0a43a952a4c05f41a684bc2c8f66c3e1"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::unanswered_communication::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::unanswered_contact::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "unanswered_contact",
+      "definition": "A contact attempt or contact interaction for which no response was received.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I filled out two contact us forms and sent and email still no response"
+      ],
+      "near_miss_distinctions": [
+        "More general than unanswered_call_target; the example includes forms and email rather than only calls."
+      ],
+      "evidence_context_ids": [
+        "edge:16a5dd5897455be6b212756e8d08011e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::unanswered_contact::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::unanswered_contact_from::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "unanswered_contact_from",
+      "definition": "The Entity from which a response to a contact attempt was expected but none was received; the example only says nothing came back, so the source role is uncertain.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "get nothing back"
+      ],
+      "near_miss_distinctions": [
+        "The direction from is not explicit in the excerpt; do not equate this with the sender of the original contact."
+      ],
+      "evidence_context_ids": [
+        "edge:b9a66ee09b455398bd39452b9543e60c"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::unanswered_contact_from::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::unanswered_inquiry_from::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "unanswered_inquiry_from",
+      "definition": "The Entity from whom information was requested in an inquiry that did not receive an answer; the evidence does not make the participant direction fully clear.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "When asked to provide information on the parents"
+      ],
+      "near_miss_distinctions": [
+        "Narrower than unanswered_contact in being tied to an inquiry for information, though the excerpt is incomplete."
+      ],
+      "evidence_context_ids": [
+        "edge:f48ba7f9654350a89925ab7cd703c6c6"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::unanswered_inquiry_from::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::unanswered_sender::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "unanswered_sender",
+      "definition": "The Entity that sent a communication for which no response was received; the example identifies the sender as the speaker who tried emailing.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I have tried several times to email them and no response at all"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from the unanswered recipient, the party expected to respond."
+      ],
+      "evidence_context_ids": [
+        "edge:73023bfdfb0c5a2aa5225d73aac00515"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::unanswered_sender::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::unavailable_channel::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "unavailable_channel",
+      "definition": "A communication channel that is unavailable or unusable in the event context; the example names a phone channel but does not clarify the precise failure.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "via phone"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from unavailable_contact, which identifies a contact or person rather than the channel."
+      ],
+      "evidence_context_ids": [
+        "edge:848e239fa3c45d29b646b499b5b405bc"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::unavailable_channel::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::unavailable_contact::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "unavailable_contact",
+      "definition": "A contact or customer-service representative that cannot be reached or accessed in the event context.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "take to a real customer service rep"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from unavailable_channel, which identifies the means of contacting rather than the contact party."
+      ],
+      "evidence_context_ids": [
+        "edge:e31010a72b965e7e8bc01592ecdfe9b2"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::unavailable_contact::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::unavailable_page::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "unavailable_page",
+      "definition": "A web page Entity that is no longer accessible or cannot be found.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a page that is no longer found"
+      ],
+      "near_miss_distinctions": [
+        "Narrower than unavailable_site or unavailable_website, which refer to a whole site or website."
+      ],
+      "evidence_context_ids": [
+        "edge:b97aa9ab87545ede953a250124dd7a36"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::unavailable_page::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::unavailable_site::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "unavailable_site",
+      "definition": "A site Entity that is no longer available or accessible.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "their site is gone"
+      ],
+      "near_miss_distinctions": [
+        "unavailable_page refers to a page within a site; this label is used for the site itself."
+      ],
+      "evidence_context_ids": [
+        "edge:ce206003a8a251e68dfbd82baed2b8fe"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::unavailable_site::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::unavailable_website::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "unavailable_website",
+      "definition": "A website Entity that is no longer available or accessible.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "there website is gone"
+      ],
+      "near_miss_distinctions": [
+        "Overlaps with unavailable_site; the evidence does not establish a distinction beyond the website wording."
+      ],
+      "evidence_context_ids": [
+        "edge:f0dd004a4c535d71a337949337b20e62"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::unavailable_website::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::unaware_of::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "unaware_of",
+      "definition": "The Entity or condition of which a participant is unaware in the event or state.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "unaware of this condition"
+      ],
+      "near_miss_distinctions": [
+        "unaware_person identifies the person lacking awareness; this label identifies its object."
+      ],
+      "evidence_context_ids": [
+        "edge:1890c380b70256d68eaafa9483a3db7e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::unaware_of::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::unaware_person::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "unaware_person",
+      "definition": "The person Entity who lacks awareness in the event or state.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the breeder who was unaware"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from unaware_of, which identifies what the person is unaware of."
+      ],
+      "evidence_context_ids": [
+        "edge:15d6e8f30c855d998ff76b640cb233ed"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::unaware_person::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::uncertain_party::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "uncertain_party",
+      "definition": "A party Entity whose actions or status are presented as uncertain or unknown; the excerpt offers only a vague reference to what they are doing.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "who knows what they are up to"
+      ],
+      "near_miss_distinctions": [
+        "Not necessarily a person; the label says party, while uncertain_person specifically says person."
+      ],
+      "evidence_context_ids": [
+        "edge:21b2c2806a1359e087d6962d5dcb6f40"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::uncertain_party::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::uncertain_person::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "uncertain_person",
+      "definition": "A person Entity associated with uncertainty or lack of knowledge in the event context; the evidence does not reliably specify whether the person is the one who is uncertain or the subject of uncertainty.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I did not know",
+        "i don't know what to do"
+      ],
+      "near_miss_distinctions": [
+        "Unlike uncertain_party, this label specifically indicates a person; the participant direction remains unclear."
+      ],
+      "evidence_context_ids": [
+        "edge:9f178402334a5188b81121475a2cf082",
+        "edge:4eea95f461455912babe171fbce22bbb"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::uncertain_person::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::undelivered_document::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "undelivered_document",
+      "definition": "A document Entity expected to be delivered or received but not delivered in the event context.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "The paper work was supposed to come"
+      ],
+      "near_miss_distinctions": [
+        "More specific than undelivered_item, which does not restrict the missing thing to a document."
+      ],
+      "evidence_context_ids": [
+        "edge:596978f86d7953ea9c5ad982edf56821"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::undelivered_document::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::undelivered_goods::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "undelivered_goods",
+      "definition": "Goods or merchandise Entity that was expected but has not been delivered; the excerpt refers generally to missing items.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "don't have my items"
+      ],
+      "near_miss_distinctions": [
+        "Overlaps with undelivered_item; the evidence does not establish a sharper distinction."
+      ],
+      "evidence_context_ids": [
+        "edge:3b2a203888105fdf989938f3154a1a42"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::undelivered_goods::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::undelivered_item::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "undelivered_item",
+      "definition": "An item Entity that was expected to arrive or be delivered but had not been received.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "we never received the cat tags",
+        "as of today,  NO QUILT",
+        "your package never arrives",
+        "I hadn't received my quilt",
+        "still no order"
+      ],
+      "near_miss_distinctions": [
+        "More general than undelivered_document or undelivered_product, which specify item subtypes."
+      ],
+      "evidence_context_ids": [
+        "edge:f6aa1652dbae505394c199c80805fcdb",
+        "edge:3a83f24ae5b75e11b8e57ec2c48b1236",
+        "edge:737fce5c7f975158aafd3bd0bc000cc9",
+        "edge:030fec4f83675001be7525212f418846",
+        "edge:bcb4f61f44f15ed3b45e2d8e9ff4b5f5"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::undelivered_item::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::undelivered_product::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "undelivered_product",
+      "definition": "A product Entity that was not delivered in the event context.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "They never delivered",
+        "my wig"
+      ],
+      "near_miss_distinctions": [
+        "More specifically denotes a product than undelivered_item; examples do not establish a further distinction from undelivered_goods."
+      ],
+      "evidence_context_ids": [
+        "edge:da3ab412b1925ea3a19bf2670b92783e",
+        "edge:52430efed7315a1098ed2970a47a9e7b"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::undelivered_product::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::undelivered_products::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "undelivered_products",
+      "definition": "Products or goods Entity that were not delivered; the example refers to purchased quotes, but the precise item type is unclear.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "my quotes"
+      ],
+      "near_miss_distinctions": [
+        "Overlaps with undelivered_product and undelivered_goods; this single example does not establish a distinct scope."
+      ],
+      "evidence_context_ids": [
+        "edge:d581978ac694509a9536593b657ef975"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::undelivered_products::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::understander::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "understander",
+      "definition": "The Entity associated with understanding the event or its content; the example does not clearly identify the understander as a participant or capacity.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "with my understanding"
+      ],
+      "near_miss_distinctions": [
+        "Do not infer a specific speaker or recipient role from this limited evidence."
+      ],
+      "evidence_context_ids": [
+        "edge:8f295ec6cc3659bdbea17b545b4ddaa6"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::understander::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::undertaker::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "undertaker",
+      "definition": "The Entity undertaking or handling the task associated with the event; the example refers to handling shipping.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they would handle shipping for us"
+      ],
+      "near_miss_distinctions": [
+        "This identifies the party taking responsibility for handling a task, not necessarily the transporter or transport mode."
+      ],
+      "evidence_context_ids": [
+        "edge:c8ac68c4fa835d53b67b404c5d0d4cd1"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::undertaker::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::undisclosed_business::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "undisclosed_business",
+      "definition": "A business Entity whose name or identity is being withheld or not disclosed in the event context.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "THE BUSINESS NAME"
+      ],
+      "near_miss_distinctions": [
+        "More specific than undisclosed_subject, which does not constrain the subject to a business."
+      ],
+      "evidence_context_ids": [
+        "edge:225a0b6ede4257eeafef1247456fdf6f"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::undisclosed_business::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::undisclosed_subject::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "undisclosed_subject",
+      "definition": "An Entity or subject whose identity is not disclosed; the example mentions charges but does not clearly reveal the intended participant or referent.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "any charges that would be accrued"
+      ],
+      "near_miss_distinctions": [
+        "Broader and less specific than undisclosed_business; the observed argument is ambiguous."
+      ],
+      "evidence_context_ids": [
+        "edge:b7fd7ee3e7e853eda8e9a465aea0403f"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::undisclosed_subject::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::unfamiliar_company::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "unfamiliar_company",
+      "definition": "A company Entity that is unfamiliar to a participant in the event context.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "this company"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from unfamiliar_website, which identifies a website rather than the company."
+      ],
+      "evidence_context_ids": [
+        "edge:4c5b63ac1c3d5d639266e9856bb5c491"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::unfamiliar_company::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::unfamiliar_website::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "unfamiliar_website",
+      "definition": "A website Entity that is unfamiliar to a participant in the event context.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "their website"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from unfamiliar_company, which identifies the company rather than its website."
+      ],
+      "evidence_context_ids": [
+        "edge:773e9a987a0e51668fa18649de83dcea"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::unfamiliar_website::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::unidentified_origin::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "unidentified_origin",
+      "definition": "The source or origin Entity of an event or communication whose identity or location is not identified; the example concerns where callers were calling from.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "where they were calling from"
+      ],
+      "near_miss_distinctions": [
+        "unidentified_speaker refers to the person or organization speaking, rather than the origin location/source."
+      ],
+      "evidence_context_ids": [
+        "edge:4196ef53d9175876ad425da4c67f34e4"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::unidentified_origin::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::unidentified_speaker::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "unidentified_speaker",
+      "definition": "The speaker Entity in a communication whose name or organizational identity was not provided.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "No name or organization was given."
+      ],
+      "near_miss_distinctions": [
+        "Distinct from unidentified_origin, which concerns where a communication originated."
+      ],
+      "evidence_context_ids": [
+        "edge:f8110013bf185626907a8eaebde5feba"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::unidentified_speaker::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::unknown_people::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "unknown_people",
+      "definition": "People Entity whose identities are unknown or not recognized in the event context.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "who these people are"
+      ],
+      "near_miss_distinctions": [
+        "Plural people are indicated; unknown_person is the singular counterpart in wording, with no evidence here of a semantic distinction."
+      ],
+      "evidence_context_ids": [
+        "edge:b278a9bbc25155d68fcae91f6065d709"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::unknown_people::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::unknown_person::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "unknown_person",
+      "definition": "A person Entity whose identity is unknown or not recognized in the event context.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "who this is"
+      ],
+      "near_miss_distinctions": [
+        "Narrower than unknown_sender, which identifies an unknown source of a sent item or communication."
+      ],
+      "evidence_context_ids": [
+        "edge:317a7e568b5e53eb8b64f23950f82832"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::unknown_person::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::unknown_sender::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "unknown_sender",
+      "definition": "The sender Entity of an item or communication whose identity is unknown; the evidence asks what company sent it.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "what company sent it"
+      ],
+      "near_miss_distinctions": [
+        "More specific than unknown_person in assigning the unknown entity the sender role."
+      ],
+      "evidence_context_ids": [
+        "edge:0fbcf67c3a4b59c9b5cb739e07aedf62"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::unknown_sender::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::unpaid_bill::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "unpaid_bill",
+      "definition": "A bill Entity associated with a payment event; the example actually says the credit-card bill was paid, so the label's intended unpaid status conflicts with its evidence.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "paid my cc bill"
+      ],
+      "near_miss_distinctions": [
+        "Do not treat the example as evidence that this bill was unpaid; unlike unpaid_people, the provided phrase describes payment."
+      ],
+      "evidence_context_ids": [
+        "edge:92721b8773695a15b875069f14072d81"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::unpaid_bill::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::unpaid_people::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "unpaid_people",
+      "definition": "People Entity who have not received payment in the event context.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "people have not received payment"
+      ],
+      "near_miss_distinctions": [
+        "unpaid_worker specifically identifies workers; this label is not restricted to workers by its example."
+      ],
+      "evidence_context_ids": [
+        "edge:148af63957775585bae5323abdbe3308"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::unpaid_people::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::unpaid_worker::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "unpaid_worker",
+      "definition": "A worker or person who has not received wages or other compensation for work.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they have not paid me",
+        "i didnt get paid",
+        "I never received any compensation"
+      ],
+      "near_miss_distinctions": [
+        "More specific than unpaid_people because it identifies the unpaid person as a worker."
+      ],
+      "evidence_context_ids": [
+        "edge:e60fbc478ee95e16b8ff63ca3ae4e7bb",
+        "edge:40eeb091b56854a2bb3cca0a7d0cf4ca",
+        "edge:ca3fa7f1a2f95ad1805f304d262c0ab6"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::unpaid_worker::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::unpayable_obligation::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "unpayable_obligation",
+      "definition": "An obligation or amount that could not be paid in the event context; the example is phrased in terms of a balance and does not identify the obligation precisely.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "couldn't be paid by the balance"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from unpaid_bill, which identifies a bill rather than an obligation described as unpayable."
+      ],
+      "evidence_context_ids": [
+        "edge:4d1a12ee9a67559ab10ab544bbb422ac"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::unpayable_obligation::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::unperformed_action::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "unperformed_action",
+      "definition": "An action that was not performed in the event context; the example identifies not clicking a message.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I did not click on message received."
+      ],
+      "near_miss_distinctions": [
+        "This denotes the omitted action, not the person who failed to perform it."
+      ],
+      "evidence_context_ids": [
+        "edge:2254988222915624bb279e5b2902830a"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::unperformed_action::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::unreachable_party::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "unreachable_party",
+      "definition": "The party Entity that cannot be contacted or reached in the event context.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the company already took me out of their portal and cannot reach a soul",
+        "there is no way to contact them"
+      ],
+      "near_miss_distinctions": [
+        "unreachable_people is a people-specific formulation; this label also applies to a company or unspecified party."
+      ],
+      "evidence_context_ids": [
+        "edge:2f92109690af5367a22f612c6bc90888",
+        "edge:9478669f25c4557e8e558b3cc61de082"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::unreachable_party::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::unreachable_people::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "unreachable_people",
+      "definition": "People Entity who cannot be contacted or reached in the event context.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "any of the self proclaimed supervisors"
+      ],
+      "near_miss_distinctions": [
+        "More person-specific than unreachable_party; the excerpt does not explicitly describe the attempt to reach them."
+      ],
+      "evidence_context_ids": [
+        "edge:6ca73344f01153d19903bd76593edb8a"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::unreachable_people::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::unreceived_item::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "unreceived_item",
+      "definition": "An item or communication Entity expected but not received; examples include an email confirmation and tracking information.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "an email confirmation",
+        "or tracking."
+      ],
+      "near_miss_distinctions": [
+        "Overlaps with undelivered_item; these examples describe the recipient's nonreceipt, without establishing whether delivery was attempted."
+      ],
+      "evidence_context_ids": [
+        "edge:f1fda875ccbe5005bae593f26273d129",
+        "edge:e4a94f883e24515bbe8303c835ab126f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::unreceived_item::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::unreceived_product::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "unreceived_product",
+      "definition": "A product Entity that was promised but not received.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the promised product"
+      ],
+      "near_miss_distinctions": [
+        "More specific than unreceived_item, which does not limit the missing thing to a product."
+      ],
+      "evidence_context_ids": [
+        "edge:a86d123c2977589491e77b690f897bce"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::unreceived_product::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::unreceived_refund::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "unreceived_refund",
+      "definition": "A refund Entity expected by a participant but not received.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "my refund"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from unreceived_product, since the missing item is a refund rather than a product."
+      ],
+      "evidence_context_ids": [
+        "edge:5811e4162ab55ffda31d78e331a095b5"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::unreceived_refund::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::unresponsive_party::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "unresponsive_party",
+      "definition": "The party Entity that fails to respond to communication or calls in the event context.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "now no one is answering our calls"
+      ],
+      "near_miss_distinctions": [
+        "Overlaps with unanswered_call_recipient; this label foregrounds the party's lack of responsiveness."
+      ],
+      "evidence_context_ids": [
+        "edge:76e156046bd55e91b5320af88b38cb5c"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::unresponsive_party::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::unshipped_order::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "unshipped_order",
+      "definition": "An order Entity that has not been shipped in the event context.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Still, no order shipped"
+      ],
+      "near_miss_distinctions": [
+        "Related to undelivered_item, but specifically identifies the order/shipment status rather than an item that failed to arrive."
+      ],
+      "evidence_context_ids": [
+        "edge:4f771cb311c35b31bcd1f3c1ad115e75"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::unshipped_order::Event>Entity"
+    }
+  ]
+}

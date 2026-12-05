@@ -1,0 +1,1486 @@
+{
+  "definitions": [
+    {
+      "definition_id": "condition",
+      "semantic_class": "semantic_role",
+      "raw_label": "condition",
+      "definition": "An entity-valued circumstance, action, or state presented as a prerequisite, trigger, or temporal boundary for the event. The excerpts include until, after, once, and if clauses; they do not establish a narrower subtype.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Until we are able to satisfy the requirements of the CIP",
+        "after you pay for shipping",
+        "Once received",
+        "if I do not pay full amount",
+        "if I would do him this favor",
+        "if you pay for shipping",
+        "until product returned"
+      ],
+      "near_miss_distinctions": [
+        "Unlike the more specific condition_* labels, this label does not specify what kind of condition entity is involved."
+      ],
+      "evidence_context_ids": [
+        "edge:7d094ab4bb7156d499d914c4aadc04d6",
+        "edge:2bc4a44496b75466956fb87a9129ae3a",
+        "edge:f4271d1e56a7594dbb81b45a326ad9ec",
+        "edge:d78d5ce0b63753ca8eaf37aaed2a5ac8",
+        "edge:bff8785a5de35b32a6c6702ea31c4893",
+        "edge:4858661c20685a028cae07f2a081ebe8",
+        "edge:57ffd1b42eab5fae913d15aed191330b",
+        "edge:cfda7cb5704357c5a12284f521b29888"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::condition::Event>Entity"
+    },
+    {
+      "definition_id": "condition_activity",
+      "semantic_class": "semantic_role",
+      "raw_label": "condition_activity",
+      "definition": "An activity entity that is presented as a condition for the event; the example identifies completing a survey. The excerpt does not show whether the activity must precede, enable, or otherwise qualify the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "for completing the survey"
+      ],
+      "near_miss_distinctions": [
+        "Unlike condition, this label specifically suggests an activity as the condition; the single excerpt does not establish a broader rule."
+      ],
+      "evidence_context_ids": [
+        "edge:a1d5f304271952b79c8029ac9551a53e"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::condition_activity::Event>Entity"
+    },
+    {
+      "definition_id": "condition_actor",
+      "semantic_class": "semantic_role",
+      "raw_label": "condition_actor",
+      "definition": "An entity described as the actor in a circumstance that conditions the event. The example mentions when they received a return, but does not make clear which entity is the actor or how it conditions the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "when they received my return"
+      ],
+      "near_miss_distinctions": [
+        "Unlike condition alone, the label suggests an actor-specific condition role; the excerpt is insufficient to identify its exact assignment."
+      ],
+      "evidence_context_ids": [
+        "edge:96b793ac67355046ac9268da242ffd05"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::condition_actor::Event>Entity"
+    },
+    {
+      "definition_id": "condition_amount",
+      "semantic_class": "semantic_role",
+      "raw_label": "condition_amount",
+      "definition": "An amount entity described as part of a condition for the event. The example appears to make sending 750.00 conditional, but the excerpt is too short to determine the precise relation.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "if I sent him750.00"
+      ],
+      "near_miss_distinctions": [
+        "Unlike condition_fee, the example indicates an amount without establishing that it is a fee."
+      ],
+      "evidence_context_ids": [
+        "edge:436e439fe11b5bc9ac67c537a52717fd"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::condition_amount::Event>Entity"
+    },
+    {
+      "definition_id": "condition_assignment",
+      "semantic_class": "semantic_role",
+      "raw_label": "condition_assignment",
+      "definition": "An assignment entity whose completion is mentioned as a condition or qualifying circumstance for the event. The excerpt does not reveal the full conditional relation.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "complete the second assignment"
+      ],
+      "near_miss_distinctions": [
+        "Unlike condition_activity generally, this label points specifically to an assignment, based only on the observed example."
+      ],
+      "evidence_context_ids": [
+        "edge:28bb03a2c40857e89563ab51e2423e19"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::condition_assignment::Event>Entity"
+    },
+    {
+      "definition_id": "condition_event_actor",
+      "semantic_class": "semantic_role",
+      "raw_label": "condition_event_actor",
+      "definition": "An entity associated as an actor with a condition event; the evidence mentions a closing taking place but does not identify the actor. Its exact role in conditioning the event is unclear.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "once the closing takes place"
+      ],
+      "near_miss_distinctions": [
+        "Unlike condition_actor, the label explicitly invokes an event as well as an actor, though the excerpt does not resolve the distinction."
+      ],
+      "evidence_context_ids": [
+        "edge:159338de5c68523594de4d5b43a584f8"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::condition_event_actor::Event>Entity"
+    },
+    {
+      "definition_id": "condition_fee",
+      "semantic_class": "semantic_role",
+      "raw_label": "condition_fee",
+      "definition": "A fee entity whose payment is presented as a condition or temporal prerequisite for the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Once I paid this registration fee"
+      ],
+      "near_miss_distinctions": [
+        "Unlike condition_amount, the observed entity is specifically described as a registration fee."
+      ],
+      "evidence_context_ids": [
+        "edge:e04a4cc81ee952b49d28ec278c8f4341"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::condition_fee::Event>Entity"
+    },
+    {
+      "definition_id": "condition_object",
+      "semantic_class": "semantic_role",
+      "raw_label": "condition_object",
+      "definition": "An object entity involved in an action presented as a condition for the event. The example concerns permission to put a sign on a lawn; the precise object-versus-action attachment is not clear.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "if they could put their sign on our lawn"
+      ],
+      "near_miss_distinctions": [
+        "Unlike condition generally, this label suggests an object-specific argument, but the example does not clarify whether the sign or lawn is the linked entity."
+      ],
+      "evidence_context_ids": [
+        "edge:895d305bb27056578697c24121680023"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::condition_object::Event>Entity"
+    },
+    {
+      "definition_id": "condition_or_basis",
+      "semantic_class": "semantic_role",
+      "raw_label": "condition_or_basis",
+      "definition": "An entity presented as a condition or basis for the event; the example is an official title report. The evidence does not distinguish conditional use from justificatory or evidential basis.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "with an official Title report."
+      ],
+      "near_miss_distinctions": [
+        "Unlike condition alone, the label explicitly allows a basis reading; the excerpt does not determine which reading applies."
+      ],
+      "evidence_context_ids": [
+        "edge:5c5b51c09b1c50b7851920010414d4da"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::condition_or_basis::Event>Entity"
+    },
+    {
+      "definition_id": "condition_or_requested_outcome",
+      "semantic_class": "semantic_role",
+      "raw_label": "condition_or_requested_outcome",
+      "definition": "An entity associated with either a condition or a requested outcome of the event. The sole excerpt asks to end a case, so it supports an outcome reading but not a clear condition reading.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "and end this case?"
+      ],
+      "near_miss_distinctions": [
+        "Unlike condition, this label allows a requested-outcome interpretation; the available example does not disambiguate its intended scope."
+      ],
+      "evidence_context_ids": [
+        "edge:fc9b877f35b457569a6664bf930ec76f"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::condition_or_requested_outcome::Event>Entity"
+    },
+    {
+      "definition_id": "condition_party",
+      "semantic_class": "semantic_role",
+      "raw_label": "condition_party",
+      "definition": "A party entity associated with a condition on the event; the example refers to nonpayment by the speaker. It does not establish whether the linked entity is the payer or another party.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "if I don't pay"
+      ],
+      "near_miss_distinctions": [
+        "Unlike condition_payer, this label does not specifically identify the linked party as payer in the evidence."
+      ],
+      "evidence_context_ids": [
+        "edge:f8b6f719db5b535382caa319e4b25c3a"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::condition_party::Event>Entity"
+    },
+    {
+      "definition_id": "condition_recipient",
+      "semantic_class": "semantic_role",
+      "raw_label": "condition_recipient",
+      "definition": "An entity construed as the recipient in a conditional circumstance; the excerpt says someone could tell the speaker when something was. It does not make the recipient assignment certain.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "if they could tell me when that was"
+      ],
+      "near_miss_distinctions": [
+        "Unlike condition_actor, this label suggests a recipient role rather than an actor role, but the single excerpt is ambiguous."
+      ],
+      "evidence_context_ids": [
+        "edge:acb4bc4f8a325772ad89668fe3849339"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::condition_recipient::Event>Entity"
+    },
+    {
+      "definition_id": "condition_referenced_phone_number",
+      "semantic_class": "semantic_role",
+      "raw_label": "condition_referenced_phone_number",
+      "definition": "A phone-number entity referenced in a condition for the event; the example makes not calling an 800 number conditional or relevant. Its precise role is not established.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "if we did not call a 800 number"
+      ],
+      "near_miss_distinctions": [
+        "Unlike contact_number, the observed number occurs within a condition rather than being clearly presented as a contact endpoint."
+      ],
+      "evidence_context_ids": [
+        "edge:e47694e79b085839bebf24c7ad0fbb95"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::condition_referenced_phone_number::Event>Entity"
+    },
+    {
+      "definition_id": "condition_report",
+      "semantic_class": "semantic_role",
+      "raw_label": "condition_report",
+      "definition": "A report entity whose receipt is presented as a condition or temporal prerequisite for the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "once they got the report"
+      ],
+      "near_miss_distinctions": [
+        "Unlike condition generally, the entity is specifically a report in the observed example."
+      ],
+      "evidence_context_ids": [
+        "edge:6b61ae4241e058f9890bb6e679a52016"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::condition_report::Event>Entity"
+    },
+    {
+      "definition_id": "condition_target",
+      "semantic_class": "semantic_role",
+      "raw_label": "condition_target",
+      "definition": "An entity described as the target of an action within a condition; the example refers to not paying it. The excerpt does not clarify whether the entity is a payment target or another object.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "if I didn’t pay it"
+      ],
+      "near_miss_distinctions": [
+        "Unlike condition_party, this label suggests the target entity of the conditional action rather than the person or party acting."
+      ],
+      "evidence_context_ids": [
+        "edge:6d3da91850255b48bdbea297f56b19b8"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::condition_target::Event>Entity"
+    },
+    {
+      "definition_id": "condition_to_refund",
+      "semantic_class": "semantic_role",
+      "raw_label": "condition_to_refund",
+      "definition": "An entity associated with a condition involving a requested refund or reversal of funds. The excerpt describes pleading for reversal but does not clearly show a conditional clause.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "pleading me to reverse the reversal of funds"
+      ],
+      "near_miss_distinctions": [
+        "Unlike condition, the example foregrounds a refund/reversal-related request, and its conditional connection is uncertain."
+      ],
+      "evidence_context_ids": [
+        "edge:ac75351275325cd69c0f6ea831201353"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::condition_to_refund::Event>Entity"
+    },
+    {
+      "definition_id": "conditional_action",
+      "semantic_class": "semantic_role",
+      "raw_label": "conditional_action",
+      "definition": "An action entity or action phrase that occurs as the condition for the event; the example is not paying. The excerpt does not show the event being conditioned.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "if I don't pay"
+      ],
+      "near_miss_distinctions": [
+        "Unlike conditional_payer, this label foregrounds the action rather than the participant performing it."
+      ],
+      "evidence_context_ids": [
+        "edge:a23d1b7bb44258dc851abf8540559e79"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::conditional_action::Event>Entity"
+    },
+    {
+      "definition_id": "conditional_actor",
+      "semantic_class": "semantic_role",
+      "raw_label": "conditional_actor",
+      "definition": "An entity identified as the actor in a conditional circumstance; the example names the person who will place a lien if a condition is met. The exact conditional dependency is only partly shown.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "he will put lien against my property"
+      ],
+      "near_miss_distinctions": [
+        "Unlike conditional_payer, the observed actor is associated with a lien action rather than specifically with payment."
+      ],
+      "evidence_context_ids": [
+        "edge:56697056980d5bfe940876bc0bef8fb6"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::conditional_actor::Event>Entity"
+    },
+    {
+      "definition_id": "conditional_payer",
+      "semantic_class": "semantic_role",
+      "raw_label": "conditional_payer",
+      "definition": "An entity identified as the payer in a conditional circumstance; the example is the speaker paying. The excerpt does not specify what event depends on the payment.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "if I paid"
+      ],
+      "near_miss_distinctions": [
+        "Unlike conditional_action, this label specifically identifies the payer rather than the payment action."
+      ],
+      "evidence_context_ids": [
+        "edge:f13a2c9aca3854be9185f5f4bbc4ff5c"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::conditional_payer::Event>Entity"
+    },
+    {
+      "definition_id": "conditional_payment_for",
+      "semantic_class": "semantic_role",
+      "raw_label": "conditional_payment_for",
+      "definition": "An entity for which payment is made, referenced in a conditional payment circumstance. The example mentions paying for an account but does not state the dependent event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "if I didn't pay for this account"
+      ],
+      "near_miss_distinctions": [
+        "Unlike conditional_payer, this label points to what the payment is for, not the payer."
+      ],
+      "evidence_context_ids": [
+        "edge:ea031a8f61b25d2b8f1e6a46758969be"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::conditional_payment_for::Event>Entity"
+    },
+    {
+      "definition_id": "conditional_target",
+      "semantic_class": "semantic_role",
+      "raw_label": "conditional_target",
+      "definition": "An entity that is the target of an action in a conditional clause; the example says not paying it. The precise target relation is unclear.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "if I didn’t pay it"
+      ],
+      "near_miss_distinctions": [
+        "Unlike conditional_payer, this label suggests the entity affected by the conditional action rather than the person paying."
+      ],
+      "evidence_context_ids": [
+        "edge:f59e7dd4ef6f5b20ab8d62e9bdf6fc0a"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::conditional_target::Event>Entity"
+    },
+    {
+      "definition_id": "confirmation",
+      "semantic_class": "semantic_role",
+      "raw_label": "confirmation",
+      "definition": "A confirmation entity associated with the event; the example refers to confirmation of an order or purchase. It may denote the confirmation itself rather than a record or confirmer.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "no confirmation of order or purchase"
+      ],
+      "near_miss_distinctions": [
+        "Unlike confirmation_record, this label does not specifically identify a number or document recording confirmation."
+      ],
+      "evidence_context_ids": [
+        "edge:4081d06760d35669a9073cf57cc97f6c"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::confirmation::Event>Entity"
+    },
+    {
+      "definition_id": "confirmation_record",
+      "semantic_class": "semantic_role",
+      "raw_label": "confirmation_record",
+      "definition": "A record-like entity associated with a confirmation event; the example is a confirmation number.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the confirmation number"
+      ],
+      "near_miss_distinctions": [
+        "Unlike confirmation, this label points to a record or identifier for confirmation, not necessarily the act or status of confirming."
+      ],
+      "evidence_context_ids": [
+        "edge:5a8b36170a3d58dfaa11509e1da7ed4c"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::confirmation_record::Event>Entity"
+    },
+    {
+      "definition_id": "confirmer",
+      "semantic_class": "semantic_role",
+      "raw_label": "confirmer",
+      "definition": "An entity serving as the confirmer or source of a confirmation. The example only says that something was confirmed and does not identify the confirmer.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Once that was confirmed"
+      ],
+      "near_miss_distinctions": [
+        "Unlike confirming_person, the label does not specify that the confirmer is a person."
+      ],
+      "evidence_context_ids": [
+        "edge:1c3f43bb4aca53a0b4fbae2d27fb851f"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::confirmer::Event>Entity"
+    },
+    {
+      "definition_id": "confirming_entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "confirming_entity",
+      "definition": "An entity that provides or communicates confirmation associated with the event; the example names a bank as the source of telling the speaker. The confirmation itself is not explicit in the excerpt.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "until the bank told me"
+      ],
+      "near_miss_distinctions": [
+        "Unlike confirming_person, this label permits an organization such as a bank; unlike confirmation_record, it denotes a source rather than a record."
+      ],
+      "evidence_context_ids": [
+        "edge:eed734dbb83159ff9f14cbd3e4ef2d9b"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::confirming_entity::Event>Entity"
+    },
+    {
+      "definition_id": "confirming_person",
+      "semantic_class": "semantic_role",
+      "raw_label": "confirming_person",
+      "definition": "A person who performs or is expected to perform the confirming action associated with the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "He would then confirm"
+      ],
+      "near_miss_distinctions": [
+        "Unlike confirming_entity, this label specifically identifies a person; unlike confirmer, it explicitly specifies personhood."
+      ],
+      "evidence_context_ids": [
+        "edge:30de886f6c9c5a4a9ed4eb5a0c2f7e24"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::confirming_person::Event>Entity"
+    },
+    {
+      "definition_id": "connected_person",
+      "semantic_class": "semantic_role",
+      "raw_label": "connected_person",
+      "definition": "A person associated with a connection event, either as the person connected or as the person to whom a connection is made. The two excerpts show these different readings, so the exact participant role is ambiguous.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "it connects you",
+        "was connected to the scammer"
+      ],
+      "near_miss_distinctions": [
+        "Unlike connection_target, the label highlights a person and does not consistently identify the endpoint or direction of the connection."
+      ],
+      "evidence_context_ids": [
+        "edge:ffd0523c14e654fa812388b7bcae6e18",
+        "edge:d998e4c42d6b5b758192d8d862f39fca"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::connected_person::Event>Entity"
+    },
+    {
+      "definition_id": "connection_target",
+      "semantic_class": "semantic_role",
+      "raw_label": "connection_target",
+      "definition": "The entity to which a connection event is directed; the example identifies a computer as the endpoint.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "to our computer"
+      ],
+      "near_miss_distinctions": [
+        "Unlike connected_person, this label identifies a connection endpoint, which may be a device rather than a person."
+      ],
+      "evidence_context_ids": [
+        "edge:7b88f5be6a5d50b8a082b28a36078f90"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::connection_target::Event>Entity"
+    },
+    {
+      "definition_id": "consenting_person",
+      "semantic_class": "semantic_role",
+      "raw_label": "consenting_person",
+      "definition": "A person whose consent is associated with the event; the example refers to the date of receipt of consent but does not identify the person.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "from the date of receipt of my consent"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a consent event or consent record, this label calls for a person, although the excerpt does not make that participant explicit."
+      ],
+      "evidence_context_ids": [
+        "edge:bc9faeea15975962b72ebc12bc06a78a"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::consenting_person::Event>Entity"
+    },
+    {
+      "definition_id": "consulted_organization",
+      "semantic_class": "semantic_role",
+      "raw_label": "consulted_organization",
+      "definition": "An organization consulted in connection with the event; the example identifies a bank.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "with bank"
+      ],
+      "near_miss_distinctions": [
+        "Unlike consulted_person, this label specifies an organization rather than an individual."
+      ],
+      "evidence_context_ids": [
+        "edge:4d14d866404e55d8a3dfd46e326c1dbd"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::consulted_organization::Event>Entity"
+    },
+    {
+      "definition_id": "consulted_person",
+      "semantic_class": "semantic_role",
+      "raw_label": "consulted_person",
+      "definition": "A person consulted in connection with the event; the example identifies an attorney.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "an attorney"
+      ],
+      "near_miss_distinctions": [
+        "Unlike consulted_organization, this label specifies a person rather than an organization."
+      ],
+      "evidence_context_ids": [
+        "edge:61c9dd68471551659544d8ff98f56234"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::consulted_person::Event>Entity"
+    },
+    {
+      "definition_id": "contact initiator",
+      "semantic_class": "semantic_role",
+      "raw_label": "contact initiator",
+      "definition": "The entity that initiates a contact event; the example describes the person who made contact.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "The person who made contact"
+      ],
+      "near_miss_distinctions": [
+        "Unlike contact recipient or contact_target, this label identifies the initiating side of contact."
+      ],
+      "evidence_context_ids": [
+        "edge:06b7b8a869ba51929fc5ddbbf518d5af"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::contact initiator::Event>Entity"
+    },
+    {
+      "definition_id": "contact",
+      "semantic_class": "semantic_role",
+      "raw_label": "contact",
+      "definition": "An entity associated with a contact event, with the observed uses covering a party to contact and a location/source-like description. The excerpts do not support one consistent participant role.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "contact the filing party immediately",
+        "From an out of state area code"
+      ],
+      "near_miss_distinctions": [
+        "Unlike more specific contact_* labels, this label does not consistently identify a person, endpoint, channel, or time."
+      ],
+      "evidence_context_ids": [
+        "edge:d29a89067cce52d6a6672977efa1441e",
+        "edge:d2023abe65c1598daf94a680ce88f84c"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::contact::Event>Entity"
+    },
+    {
+      "definition_id": "contact_address",
+      "semantic_class": "semantic_role",
+      "raw_label": "contact_address",
+      "definition": "An address entity used or provided in connection with a contact event; the example is an email address.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "at the e-mail address onlinegoto@gmail.com"
+      ],
+      "near_miss_distinctions": [
+        "Unlike contact_channel, this label identifies a particular address rather than a general mode or platform."
+      ],
+      "evidence_context_ids": [
+        "edge:cfcecd16e9d056509d7845b27e69eb41"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::contact_address::Event>Entity"
+    },
+    {
+      "definition_id": "contact_being_confirmed",
+      "semantic_class": "semantic_role",
+      "raw_label": "contact_being_confirmed",
+      "definition": "The contact details or contact entity that is being confirmed; the example refers to having given someone the correct contact. The exact referent is not clear.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "i gave you their right contact"
+      ],
+      "near_miss_distinctions": [
+        "Unlike contact_information, this label suggests the contact itself is under confirmation, not merely information used for contact."
+      ],
+      "evidence_context_ids": [
+        "edge:74c5fd009e395ddcb7a009c14b96342a"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::contact_being_confirmed::Event>Entity"
+    },
+    {
+      "definition_id": "contact_channel",
+      "semantic_class": "semantic_role",
+      "raw_label": "contact_channel",
+      "definition": "A channel or platform through which contact is made; the example refers to an entity's website.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "on their provided website"
+      ],
+      "near_miss_distinctions": [
+        "Unlike contact_address, this label can denote a general channel or platform rather than a particular address."
+      ],
+      "evidence_context_ids": [
+        "edge:31a2054c784155a4b2135dd6202eef6f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::contact_channel::Event>Entity"
+    },
+    {
+      "definition_id": "contact_channel_site",
+      "semantic_class": "semantic_role",
+      "raw_label": "contact_channel_site",
+      "definition": "A website or site section used as a contact channel; the example identifies the site's contact-us section.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "from the contact us part of the \"site\""
+      ],
+      "near_miss_distinctions": [
+        "Unlike contact_channel generally, this label specifically points to a site or site area."
+      ],
+      "evidence_context_ids": [
+        "edge:46eaffee7aa55cdcbf54c8b2ccb3a1ae"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::contact_channel_site::Event>Entity"
+    },
+    {
+      "definition_id": "contact_context",
+      "semantic_class": "semantic_role",
+      "raw_label": "contact_context",
+      "definition": "An entity or institutional context associated with a contact event; the example is the Social Security office being contacted. It is unclear whether the label denotes the institution or the context of contact.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "trying to contact the Social Security office"
+      ],
+      "near_miss_distinctions": [
+        "Unlike contact_target, the label may denote broader context; the single excerpt does not establish a distinction."
+      ],
+      "evidence_context_ids": [
+        "edge:7b290b663faa5407b10c635040adbb00"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::contact_context::Event>Entity"
+    },
+    {
+      "definition_id": "contact_endpoint",
+      "semantic_class": "semantic_role",
+      "raw_label": "contact_endpoint",
+      "definition": "A communication endpoint used in a contact event; the observed endpoint is a telephone number.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the number 619-786-0697"
+      ],
+      "near_miss_distinctions": [
+        "Unlike contact_person or contact_target, this label denotes an endpoint identifier rather than the party contacted."
+      ],
+      "evidence_context_ids": [
+        "edge:3ae8cea6afdb54c0aafb76481f4178cc",
+        "edge:69bb559b4e605c0ca8c56f67495b486c"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::contact_endpoint::Event>Entity"
+    },
+    {
+      "definition_id": "contact_for",
+      "semantic_class": "semantic_role",
+      "raw_label": "contact_for",
+      "definition": "An entity described as being associated with or serving a contact event; the excerpt supplies a text line and phone reference but does not clarify what the contact is for.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Here is their text line  phone"
+      ],
+      "near_miss_distinctions": [
+        "Unlike contact_target, the label's for-phrase may indicate purpose or association rather than the entity contacted; evidence is insufficient to resolve it."
+      ],
+      "evidence_context_ids": [
+        "edge:fc4a89015aff532eb525d31f4b7e01ff"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::contact_for::Event>Entity"
+    },
+    {
+      "definition_id": "contact_information",
+      "semantic_class": "semantic_role",
+      "raw_label": "contact_information",
+      "definition": "Information used to contact an entity, including a phone number in the observed examples.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "contact information",
+        "the following phone # 800-208-3167 ex132"
+      ],
+      "near_miss_distinctions": [
+        "Unlike contact_information_for, this label does not specify the person or organization the information is for."
+      ],
+      "evidence_context_ids": [
+        "edge:4999ad5ecd205fa382fd3ff11da4c2bc",
+        "edge:c23169e4be2a5e42bed4c48dc4032a06"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::contact_information::Event>Entity"
+    },
+    {
+      "definition_id": "contact_information_for",
+      "semantic_class": "semantic_role",
+      "raw_label": "contact_information_for",
+      "definition": "The entity for which contact information is given; the example identifies the scammers as the information's referent.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the contact information for the scammers."
+      ],
+      "near_miss_distinctions": [
+        "Unlike contact_information, this label identifies the information's associated party rather than the information itself."
+      ],
+      "evidence_context_ids": [
+        "edge:436ca22ef73a5c25bd61c9f9755c8ec9"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::contact_information_for::Event>Entity"
+    },
+    {
+      "definition_id": "contact_information_source",
+      "semantic_class": "semantic_role",
+      "raw_label": "contact_information_source",
+      "definition": "The source from which contact information is obtained; the example is a number listed on a BBB profile.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "via the number on the BBB profile"
+      ],
+      "near_miss_distinctions": [
+        "Unlike contact_information_for, this label identifies where the information came from, not who it is for."
+      ],
+      "evidence_context_ids": [
+        "edge:bf268336077a5db99f4a8a04bef46b97"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::contact_information_source::Event>Entity"
+    },
+    {
+      "definition_id": "contact_initiator",
+      "semantic_class": "semantic_role",
+      "raw_label": "contact_initiator",
+      "definition": "The entity that initiates a contact event; the example identifies a man who reached out.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a man who reached out by the name of Mike Pearce"
+      ],
+      "near_miss_distinctions": [
+        "Unlike contact_recipient, this label identifies the initiating side; unlike contact initiator, it uses an underscore but the observed meaning is similar."
+      ],
+      "evidence_context_ids": [
+        "edge:7a1d812e6216580887fd655d343bbb08"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::contact_initiator::Event>Entity"
+    },
+    {
+      "definition_id": "contact_location",
+      "semantic_class": "semantic_role",
+      "raw_label": "contact_location",
+      "definition": "A location entity where a contact event occurs; the example is the speaker's workplace.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "at my work"
+      ],
+      "near_miss_distinctions": [
+        "Unlike contact_channel, this label identifies a place of contact rather than a communication medium."
+      ],
+      "evidence_context_ids": [
+        "edge:98ab31b4040d55b5b04741666949b412"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::contact_location::Event>Entity"
+    },
+    {
+      "definition_id": "contact_number",
+      "semantic_class": "semantic_role",
+      "raw_label": "contact_number",
+      "definition": "A telephone number associated with making or receiving contact. The excerpts provide phone numbers, but do not consistently indicate which party's number they are.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "888-455-9101",
+        "call 1-888-780-0407",
+        "704-450-1367",
+        "(315 824 4434)",
+        "at (254) 340-0984",
+        "at 520-896-7503",
+        "The phone number to reach us is 646-350-8983"
+      ],
+      "near_miss_distinctions": [
+        "Unlike contact_endpoint, this label specifically denotes a number; unlike contact_information, it is limited by the observed examples to phone numbers."
+      ],
+      "evidence_context_ids": [
+        "edge:c464813b8c4e565ba9a932f14af07224",
+        "edge:0503a29949a75f858945b2e3b7dfaece",
+        "edge:d909604605b8556da9cad4be28487bf7",
+        "edge:2ebe9bbaf49d5bedb24f7bd52c902917",
+        "edge:40303a9fd6ec5148b9681b008d2f0ce3",
+        "edge:49cee0b1be9f5c29adb3707536ecd554",
+        "edge:f9c6047f48445d019a539d6587c2ebba",
+        "edge:2d005dbd94e75c5da50508588a37ec4f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::contact_number::Event>Entity"
+    },
+    {
+      "definition_id": "contact_number_discussed",
+      "semantic_class": "semantic_role",
+      "raw_label": "contact_number_discussed",
+      "definition": "A phone number that is discussed or characterized in connection with a contact event; the example identifies the number being called as a private number.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "this number I was calling was their private number"
+      ],
+      "near_miss_distinctions": [
+        "Unlike contact_number, this label foregrounds discussion or characterization of the number rather than simply supplying a number."
+      ],
+      "evidence_context_ids": [
+        "edge:94baef14f39852b39246d9e1c24085a3"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::contact_number_discussed::Event>Entity"
+    },
+    {
+      "definition_id": "contact_numbers",
+      "semantic_class": "semantic_role",
+      "raw_label": "contact_numbers",
+      "definition": "A set or plural group of telephone numbers associated with contact; the example says the numbers are not answering.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "All phone numbers are not answering"
+      ],
+      "near_miss_distinctions": [
+        "Unlike contact_number, this label is plural or collective in the observed wording."
+      ],
+      "evidence_context_ids": [
+        "edge:b17d6b01121456599b63c98dc822f7c9"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::contact_numbers::Event>Entity"
+    },
+    {
+      "definition_id": "contact_organization",
+      "semantic_class": "semantic_role",
+      "raw_label": "contact_organization",
+      "definition": "An organization associated with a contact event; the example pairs a phone number with Elmview Management Services, but the precise organization role is not explicit.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "866-656-8457 Elmview Management Services."
+      ],
+      "near_miss_distinctions": [
+        "Unlike contact_person, this label denotes an organization; unlike contact_number, it denotes the organization rather than its number."
+      ],
+      "evidence_context_ids": [
+        "edge:8256a200de5959dd8cd6241ae9a8b092"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::contact_organization::Event>Entity"
+    },
+    {
+      "definition_id": "contact_person",
+      "semantic_class": "semantic_role",
+      "raw_label": "contact_person",
+      "definition": "A person associated with a contact event, such as the person to call or the person involved in the contact. The examples do not consistently establish whether this person initiates or receives contact.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "by this person",
+        "Call Marilyn Jenkins right away",
+        "call Marilyn Jenkins immediately"
+      ],
+      "near_miss_distinctions": [
+        "Unlike contact_initiator and contact_recipient, this label does not specify the person's direction or role in the exchange."
+      ],
+      "evidence_context_ids": [
+        "edge:f9b7a75387f85f6fb8f7b894c8cea8c0",
+        "edge:6afd567c9ba2530e9adf52a141c45253",
+        "edge:89ee2b2cb0e857089adba87e9b7242cd"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::contact_person::Event>Entity"
+    },
+    {
+      "definition_id": "contact_point",
+      "semantic_class": "semantic_role",
+      "raw_label": "contact_point",
+      "definition": "A point of contact, observed here as a telephone number.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the number was 716-337-5816"
+      ],
+      "near_miss_distinctions": [
+        "Unlike contact_person, this label denotes a contact endpoint rather than a human participant; its distinction from contact_number is not established by the example."
+      ],
+      "evidence_context_ids": [
+        "edge:b176731c54a55be3ba291f890549c8f1",
+        "edge:149f8970eeb95a3fb5fd6662733abe83"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::contact_point::Event>Entity"
+    },
+    {
+      "definition_id": "contact_recipient",
+      "semantic_class": "semantic_role",
+      "raw_label": "contact_recipient",
+      "definition": "The entity that is to receive a contact event; examples refer to contacting them immediately, though one excerpt is only the phrase failure to do so and does not identify a recipient.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "failure to do so",
+        "to contact them immediately"
+      ],
+      "near_miss_distinctions": [
+        "Unlike contact_initiator, this label identifies the receiving side of contact; evidence is limited and one excerpt is incomplete."
+      ],
+      "evidence_context_ids": [
+        "edge:745aff7361c05f28a51734d8ef176455",
+        "edge:05919a0ea47b5225bb0ca349b6672ad3"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::contact_recipient::Event>Entity"
+    },
+    {
+      "definition_id": "contact_target",
+      "semantic_class": "semantic_role",
+      "raw_label": "contact_target",
+      "definition": "The entity, person, organization, website, or other destination that a contact event is directed toward. The examples include contacting people, a web address, a branch office, and a shipper.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "contact the web address",
+        "Contact your assigned fiduciary agent via email for more info on your winnings. Past or Jonathan Ortiz    jjjortiz@yahoo.com",
+        "contact their branch office",
+        "contact them",
+        "calling the place",
+        "contact his \"shipper\"",
+        "Contact us",
+        "I tried contacting him back"
+      ],
+      "near_miss_distinctions": [
+        "Unlike contact_initiator, this label identifies the target rather than the initiating participant; unlike contact_number, the target need not be a number."
+      ],
+      "evidence_context_ids": [
+        "edge:d817458b2f4b539fb8e433fe5d2cde40",
+        "edge:926f71c76c1f5eadb6b866a7d6654c1e",
+        "edge:cd1c66fe1f3358e7baaea4c7fbb62ea7",
+        "edge:45861136914d59d1b325899079fde481",
+        "edge:5dcaaed2d6a05ddca3873ccffacca490",
+        "edge:cacd0ebdf38756c3ae22d66a69517d70",
+        "edge:65f6370961fc5eec8ffc52f2a16c4672",
+        "edge:42bc3340565c5f9e998d81ec08c8707d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::contact_target::Event>Entity"
+    },
+    {
+      "definition_id": "contact_time",
+      "semantic_class": "semantic_role",
+      "raw_label": "contact_time",
+      "definition": "A time period considered suitable for carrying out a contact event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the most comfortable time period to contact"
+      ],
+      "near_miss_distinctions": [
+        "Unlike contact_location, this label indicates when contact occurs rather than where."
+      ],
+      "evidence_context_ids": [
+        "edge:1894cd931c5c57e0a97a349201ae309e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::contact_time::Event>Entity"
+    },
+    {
+      "definition_id": "contact_to_text",
+      "semantic_class": "semantic_role",
+      "raw_label": "contact_to_text",
+      "definition": "An entity associated with contacting by text; the example provides a text line and phone reference, but the precise linked entity is unclear.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Here is their text line  phone"
+      ],
+      "near_miss_distinctions": [
+        "Unlike contact_number generally, this label suggests a text-related contact path, though the excerpt does not establish whether the entity is a number or service."
+      ],
+      "evidence_context_ids": [
+        "edge:17c33ccbabe658398aaac626385d909c"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::contact_to_text::Event>Entity"
+    },
+    {
+      "definition_id": "contactable_party",
+      "semantic_class": "semantic_role",
+      "raw_label": "contactable_party",
+      "definition": "A party that can be reached or contacted in connection with the event; the example uses them as the reachable entity.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "reach them"
+      ],
+      "near_miss_distinctions": [
+        "Unlike contact_recipient, this label emphasizes being reachable, not necessarily actually receiving a contact."
+      ],
+      "evidence_context_ids": [
+        "edge:a74e773434f55d1091bf19b83112b9f4"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::contactable_party::Event>Entity"
+    },
+    {
+      "definition_id": "contacted party",
+      "semantic_class": "semantic_role",
+      "raw_label": "contacted party",
+      "definition": "A party that was contacted in connection with the event; the excerpt states that the speaker called and emailed repeatedly but does not identify the party.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I called and emailed repeatedly"
+      ],
+      "near_miss_distinctions": [
+        "Unlike contact_target, the label marks the party as actually contacted rather than merely a prospective target."
+      ],
+      "evidence_context_ids": [
+        "edge:823c488d268e56389d350f0c26eeaa5d"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::contacted party::Event>Entity"
+    },
+    {
+      "definition_id": "contacted_business",
+      "semantic_class": "semantic_role",
+      "raw_label": "contacted_business",
+      "definition": "A business associated with a contact event; examples mention a store and a business website, without consistently establishing whether the business itself was contacted.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "it was a store called Play It Again Sports",
+        "from their website"
+      ],
+      "near_miss_distinctions": [
+        "Unlike contacted_organization, this label specifically suggests a business; the evidence does not clearly distinguish the business from its website."
+      ],
+      "evidence_context_ids": [
+        "edge:72f571b1216c59afb542d05633ba0d06",
+        "edge:d67860807cb652b4ada35afd8f21061e"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::contacted_business::Event>Entity"
+    },
+    {
+      "definition_id": "contacted_name",
+      "semantic_class": "semantic_role",
+      "raw_label": "contacted_name",
+      "definition": "A name or named identity associated with a contact event; the example gives the name under which a psychic was identified. It is unclear whether the name itself or the person is the linked entity.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "under \"Psychic Sophey\""
+      ],
+      "near_miss_distinctions": [
+        "Unlike contact_person, this label foregrounds a name or identity rather than a clearly identified person."
+      ],
+      "evidence_context_ids": [
+        "edge:e0fe57e21f4b52feb2323ca596523c1b"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::contacted_name::Event>Entity"
+    },
+    {
+      "definition_id": "contacted_number",
+      "semantic_class": "semantic_role",
+      "raw_label": "contacted_number",
+      "definition": "A telephone number used or identified in connection with a contact event; the example says the number was on a website, without stating whether it was called.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the phone number on the web site"
+      ],
+      "near_miss_distinctions": [
+        "Unlike contact_number, this label suggests a number that was contacted or selected for contact, but the excerpt does not confirm that it was dialed."
+      ],
+      "evidence_context_ids": [
+        "edge:7d3c1131f8cf5049a9cdbf5d20ff7a59"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::contacted_number::Event>Entity"
+    },
+    {
+      "definition_id": "contacted_number_source",
+      "semantic_class": "semantic_role",
+      "raw_label": "contacted_number_source",
+      "definition": "The source from which a number used in a contact event was obtained; the example identifies a number from a card.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the number from the card"
+      ],
+      "near_miss_distinctions": [
+        "Unlike contacted_number, this label points to the number's source rather than the number itself."
+      ],
+      "evidence_context_ids": [
+        "edge:4693581c94445716910d8dd5a38f0a5a"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::contacted_number_source::Event>Entity"
+    },
+    {
+      "definition_id": "contacted_organization",
+      "semantic_class": "semantic_role",
+      "raw_label": "contacted_organization",
+      "definition": "An organization associated with an event of contacting; the excerpt only says the number, leaving the organization itself unidentified.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the number"
+      ],
+      "near_miss_distinctions": [
+        "Unlike contact_organization, this label specifically suggests an organization that was contacted, but the example does not identify one."
+      ],
+      "evidence_context_ids": [
+        "edge:87c014542e8f54609e68ad1d4f37a062"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::contacted_organization::Event>Entity"
+    }
+  ]
+}

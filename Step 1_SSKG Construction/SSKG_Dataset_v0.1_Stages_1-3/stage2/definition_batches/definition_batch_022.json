@@ -1,0 +1,1390 @@
+{
+  "definitions": [
+    {
+      "definition_id": "callback_number_provision",
+      "semantic_class": "event_type",
+      "raw_label": "callback_number_provision",
+      "definition": "An automated message or other speaker provides a telephone number for the recipient to use to call back. This is provision of contact information, not the callback itself or a promise that someone will return a call.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "Gave a number to call back."
+      ],
+      "near_miss_distinctions": [
+        "Distinct from callback_promise, which commits to someone calling the recipient."
+      ],
+      "evidence_context_ids": [
+        "event:126694e8d24b54d8b1f2414b55fa5f19"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::callback_number_provision::"
+    },
+    {
+      "definition_id": "callback_promise",
+      "semantic_class": "event_type",
+      "raw_label": "callback_promise",
+      "definition": "A representative or other speaker says that someone will call the recipient back, potentially with a stated time frame. It records the commitment, not proof that the callback occurred.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "or tell me someone will call me back in a half hour"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from callback_number_provision, which supplies a number for the recipient to call."
+      ],
+      "evidence_context_ids": [
+        "event:6af9211bf5925fd5a38225ce2e90abec"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::callback_promise::"
+    },
+    {
+      "definition_id": "callback_request",
+      "semantic_class": "event_type",
+      "raw_label": "callback_request",
+      "definition": "A person asks another person to make a return call, sometimes specifying a deadline or time frame. The request does not entail that the call was made.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "I asked to be called back in 10 minutes.",
+        "They request I call back before taking legal action",
+        "They request I call back in 24 working hours"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from callback_promise, where the speaker promises that someone will call the recipient."
+      ],
+      "evidence_context_ids": [
+        "event:a412c0fea06e585baaf9cf183ab5d041",
+        "event:6fc826bbc4ee559299dcf8c022dae62a",
+        "event:e09091a30f8752019d60f5fd10ae2361"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::callback_request::"
+    },
+    {
+      "definition_id": "caller_id_check",
+      "semantic_class": "event_type",
+      "raw_label": "caller_id_check",
+      "definition": "The recipient inspects the phone's caller ID after a call to see which number and displayed name were associated with it. The label concerns checking the display, not establishing the caller's actual identity.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "look on the screen of my phone to see what was the number where they were calling me, the number is 800-226-3545 the name that appear on the caller ID was \"FL POWER LIGHT\" not Center Point Energy"
+      ],
+      "near_miss_distinctions": [
+        "Unlike caller_id_display and caller_id_indication, this example focuses on the recipient checking the displayed information."
+      ],
+      "evidence_context_ids": [
+        "event:bce3a3c179695fa4bd457ea4a7e04cce"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::caller_id_check::"
+    },
+    {
+      "definition_id": "caller_id_display",
+      "semantic_class": "event_type",
+      "raw_label": "caller_id_display",
+      "definition": "A phone or caller-ID service displays a name, location, or number associated with an incoming call. The display is reported as such and does not establish the caller's true identity.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "the company name that came up on my phone ID",
+        "My caller ID showed only Texas.",
+        "The phone he was calling from said \"Kristen Floyd\" from 213-631-3601.",
+        "The phone number in my caller ID was 216-478-2631.",
+        "Phone number from Orlando, FL popped up on my phone caller id."
+      ],
+      "near_miss_distinctions": [
+        "Distinct from caller_id_check, which emphasizes the recipient inspecting caller ID, and caller_id_indication, which reports what caller ID indicated."
+      ],
+      "evidence_context_ids": [
+        "event:dcacd0082254509fb094b1b37bb73577",
+        "event:51974e4f5a325529beb38821eb7b490b",
+        "event:80189e7407c85c79b9fdda70d635a8e4",
+        "event:335450d3008858ebb5d0d4f022b863c3",
+        "event:4c4c73ad304b599fa88dd086d492badd"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::caller_id_display::"
+    },
+    {
+      "definition_id": "caller_id_indication",
+      "semantic_class": "event_type",
+      "raw_label": "caller_id_indication",
+      "definition": "A report that caller ID indicated a particular name for a call. This is an attributed display result, not a confirmation of the caller's identity.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "The caller ID today indicated James Bodelin."
+      ],
+      "near_miss_distinctions": [
+        "Closely related to caller_id_display; this single example specifically frames the display as an indication."
+      ],
+      "evidence_context_ids": [
+        "event:5b85bed4ae885194ba5e6f94335833c3"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::caller_id_indication::"
+    },
+    {
+      "definition_id": "calling",
+      "semantic_class": "event_type",
+      "raw_label": "calling",
+      "definition": "A person or group places or is expected to place a telephone call to another person. The examples cover repeated calls and a number being offered to call; they do not consistently establish that the call was completed.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "keep calling individuals",
+        "another phone number to call"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from callback_request, which is specifically a request for a return call."
+      ],
+      "evidence_context_ids": [
+        "event:d906c5c275f65091ad60c228af68bb99",
+        "event:c983d572c9fd50759a1907e52138266d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::calling::"
+    },
+    {
+      "definition_id": "calling_list_removal",
+      "semantic_class": "event_type",
+      "raw_label": "calling_list_removal",
+      "definition": "A speaker says that a person will be removed from a calling list, here conditional on a stated payment. The example is a promised or conditional removal, not a confirmed completed removal.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "he will do that"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from cessation_of_calls, which concerns calls actually stopping or a request for them to stop."
+      ],
+      "evidence_context_ids": [
+        "event:16c4c81aa4c65e57b483a18066cba121"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::calling_list_removal::"
+    },
+    {
+      "definition_id": "calling_on_behalf",
+      "semantic_class": "event_type",
+      "raw_label": "calling_on_behalf",
+      "definition": "A caller represents that they are making a call on another person's behalf. The example records the stated capacity, not whether the representation is true.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "She said she was calling for me."
+      ],
+      "near_miss_distinctions": [
+        "Distinct from a generic calling event, which does not state that the call is on someone else's behalf."
+      ],
+      "evidence_context_ids": [
+        "event:b176269a7a935cfe97347088c93ea1b8"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::calling_on_behalf::"
+    },
+    {
+      "definition_id": "calling_pattern",
+      "semantic_class": "event_type",
+      "raw_label": "calling_pattern",
+      "definition": "A reported recurring pattern across calls, including changing phone numbers with a consistent area code and caller-ID names that vary or are absent. It characterizes a series of calls rather than one call.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "Everytime they call, it's from a different phone number but the area code is always the same as mine.",
+        "The Caller ID NEVER says Student Help Center or anything of the sort."
+      ],
+      "near_miss_distinctions": [
+        "Distinct from caller_id_display, which describes caller ID for an individual call rather than a pattern across calls."
+      ],
+      "evidence_context_ids": [
+        "event:a6e2fb898a615146883fe7e303a46e7c"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::calling_pattern::"
+    },
+    {
+      "definition_id": "cancel_check",
+      "semantic_class": "event_type",
+      "raw_label": "cancel_check",
+      "definition": "The narrator reports cancelling a check, making it no longer usable as intended. The example describes a completed action.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "I cancelled the check as soon as my bank opened"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from cancellation_attempt, which does not establish that the requested cancellation succeeded."
+      ],
+      "evidence_context_ids": [
+        "event:e6d5ff7a1eec5394bfec5baa3c1f3527"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::cancel_check::"
+    },
+    {
+      "definition_id": "cancel_order",
+      "semantic_class": "event_type",
+      "raw_label": "cancel_order",
+      "definition": "A customer tells or otherwise requests that an order be cancelled. The examples do not establish that the order was actually cancelled.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "I reply back telling them to cancel my order",
+        "to have my order canceled"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from cancellation, which can describe a completed cancellation, and cancellation_request, which specifically foregrounds submission of a request."
+      ],
+      "evidence_context_ids": [
+        "event:b322d4ffcdf65bf98803cc3ff855d346",
+        "event:0bbeb867ca165e5fb4958bc845e0107f"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::cancel_order::"
+    },
+    {
+      "definition_id": "cancellation",
+      "semantic_class": "event_type",
+      "raw_label": "cancellation",
+      "definition": "The ending or stopping of a plan, service, subscription, order, card, or similar arrangement. The supplied examples include completed cancellations, conditional or hypothetical cancellations, and a reported statement that an order was cancelled; completion must therefore be read from each context rather than assumed from the label.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "if I didn't cancel the plan within 24 hours",
+        "we were able to cancel",
+        "if I cancel my subscription within 3 business days",
+        "the order was \"cancelled\"",
+        "my social security card would be cancelled if I did not call this number",
+        "I was able to cancel my auto shipping with RR"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from cancellation_attempt and cancellation_request, which specifically describe an effort or request and do not by themselves establish completion."
+      ],
+      "evidence_context_ids": [
+        "event:df1bb7fb03b458d1b38aedeea1871469",
+        "event:c5cf2223098656c09fc1bfef703dfd34",
+        "event:6b493c628af759aa9669e10aa4aca298",
+        "event:60aa29ea99215e5da480b702e6e11024",
+        "event:4490e57dcb8557089d17272560779040",
+        "event:e7f6b7453c11561a9d2bea1e8b0491a7"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::cancellation::"
+    },
+    {
+      "definition_id": "cancellation_attempt",
+      "semantic_class": "event_type",
+      "raw_label": "cancellation_attempt",
+      "definition": "A person tries to cancel a transaction, order, membership, or similar arrangement. The label marks an attempt and does not imply that cancellation succeeded.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "I attempted to cancel this transaction",
+        "I then went to Paypal to cancel",
+        "I immediately cancelled",
+        "After several attempts to cancel"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from cancellation, which can denote an accomplished cancellation."
+      ],
+      "evidence_context_ids": [
+        "event:e9af39e488aa5c18add6fb3acc02d230",
+        "event:8e4efd451dc859b5a7aa4a17ee0c5244",
+        "event:9cff68c2b12d5d50af111a00db0e2635"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::cancellation_attempt::"
+    },
+    {
+      "definition_id": "cancellation_fee_reduction",
+      "semantic_class": "event_type",
+      "raw_label": "cancellation_fee_reduction",
+      "definition": "A reported commitment or proposal to lower a fee charged for cancellation. In the example, the reduction is described as a future action, not as completed.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "would lower the cancellation fee to $35 for each ticket"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from cancellation itself; this concerns the amount of a cancellation-related fee."
+      ],
+      "evidence_context_ids": [
+        "event:be6f915ca311550592280983fec269d8"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::cancellation_fee_reduction::"
+    },
+    {
+      "definition_id": "cancellation_request",
+      "semantic_class": "event_type",
+      "raw_label": "cancellation_request",
+      "definition": "A person submits or sends a request asking a company to cancel an order. The request may be made through a form or email and does not establish that the company carried it out.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "I submitted a request via their online form on 6/18/18 to cancel my order",
+        "I emailed a request to cancel my order on 6/17/18.",
+        "I sent another email 6/19/18 requesting they cancel my order."
+      ],
+      "near_miss_distinctions": [
+        "Distinct from cancellation, which can refer to the resulting termination, and from a direct cancel_order instruction where no submitted request is foregrounded."
+      ],
+      "evidence_context_ids": [
+        "event:86cde9b736d959c3a8bfe6eb0c4f4622",
+        "event:e3d0dfdd23a753159a46a8492f836681",
+        "event:25cef9958c6e5b25bcdb5ac863355562"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::cancellation_request::"
+    },
+    {
+      "definition_id": "cancellation_rule_claim",
+      "semantic_class": "event_type",
+      "raw_label": "cancellation_rule_claim",
+      "definition": "A reported assertion about a rule governing who is permitted to cancel something. The example attributes the rule to a company and does not independently verify it.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "the company stated only the sender could cancel"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from cancellation_request, which is an attempt to have something cancelled rather than a claim about cancellation rules."
+      ],
+      "evidence_context_ids": [
+        "event:47a2de10facf56bfb62c312b41b99c5e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::cancellation_rule_claim::"
+    },
+    {
+      "definition_id": "candle_lighting",
+      "semantic_class": "event_type",
+      "raw_label": "candle_lighting",
+      "definition": "The requested action of lighting a candle, here a pink candle. The example does not establish that the recipient performed it.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "asked that I light a pink candle"
+      ],
+      "near_miss_distinctions": [],
+      "evidence_context_ids": [
+        "event:1d7b48f84aa35349a85e5bf2481fcec4"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::candle_lighting::"
+    },
+    {
+      "definition_id": "capability proposition",
+      "semantic_class": "event_type",
+      "raw_label": "capability proposition",
+      "definition": "A proposition asserting that a person or thing can be acted upon or that an action is possible. In this example, the narrator asserts that a named person can be stopped; no stopping is reported.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "this Russel Moore can be stopped"
+      ],
+      "near_miss_distinctions": [
+        "Keep distinct from capability_proposition, a separately supplied label with different spelling and a different observed proposition."
+      ],
+      "evidence_context_ids": [
+        "event:3b63569c7b2059ac886807f02cef31ed"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::capability proposition::"
+    },
+    {
+      "definition_id": "capability_proposition",
+      "semantic_class": "event_type",
+      "raw_label": "capability_proposition",
+      "definition": "A proposition that a person or group has the ability to perform an action. The example states that personal information can be used to obtain a Social Security number; it does not describe the act of obtaining one.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "they can basically get your whole social security number from just your name, birth date, and last three digits"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from the separately observed label capability proposition, which concerns whether a named person can be stopped."
+      ],
+      "evidence_context_ids": [
+        "event:f65b7297bc5054e1a96b5260f906bd70"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::capability_proposition::"
+    },
+    {
+      "definition_id": "car theft",
+      "semantic_class": "event_type",
+      "raw_label": "car theft",
+      "definition": "A reported proposition that a car was stolen from a rental location using the narrator's name. The evidence presents this as something conveyed to the narrator, not as an independently established theft.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "stole a car from a car rental place with my name"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from car_accident, which concerns a vehicle collision rather than taking a car."
+      ],
+      "evidence_context_ids": [
+        "event:6d5bb52c77bd59ca8f1ba7aeccbda8cf"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::car theft::"
+    },
+    {
+      "definition_id": "car_accident",
+      "semantic_class": "event_type",
+      "raw_label": "car_accident",
+      "definition": "A claim that a person was involved in a car accident, here with a location and injury also stated. The example reports what a caller claimed, not independently verified occurrence.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "he had been involved in a car accident in Ashville, NC and had a broken nose."
+      ],
+      "near_miss_distinctions": [
+        "Distinct from car theft, which concerns a car being taken."
+      ],
+      "evidence_context_ids": [
+        "event:ea5ba80ac04a53458b4f3bef7568ff6b"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::car_accident::"
+    },
+    {
+      "definition_id": "car_wrapping",
+      "semantic_class": "event_type",
+      "raw_label": "car_wrapping",
+      "definition": "The planned application of a wrap to a car by a specialist. The example places the work in a future arrangement and does not establish that the car was wrapped.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "when they would be coming out to wrap"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from a completed vehicle service; this usage is prospective."
+      ],
+      "evidence_context_ids": [
+        "event:c6e3c99c54f052feb22b48da0b1928cf"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::car_wrapping::"
+    },
+    {
+      "definition_id": "card information disclosure",
+      "semantic_class": "event_type",
+      "raw_label": "card information disclosure",
+      "definition": "A statement about whether a credit-card number was provided to another party. The example limits disclosure to a shipping payment and explicitly denies other disclosure; it does not describe unauthorized disclosure.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "never gave out my credit card number, except when paying the shipping for the survey prize"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from card_photography_and_information_sending, which is a request to send extensive card details and images."
+      ],
+      "evidence_context_ids": [
+        "event:f8cf8f2be33752bbab9bdffa0f2d7585"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::card information disclosure::"
+    },
+    {
+      "definition_id": "card preparation",
+      "semantic_class": "event_type",
+      "raw_label": "card preparation",
+      "definition": "An instruction or step involving scratching off material on cards. The example does not say whether the action was performed.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "scratch off"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from card_purchase, which concerns buying a card."
+      ],
+      "evidence_context_ids": [
+        "event:008a51854fd85bc6be87cdd19cfca5b9"
+      ],
+      "uncertainty": "high",
+      "context_key": "event_type::card preparation::"
+    },
+    {
+      "definition_id": "card_cancellation",
+      "semantic_class": "event_type",
+      "raw_label": "card_cancellation",
+      "definition": "The cancellation of a debit, credit, or check card, reported as performed by the cardholder or bank, or as a future intention. The instances vary in whether the cancellation is complete, so completion is context-dependent.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "I immediately cancelled my card.",
+        "Meanwhile my bank has canceled my card",
+        "I called and canceled my card.",
+        "Once received I will go through the process of cancelling my credit card.",
+        "Basically, i canceled my check card",
+        "we changed passwords deleted and canceled the cards"
+      ],
+      "near_miss_distinctions": [
+        "Related labels card_closure, card_shutdown, and card_stoppage also describe ending card availability, but are preserved separately as observed labels."
+      ],
+      "evidence_context_ids": [
+        "event:15eb74bac646573fabb31ed182192cd3",
+        "event:499e737efd3057358ef29a542d8d66c6",
+        "event:e121a050c5425e498d2270185e10ffd4",
+        "event:fad2bce70e9e566dbc7307562ca9b8f6",
+        "event:9fc871e63fc757be9a3d124571ab8e9a",
+        "event:479d5f3577fd525c9c9b6dd60f09d7c3"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::card_cancellation::"
+    },
+    {
+      "definition_id": "card_charge",
+      "semantic_class": "event_type",
+      "raw_label": "card_charge",
+      "definition": "A charge is applied to a payment card, whether described as a general charging practice, a reported transaction, or a noticed amount. The examples do not all specify whether the charge was authorized or disputed.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "THEN THEY START CHARGING YOUR CARD FOR THE PRODUCT",
+        "My credit card was charged by a SP ********** ********** CA.",
+        "My card was charged for much more than the selling price and what my receipt says I was charged.",
+        "2 weeks later I had a charge on my card for $59.95"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from card_swipe, which describes physically processing a card and does not itself establish a charge."
+      ],
+      "evidence_context_ids": [
+        "event:d3d94a44ab79584cab70c27fae18d1ff",
+        "event:76829c2aff145da1b415c0745410061a",
+        "event:0f6be16196705755ae4d260b233ae051",
+        "event:1924358238f555c29ad3539f6989be61"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::card_charge::"
+    },
+    {
+      "definition_id": "card_closure",
+      "semantic_class": "event_type",
+      "raw_label": "card_closure",
+      "definition": "The cardholder closes a credit card account or card, here to prevent further unauthorized use. The example reports the action as completed.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "I immediately closed my credit card so they couldn't steal from me"
+      ],
+      "near_miss_distinctions": [
+        "Related to card_cancellation, but the observed wording specifically describes closing the card."
+      ],
+      "evidence_context_ids": [
+        "event:81758c2a69bd5548a89c4c112b47da1e"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::card_closure::"
+    },
+    {
+      "definition_id": "card_completion",
+      "semantic_class": "event_type",
+      "raw_label": "card_completion",
+      "definition": "A reported claim that a person or group filled out a card at a specified location. The example attributes the claim to a caller and does not independently confirm it.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "megan from regional technology called stating that we filled out a card at Cuyahoga county fairgrounds"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from card_purchase, which concerns acquiring a card."
+      ],
+      "evidence_context_ids": [
+        "event:dfc28f75ec82510e93c4179da6d7c4ec"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::card_completion::"
+    },
+    {
+      "definition_id": "card_deletion",
+      "semantic_class": "event_type",
+      "raw_label": "card_deletion",
+      "definition": "The reported deletion of payment-card information or cards from a system or account. The example says the narrator's group deleted cards after discovering a compromise.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "we changed passwords deleted and canceled the cards"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from card_cancellation, which makes a card unusable rather than describing deletion."
+      ],
+      "evidence_context_ids": [
+        "event:e8857be155c0560ea72ff7b63d1f0ba6"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::card_deletion::"
+    },
+    {
+      "definition_id": "card_ownership_state",
+      "semantic_class": "event_type",
+      "raw_label": "card_ownership_state",
+      "definition": "A statement about whether a person has a debit card associated with a company or institution. The example states that the narrator does not have one.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "I do not have a debit card with this company"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from card_cancellation, which concerns ending use of a card rather than whether one is held."
+      ],
+      "evidence_context_ids": [
+        "event:295645d789a65d71bea67f24770a8f78"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::card_ownership_state::"
+    },
+    {
+      "definition_id": "card_photography_and_information_sending",
+      "semantic_class": "event_type",
+      "raw_label": "card_photography_and_information_sending",
+      "definition": "A request that the recipient photograph both sides of a payment card and send the images and associated billing and security details. The example does not establish that the recipient complied.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "to takes of pictures of the front and back and sent the pictures back to them, with the billing information, the CVV and 16 digit number for the card"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from card information disclosure, which describes whether card information was given out rather than a request to send it."
+      ],
+      "evidence_context_ids": [
+        "event:943ff8492de55e3483942e3f067ece38"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::card_photography_and_information_sending::"
+    },
+    {
+      "definition_id": "card_purchase",
+      "semantic_class": "event_type",
+      "raw_label": "card_purchase",
+      "definition": "A request or instruction that a person buy a stored-value, gift, or prepaid payment card. The examples do not report that the requested purchases occurred.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "buy a Amazon card for 200 in cash",
+        "asked me to purchase a vanilla pre-paid debit card for $50"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from card_completion, which concerns filling out a card rather than purchasing one."
+      ],
+      "evidence_context_ids": [
+        "event:7ee6c127e67359a18b590d98aba3b76c",
+        "event:c6acee425cab572b995a119a5d13da36"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::card_purchase::"
+    },
+    {
+      "definition_id": "card_replacement",
+      "semantic_class": "event_type",
+      "raw_label": "card_replacement",
+      "definition": "A need or plan to obtain a replacement debit card after the prior card is unavailable or compromised. The example does not say the replacement was obtained.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "I have to get a new debit card"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from card_cancellation, which concerns cancelling the existing card."
+      ],
+      "evidence_context_ids": [
+        "event:5fb7411fb19b559fb5f5708357d83476"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::card_replacement::"
+    },
+    {
+      "definition_id": "card_run",
+      "semantic_class": "event_type",
+      "raw_label": "card_run",
+      "definition": "A caller or representative attempts to process a supplied card number through a payment-card system. The example reports an attempted processing action, not whether it succeeded.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "I gave them a fake card number they ran the card"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from card_charge, which concerns a resulting charge."
+      ],
+      "evidence_context_ids": [
+        "event:e424bc8c20935897ad7ba7fbda11918e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::card_run::"
+    },
+    {
+      "definition_id": "card_shutdown",
+      "semantic_class": "event_type",
+      "raw_label": "card_shutdown",
+      "definition": "The cardholder reports shutting down a payment card, here immediately. The usage indicates making the card unavailable, without further detail about the mechanism.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "I shut my card down immediately."
+      ],
+      "near_miss_distinctions": [
+        "Related to card_cancellation and card_closure, but those are distinct observed labels and should not be collapsed."
+      ],
+      "evidence_context_ids": [
+        "event:6a1438a394bd5d2ca3a234f9a0d6c51b"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::card_shutdown::"
+    },
+    {
+      "definition_id": "card_stoppage",
+      "semantic_class": "event_type",
+      "raw_label": "card_stoppage",
+      "definition": "A report that a credit card was stopped, here by the day after an order and attributed to fraud. The example does not identify who stopped it or the precise mechanism.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "The next day my credit card was stopped because of fraud."
+      ],
+      "near_miss_distinctions": [
+        "Related to card_cancellation, card_closure, and card_shutdown, but the evidence uses the distinct wording stopped."
+      ],
+      "evidence_context_ids": [
+        "event:b1ecdd0b60eb512ab989bd8b741420bd"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::card_stoppage::"
+    },
+    {
+      "definition_id": "card_swipe",
+      "semantic_class": "event_type",
+      "raw_label": "card_swipe",
+      "definition": "A representative uses a card-reading device to swipe the narrator's payment card. The example does not specify whether a charge resulted.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "They came back with a square and swiped my card."
+      ],
+      "near_miss_distinctions": [
+        "Distinct from card_charge, which describes a charge being applied."
+      ],
+      "evidence_context_ids": [
+        "event:c0158176b48d5ef8a68822bf3784dea3"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::card_swipe::"
+    },
+    {
+      "definition_id": "card_traceability",
+      "semantic_class": "event_type",
+      "raw_label": "card_traceability",
+      "definition": "A proposition that a programmed card cannot be traced, attributed to the sender. It describes a claimed property, not an actual tracing attempt or a verified property.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "it´s not traceable"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from cards_programmed, which concerns the claim that cards were specially programmed."
+      ],
+      "evidence_context_ids": [
+        "event:b11e499ffb4b52d6b7ec803d458ee6d4"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::card_traceability::"
+    },
+    {
+      "definition_id": "cards_programmed",
+      "semantic_class": "event_type",
+      "raw_label": "cards_programmed",
+      "definition": "A sender's proposition that ATM cards have been specially programmed for a recipient. The example reports the claim, not verification or delivery of the cards.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "We have specially programmed ATM cards for you."
+      ],
+      "near_miss_distinctions": [
+        "Distinct from card_traceability, which asserts that a card cannot be traced."
+      ],
+      "evidence_context_ids": [
+        "event:eadc8585be70590b91ad4147716f31d0"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::cards_programmed::"
+    },
+    {
+      "definition_id": "career_opportunity_claim",
+      "semantic_class": "event_type",
+      "raw_label": "career_opportunity_claim",
+      "definition": "Promotional content presents learning valuable skills as an opportunity to enter a high-paying cybersecurity career. This is an advertised opportunity, not evidence that the outcome was attained.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "as an opportunity to learn valuable skillsets to get your foot in the door of a 6 figure career in cybersecurity"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from career_promise, which explicitly records an alleged promise of a career outcome."
+      ],
+      "evidence_context_ids": [
+        "event:979d65fb8255583cb3ea5e8ea59650dc"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::career_opportunity_claim::"
+    },
+    {
+      "definition_id": "career_outcome",
+      "semantic_class": "event_type",
+      "raw_label": "career_outcome",
+      "definition": "A six-figure career represented as the content of an alleged promise to students. The example does not establish that anyone obtained the outcome.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "they PROMISED a 6 figure career to students"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from career_promise, which captures the act of making the promise rather than its promised outcome."
+      ],
+      "evidence_context_ids": [
+        "event:a70b25b6ac885b209de474dfe53e9c78"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::career_outcome::"
+    },
+    {
+      "definition_id": "career_promise",
+      "semantic_class": "event_type",
+      "raw_label": "career_promise",
+      "definition": "An alleged commitment by an organization that students would obtain a six-figure career. The example records the promise, not fulfillment.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "they PROMISED a 6 figure career to students"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from career_outcome, which identifies the promised outcome rather than the act of promising."
+      ],
+      "evidence_context_ids": [
+        "event:84740f6aedad5ed59aa73e33dfcedccc"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::career_promise::"
+    },
+    {
+      "definition_id": "carrying_weapons",
+      "semantic_class": "event_type",
+      "raw_label": "carrying_weapons",
+      "definition": "A person carries weapons, here described as illegal, while going to or being at work. The example presents the narrator's assertion of the carrying behavior.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "He carried illegal weapons on him to work."
+      ],
+      "near_miss_distinctions": [],
+      "evidence_context_ids": [
+        "event:b8a9a41a0fd352bfb2feb5a5958d421a"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::carrying_weapons::"
+    },
+    {
+      "definition_id": "case_assignment",
+      "semantic_class": "event_type",
+      "raw_label": "case_assignment",
+      "definition": "A reported assignment of a court case number to a person or matter. The example attributes the claim to a caller and does not independently establish the assignment.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "She said she had been assigned a court case number"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from case_number_provision, which concerns supplying a case number."
+      ],
+      "evidence_context_ids": [
+        "event:935ded92d6d65a79bcc019dd6e21f8ca"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::case_assignment::"
+    },
+    {
+      "definition_id": "case_claim",
+      "semantic_class": "event_type",
+      "raw_label": "case_claim",
+      "definition": "A caller's reported assertion that legal cases have been brought against a person, with a file number supplied. The example does not verify that the cases exist.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "Said Douglas County had 2 cases out against her and gave a file number."
+      ],
+      "near_miss_distinctions": [
+        "Distinct from case_number_provision, which reports provision of a number without necessarily asserting that cases exist."
+      ],
+      "evidence_context_ids": [
+        "event:8c8265c19ce15651b522f34c59e11241"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::case_claim::"
+    },
+    {
+      "definition_id": "case_escalation",
+      "semantic_class": "event_type",
+      "raw_label": "case_escalation",
+      "definition": "A matter is said to potentially progress to a more advanced authority or stage, here state corrections. The example presents this as a future possibility, not an escalation that has occurred.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "before this matter goes to the state corrections"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from case_process_stopping, which concerns preventing a court-case process from continuing."
+      ],
+      "evidence_context_ids": [
+        "event:5228678345d857e88f66cc92cdb8c5d4"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::case_escalation::"
+    },
+    {
+      "definition_id": "case_number_provision",
+      "semantic_class": "event_type",
+      "raw_label": "case_number_provision",
+      "definition": "A document or speaker supplies a case number associated with a matter. The example says an email included the number; it does not establish that the case is valid.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "It also provides a CASE NUMBER:  HD187b253."
+      ],
+      "near_miss_distinctions": [
+        "Distinct from case_assignment, which describes assignment of a number, and case_claim, which asserts that cases exist."
+      ],
+      "evidence_context_ids": [
+        "event:562a3bbd003a5fa5b28f76d5cfbb9ccc"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::case_number_provision::"
+    },
+    {
+      "definition_id": "case_opening",
+      "semantic_class": "event_type",
+      "raw_label": "case_opening",
+      "definition": "The narrator reports opening a case with an organization, here the FTC through its website. The example describes an action taken, without further detail about its outcome.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "I have also opened a case with FTC on the website."
+      ],
+      "near_miss_distinctions": [
+        "Distinct from case_claim, which is a claim that cases have been brought against someone."
+      ],
+      "evidence_context_ids": [
+        "event:32c0c9c1718f59b2ba2aa98490fdb069"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::case_opening::"
+    },
+    {
+      "definition_id": "case_process_stopping",
+      "semantic_class": "event_type",
+      "raw_label": "case_process_stopping",
+      "definition": "Stopping a court-case process is presented as the intended result of making a requested payment. The example does not report that the process was actually stopped.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "in order to stop the process of the court case"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from case_escalation, which concerns a matter progressing to another stage."
+      ],
+      "evidence_context_ids": [
+        "event:7ebb3f415da35a3fb8d2ccc8a4dc403c"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::case_process_stopping::"
+    },
+    {
+      "definition_id": "cash check",
+      "semantic_class": "event_type",
+      "raw_label": "cash check",
+      "definition": "Cashing a check is presented as a condition for a future instruction. The example does not report that the check was cashed.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "after I cash the check"
+      ],
+      "near_miss_distinctions": [
+        "Keep distinct from cash_check, which is a separately supplied label for a desired or instructed check-cashing action."
+      ],
+      "evidence_context_ids": [
+        "event:ef84c6d8d25b58bcac859b999bd15c42"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::cash check::"
+    },
+    {
+      "definition_id": "cash_check",
+      "semantic_class": "event_type",
+      "raw_label": "cash_check",
+      "definition": "A person is instructed or wants another person to cash a check. The examples do not establish that the recipient performed the action.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "wants you to cash a check",
+        "the $2450 check at Walmart",
+        "go cash the check"
+      ],
+      "near_miss_distinctions": [
+        "Keep distinct from cash check, a separately supplied label whose instance frames cashing as a condition for a future instruction."
+      ],
+      "evidence_context_ids": [
+        "event:21c343594abd58868d3f1f00652977d2",
+        "event:a4dbfc51ea915713a54a6f9bf2b6a6ca"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::cash_check::"
+    },
+    {
+      "definition_id": "cash_collection",
+      "semantic_class": "event_type",
+      "raw_label": "cash_collection",
+      "definition": "Cash is picked up or collected. The example reports that collection occurred but does not independently identify the collector.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "Once the cash had been picked up"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from cash_withdrawal, which concerns obtaining cash from an account or payment."
+      ],
+      "evidence_context_ids": [
+        "event:e32a503837145e87945b7700bd3a5acb"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::cash_collection::"
+    },
+    {
+      "definition_id": "cash_deposit",
+      "semantic_class": "event_type",
+      "raw_label": "cash_deposit",
+      "definition": "A request that the recipient deposit cash into another party's account. The example explicitly says the requested action was not carried out.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "deposit the cash into theirs",
+        "Luckily I didn't do it."
+      ],
+      "near_miss_distinctions": [
+        "Distinct from cash_withdrawal, which concerns taking cash out rather than depositing it."
+      ],
+      "evidence_context_ids": [
+        "event:9966d18df4f45988ac2457f5240ca0bd"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::cash_deposit::"
+    },
+    {
+      "definition_id": "cash_offer",
+      "semantic_class": "event_type",
+      "raw_label": "cash_offer",
+      "definition": "A company is alleged to make cash offers on properties available for sale. The evidence describes the offers, not whether any were accepted or completed.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "This so called company is making cash offers on available properties for sale."
+      ],
+      "near_miss_distinctions": [
+        "Distinct from cash_deposit and cash_withdrawal, which concern movement of cash rather than an offer."
+      ],
+      "evidence_context_ids": [
+        "event:0c5db8e16b0558019ec95130484ab1e6"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::cash_offer::"
+    },
+    {
+      "definition_id": "cash_withdrawal",
+      "semantic_class": "event_type",
+      "raw_label": "cash_withdrawal",
+      "definition": "Cash is or would be obtained from an account, card, or payment. The examples include a claim of withdrawal capability and requested or planned withdrawals; they do not consistently describe completed withdrawals.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "they have debit cards by which money can be withdrawn in India without any notice of US government",
+        "cash it out",
+        "Asked to open OA account for company transaction/cash only withdrawals after wire transfers."
+      ],
+      "near_miss_distinctions": [
+        "Distinct from cash_deposit, which moves cash into an account, and cash_collection, which describes cash being picked up."
+      ],
+      "evidence_context_ids": [
+        "event:93801d06c039588496c622b1f24c1799",
+        "event:f8352ecd758054ca99909dc62bdcd8cd",
+        "event:6b023f69e9bb5e638967fb6b031ff05e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::cash_withdrawal::"
+    },
+    {
+      "definition_id": "cashing_check",
+      "semantic_class": "event_type",
+      "raw_label": "cashing_check",
+      "definition": "The narrator states an intention not to cash any check. No check-cashing action is reported as completed.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "Im not planning on cashing no check."
+      ],
+      "near_miss_distinctions": [
+        "Distinct from cash_check, which records an instruction or desire that someone cash a check."
+      ],
+      "evidence_context_ids": [
+        "event:0673a2f2f54b58b5aad177c3968f371c"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::cashing_check::"
+    },
+    {
+      "definition_id": "cease_contact",
+      "semantic_class": "event_type",
+      "raw_label": "cease_contact",
+      "definition": "A sender says that communication or contact will end after a stated condition, here receipt of payment. The example conveys a future commitment rather than confirmed cessation.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "Upon receiving of that sum I shall drop compromising evidence on you and you should never again heard about me."
+      ],
+      "near_miss_distinctions": [
+        "Related to cessation_of_contact, which reports contact stopping, rather than a future conditional statement."
+      ],
+      "evidence_context_ids": [
+        "event:887dbb178fd95e9eba4d3e2d21edabad"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::cease_contact::"
+    },
+    {
+      "definition_id": "certification requirement",
+      "semantic_class": "event_type",
+      "raw_label": "certification requirement",
+      "definition": "A reported requirement that a person obtain or have a CSM certification in connection with a job-related matter. The example reports the requirement, not whether it was met.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "they needed a CSM certification"
+      ],
+      "near_miss_distinctions": [],
+      "evidence_context_ids": [
+        "event:92299eb959aa536c9b1cdf51688abe06"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::certification requirement::"
+    },
+    {
+      "definition_id": "certified_letters_claim",
+      "semantic_class": "event_type",
+      "raw_label": "certified_letters_claim",
+      "definition": "A person's reported assertion that certified letters were sent to the narrator. The example does not independently confirm that the letters were sent or received.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "had sent 2 certified letters"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from a claim that a letter was received; this usage concerns the assertion of sending."
+      ],
+      "evidence_context_ids": [
+        "event:44a216c0797f5a97830a92098fb17134"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::certified_letters_claim::"
+    },
+    {
+      "definition_id": "cessation_of_calls",
+      "semantic_class": "event_type",
+      "raw_label": "cessation_of_calls",
+      "definition": "The ending of telephone calls from a caller or group. The example describes this as requested by the narrator and explicitly indicates that calls continued, so cessation did not occur in that account.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "I advise them to cease the calls",
+        "the calls continue"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from cessation_of_contact, which may involve broader communication or contact and can describe actual stopping."
+      ],
+      "evidence_context_ids": [
+        "event:9d098c4a689b5e59bb904cfd66e4bb8d"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::cessation_of_calls::"
+    },
+    {
+      "definition_id": "cessation_of_communication",
+      "semantic_class": "event_type",
+      "raw_label": "cessation_of_communication",
+      "definition": "A person or group no longer communicates with another through one or more channels, or a person actively stops communicating. The examples concern Facebook channels and blocking; they do not require telephone contact.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "She has cancelled her Facebook account and no longer communicates through Facebook or Facebook Messenger.",
+        "I blocked them and stopped all communication"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from cessation_of_calls, which specifically concerns telephone calls, and cessation_of_contact, which describes contact more broadly."
+      ],
+      "evidence_context_ids": [
+        "event:b26ea262048f5cd69b0b91cc327baa8c",
+        "event:e8d23d78a83c554b8526d194314456be"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::cessation_of_communication::"
+    },
+    {
+      "definition_id": "cessation_of_contact",
+      "semantic_class": "event_type",
+      "raw_label": "cessation_of_contact",
+      "definition": "Contact between people stops or is reported as having stopped, including calls ending or a person choosing to stop contact. The instances vary between another party ceasing contact and the narrator stopping contact.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "After we sent money they stopped calling us for 4 days",
+        "That was the last I heard from them.",
+        "I stopped contact"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from cessation_of_calls, limited to calls, and cessation_of_communication, which is described in terms of communication channels."
+      ],
+      "evidence_context_ids": [
+        "event:8e6f56e132085055a4ad407c619eb2ce",
+        "event:19a5239572805241a4d5274e90d48f02",
+        "event:0cc93a5257b055809c02e8627bec2530"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::cessation_of_contact::"
+    }
+  ]
+}

@@ -1,0 +1,1242 @@
+{
+  "definitions": [
+    {
+      "definition_id": "requested check deposit",
+      "semantic_class": "relation_predicate",
+      "raw_label": "requested check deposit",
+      "definition": "Connects an Event conveying a request to an Event describing depositing a check; the source request is directed toward that requested deposit, without implying it occurred.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "I received text messages to deposit the check in my checking account."
+      ],
+      "near_miss_distinctions": [
+        "Unlike labels about a request's content generally, this specifically identifies a requested check deposit; it does not assert fulfillment."
+      ],
+      "evidence_context_ids": [
+        "edge:d15d452261bc56c9ab92d512c5f470f4"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::requested check deposit::Event>Event"
+    },
+    {
+      "definition_id": "requested content is",
+      "semantic_class": "relation_predicate",
+      "raw_label": "requested content is",
+      "definition": "Connects a request Event to an Event expressing what the recipient was asked to communicate: here, reporting that the check was deposited. It does not establish that the message was sent.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "text them back deposited"
+      ],
+      "near_miss_distinctions": [
+        "This targets requested communication content, not the deposit action itself or proof that the requested reply occurred."
+      ],
+      "evidence_context_ids": [
+        "edge:608bcbc8547d5941a99360c6f6f78387"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::requested content is::Event>Event"
+    },
+    {
+      "definition_id": "requested depositing the cash into the employer's account",
+      "semantic_class": "relation_predicate",
+      "raw_label": "requested depositing the cash into the employer's account",
+      "definition": "Connects a request Event to the requested Event of depositing cash into the employer's account. The relation records the requested action, not its completion.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "they asked me to accept a customers payment",
+        "deposit the cash into theirs"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a generic payment request, the target action is specifically depositing the received cash into the employer's account."
+      ],
+      "evidence_context_ids": [
+        "edge:962d5a4b02c5546eabc31473502339ad"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::requested depositing the cash into the employer's account::Event>Event"
+    },
+    {
+      "definition_id": "requested first step precedes requested withdrawal",
+      "semantic_class": "relation_predicate",
+      "raw_label": "requested first step precedes requested withdrawal",
+      "definition": "Connects two Events in a requested sequence, with the first step—going to a branch—ordered before the requested withdrawal. The direction runs from the earlier step to the later withdrawal.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "go to a branch take out the money"
+      ],
+      "near_miss_distinctions": [
+        "This is a temporal ordering within a requested sequence, not merely a relation that one event was requested."
+      ],
+      "evidence_context_ids": [
+        "edge:89b98e84f1be510da88e3d454083a4d0"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::requested first step precedes requested withdrawal::Event>Event"
+    },
+    {
+      "definition_id": "requested for the purpose of",
+      "semantic_class": "relation_predicate",
+      "raw_label": "requested for the purpose of",
+      "definition": "Connects a requested transfer Event to an Event stated as its purpose or intended benefit. In the examples, creating a relationship and raising a credit line are associated purposes; the label does not assert that either result occurred.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "wire them back the amount of 850. To them in order to create a relationship with them",
+        "bring my credit line up"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a request-for-content relation, the target is a purpose or anticipated consequence of the transfer."
+      ],
+      "evidence_context_ids": [
+        "edge:51e71c97e3565fe89c61939ed1367359",
+        "edge:418bcd45f5015e78b711f79b9e0eb727"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::requested for the purpose of::Event>Event"
+    },
+    {
+      "definition_id": "requested information was supplied on the returned form",
+      "semantic_class": "relation_predicate",
+      "raw_label": "requested information was supplied on the returned form",
+      "definition": "Connects an Event requesting personal details to the Event in which the narrator filled out and returned the form containing those details. Here the target is reported as performed.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Requested my name, address, marital status, age, sex, cell number, occupation and my E mail address. I filled it out and sent it back."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a request-only label, this usage specifically links the requested information with its subsequent supply on the returned form."
+      ],
+      "evidence_context_ids": [
+        "edge:a8c096b27def5402bc28ae4335f93dba"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::requested information was supplied on the returned form::Event>Event"
+    },
+    {
+      "definition_id": "requested payment is subsequently sent",
+      "semantic_class": "relation_predicate",
+      "raw_label": "requested payment is subsequently sent",
+      "definition": "Connects an Event requesting a payment to a later Event in which the requested amount is sent. The target is fulfillment of the request, not merely its content.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "They said I needed to send another $250 to them at the special BTC Bitcoin address. So, I went and purchased that and sent it."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a generic requested-payment relation, this usage asserts a subsequent sending event."
+      ],
+      "evidence_context_ids": [
+        "edge:f2bf5a4a904554cfb34be09acbdbbbb8"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::requested payment is subsequently sent::Event>Event"
+    },
+    {
+      "definition_id": "requested payment of",
+      "semantic_class": "relation_predicate",
+      "raw_label": "requested payment of",
+      "definition": "Connects a request Event to the Event describing the requested act of paying a specified amount; here the request is to pay $900. It does not indicate whether payment occurred.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "asked to pay $900"
+      ],
+      "near_miss_distinctions": [
+        "Unlike labels asserting a payment was made, this identifies the payment action as the request's content."
+      ],
+      "evidence_context_ids": [
+        "edge:198bac8fe6db587dbac736e7b8e4ee8a"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::requested payment of::Event>Event"
+    },
+    {
+      "definition_id": "requested payment was made",
+      "semantic_class": "relation_predicate",
+      "raw_label": "requested payment was made",
+      "definition": "Connects a payment-request Event to an Event treated as evidence that the requested deposit was paid. In this example, payment is inferred from a refusal to refund rather than explicitly narrated, so the relation is evidential and not conclusive.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "I was asked to pay a deposit of $399",
+        "This company has refused to refund me"
+      ],
+      "near_miss_distinctions": [
+        "Unlike explicit subsequent-payment labels, this instance relies on indirect evidence of payment."
+      ],
+      "evidence_context_ids": [
+        "edge:15333e63e9b057ad9a0ad070decc4af2"
+      ],
+      "uncertainty": "high",
+      "context_key": "relation_predicate::requested payment was made::Event>Event"
+    },
+    {
+      "definition_id": "requested payment was not made",
+      "semantic_class": "relation_predicate",
+      "raw_label": "requested payment was not made",
+      "definition": "Connects an Event requesting payment to an Event reporting that no money was sent, indicating nonfulfillment of the requested payment.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The text requested $2000 upfront for taxes, insurance, and UPS delivery. I did not send any money."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a payment-request relation alone, this explicitly relates the request to reported nonpayment."
+      ],
+      "evidence_context_ids": [
+        "edge:08425cee6fb05efd99d6454689512ae2"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::requested payment was not made::Event>Event"
+    },
+    {
+      "definition_id": "requested payment was subsequently made",
+      "semantic_class": "relation_predicate",
+      "raw_label": "requested payment was subsequently made",
+      "definition": "Connects an Event stating that payment was required to a later Event reporting the corresponding payment. The example is a $550 Zelle transfer for a puppy.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "I had to pay for the puppy via Zelle at my bank. I transferred $550 using Zelle at my Usaa bank."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a payment-request relation alone, this usage links the request to a subsequent reported transfer."
+      ],
+      "evidence_context_ids": [
+        "edge:b5539e763da6555c8383dc773091fde7"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::requested payment was subsequently made::Event>Event"
+    },
+    {
+      "definition_id": "requested performance of",
+      "semantic_class": "relation_predicate",
+      "raw_label": "requested performance of",
+      "definition": "Connects a request Event to an Event describing the action or performance being requested, including depositing a check, providing a report, confirming details, or revising a resume. The target need not have been performed.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Then they want you to deposit the check within 24 hours",
+        "Asked that I provide a vehicle report",
+        "asked to confirm name and address",
+        "He asked to adjust parts of my resume to make it sound better"
+      ],
+      "near_miss_distinctions": [
+        "Unlike completion labels, this identifies the requested performance without asserting that it happened."
+      ],
+      "evidence_context_ids": [
+        "edge:3f1444e24fbf595683d1eaf658bc784b",
+        "edge:a3fc90d1fc1e5259b1205fa0231ef3e1",
+        "edge:bbcfeeceba155f508c8f2fbc1c5e942b",
+        "edge:f7f27cfd6a375ae2ac9e3a78a0efef64"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::requested performance of::Event>Event"
+    },
+    {
+      "definition_id": "requested personal details are a prerequisite for the stated eligibility check",
+      "semantic_class": "relation_predicate",
+      "raw_label": "requested personal details are a prerequisite for the stated eligibility check",
+      "definition": "Connects the Event requesting full name and home address to the stated eligibility-check Event, framing provision of those details as a prerequisite or means for the check.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "TEXT US YOUR FULL NAME AND YOUR HOME ADDRESS SO THAT WE COULD CHECK ON OUR DATA BASE"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a generic request for personal information, this label includes the stated prerequisite relationship to an eligibility check."
+      ],
+      "evidence_context_ids": [
+        "edge:e6509d22f87955d68ffcefce5726d1a4"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::requested personal details are a prerequisite for the stated eligibility check::Event>Event"
+    },
+    {
+      "definition_id": "requested proof was never provided",
+      "semantic_class": "relation_predicate",
+      "raw_label": "requested proof was never provided",
+      "definition": "Connects an Event requesting proof to an Event reporting that the proof was not provided, indicating nonfulfillment of the request.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "I also asked for proof of my payment arrangements but it was never provided"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a request for proof alone, this specifically records its reported nonprovision."
+      ],
+      "evidence_context_ids": [
+        "edge:7d70d9968acf5405864a228490a24918"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::requested proof was never provided::Event>Event"
+    },
+    {
+      "definition_id": "requested purchase was not carried out",
+      "semantic_class": "relation_predicate",
+      "raw_label": "requested purchase was not carried out",
+      "definition": "Connects an Event requesting a purchase to an Event reporting that no purchases were made, indicating the requested purchase did not occur.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "go buy (6) $400 Walmart gift cards and (1) $100 card",
+        "Thankfully I did not make any purchases."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a purchase-request relation alone, this explicitly records nonperformance."
+      ],
+      "evidence_context_ids": [
+        "edge:bd39a53afe5059e189253edd1384679c"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::requested purchase was not carried out::Event>Event"
+    },
+    {
+      "definition_id": "requested that readers perform",
+      "semantic_class": "relation_predicate",
+      "raw_label": "requested that readers perform",
+      "definition": "Connects a communication Event to an Event describing the action requested of its readers; here readers are asked to read an article. It does not establish performance.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Please read this article as reference for additional details"
+      ],
+      "near_miss_distinctions": [
+        "The target is the action directed to readers, not the article as an entity."
+      ],
+      "evidence_context_ids": [
+        "edge:2aaa268504a85dc6b5cf18fe444b6cd0"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::requested that readers perform::Event>Event"
+    },
+    {
+      "definition_id": "requested the PIN that the narrator subsequently provided",
+      "semantic_class": "relation_predicate",
+      "raw_label": "requested the PIN that the narrator subsequently provided",
+      "definition": "Connects an Event requesting a card PIN to the later Event in which the narrator reports giving the PIN. The target records fulfillment of this request.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "call them back with the pin # on the card",
+        "I gave them the pin #"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a request for a PIN alone, this usage also links the request to the reported subsequent provision."
+      ],
+      "evidence_context_ids": [
+        "edge:1664adef139854dd9fa731a1d768d014"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::requested the PIN that the narrator subsequently provided::Event>Event"
+    },
+    {
+      "definition_id": "requested the action described by",
+      "semantic_class": "relation_predicate",
+      "raw_label": "requested the action described by",
+      "definition": "Connects a request Event to the Event that states its requested action or content, such as saying one's name, logging in, faxing materials, supplying a letter, sending money, or providing an identifying photo. The relation itself does not imply the action was performed.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "wanted me to say my name",
+        "she asked me to log into an online profile",
+        "They requested the check and letter be fax to them for review.",
+        "I asked for a validation letter",
+        "asked for picture of myself holding my driver license next to my face"
+      ],
+      "near_miss_distinctions": [
+        "Unlike fulfillment labels, it represents the requested action/content and does not assert completion."
+      ],
+      "evidence_context_ids": [
+        "edge:e3b84b79a98c5877bc3432db18cf6f82",
+        "edge:b20899628bfe5f27a00045c85a01e582",
+        "edge:3cfe535c4d515adba7e6503e9767f8f2",
+        "edge:2255b8dd35ed56a28e47abce1f70c1fc",
+        "edge:c1ad20eaa57f5100990c62fff1a4aedb",
+        "edge:d1202054e1cb5fa19f2461e1330ecaa4"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::requested the action described by::Event>Event"
+    },
+    {
+      "definition_id": "requested the action represented by",
+      "semantic_class": "relation_predicate",
+      "raw_label": "requested the action represented by",
+      "definition": "Connects a communication Event to an Event representing the action it requested; here the requested action is retrieving a vehicle history report from a website. Completion is not entailed.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "they asked me to pull a history report from the website (official.vin)"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a completion relation, this identifies what was requested without asserting it was done."
+      ],
+      "evidence_context_ids": [
+        "edge:56a7f0a459f75fe381085bbe1854ae6e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::requested the action represented by::Event>Event"
+    },
+    {
+      "definition_id": "requested the action",
+      "semantic_class": "relation_predicate",
+      "raw_label": "requested the action",
+      "definition": "Connects an Event communicating a request to an Event describing the requested action, such as providing information or lighting a candle. No completion is implied.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "they needed some information",
+        "asked that I light a pink candle"
+      ],
+      "near_miss_distinctions": [
+        "Unlike labels specifying payment or another narrower action, this usage applies to a general requested action; it does not indicate fulfillment."
+      ],
+      "evidence_context_ids": [
+        "edge:1073d4183d3758abbe8b3f55fb78e304",
+        "edge:84f001f0bfc953bc8844e7107dad180b"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::requested the action::Event>Event"
+    },
+    {
+      "definition_id": "requested the content of",
+      "semantic_class": "relation_predicate",
+      "raw_label": "requested the content of",
+      "definition": "Connects a request Event to an Event describing its requested content, such as depositing a check and sending a receipt or providing credit-card credentials or images. The examples include requests refused or not immediately complied with.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "I needed to deposit check and send them copy of receipt",
+        "just give us the username and password for your credit card",
+        "they asked for pictures of my credit card"
+      ],
+      "near_miss_distinctions": [
+        "Unlike labels asserting subsequent supply or completion, this identifies request content regardless of compliance."
+      ],
+      "evidence_context_ids": [
+        "edge:6387ac28ba4f57afa3656f317f3609b7",
+        "edge:eabc9ed2d8965f79b47d9d711bd86710",
+        "edge:d06eb9e2ed78542299d496c65a030595"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::requested the content of::Event>Event"
+    },
+    {
+      "definition_id": "requested the intervention",
+      "semantic_class": "relation_predicate",
+      "raw_label": "requested the intervention",
+      "definition": "Connects a communication Event to a requested intervention Event, which is unspecified in the available wording beyond a request to do something.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "please do something"
+      ],
+      "near_miss_distinctions": [
+        "The target intervention is underspecified; this should not be interpreted as a particular action."
+      ],
+      "evidence_context_ids": [
+        "edge:83976f8e44635b3992c4e41c452a6696"
+      ],
+      "uncertainty": "high",
+      "context_key": "relation_predicate::requested the intervention::Event>Event"
+    },
+    {
+      "definition_id": "requested the narrator to send and fill in money orders",
+      "semantic_class": "relation_predicate",
+      "raw_label": "requested the narrator to send and fill in money orders",
+      "definition": "Connects a communicated instruction Event to the requested Event of sending blank money orders and filling them in with a named person's information. The evidence does not report completion.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "gave me name and address to send blank money orders from post office and fill in this persons name on money orders"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a money-order purchase or payment label, this specifically describes sending and filling in money orders."
+      ],
+      "evidence_context_ids": [
+        "edge:0ffbbb14bf9e5e558e2972203e57d2ba"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::requested the narrator to send and fill in money orders::Event>Event"
+    },
+    {
+      "definition_id": "requested the payment",
+      "semantic_class": "relation_predicate",
+      "raw_label": "requested the payment",
+      "definition": "Connects a request or demand Event to the Event of making the requested payment. The example concerns a $10,000 demand and does not establish that payment occurred.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "ask that I must pay her $10,000"
+      ],
+      "near_miss_distinctions": [
+        "Unlike labels saying payment was made, this represents the demanded payment as requested content only."
+      ],
+      "evidence_context_ids": [
+        "edge:ef417ffd03485dffa54b0d0132d0f451"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::requested the payment::Event>Event"
+    },
+    {
+      "definition_id": "requested the provision of",
+      "semantic_class": "relation_predicate",
+      "raw_label": "requested the provision of",
+      "definition": "Connects an instruction Event to an Event describing the requested provision of banking information. Performance is not stated in this instance.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "give them my banking info today"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a general requested action, this specifically targets provision of information."
+      ],
+      "evidence_context_ids": [
+        "edge:62b2152d1a7b50369b897cc522767a03"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::requested the provision of::Event>Event"
+    },
+    {
+      "definition_id": "requested the purchase that was subsequently made",
+      "semantic_class": "relation_predicate",
+      "raw_label": "requested the purchase that was subsequently made",
+      "definition": "Connects an Event requesting a card purchase to a later Event taken as evidence that the purchase occurred, here the narrator's report of giving the card PIN. The purchase is inferred from the associated PIN provision.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "they asked me to purchase a Steam card",
+        "I gave them the pin #"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a request-only relation, this links the request to reported follow-through; the evidence of purchase is indirect."
+      ],
+      "evidence_context_ids": [
+        "edge:f20edfddbf6f52518fce894e6b1b1528"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::requested the purchase that was subsequently made::Event>Event"
+    },
+    {
+      "definition_id": "requested the unperformed action",
+      "semantic_class": "relation_predicate",
+      "raw_label": "requested the unperformed action",
+      "definition": "Connects a request Event to an Event describing the requested action, with the available narrative indicating that the action was not performed. Here the distinct action was typing commands into a computer.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "she asked me to start typing some commands into my computer"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a generic request-action relation, this usage specifically characterizes the requested action as unperformed."
+      ],
+      "evidence_context_ids": [
+        "edge:f1a4b21e9ab2505088f27843cae6471d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::requested the unperformed action::Event>Event"
+    },
+    {
+      "definition_id": "requested visit is subsequently carried out",
+      "semantic_class": "relation_predicate",
+      "raw_label": "requested visit is subsequently carried out",
+      "definition": "Connects a request Event to a later Event reporting that the requested visit to a named website was carried out.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "please go to SharkTankcareer.com",
+        "so of course I went"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a request-only relation, the target is a subsequent performance of the requested visit."
+      ],
+      "evidence_context_ids": [
+        "edge:2acbab53c060501f80fcb28116615587"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::requested visit is subsequently carried out::Event>Event"
+    },
+    {
+      "definition_id": "requested withdrawal precedes requested gas-station visit",
+      "semantic_class": "relation_predicate",
+      "raw_label": "requested withdrawal precedes requested gas-station visit",
+      "definition": "Connects two Events in a requested sequence, with withdrawing money preceding the subsequent requested gas-station visit. The direction is earlier withdrawal to later visit.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "take out the money go to a gas station"
+      ],
+      "near_miss_distinctions": [
+        "This expresses temporal order within the requested sequence, not simply a request for either action."
+      ],
+      "evidence_context_ids": [
+        "edge:8ac1a0e0cac6560db7785a302c953c00"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::requested withdrawal precedes requested gas-station visit::Event>Event"
+    },
+    {
+      "definition_id": "requested",
+      "semantic_class": "relation_predicate",
+      "raw_label": "requested",
+      "definition": "Connects a request or directive Event to an Event that it asks for, covering varied actions such as talking, providing contact information, paying, acquiring goods, signing up, or replying. The target may be unperformed; completion is not intrinsic to this label.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "he asked if we could talk by a different means",
+        "ask for a manager's phone number and his name",
+        "saying that I would have to pay $1500 upfront",
+        "asked to sign up for a scrum master course",
+        "They want you to text them when you receive the letter."
+      ],
+      "near_miss_distinctions": [
+        "Unlike labels specifying a particular kind of request or fulfillment, this is a broad request-to-requested-event relation."
+      ],
+      "evidence_context_ids": [
+        "edge:167f8807ece853f4a90bc02aaa2ecb33",
+        "edge:ce5521db3ebf59aba45eb50d757532eb",
+        "edge:d8fab66963d956a98d9fe9507e3950f1",
+        "edge:777ff61b92165250ac9f15fbe32827f1",
+        "edge:8fc544e0e57152cdb110995ccdc8195f",
+        "edge:7c31cbe047d65a328ed28f147ae50763",
+        "edge:f2dd7413aab155368c5f1a056240bd1e",
+        "edge:dbbbbd05b53a5b83be73f85ea123ba2a"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::requested::Event>Event"
+    },
+    {
+      "definition_id": "requested_action",
+      "semantic_class": "relation_predicate",
+      "raw_label": "requested_action",
+      "definition": "Connects a communication or instruction Event to the Event describing an action requested of the narrator, such as purchasing a gift card, providing identifying details, sending card information, or returning an overpayment. Performance is not asserted.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "go to a store and purchase a $250.00 GL gift card",
+        "He asked me for my name & birth date",
+        "and then send them the card info",
+        "needed the overage back"
+      ],
+      "near_miss_distinctions": [
+        "Unlike labels expressly marking an action as completed or refused, this identifies requested action content."
+      ],
+      "evidence_context_ids": [
+        "edge:348fd4d717775696b58e531eb39f57ff",
+        "edge:cc4789f3ef6c5fce861213a854cce188",
+        "edge:17867f2f062d5c229ea7ced9dd2d9d3c",
+        "edge:af6a61d695c95c9ab6707f3c5defb1ea"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::requested_action::Event>Event"
+    },
+    {
+      "definition_id": "requested_action_content",
+      "semantic_class": "relation_predicate",
+      "raw_label": "requested_action_content",
+      "definition": "Connects a request Event to an Event conveying the proposed action that is its content; the example is sending $2,000 to a purported nanny. It does not say the transfer occurred.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "I was to send $2000 of it to a \"nanny\""
+      ],
+      "near_miss_distinctions": [
+        "Unlike a payment-completion relation, this records the requested action as communicated."
+      ],
+      "evidence_context_ids": [
+        "edge:f2895dc4e90b548f9ca2392043c0c483"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::requested_action_content::Event>Event"
+    },
+    {
+      "definition_id": "requested_full_refund_but_received_only_partial_amount",
+      "semantic_class": "relation_predicate",
+      "raw_label": "requested_full_refund_but_received_only_partial_amount",
+      "definition": "Connects an Event requesting a full refund to a later Event reporting receipt of only a partial amount. The example establishes the mismatch, not that the partial refund fulfilled any other offer.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "requested a full refund",
+        "the only refund I received was $12.14"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a general refund request, this label includes the subsequent partial receipt and its insufficiency relative to the full amount requested."
+      ],
+      "evidence_context_ids": [
+        "edge:fd913ecd49fb5e6db008319c62af6e5e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::requested_full_refund_but_received_only_partial_amount::Event>Event"
+    },
+    {
+      "definition_id": "requests a means for",
+      "semantic_class": "relation_predicate",
+      "raw_label": "requests a means for",
+      "definition": "Connects a request Event for a particular means or resource to an Event describing the intended goal it would enable. Here, buying an iTunes card is presented as a means to talk to the twin girls.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "He wanted me to buy him a iTunes card so he could talk to them."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a purpose relation between an already requested transfer and its benefit, this specifically frames the requested means as enabling another activity."
+      ],
+      "evidence_context_ids": [
+        "edge:787734ce32a053ff8154b9b29ed951f2"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::requests a means for::Event>Event"
+    },
+    {
+      "definition_id": "requests action described by proposition",
+      "semantic_class": "relation_predicate",
+      "raw_label": "requests action described by proposition",
+      "definition": "Connects a request Event to an Event stated as the proposition or content of the request; here, going to Western Union and obtaining a $250 money order.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "I need you to go to western union and get a moner order for $250.00."
+      ],
+      "near_miss_distinctions": [
+        "The target is the described action, not an assertion that it was performed."
+      ],
+      "evidence_context_ids": [
+        "edge:3ce9dcbefb7154a691d5e9b3de352add"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::requests action described by proposition::Event>Event"
+    },
+    {
+      "definition_id": "requests action",
+      "semantic_class": "relation_predicate",
+      "raw_label": "requests action",
+      "definition": "Connects a request or instruction Event to the requested action Event, including photographing or sending card images, calling back, buying a card, or providing a card. The target need not be performed.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "and take a picture and send it to them",
+        "They request I call back in 24 working hours",
+        "I was asked for a credit card.",
+        "Then I was asked to purchase a $300 Google play card"
+      ],
+      "near_miss_distinctions": [
+        "Unlike labels focused on action completion, it represents the requested action; performance is not entailed."
+      ],
+      "evidence_context_ids": [
+        "edge:36e692ddaa725fd2851e9dafa42e00bf",
+        "edge:cd5a10c35bc05d079b00110b342c5875",
+        "edge:033c4a29c40b5af6a00e6e611c49b778",
+        "edge:97849818fef75e609e8c06d38a3032f2",
+        "edge:b7df06cef622507eab7ae4aeea4f3a0e",
+        "edge:e09bd35517eb55629af6a4c5bc29d510",
+        "edge:0ba25692e68853989124bf56dad587d9",
+        "edge:1a146a8ac7ac5ca883b897415a5b5aa2"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::requests action::Event>Event"
+    },
+    {
+      "definition_id": "requests alternatively",
+      "semantic_class": "relation_predicate",
+      "raw_label": "requests alternatively",
+      "definition": "Connects a request Event to an alternative requested Event offered instead of submitting a CV; here the alternative is providing a phone number and preferred contact time.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "or alternatively a cell phone number as well as the most comfortable time period to contact"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a general request relation, this usage explicitly marks the target as an alternative to another option."
+      ],
+      "evidence_context_ids": [
+        "edge:4fb9e9a406ee52bdb381af456f402b97"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::requests alternatively::Event>Event"
+    },
+    {
+      "definition_id": "requests an action subsequently performed by",
+      "semantic_class": "relation_predicate",
+      "raw_label": "requests an action subsequently performed by",
+      "definition": "Connects a request Event to a later Event in which the recipient performs the requested action; here a text requests a call and the narrator reports calling. The evidence does not prove every reported call was in response to that text.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Call me @ 202-754-9239 if you're still interested",
+        "I call and call"
+      ],
+      "near_miss_distinctions": [
+        "Unlike request-only relations, this usage links to subsequent performance, although the correspondence between request and performance is qualified."
+      ],
+      "evidence_context_ids": [
+        "edge:197c277357f15d2f8a7630742364934b"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::requests an action subsequently performed by::Event>Event"
+    },
+    {
+      "definition_id": "requests assistance with",
+      "semantic_class": "relation_predicate",
+      "raw_label": "requests assistance with",
+      "definition": "Connects a request Event for help to the Event describing the task for which assistance is sought: forwarding Messenger information to a fraud department.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "I WANT YOUR HELP INTO HOW TO FORWARD MY MESSAGER INFORMATION TO FACEBOOK FRAUD – SCAM DEPARTMENT"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a request that the recipient perform the task outright, this frames the requested relation as assistance with that task."
+      ],
+      "evidence_context_ids": [
+        "edge:4192b45e74b85e4389be582e1d865ee1"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::requests assistance with::Event>Event"
+    },
+    {
+      "definition_id": "requests caller to call the number",
+      "semantic_class": "relation_predicate",
+      "raw_label": "requests caller to call the number",
+      "definition": "Connects a message Event to the Event of calling the specified number that the message asks for. The call is not established as performed in this example.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "I was to call the phone number"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a subsequent-call relation, this only records the requested call."
+      ],
+      "evidence_context_ids": [
+        "edge:5edfec5551be54a7ada433abe0f8fe83"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::requests caller to call the number::Event>Event"
+    },
+    {
+      "definition_id": "requests cancellation in response to concern about",
+      "semantic_class": "relation_predicate",
+      "raw_label": "requests cancellation in response to concern about",
+      "definition": "Connects an Event expressing concern or recognition of a problem with a purchase to a subsequent Event in which the narrator requests cancellation. The direction links the concern context to the responsive cancellation request.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "as soon as i purchased i knew something was wrong",
+        "i emailed them asking why about the money and to cancel my order"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a bare cancellation request, this records the stated concern as the context prompting it."
+      ],
+      "evidence_context_ids": [
+        "edge:51fe41039d005e0e8c5732e35af94ce2"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::requests cancellation in response to concern about::Event>Event"
+    },
+    {
+      "definition_id": "requests clicking so that verification may be gathered",
+      "semantic_class": "relation_predicate",
+      "raw_label": "requests clicking so that verification may be gathered",
+      "definition": "Connects a communication Event requesting a click to an Event describing the intended gathering of additional verification; the click is presented as a means or prerequisite. The example does not establish that the recipient clicked.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Click \"Message Received\" below so we may gather with you additional verification needed."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a simple click request, this usage includes the stated verification purpose."
+      ],
+      "evidence_context_ids": [
+        "edge:12d476205dd05baab32b0eceb7473cb9"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::requests clicking so that verification may be gathered::Event>Event"
+    },
+    {
+      "definition_id": "requests completion of",
+      "semantic_class": "relation_predicate",
+      "raw_label": "requests completion of",
+      "definition": "Connects a communication Event to an Event describing completion of a form or agreement as requested. No completion is established by these examples.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "please complete Online Application Form: http://applypms.com",
+        "please complete the Employment Agreement"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a completion relation, it records a request for completion rather than completed performance."
+      ],
+      "evidence_context_ids": [
+        "edge:3ecbad944cf955f49ca7c860046b78ec",
+        "edge:47c9cddafa8f515aaf7fb23a9e7de590"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::requests completion of::Event>Event"
+    },
+    {
+      "definition_id": "requests conditionally",
+      "semantic_class": "relation_predicate",
+      "raw_label": "requests conditionally",
+      "definition": "Connects a communication Event making a conditional request to the requested payment Event, with the payment framed as a condition for stopping a suit from progressing.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Told me they could stop the suit from progressing in court if I paid $1,343.29 within the hour"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a payment request without qualification, this usage makes the requested payment conditional on the stated outcome."
+      ],
+      "evidence_context_ids": [
+        "edge:d248bde27b705136be6e790a6195dada"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::requests conditionally::Event>Event"
+    },
+    {
+      "definition_id": "requests continued after narrator stopped responding",
+      "semantic_class": "relation_predicate",
+      "raw_label": "requests continued after narrator stopped responding",
+      "definition": "Connects an Event in which the narrator stopped responding to a later or continuing Event in which the other party still requests a response, reportedly as of a stated date.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "I stopped responding",
+        "They(?) are still requesting my response with the down payment as of this morning 4-26-2019."
+      ],
+      "near_miss_distinctions": [
+        "Unlike an ordinary response request, this relation specifies that requests continue after the narrator stopped responding; the requester is uncertain in the evidence."
+      ],
+      "evidence_context_ids": [
+        "edge:ea5eeac7ab8a5ccfa12368a2d8992cfa"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::requests continued after narrator stopped responding::Event>Event"
+    },
+    {
+      "definition_id": "requests help before the possible loss of",
+      "semantic_class": "relation_predicate",
+      "raw_label": "requests help before the possible loss of",
+      "definition": "Connects a request-for-help Event to a possible future loss Event, with the help framed as needed before that loss. The loss is prospective, not reported as having occurred.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Please help before I lose my home."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a request for help with an already completed event, this frames help in relation to a possible future loss."
+      ],
+      "evidence_context_ids": [
+        "edge:4026c424eb255b2fa67f61c1318cfdd6"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::requests help before the possible loss of::Event>Event"
+    },
+    {
+      "definition_id": "requests information subsequently provided in",
+      "semantic_class": "relation_predicate",
+      "raw_label": "requests information subsequently provided in",
+      "definition": "Connects an Event requesting information to a later Event in which the narrator provides personal information. The target is the reported provision event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "needed more info 2 send it",
+        "I do provide name address marital status dl# mailing address n email"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a request-only relation, this explicitly links the request with reported subsequent provision."
+      ],
+      "evidence_context_ids": [
+        "edge:0fd14a3750845b0b93ab0440f830e470"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::requests information subsequently provided in::Event>Event"
+    },
+    {
+      "definition_id": "requests money while posing as an escrow company",
+      "semantic_class": "relation_predicate",
+      "raw_label": "requests money while posing as an escrow company",
+      "definition": "Connects an Event of posing as an escrow company to an Event requesting money for a timeshare sale. The example describes the context and manner of the request, not a completed payment.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "This scammer will pose as an escrow company, asking for money to sell your timeshare."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a generic payment request, this label includes the asserted impersonation context; the direction runs from posing to the money request."
+      ],
+      "evidence_context_ids": [
+        "edge:63a8cc380839536fab23e022830f2c72"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::requests money while posing as an escrow company::Event>Event"
+    },
+    {
+      "definition_id": "requests or directs",
+      "semantic_class": "relation_predicate",
+      "raw_label": "requests or directs",
+      "definition": "Connects a communication or requirement Event to an Event describing an action the recipient is told or prompted to take, such as buying cards or calling back. The target may be performed or unperformed across the examples.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "they needed to go and buy I-Tune cards in the amount of $2,500.00",
+        "had me call back"
+      ],
+      "near_miss_distinctions": [
+        "The label allows either a request or direction; unlike a completion label, it does not consistently encode whether the action occurred."
+      ],
+      "evidence_context_ids": [
+        "edge:a760b0f09ce75538a58dcc2fd3c66d10",
+        "edge:bfcca6e04c6a57ac85b489fed7bd807a"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::requests or directs::Event>Event"
+    },
+    {
+      "definition_id": "requests or instructs the action",
+      "semantic_class": "relation_predicate",
+      "raw_label": "requests or instructs the action",
+      "definition": "Connects a communication Event to an Event describing the action requested or instructed, here responding to a specified phone number. The relation does not represent the call itself as completed.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "I need to respond to 443-327-3764 or 443-327-3764."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a performed-action relation, this captures the communicated instruction only."
+      ],
+      "evidence_context_ids": [
+        "edge:50d8fdb0ec7d512290b44f33d8deeac0"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::requests or instructs the action::Event>Event"
+    },
+    {
+      "definition_id": "requests payment",
+      "semantic_class": "relation_predicate",
+      "raw_label": "requests payment",
+      "definition": "Connects a request Event to the Event of making a payment. In the example, the website asks for money, but no payment is reported as made.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "they asked for money via the website"
+      ],
+      "near_miss_distinctions": [
+        "Unlike labels asserting payment, it represents only a requested payment."
+      ],
+      "evidence_context_ids": [
+        "edge:bb4bf82467a551b098c6b407816306ad"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::requests payment::Event>Event"
+    }
+  ]
+}

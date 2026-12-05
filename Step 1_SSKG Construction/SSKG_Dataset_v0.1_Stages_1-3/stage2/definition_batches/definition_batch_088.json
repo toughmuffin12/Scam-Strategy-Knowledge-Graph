@@ -1,0 +1,1408 @@
+{
+  "definitions": [
+    {
+      "definition_id": "d1",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicated through email",
+      "definition": "Links an email communication event to an event whose information or message it conveyed. The source is the communication and the target is its content; the label specifically marks email as the channel.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The cancellation notice and delivery estimate were communicated only by email."
+      ],
+      "near_miss_distinctions": [
+        "Unlike communicated, this label specifies the email channel."
+      ],
+      "evidence_context_ids": [
+        "edge:9665cbb9eeea536f88f4e5a282bbd669",
+        "edge:439ec9eb69cd51e48bd54f9d23879ffd"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicated through email::Event>Event"
+    },
+    {
+      "definition_id": "d2",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicated",
+      "definition": "Links an informing event to the information or proposition conveyed by that event. The source is the informing act and the target is what was conveyed.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "An informing act conveyed information about scams."
+      ],
+      "near_miss_distinctions": [
+        "Unlike labels specifying a claim, promise, channel, or topic, this label identifies communication without narrowing its kind."
+      ],
+      "evidence_context_ids": [
+        "edge:2c36cbf82c885edd9e207c89accd6db3",
+        "edge:85dabbbc4c5455bba8bd851db76f612d",
+        "edge:b195dacf73ad559d89d1571bb36352da"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicated::Event>Event"
+    },
+    {
+      "definition_id": "d3",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicated_about",
+      "definition": "Links a communication event to the subject or topic it concerns, rather than necessarily to a full proposition stated in the communication.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A contact's communication concerned an opportunity to work as a secret surveyor."
+      ],
+      "near_miss_distinctions": [
+        "Unlike communicated_as_content, this label marks a topic of communication, not necessarily its wording or complete asserted content."
+      ],
+      "evidence_context_ids": [
+        "edge:adf7883086f95ebeb757ce128a9242d9"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicated_about::Event>Event"
+    },
+    {
+      "definition_id": "d4",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicated_as_content",
+      "definition": "Links a communication event to the proposition or message presented as its content, including repeated messages, statements, offers, and notifications.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A checkout message conveyed the billing-zip mismatch proposition."
+      ],
+      "near_miss_distinctions": [
+        "Unlike communicated_about, this targets what the communication said rather than merely its subject; no truth or endorsement is implied."
+      ],
+      "evidence_context_ids": [
+        "edge:544cc332a8305568ad218b6db3fe4226",
+        "edge:c4fadde15087568d968ee416afb0b730",
+        "edge:31a6cc12db455ab4983e43aba2cce62f",
+        "edge:43d6b9bc59d7545e921a46c275d086cc",
+        "edge:5a37c1cc44a75dcc9fd2adcc0f931832",
+        "edge:0ca5701285be5ffa916611730b3d9508"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicated_as_content::Event>Event"
+    },
+    {
+      "definition_id": "d5",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicated_as_guarantee",
+      "definition": "Links a communication event to the proposition represented as a guarantee, here a promised salary payment.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The salary-payment proposition was presented as a guarantee."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a general communicated promise, the observed usage specifically frames the content as a guarantee."
+      ],
+      "evidence_context_ids": [
+        "edge:9858d5e61ecc545cb3536287974d218b"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicated_as_guarantee::Event>Event"
+    },
+    {
+      "definition_id": "d6",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicated_claim",
+      "definition": "Links a communication event to a claim conveyed by it, including a reported status or assertion.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A call conveyed the claim that the narrator advanced to a second interview round."
+      ],
+      "near_miss_distinctions": [
+        "Unlike the broader communicated_content, this label narrows the content to a claim; it does not imply that the claim is true."
+      ],
+      "evidence_context_ids": [
+        "edge:3a3e9c3d8b855ec28ff013fbb391a8d6",
+        "edge:b28410f33814516fb77afa90449267d0"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicated_claim::Event>Event"
+    },
+    {
+      "definition_id": "d7",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicated_content",
+      "definition": "Links a communication event to the proposition or message it conveys, including claims, allegations, representations, and statements of policy.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A voicemail conveyed that the recipient needed to call to avoid legal action."
+      ],
+      "near_miss_distinctions": [
+        "Unlike communicated_claim, this label does not require the content to be a claim; unlike communicated_about, it targets the conveyed message."
+      ],
+      "evidence_context_ids": [
+        "edge:34d25994c0025082a0ac5f2881c36327",
+        "edge:6e6145af741f5034a9b3805e65e7dc05",
+        "edge:1507e3fecf7f5fd4a9c13142d792b607",
+        "edge:05146284a6ff581194cc8851439f657d",
+        "edge:20195322d9105bcb8fee030667cb9a40",
+        "edge:b38468587e23556ba6ea32ccfa8ade2e"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicated_content::Event>Event"
+    },
+    {
+      "definition_id": "d8",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicated_during_calls",
+      "definition": "Links a reported claim or statement to the calls in which it was communicated. The source is the statement or claim event and the target is the call event, as indicated by the usage.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A debt collector's claim about a loan was reported as occurring in calls."
+      ],
+      "near_miss_distinctions": [
+        "Unlike labels linking a communication to its content, this label associates the reported statement with the calls during which it occurred."
+      ],
+      "evidence_context_ids": [
+        "edge:e0ca2736317d52b9a5c1e672b59fa233",
+        "edge:f22f6f4371895fb984b087cedd78d634",
+        "edge:7a18736389cd5e95993f70f20ded3fab"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::communicated_during_calls::Event>Event"
+    },
+    {
+      "definition_id": "d9",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicated_in",
+      "definition": "Links a proposition or statement to the text message in which it was communicated. The source is the content event and the target is the communication-in-text event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The puppy price and shipping statement was communicated in a text."
+      ],
+      "near_miss_distinctions": [
+        "Unlike communicated through email, this observed usage specifies a text as the medium."
+      ],
+      "evidence_context_ids": [
+        "edge:07cf051d2c3d50f38e2e6ea01ea52ad7",
+        "edge:2a48d04fbfd05e6e94c925290dbe80c0"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::communicated_in::Event>Event"
+    },
+    {
+      "definition_id": "d10",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicated_intention",
+      "definition": "Links a communication event to an intention conveyed by it, here an intention to refund.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A caller communicated an intention to refund the household."
+      ],
+      "near_miss_distinctions": [
+        "Unlike communicated_promise, the observed intention is not explicitly framed as a promise or commitment."
+      ],
+      "evidence_context_ids": [
+        "edge:d660d7627cc8544597c93169d4c8164e"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicated_intention::Event>Event"
+    },
+    {
+      "definition_id": "d11",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicated_promise",
+      "definition": "Links a communication event to a promise conveyed by it, such as a promised refund.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A seller's email conveyed a promise that the recipient would get a refund."
+      ],
+      "near_miss_distinctions": [
+        "Unlike communicated_intention, this usage explicitly presents the content as a promise."
+      ],
+      "evidence_context_ids": [
+        "edge:e2cf63be83c25d828c8c22e68540e730"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicated_promise::Event>Event"
+    },
+    {
+      "definition_id": "d12",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicated_proposition",
+      "definition": "Links a communication event to the proposition it conveyed, including business-status and cost information.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A communication conveyed that a company was going out of business."
+      ],
+      "near_miss_distinctions": [
+        "Unlike communicated_claim, the observed usage does not specifically characterize the proposition as a claim."
+      ],
+      "evidence_context_ids": [
+        "edge:4a1826b1d59053d0a11a6f17e1540f33",
+        "edge:8437feeb481c5b0890a4082922d8bfb6"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicated_proposition::Event>Event"
+    },
+    {
+      "definition_id": "d13",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicated_the_claim",
+      "definition": "Links a communication event to the claim it stated, without asserting that the claim is true.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A robocall stated the claim that the recipient was under investigation."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a general content relation, this label specifically identifies the communicated content as a claim."
+      ],
+      "evidence_context_ids": [
+        "edge:c1107d1fd6ac54c4b170e6e7b8fbd5ff"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicated_the_claim::Event>Event"
+    },
+    {
+      "definition_id": "d14",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicated_the_conditional_warning",
+      "definition": "Links a communication event to a warning whose stated consequence depends on a condition.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A call warned that a warrant would issue if the recipient did not respond."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a general claim, this content is specifically a warning with a conditional consequence."
+      ],
+      "evidence_context_ids": [
+        "edge:d2d66ed4fc4f5771ba7b902ca42e8bc2"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicated_the_conditional_warning::Event>Event"
+    },
+    {
+      "definition_id": "d15",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates a claim",
+      "definition": "Links a communication event, here a voicemail, to a claim conveyed by it.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A voicemail conveyed a speaker's claim about future custody."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a general content relation, this label specifies that the content is a claim."
+      ],
+      "evidence_context_ids": [
+        "edge:45682364681a588d836dd58c6f0d5fec",
+        "edge:fee5f66c3db45107819c90b79ad7e8f5"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates a claim::Event>Event"
+    },
+    {
+      "definition_id": "d16",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates a conditional arrest warning",
+      "definition": "Links a message event to a warning that arrest will occur if a stated condition is not met.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The message warned that police would arrest the recipient if they did not respond."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a general conditional warning, the observed consequence is specifically police arrest."
+      ],
+      "evidence_context_ids": [
+        "edge:4a8b1371381b55289f3189e9ee60b56d"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates a conditional arrest warning::Event>Event"
+    },
+    {
+      "definition_id": "d17",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates a future commitment to establish",
+      "definition": "Links a message event to a stated future commitment to establish or set up an office at a specified place and time.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A message stated that a new office would be set up in the recipient's location within six months of employment."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a general future claim, this content is presented as a commitment to establish something."
+      ],
+      "evidence_context_ids": [
+        "edge:56731d9cbe395d1fa89836f47ad9ac86"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates a future commitment to establish::Event>Event"
+    },
+    {
+      "definition_id": "d18",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates a need for",
+      "definition": "Links an appeal or communication event to a need or desired outcome it expresses.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "An appeal communicated that the scammers should be shut down."
+      ],
+      "near_miss_distinctions": [
+        "Unlike communicates a request, the observed content expresses a need or outcome without necessarily addressing a request to a recipient."
+      ],
+      "evidence_context_ids": [
+        "edge:ed42f13079215976abcfd97dd6d2348e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::communicates a need for::Event>Event"
+    },
+    {
+      "definition_id": "d19",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates a promise alongside the request",
+      "definition": "Links a message event to a promise included with a request, where the promised action is represented as following the requested action.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A deposit request was accompanied by a promise to send a key afterward."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a standalone promise relation, this label specifically associates the promise with a request in the same communication."
+      ],
+      "evidence_context_ids": [
+        "edge:53ea4b416b035e75a34696c4f514bb23"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates a promise alongside the request::Event>Event"
+    },
+    {
+      "definition_id": "d20",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates a request for banking access",
+      "definition": "Links a statement event to a request for access to another person's mobile banking credentials.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The men said they needed the girl's mobile banking username and password."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a general account-information request, this observed request specifically seeks banking access credentials."
+      ],
+      "evidence_context_ids": [
+        "edge:6ee0ab18b37f5c2ba12cdb2e97dbbca4"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates a request for banking access::Event>Event"
+    },
+    {
+      "definition_id": "d21",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates a request for reimbursement or replacement",
+      "definition": "Links an information-sending event to a request for reimbursement or replacement of incorrectly supplied products.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Information sent to Tina included a request to be reimbursed or receive the correct products."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a general request, this label specifies the requested remedies of reimbursement or replacement."
+      ],
+      "evidence_context_ids": [
+        "edge:5d89cfd41e7259398eefab3ed3a4aa84"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates a request for reimbursement or replacement::Event>Event"
+    },
+    {
+      "definition_id": "d22",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates a request to provide account information",
+      "definition": "Links a messaging event to a request that the recipient provide bank account information.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Messages said that the girl needed to give the senders her bank account information."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a request for banking access, this label concerns providing account information and does not specify access credentials."
+      ],
+      "evidence_context_ids": [
+        "edge:217e8864f04350e1805c7b99ac21b920"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates a request to provide account information::Event>Event"
+    },
+    {
+      "definition_id": "d23",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates a request",
+      "definition": "Links a communication event to a request conveyed within it.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A voicemail requested that the recipient get back to the sender."
+      ],
+      "near_miss_distinctions": [
+        "Unlike specialized request labels, this does not specify the requested action beyond the observed request to respond."
+      ],
+      "evidence_context_ids": [
+        "edge:96f50131e709525ca883e6be8fc28be8"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates a request::Event>Event"
+    },
+    {
+      "definition_id": "d24",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates a stated preference for purchasing with an official report",
+      "definition": "Links an email event to the buyer's stated preference to purchase a vehicle with an official title report.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "An email said the buyer would feel more comfortable buying a vehicle with an official title report."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a request or directive, the content expresses a preference rather than requiring an action."
+      ],
+      "evidence_context_ids": [
+        "edge:9f0f54d487f955ec9625837346e1cb3e"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates a stated preference for purchasing with an official report::Event>Event"
+    },
+    {
+      "definition_id": "d25",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates a wish to arrange a meeting",
+      "definition": "Links an email event to a wish expressed in it to arrange a meeting.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "An email expressed a wish to arrange a meeting in a few days."
+      ],
+      "near_miss_distinctions": [
+        "Unlike an intention to call, the expressed desired action is arranging a meeting."
+      ],
+      "evidence_context_ids": [
+        "edge:1f46e5c1bec85b60a6804c32d4d4cbfc"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates a wish to arrange a meeting::Event>Event"
+    },
+    {
+      "definition_id": "d26",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates advice content",
+      "definition": "Links an advice communication event to the advice or recommendation conveyed.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Advice urged readers to use their judgment and not fall for it."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a directive, the content is treated as advice rather than simply an instruction."
+      ],
+      "evidence_context_ids": [
+        "edge:4116854618925e69b8e7bd538c427135"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates advice content::Event>Event"
+    },
+    {
+      "definition_id": "d27",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates an unclear forfeiture claim",
+      "definition": "Links a voicemail communication to a fragment described as a forfeiture claim, although the wording does not permit a confident interpretation of the claim.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A voicemail included the fragment “my legal we’re going to be forfeited.”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a clear claim-content relation, the specific proposition cannot be reliably recovered from this fragment."
+      ],
+      "evidence_context_ids": [
+        "edge:f91df8b9ddee5cdd9e54cc617f036d4c"
+      ],
+      "uncertainty": "high",
+      "context_key": "relation_predicate::communicates an unclear forfeiture claim::Event>Event"
+    },
+    {
+      "definition_id": "d28",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates benefits and expense terms",
+      "definition": "Links an employment message to stated benefits and expense coverage or reimbursement terms.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "An employment message described company benefits and reimbursement of expenses."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a general offer relation, this label identifies specific benefits and expense terms."
+      ],
+      "evidence_context_ids": [
+        "edge:544d864ad6a557a799f6528dd47a287d"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates benefits and expense terms::Event>Event"
+    },
+    {
+      "definition_id": "d29",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates claim content",
+      "definition": "Links a communication event to the claim or claims it conveys.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A caller's statement conveyed that someone was using the recipient's Social Security number."
+      ],
+      "near_miss_distinctions": [
+        "Unlike general content, this label specifically characterizes the conveyed material as claim content."
+      ],
+      "evidence_context_ids": [
+        "edge:f72a0ce792375336a7438b5c90a93ed6",
+        "edge:626bce6af966581d835ac78f545bc0b1"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates claim content::Event>Event"
+    },
+    {
+      "definition_id": "d30",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates claim that",
+      "definition": "Links a communication event to a specific claim conveyed by it, here a claim that electricity would be shut off unless payment was made.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A caller claimed they would shut off the electricity if the past-due amount was not paid."
+      ],
+      "near_miss_distinctions": [
+        "Unlike communicated_about, this label connects the communication to the asserted proposition itself."
+      ],
+      "evidence_context_ids": [
+        "edge:54103c22628b5dca9ece7b90b5962698"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates claim that::Event>Event"
+    },
+    {
+      "definition_id": "d31",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates conditional cancellation proposition",
+      "definition": "Links a warning or communication event to a proposition that cancellation would occur if a stated condition were unmet.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A warning said the Social Security card would be cancelled if the recipient did not call."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a general conditional warning, this label specifies cancellation as the conditional outcome."
+      ],
+      "evidence_context_ids": [
+        "edge:2393812f05f45bbc902f564d2fae32e3"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates conditional cancellation proposition::Event>Event"
+    },
+    {
+      "definition_id": "d32",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates conditional deposit-and-purchase instructions",
+      "definition": "Links an email event to instructions to deposit funds and proceed with a purchase once funds are available.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "An email instructed the recipient to proceed once funds were available and send a scanned purchase receipt."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a general instruction relation, this identifies the conditional deposit-and-purchase sequence."
+      ],
+      "evidence_context_ids": [
+        "edge:9adead9f6bb4578fb991d10b07b17ec6"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates conditional deposit-and-purchase instructions::Event>Event"
+    },
+    {
+      "definition_id": "d33",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates conditional future employment terms",
+      "definition": "Links an employment message to future job terms contingent on completion of a trial period.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The message stated that after a trial period the recipient would be offered a Manager position and monthly salary."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a general employment offer, the observed terms are conditional on completing a trial period."
+      ],
+      "evidence_context_ids": [
+        "edge:f7b9adf231995e5ea13e01f623a18059"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates conditional future employment terms::Event>Event"
+    },
+    {
+      "definition_id": "d34",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates conditional help",
+      "definition": "Links a letter or communication event to an appeal for help expressed conditionally, here help if the recipient can provide it.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A letter asked for help “if you can help me.”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike an unconditional request, the appeal is explicitly contingent on the recipient's ability to help."
+      ],
+      "evidence_context_ids": [
+        "edge:773dd695cf6e522690b26d37b344a0b6"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::communicates conditional help::Event>Event"
+    },
+    {
+      "definition_id": "d35",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates conditional intention",
+      "definition": "Links a communication event to an intention that is contingent on a stated condition.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "An email expressed a wish to proceed with a deal if the report was clear."
+      ],
+      "near_miss_distinctions": [
+        "Unlike an unqualified intention, the intention is dependent on the report being clear."
+      ],
+      "evidence_context_ids": [
+        "edge:de4e8383c6ef5b508504cbf4d704a5aa"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates conditional intention::Event>Event"
+    },
+    {
+      "definition_id": "d36",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates conditional outcome",
+      "definition": "Links a communication event to an outcome described as possible or contingent, here stopping a suit from progressing in court.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A company said it could stop a suit from progressing in court."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a completed-action relation, this concerns an outcome presented as possible, not as already achieved."
+      ],
+      "evidence_context_ids": [
+        "edge:a89168d404eb5b3daeac0e5e747b96da"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::communicates conditional outcome::Event>Event"
+    },
+    {
+      "definition_id": "d37",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates conditional rationale",
+      "definition": "Links a communication event to a rationale or reason expressed conditionally; the example states that an action could not be taken because it would prompt a desire to kiss the recipient.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A representative said he could not do something because it would make him want to kiss the recipient."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a conditional threat or warning, this usage presents a reason for an inability or refusal."
+      ],
+      "evidence_context_ids": [
+        "edge:9ee4569510155617a7f776cb6493cd6e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::communicates conditional rationale::Event>Event"
+    },
+    {
+      "definition_id": "d38",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates conditional threat of suit",
+      "definition": "Links a message event to a threat that the recipient will be sued if a stated condition is unmet.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A message said the recipient would be sued if the matter was not collected."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a general conditional warning, this specifies a threatened suit as the consequence."
+      ],
+      "evidence_context_ids": [
+        "edge:31cbe4f9d3bf5548b74651e16af947a9"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates conditional threat of suit::Event>Event"
+    },
+    {
+      "definition_id": "d39",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates contemplated purchase",
+      "definition": "Links a letter event to a contemplated purchase or investment expressed in it.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A letter stated interest in buying properties and other investments."
+      ],
+      "near_miss_distinctions": [
+        "Unlike an offer or completed purchase, this describes a purchase being considered or desired."
+      ],
+      "evidence_context_ids": [
+        "edge:b0ac5ded5c2c553091030bdc4528a17b"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates contemplated purchase::Event>Event"
+    },
+    {
+      "definition_id": "d40",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates content",
+      "definition": "Links a communication or display event to the proposition or information it presents.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A tracking display said the order was in transit from China."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a topic relation, this identifies the information conveyed; the examples include both spoken communication and displayed text."
+      ],
+      "evidence_context_ids": [
+        "edge:17e13141e7b55448958aec08a39c383d",
+        "edge:795a111750e851c0aeab790af93213ab",
+        "edge:68255d388b2e54c4821662083f8966dd"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates content::Event>Event"
+    },
+    {
+      "definition_id": "d41",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates current recruitment",
+      "definition": "Links a message event to a statement that recruitment is currently underway, including a stated number and type of hires sought.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A message said the company was looking for 16 work-from-home hires."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a general employment offer, this states current hiring activity."
+      ],
+      "evidence_context_ids": [
+        "edge:b90ee6e0547654139f618de3de88dd6b"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates current recruitment::Event>Event"
+    },
+    {
+      "definition_id": "d42",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates delivery claim and deposit request",
+      "definition": "Links an email event to content that combines a claim that a payment was delivered with a request to deposit it.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "An email claimed a payment had been delivered and instructed the recipient to deposit it."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a general claim or request relation, this usage combines both delivery claim and deposit request in the communicated content."
+      ],
+      "evidence_context_ids": [
+        "edge:cd3054837edb52139d86820224d84547"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates delivery claim and deposit request::Event>Event"
+    },
+    {
+      "definition_id": "d43",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates denial",
+      "definition": "Links an informing event to a denial conveyed by it, specifically denying that the speaker sent a text.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "An aunt informed the narrator that she had not texted them."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a general statement of information, this content explicitly denies an alleged action."
+      ],
+      "evidence_context_ids": [
+        "edge:5a5a5a70dd0652fdaf64ea7817053d1d"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates denial::Event>Event"
+    },
+    {
+      "definition_id": "d44",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates desire",
+      "definition": "Links a letter event to a desire it expresses, here a desire to send a daughter to the U.S.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A letter said that its author wanted to send his daughter to the U.S."
+      ],
+      "near_miss_distinctions": [
+        "Unlike an intended-action relation, this label identifies expressed desire without asserting that the action is planned or completed."
+      ],
+      "evidence_context_ids": [
+        "edge:30d597b5fd1256b4af8efce7d0b380ca"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates desire::Event>Event"
+    },
+    {
+      "definition_id": "d45",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates directive",
+      "definition": "Links a warning or communication event to a directive telling the recipient what to do or avoid doing.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A warning told readers to save their money and not buy from a shop."
+      ],
+      "near_miss_distinctions": [
+        "Unlike advice content, this is phrased as a direction or instruction to act or refrain."
+      ],
+      "evidence_context_ids": [
+        "edge:6592fac0f0ea5cf0b17f4a2c40ecea29",
+        "edge:766b2bf6151b5d46824df124e010c803"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates directive::Event>Event"
+    },
+    {
+      "definition_id": "d46",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates during",
+      "definition": "Links a claim or statement event to the call during which it was conveyed. In the observed instance, the source is the address-error claim and the target is the call event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A caller conveyed an address-error claim during a call."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a relation targeting message content, this label associates the statement with the communication event during which it occurred."
+      ],
+      "evidence_context_ids": [
+        "edge:0e378b0624a3544baf1d731f5d946ef1"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::communicates during::Event>Event"
+    },
+    {
+      "definition_id": "d47",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates finding",
+      "definition": "Links a verification or communication event to a finding it reports, here that a check was counterfeit.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A bank's verification reported the finding that a check was counterfeit."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a claim relation, this usage presents the content as a finding reached through verification."
+      ],
+      "evidence_context_ids": [
+        "edge:115a484d90475a798d563b3d05ec3fcb"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates finding::Event>Event"
+    },
+    {
+      "definition_id": "d48",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates identity proposition",
+      "definition": "Links a communication event to a proposition identifying a person by name.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A voice message conveyed that the caller's name was David Brown."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a general claim relation, this identifies communicated content specifically as a person's identity."
+      ],
+      "evidence_context_ids": [
+        "edge:1985588c7cc956ba9fb37e6af31bc2d0"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::communicates identity proposition::Event>Event"
+    },
+    {
+      "definition_id": "d49",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates instruction content",
+      "definition": "Links a communication event to the instruction conveyed within it.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The narrator was told that they had to contact Squarecash."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a general content relation, this label narrows the communicated proposition to an instruction or required action."
+      ],
+      "evidence_context_ids": [
+        "edge:954b1b07a01e586484eb72077706b4a2"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates instruction content::Event>Event"
+    },
+    {
+      "definition_id": "d50",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates insurance requirement",
+      "definition": "Links a communication event to an insurance-related requirement associated with sending a check; the precise payment arrangement and exact relationship of insurance to the check are unclear.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The fragment states “then insurance to send a check.”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a clearly specified insurance term, the observed fragment does not establish who must obtain insurance or how it relates to sending the check."
+      ],
+      "evidence_context_ids": [
+        "edge:582477fd02ce5b44ae141c1fbcaa0843"
+      ],
+      "uncertainty": "high",
+      "context_key": "relation_predicate::communicates insurance requirement::Event>Event"
+    },
+    {
+      "definition_id": "d51",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates intended action",
+      "definition": "Links a communication event to an action represented as intended, desired, or threatened for the future; the examples include sending a daughter and threatening to report someone.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A statement conveyed an intention to report someone to the FBI."
+      ],
+      "near_miss_distinctions": [
+        "Unlike an event-occurrence relation, this records communicated intention and does not entail that the action occurred; examples vary in whether the intention belongs to the speaker or another person."
+      ],
+      "evidence_context_ids": [
+        "edge:b9f03ef424b05c8a8c0751daffc1e4cc",
+        "edge:4c842e11ea155c7fabab9be570f95ed6"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::communicates intended action::Event>Event"
+    },
+    {
+      "definition_id": "d52",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates intended requirement",
+      "definition": "Links a statement event to a requirement or obligation it conveys, here that a person has to ask the recipient questions.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A statement said Meredith had to ask the narrator a few questions."
+      ],
+      "near_miss_distinctions": [
+        "Unlike an intention relation, this content is framed as something required rather than merely planned or desired."
+      ],
+      "evidence_context_ids": [
+        "edge:8806c24e16d858e782144b9fadaea7ee"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates intended requirement::Event>Event"
+    },
+    {
+      "definition_id": "d53",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates intended retention",
+      "definition": "Links a communication event to an intention to retain or keep money, here a cancellation fee.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The callers said they would keep $300 as a cancellation fee."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a general intention relation, the intended action is specifically retaining a payment."
+      ],
+      "evidence_context_ids": [
+        "edge:b50614d732d953b8a28a8c83ed72202e"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates intended retention::Event>Event"
+    },
+    {
+      "definition_id": "d54",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates intended visit",
+      "definition": "Links a communication event to a statement of an intended future visit.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A caller said they were coming to the recipient's home."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a completed-visit event, this records a communicated future intention, not an arrival."
+      ],
+      "evidence_context_ids": [
+        "edge:ca0e454726d05902a8f2ba61f532d0f7"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates intended visit::Event>Event"
+    },
+    {
+      "definition_id": "d55",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates intention to call",
+      "definition": "Links a communication event to an expressed intention to call the recipient in the future.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A letter expressed an intention to call the addressee soon."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a wish to arrange a meeting, this specifically identifies a planned call."
+      ],
+      "evidence_context_ids": [
+        "edge:d44b7383ee6b556ebbabb4954f79f88e"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates intention to call::Event>Event"
+    },
+    {
+      "definition_id": "d56",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates intention to collect",
+      "definition": "Links a message event to a reported intention to collect something.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A message said that the sender would like to collect."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a completed collection, this represents a communicated intention and does not establish that collection occurred."
+      ],
+      "evidence_context_ids": [
+        "edge:44dc0ba6d09a5bb1b6503fd10bc0475c"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::communicates intention to collect::Event>Event"
+    },
+    {
+      "definition_id": "d57",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates intention",
+      "definition": "Links a statement event to an intention it conveys, here the narrator's intention to check someone out.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The narrator said they would have to check Meredith out."
+      ],
+      "near_miss_distinctions": [
+        "Unlike an action-occurrence relation, this captures the stated intention and not completion of the intended action."
+      ],
+      "evidence_context_ids": [
+        "edge:a7dfa5a328d75c65853cfc6fa8abd723"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates intention::Event>Event"
+    },
+    {
+      "definition_id": "d58",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates no-amount-owed proposition",
+      "definition": "Links a company's communication event to the proposition that the recipient owed nothing.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The company indicated that the narrator owed nothing."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a general claim relation, this specifies a proposition about having no amount owed."
+      ],
+      "evidence_context_ids": [
+        "edge:671d3724ef34555bad26cdda8f32405f"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates no-amount-owed proposition::Event>Event"
+    },
+    {
+      "definition_id": "d59",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates nonperformance of",
+      "definition": "Links a reported refusal or nonperformance event to the obligation or action not performed; the instance concerns refusal to refund.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The company refused to refund the customer."
+      ],
+      "near_miss_distinctions": [
+        "The direction and precise event-to-event attachment are not explicit in the short evidence; the usage associates the refusal with the refund not being made."
+      ],
+      "evidence_context_ids": [
+        "edge:0499e6767ff958048c82ec884158933d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::communicates nonperformance of::Event>Event"
+    },
+    {
+      "definition_id": "d60",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates offer",
+      "definition": "Links an employment message to an offer of a specified job position.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "An employment message extended an offer for the position of Assistance Manager."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a general recruitment statement, this presents a specific employment offer to the recipient."
+      ],
+      "evidence_context_ids": [
+        "edge:a3102c23a71c558aa5fd50c983b5d9c1"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates offer::Event>Event"
+    }
+  ]
+}

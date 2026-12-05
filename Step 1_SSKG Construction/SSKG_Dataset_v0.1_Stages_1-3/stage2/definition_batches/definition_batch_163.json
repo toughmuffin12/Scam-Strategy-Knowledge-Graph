@@ -1,0 +1,1493 @@
+{
+  "definitions": [
+    {
+      "definition_id": "semantic_role::agreement::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "agreement",
+      "definition": "The agreement entity associated with an event, such as an agreement to be signed, completed, or provided. The evidence does not specify a more precise event role.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "your signed agreement",
+        "Employment agreement should be signed",
+        "complete the Employment Agreement",
+        "the Employment Agreement which is enclosed like a separate pdf file."
+      ],
+      "near_miss_distinctions": [
+        "Unlike agreement_concerned, this label does not explicitly identify the agreement as the matter of a signing or return event."
+      ],
+      "evidence_context_ids": [
+        "edge:5cd7176b3ce15c36ad5c71896f195214",
+        "edge:81ef8decceee5a81b74c295540b68727",
+        "edge:f7959f669eac5daab41ab50467ae74ce",
+        "edge:2c61a968e46e51f08a417ecde14497ff"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::agreement::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::agreement_concerned::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "agreement_concerned",
+      "definition": "The agreement entity that an event is concerned with; the example mentions an agreement being sent for signature and return. The sparse evidence does not establish a narrower role.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "They E mailed me the agreement. Wanted me to sign and return by fax"
+      ],
+      "near_miss_distinctions": [
+        "Unlike agreement, this usage explicitly presents the agreement as the matter connected to signing and returning."
+      ],
+      "evidence_context_ids": [
+        "edge:cb7ff992505e5d65b62ed8a4c203715e"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::agreement_concerned::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::agreement_subject::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "agreement_subject",
+      "definition": "An entity identified as the agreement associated with an event; the single example says an agreement is from ITC, so its more specific role is unclear.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the agreement from ITC"
+      ],
+      "near_miss_distinctions": [
+        "The evidence does not establish whether this is the agreement acted on, discussed, or originating from the named organization."
+      ],
+      "evidence_context_ids": [
+        "edge:7e67b69fcdcb52858f089dabf93b7de3"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::agreement_subject::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::airport::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "airport",
+      "definition": "An airport entity associated with an event, apparently as a place of departure in the quoted fragment. The exact event role is not fully shown.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "from the airport"
+      ],
+      "near_miss_distinctions": [
+        "This identifies an airport, not a generic origin; the excerpt alone does not show the event or travel direction in full."
+      ],
+      "evidence_context_ids": [
+        "edge:2439fc38023a52c2a1ece71cbca8f0dc"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::airport::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alerter::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alerter",
+      "definition": "The entity that performs or is expected to perform an alerting action in an event. The fragment does not identify the recipient or alert content.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they can alert"
+      ],
+      "near_miss_distinctions": [
+        "Unlike an affected party or an authority, this role is limited to the entity doing the alerting."
+      ],
+      "evidence_context_ids": [
+        "edge:26de0c6462c85948af172dec4cbb26bb"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::alerter::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged creditor::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged creditor",
+      "definition": "The entity alleged to be owed money in a debt-related event. The example names Ace Cash Advance in a debt context.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "from ace cash advance"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged debtor, this is the purported money-owed-to party, not the party owing the debt."
+      ],
+      "evidence_context_ids": [
+        "edge:9282b58c8d855741932655bf4214eb0c"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::alleged creditor::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged debtor::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged debtor",
+      "definition": "The entity alleged to owe a debt in a debt-related event. The example refers to having a debt but does not identify the creditor.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I have a debt"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged creditor, this role is the purported party owing rather than the party owed."
+      ],
+      "evidence_context_ids": [
+        "edge:7ec652974e7d58ec959645ed098e1be8"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::alleged debtor::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged establishing authority::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged establishing authority",
+      "definition": "An entity alleged to have set or established something in an event. The example mentions something being set by a federal entity, without specifying what was set.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "set by the federal"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged issuing_authority, the fragment indicates setting or establishing, not explicitly issuing an item."
+      ],
+      "evidence_context_ids": [
+        "edge:0a4b1e3196b65cbdb7ef481fa1a9fb69"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::alleged establishing authority::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged injured person::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged injured person",
+      "definition": "An entity alleged to have been physically injured in an event, here a car accident. The evidence includes the other driver and people said to have broken noses.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the driver of the other car was also injured",
+        "had broken his nose",
+        "broken her nose"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged participant, this role requires alleged injury rather than mere involvement in the event."
+      ],
+      "evidence_context_ids": [
+        "edge:ef94b6fa95fc5232b2930372e2b6eca5",
+        "edge:2ff5d127b33b5051b079017bacdfa352",
+        "edge:37878d6296a25bfe9b9915146ff9fb32"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::alleged injured person::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged participant::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged participant",
+      "definition": "An entity alleged to have taken part in an event, with the examples referring to people involved in a car accident. Injury is not required by this role.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "he had been in a car accident",
+        "she also had been in a car accident"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged injured person, participation alone is sufficient; these examples do not assert injury."
+      ],
+      "evidence_context_ids": [
+        "edge:3a39f3edf22d5474a81140427f9052a3",
+        "edge:4c01b759ae4a5535bcecb5dd97f5a6ab"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::alleged participant::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged person who drank::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged person who drank",
+      "definition": "The entity alleged to have consumed alcohol before the event, in the example an accident. The evidence does not establish amount or intoxication.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "she'd had a drink or two before the accident"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged participant, this role specifies prior drinking; drinking does not itself establish that the entity caused or was impaired during the event."
+      ],
+      "evidence_context_ids": [
+        "edge:ba618a6f4abf558fa4f6df08cb3ac886"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::alleged person who drank::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged scam actor::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged scam actor",
+      "definition": "The entity accused of carrying out a scam event; the example identifies a company said to have scammed the narrator.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "scammed by a “company” called Clarity Solutions Center"
+      ],
+      "near_miss_distinctions": [
+        "This label is specifically tied to an alleged scam, unlike the broader alleged_actor role."
+      ],
+      "evidence_context_ids": [
+        "edge:3ddd59759a3a5262adbb3d44fa9b2f85"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::alleged scam actor::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged users of information::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged users of information",
+      "definition": "Entities alleged to use information in an event; the example says criminals used the information. The information itself is not the argument of this role.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "used by criminals"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged_actor, this role specifically identifies information users, not necessarily the actor of the event being described."
+      ],
+      "evidence_context_ids": [
+        "edge:de41e784b1b85d6b9a002cf9e3231d2a"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::alleged users of information::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged victim::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged victim",
+      "definition": "The entity alleged to have suffered the harm of a scam event; the example is the narrator who says they got scammed.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I got scammed"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged scam actor, this is the harmed party rather than the alleged perpetrator."
+      ],
+      "evidence_context_ids": [
+        "edge:598994047f1659d480faad712a425f2e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::alleged victim::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged_action::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_action",
+      "definition": "An entity or action-like argument identified as what is allegedly done in an event; the fragment “hold you hostage” gives the proposed action but does not clarify the argument's type further.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "hold you hostage"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged_actor, this label points to the alleged action or conduct, not clearly to the entity performing it."
+      ],
+      "evidence_context_ids": [
+        "edge:a472e537b333583f873075e8a5a5c6c4"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::alleged_action::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged_actor::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_actor",
+      "definition": "An entity alleged to perform or bring about the event. Examples include a program registering activity, people or companies accused of scams, and an agency alleged to have stopped something; the precise kind of action varies.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "The rogue program registers all the activity",
+        "the IRS was going to put a lean against me",
+        "He has a track record of operating like this and scamming people",
+        "This company is trying to scam monies",
+        "they scammed",
+        "Took my money and ran off with it.",
+        "who are being scammed",
+        "the IRS had stopped"
+      ],
+      "near_miss_distinctions": [
+        "This is a broad alleged doer role; narrower labels such as alleged scam actor and alleged_perpetrator specify particular event contexts."
+      ],
+      "evidence_context_ids": [
+        "edge:451f357f27b95c03acc038c8c6c59a38",
+        "edge:2823a2e0fca45a5db56ab5652dc33e34",
+        "edge:ba2edf343b6e549f9368a4a8e1069473",
+        "edge:b01f2e25306755c9846f3b205830ae62",
+        "edge:c92bb34fbb5e5e86b352194b80d54686",
+        "edge:f85f8ecb98f4510fa570d4c62cc077be",
+        "edge:2859736b345852efb9081320bf416a10",
+        "edge:622d9483ff3e5045ac189ecc5d045207"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::alleged_actor::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged_advertiser::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_advertiser",
+      "definition": "The entity alleged to advertise in an event; the example identifies a company but does not show the advertised material or action in the excerpt.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "This company"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged_actor, this label specifically concerns advertising, though the supplied fragment alone gives limited support for that detail."
+      ],
+      "evidence_context_ids": [
+        "edge:c8e4f93de9d55824b4b32c5cc594e008"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::alleged_advertiser::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged_affected_party::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_affected_party",
+      "definition": "The entity alleged to be affected by an event; the example is a speaker reporting that they have been hacked.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I have been hacked again"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged victim, this broader label does not necessarily assert victimization or a scam; it marks an affected entity."
+      ],
+      "evidence_context_ids": [
+        "edge:cfbb58c4b9dd56bfb8cb385c03405471"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::alleged_affected_party::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged_authority::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_authority",
+      "definition": "An entity alleged to exercise authority in an event; the examples identify local police in a context phrased “by local cops.”",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "by \"local cops\""
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged issuing_authority, the examples do not specifically establish that the entity issued a document or notice."
+      ],
+      "evidence_context_ids": [
+        "edge:fd40830b4a795d76a3918f0c548ca4d7",
+        "edge:080c4c7ff5695f048696cdb1c3fa7f36"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::alleged_authority::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged_award::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_award",
+      "definition": "An entity or value alleged to be awarded in an event; the examples are a Mercedes and $2.5 million. The arguments may include a non-person award item or amount.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "and a Mercedes",
+        "$2.5 million"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged_beneficiary, this role identifies what is awarded, not the recipient."
+      ],
+      "evidence_context_ids": [
+        "edge:cc465aea08315cfaa93f1938290514a4",
+        "edge:6e6e780fe14957b58dd0adaa6a3c755f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::alleged_award::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged_beneficiary::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_beneficiary",
+      "definition": "The entity alleged to benefit from an event; the fragment says someone helped her get something, without identifying the benefit or establishing its nature.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "helped her get"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged_award, this role identifies the apparent recipient or beneficiary rather than the awarded item."
+      ],
+      "evidence_context_ids": [
+        "edge:43ff81f0843952db9c888d4998428880"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::alleged_beneficiary::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged_borrower::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_borrower",
+      "definition": "The entity alleged to borrow money or take out a loan in an event. The examples refer both to a person borrowing money and to a cash-advance loan, leaving the specific argument's role unclear in the latter.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I borrowed money from back in 2015",
+        "a cash advance loan"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged_lender, this label concerns the purported receiving/borrowing side, not the source of the loan."
+      ],
+      "evidence_context_ids": [
+        "edge:736c10db2d86574fa634f9b15b708f40",
+        "edge:7094830a55555e7d8ae5f0ec3aa02c28"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::alleged_borrower::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged_car_owner::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_car_owner",
+      "definition": "The entity alleged to own a car involved in an event; the example describes the car's owner but does not establish the ownership claim as fact.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "The owner of the car was supposed to be a foreigner"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged_owner, this label is specifically restricted by the evidence to ownership of a car."
+      ],
+      "evidence_context_ids": [
+        "edge:7ee659001e5d5ea7a5032860e23f3dc1"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::alleged_car_owner::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged_case::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_case",
+      "definition": "A case entity associated with an event; the example describes a case filed for unpaid overdraft fees. It does not clarify whether the argument is the case itself or a related case reference.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a case filed for unpaid overdraft fees"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged_notice, this label refers to a case, not a notice."
+      ],
+      "evidence_context_ids": [
+        "edge:60ad004bb37f53609788619518d65c61"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::alleged_case::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged_charging_party::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_charging_party",
+      "definition": "The entity alleged to impose a charge in an event; the example says “they” charge an APR but does not identify the entity by name.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "They are also charging 259% APR"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged_payer, this is the party imposing a charge, not the party making a payment."
+      ],
+      "evidence_context_ids": [
+        "edge:f90de7a6fe295f8388f749aefd3b865c"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::alleged_charging_party::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged_claim_makers::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_claim_makers",
+      "definition": "Entities alleged to make a claim in an event; the example says these people make up a false claim.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "these people make up a false claim"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged_actor, this role is specifically associated with making a claim, not any alleged action."
+      ],
+      "evidence_context_ids": [
+        "edge:a7b13618e77054c79a583d01e8827afe"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::alleged_claim_makers::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged_creditor::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_creditor",
+      "definition": "The entity alleged to be owed money in a debt event. Examples identify the IRS and Wachovia as recipients of money or as parties owed money.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "to the IRS",
+        "money to the IRS",
+        "I owed Wachovia $1200 from 2012"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged_debtor, this is the purported party owed money, not the party owing it."
+      ],
+      "evidence_context_ids": [
+        "edge:7dee0d09a4c059b0b0a339dfc2490ff7",
+        "edge:d207edc6bd7b50f984920dd5b37f6b1b",
+        "edge:876894e10bc350c08934c26848786a26"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::alleged_creditor::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged_debt::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_debt",
+      "definition": "A debt-related amount or account balance alleged to be associated with an event. Examples refer to a checking account and a stated balance, so the precise debt representation is not fully clear.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "since it is a checking account",
+        "a balance of 4066.50"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged_debtor, this label concerns the debt or amount rather than the person or entity said to owe it."
+      ],
+      "evidence_context_ids": [
+        "edge:505d617b46b75ca791adb22b429d2942",
+        "edge:a65c090b94ed52b7bbe131f55864d791"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::alleged_debt::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged_debtor::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_debtor",
+      "definition": "The entity alleged to owe money or a debt in a debt-related event. Examples include people who say they owed money, deny owing debt, or are described as owing a stated amount.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I  owed $649.99",
+        "amount owed",
+        "I personally don't owe any debt",
+        "I owed Wachovia $1200 from 2012",
+        "I owed money",
+        "owed money",
+        "I own $6000"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged_creditor, this is the purported owing party; unlike alleged_debt, it is the entity said to owe rather than the debt or balance."
+      ],
+      "evidence_context_ids": [
+        "edge:2cd75c09f96b50228145b49446e185af",
+        "edge:90b3dbd2a2dc5258b2b1f3d95bc600f4",
+        "edge:0e9179e7aee85c3a9492169e0d0a2d99",
+        "edge:c44187539892558f97752682e4df0f48",
+        "edge:4f86c9f591a55ec3af10a3657b799ec6",
+        "edge:2528efca9a085f07b226a15d6170a457",
+        "edge:b536e10373d553ada62a272f2c0007cf",
+        "edge:7b905b5beb9c54abb75a9f91f56d7744"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::alleged_debtor::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged_deceiver::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_deceiver",
+      "definition": "The entity alleged to deceive or lie in an event; the example says that “they” were lying to the speaker.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they were lying to me"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged_actor, this role specifically identifies the alleged deceiving party."
+      ],
+      "evidence_context_ids": [
+        "edge:10d5d24e271e5212a2eeec0f97628d67"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::alleged_deceiver::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged_decision_maker::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_decision_maker",
+      "definition": "The entity alleged to make a decision in an event; the example attributes a statement to a verification team but does not show the decision itself.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "verification team said"
+      ],
+      "near_miss_distinctions": [
+        "The example supports an entity associated with a decision or determination, but does not establish that saying something and making the decision are identical roles."
+      ],
+      "evidence_context_ids": [
+        "edge:110a40383c9a5dda893a4938793bdea6"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::alleged_decision_maker::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged_defaulter::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_defaulter",
+      "definition": "The entity alleged to have defaulted on a payment arrangement in an event; the example identifies the speaker's spouse.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "my spouse defaulted in previous payment arrangements"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged_debtor, this role specifically involves failure to meet an arrangement or payment obligation, not merely owing money."
+      ],
+      "evidence_context_ids": [
+        "edge:2c0a0353643b54e8937a3eab4786d193"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::alleged_defaulter::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged_defendant::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_defendant",
+      "definition": "The entity alleged to be sued or named as the defendant in a legal event; the example is a speaker being sued for fraud.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I was being sued for fraud"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged_plaintiff, this is the party sued, not the party bringing the suit."
+      ],
+      "evidence_context_ids": [
+        "edge:3c71f93adf655f32810db8bdb25615e9"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::alleged_defendant::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged_detainee::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_detainee",
+      "definition": "The entity alleged to be detained or in custody in an event; the example says he was in jail on a DUI.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "he was in jail on a DUI"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged_offense, this is the person held in custody, not the alleged offense."
+      ],
+      "evidence_context_ids": [
+        "edge:1cd1ab48d4075beb8d99da3660919bf7"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::alleged_detainee::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged_fraudulent_party::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_fraudulent_party",
+      "definition": "An entity alleged to be fraudulent; the example characterizes a company as a fraud without specifying a particular fraudulent act.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "This company is a FRAUD"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged_actor, the example characterizes the entity as fraudulent rather than identifying it as the performer of a particular event."
+      ],
+      "evidence_context_ids": [
+        "edge:b50dc7a2c677574da47bbb54e8f69616"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::alleged_fraudulent_party::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged_grant_recipient::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_grant_recipient",
+      "definition": "The entity alleged to have been selected to receive a grant in an event; the example is a person selected for a $9,200 grant.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I was selected to receive a $9,200 grant"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged_award, this role identifies the recipient, not the grant or its value."
+      ],
+      "evidence_context_ids": [
+        "edge:dfab5fb2528b5bf29a288e79ef52cea3"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::alleged_grant_recipient::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged_helper::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_helper",
+      "definition": "The entity alleged to help another participant in an event; the fragment refers to how he helped her, without specifying the help provided.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "how he helped her"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged_beneficiary, this role identifies the helper rather than the person helped."
+      ],
+      "evidence_context_ids": [
+        "edge:1debf57960bb554da5806495e27f915f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::alleged_helper::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged_hired_worker::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_hired_worker",
+      "definition": "The entity allegedly hired to perform work in an event; the example refers to hiring a programmer.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "hires some programmer"
+      ],
+      "near_miss_distinctions": [
+        "This role identifies the worker hired, not the entity doing the hiring."
+      ],
+      "evidence_context_ids": [
+        "edge:7caf647c9a525c3cb3823be23e485d49"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::alleged_hired_worker::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged_injured_person::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_injured_person",
+      "definition": "The entity alleged to have suffered physical injury in an event; the example concerns a person involved in a car accident with a broken nose.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "he had been involved in a car accident in Ashville, NC and had a broken nose."
+      ],
+      "near_miss_distinctions": [
+        "Like alleged injured person, this marks alleged injury; unlike alleged participant, mere involvement without injury is not enough."
+      ],
+      "evidence_context_ids": [
+        "edge:745fa00959ec51de8b21ac8d8da5cf75"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::alleged_injured_person::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged_intender::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_intender",
+      "definition": "The entity alleged to have a desire or aim concerning an event; the fragment “they just want” does not state the intended outcome.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they just want"
+      ],
+      "near_miss_distinctions": [
+        "The evidence does not establish whether this refers to an intention, a wish, or a more specific purposeful action."
+      ],
+      "evidence_context_ids": [
+        "edge:aff1cbb1cf4b5c479517157d57b83c49"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::alleged_intender::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged_intending_person::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_intending_person",
+      "definition": "An entity whose intentions are discussed in relation to an event; the example says the person never had intentions, so it may identify an entity explicitly alleged not to intend the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "never even had intentions"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged_intender, the example denies rather than affirms intention; the label's precise polarity is uncertain."
+      ],
+      "evidence_context_ids": [
+        "edge:4de93e5364d15989b74dd9acc7c382f9"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::alleged_intending_person::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged_intentional_actor::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_intentional_actor",
+      "definition": "The entity alleged to perform an action intentionally; the example says “he does it purposely.”",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "he does it purposely"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged_actor, this label specifically includes an allegation of purposeful action."
+      ],
+      "evidence_context_ids": [
+        "edge:e6509f10e765509ba0d7fa57a815cfa6"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::alleged_intentional_actor::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged_investor::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_investor",
+      "definition": "The entity alleged to invest in something in an event; the fragment describes an attempt to make “you” invest in an unspecified object.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "to make you invest in"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged_offeror, this role identifies the proposed investor, not the party making an offer."
+      ],
+      "evidence_context_ids": [
+        "edge:3b5853559faa5e8688a14e22da7bea0e"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::alleged_investor::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged_involved_party::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_involved_party",
+      "definition": "An entity alleged to be involved in or complicit in an event; the example says people were “in on it as well.”",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "who we found out are in on it as well"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged_actor, this role can include an associated or complicit party without establishing that it directly performed the event."
+      ],
+      "evidence_context_ids": [
+        "edge:faee0bf638cb518587c1d0bf3378d27b"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::alleged_involved_party::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged_issuing_authority::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_issuing_authority",
+      "definition": "The entity alleged to issue an item in an event; the example says an item came from a Texas court, but does not identify the item explicitly.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "from court of texas"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged_authority, this label specifies issuing; unlike alleged establishing authority, it does not merely indicate setting or establishing."
+      ],
+      "evidence_context_ids": [
+        "edge:9ca3918b0b505bea9ddd5446a9352d94"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::alleged_issuing_authority::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged_lender::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_lender",
+      "definition": "The entity alleged to lend money in an event; the example calls it a company the speaker borrowed money from.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a company I borrowed money from"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged_borrower, this is the purported source or provider of the loan."
+      ],
+      "evidence_context_ids": [
+        "edge:55f309ba151453929a08d16332bd3f0d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::alleged_lender::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged_message_leaver::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_message_leaver",
+      "definition": "The entity alleged to leave a message in an event; the example identifies a person named Jazz.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a person named Jazz left a message"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a message recipient, this role identifies the entity who leaves the message."
+      ],
+      "evidence_context_ids": [
+        "edge:366b9d09a3ca5ac89d86fba0fd9bab69"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::alleged_message_leaver::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged_notice::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_notice",
+      "definition": "A notice entity associated with an event; the example refers to a 30-days final-attempt notice, without clarifying whether it was sent, received, or issued.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a 30 days final attempt notice"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged_case, this is a notice rather than a case; the evidence does not support a specific sender or recipient role."
+      ],
+      "evidence_context_ids": [
+        "edge:089f60ed82c055d28d3f03c0b883dba4"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::alleged_notice::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged_object::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_object",
+      "definition": "An entity or thing that is the object of an event; the example refers to coins in an investment-related context but does not establish the exact action or object relation.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "those coins"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged_investor, this role identifies a thing involved as an object, not the entity investing."
+      ],
+      "evidence_context_ids": [
+        "edge:7fa457dfda725fd8a6ee839641e9c905"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::alleged_object::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged_offense::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_offense",
+      "definition": "An offense alleged in relation to an event; the example names vehicular manslaughter.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "for vehicular man slaughter"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged_detainee, this role identifies the alleged offense, not a person held in custody."
+      ],
+      "evidence_context_ids": [
+        "edge:e6c15a6184c3513682525af7094c00bb"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::alleged_offense::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged_offeror::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_offeror",
+      "definition": "The entity alleged to make an offer in an event; the example only says an offer was a false bonus and does not clearly identify the offer-making entity.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "it was just a false bonus"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged_investor, this role would identify the party making an offer rather than the party investing; the supplied evidence is too fragmentary to confirm the role."
+      ],
+      "evidence_context_ids": [
+        "edge:101a7989a630590eb9e3f4a87a6c7d46"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::alleged_offeror::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged_operator::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_operator",
+      "definition": "The entity alleged to operate or run an activity; the example says “they” are scamming people in the United States, without clarifying what they operate.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they are scamming US people"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged_actor, this label suggests operating an activity or operation, though the excerpt does not give a specific operation."
+      ],
+      "evidence_context_ids": [
+        "edge:3a26cc6c78b45528b0f9141f6b993858"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::alleged_operator::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged_origin::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_origin",
+      "definition": "An entity identified as the origin or source associated with an event; the example says something came from Citibank but does not identify what it was.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "from Citibank"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged_creditor, this label marks a source or origin and does not by itself establish that the entity is owed money."
+      ],
+      "evidence_context_ids": [
+        "edge:cb78b1cba57f52c284426af617b53378"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::alleged_origin::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged_owner::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_owner",
+      "definition": "The entity alleged to own something associated with an event; the example names Steve Dufour as the owner but does not state what is owned in the excerpt.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "The owner is Steve Dufour"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged_car_owner, this label is not limited by the evidence to a car."
+      ],
+      "evidence_context_ids": [
+        "edge:5a845a889d5d54bd8957a78b766ef841"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::alleged_owner::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged_payer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_payer",
+      "definition": "The entity alleged to make, miss, or otherwise be responsible for a payment in an event. Examples include claimed initial or emergency payments, a small fee, missed payments, and complaints associated with payments; the last example is unclear.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I supposedly made an initial payment",
+        "she paid a small fee",
+        "I missed 3 payments",
+        "complaints on them",
+        "Claimed to have paid a $25 dollar emergency payment"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged_charging_party, this role concerns the payer rather than the party imposing a charge. The examples include both payments made and payments missed."
+      ],
+      "evidence_context_ids": [
+        "edge:18f1dc10f7f05cbb9ebd73a3132df5c9",
+        "edge:ec53757ac4f25eb28b7c5afb825b048d",
+        "edge:71fa3b4e2e585ffea51ffbf7360e33bb",
+        "edge:16dff90b0c07525aa9fe273760b690ed",
+        "edge:219465e6ef5257719d37e2bea04f5826",
+        "edge:ab3226e9885c5ee997ba4f2cc118327e",
+        "edge:b2415482473b5c12a0d0e49b4de8ecd8"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::alleged_payer::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged_perpetrator::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_perpetrator",
+      "definition": "The entity alleged to perpetrate an event; the example specifically says “they scammed.”",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they scammed"
+      ],
+      "near_miss_distinctions": [
+        "This is a perpetrator role, while alleged_victim identifies the harmed party; alleged_actor is a broader label for an alleged doer."
+      ],
+      "evidence_context_ids": [
+        "edge:8f346bb2d7a352ea9a50d1b07b91db4d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::alleged_perpetrator::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged_perpetrators::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_perpetrators",
+      "definition": "Entities alleged to perpetrate an event; the example says “they scammed him too,” indicating alleged actors in a scam affecting another person.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they scammed him too"
+      ],
+      "near_miss_distinctions": [
+        "Like alleged_perpetrator, this identifies alleged doers; the plural form is preserved and the example refers to multiple or collective entities."
+      ],
+      "evidence_context_ids": [
+        "edge:2ebe615cbce4514daea15344072377de"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::alleged_perpetrators::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged_plaintiff::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_plaintiff",
+      "definition": "The entity alleged to bring or initiate a legal claim or suit; examples mention a loan distributor and the United States government in “by” phrases. The exact legal action is not fully shown.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "by a loan distributor",
+        "by the United States government"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged_defendant, this is the purported claimant or suing party, not the party being sued."
+      ],
+      "evidence_context_ids": [
+        "edge:4f186120d6b65b0dace17677ade1a307",
+        "edge:259f0f70c9795f0ca454d2bcdf8ad785",
+        "edge:e8bf981b13135e18951dc453fc68dde7"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::alleged_plaintiff::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged_prior_agency::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_prior_agency",
+      "definition": "An agency entity described as prior to or preceding an event or another agency; the example says “the previous agency” without further context.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the previous agency"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged_processing_department, this refers to a prior agency, not a department involved in processing."
+      ],
+      "evidence_context_ids": [
+        "edge:e5559c2a4bde537cab5ff52ac753fc68"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::alleged_prior_agency::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged_processing_department::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_processing_department",
+      "definition": "A department alleged to be involved in processing an event or matter; the example refers to processing by an administrative department.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "processing by admin Dept"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged_prior_agency, this identifies a department associated with processing rather than an agency's prior status."
+      ],
+      "evidence_context_ids": [
+        "edge:8557b2dc22b7582b9990245a0d8304cd"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::alleged_processing_department::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged_purchaser::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_purchaser",
+      "definition": "The entity alleged to purchase something in an event; the example is a speaker denying having purchased anything from another party.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I haven't purchased anything from them"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged_payer, this label specifies a purchasing role; the example expresses denial rather than confirming a purchase."
+      ],
+      "evidence_context_ids": [
+        "edge:778f07294d4a5a63be94a6c1ef908c6a"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::alleged_purchaser::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged_reason::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_reason",
+      "definition": "An entity or circumstance given as a reason associated with an event; the example “for fraud” names a reason or basis but does not clarify the event or whether the argument is a reason, charge, or allegation.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "for fraud"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged_offense, the fragment may state a reason or basis rather than the offense itself; the evidence is insufficient to settle that distinction."
+      ],
+      "evidence_context_ids": [
+        "edge:de175e3a33e65ddfbe73362bdb0d7bcc"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::alleged_reason::Event>Entity"
+    }
+  ]
+}

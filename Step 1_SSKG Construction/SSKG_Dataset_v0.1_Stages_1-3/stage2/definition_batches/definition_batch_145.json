@@ -1,0 +1,1585 @@
+{
+  "definitions": [
+    {
+      "definition_id": "d1",
+      "semantic_class": "relation_predicate",
+      "raw_label": "stated that",
+      "definition": "Links an Event that communicates or reports something to the Event that is its stated proposition or content. The direction is from communication to communicated content; the content may be a claim, deadline, status, or other proposition.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A voicemail states that an account was past due.",
+        "An email reply states that an order was being processed."
+      ],
+      "near_miss_distinctions": [
+        "Broader than labels restricted to a particular kind of proposition, such as a refund commitment or permission.",
+        "Does not establish that the proposition is true."
+      ],
+      "evidence_context_ids": [
+        "edge:72b49eb443de5910a4aa9562fc4eb904",
+        "edge:27650043ead355cd959e75489fe6f879",
+        "edge:2bce9389e73a5b0b804ac844d4836b5e",
+        "edge:7d4f2902085454a08ab82258924b8832"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::stated that::Event>Event"
+    },
+    {
+      "definition_id": "d2",
+      "semantic_class": "relation_predicate",
+      "raw_label": "stated the proposition",
+      "definition": "Links a statement Event to a proposition Event conveyed as part of that statement. The source is the statement and the target is its propositional content; this usage includes identity and work-order claims.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A speaker states that he is from an electric utility.",
+        "A statement includes a claim about a work order to disconnect service."
+      ],
+      "near_miss_distinctions": [
+        "The label specifies propositional content but does not indicate whether the claim is true or whether it is a threat, promise, or requirement."
+      ],
+      "evidence_context_ids": [
+        "edge:b846505156125392bf64f9e229f08d02",
+        "edge:e34d1720afe25f75b83bc93f195bba83"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::stated the proposition::Event>Event"
+    },
+    {
+      "definition_id": "d3",
+      "semantic_class": "relation_predicate",
+      "raw_label": "stated_expectation_not_met",
+      "definition": "Links an Event expressing an expectation to an Event reporting that the expectation was not fulfilled. Direction is from the stated expectation to its reported nonfulfillment.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "An email says hours, compensation, and questions will be covered, while the narrator reports that this did not happen."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a general statement-content relation, this usage requires a contrast between the expectation and its reported failure."
+      ],
+      "evidence_context_ids": [
+        "edge:5acc4f0278ec5d2ba7d4c203403d164b"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::stated_expectation_not_met::Event>Event"
+    },
+    {
+      "definition_id": "d4",
+      "semantic_class": "relation_predicate",
+      "raw_label": "stated_reason_for",
+      "definition": "Links an Event presenting a reason to an Event that the reason is offered to explain. Direction is from the stated reason to the event it explains.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The seller gives an item's being out of stock as the reason for a promised refund."
+      ],
+      "near_miss_distinctions": [
+        "The relation records a stated explanation, not proof that the reason is accurate or causally sufficient."
+      ],
+      "evidence_context_ids": [
+        "edge:dc66f466bdde5128a4745a7721605f68"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::stated_reason_for::Event>Event"
+    },
+    {
+      "definition_id": "d5",
+      "semantic_class": "relation_predicate",
+      "raw_label": "statement communicates belief",
+      "definition": "Links a statement Event to the belief or view Event expressed in that statement. Direction is from statement to communicated belief.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The narrator tells callers that they do not think the IRS contacts people by phone."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a generic proposition report, this usage marks the content as a belief or view rather than an unqualified fact."
+      ],
+      "evidence_context_ids": [
+        "edge:2187cd24bd315a6b97bdd7672a931912"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::statement communicates belief::Event>Event"
+    },
+    {
+      "definition_id": "d6",
+      "semantic_class": "relation_predicate",
+      "raw_label": "statement communicates refund commitment",
+      "definition": "Links a statement Event to an Event whose content is a commitment or assurance to provide a refund. Direction is from statement to the refund commitment conveyed.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A reported statement says a refund would be given."
+      ],
+      "near_miss_distinctions": [
+        "More specific than a generic statement-content relation: the communicated content is a refund commitment, not merely any refund-related proposition."
+      ],
+      "evidence_context_ids": [
+        "edge:f13d061fc6d75faca6a30a0047e2df76"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::statement communicates refund commitment::Event>Event"
+    },
+    {
+      "definition_id": "d7",
+      "semantic_class": "relation_predicate",
+      "raw_label": "statement conveyed email-error explanation",
+      "definition": "Links a statement Event to the explanation Event it conveys: that an email was generated in error. Direction is from statement to explanation content.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A representative says an email was generated in error."
+      ],
+      "near_miss_distinctions": [
+        "This observed usage is specifically an explanation of an email error; it does not itself establish why the email was generated."
+      ],
+      "evidence_context_ids": [
+        "edge:aa05be40c9e251989f5cf4764b0c29ea"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::statement conveyed email-error explanation::Event>Event"
+    },
+    {
+      "definition_id": "d8",
+      "semantic_class": "relation_predicate",
+      "raw_label": "statement conveys conditional charge proposition",
+      "definition": "Links a statement Event to a conditional proposition Event about continued charges pending completion of a refund. Direction is from statement to the proposition conveyed.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A speaker says monthly credit-card charges will continue until a refund is completed through online banking access."
+      ],
+      "near_miss_distinctions": [
+        "More specific than general statement-content labels because the proposition concerns conditional ongoing charges; the relation does not verify the claim."
+      ],
+      "evidence_context_ids": [
+        "edge:224056dd218055d1be255e5915b891fa"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::statement conveys conditional charge proposition::Event>Event"
+    },
+    {
+      "definition_id": "d9",
+      "semantic_class": "relation_predicate",
+      "raw_label": "statement conveys permission",
+      "definition": "Links a statement Event to an Event conveying permission for an action. Direction is from the statement to the permission content.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A company representative says the customer could keep the products."
+      ],
+      "near_miss_distinctions": [
+        "Distinguishes permission content from a promise, requirement, or mere description of an action."
+      ],
+      "evidence_context_ids": [
+        "edge:757c9e666817562a8c9c8f15eeed0b53"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::statement conveys permission::Event>Event"
+    },
+    {
+      "definition_id": "d10",
+      "semantic_class": "relation_predicate",
+      "raw_label": "statement conveys proposition",
+      "definition": "Links a statement Event to the proposition Event it communicates. The direction is from the statement to its content; the example is a claim about the speaker's eligibility.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The narrator tells others they are too young to qualify."
+      ],
+      "near_miss_distinctions": [
+        "Generic proposition communication; unlike narrower labels, the observed usage does not mark the proposition as a belief, permission, or commitment."
+      ],
+      "evidence_context_ids": [
+        "edge:f8a9d34466dd52a0b2c9b59e3239718e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::statement conveys proposition::Event>Event"
+    },
+    {
+      "definition_id": "d11",
+      "semantic_class": "relation_predicate",
+      "raw_label": "statement occurs during callbacks",
+      "definition": "Links a statement Event to callback Events during which the statement is made. The observed direction is from the statement to the calls back in which it occurs.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The narrator tells callers their view during three calls back."
+      ],
+      "near_miss_distinctions": [
+        "This is a temporal-inclusion relation, not a statement-content relation or a claim that the statement caused the callbacks."
+      ],
+      "evidence_context_ids": [
+        "edge:f4ccb1f902b65630944f6dcd01f24cad"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::statement occurs during callbacks::Event>Event"
+    },
+    {
+      "definition_id": "d12",
+      "semantic_class": "relation_predicate",
+      "raw_label": "statement precedes hanging up",
+      "definition": "Links a statement Event to a subsequent hanging-up Event, with the statement occurring first. Direction is from the statement to the later action.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The narrator says “good luck with that” and then hangs up."
+      ],
+      "near_miss_distinctions": [
+        "This records sequence, not a causal relation between the words and the hanging up."
+      ],
+      "evidence_context_ids": [
+        "edge:956eecafe5785099ba3d66ed2d85c167"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::statement precedes hanging up::Event>Event"
+    },
+    {
+      "definition_id": "d13",
+      "semantic_class": "relation_predicate",
+      "raw_label": "statement_reports_charge",
+      "definition": "Links a statement or account-entry Event to the charge information it reports, including an amount and transaction fee. Direction is from report to reported charge content.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A credit-card statement shows a charge amount plus a transaction fee."
+      ],
+      "near_miss_distinctions": [
+        "The label concerns a reported charge, not a promise to charge or a general proposition stated by a speaker."
+      ],
+      "evidence_context_ids": [
+        "edge:1dffa77580985f5998b2338e1cc6ab76"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::statement_reports_charge::Event>Event"
+    },
+    {
+      "definition_id": "d14",
+      "semantic_class": "relation_predicate",
+      "raw_label": "states a condition of",
+      "definition": "Links a communication Event to an Event it presents as a condition for a consequence. In the observed case, failure to make contact is presented as a condition for threatened seizure.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A recorded message says failure to contact will result in seizure."
+      ],
+      "near_miss_distinctions": [
+        "Records a condition asserted in a communication; it does not establish that the consequence will occur."
+      ],
+      "evidence_context_ids": [
+        "edge:f5ac646a694b58eda6ee8735bc02981f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::states a condition of::Event>Event"
+    },
+    {
+      "definition_id": "d15",
+      "semantic_class": "relation_predicate",
+      "raw_label": "states as a prerequisite to",
+      "definition": "Links a speaker's stated requirement Event to the action or process it is presented as a prerequisite for. Direction is from the prerequisite to the process that is said to depend on it.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A woman says requested information must be provided before the narrator's inquiry can proceed."
+      ],
+      "near_miss_distinctions": [
+        "Captures a stated prerequisite, not a verified procedural rule or a general condition-consequence claim."
+      ],
+      "evidence_context_ids": [
+        "edge:2b66e5a1fab95e7c86667c5b1c207c80"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::states as a prerequisite to::Event>Event"
+    },
+    {
+      "definition_id": "d16",
+      "semantic_class": "relation_predicate",
+      "raw_label": "states cards are needed for the purpose of",
+      "definition": "Links a statement Event to the purpose Event for which cards are claimed to be needed. Direction is from the stated need for cards to the claimed purpose.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A caller says Google Play cards are needed to verify an account."
+      ],
+      "near_miss_distinctions": [
+        "This is a stated purpose for an alleged need, not evidence that the cards are actually necessary or that verification occurred."
+      ],
+      "evidence_context_ids": [
+        "edge:9ee4febffad4524bbbcf50e83dc394f8"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::states cards are needed for the purpose of::Event>Event"
+    },
+    {
+      "definition_id": "d17",
+      "semantic_class": "relation_predicate",
+      "raw_label": "states cashing the check as a condition",
+      "definition": "Links a statement Event to an Event it presents as conditional on cashing a check. In the observed case, cashing the check is a condition for the speaker's stated next action.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A man says that after the check is cashed he will tell the narrator what to do."
+      ],
+      "near_miss_distinctions": [
+        "This captures the condition expressed in a statement, not a claim that the check was cashed or that the promised action followed."
+      ],
+      "evidence_context_ids": [
+        "edge:1befb9fcc1385ed88f1f6f2778c7e8a1"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::states cashing the check as a condition::Event>Event"
+    },
+    {
+      "definition_id": "d18",
+      "semantic_class": "relation_predicate",
+      "raw_label": "states conditional corporate-card provision",
+      "definition": "Links a communication Event to a proposition Event describing corporate-card provision subject to stated timing and eligibility conditions. Direction is from communication to the conditional provision content.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A message says a company will provide a corporate card after several weeks, probation completion, and a minimum number of assignments."
+      ],
+      "near_miss_distinctions": [
+        "More specific than a generic conditional proposition: the observed content concerns provision of a corporate card and multiple conditions."
+      ],
+      "evidence_context_ids": [
+        "edge:82fc897f215c58bba542667bb384a11d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::states conditional corporate-card provision::Event>Event"
+    },
+    {
+      "definition_id": "d19",
+      "semantic_class": "relation_predicate",
+      "raw_label": "states expected timing for; actual arrival occurs later than stated",
+      "definition": "Links a communication Event stating expected timing to an actual-arrival Event reported as occurring later. Direction is from the stated timing to the later actual arrival.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "An item arrives many weeks after the company said it would arrive."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a simple timing statement, this usage explicitly contrasts expected timing with later actual arrival."
+      ],
+      "evidence_context_ids": [
+        "edge:df6af9bcf31c5b838437792b971d3a58"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::states expected timing for; actual arrival occurs later than stated::Event>Event"
+    },
+    {
+      "definition_id": "d20",
+      "semantic_class": "relation_predicate",
+      "raw_label": "states hiring claim",
+      "definition": "Links a message Event to its stated claim about hiring. Direction is from the message to the hiring proposition it contains.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A message says 23 people are being hired that month."
+      ],
+      "near_miss_distinctions": [
+        "Specific to a hiring claim; it does not imply the hiring claim is accurate."
+      ],
+      "evidence_context_ids": [
+        "edge:2d3103a70eff5f1885b0267cb7c39c42"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::states hiring claim::Event>Event"
+    },
+    {
+      "definition_id": "d21",
+      "semantic_class": "relation_predicate",
+      "raw_label": "states pay range",
+      "definition": "Links a message Event to the pay-range proposition it states. Direction is from the message to the stated compensation range.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A message states an hourly pay range of $17–$32."
+      ],
+      "near_miss_distinctions": [
+        "Specific to a pay range, unlike generic statement-content relations; it does not establish that the range is offered or paid."
+      ],
+      "evidence_context_ids": [
+        "edge:bb2cff4d85f25275aba8fad93be5e6eb"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::states pay range::Event>Event"
+    },
+    {
+      "definition_id": "d22",
+      "semantic_class": "relation_predicate",
+      "raw_label": "states price",
+      "definition": "Links a communication Event to the price proposition it mentions. Direction is from communication to the stated price.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "An email response directly mentions a price of $350."
+      ],
+      "near_miss_distinctions": [
+        "Reports a price mention; unlike a price agreement or charge relation, it does not indicate payment or acceptance."
+      ],
+      "evidence_context_ids": [
+        "edge:a8e5d014a2fb5cf49b64879d361ea21c"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::states price::Event>Event"
+    },
+    {
+      "definition_id": "d23",
+      "semantic_class": "relation_predicate",
+      "raw_label": "states proposed salary and commission terms",
+      "definition": "Links a message Event to proposed compensation terms, including salary, commission, and timing or conditions. Direction is from the message to the terms it communicates.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A message proposes a monthly salary and commissions after a probationary period."
+      ],
+      "near_miss_distinctions": [
+        "More specific than a pay-range statement: it concerns proposed salary and commission terms, not necessarily an hourly range."
+      ],
+      "evidence_context_ids": [
+        "edge:59fde54151245178971bfa4f93898f5a"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::states proposed salary and commission terms::Event>Event"
+    },
+    {
+      "definition_id": "d24",
+      "semantic_class": "relation_predicate",
+      "raw_label": "states that the caller will be in the area",
+      "definition": "Links an announcement Event to the proposition that the caller will be in the area at a specified time. Direction is from announcement to its content.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A caller says they will be in the area tomorrow."
+      ],
+      "near_miss_distinctions": [
+        "Specific to the caller's anticipated location; it does not imply that the caller actually arrived."
+      ],
+      "evidence_context_ids": [
+        "edge:9c7413d2769c5cdb8c0ff14e5ecca34b"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::states that the caller will be in the area::Event>Event"
+    },
+    {
+      "definition_id": "d25",
+      "semantic_class": "relation_predicate",
+      "raw_label": "states that the caller will give free roofing inspections",
+      "definition": "Links an announcement Event to the proposition that the caller will provide free roofing inspections. Direction is from announcement to the promised or stated activity.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A caller says they will give free roofing inspections while in the area."
+      ],
+      "near_miss_distinctions": [
+        "Specific to the stated inspection offer; it does not establish that inspections were provided or that they were in fact free."
+      ],
+      "evidence_context_ids": [
+        "edge:5ee9265bd9de546dad8d1ecf65a54604"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::states that the caller will give free roofing inspections::Event>Event"
+    },
+    {
+      "definition_id": "d26",
+      "semantic_class": "relation_predicate",
+      "raw_label": "states that the customer needs to pay for shipping",
+      "definition": "Links a company communication Event to the requirement proposition that the customer pay shipping. Direction is from communication to the stated payment requirement.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A company says the customer must return the product to China and pay shipping."
+      ],
+      "near_miss_distinctions": [
+        "This captures the shipping-payment portion of a requirement, distinct from the separate requirement to return the product."
+      ],
+      "evidence_context_ids": [
+        "edge:8af42a67dddf52b28d1a6b55e53d3c27"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::states that the customer needs to pay for shipping::Event>Event"
+    },
+    {
+      "definition_id": "d27",
+      "semantic_class": "relation_predicate",
+      "raw_label": "states that the customer needs to return the product",
+      "definition": "Links a company communication Event to the requirement proposition that the customer return a product. Direction is from communication to the stated return requirement.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A company says the customer needs to send the product back to China."
+      ],
+      "near_miss_distinctions": [
+        "Captures the return requirement, not the distinct requirement to pay for shipping."
+      ],
+      "evidence_context_ids": [
+        "edge:7bced31bcfda59abb61f94be1290c720"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::states that the customer needs to return the product::Event>Event"
+    },
+    {
+      "definition_id": "d28",
+      "semantic_class": "relation_predicate",
+      "raw_label": "states that this order was cancelled",
+      "definition": "Links a report or communication Event to the proposition that a particular order was cancelled. Direction is from the report to its cancellation content.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A report says the dollhouse order was cancelled."
+      ],
+      "near_miss_distinctions": [
+        "The relation reports a cancellation proposition; it does not itself represent the act of cancelling the order."
+      ],
+      "evidence_context_ids": [
+        "edge:58516e25c8655744a5ec47ed0816392e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::states that this order was cancelled::Event>Event"
+    },
+    {
+      "definition_id": "d29",
+      "semantic_class": "relation_predicate",
+      "raw_label": "states the condition for",
+      "definition": "Links a stated offer or proposition Event to an Event presented as a condition for that offer. In the observed case, paying shipping is the condition for receiving a purported free bikini.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A message offers a free bikini if the customer pays shipping."
+      ],
+      "near_miss_distinctions": [
+        "Relates an offer to its condition; unlike a generic condition label, the observed case is specifically an offer conditioned on customer action."
+      ],
+      "evidence_context_ids": [
+        "edge:d06d0e42c6915cc9b14ddaf54c58ffe3"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::states the condition for::Event>Event"
+    },
+    {
+      "definition_id": "d30",
+      "semantic_class": "relation_predicate",
+      "raw_label": "states the condition of",
+      "definition": "Links a warning communication Event to an Event presented as its condition. The observed warning makes failure to send money by a designated date the relevant condition.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A warning says, “if I don’t send $95 by the designated date.”"
+      ],
+      "near_miss_distinctions": [
+        "The condition's consequence is not specified in this instance; do not infer a particular outcome from the label."
+      ],
+      "evidence_context_ids": [
+        "edge:6a9825be632c559f8911d0ea97b07408"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::states the condition of::Event>Event"
+    },
+    {
+      "definition_id": "d31",
+      "semantic_class": "relation_predicate",
+      "raw_label": "states the conditional proposition that",
+      "definition": "Links a warning or statement Event to a proposition Event expressed conditionally. Direction is from the communication to its conditional content.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A caller warns that if the narrator does not do something, a credit card will be charged $720."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a condition-only relation, this usage targets the conditional proposition as a whole, including its predicted consequence."
+      ],
+      "evidence_context_ids": [
+        "edge:a5a445415e355c899c114890d1ac90c6"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::states the conditional proposition that::Event>Event"
+    },
+    {
+      "definition_id": "d32",
+      "semantic_class": "relation_predicate",
+      "raw_label": "states the pay terms",
+      "definition": "Links a voicemail Event to the pay terms it states, observed as an hourly pay range for an opportunity. Direction is from voicemail to compensation content.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A voicemail gives an hourly range and mentions an offer of $17 per hour."
+      ],
+      "near_miss_distinctions": [
+        "Specific to compensation terms in a voicemail; unlike a hiring claim, the target is pay information."
+      ],
+      "evidence_context_ids": [
+        "edge:4344116e511357ac82c82f43360bb5c8"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::states the pay terms::Event>Event"
+    },
+    {
+      "definition_id": "d33",
+      "semantic_class": "relation_predicate",
+      "raw_label": "states the policy proposition that",
+      "definition": "Links a policy Event to the proposition the policy is reported to state. The observed content concerns insured payments and a guaranteed refund within 45 days.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A seller's policy is reported to state that payments are insured with a guaranteed refund within 45 days."
+      ],
+      "near_miss_distinctions": [
+        "The relation attributes content to a policy; it does not establish that the policy is honored or legally effective."
+      ],
+      "evidence_context_ids": [
+        "edge:cfddb157e27a530a995dd6e9c7c55521"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::states the policy proposition that::Event>Event"
+    },
+    {
+      "definition_id": "d34",
+      "semantic_class": "relation_predicate",
+      "raw_label": "states the proposition that",
+      "definition": "Links a reported statement Event to the proposition it communicates. In the observed case, the content is a limited-time sale price.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A seller states that an item is on sale for $39.99 for a limited time."
+      ],
+      "near_miss_distinctions": [
+        "Generic proposition reporting in this context; unlike the policy-specific label, the content is not attributed to a policy."
+      ],
+      "evidence_context_ids": [
+        "edge:d81aadae4b77568bb86f25e63d805a84"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::states the proposition that::Event>Event"
+    },
+    {
+      "definition_id": "d35",
+      "semantic_class": "relation_predicate",
+      "raw_label": "states the proposition",
+      "definition": "Links a statement Event to the proposition Event it communicates. The observed proposition is a claim about a dog being stuck in transit.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A person states that a dog was stuck in transit in Chicago because of cold weather."
+      ],
+      "near_miss_distinctions": [
+        "Unlike more specialized statement labels, this records propositional content without specifying a commitment, condition, or policy."
+      ],
+      "evidence_context_ids": [
+        "edge:d977c88a0c8852a99c34fcb3914ebbfd"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::states the proposition::Event>Event"
+    },
+    {
+      "definition_id": "d36",
+      "semantic_class": "relation_predicate",
+      "raw_label": "states visit purpose as signing the document",
+      "definition": "Links a caller's statement Event to the Event of signing a document, which is presented as the purpose of a visit. Direction is from the statement to its stated purpose.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A caller says they can come so the narrator can sign a document."
+      ],
+      "near_miss_distinctions": [
+        "Records a stated purpose, not a prerequisite relation or evidence that the document was signed."
+      ],
+      "evidence_context_ids": [
+        "edge:7e62e2863bc05d2baf13ac16f57e436a"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::states visit purpose as signing the document::Event>Event"
+    },
+    {
+      "definition_id": "d37",
+      "semantic_class": "relation_predicate",
+      "raw_label": "states",
+      "definition": "Links a communication Event to the Event expressing what it states. The observed content includes pay ranges, hiring counts, claimed affiliation, resume access, and possible availability, so this label is broad in the supplied contexts.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A caller states an hourly pay range or hiring count.",
+        "A voicemail states a claimed affiliation or that the caller saw a resume online."
+      ],
+      "near_miss_distinctions": [
+        "Broader than labels limited to one content type; it records stated content without itself specifying truth, commitment, or purpose."
+      ],
+      "evidence_context_ids": [
+        "edge:eef21f67824851e98fd4cbf36315d7a5",
+        "edge:218d4842962c5cf58526f6b1d2999ddb",
+        "edge:f2d9b1da23d05e32a830be66b63fc468",
+        "edge:aec7435cdb865556bff344784916c2ff",
+        "edge:c100b3c9eeb55643be4619c9fdd439e2",
+        "edge:2389f3dfc10f5168860b8f63f72c1453",
+        "edge:059a4fda57d050128a368feef08bc380",
+        "edge:f6fe319fa304581fb646a728f9df8f55"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::states::Event>Event"
+    },
+    {
+      "definition_id": "d38",
+      "semantic_class": "relation_predicate",
+      "raw_label": "states_as_content",
+      "definition": "Links a communication Event to the proposition Event that constitutes its content. The observed case is a notice saying the recipient won an award.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Notices say the recipient has won $4.5 million."
+      ],
+      "near_miss_distinctions": [
+        "This is a communication-content relation, not an endorsement of the award claim's truth."
+      ],
+      "evidence_context_ids": [
+        "edge:b69fb76cbcfd53c880a24aad0c85f340"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::states_as_content::Event>Event"
+    },
+    {
+      "definition_id": "d39",
+      "semantic_class": "relation_predicate",
+      "raw_label": "states_as_outcome_of_speaking",
+      "definition": "Links a speaking Event to a subsequent Event presented as its outcome. The observed letter says speaking to a named person would lead to arrangements for payment.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A letter says speaking to someone would result in arrangements for payment."
+      ],
+      "near_miss_distinctions": [
+        "The relation expresses a stated expected outcome, not proof that the payment arrangements occurred."
+      ],
+      "evidence_context_ids": [
+        "edge:be1da9bc50fb56d0adf89fd6f4f120be"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::states_as_outcome_of_speaking::Event>Event"
+    },
+    {
+      "definition_id": "d40",
+      "semantic_class": "relation_predicate",
+      "raw_label": "states_content",
+      "definition": "Links a statement Event to its content Event. The observed content specifies a work schedule and hourly rate.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A man had stated that the work would be 40 hours a week at $14 an hour."
+      ],
+      "near_miss_distinctions": [
+        "Generic content relation in this example; it does not specify whether the terms were proposed, promised, or fulfilled."
+      ],
+      "evidence_context_ids": [
+        "edge:56b1719de65453248d15fe10ac47e457"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::states_content::Event>Event"
+    },
+    {
+      "definition_id": "d41",
+      "semantic_class": "relation_predicate",
+      "raw_label": "states_context_for",
+      "definition": "Links a contextual proposition Event to the opportunity-presentation Event for which it provides context. Direction is from the contextual hiring-count statement to the opportunity it contextualizes.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A hiring count is stated in the context of presenting an online opportunity."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a simple statement-content relation, it marks the proposition's contextual role rather than merely its being communicated."
+      ],
+      "evidence_context_ids": [
+        "edge:bb8f29f0d5e3506997ddc58b00ea743f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::states_context_for::Event>Event"
+    },
+    {
+      "definition_id": "d42",
+      "semantic_class": "relation_predicate",
+      "raw_label": "states_proposition",
+      "definition": "Links a communication Event to the proposition it expresses. The observed content is a seller's claim that she had many orders.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A seller communicates that she had many orders."
+      ],
+      "near_miss_distinctions": [
+        "A general proposition-reporting usage; it does not independently mark the proposition as a promise, explanation, or condition."
+      ],
+      "evidence_context_ids": [
+        "edge:5192b683082053f0950e18c33e76b373"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::states_proposition::Event>Event"
+    },
+    {
+      "definition_id": "d43",
+      "semantic_class": "relation_predicate",
+      "raw_label": "states_purpose_of_request",
+      "definition": "Links a request Event to the stated purpose of the requested information. Direction is from the request to the purpose for which the information is sought.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A request for information says it is needed to mail a check to the recipient."
+      ],
+      "near_miss_distinctions": [
+        "The stated purpose is not evidence that a check exists or will be mailed."
+      ],
+      "evidence_context_ids": [
+        "edge:da2e55b95a5954259bf0a9cbbb71624e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::states_purpose_of_request::Event>Event"
+    },
+    {
+      "definition_id": "d44",
+      "semantic_class": "relation_predicate",
+      "raw_label": "states_requirement_content",
+      "definition": "Links a stated requirement Event to the proposition that constitutes its content. The observed requirement is to pay handling and processing fees.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A letter says the recipient is required to pay handling and processing fees."
+      ],
+      "near_miss_distinctions": [
+        "This concerns the content of a requirement, not whether the requirement is valid or was fulfilled."
+      ],
+      "evidence_context_ids": [
+        "edge:b9e541ef6b735c7a917d4ab13d02de9b"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::states_requirement_content::Event>Event"
+    },
+    {
+      "definition_id": "d45",
+      "semantic_class": "relation_predicate",
+      "raw_label": "states_terms_for",
+      "definition": "Links a stated term Event to the opportunity Event for which the term is presented. The observed term is an hourly pay range associated with an online opportunity.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "An hourly pay range is stated in connection with an online opportunity."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a statement-content relation, this usage connects terms with the opportunity they apply to."
+      ],
+      "evidence_context_ids": [
+        "edge:67febf560fcd53c1b8277aad52636251"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::states_terms_for::Event>Event"
+    },
+    {
+      "definition_id": "d46",
+      "semantic_class": "relation_predicate",
+      "raw_label": "stopped responding after the Western Union request",
+      "definition": "Links a cessation-of-response Event to the Western Union request Event that preceded it. The direction and label indicate that responding stopped after the request.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The narrator says they stopped responding after a Western Union request."
+      ],
+      "near_miss_distinctions": [
+        "The label specifies temporal order; it does not by itself establish that the request caused the cessation."
+      ],
+      "evidence_context_ids": [
+        "edge:29fb37bbd56a5baa98555df99fd5d92d"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::stopped responding after the Western Union request::Event>Event"
+    },
+    {
+      "definition_id": "d47",
+      "semantic_class": "relation_predicate",
+      "raw_label": "store-purchase explanation includes Bitcoin-only payment claim",
+      "definition": "Links a proposed online-store purchase arrangement Event to a payment constraint Event included in its explanation: the store allegedly receives payment only through a Bitcoin wallet.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "An online-store equipment offer is accompanied by a claim that payments are accepted only through a Bitcoin wallet."
+      ],
+      "near_miss_distinctions": [
+        "This is a content/constraint association, not confirmation that the store or payment arrangement is legitimate."
+      ],
+      "evidence_context_ids": [
+        "edge:e726df895cb65466b191a92840839983"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::store-purchase explanation includes Bitcoin-only payment claim::Event>Event"
+    },
+    {
+      "definition_id": "d48",
+      "semantic_class": "relation_predicate",
+      "raw_label": "subscription cancellation follows enrollment",
+      "definition": "Links an enrollment Event to the later cancellation Event concerning the subscription created by that enrollment. Direction is from enrollment to subsequent cancellation.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The narrator says they were signed up for a subscription and later canceled it."
+      ],
+      "near_miss_distinctions": [
+        "This records a temporal and referential link, not whether cancellation was successful."
+      ],
+      "evidence_context_ids": [
+        "edge:327e76070c245be3922bc3976881eed3"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::subscription cancellation follows enrollment::Event>Event"
+    },
+    {
+      "definition_id": "d49",
+      "semantic_class": "relation_predicate",
+      "raw_label": "subsequent attempts to contact the company",
+      "definition": "Links an earlier reported problem or lack of help Event to later attempts to contact the company. Direction is from the preceding problem to subsequent contact attempts.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "After a company failed to help with a large loss, the customer says they called it several times."
+      ],
+      "near_miss_distinctions": [
+        "Marks subsequent contact attempts, not a successful resolution or a promise to respond."
+      ],
+      "evidence_context_ids": [
+        "edge:2462826786255661aa12923f128e2047"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::subsequent attempts to contact the company::Event>Event"
+    },
+    {
+      "definition_id": "d50",
+      "semantic_class": "relation_predicate",
+      "raw_label": "subsequent email exchange includes evasive handling of questions",
+      "definition": "Links an initial email inquiry Event to a subsequent email exchange Event in which questions are reported as being dodged. Direction is from the initiating contact to the later exchange and its handling.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "After emailing about interest in a property, the narrator says questions were dodged through the emails."
+      ],
+      "near_miss_distinctions": [
+        "This is about later handling within an email exchange, not merely the existence of email correspondence."
+      ],
+      "evidence_context_ids": [
+        "edge:d9a948651a1157c493d24379a4c80511"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::subsequent email exchange includes evasive handling of questions::Event>Event"
+    },
+    {
+      "definition_id": "d51",
+      "semantic_class": "relation_predicate",
+      "raw_label": "subsequent promised callbacks did not occur",
+      "definition": "Links a promised callback Event to a later reported nonoccurrence Event. Direction is from the callback promise to its reported failure to happen.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Representatives say someone will call back within half an hour, but the customer says no one calls back."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a general missed-contact relation, this usage specifically concerns promised callbacks that did not occur."
+      ],
+      "evidence_context_ids": [
+        "edge:ccfe2dc4f9b057caa5a9ba05c36582c9"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::subsequent promised callbacks did not occur::Event>Event"
+    },
+    {
+      "definition_id": "d52",
+      "semantic_class": "relation_predicate",
+      "raw_label": "subsequently went to PayPal to cancel",
+      "definition": "Links an earlier website visit Event to a later action of going to PayPal to cancel an order. Direction is from the earlier visit to the subsequent cancellation-related action.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The narrator goes to a website and then goes to PayPal to cancel."
+      ],
+      "near_miss_distinctions": [
+        "The relation records sequence and intended cancellation action, not whether the order was successfully canceled."
+      ],
+      "evidence_context_ids": [
+        "edge:cefdc3738d00567fb0f32458eddaff58"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::subsequently went to PayPal to cancel::Event>Event"
+    },
+    {
+      "definition_id": "d53",
+      "semantic_class": "relation_predicate",
+      "raw_label": "supplied number directs narrator to fake UPS site",
+      "definition": "Links an Event of supplying a number to the later destination Event it directs the narrator to, described as a fake UPS site. Direction is from number provision to the resulting direction or destination.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A supplied number sends the narrator to a site they identify as fake and associated with UPS."
+      ],
+      "near_miss_distinctions": [
+        "The label captures the reported routing outcome; it does not independently verify that the number or site was fake."
+      ],
+      "evidence_context_ids": [
+        "edge:ac691f3c7c005e448e8b90b91c366a54"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::supplied number directs narrator to fake UPS site::Event>Event"
+    },
+    {
+      "definition_id": "d54",
+      "semantic_class": "relation_predicate",
+      "raw_label": "supplied number subsequently called",
+      "definition": "Links the provision of a number Event to the later call Event in which the narrator uses that number. Direction is from number provision to the subsequent call.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A narrator is given an 800 number and later calls it."
+      ],
+      "near_miss_distinctions": [
+        "This is a temporal/use relation, not a claim about who answered or what happened during the call."
+      ],
+      "evidence_context_ids": [
+        "edge:7bbe7618a53e567c88f6201d32fbccae"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::supplied number subsequently called::Event>Event"
+    },
+    {
+      "definition_id": "d55",
+      "semantic_class": "relation_predicate",
+      "raw_label": "support_email_of",
+      "definition": "Links a support-email Entity to the Entity it belongs to or is associated with. Direction is from the email address/contact entity to the organization.",
+      "domain": [
+        "Entity"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "A company's support email is identified as belonging to Folsom & Co."
+      ],
+      "near_miss_distinctions": [
+        "This is an entity-to-entity association, unlike the surrounding event-to-event predicates; the example does not establish whether the email is functional."
+      ],
+      "evidence_context_ids": [
+        "edge:a241a49ee26b5522a3396c0fd6bcf1dc"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::support_email_of::Entity>Entity"
+    },
+    {
+      "definition_id": "d56",
+      "semantic_class": "relation_predicate",
+      "raw_label": "supported conclusion that they had been scammed again",
+      "definition": "Links evidence Event to the conclusion Event it supports. The observed evidence is an empty-parking-lot location supporting the conclusion that the couple had been scammed again.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Finding that a shipper's location was an empty parking lot supports a conclusion that the couple had been scammed again."
+      ],
+      "near_miss_distinctions": [
+        "Support indicates a stated evidential basis, not deductive proof."
+      ],
+      "evidence_context_ids": [
+        "edge:12b42bd21bba57a28ba7929d9413dee7"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::supported conclusion that they had been scammed again::Event>Event"
+    },
+    {
+      "definition_id": "d57",
+      "semantic_class": "relation_predicate",
+      "raw_label": "supported the decision to accept",
+      "definition": "Links a belief or assessment Event to a decision Event that it supports. The observed belief that a job was legitimate is given as the basis for accepting a job offer.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The narrator says they thought the job was legitimate and therefore accepted the offer."
+      ],
+      "near_miss_distinctions": [
+        "This is a stated rationale for a decision, not a claim that the belief was correct or the decision was objectively justified."
+      ],
+      "evidence_context_ids": [
+        "edge:d7492dbb5dca5152b08f3317f83e77ac"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::supported the decision to accept::Event>Event"
+    },
+    {
+      "definition_id": "d58",
+      "semantic_class": "relation_predicate",
+      "raw_label": "supported the invitation to apply",
+      "definition": "Links a reported success story Event to an invitation Event that it contextualizes or supports. The observed story about receiving a grant is followed by an invitation to apply.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A person says she received $50,000 without repayment and then invites the narrator to apply."
+      ],
+      "near_miss_distinctions": [
+        "The relationship is a stated contextual or persuasive support relation, not proof that the success story is true."
+      ],
+      "evidence_context_ids": [
+        "edge:75037241562b50a6bdf1227c3ed17096"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::supported the invitation to apply::Event>Event"
+    },
+    {
+      "definition_id": "d59",
+      "semantic_class": "relation_predicate",
+      "raw_label": "supported the scam conclusion",
+      "definition": "Links an evidence Event to a conclusion Event that the experience was a scam. The observed evidence is another person's account of the same experience.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Reading another person's account of the same experience supports the narrator's conclusion that it is a scam."
+      ],
+      "near_miss_distinctions": [
+        "Records evidence offered for a conclusion, not independent verification of the conclusion."
+      ],
+      "evidence_context_ids": [
+        "edge:fe7ba73353c65e3798d2f4b7999dec1d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::supported the scam conclusion::Event>Event"
+    },
+    {
+      "definition_id": "d60",
+      "semantic_class": "relation_predicate",
+      "raw_label": "supported the scam recognition",
+      "definition": "Links evidence Event to a recognition Event in which people conclude that an interaction is a scam. The observed evidence is its resemblance to descriptions and a known script.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "An interaction playing out like online scam descriptions supports recognizing it as a scam in time."
+      ],
+      "near_miss_distinctions": [
+        "This concerns evidence contributing to recognition, rather than the act of warning others or a retrospective conclusion alone."
+      ],
+      "evidence_context_ids": [
+        "edge:0d223bd12f83514f86e8abe9d90af1f8"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::supported the scam recognition::Event>Event"
+    },
+    {
+      "definition_id": "d61",
+      "semantic_class": "relation_predicate",
+      "raw_label": "supports general warning",
+      "definition": "Links a warning Event to the general caution Event that it supports or accompanies. The observed caution is presented with a warning about people posing as government agents and using threats.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "“Be careful” accompanies a warning about people posing as government agents and threatening people."
+      ],
+      "near_miss_distinctions": [
+        "The relation is supportive association between warning content, not evidence that every described threat occurred."
+      ],
+      "evidence_context_ids": [
+        "edge:c8c710390b7652d786ff6345d289d33a"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::supports general warning::Event>Event"
+    },
+    {
+      "definition_id": "d62",
+      "semantic_class": "relation_predicate",
+      "raw_label": "supports narrator's expectation about",
+      "definition": "Links evidence Event to a narrator's expectation Event. The observed evidence is online reports used to anticipate a possible request for credit-card information.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Online reports about a phone number support the narrator's expectation that a caller would ask for credit-card information."
+      ],
+      "near_miss_distinctions": [
+        "The relation supports an expectation about a hypothetical continuation; it does not mean the expected request actually occurred."
+      ],
+      "evidence_context_ids": [
+        "edge:c7defc9ed38757598737c1ae23d5991d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::supports narrator's expectation about::Event>Event"
+    },
+    {
+      "definition_id": "d63",
+      "semantic_class": "relation_predicate",
+      "raw_label": "supports narrator's skepticism about",
+      "definition": "Links evidence Event to the narrator's skeptical assessment Event. In the observed instances, not creating invoices and an inconsistent invoice number are cited as reasons to doubt an email's plausibility.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The narrator's never creating invoices for their company supports skepticism about an email.",
+        "An inconsistent invoice number supports the narrator's doubt."
+      ],
+      "near_miss_distinctions": [
+        "Marks reasons for skepticism, not proof that the email is fraudulent."
+      ],
+      "evidence_context_ids": [
+        "edge:358602e55e305e8baa9869f7ab41e3d3",
+        "edge:c55c94c8fb625b47852427d53530a313"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::supports narrator's skepticism about::Event>Event"
+    },
+    {
+      "definition_id": "d64",
+      "semantic_class": "relation_predicate",
+      "raw_label": "supports narrator’s characterization as",
+      "definition": "Links a described practice or proposition Event to a narrator's characterization Event. The observed statement that money is paid to get money is followed by a scam judgment.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A narrator says “You pay money to get money” and characterizes the arrangement as a scam."
+      ],
+      "near_miss_distinctions": [
+        "The relation captures support for the narrator's characterization, not an independent determination that the characterization is correct."
+      ],
+      "evidence_context_ids": [
+        "edge:ec81f4a870405763b174afea84ac356b"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::supports narrator’s characterization as::Event>Event"
+    },
+    {
+      "definition_id": "d65",
+      "semantic_class": "relation_predicate",
+      "raw_label": "supports the characterization of the address as fictitious",
+      "definition": "Links evidence Event to a characterization Event that an address is fictitious. The observed evidence is a claim that the named business at the associated address does not exist.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A report that the named business at an address does not exist supports calling the address fictitious."
+      ],
+      "near_miss_distinctions": [
+        "The evidence supports but does not by itself establish the characterization; the relation is not an address-identity relation."
+      ],
+      "evidence_context_ids": [
+        "edge:1e4c6bc80acf563d900a874a60160340"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::supports the characterization of the address as fictitious::Event>Event"
+    },
+    {
+      "definition_id": "d66",
+      "semantic_class": "relation_predicate",
+      "raw_label": "supports the narrator's conclusion that",
+      "definition": "Links evidence Event to a narrator's conclusion Event. The observed evidence is a delivered product's poor quality, supporting the conclusion that the vendor will not deliver a usable-quality product.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A very poor-quality delivered item supports the narrator's conclusion that the vendor will not deliver a usable-quality product."
+      ],
+      "near_miss_distinctions": [
+        "The relation represents the narrator's stated evidential reasoning, not a guarantee about future products."
+      ],
+      "evidence_context_ids": [
+        "edge:36a5b250fd395c64bef534e670290ce3"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::supports the narrator's conclusion that::Event>Event"
+    },
+    {
+      "definition_id": "d67",
+      "semantic_class": "relation_predicate",
+      "raw_label": "supports the narrator's warning with a claim of other affected customers",
+      "definition": "Links a claim that other customers experienced the same issue Event to a warning Event it supports. Direction is from the supporting claim to the warning.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A claim that others had the same experience accompanies and supports a warning not to buy from a company."
+      ],
+      "near_miss_distinctions": [
+        "The predicate concerns support for the warning, not verification of the claim about other customers."
+      ],
+      "evidence_context_ids": [
+        "edge:cc5e39db90365ace8cfc3cd62415740e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::supports the narrator's warning with a claim of other affected customers::Event>Event"
+    },
+    {
+      "definition_id": "d68",
+      "semantic_class": "relation_predicate",
+      "raw_label": "supports the report of absent customer service",
+      "definition": "Links evidence Event to a report Event that customer service is absent or unavailable. The observed evidence is emails going unanswered.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Unanswered emails support a report that there is no customer service."
+      ],
+      "near_miss_distinctions": [
+        "The relation connects evidence to a report; it does not establish that every customer-service channel is unavailable."
+      ],
+      "evidence_context_ids": [
+        "edge:c520d632890d5ffdb131214d0c1b708d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::supports the report of absent customer service::Event>Event"
+    }
+  ]
+}

@@ -1,0 +1,1187 @@
+{
+  "definitions": [
+    {
+      "definition_id": "event_type::conditional_card_charge::",
+      "semantic_class": "event_type",
+      "raw_label": "conditional_card_charge",
+      "definition": "A stated future charge to the narrator’s card that is conditional on failure to complete a requested process; the charge is not reported as having occurred.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A warning that the narrator’s card would be charged $720 if the requested process was not completed."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a completed card charge, this records only the conditional consequence described."
+      ],
+      "evidence_context_ids": [
+        "event:d4026d542d29535cbeb1c27a64e263b9"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::conditional_card_charge::"
+    },
+    {
+      "definition_id": "event_type::conditional_charge_proposition::",
+      "semantic_class": "event_type",
+      "raw_label": "conditional_charge_proposition",
+      "definition": "A communicated proposition that a credit card would be charged under a stated condition, including a one-time charge or continuing monthly charges until a stated resolution; the charges are not established as having occurred.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A proposition that the card would be charged $699 if the recipient did not call immediately.",
+        "A proposition that monthly charges would continue until a refund was completed."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a charge event, this is the content of a conditional assertion, not an established transaction."
+      ],
+      "evidence_context_ids": [
+        "event:c0a2045270e5558dbe993d1dfbd0ca48",
+        "event:5b90fcd8c4945b379348f2b0e61633d8"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::conditional_charge_proposition::"
+    },
+    {
+      "definition_id": "event_type::conditional_charge_warning::",
+      "semantic_class": "event_type",
+      "raw_label": "conditional_charge_warning",
+      "definition": "A caller communicates a warning that a card will be charged if the recipient does not perform a requested verification or other action; no charge is established.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The caller says the card will be charged $720 if verification is not done."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a bare conditional charge proposition, this instance is specifically a warning communicated by a caller."
+      ],
+      "evidence_context_ids": [
+        "event:a9378d3f6a145e98a1b977d3e7efd31d"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::conditional_charge_warning::"
+    },
+    {
+      "definition_id": "event_type::conditional_claim::",
+      "semantic_class": "event_type",
+      "raw_label": "conditional_claim",
+      "definition": "A person states a proposition whose truth or consequence depends on a condition, including a general claim or an asserted benefit of choosing an action; the conditional outcome is not necessarily realized.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A claim that something will not work regardless of money offered if it is not working.",
+        "A claim that settling immediately would save money and court time."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a directive or request, this label concerns an asserted conditional proposition rather than an instruction to act."
+      ],
+      "evidence_context_ids": [
+        "event:e7fe8dec3ee35963b531d8c5a5bdeee1",
+        "event:a071220c973958e0baecc67ec998368a"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::conditional_claim::"
+    },
+    {
+      "definition_id": "event_type::conditional_contact::",
+      "semantic_class": "event_type",
+      "raw_label": "conditional_contact",
+      "definition": "A future contact by a specified party is described as following a stated prerequisite; the contact is not reported as having occurred.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "An interview representative would contact the recipient after identification and agreement steps were completed."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a conditional contact request, this describes anticipated contact by another party rather than asking the recipient to initiate contact."
+      ],
+      "evidence_context_ids": [
+        "event:1e0d1a3da25a53fdb6bb4b56e31529af"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::conditional_contact::"
+    },
+    {
+      "definition_id": "event_type::conditional_contact_request::",
+      "semantic_class": "event_type",
+      "raw_label": "conditional_contact_request",
+      "definition": "A message asks its recipient to contact a specified party if a stated condition applies.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A text asks the recipient to contact Coinbase immediately if they did not make a transaction."
+      ],
+      "near_miss_distinctions": [
+        "Unlike conditional contact, this is a request for the recipient to initiate contact, not a prediction that someone will contact them."
+      ],
+      "evidence_context_ids": [
+        "event:e102dc32ebba5bb7b313e127e614f774"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::conditional_contact_request::"
+    },
+    {
+      "definition_id": "event_type::conditional_custody::",
+      "semantic_class": "event_type",
+      "raw_label": "conditional_custody",
+      "definition": "A caller presents being taken into custody by local police as a future consequence conditional on a callback request not being met; custody is not reported as having occurred.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A caller says local police will take the narrator into custody if the narrator does not call back."
+      ],
+      "near_miss_distinctions": [
+        "Unlike an actual custody event, this is only a conditional future consequence as described by the caller."
+      ],
+      "evidence_context_ids": [
+        "event:ed34620887ec5a2da967f188367268d1"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::conditional_custody::"
+    },
+    {
+      "definition_id": "event_type::conditional_custody_claim::",
+      "semantic_class": "event_type",
+      "raw_label": "conditional_custody_claim",
+      "definition": "A message asserts that local police will take the recipient into custody if the recipient fails to call back; the assertion does not establish that custody occurred.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A message says local police are going to take the narrator into custody if they do not call back."
+      ],
+      "near_miss_distinctions": [
+        "Unlike conditional_custody, the observed instance explicitly frames the content as a message’s claim."
+      ],
+      "evidence_context_ids": [
+        "event:76c046bf66f45eaca8c2401119339440"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::conditional_custody_claim::"
+    },
+    {
+      "definition_id": "event_type::conditional_debt_proposition::",
+      "semantic_class": "event_type",
+      "raw_label": "conditional_debt_proposition",
+      "definition": "A caller states that the recipient would owe a specified amount, made conditional in the surrounding account; the debt is not established as incurred.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The caller says the narrator would owe $400 plus $199, totaling $699."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a debt-payment event, this records an asserted amount owed rather than payment or verified liability."
+      ],
+      "evidence_context_ids": [
+        "event:46ac1deb74e0513c97e60c949d402fff"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::conditional_debt_proposition::"
+    },
+    {
+      "definition_id": "event_type::conditional_difficulty_proposition::",
+      "semantic_class": "event_type",
+      "raw_label": "conditional_difficulty_proposition",
+      "definition": "A person states that an outcome or task would be difficult under a specified condition.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A department says catching the people would be almost impossible if the fraud came from the USA."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a threat or directive, this is a conditional assessment of difficulty."
+      ],
+      "evidence_context_ids": [
+        "event:24b353de54865bff8f719e83fea9824a"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::conditional_difficulty_proposition::"
+    },
+    {
+      "definition_id": "event_type::conditional_directive::",
+      "semantic_class": "event_type",
+      "raw_label": "conditional_directive",
+      "definition": "A warning or instruction tells people to refrain from an action if a specified condition occurs.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Friends are told not to friend Joyce if she contacts them."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a conditional claim, this directs conduct rather than merely asserting what will happen."
+      ],
+      "evidence_context_ids": [
+        "event:c1d3e935b8aa5d7eaa7e37337338a9d3"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::conditional_directive::"
+    },
+    {
+      "definition_id": "event_type::conditional_disclosure_threat::",
+      "semantic_class": "event_type",
+      "raw_label": "conditional_disclosure_threat",
+      "definition": "A sender threatens to disclose material to the recipient’s contacts if the sender does not receive money by a stated deadline.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The sender says they will send material from the recipient’s device to all contacts unless they get cash."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a conditional reporting threat, the threatened disclosure is to personal contacts rather than an institution or bureau."
+      ],
+      "evidence_context_ids": [
+        "event:c4d0b900f8e95db4999433606f740b82"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::conditional_disclosure_threat::"
+    },
+    {
+      "definition_id": "event_type::conditional_employment_terms::",
+      "semantic_class": "event_type",
+      "raw_label": "conditional_employment_terms",
+      "definition": "A future job position and compensation are offered or promised subject to completion of a trial period.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The company says it will offer a Manager position at $5,000 per month after the trial period."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a completed hiring event, this describes future employment terms conditional on a prerequisite."
+      ],
+      "evidence_context_ids": [
+        "event:8b554b35361554678ef75b3eac0bad65"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::conditional_employment_terms::"
+    },
+    {
+      "definition_id": "event_type::conditional_event::",
+      "semantic_class": "event_type",
+      "raw_label": "conditional_event",
+      "definition": "An event or action is presented as the condition in a warning or statement, without being reported as having occurred.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Joyce contacting the friends is stated as the condition in the warning."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a conditional consequence, this instance identifies the triggering event itself, not the consequence that follows it."
+      ],
+      "evidence_context_ids": [
+        "event:97f160033077593db738097cdfa436c9"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::conditional_event::"
+    },
+    {
+      "definition_id": "event_type::conditional_giving::",
+      "semantic_class": "event_type",
+      "raw_label": "conditional_giving",
+      "definition": "Giving or providing an item is raised as a hypothetical action under a condition; actual provision is not reported.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A representative asks what the recipient would do if General Electric gave them a free security system."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a completed transfer, this is a hypothetical conditional giving."
+      ],
+      "evidence_context_ids": [
+        "event:ea34daaf072c5a1990b443c5c46b4915"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::conditional_giving::"
+    },
+    {
+      "definition_id": "event_type::conditional_instruction::",
+      "semantic_class": "event_type",
+      "raw_label": "conditional_instruction",
+      "definition": "An instruction asks the recipient to perform an action if a stated condition applies.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "An email asks the recipient to call a listed number if they have not gotten money back."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a conditional contact request, the observed label is a general instruction; the example happens to specify calling."
+      ],
+      "evidence_context_ids": [
+        "event:348a89af93c0539d8a4d0d5a62f2f82d"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::conditional_instruction::"
+    },
+    {
+      "definition_id": "event_type::conditional_invitation::",
+      "semantic_class": "event_type",
+      "raw_label": "conditional_invitation",
+      "definition": "A speaker invites an addressed party to call if they have a question.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The speaker says the recipient is free to call if they have a question."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a conditional instruction, this is phrased as an invitation rather than a requirement."
+      ],
+      "evidence_context_ids": [
+        "event:7042ff051fab54b6a574e20103f95ec4"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::conditional_invitation::"
+    },
+    {
+      "definition_id": "event_type::conditional_legal_action::",
+      "semantic_class": "event_type",
+      "raw_label": "conditional_legal_action",
+      "definition": "A company states that it will proceed with legal action if the recipient does not pay; the action is not reported as having occurred.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The company says it is going ahead with legal actions if the narrator does not pay."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a completed legal proceeding, this is a future conditional action as communicated."
+      ],
+      "evidence_context_ids": [
+        "event:b8ad1f0ee94450b79d9a7f865797c257"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::conditional_legal_action::"
+    },
+    {
+      "definition_id": "event_type::conditional_noncontact::",
+      "semantic_class": "event_type",
+      "raw_label": "conditional_noncontact",
+      "definition": "Failure to contact a source is presented as the condition for threatened consequences; the failure itself is not established.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A message says failure to contact its source will result in seizure."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a contact request, this focuses on not making contact as the trigger for a consequence."
+      ],
+      "evidence_context_ids": [
+        "event:04eeed4417235880aa241fa09e8a79e2"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::conditional_noncontact::"
+    },
+    {
+      "definition_id": "event_type::conditional_offer::",
+      "semantic_class": "event_type",
+      "raw_label": "conditional_offer",
+      "definition": "A speaker offers a benefit or action in exchange for, or conditional on, a recipient’s specified action.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A caller offers to remove the narrator from a calling list if sent $500.",
+        "A caller says the narrator could save money if they allow bank auto-debit."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a bare conditional proposition, the observed instances present an offered action or benefit to the recipient."
+      ],
+      "evidence_context_ids": [
+        "event:da24976e0d83598ab3caa8dcc3952fb3",
+        "event:c3b1b4665dce5b35b0e21439f058ebc1"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::conditional_offer::"
+    },
+    {
+      "definition_id": "event_type::conditional_painting_plan::",
+      "semantic_class": "event_type",
+      "raw_label": "conditional_painting_plan",
+      "definition": "A plan for additional painting is contingent on the success of an earlier painting job; the additional work is not reported as performed.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Hiatt wanted Shaun to paint the interior if the outside paint job went well."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a completed painting event, this is a conditional plan for future work."
+      ],
+      "evidence_context_ids": [
+        "event:4614eac8609b5d989debb50ee3390369"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::conditional_painting_plan::"
+    },
+    {
+      "definition_id": "event_type::conditional_payment_proposition::",
+      "semantic_class": "event_type",
+      "raw_label": "conditional_payment_proposition",
+      "definition": "A payment method or requirement is represented as part of a conditional or implied offer of help; the example does not make the condition fully explicit.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A fee is said to have to be paid via Money Gram in connection with implied help."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a conditional payment request, the observed evidence states a payment requirement but does not clearly record a direct request."
+      ],
+      "evidence_context_ids": [
+        "event:9873622d2e605171acef585d58a6d1e1"
+      ],
+      "uncertainty": "high",
+      "context_key": "event_type::conditional_payment_proposition::"
+    },
+    {
+      "definition_id": "event_type::conditional_payment_request::",
+      "semantic_class": "event_type",
+      "raw_label": "conditional_payment_request",
+      "definition": "A party communicates that payment of a specified amount by a deadline is required to obtain a stated outcome.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A company says it can stop a suit progressing if the narrator pays $1,343.29 within an hour."
+      ],
+      "near_miss_distinctions": [
+        "Unlike an established payment, this is a communicated conditional request; neither payment nor the promised outcome is established."
+      ],
+      "evidence_context_ids": [
+        "event:34682421ef9b5b578607bcb0da8e7937"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::conditional_payment_request::"
+    },
+    {
+      "definition_id": "event_type::conditional_payment_statement::",
+      "semantic_class": "event_type",
+      "raw_label": "conditional_payment_statement",
+      "definition": "A speaker states their own position that they will not complete payment unless a stated condition is met.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The narrator says they will not complete payment unless they see the puppy."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a payment request, this is the speaker’s stated condition for making payment, not a request that someone else pay."
+      ],
+      "evidence_context_ids": [
+        "event:6caf276639d050cbac3d1afee0aea093"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::conditional_payment_statement::"
+    },
+    {
+      "definition_id": "event_type::conditional_pickup_and_cash_request::",
+      "semantic_class": "event_type",
+      "raw_label": "conditional_pickup_and_cash_request",
+      "definition": "A stated plan links receipt of cash to a moving company’s pickup of an item and collection of remaining cash for claimed moving expenses.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Once cash was received, a purported moving company would pick up a window and take the balance for Army transfer moving expenses."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a completed pickup or payment, this is a conditional plan described in the account."
+      ],
+      "evidence_context_ids": [
+        "event:9a6309040ed9571a8b0707647bbbc0c8"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::conditional_pickup_and_cash_request::"
+    },
+    {
+      "definition_id": "event_type::conditional_promise::",
+      "semantic_class": "event_type",
+      "raw_label": "conditional_promise",
+      "definition": "A speaker represents that a benefit, item, information, or release will be provided after a stated prerequisite; examples vary in what is promised, and fulfillment is not established.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A free case is offered in connection with the case arriving.",
+        "A receipt is promised after payment of a registration fee.",
+        "Further instructions are promised after an online application.",
+        "A loan amount is said to be released subject to verification by payment."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a completed delivery or release, this records an unfulfilled or unverified conditional representation; the examples span several kinds of promised result."
+      ],
+      "evidence_context_ids": [
+        "event:c86c71f656be53e8983396f87b5d3f98",
+        "event:7c9f9f4842775f89aac92291b4307002",
+        "event:5da48a52565b5a6a879032f5e0048fc2",
+        "event:d76dbc75219859419fa0e85aad433b0f"
+      ],
+      "uncertainty": "high",
+      "context_key": "event_type::conditional_promise::"
+    },
+    {
+      "definition_id": "event_type::conditional_proposal::",
+      "semantic_class": "event_type",
+      "raw_label": "conditional_proposal",
+      "definition": "A speaker proposes a next step if the recipient can satisfy a stated condition.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Mathew says that if the narrator can contact and change something with the loan company, they should call back."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a simple conditional claim, this instance proposes a possible course of action."
+      ],
+      "evidence_context_ids": [
+        "event:640dd48da92e53cdbfc9b6163b216238"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::conditional_proposal::"
+    },
+    {
+      "definition_id": "event_type::conditional_proposition::",
+      "semantic_class": "event_type",
+      "raw_label": "conditional_proposition",
+      "definition": "A communicated assertion about an outcome or state that depends on a condition; the observed examples range from a promised result to an asserted ability or consequence, and do not establish fulfillment.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A suit could be stopped if payment was made.",
+        "An authentic Social Security office would know the caller’s identifying information.",
+        "The recipient would not be able to move further if a number was not called.",
+        "Electricity would be shut off if a number was not called."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a narrowly typed threat or payment request, the label covers several kinds of conditional assertions; the examples do not establish the asserted outcomes."
+      ],
+      "evidence_context_ids": [
+        "event:47ad0e56323156f5b9695ab138a17106",
+        "event:99809076e80c5b508f68bca6b4fe12b2",
+        "event:3470207ec9ea5e36bf3fc803a593346f",
+        "event:0543665567d35179a56f03f65a6ba0da",
+        "event:cacef341d322529dbd4b7ae65937f89c"
+      ],
+      "uncertainty": "high",
+      "context_key": "event_type::conditional_proposition::"
+    },
+    {
+      "definition_id": "event_type::conditional_refund_request::",
+      "semantic_class": "event_type",
+      "raw_label": "conditional_refund_request",
+      "definition": "A narrator requests a refund if a stated delivery or timing condition is not met.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The narrator says they want their money back if the costume has not arrived by Halloween."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a refund event, this records a conditional request, not a refund issued."
+      ],
+      "evidence_context_ids": [
+        "event:81eec98265e65d759a6d5d414b9c7111"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::conditional_refund_request::"
+    },
+    {
+      "definition_id": "event_type::conditional_release::",
+      "semantic_class": "event_type",
+      "raw_label": "conditional_release",
+      "definition": "A caller represents that someone could be released from jail if the narrator pays for property damage; payment or release is not reported.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The caller says the person could be released if the narrator paid for property damage."
+      ],
+      "near_miss_distinctions": [
+        "Unlike an actual release, this is a conditional possibility asserted by the caller."
+      ],
+      "evidence_context_ids": [
+        "event:53a91ebdd21755acb1540090d79c5b49"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::conditional_release::"
+    },
+    {
+      "definition_id": "event_type::conditional_reporting::",
+      "semantic_class": "event_type",
+      "raw_label": "conditional_reporting",
+      "definition": "A caller’s warning describes a future report of a debt to credit bureaus if the recipient does not pay; the report is not established as made.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The caller says the debt will be reported to credit bureaus if the narrator does not pay."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a completed report, this is a conditional future report conveyed as warning content."
+      ],
+      "evidence_context_ids": [
+        "event:492a4a6742355101ae314f7a4cc5ccae"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::conditional_reporting::"
+    },
+    {
+      "definition_id": "event_type::conditional_reporting_threat::",
+      "semantic_class": "event_type",
+      "raw_label": "conditional_reporting_threat",
+      "definition": "Callers threaten to report the recipient to a named reporting entity if the recipient does not comply.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Callers say they will report the narrator to Experien otherwise."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a general conditional reporting warning, this instance is explicitly characterized as a threat tied to compliance."
+      ],
+      "evidence_context_ids": [
+        "event:a1a4158c15e555219c0fa60a993ffcc2"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::conditional_reporting_threat::"
+    },
+    {
+      "definition_id": "event_type::conditional_reporting_warning::",
+      "semantic_class": "event_type",
+      "raw_label": "conditional_reporting_warning",
+      "definition": "A caller communicates a warning that a debt will be reported to credit bureaus if payment is not made.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The caller says the debt will be reported to credit bureaus if the narrator does not pay."
+      ],
+      "near_miss_distinctions": [
+        "Unlike conditional_reporting_threat, this example is described as a warning rather than explicitly as a threat; its content is otherwise similar."
+      ],
+      "evidence_context_ids": [
+        "event:59ccca799b7450c79a79c87c89b9aff2"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::conditional_reporting_warning::"
+    },
+    {
+      "definition_id": "event_type::conditional_request::",
+      "semantic_class": "event_type",
+      "raw_label": "conditional_request",
+      "definition": "A message asks the recipient to contact a specified party if they have questions or wish to stop a service; the wording of the service-related condition is unclear.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A proposed message says to contact the filing party immediately if there are questions or a wish to stop the service."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a conditional instruction, this observed instance is framed as a request and includes an unclear condition."
+      ],
+      "evidence_context_ids": [
+        "event:fa7e5d5465605e21bfe5eb396e596b6b"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::conditional_request::"
+    },
+    {
+      "definition_id": "event_type::conditional_requirement::",
+      "semantic_class": "event_type",
+      "raw_label": "conditional_requirement",
+      "definition": "A message states that a specified person must provide a sign-off if the recipient is at a place of employment.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A supervisor or HR representative will need to sign as a witness if the recipient is at work."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a conditional request, this states a requirement for compliance rather than asking the recipient to contact someone."
+      ],
+      "evidence_context_ids": [
+        "event:cf7fb63b60aa5ddc901b4e330b804351"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::conditional_requirement::"
+    },
+    {
+      "definition_id": "event_type::conditional_savings_proposition::",
+      "semantic_class": "event_type",
+      "raw_label": "conditional_savings_proposition",
+      "definition": "A caller asserts that the recipient could save a specified amount if they permit a specified payment arrangement.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The caller says the narrator could save another $10 per month if they allowed bank auto-debit."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a completed saving, this is a conditional claim; unlike the broader conditional_offer example, this label specifically concerns asserted savings."
+      ],
+      "evidence_context_ids": [
+        "event:c961354e6f6d5ead8aba5b93197a6f26"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::conditional_savings_proposition::"
+    },
+    {
+      "definition_id": "event_type::conditional_service_interruption::",
+      "semantic_class": "event_type",
+      "raw_label": "conditional_service_interruption",
+      "definition": "A warning states that service will be interrupted if payment is not made; an interruption is not reported as having occurred.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The narrator is warned that service will be interrupted at that moment if they do not pay."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a completed interruption, this is a conditional future consequence in the warning."
+      ],
+      "evidence_context_ids": [
+        "event:9ad9aaca2e465a40b454714f7cf959b4"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::conditional_service_interruption::"
+    },
+    {
+      "definition_id": "event_type::conditional_settlement_advice::",
+      "semantic_class": "event_type",
+      "raw_label": "conditional_settlement_advice",
+      "definition": "A caller advises that the recipient can call a named party to make a settlement if they do not want papers served.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The caller says the narrator can call RMA Recovery to make a settlement instead of having papers served."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a conditional settlement event, this records advice about a possible step rather than a settlement completed."
+      ],
+      "evidence_context_ids": [
+        "event:2f5c47ec0e9159d3b7f9eed17c51a346"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::conditional_settlement_advice::"
+    },
+    {
+      "definition_id": "event_type::conditional_task::",
+      "semantic_class": "event_type",
+      "raw_label": "conditional_task",
+      "definition": "A sender instructs an applicant to perform a task or continue with instructions if funds become available; performance is not reported.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The applicant is told to proceed with instructions once funds are available and return purchase and withdrawal receipts."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a completed transaction, this records a conditional instruction or task."
+      ],
+      "evidence_context_ids": [
+        "event:6f4b1b18cbb85cf98d9167aac167c5b5"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::conditional_task::"
+    },
+    {
+      "definition_id": "event_type::conditional_threat::",
+      "semantic_class": "event_type",
+      "raw_label": "conditional_threat",
+      "definition": "A speaker threatens legal or court-related consequences if the recipient does not pay or call back; the threatened action is not established as occurring.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Paperwork to go to court will be served if the debt is not paid.",
+        "Paperwork for check fraud will be served if the narrator does not call back.",
+        "Legal action will proceed if the narrator does not pay."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a general conditional proposition, these examples are explicitly threats of adverse legal or court-related consequences."
+      ],
+      "evidence_context_ids": [
+        "event:ee3a3ae4ebcd5ca483975ca861f1f9e7",
+        "event:ae73a8ded29452fc858d4aa9b9e76862",
+        "event:4e4727d2a53559e683a0ca94c8a52193"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::conditional_threat::"
+    },
+    {
+      "definition_id": "event_type::conditional_warning_communication::",
+      "semantic_class": "event_type",
+      "raw_label": "conditional_warning_communication",
+      "definition": "A warning communicates that a taskforce will be sent to the recipient’s residence to collect materials if the recipient does not participate or respond.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A disclosure says a taskforce will come to the narrator’s residence if they do not participate or respond."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a general conditional threat, this instance specifies a warning communication and a collection visit."
+      ],
+      "evidence_context_ids": [
+        "event:badad76d5ca856348faff0a0f8d84aa5"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::conditional_warning_communication::"
+    },
+    {
+      "definition_id": "event_type::conditional_willingness::",
+      "semantic_class": "event_type",
+      "raw_label": "conditional_willingness",
+      "definition": "A narrator expresses willingness to wait for a product to return to stock, conditional on being told when it would be available.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The narrator offers to wait until a product is back in stock if told when that will be."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a conditional offer from another party, this is the narrator’s own conditional willingness."
+      ],
+      "evidence_context_ids": [
+        "event:49ed1e7b443157fdb545958b33c4c961"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::conditional_willingness::"
+    },
+    {
+      "definition_id": "event_type::conditional_work_permission::",
+      "semantic_class": "event_type",
+      "raw_label": "conditional_work_permission",
+      "definition": "Permission for workers to work is made contingent on a specified person being present on site.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The workers are allowed to work only if the man is present on site."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a general conditional requirement, this specifically concerns permission to work under a presence condition."
+      ],
+      "evidence_context_ids": [
+        "event:0c1af6fafdd85a5e84e4f1c52c1bc373"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::conditional_work_permission::"
+    },
+    {
+      "definition_id": "event_type::confidentiality::",
+      "semantic_class": "event_type",
+      "raw_label": "confidentiality",
+      "definition": "A request or instruction asks a recipient to keep an award private until a claim is processed and money is remitted; compliance is not reported.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The recipient is asked to keep an award from public notice until processing and remittance."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a confirmation of confidential status, this instance specifically directs the recipient to keep information from public notice."
+      ],
+      "evidence_context_ids": [
+        "event:71552df53c18524cb7e364b8a70c867e"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::confidentiality::"
+    },
+    {
+      "definition_id": "event_type::confidentiality_instruction::",
+      "semantic_class": "event_type",
+      "raw_label": "confidentiality_instruction",
+      "definition": "A person instructs the narrator to keep an agreement confidential and not tell anyone except the narrator’s wife until a check is deposited.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The narrator is told not to tell anyone but their wife about the agreement until the check is deposited."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a general confidentiality request, this example specifies an allowed confidante and a time limit."
+      ],
+      "evidence_context_ids": [
+        "event:87912254690d572887e7b4b4da5d3c91"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::confidentiality_instruction::"
+    },
+    {
+      "definition_id": "event_type::confirmation::",
+      "semantic_class": "event_type",
+      "raw_label": "confirmation",
+      "definition": "Communication or checking establishes or affirms information, an account state, an identity-related claim, or a confirmation number; the examples vary in what is confirmed and by whom.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Customer service confirms an account is not delinquent or due to be shut off.",
+        "A reviewer says a confirmation number is received after payment.",
+        "A friend confirms they did not send a message.",
+        "A son confirms nothing is wrong with a grandson.",
+        "A narrator repeatedly confirms an address."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a confirmation request, this label concerns affirming or establishing information rather than asking someone else to affirm it. The instances span several confirmation senses."
+      ],
+      "evidence_context_ids": [
+        "event:0161a53e57fb5cc4affb4e860957ef6d",
+        "event:3197f1c73d5b5cdca21c610a18d7e9fc",
+        "event:558b2991ed685aeaae76bae6d70da886",
+        "event:70f0f8c42d335600a6747627e75a209b",
+        "event:5315779285fc56f1b4f5381aa17761ab",
+        "event:add271d19a945dc2856ef366a92ca021",
+        "event:0570bffb7571578aaf63d009531e26fe"
+      ],
+      "uncertainty": "high",
+      "context_key": "event_type::confirmation::"
+    },
+    {
+      "definition_id": "event_type::confirmation_email::",
+      "semantic_class": "event_type",
+      "raw_label": "confirmation_email",
+      "definition": "An email confirming a transaction is received after payment.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The narrator says one email confirming the transaction is received after payment."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a general confirmation, this specifically identifies an email as the confirmation medium."
+      ],
+      "evidence_context_ids": [
+        "event:c50b249fa4b25e099214a8106f95e031"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::confirmation_email::"
+    },
+    {
+      "definition_id": "event_type::confirmation_request::",
+      "semantic_class": "event_type",
+      "raw_label": "confirmation_request",
+      "definition": "Representatives ask a caller to affirm whether information is correct by saying a specified response.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The representatives ask the caller to say “correct” if the information is correct."
+      ],
+      "near_miss_distinctions": [
+        "Unlike confirmation, this is a request for affirmation rather than the affirmation itself."
+      ],
+      "evidence_context_ids": [
+        "event:29925252655057d58ba359e7472756e2"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::confirmation_request::"
+    },
+    {
+      "definition_id": "event_type::confrontation::",
+      "semantic_class": "event_type",
+      "raw_label": "confrontation",
+      "definition": "A person directly challenges or raises an issue with another party, including confronting a company about shipments or accusing a person of running a scam.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The narrator confronts a company about automatic shipments.",
+        "The narrator’s daughter challenges a person called a supervisor about running a scam."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a consultation, this involves directly raising an accusation or grievance with the party being challenged."
+      ],
+      "evidence_context_ids": [
+        "event:1639350eb97752f0a5fbdeca1add5781",
+        "event:6cd27b2c3317562f95fc6753b81f7113"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::confrontation::"
+    },
+    {
+      "definition_id": "event_type::confusion::",
+      "semantic_class": "event_type",
+      "raw_label": "confusion",
+      "definition": "The narrator expresses not understanding how a company or site can make or get away with a stated presentation or claim.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The narrator says they do not understand how a site can use Graco’s name and products while promising child safety and get away with it."
+      ],
+      "near_miss_distinctions": [
+        "Unlike confusion_claim, this is the narrator’s own expression of lack of understanding, not a report that another person described confusion."
+      ],
+      "evidence_context_ids": [
+        "event:0d28ad101482505ea0f7cc7070c3e75d"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::confusion::"
+    },
+    {
+      "definition_id": "event_type::confusion_claim::",
+      "semantic_class": "event_type",
+      "raw_label": "confusion_claim",
+      "definition": "A speaker claims that there has been widespread confusion associated with changes in a subject area.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Katie says there has been a lot of confusion with changes in health care."
+      ],
+      "near_miss_distinctions": [
+        "Unlike confusion, this reports a claim about confusion among people rather than the narrator’s own incomprehension."
+      ],
+      "evidence_context_ids": [
+        "event:c94e5ec301fa53b29f12aabcdc6a9379"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::confusion_claim::"
+    },
+    {
+      "definition_id": "event_type::congratulation::",
+      "semantic_class": "event_type",
+      "raw_label": "congratulation",
+      "definition": "A person expresses congratulations to the narrator during a call.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A grant contact congratulates the narrator."
+      ],
+      "near_miss_distinctions": [
+        "Unlike confirmation, this is an expression of praise or goodwill, not verification of information."
+      ],
+      "evidence_context_ids": [
+        "event:8e20c05521a1523cb788c550f9bcb1ee"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::congratulation::"
+    },
+    {
+      "definition_id": "event_type::connection::",
+      "semantic_class": "event_type",
+      "raw_label": "connection",
+      "definition": "A person becomes linked by a communication channel or call process to another party, such as a caller, group, or agent.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The narrator is connected to a person through FB Messenger.",
+        "A husband gets connected to RoboJAP.",
+        "A call connects the recipient to an agent after pressing a key.",
+        "The narrator gets connected to a group while seeking Apple Support."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a contact request, this describes a connection or routing outcome, though the examples do not specify whether every connection was intentional."
+      ],
+      "evidence_context_ids": [
+        "event:e0a98d416a655b3cb4487c8f55be8afa",
+        "event:6cfce54148c55a17a80721ecc54b3c20",
+        "event:42e6cf2a9bab56849e6e7c7393d08665",
+        "event:feffd937fd205159bf55c472f77b22ea"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::connection::"
+    },
+    {
+      "definition_id": "event_type::consent::",
+      "semantic_class": "event_type",
+      "raw_label": "consent",
+      "definition": "A narrator reports not having given consent; the act or subject to which consent would apply is unspecified.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The narrator says they never gave an address or consent."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a consent-granting event, this instance reports absence of consent and does not identify its scope."
+      ],
+      "evidence_context_ids": [
+        "event:24e1c732ad405606a99ea48ecc571ce3"
+      ],
+      "uncertainty": "high",
+      "context_key": "event_type::consent::"
+    },
+    {
+      "definition_id": "event_type::consequence_claim::",
+      "semantic_class": "event_type",
+      "raw_label": "consequence_claim",
+      "definition": "A person explains alleged future consequences of a civil case, including duration on a report or placement in a named system; these outcomes are claims, not established results.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Jesse says a civil case would remain on the narrator’s report for ten years and the narrator would be placed in Chexsystems."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a consequence state, this records a claim about possible consequences rather than a state reported as already holding."
+      ],
+      "evidence_context_ids": [
+        "event:949d4fbec19352ebaafba41ba3090e8f"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::consequence_claim::"
+    },
+    {
+      "definition_id": "event_type::consequence_state::",
+      "semantic_class": "event_type",
+      "raw_label": "consequence_state",
+      "definition": "The narrator reports a resulting state of having nothing to give specified people, in the context of not receiving quilts.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The narrator says they had nothing to give their aunt or friend."
+      ],
+      "near_miss_distinctions": [
+        "Unlike consequence_claim, this is a reported state rather than another person’s prediction or assertion of a future consequence."
+      ],
+      "evidence_context_ids": [
+        "event:3c0b083e0b925e4a82d90fe6a7f08e8d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::consequence_state::"
+    },
+    {
+      "definition_id": "event_type::considering_commission::",
+      "semantic_class": "event_type",
+      "raw_label": "considering_commission",
+      "definition": "The narrator is considering having patent drawings made; the statement does not establish that the drawings were commissioned.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The narrator says they are looking at having patent drawings done."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a commission or completed order, this records consideration of a possible commission."
+      ],
+      "evidence_context_ids": [
+        "event:63e53b585b805ade809c4d3bdbb78e01"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::considering_commission::"
+    },
+    {
+      "definition_id": "event_type::consultation_and_opinion::",
+      "semantic_class": "event_type",
+      "raw_label": "consultation_and_opinion",
+      "definition": "The narrator inquires with members of a financial group and reports their opinion that the situation is a scam.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Members of a financial group consulted by the narrator also characterize the situation as a scam."
+      ],
+      "near_miss_distinctions": [
+        "Unlike confrontation, this is an inquiry to third parties for their view, not a direct challenge to the alleged party."
+      ],
+      "evidence_context_ids": [
+        "event:a12f79aa38a15626acf0a6aba85cb65c"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::consultation_and_opinion::"
+    },
+    {
+      "definition_id": "event_type::consumption::",
+      "semantic_class": "event_type",
+      "raw_label": "consumption",
+      "definition": "Consumption of a named recipe is proposed or instructed for a stated purpose or at a stated quantity; the examples do not establish that anyone actually consumed it.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Pregnant mothers are to consume a recipe to rid the womb of parasites and Candida.",
+        "Followers are told to drink more than about a gallon per day."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a completed consumption event, these examples describe proposed or instructed consumption, not verified performance."
+      ],
+      "evidence_context_ids": [
+        "event:d79fe239942652e6a904e68dfd70816a",
+        "event:c9a4ddd84fbc5fce9eab36e781101058"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::consumption::"
+    },
+    {
+      "definition_id": "event_type::contact and offer::",
+      "semantic_class": "event_type",
+      "raw_label": "contact and offer",
+      "definition": "The narrator reports being contacted with an opportunity to earn extra money by advertising for a company.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The narrator is contacted and told they could earn extra money advertising for a company."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a standalone contact, the observed instance includes an accompanying earning opportunity."
+      ],
+      "evidence_context_ids": [
+        "event:6dc26287ba11508eb1c489413f802358"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::contact and offer::"
+    }
+  ]
+}

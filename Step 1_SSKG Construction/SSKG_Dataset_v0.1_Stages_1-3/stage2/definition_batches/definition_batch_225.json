@@ -1,0 +1,1144 @@
+{
+  "definitions": [
+    {
+      "definition_id": "semantic_role::purchase_location::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "purchase_location",
+      "definition": "The entity serving as the place or point where a purchase event occurs or is made, including a store, retailer, or checkout.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "go to a store",
+        "the retailers where you may purchase the card",
+        "physically from Apple Store",
+        "at checkout"
+      ],
+      "near_miss_distinctions": [
+        "Unlike purchase_platform, this denotes a place or point of purchase rather than a channel or service used to make the purchase."
+      ],
+      "evidence_context_ids": [
+        "edge:7a3e1a4500a65737a99017b162aa901d",
+        "edge:82899c2463535459a6a91d466c7bc63c",
+        "edge:eac251f8d2fa588d9b03f07c233973ad",
+        "edge:60048a8528825faaa76ae515603e0df6",
+        "edge:94e57e6d5137555db0f4951015219ecd",
+        "edge:cff87cb8e345595e9935e24be7dc6e52",
+        "edge:5e84d471bcea5d31a450eb12258ef57d"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::purchase_location::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::purchase_platform::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "purchase_platform",
+      "definition": "The entity or channel through which a purchase is made; the observed example is a named service used to make the purchase.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "through Groupon"
+      ],
+      "near_miss_distinctions": [
+        "Unlike purchase_location, this points to a purchasing channel or service, not necessarily a physical place."
+      ],
+      "evidence_context_ids": [
+        "edge:57524a23d3525496b30874cd7811d731"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::purchase_platform::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::purchase_subject::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "purchase_subject",
+      "definition": "The entity that is the subject or object of a purchase, described in the example as a puppy being purchased.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "for purchase of puppy"
+      ],
+      "near_miss_distinctions": [
+        "Unlike purchase_location, this is what is purchased, not where the purchase occurs; the single example does not establish whether the label is limited to goods or includes other purchase subjects."
+      ],
+      "evidence_context_ids": [
+        "edge:dada7bfa97195ace928d2c280245a2a2"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::purchase_subject::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::purchase_target::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "purchase_target",
+      "definition": "The entity or item that is intended, specified, discussed, or sought as the object of a purchase; examples include unspecified items and things someone is told what to purchase.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "purchase some items",
+        "tell me what to purchase",
+        "the specifics of what I was to purchase"
+      ],
+      "near_miss_distinctions": [
+        "Unlike purchased_item, the examples indicate a prospective or discussed purchase target, not necessarily something already bought."
+      ],
+      "evidence_context_ids": [
+        "edge:f2819c3c59e85462828f9d16ec62ac41",
+        "edge:2961b8a1082650a1806afadd3144cb46",
+        "edge:05c37c575ff358e9974704e1f0aaa642",
+        "edge:463797de72885742ae32e7c7bd485b73",
+        "edge:20f9551264ca5decb8567e2e12886eb7"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::purchase_target::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::purchase_to_be_observed::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "purchase_to_be_observed",
+      "definition": "The purchase event or purchase-related entity that is to be observed; the available evidence only identifies it as “the purchase.”",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the purchase"
+      ],
+      "near_miss_distinctions": [
+        "The evidence does not show an item being purchased or a location; it refers to the purchase itself, so the more specific scope is uncertain."
+      ],
+      "evidence_context_ids": [
+        "edge:95761431608e594e87cf4812a3650857"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::purchase_to_be_observed::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::purchase_to_be_refunded::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "purchase_to_be_refunded",
+      "definition": "The entity or value associated with a purchase for which a refund is sought; the example identifies the amount paid, rather than a specific purchased item.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "for the amount i paid"
+      ],
+      "near_miss_distinctions": [
+        "Unlike purchased_item, the example concerns the amount paid in connection with the purchase, not the purchased goods themselves."
+      ],
+      "evidence_context_ids": [
+        "edge:eba29b1c208554368539482a05dd938f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::purchase_to_be_refunded::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::purchased::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "purchased",
+      "definition": "The entity acquired through the purchase event; the example is a puppy.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Bought a puppy"
+      ],
+      "near_miss_distinctions": [
+        "This labels what was bought, not the purchaser or the place of purchase; only one example is available."
+      ],
+      "evidence_context_ids": [
+        "edge:8f2df35f3cf15d3e83e7b64a641c90d1"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::purchased::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::purchased_animals::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "purchased_animals",
+      "definition": "The animal or animals acquired in a purchase; the example describes purchasing three dogs.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "purchased 3 dogs online"
+      ],
+      "near_miss_distinctions": [
+        "Unlike purchased_goods or purchased_item, the label is specifically applied to animals in the observed example."
+      ],
+      "evidence_context_ids": [
+        "edge:6ca582b0eeb35309a1c59be7bdf3d230"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::purchased_animals::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::purchased_goods::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "purchased_goods",
+      "definition": "The goods or items associated with the purchase event; the sole excerpt refers generally to items.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "with of items"
+      ],
+      "near_miss_distinctions": [
+        "The excerpt is fragmentary and does not establish a narrower distinction from purchased_item or purchased_products."
+      ],
+      "evidence_context_ids": [
+        "edge:80aee5f47e2c5352a14e3b3919bcfd0a"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::purchased_goods::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::purchased_item::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "purchased_item",
+      "definition": "The item or items bought in a purchase event, including goods, tickets, gift cards, clothing, and other purchasable things shown in the examples.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I purchased 2 products",
+        "two tickets",
+        "I bought an item",
+        "a pair of shoes",
+        "Amazon gift cards"
+      ],
+      "near_miss_distinctions": [
+        "Unlike purchaser, this is the object bought rather than the buying participant; the examples overlap in broad scope with purchased_goods and purchased_product."
+      ],
+      "evidence_context_ids": [
+        "edge:e1336c590a23567dbc0ea6f00c68129a",
+        "edge:b3956b59a91355158b8bc15e51e2e50e",
+        "edge:657a7e6fad205e9fa078cf4c4311e514",
+        "edge:f64c4cab56bd599494620ce1c2868f09",
+        "edge:6165ff9731b95556ba9b9c9baef2f41e",
+        "edge:6bf62e9d2c6e52dc82a8986b26c7e4f9",
+        "edge:9ed740bd759453ca89681a8b4c3cf81b",
+        "edge:d2ec8e9810c6532a89fbaf87808deec1"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::purchased_item::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::purchased_product::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "purchased_product",
+      "definition": "The product or product-like entity acquired or represented as acquired in a purchase, including a subscription, sample, or other product described in the examples.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Purchased Radiant Revive skin care products",
+        "purchasing the webroot subscription",
+        "a sample of a product",
+        "the product"
+      ],
+      "near_miss_distinctions": [
+        "Unlike purchased_item, which is evidenced for a wider range of things such as tickets and shoes, this label is used for products or product-like offerings; the examples do not establish an absolute boundary."
+      ],
+      "evidence_context_ids": [
+        "edge:831b67a53ab55d47829e8c166e6f5b51",
+        "edge:18e3e2836b7d5e728d97d85c44c32480",
+        "edge:5af7b50267675daf93e2e5b6e2b8936a",
+        "edge:b0e6d7e46d7e5bad814ce018a4c93b13",
+        "edge:66acd32b319058818158c4d59d7dcd0f",
+        "edge:bec7df7f32ce586caaf56ecdfbb0877e",
+        "edge:962cfccf014f5eaf8a842720c5a4c3cc",
+        "edge:428eef31d9ad5771a32a1ee1dd16cdb4"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::purchased_product::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::purchased_products::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "purchased_products",
+      "definition": "The products bought in a purchase event; the example describes two additional products and their approximate price.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "two more products for approximately $45"
+      ],
+      "near_miss_distinctions": [
+        "The plural label indicates multiple purchased products in the observed example; the evidence is insufficient to distinguish its scope sharply from purchased_product."
+      ],
+      "evidence_context_ids": [
+        "edge:3c95400793d0510cb4d6603ce2a3183e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::purchased_products::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::purchaser::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "purchaser",
+      "definition": "The entity represented as carrying out, intending, or arranging the purchase, including a person or consumer who purchases, orders, or places an order.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I purchased",
+        "I ordered",
+        "for the consumer to purchase software",
+        "I placed an order"
+      ],
+      "near_miss_distinctions": [
+        "Unlike purchased_item, this is the participant who buys or orders rather than the object acquired; some excerpts use pronouns or actions without naming the entity, so the exact argument is not always explicit."
+      ],
+      "evidence_context_ids": [
+        "edge:40c82f94a9675a47ad3c5fffed45dd6a",
+        "edge:645e7788e0bd5768b5d5b66eff511734",
+        "edge:059c29afb24a5525a0729221587bc442",
+        "edge:794355ea80d2591d8d5abbe12923ac11",
+        "edge:b2dc5186e4175067b4f9b78ed089a161",
+        "edge:af05c07679cd5f94897b1a93df0ee4e5",
+        "edge:03379f5f8f65539c8efc6bf76f9c173c",
+        "edge:ddbc4834ecd75ba8a957fed49824e729"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::purchaser::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::purchaser_and_shipper::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "purchaser_and_shipper",
+      "definition": "An entity associated with both purchasing and shipping the required items; the one example explicitly mentions purchasing but does not independently demonstrate the shipping part of the label.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "you will purchase the required items"
+      ],
+      "near_miss_distinctions": [
+        "Unlike purchaser, the label also asserts a shipper role, but that component is not visible in the supplied excerpt."
+      ],
+      "evidence_context_ids": [
+        "edge:ea806dbfa9275870bfe05a88606d182d"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::purchaser_and_shipper::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::purchasing_interface::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "purchasing_interface",
+      "definition": "The entity providing an interface through which purchasing is conducted; the example refers to a website purchasing portal.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the website purchasing portal"
+      ],
+      "near_miss_distinctions": [
+        "Unlike purchase_location, this is an interface or portal for conducting a purchase, not necessarily the place where the transaction occurs."
+      ],
+      "evidence_context_ids": [
+        "edge:3a492680ae825e31988f9bb6c36d2744"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::purchasing_interface::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::purported_assignment::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "purported_assignment",
+      "definition": "An assignment or role that is represented as being offered or assigned in the event, though its authenticity is not established; the example mentions a Walmart Secret Shopper position.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "for a Walmart Secret Shopper"
+      ],
+      "near_miss_distinctions": [
+        "Unlike purported_employer, this points to the claimed assignment or job role rather than the organization represented as employing someone."
+      ],
+      "evidence_context_ids": [
+        "edge:71a5b7eaee4058dfb2cabaa5a93b3764"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::purported_assignment::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::purported_associated_organization::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "purported_associated_organization",
+      "definition": "An organization represented as being associated with the event or its participants; the excerpt says the person was working with Amazon, without verifying that association.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "working with Amazon"
+      ],
+      "near_miss_distinctions": [
+        "Unlike purported_employer, the example indicates an association with an organization but does not specifically establish an employment relationship."
+      ],
+      "evidence_context_ids": [
+        "edge:ddb2e0d285a053f684c16eaf22ee56e0"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::purported_associated_organization::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::purported_award::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "purported_award",
+      "definition": "An award or award amount represented as being associated with the event; the example is a claimed monetary amount.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "$4.5 Million"
+      ],
+      "near_miss_distinctions": [
+        "Unlike purported_prize, the example labels an award amount without evidence that it is specifically a contest or sweepstakes prize."
+      ],
+      "evidence_context_ids": [
+        "edge:0dc80eb05e8c56d798a9300c176d7a6f"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::purported_award::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::purported_beneficiary::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "purported_beneficiary",
+      "definition": "The person or group represented as benefiting from an event or action, such as receiving donations, gifts, or assistance; the claimed beneficiary status is not independently verified.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "donating medical equipment to the kids at Foster homes",
+        "shipping gift items to foster homes",
+        "for the supposedly ailing grandmother",
+        "make it up to the foster children"
+      ],
+      "near_miss_distinctions": [
+        "Unlike purported_recipient, which is evidenced by a check being sent, this label is applied to people or groups described as benefiting from donations or assistance; the examples may overlap in ordinary usage."
+      ],
+      "evidence_context_ids": [
+        "edge:41e6ab624a3e5c7ca4763f2b155466ec",
+        "edge:5e79dbeeb1af59439224b03f00632f81",
+        "edge:07a9f41908795b0aa3965122aded2785",
+        "edge:9fdb483502525498b12692f24f5eadeb",
+        "edge:1271781a1f85552ab3737e1a5d54ce16",
+        "edge:d76f7a73b3ef53f8beb614238170a4af"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::purported_beneficiary::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::purported_business::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "purported_business",
+      "definition": "An entity represented as a business involved in the event; the only excerpt is an observation about a website and does not clearly identify the business argument.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "The website is all over the place."
+      ],
+      "near_miss_distinctions": [
+        "The example does not provide a clear business entity or relation, so a more specific distinction from other purported organization roles cannot be established."
+      ],
+      "evidence_context_ids": [
+        "edge:55912ef37fd151cab65371e79136c586"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::purported_business::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::purported_contact::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "purported_contact",
+      "definition": "An entity represented as a contact or person associated with the event; the fragment refers to an alleged action by a cousin of the speaker's wife, but does not fully establish the contact relationship.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "allegedly\" by a cousin of my wife"
+      ],
+      "near_miss_distinctions": [
+        "Unlike purported_associated_organization, the fragment appears to concern a person rather than an organization; the single incomplete excerpt leaves the exact role unclear."
+      ],
+      "evidence_context_ids": [
+        "edge:cc31cf7e57175f44a71e333fce29aeb3"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::purported_contact::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::purported_creditor::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "purported_creditor",
+      "definition": "The entity represented as being owed money or as the party to whom money is owed; the excerpts refer to a client and to “them,” without independently establishing the debt or creditor status.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "owed to the client he is representing",
+        "owed them money"
+      ],
+      "near_miss_distinctions": [
+        "Unlike purported_payee, this identifies the claimed creditor in an owing relationship, not simply the recipient of a particular payment."
+      ],
+      "evidence_context_ids": [
+        "edge:f49c243b52295f3eac4515605571d442",
+        "edge:64db8ef9a92c52d8b91658ef60965134"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::purported_creditor::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::purported_delivery_service::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "purported_delivery_service",
+      "definition": "An entity represented as a delivery or shipping service; the example mentions UPS information, without confirming that the service is genuinely involved.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "ups info"
+      ],
+      "near_miss_distinctions": [
+        "Unlike purported_provider, this is specifically framed as a delivery service rather than a general provider of goods, funds, or reimbursement."
+      ],
+      "evidence_context_ids": [
+        "edge:aece26abf6df5bea916742f3c459b66e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::purported_delivery_service::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::purported_department::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "purported_department",
+      "definition": "An entity represented as a department or office associated with an organization or event; the example is a named Facebook department desk and office address, not verified as genuine.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Facebook Department Desk Office Washington DC United States of America"
+      ],
+      "near_miss_distinctions": [
+        "Unlike purported_associated_organization, this labels a purported department or office rather than the organization as a whole."
+      ],
+      "evidence_context_ids": [
+        "edge:4e31e97911d451fc94bf3b49022fc0bd"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::purported_department::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::purported_employee::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "purported_employee",
+      "definition": "An entity represented as an employee of an organization; the example is a first-person claim of being a Hyatt employee, without verification.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I was a Hyatt employee"
+      ],
+      "near_miss_distinctions": [
+        "Unlike purported_employer, this is the alleged worker, not the organization said to employ them."
+      ],
+      "evidence_context_ids": [
+        "edge:04aa38574305530e93b3fb305711383e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::purported_employee::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::purported_employer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "purported_employer",
+      "definition": "The organization represented as offering employment, employing someone, or being the company for a job; some excerpts mention employment offers or applications, while others only indirectly refer to payment or reimbursement connected to the supposed work.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "we will offer you the actual position of a Manager in our company",
+        "employment with ME Company.",
+        "Thanks for applying for Tangshan Jidong Cement Ltd."
+      ],
+      "near_miss_distinctions": [
+        "Unlike purported_employee, this is the alleged employing organization rather than the worker; some supplied excerpts do not clearly identify an employer, so those instances do not support a narrower interpretation."
+      ],
+      "evidence_context_ids": [
+        "edge:b4603331ad8056fead451c53333082b7",
+        "edge:14ddc96eb49554cbbc6604768dd4a154",
+        "edge:3f5bb80b97955e0488b4ed2e18caac0f",
+        "edge:bce72cdcd711586c9372cfaacf8a96ff",
+        "edge:b2f5c2cc18e051678544efa0e1faa0cc",
+        "edge:bb010639599c5552bea5da03d9f39d53",
+        "edge:dc8978574cee5f92a8f00ff78f3677d0",
+        "edge:6f607454ba6c5d8189fa89e9d0f28991"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::purported_employer::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::purported_escrow_service::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "purported_escrow_service",
+      "definition": "An entity represented as providing escrow services in connection with the event; the example names a purported escrow service without establishing that it is legitimate or involved.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "an escrow service called Insurexvo Trading Company"
+      ],
+      "near_miss_distinctions": [
+        "Unlike purported_delivery_service, this is specifically identified as an escrow service rather than a shipping service."
+      ],
+      "evidence_context_ids": [
+        "edge:db3d6eeab1285239a0c5b0f50b554bcd"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::purported_escrow_service::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::purported_grant_recipient::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "purported_grant_recipient",
+      "definition": "The entity represented as receiving or winning a grant; the example mentions a statement that someone won a grant but does not identify the recipient clearly.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "stating she won a grant"
+      ],
+      "near_miss_distinctions": [
+        "Unlike purported_beneficiary, this is specifically associated with a claimed grant, though the example does not establish whether the named or implied person is the recipient."
+      ],
+      "evidence_context_ids": [
+        "edge:132238e49a5a51469c6151d4030b0f2e"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::purported_grant_recipient::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::purported_identity::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "purported_identity",
+      "definition": "An entity or identity under which someone or something is represented as acting; the example describes acting under the guise of Yellow Pages, without verifying that identity.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "under the guise of Yellow Pages"
+      ],
+      "near_miss_distinctions": [
+        "Unlike purported_listing_identity, this evidence concerns a broader claimed identity rather than specifically the identity of a listing."
+      ],
+      "evidence_context_ids": [
+        "edge:55d97e2894625bd685495b4850376944"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::purported_identity::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::purported_issuer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "purported_issuer",
+      "definition": "The entity represented as issuing or authorizing something in the event; the example attributes an unspecified matter to a judge, with the issuer relation only weakly indicated.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "by some Judge name I could not understand"
+      ],
+      "near_miss_distinctions": [
+        "Unlike purported_provider, this label implies issuance or authorization, but the supplied fragment does not identify what was issued."
+      ],
+      "evidence_context_ids": [
+        "edge:3e324bc75f375d349164379300b15add"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::purported_issuer::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::purported_lister::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "purported_lister",
+      "definition": "The entity represented as creating or maintaining a listing; the excerpt refers to a scammer's separate Craigslist listing but does not clearly identify the specific lister argument.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "The scammer has a completely different listing on Craigslist"
+      ],
+      "near_miss_distinctions": [
+        "Unlike purported_listing_identity, this concerns the alleged person or entity behind a listing, not the identity or guise of the listing itself."
+      ],
+      "evidence_context_ids": [
+        "edge:fc47bd5ab2c555e0a062a13142d6644b"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::purported_lister::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::purported_listing_identity::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "purported_listing_identity",
+      "definition": "The identity or representation under which a listing is presented; the example says a listing was made under the guise of Yellow Pages online, without verifying that affiliation.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "under the guise of listing them on Yellow Pages online"
+      ],
+      "near_miss_distinctions": [
+        "Unlike purported_lister, this refers to the claimed identity or guise of the listing rather than the entity that created it."
+      ],
+      "evidence_context_ids": [
+        "edge:d7c2e4c9be97591f9c0fbe27549279f4"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::purported_listing_identity::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::purported_offeror::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "purported_offeror",
+      "definition": "The entity represented as making or extending an offer; the available excerpt describes attempts to contact someone about work-from-home employment but does not clearly state an offer.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "trying to contact me since last attempt one week ago to work from home"
+      ],
+      "near_miss_distinctions": [
+        "Unlike purported_employer, this would identify the party making an offer, but the excerpt does not establish whether that party is also the employer."
+      ],
+      "evidence_context_ids": [
+        "edge:8143a2af332f57a9a94be11af6f9808e"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::purported_offeror::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::purported_outcome::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "purported_outcome",
+      "definition": "An entity or result represented as the outcome of an event; the example refers to receiving a copy of a new deed, but does not make the relation to an outcome fully clear.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "receive a copy of our new deed"
+      ],
+      "near_miss_distinctions": [
+        "Unlike purported_prize, the example does not describe a prize or award; the exact outcome relation remains unclear."
+      ],
+      "evidence_context_ids": [
+        "edge:40b9e83b4c5255ec85c285cbce084a30"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::purported_outcome::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::purported_owner::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "purported_owner",
+      "definition": "An entity represented as owning an item; the example refers to a deceased father's van, without clarifying whether the father or another party is the argument.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "her deceased father's van"
+      ],
+      "near_miss_distinctions": [
+        "Unlike purported_owner_claimed_fake, this example mentions a possession without explicitly asserting that the owner's identity or claim is fake."
+      ],
+      "evidence_context_ids": [
+        "edge:d88a7e5821f3592796fef254f908c0bb"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::purported_owner::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::purported_owner_claimed_fake::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "purported_owner_claimed_fake",
+      "definition": "An entity represented as an owner whose ownership identity or claim is explicitly described as fake; the example says the “owner” is fake.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the \"owner\" is fake"
+      ],
+      "near_miss_distinctions": [
+        "Unlike purported_owner, the supplied evidence explicitly casts doubt on or rejects the claimed owner's authenticity."
+      ],
+      "evidence_context_ids": [
+        "edge:7439b204a5e35e7888434d8c45d41413"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::purported_owner_claimed_fake::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::purported_payee::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "purported_payee",
+      "definition": "The entity represented as the recipient of a payment; the excerpt refers to sending money to “them,” without independently establishing the recipient's identity or legitimacy.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "send them $**"
+      ],
+      "near_miss_distinctions": [
+        "Unlike purported_payer, this is the claimed recipient of money rather than the party expected to pay it; unlike purported_creditor, no owing relationship is explicit."
+      ],
+      "evidence_context_ids": [
+        "edge:c2b236c298395d328b334b9319e93e00"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::purported_payee::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::purported_payer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "purported_payer",
+      "definition": "The entity represented as paying or expected to pay money; examples refer to a paycheck, a need to pay, or money to be sent, but do not consistently identify the payer explicitly.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Your first paycheck is $4000",
+        "I needed to pay",
+        "we need to send them"
+      ],
+      "near_miss_distinctions": [
+        "Unlike purported_payee, this is the party represented as providing or owing the payment rather than receiving it; some excerpts are too fragmentary to determine the participant confidently."
+      ],
+      "evidence_context_ids": [
+        "edge:eb60a91d123c5592bec02287faba2dc3",
+        "edge:4a9cd983599e5bcfa448f0648ab8ed43",
+        "edge:d5a458e255645c95a8ae250a60698239"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::purported_payer::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::purported_prize::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "purported_prize",
+      "definition": "The money, goods, or other reward represented as a prize in an event such as a sweepstakes or contest; the examples include cash amounts and a Mercedes, without verifying that the prize is real.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "2.5 million dollars",
+        "a new Mercedes",
+        "millions in the sweepstakes",
+        "I won 500,000"
+      ],
+      "near_miss_distinctions": [
+        "Unlike purported_award, the examples specifically connect the entity to a prize or sweepstakes; unlike purported_prize_recipient, this is the claimed reward rather than the alleged recipient."
+      ],
+      "evidence_context_ids": [
+        "edge:57ddec3b582551148cc8a19166d0c709",
+        "edge:1f2213bc9125591889143b32dacb4d15",
+        "edge:452ab3cc3fc454fe950bde72bea1efed",
+        "edge:38f852187733501b84aa882b72cccc6f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::purported_prize::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::purported_prize_recipient::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "purported_prize_recipient",
+      "definition": "The entity represented as entitled to or receiving a prize; the example says “you” are entitled to a monetary sum, without verifying the entitlement.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "you are entitled to the sum of $500,000"
+      ],
+      "near_miss_distinctions": [
+        "Unlike purported_prize, this is the alleged recipient rather than the prize itself; unlike purported_recipient, the claimed transfer is specifically framed as a prize."
+      ],
+      "evidence_context_ids": [
+        "edge:fe2bae1d051c550cafbe6800c2d3f337"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::purported_prize_recipient::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::purported_program::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "purported_program",
+      "definition": "A program or scheme represented as associated with the event; examples mention Government Grants, a grant, and an unclear reference to bringing money, so the scope is not entirely consistent.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the Government Grants",
+        "the grant is to help folks",
+        "bringing your money"
+      ],
+      "near_miss_distinctions": [
+        "Unlike purported_grant_recipient, this points to the purported program itself rather than the person represented as receiving a grant."
+      ],
+      "evidence_context_ids": [
+        "edge:0fffa922dbc353b797e942da364609bc",
+        "edge:2ee16997991b58de8b4adac691ca5420",
+        "edge:c76527f0ba785c6aa82aeb3d6c45580d"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::purported_program::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::purported_provider::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "purported_provider",
+      "definition": "An entity represented as supplying a good, service, card, or reimbursement in connection with the event; the examples mention providing a company credit card and reimbursing expenses.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "You would then receive a company credit card",
+        "ME Company will reimburse them"
+      ],
+      "near_miss_distinctions": [
+        "Unlike purported_delivery_service or purported_escrow_service, this label is not limited by the examples to a particular service type; unlike purported_payer, it emphasizes provision of something to another party."
+      ],
+      "evidence_context_ids": [
+        "edge:8b2ba44ac71d5f4fb9692076b16c6e7e",
+        "edge:b5af26108d2154398d1c82038810b782"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::purported_provider::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::purported_purchaser::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "purported_purchaser",
+      "definition": "The entity represented as making a purchase; the only example refers to “his purchase” and does not clearly establish the purchaser argument or whether the purchase occurred.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "his purchase"
+      ],
+      "near_miss_distinctions": [
+        "Unlike purchaser, this label marks the purchaser as purported or unverified; the example itself is ambiguous about which entity is the purchaser."
+      ],
+      "evidence_context_ids": [
+        "edge:a593efe0f1c25ad380a3b3e3c9f0f135"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::purported_purchaser::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::purported_recipient::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "purported_recipient",
+      "definition": "The entity represented as receiving a payment or other transferred item; the example mentions an enclosed check but does not identify its recipient in the excerpt.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Enclosed is a check in the amount of $7,955.75"
+      ],
+      "near_miss_distinctions": [
+        "Unlike purported_payee, the observed label does not specifically limit the recipient to a payment payee, although the example involves a check; unlike purported_prize_recipient, no prize is indicated."
+      ],
+      "evidence_context_ids": [
+        "edge:00055cda41d152829dbc5bb2a851cfa9"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::purported_recipient::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::purported_requiring_entity::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "purported_requiring_entity",
+      "definition": "The entity represented as requiring something in connection with the event; the examples say a requirement is imposed by an international Sweepstakes, without establishing the legitimacy or precise requirement.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "required by the international Sweepstakes"
+      ],
+      "near_miss_distinctions": [
+        "Unlike purported_program, this label concerns the entity represented as imposing a requirement, rather than the program itself; repeated excerpts do not add further scope."
+      ],
+      "evidence_context_ids": [
+        "edge:c921447953715e31b7d3da97be648cf4",
+        "edge:2645a97b00e7596794a51e5837d0eb24"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::purported_requiring_entity::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::purported_seller::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "purported_seller",
+      "definition": "The entity represented as trying to sell something; the excerpt describes someone claiming to be Maria Barrette and trying to sell, without verifying the seller's identity or role.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "claiming to be Maria Barrette trying to sell"
+      ],
+      "near_miss_distinctions": [
+        "Unlike purported_purchaser, this is the claimed selling party rather than the buyer; unlike purported_lister, the example specifically concerns attempting to sell."
+      ],
+      "evidence_context_ids": [
+        "edge:4ed1aba4651a56d1a8cb39897ac4042b"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::purported_seller::Event>Entity"
+    }
+  ]
+}

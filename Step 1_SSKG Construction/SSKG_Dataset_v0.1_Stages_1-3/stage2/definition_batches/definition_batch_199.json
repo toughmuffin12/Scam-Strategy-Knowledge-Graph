@@ -1,0 +1,1394 @@
+{
+  "definitions": [
+    {
+      "definition_id": "semantic_role::number_called::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "number_called",
+      "definition": "Entity phone number that is actually called in the event; distinct from a number merely intended for a future call or mentioned as contact information.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I called the phone number."
+      ],
+      "near_miss_distinctions": [
+        "Unlike number_to_call or number_to_be_called, this denotes a number called, not just one proposed for calling."
+      ],
+      "evidence_context_ids": [
+        "edge:82d1db280ccf5bf0be9cec8ed5fc2fe5",
+        "edge:a1be27b9c94555cebcdf26de46dc9625",
+        "edge:65e5c94ba16e5c74987966efd17c4677",
+        "edge:fcb1345f40fc5c789761ba12627bfdc0",
+        "edge:e8b193c78a545df1b8c31b3a0b954607",
+        "edge:6b633eba6edf58a6b0fe0a8653504045",
+        "edge:57a8807e6fd85a8cb73d09b166cf55c4",
+        "edge:b5298df9b2e059688282a203d38145ee"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::number_called::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::number_checked::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "number_checked",
+      "definition": "Phone number whose validity, identity, or behavior is examined during the event; the evidence includes checking whether a number is fake or valid.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the number is a fake, just goes to a fast busy",
+        "5140 is not a valid # for them"
+      ],
+      "near_miss_distinctions": [
+        "Checking a number is distinct from calling or dialing it; the limited examples do not specify a single checking method."
+      ],
+      "evidence_context_ids": [
+        "edge:3738d794711e57a39a41b41a80ad1af7",
+        "edge:b8027eb13eef50638295e5cee33013ff",
+        "edge:c3b98bc2e87e57e3a80056a3588f046d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::number_checked::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::number_dialed::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "number_dialed",
+      "definition": "Phone number entered or dialed as part of the event. The sole evidence refers to a number left by someone, so the precise action associated with this role is uncertain.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the number that they left back"
+      ],
+      "near_miss_distinctions": [
+        "The example does not establish whether this means a number actually dialed or merely the number available to dial; do not equate it automatically with number_called."
+      ],
+      "evidence_context_ids": [
+        "edge:041f3956cbdc52b1a7abe0c28a67c4db"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::number_dialed::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::number_found::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "number_found",
+      "definition": "Phone number discovered or located in the event; the evidence identifies a support number but does not show the finding action in detail.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a support number"
+      ],
+      "near_miss_distinctions": [
+        "Finding a number is distinct from providing or calling it; the single excerpt leaves the exact discovery circumstances unspecified."
+      ],
+      "evidence_context_ids": [
+        "edge:5a89ff04422154cc8200ece4daec5c3d"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::number_found::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::number_in_state::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "number_in_state",
+      "definition": "Phone number described as being in a particular condition or operational state in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the number is out of service"
+      ],
+      "near_miss_distinctions": [
+        "This concerns the number's state, not an action performed on it."
+      ],
+      "evidence_context_ids": [
+        "edge:e6a3ebb3eb7a50fabfabbda1663d99c8"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::number_in_state::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::number_in_text::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "number_in_text",
+      "definition": "Phone number included in written or textual content associated with the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Call me @ 202-754-9239"
+      ],
+      "near_miss_distinctions": [
+        "The role concerns a number appearing in text, not necessarily a number used to call or text."
+      ],
+      "evidence_context_ids": [
+        "edge:d2ffaebb1133576185579b1b9347bc55"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::number_in_text::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::number_left::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "number_left",
+      "definition": "Phone number someone left or supplied as a callback/contact detail in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the number that they left back"
+      ],
+      "near_miss_distinctions": [
+        "Unlike number_called, the example concerns leaving a number rather than calling it."
+      ],
+      "evidence_context_ids": [
+        "edge:44c48a00938751038bdb43541aa42993"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::number_left::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::number_listed_by::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "number_listed_by",
+      "definition": "Entity or source that lists a phone number in the event; the excerpt points to a website, but does not show the number itself.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "their website"
+      ],
+      "near_miss_distinctions": [
+        "This is about who or what lists the number, not where it is listed."
+      ],
+      "evidence_context_ids": [
+        "edge:acbdfda7c8275de9831f0cbcf80363b1"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::number_listed_by::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::number_listed_on::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "number_listed_on",
+      "definition": "Entity or medium on which a phone number is listed or appears, such as a website or statement.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the phone number on the web site",
+        "which appeared on credit card statement"
+      ],
+      "near_miss_distinctions": [
+        "Unlike number_listed_by, this identifies the listing location or medium rather than the party that lists the number."
+      ],
+      "evidence_context_ids": [
+        "edge:50c845dddca650dbadab012b5fe4bd63",
+        "edge:419af8da4f1359778a11f3ecdd3084f7"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::number_listed_on::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::number_looked_up::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "number_looked_up",
+      "definition": "Phone number sought or consulted through a lookup during the event; the excerpt identifies the number but gives little detail about the lookup.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the phone number"
+      ],
+      "near_miss_distinctions": [
+        "Looking up a number is distinct from checking its validity, though the one excerpt does not reveal the method."
+      ],
+      "evidence_context_ids": [
+        "edge:e17eeb2da12c5c3ab4f74b9ed0fc0e72"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::number_looked_up::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::number_not_called::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "number_not_called",
+      "definition": "Phone number that was not called during the event, as expressed by a negated call action.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I did not call it back"
+      ],
+      "near_miss_distinctions": [
+        "The label records non-occurrence of calling; number_not_called_back specifically emphasizes not returning a call."
+      ],
+      "evidence_context_ids": [
+        "edge:33a5495c71395e50a08be6696f0ed054"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::number_not_called::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::number_not_called_back::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "number_not_called_back",
+      "definition": "Phone number that was not called back or returned to in the event; the excerpt is fragmentary.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the number back"
+      ],
+      "near_miss_distinctions": [
+        "This is narrower than number_not_called: it implies a callback/return call, although the available wording does not fully establish the negation context."
+      ],
+      "evidence_context_ids": [
+        "edge:6c41d4c7533a585386aaf7ad8d5fa0f4"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::number_not_called_back::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::number_owner::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "number_owner",
+      "definition": "Person or organization identified as owning or being associated with the phone number in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "their number",
+        "his number"
+      ],
+      "near_miss_distinctions": [
+        "Ownership or association is distinct from the party that provides or lists the number."
+      ],
+      "evidence_context_ids": [
+        "edge:546a9876a0ef5344aca2aa0e94a5bfc5",
+        "edge:c4b3446625b158c0bef96b8335633f67"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::number_owner::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::number_provided::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "number_provided",
+      "definition": "Phone number supplied, stated, or made available in the event, either as contact information or by another participant.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Number to reach us is 713-304-9313",
+        "a number she gave me"
+      ],
+      "near_miss_distinctions": [
+        "Providing a number is distinct from the recipient who can be reached at it and from its source/provider."
+      ],
+      "evidence_context_ids": [
+        "edge:d5aa786b35ae5b6c831649ba2b22bf8a",
+        "edge:3af927b8a948580abaf1c3afffcf6685",
+        "edge:89597859725b53188ad0dc2fa3cabfc3"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::number_provided::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::number_recipient::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "number_recipient",
+      "definition": "Person or organization reachable at the phone number in the event; evidence phrases this as the entity to reach.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Number to reach us is 713-304-9313"
+      ],
+      "near_miss_distinctions": [
+        "The recipient is the endpoint reached by calling, not the number itself or the party providing the number."
+      ],
+      "evidence_context_ids": [
+        "edge:d46adfc66e46525dbf5e194d70541896"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::number_recipient::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::number_referred_to::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "number_referred_to",
+      "definition": "Phone number mentioned or referred to in the event, including a number that appeared on a phone.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "what number came up on your phone?"
+      ],
+      "near_miss_distinctions": [
+        "Mentioning or referring to a number does not entail calling or providing it."
+      ],
+      "evidence_context_ids": [
+        "edge:22e5e7a0192154689738a846de6adc9d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::number_referred_to::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::number_reported::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "number_reported",
+      "definition": "Phone number that is reported or has been reported in connection with the event; the excerpt does not make clear who reports it or what is reported about it.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "it's been reported before"
+      ],
+      "near_miss_distinctions": [
+        "Unlike number_reported_nonexistent, this label does not specify that the number does not exist."
+      ],
+      "evidence_context_ids": [
+        "edge:1c287f77af375c68b701dfc51f2ebf95"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::number_reported::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::number_reported_nonexistent::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "number_reported_nonexistent",
+      "definition": "Phone number described as nonexistent in a reporting or account of the event; excerpts mention numbers someone called from or gave, without clearly stating the nonexistence claim.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the number that she called from",
+        "the number she gave me"
+      ],
+      "near_miss_distinctions": [
+        "The label suggests a nonexistence status, but the evidence excerpts alone do not establish it; do not reduce it to any merely reported number."
+      ],
+      "evidence_context_ids": [
+        "edge:c85adcb0c8a758b3abce1b35087171bd",
+        "edge:4ef1e94b37495f45b7386eb989ea45dc"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::number_reported_nonexistent::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::number_source::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "number_source",
+      "definition": "Person, organization, or reference from which a phone number originates or is obtained, including a number listed on a website.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "he did eventually gave me the number & it was correct",
+        "the contact number listed on their website"
+      ],
+      "near_miss_distinctions": [
+        "The source is where or from whom the number comes, distinct from the number's owner or the person it reaches."
+      ],
+      "evidence_context_ids": [
+        "edge:19e9ae55fd3f57ecbcdec4a21224b20c",
+        "edge:83c96d37dd6952b9b796fa50dbb95919"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::number_source::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::number_to_be_called::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "number_to_be_called",
+      "definition": "Phone number designated as a prospective target of a call in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "another phone number to call"
+      ],
+      "near_miss_distinctions": [
+        "This is a prospective call target, unlike number_called, which is actually called."
+      ],
+      "evidence_context_ids": [
+        "edge:47652a702bdc5c4998ec4636e4883486"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::number_to_be_called::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::number_to_be_removed::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "number_to_be_removed",
+      "definition": "Phone number whose removal from a list or service is requested or intended in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "remove my number from all call lists"
+      ],
+      "near_miss_distinctions": [
+        "This is a number targeted for removal, not one already confirmed removed."
+      ],
+      "evidence_context_ids": [
+        "edge:fa88e76257785ce78b00a5a14a7e70ff",
+        "edge:6745eb3d8d9c576cb3c48b4a4b80c93a"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::number_to_be_removed::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::number_to_call::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "number_to_call",
+      "definition": "Phone number presented or specified as the target for a call in the event, whether an instruction or contact detail; evidence includes explicit numbers and references to a number someone called.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "call this number 2059005002",
+        "call 1-888-780-0407"
+      ],
+      "near_miss_distinctions": [
+        "A call target need not have been called; number_called denotes an actually called number."
+      ],
+      "evidence_context_ids": [
+        "edge:a51bca676d635cdb80143bb80aedab52",
+        "edge:e5c2db3288095ba4bd2019364b11f64b",
+        "edge:e147367f74c159fbbf999fb587ebb9b0",
+        "edge:006a473284505cd08936ac53b0139101",
+        "edge:7eee33b6b54755b3b2f473662e88ef04",
+        "edge:e3035b521bdc5a3c98d5ebf3955b9b1c",
+        "edge:37b051169ec15714ac0e55ecc6bf57d2",
+        "edge:61c0456bf1775db594da9ab2c579d962"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::number_to_call::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::number_to_refer_to::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "number_to_refer_to",
+      "definition": "Phone number designated as one to refer to, cite, or use as a reference in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "refer to this number 210-405-8433"
+      ],
+      "near_miss_distinctions": [
+        "Referring to a number does not entail calling it."
+      ],
+      "evidence_context_ids": [
+        "edge:7b0e2dc5f973567a9e47e52b33c6f900"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::number_to_refer_to::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::number_to_text::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "number_to_text",
+      "definition": "Phone number identified as the destination for a text message in the event; excerpts identify the number but do not show the texting action itself.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "this number 831-274-4245",
+        "phone number 240-560-2218"
+      ],
+      "near_miss_distinctions": [
+        "A text-message destination is distinct from a number appearing in text or one designated for a voice call."
+      ],
+      "evidence_context_ids": [
+        "edge:40e441116f7456e1b55df579462da015",
+        "edge:34c0d4f2afe25f03834bcaf252007d3c"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::number_to_text::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::number_under_assessment::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "number_under_assessment",
+      "definition": "Number being evaluated or assessed in the event; the example is an invoice number described as inconsistent.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the invoice number is inconsistent in the email"
+      ],
+      "near_miss_distinctions": [
+        "This is the item being assessed, not necessarily a phone number; evidence supports numbers more generally."
+      ],
+      "evidence_context_ids": [
+        "edge:60f2b0de3dc65dc8a232b1ffa08d2d53"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::number_under_assessment::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::number_under_suspicion::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "number_under_suspicion",
+      "definition": "Phone number regarded as potentially suspicious or associated with suspected scam activity in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "The phone number could have been one of the latest in phone scammer trends as well."
+      ],
+      "near_miss_distinctions": [
+        "Suspicion is an uncertain concern, not a finding that a number is invalid or definitively fraudulent."
+      ],
+      "evidence_context_ids": [
+        "edge:e69867147af55a59ba0b3e7f7e05f8b0"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::number_under_suspicion::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::number_used::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "number_used",
+      "definition": "Phone number used by a participant or in an event, including a number used to contact someone or a number used as an identifier/location.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "using different numbers",
+        "The second number used was a New York number."
+      ],
+      "near_miss_distinctions": [
+        "The broad evidence does not establish a single kind of use; do not assume every instance is a number called."
+      ],
+      "evidence_context_ids": [
+        "edge:e9ca18f4f5e152f1a0951f22464d6270",
+        "edge:dd4856d7b3dd57cba9927c29b562ce66"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::number_used::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::number_used_as_contact::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "number_used_as_contact",
+      "definition": "Phone number presented or used as contact information for an entity in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "National Gaming Control Board phone # 855-359-8304"
+      ],
+      "near_miss_distinctions": [
+        "This specifies a contact-information function, unlike the broader number_used label."
+      ],
+      "evidence_context_ids": [
+        "edge:6fcd376a45c654cfb3648ef91754789f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::number_used_as_contact::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::numbers_from::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "numbers_from",
+      "definition": "Numbers attributed to or obtained from an entity or source in the event; the fragmentary example does not clarify the exact relation.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Walmart Gift Cards, scratch off ,photo numbers"
+      ],
+      "near_miss_distinctions": [
+        "The excerpt does not establish whether the entity is a source, owner, or category; keep the sense narrow to an association of numbers with/from it."
+      ],
+      "evidence_context_ids": [
+        "edge:961bdabffea65fd48ff351119894e809"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::numbers_from::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::numbers_given::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "numbers_given",
+      "definition": "One or more identifying or confirmation numbers supplied or stated in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the Certified number was 4336467334 and Confirmation number 3034247559"
+      ],
+      "near_miss_distinctions": [
+        "The evidence covers numbers given, not necessarily phone numbers or contact numbers."
+      ],
+      "evidence_context_ids": [
+        "edge:8a0cb88c6d755abcb1e6602a80341a88"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::numbers_given::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::object-of-prohibition::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "object-of-prohibition",
+      "definition": "Entity whose performance, provision, or occurrence is prohibited by the event or instruction.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "not give out furnaces"
+      ],
+      "near_miss_distinctions": [
+        "Unlike the general object role, this entity is specifically within a prohibition."
+      ],
+      "evidence_context_ids": [
+        "edge:8a986164b9175e6c8011c3fc1f589336"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::object-of-prohibition::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::object::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "object",
+      "definition": "Entity directly acted on, affected, handled, or otherwise involved as the object of an event; examples include a check, card, contents, email, and product.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "deposit the check",
+        "deleted the email",
+        "the product"
+      ],
+      "near_miss_distinctions": [
+        "This is a broad event-object role; more specific labels such as object_deposited or object_inspected identify a particular relation or action."
+      ],
+      "evidence_context_ids": [
+        "edge:328ecac230565b32810a1e70f63c4555",
+        "edge:916ac5faad985db883397c590dc4acd6",
+        "edge:49974e838ce25f88a99b0201d6104b4f",
+        "edge:c28af2d418d05ad08a344c857c66cbfe",
+        "edge:918d52b66a495dfda8fe2c6290969813",
+        "edge:868ec329ce4b5ad8a269a6a895b2f177",
+        "edge:cafb8541291650d9872db7c8539931b3",
+        "edge:2d84e87e698c5302b367d082b8f59dee"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::object::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::object_appearing_legitimate::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "object_appearing_legitimate",
+      "definition": "Entity that appears legitimate or genuine in an evaluation or description associated with the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the website comes off as legit"
+      ],
+      "near_miss_distinctions": [
+        "Appearing legitimate is an impression, not proof that the entity is legitimate."
+      ],
+      "evidence_context_ids": [
+        "edge:bb6e03fdccea5bc68d52c4d39012f886"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::object_appearing_legitimate::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::object_awaited::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "object_awaited",
+      "definition": "Entity expected or awaited to be received in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "wait for a check to be received"
+      ],
+      "near_miss_distinctions": [
+        "The entity is anticipated, not necessarily already received."
+      ],
+      "evidence_context_ids": [
+        "edge:ed83404717515821ac5e1fb10f02065d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::object_awaited::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::object_checked::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "object_checked",
+      "definition": "Entity examined or checked during the event; the example refers to checking a number used to text the speaker.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "on the number they used to text me from"
+      ],
+      "near_miss_distinctions": [
+        "This is specifically the item checked, distinct from the general object of an event; the example does not specify the checking procedure."
+      ],
+      "evidence_context_ids": [
+        "edge:e7257f37ada0526e832747fbcb8e1b37"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::object_checked::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::object_deposited::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "object_deposited",
+      "definition": "Entity placed into a bank or account as part of a deposit event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I received a check in the amount of $1920.50 by priority mail, that's the only reason I deposited into my bank."
+      ],
+      "near_miss_distinctions": [
+        "This identifies the deposited entity, rather than any other object involved in the broader event."
+      ],
+      "evidence_context_ids": [
+        "edge:3ec7e36517445ab09bce2a1e129f5a85"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::object_deposited::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::object_filed::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "object_filed",
+      "definition": "Entity that is filed in an administrative or formal process; the example is a complaint.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a complaint was recently filed"
+      ],
+      "near_miss_distinctions": [
+        "This is the entity submitted/filed, not the filing party or destination."
+      ],
+      "evidence_context_ids": [
+        "edge:9ce98548761a58dd8162365ac8485107"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::object_filed::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::object_found::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "object_found",
+      "definition": "Entity discovered or located by a participant in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Found the website",
+        "found my ad"
+      ],
+      "near_miss_distinctions": [
+        "Finding an entity is distinct from merely inspecting it or failing to find it."
+      ],
+      "evidence_context_ids": [
+        "edge:fcacfe0cfb8857299f92d0f5fb34fb76",
+        "edge:558fa4de5ee65e1982f1541a3493c0ce"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::object_found::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::object_inspected::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "object_inspected",
+      "definition": "Entity or contents examined or inspected during the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "inside the \"cheats"
+      ],
+      "near_miss_distinctions": [
+        "Inspection is active examination, distinct from merely finding an entity; the excerpt is fragmentary."
+      ],
+      "evidence_context_ids": [
+        "edge:28b4e59f675e530287876c8b9714f0c8"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::object_inspected::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::object_not_found::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "object_not_found",
+      "definition": "Entity sought but not located in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I couldn’t find it anywhere"
+      ],
+      "near_miss_distinctions": [
+        "This is a failed search outcome, opposite in polarity to object_found."
+      ],
+      "evidence_context_ids": [
+        "edge:66dac0e1dc1d5c55ae92090a01ef1ea9"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::object_not_found::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::object_not_sent::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "object_not_sent",
+      "definition": "Entity that was not sent by the relevant person or organization in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "it wasn’t sent from them"
+      ],
+      "near_miss_distinctions": [
+        "The label marks non-sending, not merely an object that has not yet been received."
+      ],
+      "evidence_context_ids": [
+        "edge:36e0d7faba775ba3bb51c34a9aeee760"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::object_not_sent::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::object_of_assessment::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "object_of_assessment",
+      "definition": "Entity or proposition evaluated in an assessment event, such as whether an email is legitimate.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "if this is a legit email or not"
+      ],
+      "near_miss_distinctions": [
+        "The assessed entity is distinct from the assessor and from an object merely appearing legitimate."
+      ],
+      "evidence_context_ids": [
+        "edge:c04adc5f5ddf5b7a9c07822feb2bfeff"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::object_of_assessment::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::object_of_attitude::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "object_of_attitude",
+      "definition": "Entity toward which an attitude, such as liking or love, is directed.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "loved the cat quilt"
+      ],
+      "near_miss_distinctions": [
+        "This is the target of an attitude, not necessarily the target of a transient feeling or an object of interest."
+      ],
+      "evidence_context_ids": [
+        "edge:86a9bf5f4df8500d8f4a8fb457e65e7d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::object_of_attitude::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::object_of_avoidance::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "object_of_avoidance",
+      "definition": "Entity or content that someone is urged to avoid or not be taken in by.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Please do not fall for his lies."
+      ],
+      "near_miss_distinctions": [
+        "Avoidance differs from suspicion: this label concerns avoiding or resisting the entity, not merely suspecting it."
+      ],
+      "evidence_context_ids": [
+        "edge:a9fee034416f5bbfa8f3b4a732d062d6"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::object_of_avoidance::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::object_of_belief::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "object_of_belief",
+      "definition": "Entity or proposition that is thought or believed to have a property, or is held as an idea in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "this was a valid website",
+        "a gadget I thought was cool"
+      ],
+      "near_miss_distinctions": [
+        "Belief or thought is distinct from objective verification and from a general impression."
+      ],
+      "evidence_context_ids": [
+        "edge:641eb08f07665055b0e94a1ae851eb50",
+        "edge:04d2430fa52052868acead3ea0db481e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::object_of_belief::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::object_of_concern::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "object_of_concern",
+      "definition": "Entity that is the focus of concern, attention, or worry in the event; evidence varies between people and a letter's appearance.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "these people",
+        "the letter looked very generic"
+      ],
+      "near_miss_distinctions": [
+        "Concern is broader than suspicion and does not itself entail a negative judgment; the varied excerpts leave the precise relation somewhat open."
+      ],
+      "evidence_context_ids": [
+        "edge:3d5c12beab145495bdc33703a0cb9ea1",
+        "edge:15fa39c82d1550dabec8209fb394bc8b"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::object_of_concern::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::object_of_feeling::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "object_of_feeling",
+      "definition": "Entity toward which a feeling is directed; the sole excerpt gives only a person reference and does not identify the particular feeling.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "for him"
+      ],
+      "near_miss_distinctions": [
+        "The evidence does not establish a specific emotion; distinguish this broad feeling target from an attitude with clearer evaluative content."
+      ],
+      "evidence_context_ids": [
+        "edge:3c53de4b0bee58c39d6cd271c81a3995"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::object_of_feeling::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::object_of_impression::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "object_of_impression",
+      "definition": "Entity or situation that gives rise to an impression or apparent interpretation in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "which seemed like it was something relating to the city and my mortgage"
+      ],
+      "near_miss_distinctions": [
+        "An impression is a subjective appearance or interpretation, not an established belief or verified fact."
+      ],
+      "evidence_context_ids": [
+        "edge:45faa63d4b2457878fe883605504289d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::object_of_impression::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::object_of_instruction::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "object_of_instruction",
+      "definition": "Entity that an instruction is about or applies to; the example refers to cards without showing the instruction itself.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the cards"
+      ],
+      "near_miss_distinctions": [
+        "This identifies the instruction's subject or target, not necessarily its recipient."
+      ],
+      "evidence_context_ids": [
+        "edge:fe8535a7f6ed531c98c215f521f3d083"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::object_of_instruction::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::object_of_interest::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "object_of_interest",
+      "definition": "Entity that someone is interested in or that attracts interest in the event; examples include an item, car, or cryptocurrency.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "interested in the item",
+        "my car that is for sale",
+        "a cryptocurrency with the name of “LONG”"
+      ],
+      "near_miss_distinctions": [
+        "Interest does not entail an offer, purchase, belief, or positive attitude."
+      ],
+      "evidence_context_ids": [
+        "edge:c9c0bd3bf7ea59d6a9eca158b1382efb",
+        "edge:6ac2100536a05b67b8d3b54088fb40b6",
+        "edge:c53413064f56537d8b1ab5b792862275",
+        "edge:c5ecced22b72595a87f0c69322accc3a"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::object_of_interest::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::object_of_knowledge::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "object_of_knowledge",
+      "definition": "Entity known or considered as an object of knowledge in the event; evidence names a company but does not reveal more about the knowledge relation.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "this company"
+      ],
+      "near_miss_distinctions": [
+        "Knowing an entity is distinct from merely believing something about it, though the single excerpt is insufficient to sharpen the distinction."
+      ],
+      "evidence_context_ids": [
+        "edge:e2fd2d84f5615890866f684b0c32932b"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::object_of_knowledge::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::object_of_misunderstanding::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "object_of_misunderstanding",
+      "definition": "Entity or content liable to be misunderstood in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "This could easily be misunderstood"
+      ],
+      "near_miss_distinctions": [
+        "Misunderstanding concerns an erroneous interpretation, not simply an impression or suspicion."
+      ],
+      "evidence_context_ids": [
+        "edge:7e709fc31ed4533a8e4680f355c01cf6"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::object_of_misunderstanding::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::object_of_offer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "object_of_offer",
+      "definition": "Entity that is the subject or target of an offer, such as an item offered for purchase.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "an offer to buy an item"
+      ],
+      "near_miss_distinctions": [
+        "The entity is what the offer concerns, not necessarily the person making or receiving the offer."
+      ],
+      "evidence_context_ids": [
+        "edge:824d75a85db1561ab293c75956c1ec02"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::object_of_offer::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::object_of_promised_action::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "object_of_promised_action",
+      "definition": "Action or intended performance that is the content of a promise; the excerpt refers to doing something without specifying it.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "he will do that"
+      ],
+      "near_miss_distinctions": [
+        "This is the promised action or content, not the person making the promise; the example is underspecified."
+      ],
+      "evidence_context_ids": [
+        "edge:a4b761a842ce5cad9625bf52dcf9e328"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::object_of_promised_action::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::object_of_refusal::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "object_of_refusal",
+      "definition": "Entity or proposal that is rejected or refused in the event; the example names a virus protection plan.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "their virus protection plan"
+      ],
+      "near_miss_distinctions": [
+        "The label identifies what is refused, not the refusing participant or a prohibited action."
+      ],
+      "evidence_context_ids": [
+        "edge:bf33941686c856dca2b48e1e0c68e4b3"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::object_of_refusal::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::object_of_surprise::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "object_of_surprise",
+      "definition": "Entity, quality, or fact that causes surprise in the event; the example identifies how good someone was.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "how good he was"
+      ],
+      "near_miss_distinctions": [
+        "The label is the cause or content of surprise, not the person experiencing it."
+      ],
+      "evidence_context_ids": [
+        "edge:53a94eeaec1e5967a09c384e3c0bec2a"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::object_of_surprise::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::object_of_suspicion::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "object_of_suspicion",
+      "definition": "Entity regarded with suspicion in the event; examples point to a person or man being spoken with.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I was suspicious all the time but I played the game with him",
+        "while i was talking to the man"
+      ],
+      "near_miss_distinctions": [
+        "This identifies the suspected target, distinct from a number or other item merely under suspicion and from the person feeling suspicion."
+      ],
+      "evidence_context_ids": [
+        "edge:2a0ab1477a7955df8415a6e247714e25",
+        "edge:5b2ea16a81705a83abf1cfcbca3c67b7"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::object_of_suspicion::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::object_of_test::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "object_of_test",
+      "definition": "Entity or performance evaluated by a test or trial; the excerpt refers to work that had been done.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the work they had done"
+      ],
+      "near_miss_distinctions": [
+        "This is what is tested or evaluated, not the test procedure or tester."
+      ],
+      "evidence_context_ids": [
+        "edge:8a644638bc8157d9ab80c38770d4bac4"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::object_of_test::Event>Entity"
+    }
+  ]
+}

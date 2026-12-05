@@ -1,0 +1,1474 @@
+{
+  "definitions": [
+    {
+      "definition_id": "semantic_role::recommendation_to_verify::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "recommendation_to_verify",
+      "definition": "The Entity is the item or matter that the Event's recommendation is meant to verify. The example supports a verification target, but does not specify what kind of Entity is involved.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "confirm that it is something she is recommending for my mother"
+      ],
+      "near_miss_distinctions": [
+        "This is the thing to verify, not necessarily the recommended action itself."
+      ],
+      "evidence_context_ids": [
+        "edge:44e2c01e7ccb5fd680e239c83e91ff82"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::recommendation_to_verify::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::recommended reissuance of::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "recommended reissuance of",
+      "definition": "The Entity is the item described as subject to a recommended reissuance. The observed instance concerns a debit card; it reports a recommendation, not that reissuance occurred.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "My bank recommended reissuing new debit card"
+      ],
+      "near_miss_distinctions": [
+        "Identifies what reissuance concerns, not the recommender or the reissuance event as a completed action."
+      ],
+      "evidence_context_ids": [
+        "edge:dbd393c8f33c5539b2f113cdc8a9468d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::recommended reissuance of::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::recommended_action::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "recommended_action",
+      "definition": "The Entity is an action suggested by the Event's recommender. The single example conveys an instruction to do something, without identifying the specific action in the excerpt.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I suggest you do too"
+      ],
+      "near_miss_distinctions": [
+        "Unlike recommended_actor, this is the suggested action rather than the party who performs it."
+      ],
+      "evidence_context_ids": [
+        "edge:09f9f4b024875b37818065ae38018dc0"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::recommended_action::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::recommended_action_target::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "recommended_action_target",
+      "definition": "The Entity is the action or action-target associated with a recommendation Event. Examples include reissuing a debit card and blocking something; the evidence does not establish a finer distinction between an action and its object.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "reissuing new debit card",
+        "to block it"
+      ],
+      "near_miss_distinctions": [
+        "Unlike recommended_actor, this is not the person or organization expected to act."
+      ],
+      "evidence_context_ids": [
+        "edge:e571229b17825bbe978428c021df0d59",
+        "edge:ceef929918205b17afa574b8c7d1c6d1"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::recommended_action_target::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::recommended_actor::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "recommended_actor",
+      "definition": "The Entity is the actor indicated as the one who should carry out a recommended action. The example gives an action phrase but does not identify the actor, so this interpretation remains tentative.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "lodge a complaint"
+      ],
+      "near_miss_distinctions": [
+        "Unlike recommended_action_target, this role would identify who acts, not what action is recommended."
+      ],
+      "evidence_context_ids": [
+        "edge:e8947ad4e60d57339bd4182e293c7ade"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::recommended_actor::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::recommended_contact::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "recommended_contact",
+      "definition": "The Entity is the person, organization, or contact point that a recommendation advises contacting. The example identifies an organization and phone number.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "contact imf at 414-306-8937"
+      ],
+      "near_miss_distinctions": [
+        "Unlike recommended_destination, this is specifically a contact to reach, rather than a place or reporting venue."
+      ],
+      "evidence_context_ids": [
+        "edge:c72c0e135a5858188b5d5ec59460d63b"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::recommended_contact::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::recommended_destination::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "recommended_destination",
+      "definition": "The Entity is the destination or venue to which a recommendation directs someone, here a reporting resource.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "with the BBB.ORG/scamtracker"
+      ],
+      "near_miss_distinctions": [
+        "Unlike recommended_contact, the example frames the Entity as a destination/resource rather than simply a party to contact."
+      ],
+      "evidence_context_ids": [
+        "edge:f900f1d384925515b9b3fd08c77733c4"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::recommended_destination::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::recommended_service::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "recommended_service",
+      "definition": "The Entity is a service or service action recommended in connection with the Event. The example describes having ducts cleaned.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "come clean the ducts"
+      ],
+      "near_miss_distinctions": [
+        "The evidence does not establish whether the Entity is the service itself or the act of obtaining it; it is distinct from the service provider."
+      ],
+      "evidence_context_ids": [
+        "edge:0cb0596a6a1559a2a19c714eb45e0574"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::recommended_service::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::recommended_source::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "recommended_source",
+      "definition": "The Entity is a source or seller recommended for obtaining something, here an authorized physical retailer.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "an actual physical store who is an authorized retailer"
+      ],
+      "near_miss_distinctions": [
+        "Unlike recommended_destination, this is framed as a source from which to obtain something, not merely a venue to report or visit."
+      ],
+      "evidence_context_ids": [
+        "edge:2c48581bf0c55f09a38ebbffa92ef164"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::recommended_source::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::recommender::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "recommender",
+      "definition": "The Entity is the person or organization that makes or is attributed a recommendation, suggestion, or advice in the Event. Examples include a named person, WHO, a bank, and a first-person speaker.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Epperly recommends",
+        "WHO(World Health Organization) strongly recommends",
+        "I think it should be looked into",
+        "I would suggest everyone steers clear",
+        "My bank recommended"
+      ],
+      "near_miss_distinctions": [
+        "Unlike recommended_action or recommended_action_target, this is the source of the recommendation, not what is recommended."
+      ],
+      "evidence_context_ids": [
+        "edge:e8d64831403550b7a32dc5b101b3090f",
+        "edge:0865a2175ee1500ca2891c2c7414e39a",
+        "edge:272b92d0689a58a8a8ac912b099eb74c",
+        "edge:aaa6f6594c86573080ac0eb8c9ae656f",
+        "edge:615978071f0c5dd3b284b9ffe9e1d915"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::recommender::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::record::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "record",
+      "definition": "The Entity is a record or documentary account associated with the Event; the example specifies a credit card statement. The excerpt does not clarify whether the record is created, consulted, or otherwise involved.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "my credit card statement"
+      ],
+      "near_miss_distinctions": [
+        "Unlike record_holder, this identifies a record rather than its holder."
+      ],
+      "evidence_context_ids": [
+        "edge:3b68ee03eb535035a332e59c6c483fda"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::record::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::record_holder::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "record_holder",
+      "definition": "The Entity is the party that holds or has a record associated with the Event. The example says there is no record, and does not clearly identify its holder.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "have no record"
+      ],
+      "near_miss_distinctions": [
+        "Unlike record, this label points to a holder rather than the document itself."
+      ],
+      "evidence_context_ids": [
+        "edge:e90d0ad3dee05e93878b864a68b0f3a3"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::record_holder::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::record_sought::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "record_sought",
+      "definition": "The Entity is the record or documentation being sought in the Event; the example identifies a confirmation order.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "my confirmation order"
+      ],
+      "near_miss_distinctions": [
+        "Unlike records_viewed, the Entity is sought rather than explicitly described as already viewed."
+      ],
+      "evidence_context_ids": [
+        "edge:e158750c7747547699e87c61758771a6"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::record_sought::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::recorded_content::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "recorded_content",
+      "definition": "The Entity is the utterance or content captured in a recording Event. The examples identify the word or response “yes.”",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "saying \"YES\"",
+        "say the word yes"
+      ],
+      "near_miss_distinctions": [
+        "Unlike recorded_person, this identifies what was said rather than who said it."
+      ],
+      "evidence_context_ids": [
+        "edge:3ba380ebc58e57d7b8bfc569e13ad0c3",
+        "edge:4f1d41d49fe05d518ebf7f3add15e729"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::recorded_content::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::recorded_information::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "recorded_information",
+      "definition": "The Entity is information entered or captured in a record associated with the Event; the example concerns information put in a contract.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the information that they put in the contract"
+      ],
+      "near_miss_distinctions": [
+        "Unlike recorded_content, which is evidenced as spoken words, this example concerns information in a contract."
+      ],
+      "evidence_context_ids": [
+        "edge:6a80134ba2df50e08c1d44653ba01424"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::recorded_information::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::recorded_number::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "recorded_number",
+      "definition": "The Entity is a numeric identifier captured or written down in the Event, such as a phone number or the number from which a call came.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the number they called from",
+        "wrote down the phone number"
+      ],
+      "near_miss_distinctions": [
+        "Unlike reference_number, the examples specifically concern a number being recorded, not merely used as a reference."
+      ],
+      "evidence_context_ids": [
+        "edge:fac1888cdd2b52ebb8384aad086c7296",
+        "edge:bc7e559558b55c9bb7cdd0634b5fa8ff"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::recorded_number::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::recorded_owner::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "recorded_owner",
+      "definition": "The Entity is the person or name under which something is recorded in the Event. The example refers to a different name, without further identifying the ownership relation.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "under a completely different name"
+      ],
+      "near_miss_distinctions": [
+        "This concerns the name or owner represented in a record, not the person making the record."
+      ],
+      "evidence_context_ids": [
+        "edge:882cbbfb28ff5070a9b5145275da91ba"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::recorded_owner::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::recorded_person::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "recorded_person",
+      "definition": "The Entity is the person whose speech or actions are captured by the recording Event. Examples show the speaker or person being recorded.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "record you saying \"YES\"",
+        "recording me",
+        "recording him say"
+      ],
+      "near_miss_distinctions": [
+        "Unlike recorder, this is the person captured, not the person or organization doing the recording."
+      ],
+      "evidence_context_ids": [
+        "edge:1f9147039b555979867e1b9808fe30df",
+        "edge:6e017af983d85b7ab8775c4582d22e81",
+        "edge:04accef3648e57bbb4de4c20f5bdd325"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::recorded_person::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::recorder::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "recorder",
+      "definition": "The Entity is the person or organization that makes or is responsible for a recording Event. Examples include a company, a first-person party, and an unspecified “they.”",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the company recording him",
+        "I HAVE EVERYTHING RECORDED",
+        "they record you"
+      ],
+      "near_miss_distinctions": [
+        "Unlike recorded_person, this identifies the recording party rather than the person captured."
+      ],
+      "evidence_context_ids": [
+        "edge:adcad193d8e957dbbb6831572e9daf68",
+        "edge:86b2d4c82a56508b940474813f7eb67e",
+        "edge:65bc069b63e75ec3a711bf1e4e30f17e",
+        "edge:7a92f9c94add5395aca40c43c0ae89ad"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::recorder::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::recording::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "recording",
+      "definition": "The Entity is a recording associated with the Event, either referred to as an existing recording or as one that begins playing. The examples do not establish a more specific role.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "that recording",
+        "a recording came on"
+      ],
+      "near_miss_distinctions": [
+        "Unlike recorder, this is the recording artifact, not its creator."
+      ],
+      "evidence_context_ids": [
+        "edge:ebc42b16325a59f1b8a761b7a114ad3e",
+        "edge:219ff75ae3335b599a3f72c17922e219"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::recording::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::recording_agent::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "recording_agent",
+      "definition": "The Entity is the agent who performs an act of recording. The sole example is a first-person party writing down a phone number, so the exact scope may include written recording rather than audio/video recording.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I wrote down"
+      ],
+      "near_miss_distinctions": [
+        "Unlike recorded_number, the example points to the agent doing the writing, not the number recorded."
+      ],
+      "evidence_context_ids": [
+        "edge:77d8bd1b2606502ab1a97da50aaf9e4f"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::recording_agent::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::recording_office::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "recording_office",
+      "definition": "The Entity is an office identified as the place or authority where a record is listed. The example mentions the ADA County Assessor's Office.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "listed on the ADA County Assesors Office"
+      ],
+      "near_miss_distinctions": [
+        "Unlike recorder, the example identifies an office associated with listing, not clearly the person or agent who records."
+      ],
+      "evidence_context_ids": [
+        "edge:c1190be4813e52bba5a3a4ad0f254101"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::recording_office::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::records_viewed::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "records_viewed",
+      "definition": "The Entity is the record set or records viewed in the Event. The example refers to the speaker's records but does not specify their contents.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "in my records"
+      ],
+      "near_miss_distinctions": [
+        "Unlike record_sought, these records are presented as records already consulted or viewed."
+      ],
+      "evidence_context_ids": [
+        "edge:1176604cbf1e554a82d04e69462e6a84"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::records_viewed::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::redirecting_site::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "redirecting_site",
+      "definition": "The Entity is the website that redirects, or is identified as redirecting, in the Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "http://asapcarreport.com which redirects"
+      ],
+      "near_miss_distinctions": [
+        "Unlike referenced_website, the evidence specifically marks the site as performing a redirect."
+      ],
+      "evidence_context_ids": [
+        "edge:e8a6713ac6a15730a8a3056bcc6324f0"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::redirecting_site::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::reference_number::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "reference_number",
+      "definition": "The Entity is a number used as a reference in connection with the Event. Examples include an explicitly named reference number and an alphanumeric identifier.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "with the reference number",
+        "reference number 0003LGRU345XCO2"
+      ],
+      "near_miss_distinctions": [
+        "Unlike recorded_number, the examples frame the number as a reference or case identifier, not merely as a number written down."
+      ],
+      "evidence_context_ids": [
+        "edge:a4c1968831f35ab9af8fec611647e7a7",
+        "edge:37567ff624565375b5a04455b16309b8",
+        "edge:2fb4aad4e6685bbe8c8065f24db6f53f"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::reference_number::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::reference_site::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "reference_site",
+      "definition": "The Entity is a site cited or used as a reference in connection with the Event; the example names Wikipedia.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "on Wikipedia"
+      ],
+      "near_miss_distinctions": [
+        "Unlike referenced_website, the evidence here indicates a site serving as a reference, not just a website mentioned."
+      ],
+      "evidence_context_ids": [
+        "edge:a04378153c4256cdb655d74945df776a"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::reference_site::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::reference_to_use::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "reference_to_use",
+      "definition": "The Entity is a reference identifier to be used in the Event; the example is an alphanumeric reference code.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "reference AJ2891"
+      ],
+      "near_miss_distinctions": [
+        "Unlike reference_number, the label emphasizes a reference to use, while the example alone does not establish whether it differs from a reference number."
+      ],
+      "evidence_context_ids": [
+        "edge:a9b27e1e5efd557da049db26691e85be"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::reference_to_use::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::referenced authority::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "referenced authority",
+      "definition": "The Entity is an authority referred to in the Event. The example mentions a federal authority but does not identify it more specifically.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "set by the federal"
+      ],
+      "near_miss_distinctions": [
+        "The evidence is insufficient to distinguish this spaced label from referenced_authority; retain only the broad authority-referenced usage."
+      ],
+      "evidence_context_ids": [
+        "edge:488d745b494f57e6bdfc1e1929c43954"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::referenced authority::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::referenced_agency::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "referenced_agency",
+      "definition": "The Entity is an agency mentioned as a means or channel associated with the Event; the example identifies the IRS.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "via the IRS"
+      ],
+      "near_miss_distinctions": [
+        "Unlike referenced_organization, this label is specifically agency-oriented, though the single example does not show a clear boundary between agencies and organizations."
+      ],
+      "evidence_context_ids": [
+        "edge:9a7e0a8802785cc1879a2bed5981fb14"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::referenced_agency::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::referenced_authority::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "referenced_authority",
+      "definition": "The Entity is an authority mentioned in connection with the Event; the example refers to local police as holding someone in custody.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "under custody by local police"
+      ],
+      "near_miss_distinctions": [
+        "Unlike referenced_court, the example identifies police rather than a court. The separate spaced label referenced authority has only a different, underspecified example and is not merged here."
+      ],
+      "evidence_context_ids": [
+        "edge:75099380b4525c5f97c1866aece0fea3"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::referenced_authority::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::referenced_court::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "referenced_court",
+      "definition": "The Entity is a court involved in or mentioned in the Event; the example says someone was taken to court.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "taken to court"
+      ],
+      "near_miss_distinctions": [
+        "Unlike referenced_suit, this identifies the court or venue rather than the legal action."
+      ],
+      "evidence_context_ids": [
+        "edge:d042b4cf67795412b72be0a7f424ab5f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::referenced_court::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::referenced_event::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "referenced_event",
+      "definition": "The Entity is an event referred to in the Event. The single excerpt, “until puck off,” is too fragmentary to determine the event's nature.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "until puck off"
+      ],
+      "near_miss_distinctions": [
+        "The context is insufficient to distinguish a referenced event from an event phrase in a larger temporal expression."
+      ],
+      "evidence_context_ids": [
+        "edge:a4968a0dcca3541d9dac0a3b3cbe345e"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::referenced_event::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::referenced_identifier::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "referenced_identifier",
+      "definition": "The Entity is an identifying value referred to in the Event; the example identifies an SSN.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "with my ssn"
+      ],
+      "near_miss_distinctions": [
+        "Unlike reference_number, the example is a personal identifier rather than a case or reference code."
+      ],
+      "evidence_context_ids": [
+        "edge:fbc4b84564135454a8967584af1f4af6"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::referenced_identifier::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::referenced_information::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "referenced_information",
+      "definition": "The Entity is information referred to or relied on in the Event. The fragment “without that” does not reveal what information is meant.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "without that"
+      ],
+      "near_miss_distinctions": [
+        "The evidence does not establish whether this is a document, fact, or other information; do not equate it with recorded_information."
+      ],
+      "evidence_context_ids": [
+        "edge:94a536b1a40e55fca4b7ec10bedae2e6"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::referenced_information::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::referenced_institution::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "referenced_institution",
+      "definition": "The Entity is an institution referred to in the Event; the example mentions state corrections, apparently an institutional body.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the state corrections"
+      ],
+      "near_miss_distinctions": [
+        "The example is fragmentary and does not establish a reliable distinction from referenced_organization or referenced_agency."
+      ],
+      "evidence_context_ids": [
+        "edge:152e22c2874c5a558626641d7fda3e36"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::referenced_institution::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::referenced_instrument::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "referenced_instrument",
+      "definition": "The Entity is an instrument referred to in the Event; the example identifies a hacked ATM card.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "with a hacked ATM card"
+      ],
+      "near_miss_distinctions": [
+        "Unlike referenced_machine, this identifies a card or instrument rather than the ATM machine."
+      ],
+      "evidence_context_ids": [
+        "edge:6428504ca21b585886a0eb47d7468413"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::referenced_instrument::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::referenced_machine::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "referenced_machine",
+      "definition": "The Entity is a machine referred to in the Event; the example concerns an ATM machine.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "any ATM machine"
+      ],
+      "near_miss_distinctions": [
+        "Unlike referenced_instrument, the example identifies the machine itself, not a card used with it."
+      ],
+      "evidence_context_ids": [
+        "edge:4e2289129207508e99e801c635a6320f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::referenced_machine::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::referenced_mailing::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "referenced_mailing",
+      "definition": "The Entity is a mailing or material sent through the mail and mentioned in the Event. The excerpt “sending crap” does not clearly establish a mailing, so the interpretation is tentative.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "sending crap"
+      ],
+      "near_miss_distinctions": [
+        "The evidence is insufficient to determine whether the Entity is mail, a message, or something being sent by another channel."
+      ],
+      "evidence_context_ids": [
+        "edge:932e1a87674f5b99b84721f8193ba75d"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::referenced_mailing::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::referenced_organization::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "referenced_organization",
+      "definition": "The Entity is an organization mentioned or referred to in the Event. Examples include Amazon, BBB, OSHA, and the FBI.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Amazon survey",
+        "BBB",
+        "visit www.osha.gov",
+        "the FBI coming",
+        "a violation of OSHA compliance"
+      ],
+      "near_miss_distinctions": [
+        "Unlike referenced_website, this role identifies an organization even when the evidence mentions its website. Agency- and institution-specific labels are not merged into this broad observed use."
+      ],
+      "evidence_context_ids": [
+        "edge:1fedcf99276c5093bd7221733f9b6518",
+        "edge:58f12beb92af56f5a86cfa21eff178e9",
+        "edge:c07032db2757584f8bfddc8274a48be6",
+        "edge:65d4c2fa5546523aa748512833c6e735",
+        "edge:a9e4efbc73a8527c8266bcdeceda86b8",
+        "edge:b8320889e013529fb734211f6f835995"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::referenced_organization::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::referenced_phone_number::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "referenced_phone_number",
+      "definition": "The Entity is a phone number mentioned in connection with the Event; the example provides an 800 number.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "if we did not call a 800 number (1-800-994-4873 spanish)"
+      ],
+      "near_miss_distinctions": [
+        "Unlike referenced_identifier, this is specifically a telephone number."
+      ],
+      "evidence_context_ids": [
+        "edge:684e2151994f5962bc2d21814d653f9e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::referenced_phone_number::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::referenced_place::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "referenced_place",
+      "definition": "The Entity is a place or location referred to in the Event; the example describes where someone lives.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "where you live"
+      ],
+      "near_miss_distinctions": [
+        "The example does not specify whether the place is an address, residence, or broader location."
+      ],
+      "evidence_context_ids": [
+        "edge:c6e1421cc6e9515ea90378c0d2f6e205"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::referenced_place::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::referenced_prior_payment::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "referenced_prior_payment",
+      "definition": "The Entity is a payment previously sent and referred to in the Event; the example names a specific amount sent to another party.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the $5,057 we sent them"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a refund amount, this is a prior payment being referred to, not necessarily money returned."
+      ],
+      "evidence_context_ids": [
+        "edge:883bfea9f01d5b69a79a2953b3239acb",
+        "edge:d28565fd46a95aecbe849695c843e69d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::referenced_prior_payment::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::referenced_speaker::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "referenced_speaker",
+      "definition": "The Entity is the person whose prior statement is referred to in the Event; the example attributes the statement to a previous representative.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the same thing that the last rep had said"
+      ],
+      "near_miss_distinctions": [
+        "Unlike recorded_person, this is a speaker whose earlier statement is referenced, not necessarily someone captured in a recording."
+      ],
+      "evidence_context_ids": [
+        "edge:0434428ec74256b5b898873f4c6a2501"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::referenced_speaker::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::referenced_suit::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "referenced_suit",
+      "definition": "The Entity is a legal suit referred to in the Event; the example concerns stopping its progress in court.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "stop the suit from progressing in court"
+      ],
+      "near_miss_distinctions": [
+        "Unlike referenced_court, this is the legal action rather than the court where it proceeds."
+      ],
+      "evidence_context_ids": [
+        "edge:285ce5f8acc050fea36332b0af73e895",
+        "edge:65bdf3effc025939b6f27f369b984cf8"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::referenced_suit::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::referenced_website::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "referenced_website",
+      "definition": "The Entity is a website referred to in connection with the Event; the example identifies a company's website.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "on the company's website"
+      ],
+      "near_miss_distinctions": [
+        "Unlike redirecting_site, the example does not say the website redirects; unlike reference_site, it is not explicitly characterized as a source of reference."
+      ],
+      "evidence_context_ids": [
+        "edge:f232ea6d95b75268bd49cb12d00f1904"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::referenced_website::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::referral_person_named::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "referral_person_named",
+      "definition": "The Entity is the person named as making a referral in the Event; the example identifies Wendy as referring the speaker.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Wendy referred me"
+      ],
+      "near_miss_distinctions": [
+        "This is the person who refers, not the person being referred."
+      ],
+      "evidence_context_ids": [
+        "edge:7fbe32f54c7e520cb286cd45905f0e80"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::referral_person_named::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::referred_customer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "referred_customer",
+      "definition": "The label suggests an Entity that is a customer being referred, but the only evidence is “our neighbor's driveway,” which does not clearly identify a customer or referral participant.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "our neighbor's driveway"
+      ],
+      "near_miss_distinctions": [
+        "Do not infer that the driveway is a customer or a referred party; the observed example conflicts with the label's apparent wording."
+      ],
+      "evidence_context_ids": [
+        "edge:1926ef3981f95f79a0676d4ae073abe4"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::referred_customer::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::referred_to_number::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "referred_to_number",
+      "definition": "The Entity is a number that someone is directed to call or otherwise use; the example says to call the number.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "call this number"
+      ],
+      "near_miss_distinctions": [
+        "Unlike referenced_phone_number, the wording here indicates a number as the target of a referral or instruction."
+      ],
+      "evidence_context_ids": [
+        "edge:73b2ebd90a455d90a6faff87d12359e7"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::referred_to_number::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::referred_to_organization::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "referred_to_organization",
+      "definition": "The Entity is an organization or brand to which a description or reference points; the example identifies an AT&T rewards card, leaving the organization's exact role unclear.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "it was an AT&T rewards card"
+      ],
+      "near_miss_distinctions": [
+        "The example may refer to a product associated with an organization rather than an organization as the direct argument; the usage is therefore kept narrow."
+      ],
+      "evidence_context_ids": [
+        "edge:687200810b9a5d9e9ced3550a64ae40b"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::referred_to_organization::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::referring_organization::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "referring_organization",
+      "definition": "The Entity is an organization described as the source that provided or referred something in the Event; the example says an item was given by the speaker's bank.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "given to me by my bank"
+      ],
+      "near_miss_distinctions": [
+        "Unlike referral_person_named, this identifies an organization rather than a named individual; the excerpt does not establish a more specific act of referral."
+      ],
+      "evidence_context_ids": [
+        "edge:0013e17808005a7bbb48969644e75708"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::referring_organization::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::refund::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "refund",
+      "definition": "The Entity is a refund or refund process associated with the Event. Examples include processing a refund and reporting that one was not received.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "to process a refund",
+        "I never recived refund"
+      ],
+      "near_miss_distinctions": [
+        "Unlike refund_provider or refund_recipient, this label identifies the refund itself or the refund process, not a participant."
+      ],
+      "evidence_context_ids": [
+        "edge:5b3857c558e155cb848da322d202a7d0",
+        "edge:21ad95f2102d548fbabfc19ee87bf7a4"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::refund::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::refund_account::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "refund_account",
+      "definition": "The Entity is an account associated with a refund, apparently the account where the refund is expected or deposited. The examples also include a timing phrase, so the exact account relation is not fully clear.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I would have a full refund in 10 to 14 days",
+        "in my bank"
+      ],
+      "near_miss_distinctions": [
+        "Unlike refund_channel, which names a payment method or route, this label appears to identify an account or bank destination."
+      ],
+      "evidence_context_ids": [
+        "edge:c1e0cfc382e65a338b46dbfb7d21c9df",
+        "edge:62d906c050185a16bf2b97ccc082da92"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::refund_account::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::refund_amount_source::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "refund_amount_source",
+      "definition": "The Entity is money described as being refunded, or the source associated with the refunded amount. The single example does not clearly distinguish the money from its source.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "my money refunded"
+      ],
+      "near_miss_distinctions": [
+        "Unlike refund_amount itself, the label explicitly says source, but the example does not reveal what source relation is intended."
+      ],
+      "evidence_context_ids": [
+        "edge:e3baea0b732154dba9e22630527de490"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::refund_amount_source::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::refund_beneficiary::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "refund_beneficiary",
+      "definition": "The Entity is the beneficiary associated with a refund; the example mentions the party that had a check for the refund, without clearly identifying the beneficiary.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they had a check for the refund"
+      ],
+      "near_miss_distinctions": [
+        "Unlike refund_recipient, the example does not explicitly say that the Entity received the refund."
+      ],
+      "evidence_context_ids": [
+        "edge:c8a7f6aee8265591a79f625208cd361f"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::refund_beneficiary::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::refund_channel::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "refund_channel",
+      "definition": "The Entity is the channel through which a refund is sent or processed; the example names PayPal.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "through PayPal"
+      ],
+      "near_miss_distinctions": [
+        "Unlike refund_account, this is framed as a payment service or route, not an account."
+      ],
+      "evidence_context_ids": [
+        "edge:d2591e943bcd50128daf926d2b4fe7e3"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::refund_channel::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::refund_for_order::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "refund_for_order",
+      "definition": "The Entity is the order or purchase for which a refund is being processed. The example mentions processing the refund but does not explicitly name the order, so the role assignment is tentative.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "we are currently processing your refund"
+      ],
+      "near_miss_distinctions": [
+        "Unlike refund, which identifies the refund itself, this label implies the transaction being refunded; that target is not explicit in the excerpt."
+      ],
+      "evidence_context_ids": [
+        "edge:c9dbf2568ef255b6bbadc5f1af874b7b"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::refund_for_order::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::refund_issuer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "refund_issuer",
+      "definition": "The Entity is the party that issues or carries out a refund; the example says “they refunded me” but does not identify the party more specifically.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they refunded me immediately"
+      ],
+      "near_miss_distinctions": [
+        "Near refund_provider, but the evidence is insufficient to establish whether issuer and provider differ in this usage."
+      ],
+      "evidence_context_ids": [
+        "edge:613dcf3f078257f5aca64bc55e022930"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::refund_issuer::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::refund_obligor::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "refund_obligor",
+      "definition": "The Entity is apparently the party obligated to provide a refund, but the only example is “my refund,” which does not identify an obligor.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "my refund"
+      ],
+      "near_miss_distinctions": [
+        "Do not confuse the refund itself with the party owing it; the observed excerpt does not resolve which is linked."
+      ],
+      "evidence_context_ids": [
+        "edge:1444bf1bc41955418a9a8162e47467d0"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::refund_obligor::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::refund_payer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "refund_payer",
+      "definition": "The Entity is apparently the party expected to pay a refund; the example only reports being told a refund would be received and does not name the payer.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "was told I would get a refund"
+      ],
+      "near_miss_distinctions": [
+        "Unlike refund_recipient, this would be the paying party, but the evidence does not identify that party."
+      ],
+      "evidence_context_ids": [
+        "edge:e8b26ad4c3215bdb8112d25cfd1f3acf"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::refund_payer::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::refund_provider::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "refund_provider",
+      "definition": "The Entity is the company or party that provides, agrees to provide, or refuses to provide a refund. Examples identify a company, “they,” or RR as the refunding party.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "that deposit will be refunded",
+        "This company has refused to refund me",
+        "they refunded my money",
+        "This company",
+        "they agreed to refund",
+        "with RR"
+      ],
+      "near_miss_distinctions": [
+        "Unlike refund_recipient, this is the party providing or expected to provide the funds. Its boundary with refund_issuer is not resolved by the examples."
+      ],
+      "evidence_context_ids": [
+        "edge:59864521802a5cb98f9f98ba71d8cdd2",
+        "edge:06b81f3374d95ebaa5ae01253fbf09da",
+        "edge:e3378c5d6d975dcab0322e14ff23e205",
+        "edge:9debe8b23e345d7c85efffb2637be5b0",
+        "edge:064e29687fe5570bb09f158e943154b6",
+        "edge:dc833b1af6e4538f9c8aab1c5b10eeca"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::refund_provider::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::refund_recipient::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "refund_recipient",
+      "definition": "The Entity is the person or party receiving, or expected to receive, a refund. Examples include a first-person recipient and a purchase price to be refunded, so some instances may point to the refunded amount rather than the person.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "refunded to me",
+        "I will be refunded",
+        "I would get a refund",
+        "refunded if I cancel",
+        "Refund is still pending",
+        "it would be refunded",
+        "refund the purchase price",
+        "They will refund"
+      ],
+      "near_miss_distinctions": [
+        "Unlike refund_provider, this is the receiving side of the refund. Some examples do not explicitly identify a recipient, leaving uncertainty about whether the Entity is the person or refunded property."
+      ],
+      "evidence_context_ids": [
+        "edge:f8fe440604055fdf948fcfb48bd79cd6",
+        "edge:67e5f7929d3d5cb08035ba5d343623c3",
+        "edge:93922e51fddd517ab38595f648406da9",
+        "edge:12f24b89ca8353fa820acdd1c6cfa23f",
+        "edge:3a57b39307a95b538fbc54d8f9c8efcc",
+        "edge:2d577538b262585c9d81b2e62b844ace",
+        "edge:358ec17f70ea5ec1b6bc4096ab53afb4",
+        "edge:a6abcbaa3aa7555b847c05ed5310175b"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::refund_recipient::Event>Entity"
+    }
+  ]
+}

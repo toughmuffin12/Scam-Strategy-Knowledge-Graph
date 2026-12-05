@@ -1,0 +1,1328 @@
+{
+  "definitions": [
+    {
+      "definition_id": "named_entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "named_entity",
+      "definition": "An entity explicitly identified or named in connection with the event; the evidence does not specify a narrower entity kind or role.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Service Alberta"
+      ],
+      "near_miss_distinctions": [
+        "Unlike more specific named_* roles, this label does not identify the entity as a firm, person, or other subtype."
+      ],
+      "evidence_context_ids": [
+        "edge:5c8bad53101d570a8c3552f4d97f48f4"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::named_entity::Event>Entity"
+    },
+    {
+      "definition_id": "named_firm",
+      "semantic_class": "semantic_role",
+      "raw_label": "named_firm",
+      "definition": "A firm identified by name in connection with the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "he said miller and simmons"
+      ],
+      "near_miss_distinctions": [
+        "The evidence supports a firm, rather than a generic named entity, but gives no further firm-specific role."
+      ],
+      "evidence_context_ids": [
+        "edge:ee5daa6d01bd513493cfbc962635dc68"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::named_firm::Event>Entity"
+    },
+    {
+      "definition_id": "named_helper",
+      "semantic_class": "semantic_role",
+      "raw_label": "named_helper",
+      "definition": "A person identified as having helped in the event or circumstances being described.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "an Atty named, Michael Snow and how he helped her"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a named interviewer or supervisor, the indicated person is described as helping."
+      ],
+      "evidence_context_ids": [
+        "edge:5c067be3721955ee8a91475a0a34f80d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::named_helper::Event>Entity"
+    },
+    {
+      "definition_id": "named_insurer",
+      "semantic_class": "semantic_role",
+      "raw_label": "named_insurer",
+      "definition": "An insurer identified in connection with the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "contract with hiscox insurance"
+      ],
+      "near_miss_distinctions": [
+        "The evidence specifies an insurance provider, not simply any named organization or service."
+      ],
+      "evidence_context_ids": [
+        "edge:3b1b292700fc5d629c6e4ac3547054de"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::named_insurer::Event>Entity"
+    },
+    {
+      "definition_id": "named_interviewer",
+      "semantic_class": "semantic_role",
+      "raw_label": "named_interviewer",
+      "definition": "A person identified as the interviewer in connection with the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a Ms. Alice P. Benz will interview me now"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a generic named person, this entity's stated role is interviewing."
+      ],
+      "evidence_context_ids": [
+        "edge:6a08fe30534557b1acff27d68335b103"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::named_interviewer::Event>Entity"
+    },
+    {
+      "definition_id": "named_management_team",
+      "semantic_class": "semantic_role",
+      "raw_label": "named_management_team",
+      "definition": "A management team identified in connection with the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the management team"
+      ],
+      "near_miss_distinctions": [
+        "The evidence refers to a team, not an individually named manager."
+      ],
+      "evidence_context_ids": [
+        "edge:949b75fd841d568aba3f835373726f92"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::named_management_team::Event>Entity"
+    },
+    {
+      "definition_id": "named_on_orders",
+      "semantic_class": "semantic_role",
+      "raw_label": "named_on_orders",
+      "definition": "A person whose name is to be entered on money orders associated with the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "fill in this persons name on money orders"
+      ],
+      "near_miss_distinctions": [
+        "This concerns whose name appears on orders, not necessarily who receives or sends them."
+      ],
+      "evidence_context_ids": [
+        "edge:96996621ed0d58f896e44100cdbffa2c"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::named_on_orders::Event>Entity"
+    },
+    {
+      "definition_id": "named_organization",
+      "semantic_class": "semantic_role",
+      "raw_label": "named_organization",
+      "definition": "An organization identified in connection with the event; the examples include public bodies, companies, associations, and financial or promotional organizations.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Douglas County had 2 cases",
+        "call Microsoft",
+        "SPCA rules and regulations",
+        "working with Amazon",
+        "I have won $1,000,000 from Publishers Clearing House.",
+        "private bank and trust company"
+      ],
+      "near_miss_distinctions": [
+        "More specific labels identify an organization as insurer, service, payee, or another particular role; this label only indicates an organization."
+      ],
+      "evidence_context_ids": [
+        "edge:c9b8f30cdb7351ac9198a462ff453f31",
+        "edge:e820e1aed13256788e58d6d14fdf1bbf",
+        "edge:6b064c5ce9ad569591bd33c580f40fe5",
+        "edge:c4c3a7c0807b5156b61f452c58aab05a",
+        "edge:078318ac728d586c886b70a5bad6ca5d",
+        "edge:d183864cac3d5b3f8a8b3e34d515246d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::named_organization::Event>Entity"
+    },
+    {
+      "definition_id": "named_organization_on_return_address",
+      "semantic_class": "semantic_role",
+      "raw_label": "named_organization_on_return_address",
+      "definition": "An organization appearing as the return-address organization in connection with the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "gateway medical group"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a generic named organization, this label specifies its appearance on a return address."
+      ],
+      "evidence_context_ids": [
+        "edge:03e19d899def5ee3b905629e6d665031"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::named_organization_on_return_address::Event>Entity"
+    },
+    {
+      "definition_id": "named_page",
+      "semantic_class": "semantic_role",
+      "raw_label": "named_page",
+      "definition": "A page identified or named in connection with the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the name of the page"
+      ],
+      "near_miss_distinctions": [
+        "The evidence concerns a page, not a person or organization named in the event."
+      ],
+      "evidence_context_ids": [
+        "edge:ae6e1c9285ac599fa4d4a0d3c3346000"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::named_page::Event>Entity"
+    },
+    {
+      "definition_id": "named_payee",
+      "semantic_class": "semantic_role",
+      "raw_label": "named_payee",
+      "definition": "An entity identified as the payee or intended recipient of payment in connection with the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "USNA Class of 1974 8698 Twilight Tear Ln Cincinnati, OH 45249-1306",
+        "pay that back to the \"World Bank\""
+      ],
+      "near_miss_distinctions": [
+        "Unlike named_sender, the entity is associated with receiving payment; the evidence does not always establish a completed payment."
+      ],
+      "evidence_context_ids": [
+        "edge:85d633c957155eaea5a37137de35a7de",
+        "edge:0b651afe05e2533080f5ff7c416c6810"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::named_payee::Event>Entity"
+    },
+    {
+      "definition_id": "named_person",
+      "semantic_class": "semantic_role",
+      "raw_label": "named_person",
+      "definition": "A person identified by name or described as having their name associated with the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Dr.Oz",
+        "with my name on it",
+        "Jane A. Breede"
+      ],
+      "near_miss_distinctions": [
+        "More specific labels identify a person as helper, recipient, interviewer, or another particular participant; these examples do not consistently establish such a role."
+      ],
+      "evidence_context_ids": [
+        "edge:683fb2daa7d4506fa2da5724d19a3a34",
+        "edge:96621ffc356c5f32a16303dd1bbf6752",
+        "edge:1d2edb276fbc524082296a76f2af590c"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::named_person::Event>Entity"
+    },
+    {
+      "definition_id": "named_program",
+      "semantic_class": "semantic_role",
+      "raw_label": "named_program",
+      "definition": "A program or named initiative identified in connection with the event; the examples also include an acronym used in a program context.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "your name is on the winning list",
+        "Facebook Millionaire Raffle Promo",
+        "under the ARRA"
+      ],
+      "near_miss_distinctions": [
+        "Unlike named_service, this label points to a program or initiative rather than a service provider; the acronym example leaves the exact scope unclear."
+      ],
+      "evidence_context_ids": [
+        "edge:545dd4f9141f560c8b44b6449986b791",
+        "edge:75d3ed1a4a57582bac2258544a424d15",
+        "edge:c47f0920728a568da072ebae664a5d12"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::named_program::Event>Entity"
+    },
+    {
+      "definition_id": "named_purchaser",
+      "semantic_class": "semantic_role",
+      "raw_label": "named_purchaser",
+      "definition": "An entity identified as the purchaser in connection with the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Juliann Albu"
+      ],
+      "near_miss_distinctions": [
+        "Unlike named_payee, the label indicates purchasing rather than receiving payment; the single example does not show more detail."
+      ],
+      "evidence_context_ids": [
+        "edge:d4131ee80487534a8f6b94728331826c"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::named_purchaser::Event>Entity"
+    },
+    {
+      "definition_id": "named_recipient",
+      "semantic_class": "semantic_role",
+      "raw_label": "named_recipient",
+      "definition": "An entity named as the recipient in connection with the event; the excerpts show names or name-formatted recipient details but do not establish one narrower transaction role.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Name: Markson;Surname: Elebe",
+        "in the name Liubov Cainarean"
+      ],
+      "near_miss_distinctions": [
+        "Unlike named_payee or names as transfer beneficiary, the observed snippets do not clearly restrict recipient to a payment or transfer beneficiary."
+      ],
+      "evidence_context_ids": [
+        "edge:a64a8d7407eb5dc0bdb166226e72ea20",
+        "edge:98beed64cbad52c381b64e5a1c3458cc"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::named_recipient::Event>Entity"
+    },
+    {
+      "definition_id": "named_sender",
+      "semantic_class": "semantic_role",
+      "raw_label": "named_sender",
+      "definition": "The person identified as the sender or signatory associated with the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Regards,\\nNick Johnson"
+      ],
+      "near_miss_distinctions": [
+        "Unlike named_recipient, this role is associated with sending or signing off, not receiving."
+      ],
+      "evidence_context_ids": [
+        "edge:d76f65fe0d1950d78fb6381a1f209ad3"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::named_sender::Event>Entity"
+    },
+    {
+      "definition_id": "named_service",
+      "semantic_class": "semantic_role",
+      "raw_label": "named_service",
+      "definition": "A service, service provider, or service-branded entity identified in connection with the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Money gram",
+        "Western Union",
+        "saying google blocked someone",
+        "for Microsoft Windows Support"
+      ],
+      "near_miss_distinctions": [
+        "The examples range from transfer services to technology support or platforms; do not assume a particular service function beyond the named service association."
+      ],
+      "evidence_context_ids": [
+        "edge:8bf3d98ee195598a80c201e8cec3a84b",
+        "edge:39d84af46e81555da2e6f384ca42eb35",
+        "edge:8646b4865ca55bde9943e6458cf411d6",
+        "edge:f461b1d4c278525abc5cb32add801fb5"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::named_service::Event>Entity"
+    },
+    {
+      "definition_id": "named_service_or_destination",
+      "semantic_class": "semantic_role",
+      "raw_label": "named_service_or_destination",
+      "definition": "An entity named as a service or destination in connection with the event; the single example does not distinguish these alternatives.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Then he wanted me to to to Western Union."
+      ],
+      "near_miss_distinctions": [
+        "Unlike named_service, the label explicitly allows a destination reading; evidence is insufficient to choose between service and destination."
+      ],
+      "evidence_context_ids": [
+        "edge:d4191e96c0ba57789c637ec4dcbf5d56"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::named_service_or_destination::Event>Entity"
+    },
+    {
+      "definition_id": "named_staff_member",
+      "semantic_class": "semantic_role",
+      "raw_label": "named_staff_member",
+      "definition": "A staff member identified in connection with the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "ALEX BROWN"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a generic named person, the label specifies a staff relationship, though the excerpt gives no other details."
+      ],
+      "evidence_context_ids": [
+        "edge:449928af22aa5f6097aeddb9ed30e02a"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::named_staff_member::Event>Entity"
+    },
+    {
+      "definition_id": "named_supervisor",
+      "semantic_class": "semantic_role",
+      "raw_label": "named_supervisor",
+      "definition": "A person identified as a supervisor in connection with the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "The man gave me the name of John Rogers."
+      ],
+      "near_miss_distinctions": [
+        "Unlike named_staff_member, the label specifies a supervisory role; the example alone does not independently clarify the person's status."
+      ],
+      "evidence_context_ids": [
+        "edge:8d843594c2d7584c8ae63b81d37d4d51"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::named_supervisor::Event>Entity"
+    },
+    {
+      "definition_id": "named_workplace_option",
+      "semantic_class": "semantic_role",
+      "raw_label": "named_workplace_option",
+      "definition": "An organization named as a possible workplace or employer in connection with the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "working for amazon",
+        "or ebay"
+      ],
+      "near_miss_distinctions": [
+        "Unlike named_organization, the examples specifically frame the organizations as alternative workplaces."
+      ],
+      "evidence_context_ids": [
+        "edge:f62abc21f16d5112b1a35b5458c3cb34",
+        "edge:7b16feaab4935cc1bf24e83b875f8bbc"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::named_workplace_option::Event>Entity"
+    },
+    {
+      "definition_id": "names as payment beneficiary",
+      "semantic_class": "semantic_role",
+      "raw_label": "names as payment beneficiary",
+      "definition": "The entity identified as the beneficiary to whom a payment was made or directed in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "The Beneficiary that the consumer made the payment out to was Ethnic Treasure Enterprise"
+      ],
+      "near_miss_distinctions": [
+        "More specifically payment-related than named_recipient; unlike a general payee mention, this wording explicitly identifies the payment beneficiary."
+      ],
+      "evidence_context_ids": [
+        "edge:e703ef9928a551c09ea2c1d563ab9196"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::names as payment beneficiary::Event>Entity"
+    },
+    {
+      "definition_id": "names as transfer beneficiary",
+      "semantic_class": "semantic_role",
+      "raw_label": "names as transfer beneficiary",
+      "definition": "The entity named as beneficiary of a proposed money transfer in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "make a MoneyGram transfer to a :\\nDarrell Gibson"
+      ],
+      "near_miss_distinctions": [
+        "Specifically tied to a transfer beneficiary, unlike the broader named_recipient role; the example describes a proposed transfer."
+      ],
+      "evidence_context_ids": [
+        "edge:5d1008ec0595501bbb457265fd8381a4"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::names as transfer beneficiary::Event>Entity"
+    },
+    {
+      "definition_id": "names",
+      "semantic_class": "semantic_role",
+      "raw_label": "names",
+      "definition": "An entity or name involved in a name comparison or match associated with the event; the snippet does not establish which names or entities are being compared.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the names didn't match up"
+      ],
+      "near_miss_distinctions": [
+        "Unlike named_person, this label concerns names as compared, not necessarily a particular person being identified."
+      ],
+      "evidence_context_ids": [
+        "edge:9286e6d0007251c98b52f544d69c85bf"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::names::Event>Entity"
+    },
+    {
+      "definition_id": "narrator_case_city",
+      "semantic_class": "semantic_role",
+      "raw_label": "narrator_case_city",
+      "definition": "The city associated with the narrator's case in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "for my case, in Sacramento"
+      ],
+      "near_miss_distinctions": [
+        "This is the case's city, not necessarily the narrator's residence or the event's general location."
+      ],
+      "evidence_context_ids": [
+        "edge:2c73165b5be55551b7e576a3dd9798b4"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::narrator_case_city::Event>Entity"
+    },
+    {
+      "definition_id": "negotiator",
+      "semantic_class": "semantic_role",
+      "raw_label": "negotiator",
+      "definition": "The participant who negotiates or obtains a reduced cost in connection with the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I was able to lower the cost"
+      ],
+      "near_miss_distinctions": [
+        "The evidence indicates bargaining or cost reduction but does not establish whether the entity is a buyer, seller, or representative."
+      ],
+      "evidence_context_ids": [
+        "edge:33e08e40e0dd544fa5c3b071cd88b3b5"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::negotiator::Event>Entity"
+    },
+    {
+      "definition_id": "neighbor",
+      "semantic_class": "semantic_role",
+      "raw_label": "neighbor",
+      "definition": "An entity identified as a neighbor of a participant in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "next door to his brother"
+      ],
+      "near_miss_distinctions": [
+        "The excerpt suggests proximity or a neighbor relationship but does not establish whether the referenced brother is the neighbor or whose neighbor is meant."
+      ],
+      "evidence_context_ids": [
+        "edge:9fcccb8a30c65b5795d11f020bb32355"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::neighbor::Event>Entity"
+    },
+    {
+      "definition_id": "new_amount",
+      "semantic_class": "semantic_role",
+      "raw_label": "new_amount",
+      "definition": "A newly specified monetary amount associated with the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "$249"
+      ],
+      "near_miss_distinctions": [
+        "The evidence supplies an amount but does not clarify whether it is a price, balance, fee, or another amount."
+      ],
+      "evidence_context_ids": [
+        "edge:9c5fc6f6b3425622939698380cd2371e"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::new_amount::Event>Entity"
+    },
+    {
+      "definition_id": "new_employee",
+      "semantic_class": "semantic_role",
+      "raw_label": "new_employee",
+      "definition": "An entity who becomes or is described as a new employee in connection with the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "So I took it after a couple of weeks."
+      ],
+      "near_miss_distinctions": [
+        "The excerpt does not explicitly identify the employee or give enough context to distinguish accepting a job from another action."
+      ],
+      "evidence_context_ids": [
+        "edge:7454ae4f9446518e87c2491edd817e47"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::new_employee::Event>Entity"
+    },
+    {
+      "definition_id": "new_provider",
+      "semantic_class": "semantic_role",
+      "raw_label": "new_provider",
+      "definition": "A newly chosen or engaged provider associated with the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "to green mountain"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a generic named service, the label indicates a provider taking a new role; the excerpt alone does not specify the service."
+      ],
+      "evidence_context_ids": [
+        "edge:384c85d627865a6f9e0be28054cd4973"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::new_provider::Event>Entity"
+    },
+    {
+      "definition_id": "non-responder",
+      "semantic_class": "semantic_role",
+      "raw_label": "non-responder",
+      "definition": "The entity that did not respond to an action or communication in the event; the excerpt does not identify the entity clearly.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "which I didn't"
+      ],
+      "near_miss_distinctions": [
+        "The fragment may refer to the narrator rather than another party; do not equate it with the clearer other-party nonresponse examples."
+      ],
+      "evidence_context_ids": [
+        "edge:987ad8c0fdd85b1f972415790479de56"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::non-responder::Event>Entity"
+    },
+    {
+      "definition_id": "non_applicant",
+      "semantic_class": "semantic_role",
+      "raw_label": "non_applicant",
+      "definition": "The entity who did not apply for the job described in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I NEVER applied for this job"
+      ],
+      "near_miss_distinctions": [
+        "This is specifically failure or denial of an application, not failure to respond or pay."
+      ],
+      "evidence_context_ids": [
+        "edge:62ad6e94637255f1889f8cbce5f50663"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::non_applicant::Event>Entity"
+    },
+    {
+      "definition_id": "non_hyperlinked_resource",
+      "semantic_class": "semantic_role",
+      "raw_label": "non_hyperlinked_resource",
+      "definition": "A resource, such as an app or social-media account, described as not being hyperlinked in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "and the app itself",
+        "non hyperlinks for their social medias"
+      ],
+      "near_miss_distinctions": [
+        "This concerns the resource's lack of a hyperlink, not whether the resource itself exists or responds."
+      ],
+      "evidence_context_ids": [
+        "edge:49f5c9582aab52ff8be3b7b090186294",
+        "edge:bb51070ee40c5af596fed453ba2f2603"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::non_hyperlinked_resource::Event>Entity"
+    },
+    {
+      "definition_id": "non_responder",
+      "semantic_class": "semantic_role",
+      "raw_label": "non_responder",
+      "definition": "An entity that fails to respond to a communication or request in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they don't respond",
+        "no response at all"
+      ],
+      "near_miss_distinctions": [
+        "Unlike the hyphenated non-responder instance, these examples clearly attribute nonresponse to another party; other variants retain their own supplied labels."
+      ],
+      "evidence_context_ids": [
+        "edge:ec096f8aff895646acd04e304609f686",
+        "edge:665786b1f2e45f5da311acd2f0805238"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::non_responder::Event>Entity"
+    },
+    {
+      "definition_id": "nonpayer",
+      "semantic_class": "semantic_role",
+      "raw_label": "nonpayer",
+      "definition": "An entity who does not or has not made a payment relevant to the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "if I don't pay",
+        "I haven't"
+      ],
+      "near_miss_distinctions": [
+        "This concerns payment, not general nonresponse or failure to receive something; the second fragment leaves the omitted action unclear."
+      ],
+      "evidence_context_ids": [
+        "edge:7d22e9b1de5b5be9a747e019dd8aac89",
+        "edge:51457823671c5bfaac3228fd336499f5"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::nonpayer::Event>Entity"
+    },
+    {
+      "definition_id": "nonrecipient",
+      "semantic_class": "semantic_role",
+      "raw_label": "nonrecipient",
+      "definition": "An entity who did not receive the item or benefit relevant to the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I did not receive anything"
+      ],
+      "near_miss_distinctions": [
+        "Unlike nonpayer, this role concerns not receiving, rather than not paying."
+      ],
+      "evidence_context_ids": [
+        "edge:46d1e07d5f6551b8bcaacc67edb05118"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::nonrecipient::Event>Entity"
+    },
+    {
+      "definition_id": "nonrespondents",
+      "semantic_class": "semantic_role",
+      "raw_label": "nonrespondents",
+      "definition": "One or more entities who stopped answering in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "They have stopped answering"
+      ],
+      "near_miss_distinctions": [
+        "Plural wording suggests multiple or collectively referred-to entities; the evidence does not establish their identities."
+      ],
+      "evidence_context_ids": [
+        "edge:1f2e23a93baa5491b7297e495a786b0b"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::nonrespondents::Event>Entity"
+    },
+    {
+      "definition_id": "nonresponder",
+      "semantic_class": "semantic_role",
+      "raw_label": "nonresponder",
+      "definition": "An entity that stopped answering in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Bryan quit answering"
+      ],
+      "near_miss_distinctions": [
+        "Unlike nonrespondents, this singular-form label is evidenced by one named individual; it does not establish a broader party or service role."
+      ],
+      "evidence_context_ids": [
+        "edge:269640762c185935a520a39f886627c1"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::nonresponder::Event>Entity"
+    },
+    {
+      "definition_id": "nonresponding_participant",
+      "semantic_class": "semantic_role",
+      "raw_label": "nonresponding_participant",
+      "definition": "A participant who did not respond immediately in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they didn't say anything right away"
+      ],
+      "near_miss_distinctions": [
+        "This label indicates a participant and an initial lack of response; it does not establish prolonged refusal or silence."
+      ],
+      "evidence_context_ids": [
+        "edge:1c2bd0de7c415e93b23a76a29d63be64"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::nonresponding_participant::Event>Entity"
+    },
+    {
+      "definition_id": "nonresponding_party",
+      "semantic_class": "semantic_role",
+      "raw_label": "nonresponding_party",
+      "definition": "The party or parties who do not answer, reply, or respond to the narrator's contact or request in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "get them to email me back",
+        "they ignored me",
+        "No response.",
+        "has not gotten a response",
+        "again received no response",
+        "there was no response",
+        "They have not answered",
+        "get contact with them and no answer"
+      ],
+      "near_miss_distinctions": [
+        "Broader than nonresponding_person or nonresponding_service: the evidence identifies a party without consistently specifying whether it is a person, organization, or service."
+      ],
+      "evidence_context_ids": [
+        "edge:427405677bad5c34a613f76fb69e76df",
+        "edge:03b0a917dd6754759929ba550a5228c6",
+        "edge:3732e96b823352efa00807d513c57cad",
+        "edge:da158618a0805c96b249f2c8f39bcabd",
+        "edge:fdc1e647019156db99eb42682d69b5e7",
+        "edge:92ac01e6fa79537fba5ec0f848a5509a",
+        "edge:adcb6e360dc65c179c4e36c7af8b05ed",
+        "edge:fd1e189da7475c41a195a97ecd164b01"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::nonresponding_party::Event>Entity"
+    },
+    {
+      "definition_id": "nonresponding_person",
+      "semantic_class": "semantic_role",
+      "raw_label": "nonresponding_person",
+      "definition": "A person who does not answer or respond to calls, messages, or other contact; some supplied examples also appear to associate named supervisors or other people with the role, so assignment is not uniformly clear.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "he would not answer any phone calls or emails",
+        "Both of My Supervisors Name Larry Kramer",
+        "Manger Name was Asya Linden",
+        "I have not heard from 'HIM'",
+        "he wouldn’t answer",
+        "I did not respond",
+        "He won't answer",
+        "and Elmira Simons"
+      ],
+      "near_miss_distinctions": [
+        "Unlike nonresponding_party, this label specifies a person; however, the list includes bare names and one first-person nonresponse, making the exact participant assignment uncertain."
+      ],
+      "evidence_context_ids": [
+        "edge:fa40eabc7def557bb922e43084750a8e",
+        "edge:fdbf23c9e3a4535f83074a67da5017fe",
+        "edge:a58ba50e1b23521d838a9030e988ac30",
+        "edge:dab9a4ac4c925ad1ad41c6650c002204",
+        "edge:235de97607cb5c89969e0f0ae8ab9af6",
+        "edge:be7a45f407fc51a98b4009ad0b558aee",
+        "edge:af084dc7835e5dccaa479c8782bee646",
+        "edge:618ace4acd415585ba52c6a7452bb99f"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::nonresponding_person::Event>Entity"
+    },
+    {
+      "definition_id": "nonresponding_service",
+      "semantic_class": "semantic_role",
+      "raw_label": "nonresponding_service",
+      "definition": "A service that does not respond when contacted in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "tried to speak live"
+      ],
+      "near_miss_distinctions": [
+        "Unlike nonresponding_person or nonresponding_party, the label specifies a service; the excerpt only weakly indicates unsuccessful live contact."
+      ],
+      "evidence_context_ids": [
+        "edge:2a5b8d4092d8530eb53af7e29de3587d"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::nonresponding_service::Event>Entity"
+    },
+    {
+      "definition_id": "note_author",
+      "semantic_class": "semantic_role",
+      "raw_label": "note_author",
+      "definition": "The person who authored or entered a note in connection with the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the last rep had put in"
+      ],
+      "near_miss_distinctions": [
+        "This is a note-entry role, not necessarily the person who made the underlying decision or took the event action."
+      ],
+      "evidence_context_ids": [
+        "edge:948d131d04435691979d2f459a240986"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::note_author::Event>Entity"
+    },
+    {
+      "definition_id": "notifier",
+      "semantic_class": "semantic_role",
+      "raw_label": "notifier",
+      "definition": "The entity that notifies another party about the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I notified",
+        "She is notifying"
+      ],
+      "near_miss_distinctions": [
+        "The label identifies the notifying participant, not the party being notified; the evidence does not specify the notification content."
+      ],
+      "evidence_context_ids": [
+        "edge:a79d1d03134b520899059ec5de4660c3",
+        "edge:4915b77ba0ff5e2e8823a106475e908d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::notifier::Event>Entity"
+    },
+    {
+      "definition_id": "number associated with",
+      "semantic_class": "semantic_role",
+      "raw_label": "number associated with",
+      "definition": "A telephone number associated with the event or the entity involved; the exact association is not established by the excerpt.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "called the #"
+      ],
+      "near_miss_distinctions": [
+        "Unlike number called, this label does not clearly state that the number was dialed."
+      ],
+      "evidence_context_ids": [
+        "edge:9520ef60dcfb5901b17466211189b378"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::number associated with::Event>Entity"
+    },
+    {
+      "definition_id": "number called",
+      "semantic_class": "semantic_role",
+      "raw_label": "number called",
+      "definition": "The telephone number called in the event, including a toll-free number that rings without an answer.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the toll free number rings",
+        "the toll free number rings but no one answers"
+      ],
+      "near_miss_distinctions": [
+        "Unlike number_answered, this identifies the dialed number, not whether a call to it was answered."
+      ],
+      "evidence_context_ids": [
+        "edge:07e2b9fa82bf52b6afebffd631146a13",
+        "edge:d491bde7f2a256469afbacc0c47b204c"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::number called::Event>Entity"
+    },
+    {
+      "definition_id": "number/system",
+      "semantic_class": "semantic_role",
+      "raw_label": "number/system",
+      "definition": "A telephone number belonging to or used by a system involved in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the toll free number"
+      ],
+      "near_miss_distinctions": [
+        "The label suggests a number/system association, but the evidence does not distinguish the number itself from the phone system it serves."
+      ],
+      "evidence_context_ids": [
+        "edge:8e7c06cd92805f06954c836fcb7cbac6"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::number/system::Event>Entity"
+    },
+    {
+      "definition_id": "number",
+      "semantic_class": "semantic_role",
+      "raw_label": "number",
+      "definition": "A telephone number involved in the event, including a calling, callback, or contact number; the specific direction or function varies across examples.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they called with one matching my area code",
+        "call back number rings",
+        "Datamax has a phone number that doesn't accept calls.",
+        "which sent me to a site for UPS",
+        "I have not called this number",
+        "320 334 8270",
+        "their phone number",
+        "the number"
+      ],
+      "near_miss_distinctions": [
+        "More general than number called or number_answered; examples include numbers merely mentioned, listed, or not called, so do not infer a consistent call direction."
+      ],
+      "evidence_context_ids": [
+        "edge:d79ce5b691685b53a223d620020bd1b2",
+        "edge:21f82d41366a5b55823ee43b01e09453",
+        "edge:10d8d513363955199b898f57980fc4d1",
+        "edge:8b70593d19ea593f8213b17021e382ba",
+        "edge:847bc5036a6f5fee8ce32c9d5c57d6f2",
+        "edge:1ae5e72d6cf45ae8a1fa34e7fe065449",
+        "edge:f2ff80e9902954c0acde205180455bea",
+        "edge:aa289c7bf59c5adea74c9445652a885e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::number::Event>Entity"
+    },
+    {
+      "definition_id": "number_answered",
+      "semantic_class": "semantic_role",
+      "raw_label": "number_answered",
+      "definition": "The telephone number whose call was answered in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "The 833 number was answered."
+      ],
+      "near_miss_distinctions": [
+        "Unlike number called, this label highlights that the call to the number was answered."
+      ],
+      "evidence_context_ids": [
+        "edge:7e95738355d75f5c9960bbdcbc6a9033"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::number_answered::Event>Entity"
+    },
+    {
+      "definition_id": "number_appearing_as",
+      "semantic_class": "semantic_role",
+      "raw_label": "number_appearing_as",
+      "definition": "A number displayed or made to appear as a particular value in connection with the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "makes the phone # look like a 8 instead of 6"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a number merely called or associated with the event, this concerns the number's presented or altered appearance."
+      ],
+      "evidence_context_ids": [
+        "edge:674ec0f70d3150f5a38c6b0e5a922752"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::number_appearing_as::Event>Entity"
+    },
+    {
+      "definition_id": "number_assessed",
+      "semantic_class": "semantic_role",
+      "raw_label": "number_assessed",
+      "definition": "A telephone number assessed or characterized as tied to a scam in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the number is tied to a scam"
+      ],
+      "near_miss_distinctions": [
+        "This describes an evaluation or association of the number, not necessarily who owns it or called it."
+      ],
+      "evidence_context_ids": [
+        "edge:580e7de4649058d0afc5de5dab78ee19"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::number_assessed::Event>Entity"
+    },
+    {
+      "definition_id": "number_associated_with",
+      "semantic_class": "semantic_role",
+      "raw_label": "number_associated_with",
+      "definition": "A telephone or support number associated with a named organization or service.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "support number of RoboJAP"
+      ],
+      "near_miss_distinctions": [
+        "Unlike number called, the evidence identifies an association with a service and does not say the number was dialed."
+      ],
+      "evidence_context_ids": [
+        "edge:f69b796fd07f5e9db8a12aae8df28154"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::number_associated_with::Event>Entity"
+    },
+    {
+      "definition_id": "number_believed_spoofed",
+      "semantic_class": "semantic_role",
+      "raw_label": "number_believed_spoofed",
+      "definition": "A telephone number believed by the narrator to have been spoofed in connection with a call.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "They called from a Wisconsin number that I assume is spoofed"
+      ],
+      "near_miss_distinctions": [
+        "This records a belief or suspicion, not a confirmed finding that the number was spoofed."
+      ],
+      "evidence_context_ids": [
+        "edge:64b365a180005fd59c0d858a6aacdadd"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::number_believed_spoofed::Event>Entity"
+    },
+    {
+      "definition_id": "number_blocked",
+      "semantic_class": "semantic_role",
+      "raw_label": "number_blocked",
+      "definition": "The telephone number that the narrator blocked in connection with the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I then block the number."
+      ],
+      "near_miss_distinctions": [
+        "Unlike number called, this identifies the number as the object of a blocking action."
+      ],
+      "evidence_context_ids": [
+        "edge:3713591860205f178884f420eabd1853"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::number_blocked::Event>Entity"
+    }
+  ]
+}

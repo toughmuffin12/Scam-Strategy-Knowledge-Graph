@@ -1,0 +1,1355 @@
+{
+  "definitions": [
+    {
+      "definition_id": "party_contacted",
+      "semantic_class": "semantic_role",
+      "raw_label": "party_contacted",
+      "definition": "The Entity contacted in the context of the Event; the label does not specify who initiated contact or the medium.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "checked w/Ebay"
+      ],
+      "near_miss_distinctions": [
+        "Unlike party_to_contact, this concerns an entity contacted, not necessarily a party the event's participant is expected to contact."
+      ],
+      "evidence_context_ids": [
+        "edge:6a31586fafc55aff9e77e15db141c0ba"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::party_contacted::Event>Entity"
+    },
+    {
+      "definition_id": "party_denied_help",
+      "semantic_class": "semantic_role",
+      "raw_label": "party_denied_help",
+      "definition": "The Entity that refused to provide help in the context of the Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "refused to help"
+      ],
+      "near_miss_distinctions": [
+        "Refusal to help is narrower than a general failure to respond or failure to provide a refund."
+      ],
+      "evidence_context_ids": [
+        "edge:af1299979df45b16a11114b3efc30904"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::party_denied_help::Event>Entity"
+    },
+    {
+      "definition_id": "party_disputed_as_owing_refund",
+      "semantic_class": "semantic_role",
+      "raw_label": "party_disputed_as_owing_refund",
+      "definition": "The Entity represented as disputing or being disputed in relation to owing a refund; the excerpt alone does not establish which party asserts the debt.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they owed me 3300.00"
+      ],
+      "near_miss_distinctions": [
+        "This concerns an alleged refund obligation, not simply a party that refuses to refund."
+      ],
+      "evidence_context_ids": [
+        "edge:557609e440e05b37b0932eb444236a32"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::party_disputed_as_owing_refund::Event>Entity"
+    },
+    {
+      "definition_id": "party_ending_call",
+      "semantic_class": "semantic_role",
+      "raw_label": "party_ending_call",
+      "definition": "The Entity that ends a telephone call in the context of the Event; the examples describe the entity as the party hanging up.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "was hung up again",
+        "hung up the telephone"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from party_hanging_up, which labels the party doing the act; the observed usage here points to the entity who ended the call."
+      ],
+      "evidence_context_ids": [
+        "edge:411f7cd5389b562fa6dd169efda7c90a",
+        "edge:d0280007b81d59b7955e1d680772cfc3"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::party_ending_call::Event>Entity"
+    },
+    {
+      "definition_id": "party_expected_to_pay",
+      "semantic_class": "semantic_role",
+      "raw_label": "party_expected_to_pay",
+      "definition": "The Entity expected to make a payment associated with the Event; expectation may be conditional.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "if I don't pay"
+      ],
+      "near_miss_distinctions": [
+        "Unlike payer, this identifies an expected payer, not necessarily one who actually paid."
+      ],
+      "evidence_context_ids": [
+        "edge:10164d59cf065b219a82046f53262f53"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::party_expected_to_pay::Event>Entity"
+    },
+    {
+      "definition_id": "party_expected_to_send",
+      "semantic_class": "semantic_role",
+      "raw_label": "party_expected_to_send",
+      "definition": "The Entity expected to send a product or other item in the context of the Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "never sending out any product"
+      ],
+      "near_miss_distinctions": [
+        "This concerns sending an item, not sending payment or contacting someone."
+      ],
+      "evidence_context_ids": [
+        "edge:c3761cf87b04573a942d9883325589b8"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::party_expected_to_send::Event>Entity"
+    },
+    {
+      "definition_id": "party_from_whom_no_response_was_received",
+      "semantic_class": "semantic_role",
+      "raw_label": "party_from_whom_no_response_was_received",
+      "definition": "The Entity from which no response was received in the context of the Event; the excerpt indicates an attempt to email that entity.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "email them"
+      ],
+      "near_miss_distinctions": [
+        "No response is not necessarily the same as a party not answering a particular call or not initiating contact."
+      ],
+      "evidence_context_ids": [
+        "edge:03cbdeb2a8a1521680c4caccab75ce53"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::party_from_whom_no_response_was_received::Event>Entity"
+    },
+    {
+      "definition_id": "party_from_whom_notice_was_absent",
+      "semantic_class": "semantic_role",
+      "raw_label": "party_from_whom_notice_was_absent",
+      "definition": "The Entity whose action occurred without notice being given to the affected party, as represented in the Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they took more out without notice"
+      ],
+      "near_miss_distinctions": [
+        "This identifies the party associated with the action lacking notice, not the recipient of a notice."
+      ],
+      "evidence_context_ids": [
+        "edge:73aab09c69ba5304ae25f38d43ae037c"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::party_from_whom_notice_was_absent::Event>Entity"
+    },
+    {
+      "definition_id": "party_hanging_up",
+      "semantic_class": "semantic_role",
+      "raw_label": "party_hanging_up",
+      "definition": "The Entity that hangs up or ends a telephone call in the context of the Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I hung up the phone",
+        "they hung up on me"
+      ],
+      "near_miss_distinctions": [
+        "Unlike party_ending_call, the observed label directly marks the entity performing the hanging-up action; it is not the party on whom the phone is hung up."
+      ],
+      "evidence_context_ids": [
+        "edge:aa074c689d025959adedc4e6afcccc38",
+        "edge:7b11a6dc57d5518898b5d63441cd86d7"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::party_hanging_up::Event>Entity"
+    },
+    {
+      "definition_id": "party_making_charge",
+      "semantic_class": "semantic_role",
+      "raw_label": "party_making_charge",
+      "definition": "The Entity that imposes or processes a charge in the context of the Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "They also charged me twice"
+      ],
+      "near_miss_distinctions": [
+        "A party making a charge is distinct from the payer and from an entity merely receiving a payment."
+      ],
+      "evidence_context_ids": [
+        "edge:c87b9eedc4a654a6b88a2afcfaa83bc4",
+        "edge:d8b0d4d160bd5d4da1945024ef1424b9"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::party_making_charge::Event>Entity"
+    },
+    {
+      "definition_id": "party_not_answering",
+      "semantic_class": "semantic_role",
+      "raw_label": "party_not_answering",
+      "definition": "The Entity that does not answer an attempted communication in the context of the Event; the excerpt does not specify the communication channel.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "no others were answered"
+      ],
+      "near_miss_distinctions": [
+        "Unlike party_whose_communications_were_unanswered, this label may identify the party failing to answer rather than the party whose messages went unanswered."
+      ],
+      "evidence_context_ids": [
+        "edge:3146d288b7935e65b86d782d69b0cca9"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::party_not_answering::Event>Entity"
+    },
+    {
+      "definition_id": "party_not_contacting",
+      "semantic_class": "semantic_role",
+      "raw_label": "party_not_contacting",
+      "definition": "The Entity that does not contact another participant in the context of the Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "she has not contacted me since"
+      ],
+      "near_miss_distinctions": [
+        "This concerns an absence of initiated contact, not an unanswered communication or lack of phone contact specifically."
+      ],
+      "evidence_context_ids": [
+        "edge:99d4d0b8ff325702a76ddb1763171ade"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::party_not_contacting::Event>Entity"
+    },
+    {
+      "definition_id": "party_not_identifying",
+      "semantic_class": "semantic_role",
+      "raw_label": "party_not_identifying",
+      "definition": "The Entity that does not disclose its identity or identifying affiliation in the context of the Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "do not say what credit card company they are from"
+      ],
+      "near_miss_distinctions": [
+        "Unlike party_not_identifying_itself, the observed example concerns withholding an affiliation or source, not specifically failing to state who the entity itself is."
+      ],
+      "evidence_context_ids": [
+        "edge:563caf5a136158179312828754a00239"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::party_not_identifying::Event>Entity"
+    },
+    {
+      "definition_id": "party_not_identifying_itself",
+      "semantic_class": "semantic_role",
+      "raw_label": "party_not_identifying_itself",
+      "definition": "The Entity that does not identify who it is in the context of the Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they could not tell me who they were"
+      ],
+      "near_miss_distinctions": [
+        "Narrower than party_not_identifying where the omitted information may be an affiliation or other identifying detail."
+      ],
+      "evidence_context_ids": [
+        "edge:71285cc37dcb52b79e87f99da204e030"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::party_not_identifying_itself::Event>Entity"
+    },
+    {
+      "definition_id": "party_not_providing_proof",
+      "semantic_class": "semantic_role",
+      "raw_label": "party_not_providing_proof",
+      "definition": "The Entity that fails to provide proof or supporting evidence in the context of the Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they fail to give proof"
+      ],
+      "near_miss_distinctions": [
+        "This concerns missing substantiation, not an inability to validate a claim or a refusal to help generally."
+      ],
+      "evidence_context_ids": [
+        "edge:bf41b76716a552f6b7b89b4687033022"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::party_not_providing_proof::Event>Entity"
+    },
+    {
+      "definition_id": "party_not_refunding",
+      "semantic_class": "semantic_role",
+      "raw_label": "party_not_refunding",
+      "definition": "The Entity that does not issue a refund associated with the Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "They do not refund your money",
+        "They will not refund my money"
+      ],
+      "near_miss_distinctions": [
+        "Unlike party_withholding_full_refund, this label does not indicate whether a partial refund was offered."
+      ],
+      "evidence_context_ids": [
+        "edge:1e84f0e9a9245214a84bef2477c50d3a",
+        "edge:fa6ffd805301564b9a9f1416fc02f9dc"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::party_not_refunding::Event>Entity"
+    },
+    {
+      "definition_id": "party_proposing_discussion",
+      "semantic_class": "semantic_role",
+      "raw_label": "party_proposing_discussion",
+      "definition": "The Entity proposing discussion about the matter in the context of the Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "we can discuss"
+      ],
+      "near_miss_distinctions": [
+        "A proposal to discuss is distinct from merely providing a contact number or making contact."
+      ],
+      "evidence_context_ids": [
+        "edge:77fcf1b1bb1850fcb5cb25cb00a53073"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::party_proposing_discussion::Event>Entity"
+    },
+    {
+      "definition_id": "party_providing_number",
+      "semantic_class": "semantic_role",
+      "raw_label": "party_providing_number",
+      "definition": "The Entity that provides a number for reaching a party in the context of the Event; the number may be contact information.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the number to reach us"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from the party being contacted and from an entity that lacks contact details."
+      ],
+      "evidence_context_ids": [
+        "edge:e9861efb812b530d870c635f55dcbcc4"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::party_providing_number::Event>Entity"
+    },
+    {
+      "definition_id": "party_receiving_no_phone_contact",
+      "semantic_class": "semantic_role",
+      "raw_label": "party_receiving_no_phone_contact",
+      "definition": "The Entity with which no contact was made by phone in the context of the Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "No contact has been made via phone"
+      ],
+      "near_miss_distinctions": [
+        "This is specifically an absence of telephone contact; it does not establish that no contact occurred through other channels."
+      ],
+      "evidence_context_ids": [
+        "edge:9a00d90571a85f6eb990db086fba45f7"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::party_receiving_no_phone_contact::Event>Entity"
+    },
+    {
+      "definition_id": "party_refering_to_legal_action",
+      "semantic_class": "semantic_role",
+      "raw_label": "party_refering_to_legal_action",
+      "definition": "The Entity referring to possible legal action in the context of the Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "before taking any legal action"
+      ],
+      "near_miss_distinctions": [
+        "This identifies a party associated with a reference to legal action, not necessarily one that has filed or taken such action."
+      ],
+      "evidence_context_ids": [
+        "edge:e28e94e00a36581393798c1dbbc9c224"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::party_refering_to_legal_action::Event>Entity"
+    },
+    {
+      "definition_id": "party_repeating_number",
+      "semantic_class": "semantic_role",
+      "raw_label": "party_repeating_number",
+      "definition": "The Entity that repeats a number in the context of the Event; the excerpt does not clarify the number's kind.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I repeat"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from providing a number; repeating presupposes the number has already been stated."
+      ],
+      "evidence_context_ids": [
+        "edge:0d58c1de31b55803945b3074cd186085"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::party_repeating_number::Event>Entity"
+    },
+    {
+      "definition_id": "party_supposed_to_pay",
+      "semantic_class": "semantic_role",
+      "raw_label": "party_supposed_to_pay",
+      "definition": "The Entity represented as supposed or expected to pay in the context of the Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they supposedly have to pay"
+      ],
+      "near_miss_distinctions": [
+        "Like party_expected_to_pay, this indicates an obligation or expectation rather than confirmed payment; the example does not establish a distinct role."
+      ],
+      "evidence_context_ids": [
+        "edge:4f5605787b8d5d50bcdcdc3c3d85c893"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::party_supposed_to_pay::Event>Entity"
+    },
+    {
+      "definition_id": "party_taking_money",
+      "semantic_class": "semantic_role",
+      "raw_label": "party_taking_money",
+      "definition": "The Entity that takes or withdraws money in the context of the Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they took more out"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from payer: this label marks the party taking funds, not the party making a payment."
+      ],
+      "evidence_context_ids": [
+        "edge:b323bb9f232a5f988c24a28472a03067"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::party_taking_money::Event>Entity"
+    },
+    {
+      "definition_id": "party_that_does_not_contact",
+      "semantic_class": "semantic_role",
+      "raw_label": "party_that_does_not_contact",
+      "definition": "The Entity that does not initiate contact with another party in the context of the Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "They never contact you"
+      ],
+      "near_miss_distinctions": [
+        "Overlaps with party_not_contacting; the observed example does not establish a semantic distinction beyond its phrasing."
+      ],
+      "evidence_context_ids": [
+        "edge:51fb505fd65856bb8d58b373bcad7c26"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::party_that_does_not_contact::Event>Entity"
+    },
+    {
+      "definition_id": "party_that_might_take_advantage",
+      "semantic_class": "semantic_role",
+      "raw_label": "party_that_might_take_advantage",
+      "definition": "The Entity described as potentially able to take advantage of another party in the context of the Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they can't take advantage"
+      ],
+      "near_miss_distinctions": [
+        "This concerns potential exploitation or unfair advantage, not a confirmed act of taking money or making a charge."
+      ],
+      "evidence_context_ids": [
+        "edge:25290d48cc0f50f4b21303f4c89e1b43"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::party_that_might_take_advantage::Event>Entity"
+    },
+    {
+      "definition_id": "party_to_be_billed",
+      "semantic_class": "semantic_role",
+      "raw_label": "party_to_be_billed",
+      "definition": "The Entity that is to receive a bill or be charged for an amount in the context of the Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "bill you hundreds of dollars"
+      ],
+      "near_miss_distinctions": [
+        "This is the intended recipient of a bill, not necessarily the entity making the charge or the payer."
+      ],
+      "evidence_context_ids": [
+        "edge:dd30cda522e45a56962a5e2e87835680"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::party_to_be_billed::Event>Entity"
+    },
+    {
+      "definition_id": "party_to_be_stopped",
+      "semantic_class": "semantic_role",
+      "raw_label": "party_to_be_stopped",
+      "definition": "The Entity that is supposed to be stopped or prevented from continuing an action in the context of the Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they need to be stop"
+      ],
+      "near_miss_distinctions": [
+        "The label marks the target of stopping, not the party performing the stopping."
+      ],
+      "evidence_context_ids": [
+        "edge:0c70db42e3d95896a54bd57f52679873"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::party_to_be_stopped::Event>Entity"
+    },
+    {
+      "definition_id": "party_to_call",
+      "semantic_class": "semantic_role",
+      "raw_label": "party_to_call",
+      "definition": "The Entity that is to be called in the context of the Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I had to call"
+      ],
+      "near_miss_distinctions": [
+        "This is the intended call recipient, not the caller; the brief example does not identify the recipient explicitly."
+      ],
+      "evidence_context_ids": [
+        "edge:60e354d2624754c185dc50c2aeef7985"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::party_to_call::Event>Entity"
+    },
+    {
+      "definition_id": "party_to_contact",
+      "semantic_class": "semantic_role",
+      "raw_label": "party_to_contact",
+      "definition": "The Entity that another participant is to contact or get back to in the context of the Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "get back to us"
+      ],
+      "near_miss_distinctions": [
+        "Unlike party_contacted, this denotes the intended recipient of contact rather than a party already contacted."
+      ],
+      "evidence_context_ids": [
+        "edge:b50558626a375145bd1f741b3f4e0c65"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::party_to_contact::Event>Entity"
+    },
+    {
+      "definition_id": "party_to_contact_narrator",
+      "semantic_class": "semantic_role",
+      "raw_label": "party_to_contact_narrator",
+      "definition": "The Entity expected to contact the narrator, as indicated by the narrator waiting to hear from that entity.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "until i hear from them"
+      ],
+      "near_miss_distinctions": [
+        "Unlike party_to_contact, this observed use has the Entity as the expected initiator and the narrator as recipient."
+      ],
+      "evidence_context_ids": [
+        "edge:44f16c8e3d775be7b5646e5e7108c052"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::party_to_contact_narrator::Event>Entity"
+    },
+    {
+      "definition_id": "party_unable_to_validate",
+      "semantic_class": "semantic_role",
+      "raw_label": "party_unable_to_validate",
+      "definition": "The Entity unable to validate or confirm a claim in the context of the Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they are unable to validate that claim"
+      ],
+      "near_miss_distinctions": [
+        "An inability to validate is distinct from a failure to provide proof, which does not itself state inability."
+      ],
+      "evidence_context_ids": [
+        "edge:93bff432a78556fa8d6858a895e6e624"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::party_unable_to_validate::Event>Entity"
+    },
+    {
+      "definition_id": "party_whose_action_was_not_authorized",
+      "semantic_class": "semantic_role",
+      "raw_label": "party_whose_action_was_not_authorized",
+      "definition": "The Entity whose action is represented as unauthorized in the context of the Event; the excerpt does not specify the action itself.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "authorized them"
+      ],
+      "near_miss_distinctions": [
+        "This identifies the party associated with an authorization issue, not necessarily the party that granted or withheld authorization."
+      ],
+      "evidence_context_ids": [
+        "edge:5542cf355b2f5991b5f988d0371ca704"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::party_whose_action_was_not_authorized::Event>Entity"
+    },
+    {
+      "definition_id": "party_whose_communications_were_unanswered",
+      "semantic_class": "semantic_role",
+      "raw_label": "party_whose_communications_were_unanswered",
+      "definition": "The Entity whose communications were not answered in the context of the Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "no others were answered"
+      ],
+      "near_miss_distinctions": [
+        "Unlike party_not_answering, this marks the sender of unanswered communications rather than the party failing to answer."
+      ],
+      "evidence_context_ids": [
+        "edge:bfe148a07ba65226b04d503fc729d635"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::party_whose_communications_were_unanswered::Event>Entity"
+    },
+    {
+      "definition_id": "party_withholding_full_refund",
+      "semantic_class": "semantic_role",
+      "raw_label": "party_withholding_full_refund",
+      "definition": "The Entity that does not return the entire amount owed as a refund in the context of the Event; partial refund or withholding is possible.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they won’t refund everything"
+      ],
+      "near_miss_distinctions": [
+        "Unlike party_not_refunding, this explicitly allows that some refund may be given while the full amount is withheld."
+      ],
+      "evidence_context_ids": [
+        "edge:0a75837198545ab5ad0d8e63d2222acf"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::party_withholding_full_refund::Event>Entity"
+    },
+    {
+      "definition_id": "party_without_contact_details",
+      "semantic_class": "semantic_role",
+      "raw_label": "party_without_contact_details",
+      "definition": "The Entity lacking contact details, such as a phone number or address, in the context of the Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they have no phone number or address"
+      ],
+      "near_miss_distinctions": [
+        "Lacking contact details is distinct from not contacting someone or receiving no response."
+      ],
+      "evidence_context_ids": [
+        "edge:adbb4958c8d0568bba947b32f9956dd4"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::party_without_contact_details::Event>Entity"
+    },
+    {
+      "definition_id": "passenger",
+      "semantic_class": "semantic_role",
+      "raw_label": "passenger",
+      "definition": "The Entity intended to be transported or carried in the Event. The observed examples include a person and a puppy, so the role is not limited to human passengers.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I need a driver for my father.",
+        "the puppy"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from a driver or transporter, who performs the transport rather than being transported."
+      ],
+      "evidence_context_ids": [
+        "edge:10d6a67bb829554caefbb065e354057f",
+        "edge:5196ff3041cd521dbfbb3e1ebbb7377a",
+        "edge:a4cf4d86281d5d6bbbc4f52fc04cabfe",
+        "edge:6414e5bcba525d9fb30472dd5e0ab02f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::passenger::Event>Entity"
+    },
+    {
+      "definition_id": "passengers",
+      "semantic_class": "semantic_role",
+      "raw_label": "passengers",
+      "definition": "The Entity or Entities transported by a driver in the context of the Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "drives you"
+      ],
+      "near_miss_distinctions": [
+        "The plural label suggests transported passengers collectively; the excerpt does not establish a distinction from passenger."
+      ],
+      "evidence_context_ids": [
+        "edge:4cbfa123f0ef5882a94f15d124048b2e"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::passengers::Event>Entity"
+    },
+    {
+      "definition_id": "patient",
+      "semantic_class": "semantic_role",
+      "raw_label": "patient",
+      "definition": "The Entity that is the patient or affected target of the Event. The examples vary between people seen in a medical context and an entity or system that is not shut down, so the precise scope is uncertain.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "saw doctors",
+        "do not shut down"
+      ],
+      "near_miss_distinctions": [
+        "The examples do not establish whether this is specifically a medical patient role or a broader affected-entity role."
+      ],
+      "evidence_context_ids": [
+        "edge:7170c162c01b57b7b607c7bcb77489fe",
+        "edge:acedd12f2e7e5540950a1f6ae0eede70"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::patient::Event>Entity"
+    },
+    {
+      "definition_id": "payee",
+      "semantic_class": "semantic_role",
+      "raw_label": "payee",
+      "definition": "The Entity receiving, or designated to receive, money or value in a payment or refund-related Event. Examples include people, companies, agencies, and a negotiated balance, so the argument may identify a recipient or the amount/balance in the observed annotations.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "paid to them",
+        "paid him",
+        "gave them $499.99",
+        "paid them 5 BTC",
+        "the negotiated balance"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from payer, who provides the payment; the evidence includes one balance-like argument, so not every instance is unambiguously a recipient."
+      ],
+      "evidence_context_ids": [
+        "edge:933df5d87bc3517281f4bc5082042ec2",
+        "edge:371e948ca9535930b429d60d0b9f83a0",
+        "edge:99c7df2bb38b572b91aacec5b8f49ea3",
+        "edge:21d03b0825755cc48c1e0a822e7e7c1a",
+        "edge:8b8e7ca34ccb571aae7c851ceb13c8c7",
+        "edge:f72a33025fd1552d848b3cda4c52570f",
+        "edge:8db53cafbe0c564981f62ef20b679a54",
+        "edge:48dcd7527d9e5b0a8a5f40180e92fa7a"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::payee::Event>Entity"
+    },
+    {
+      "definition_id": "payee_account",
+      "semantic_class": "semantic_role",
+      "raw_label": "payee_account",
+      "definition": "The Entity serving as the account designated to receive a payment in the context of the Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "to the account indicated"
+      ],
+      "near_miss_distinctions": [
+        "An account is the payment destination, unlike a payee that is ordinarily the recipient party; the excerpt does not distinguish these clearly."
+      ],
+      "evidence_context_ids": [
+        "edge:9360eb7d6fa250cd86ba28ce5d733d69"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::payee_account::Event>Entity"
+    },
+    {
+      "definition_id": "payee_named",
+      "semantic_class": "semantic_role",
+      "raw_label": "payee_named",
+      "definition": "The Entity identified as the named payee of a payment instrument or payment in the context of the Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "written to my name"
+      ],
+      "near_miss_distinctions": [
+        "This concerns the name designated as payee, not necessarily proof that payment was received."
+      ],
+      "evidence_context_ids": [
+        "edge:5d6e813e3f93574996a523b2c2737913"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::payee_named::Event>Entity"
+    },
+    {
+      "definition_id": "payee_wallet",
+      "semantic_class": "semantic_role",
+      "raw_label": "payee_wallet",
+      "definition": "The Entity identifying a wallet designated to receive payment in the context of the Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "my Bitcoin wallet 188rqWHkgRf8mXfn7sj3iHeXeJ324SvGtH",
+        "to this account wallet"
+      ],
+      "near_miss_distinctions": [
+        "A wallet is a particular payment destination, while payee may denote the person or organization receiving value."
+      ],
+      "evidence_context_ids": [
+        "edge:f2b25a53a1305c3980f5690e6190855f",
+        "edge:854b8bc58cbe592fb37cbf3e6c20bb1f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::payee_wallet::Event>Entity"
+    },
+    {
+      "definition_id": "payer",
+      "semantic_class": "semantic_role",
+      "raw_label": "payer",
+      "definition": "The Entity that makes or is required to make a payment in the context of the Event. Observed examples include an actual payer and a party described as needing to prepay.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I paid a $4.99 shipping fee",
+        "I sent him $300",
+        "paid with my Visa",
+        "you have to prepay"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from payee, the recipient; some examples include payer-related payment instruments or amounts, so the precise argument attachment is not always clear."
+      ],
+      "evidence_context_ids": [
+        "edge:048fc33cd21a5480ba149203734af36e",
+        "edge:a09b0f19c94e57f78aceff24fc104f6e",
+        "edge:1a8eacd2d9b65a22b8a706cbddf90f9d",
+        "edge:c01c947f944c520dadffdf9489cccadc",
+        "edge:7679838e4db95421b7592631a6a69ce5",
+        "edge:bce416c6393f5752b0dc41795a33e0ed",
+        "edge:f7e79b56df745169b5e88e29d2d2856d",
+        "edge:cc60654a0db55a01b0b7a11895b3a9e2"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::payer::Event>Entity"
+    },
+    {
+      "definition_id": "payer_account",
+      "semantic_class": "semantic_role",
+      "raw_label": "payer_account",
+      "definition": "The Entity representing the account from which a payment or debit is made in the context of the Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they debited my bank account"
+      ],
+      "near_miss_distinctions": [
+        "The account is the source or instrument of funds, not necessarily the person who is payer."
+      ],
+      "evidence_context_ids": [
+        "edge:1646c707d45c56cd94b6dc520c1a7471"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::payer_account::Event>Entity"
+    },
+    {
+      "definition_id": "payer_of_refund",
+      "semantic_class": "semantic_role",
+      "raw_label": "payer_of_refund",
+      "definition": "The Entity from which a refund payment is expected or received in the context of the Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "from them"
+      ],
+      "near_miss_distinctions": [
+        "This specifies the payer of a refund, not the recipient of the refund; the brief excerpt leaves the direction somewhat uncertain."
+      ],
+      "evidence_context_ids": [
+        "edge:e652cc90b01d5985855c6f2e39af0667"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::payer_of_refund::Event>Entity"
+    },
+    {
+      "definition_id": "payer_or_account_holder",
+      "semantic_class": "semantic_role",
+      "raw_label": "payer_or_account_holder",
+      "definition": "The Entity identified as either the payer or the holder of an account involved in the Event; the label explicitly leaves those roles unresolved.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "my account"
+      ],
+      "near_miss_distinctions": [
+        "Unlike payer, this may denote account ownership without establishing that the entity made the payment."
+      ],
+      "evidence_context_ids": [
+        "edge:31e67f026fd95ea4bf2547597c72ffab"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::payer_or_account_holder::Event>Entity"
+    },
+    {
+      "definition_id": "payer_or_employer",
+      "semantic_class": "semantic_role",
+      "raw_label": "payer_or_employer",
+      "definition": "The Entity that was supposed to pay in an employment-related context, potentially an employer; the example does not establish the exact party identity.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I was Supposed to get paid"
+      ],
+      "near_miss_distinctions": [
+        "The label allows an employer or other payer and does not identify a confirmed payment."
+      ],
+      "evidence_context_ids": [
+        "edge:40ddcb68b4845e69ba111dd9d7db2c41"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::payer_or_employer::Event>Entity"
+    },
+    {
+      "definition_id": "payment device",
+      "semantic_class": "semantic_role",
+      "raw_label": "payment device",
+      "definition": "The Entity serving as a device used to take or process payment in the context of the Event; the example is a Square reader used to swipe a card.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "They came back with a square and swiped my card."
+      ],
+      "near_miss_distinctions": [
+        "A payment device is distinct from the payment method or the card being used."
+      ],
+      "evidence_context_ids": [
+        "edge:cd36e6948fb55d5d9ebc314491cb2e85"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::payment device::Event>Entity"
+    },
+    {
+      "definition_id": "payment location described in request",
+      "semantic_class": "semantic_role",
+      "raw_label": "payment location described in request",
+      "definition": "The Entity or place identified as the requested location for making or depositing a payment.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "to be deposited in Bitcoin machine near border"
+      ],
+      "near_miss_distinctions": [
+        "A location is where payment is to occur, unlike a payment address, account, or method."
+      ],
+      "evidence_context_ids": [
+        "edge:c44cdacce0d657c78fb7d8861ba00ea6"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::payment location described in request::Event>Entity"
+    },
+    {
+      "definition_id": "payment method",
+      "semantic_class": "semantic_role",
+      "raw_label": "payment method",
+      "definition": "The Entity or instrument representing the means by which payment is made or requested, such as PayPal or gift cards.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "through a pay pal option",
+        "in gift cards"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from a payment device, account, wallet, or address, which identifies a particular tool or destination rather than the means category."
+      ],
+      "evidence_context_ids": [
+        "edge:976d730978d95836a223b3813ae550b7",
+        "edge:b5c6474628b05d4183a36de0dbcff697"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::payment method::Event>Entity"
+    },
+    {
+      "definition_id": "payment source",
+      "semantic_class": "semantic_role",
+      "raw_label": "payment source",
+      "definition": "The Entity identified as the source from which money was taken or paid in the context of the Event; the evidence identifies the narrator as source.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "from me"
+      ],
+      "near_miss_distinctions": [
+        "The payment source is the origin of funds, not the recipient or payment method."
+      ],
+      "evidence_context_ids": [
+        "edge:b4b0dfe907a7559fbd043fd1ada16ab4"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::payment source::Event>Entity"
+    },
+    {
+      "definition_id": "payment",
+      "semantic_class": "semantic_role",
+      "raw_label": "payment",
+      "definition": "An Entity representing the payment, funds, or payment-related item associated with the Event. Examples include a paycheck, cash, an amount paid, and a payment that was not sent, so the role's exact scope varies across contexts.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "my first paycheck",
+        "I was scammed out of $620",
+        "complete payment",
+        "No money was sent",
+        "cash"
+      ],
+      "near_miss_distinctions": [
+        "Unlike payer and payee, this label can identify the payment or funds themselves rather than either participant; the examples do not resolve all uses."
+      ],
+      "evidence_context_ids": [
+        "edge:35e449330b0153529e484d69a9b7baa1",
+        "edge:42a0067be07b57feb862b10db8db4679",
+        "edge:fc96e19af7f056c1b797d23274a90d76",
+        "edge:ea67d1c4eeef544a8c915991d770876a",
+        "edge:9d1ba85fef605df2b5be512f79676f8e",
+        "edge:84e2f64547bc5ed38e706da329fd5fd6",
+        "edge:8664352f365d5d7e9df491c6374ff982",
+        "edge:5fe625e77f965ad7bab5369d6bdea6aa"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::payment::Event>Entity"
+    },
+    {
+      "definition_id": "payment_account",
+      "semantic_class": "semantic_role",
+      "raw_label": "payment_account",
+      "definition": "The Entity representing an account or wallet used as the destination or venue for payment in the context of the Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "on their \"Bitcoin\" wallet only",
+        "to the account indicated",
+        "in my personal account"
+      ],
+      "near_miss_distinctions": [
+        "Overlaps with payee_account and payee_wallet; the examples do not establish whether this label always marks the destination rather than a more general account involved in payment."
+      ],
+      "evidence_context_ids": [
+        "edge:db21988ead7f5bb3a3c4b3985747e3c4",
+        "edge:772fac5653855638b2a49c53ec9ec2b7",
+        "edge:4e1bd5f9b8c45721b847b8911d553a8d",
+        "edge:0a01e5501c63536a82eeb883361b1bcc",
+        "edge:2acc3fccb4c0540294f2f24291dbbbf7"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::payment_account::Event>Entity"
+    },
+    {
+      "definition_id": "payment_address",
+      "semantic_class": "semantic_role",
+      "raw_label": "payment_address",
+      "definition": "The Entity identifying an address to which payment is to be sent in the context of the Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "send them over to a specified address"
+      ],
+      "near_miss_distinctions": [
+        "An address identifies a destination, whereas a payment account or wallet may be a broader receiving facility."
+      ],
+      "evidence_context_ids": [
+        "edge:40a2308a848f50b59f5056057450b28e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::payment_address::Event>Entity"
+    },
+    {
+      "definition_id": "payment_amount",
+      "semantic_class": "semantic_role",
+      "raw_label": "payment_amount",
+      "definition": "The Entity expressing the amount, value, or funds associated with a payment in the context of the Event. One example describes a means of paying rather than a numeric amount, so usage is not fully consistent.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "almost $200.00",
+        "pay $1500 upfront",
+        "pay $900",
+        "pay 650 for FedEx",
+        "I can pay with the winnings"
+      ],
+      "near_miss_distinctions": [
+        "A monetary amount is distinct from a payment method, asset, or payer; the last example may instead refer to a funding source."
+      ],
+      "evidence_context_ids": [
+        "edge:a3583e9254b45d65973be9a13f8e17ab",
+        "edge:cb0f192aae205cb8a785d150460d6125",
+        "edge:fa41a8ff24885bafbd1a6ce00939f7de",
+        "edge:4d42766d7f9a5e32a475f667dc7c0fc0",
+        "edge:70a02c67ef1b528da0b8c6a219f024dc"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::payment_amount::Event>Entity"
+    },
+    {
+      "definition_id": "payment_asset",
+      "semantic_class": "semantic_role",
+      "raw_label": "payment_asset",
+      "definition": "The Entity representing the asset or currency transferred as payment in the context of the Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "paid them 5 BTC"
+      ],
+      "near_miss_distinctions": [
+        "An asset or currency is distinct from the amount of payment, payee, and payment method."
+      ],
+      "evidence_context_ids": [
+        "edge:675001d3c5ed5d3e8762d9f9ae0df732"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::payment_asset::Event>Entity"
+    }
+  ]
+}

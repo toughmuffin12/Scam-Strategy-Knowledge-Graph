@@ -1,0 +1,1440 @@
+{
+  "definitions": [
+    {
+      "definition_id": "semantic_role::downloaded_software::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "downloaded_software",
+      "definition": "The Entity that is the software or program downloaded in the Event; the evidence identifies a program on a flash drive, so the precise software type is unclear.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a flash drive program"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from downloader, which identifies the participant doing the download."
+      ],
+      "evidence_context_ids": [
+        "edge:97235368903d5def8b1f554a6334e4fa"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::downloaded_software::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::downloader::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "downloader",
+      "definition": "The Entity performing or required to perform the download Event; the examples do not establish whether the argument is always a person.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I downloaded a flash drive program",
+        "i had to download"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from downloaded_software, which is the item downloaded rather than the downloader."
+      ],
+      "evidence_context_ids": [
+        "edge:2b27f3242d485ed883a0e81577abbb93",
+        "edge:351cc6f03aea5a4ca7367c621ceaf8ef"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::downloader::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::drawee_bank::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "drawee_bank",
+      "definition": "The bank on which a check involved in the Event is drawn.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Check drawn on Bank of Montreal"
+      ],
+      "near_miss_distinctions": [
+        "More specifically identifies a bank than drawn_on, which may identify any entity written on or associated with the instrument."
+      ],
+      "evidence_context_ids": [
+        "edge:1a8030c23d9c5f9292297e07420a15b0"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::drawee_bank::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::drawn_on::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "drawn_on",
+      "definition": "The Entity on which the instrument associated with the Event is written or drawn; the example names a credit union.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "written on Delta Community Credit Union"
+      ],
+      "near_miss_distinctions": [
+        "Unlike drawee_bank, the observed label does not restrict the target to a bank."
+      ],
+      "evidence_context_ids": [
+        "edge:f5e1a78c99c95845b9cdb24a5b3b1f60"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::drawn_on::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::driver::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "driver",
+      "definition": "The Entity driving, or identified as the driver in connection with, the Event. The examples include a person driving off and a personal driver, so the precise event linkage varies.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "As he drove off",
+        "his personal driver",
+        "even jumped red lights"
+      ],
+      "near_miss_distinctions": [
+        "The examples do not consistently distinguish the person who drives from a driver associated with the event."
+      ],
+      "evidence_context_ids": [
+        "edge:8618311db78456f298c50186969a6dfa",
+        "edge:e1030d3762e4568aa06bb4e3de84700d",
+        "edge:2b1671c815d45be08b8c6f2a4a0ec017"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::driver::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::earlier_call_not_from_organization::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "earlier_call_not_from_organization",
+      "definition": "The Entity associated with an earlier call that was stated not to have been made by the organization involved in the Event; the excerpt does not identify the caller.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the call was not made by them"
+      ],
+      "near_miss_distinctions": [
+        "Narrower than a general caller role: the observed wording emphasizes that the earlier call was not from the organization."
+      ],
+      "evidence_context_ids": [
+        "edge:13dabad1606c5aa09c8d903146de8037"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::earlier_call_not_from_organization::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::edited_interface::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "edited_interface",
+      "definition": "The interface or interface element changed in the editing Event; the example refers to a webpage error, leaving the exact change unclear.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the webpage error"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from edited_material, which identifies content being edited rather than an interface element."
+      ],
+      "evidence_context_ids": [
+        "edge:0823442acd1f59fb95ac4e7ab9bb0270"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::edited_interface::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::edited_material::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "edited_material",
+      "definition": "The material that is the object of the editing Event; the example identifies two videos being joined or edited together.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "both videos together"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from editor, the participant performing the editing."
+      ],
+      "evidence_context_ids": [
+        "edge:b8569712f4085d91b20aa112002767c9"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::edited_material::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::editor::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "editor",
+      "definition": "The Entity performing the editing Event; the example describes a speaker spending time to glue material together.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I spent 10 mins to glue"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from edited_material, which is the content being edited."
+      ],
+      "evidence_context_ids": [
+        "edge:18a756c56cdc5dc08087bf9bc96cad6b"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::editor::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::eligible_customer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "eligible_customer",
+      "definition": "The Entity described as a customer eligible for the offer or benefit associated with the Event; the example concerns a discount on a first order.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I was up for 20% off my first order."
+      ],
+      "near_miss_distinctions": [
+        "Narrower than eligible_person because the label specifically frames eligibility in a customer context."
+      ],
+      "evidence_context_ids": [
+        "edge:648de3d35031545982dc5ed66fcc2b93"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::eligible_customer::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::eligible_person::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "eligible_person",
+      "definition": "The person eligible to receive the payment or benefit associated with the Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "You are eligible to receive a $1,400 Economic Impact Payment."
+      ],
+      "near_miss_distinctions": [
+        "Unlike eligible_customer, the example is not limited to customer or purchase eligibility."
+      ],
+      "evidence_context_ids": [
+        "edge:a075db90a4295c85811459de5499b36b"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::eligible_person::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::email account owner::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "email account owner",
+      "definition": "The Entity identified as owning the email account involved in the Event; the example says the email belongs to the speaker's daughter.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "my daughters email"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from email account used, which identifies the account used without asserting ownership."
+      ],
+      "evidence_context_ids": [
+        "edge:49b415fde0cd50bdbe8d67a7cd5b41e0"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::email account owner::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::email account used::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "email account used",
+      "definition": "The email account used in the Event; the example is an account belonging to the speaker's daughter, but does not clarify whether the role marks use or ownership.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "my daughters email"
+      ],
+      "near_miss_distinctions": [
+        "Distinguished from email account owner by the label's focus on use, though the shared evidence does not resolve whether these are separate roles in this instance."
+      ],
+      "evidence_context_ids": [
+        "edge:bbc5ef0d888e58b4b1cd3f40bec79ee0"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::email account used::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::email::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "email",
+      "definition": "An email associated with the Event. The examples include a received confirmation email, an erroneous email, and other email references; the exact relation varies and is underspecified.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "it was in broken English",
+        "The confirmation email for my purchase came and didn’t say anything",
+        "The confirmation email for my purchase came",
+        "an email generated in error",
+        "This email",
+        "The email wasn’t even from dysondis"
+      ],
+      "near_miss_distinctions": [
+        "More general than email_address, email_destination, and email_source, which identify particular address or communication roles."
+      ],
+      "evidence_context_ids": [
+        "edge:adfd54c88a5258eb8f08b5e55c0bccdc",
+        "edge:1aaecbc141fb597d9f254c59510f8eed",
+        "edge:4665b5fc6f0b501ab9c1fd8dec6e83f6",
+        "edge:974b8538dd69573097c9dfc67ddacb31",
+        "edge:804d0cdb357d50518965606ea00f10f9",
+        "edge:ca0dc774ac515d25841cef6481009b31"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::email::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::email_account::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "email_account",
+      "definition": "The email account associated with the email in the Event; the example says the email came from a Gmail account.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "came from a gmail account"
+      ],
+      "near_miss_distinctions": [
+        "The evidence does not establish whether this is the sender's account, the account used, or another account association."
+      ],
+      "evidence_context_ids": [
+        "edge:061cc4e268f55858a055fb232261d5e1"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::email_account::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::email_address::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "email_address",
+      "definition": "An email address associated with the Event, including a specific address or an address described as invalid; its precise communication function is not fixed by the examples.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "email address",
+        "sales@thecardthatneverends.com",
+        "the email address",
+        "via her email",
+        "support@bitbee-tech.com",
+        "Their second email is not even a valid email address.",
+        "info@bitbee-tech.com"
+      ],
+      "near_miss_distinctions": [
+        "Unlike email_destination, the label does not specify that the address is a recipient or endpoint."
+      ],
+      "evidence_context_ids": [
+        "edge:c485afd1f4a6593f8a9c08a84d0cbc78",
+        "edge:ec3b8eb5cada5dee8bfdc18376c6cff7",
+        "edge:11f86db4e71459778d8f6d47d28a85ac",
+        "edge:54e9ac24c5f55e1fa0f25fba7b98386d",
+        "edge:b9e3b34a520f5ab58c53bc3c22de14f4",
+        "edge:838ed478696b595492deb61562b7b6f0",
+        "edge:5758707b1b905d25a8b81e61a0d4bfbf"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::email_address::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::email_destination::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "email_destination",
+      "definition": "The Entity serving as the destination or recipient address for an email associated with the Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "or an email to tperelman@searsurvey.co",
+        "warrenpatterson@excutiveoffice.com",
+        "payoffice390@gmail.com",
+        "or an email to tperelman@searsurvey.co"
+      ],
+      "near_miss_distinctions": [
+        "More specifically recipient-oriented than email_address, which may identify an address without stating its direction or function."
+      ],
+      "evidence_context_ids": [
+        "edge:6bf0b31e13025ab6875e83c363fc67d7",
+        "edge:48be593c94415ac4ad6872945f987ea8",
+        "edge:9321a9852c375fd192ed597df40e5c00",
+        "edge:3383d1fa4555509b81426172b78de6a8"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::email_destination::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::email_recipient_option::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "email_recipient_option",
+      "definition": "An offered or possible email recipient address associated with the Event; the examples provide two addresses but do not clarify the choice conditions.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "feedback@topviewsurveys.com",
+        "topviewsurvey@gmail.com"
+      ],
+      "near_miss_distinctions": [
+        "Unlike email_destination, which marks an actual or intended destination, this label explicitly allows an optional recipient."
+      ],
+      "evidence_context_ids": [
+        "edge:79880229c0bf5478af2534a4892639e8",
+        "edge:150d6cb9738a58b38d82d7a4c1bcac0f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::email_recipient_option::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::email_sender::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "email_sender",
+      "definition": "The Entity sending or associated as sender of the email communication in the Event. Evidence includes a speaker emailing someone and the speaker's emails, so the exact sender reference is not fully clear.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I emailed them again",
+        "my emails"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from email_source, which in the evidence identifies the account from which an email came."
+      ],
+      "evidence_context_ids": [
+        "edge:b088bd301d6759a99c965155dbb9c4d3",
+        "edge:971233ed60385acbaa25dab0844e8aeb"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::email_sender::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::email_source::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "email_source",
+      "definition": "The account or origin from which the email in the Event came; the example identifies a Gmail account.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the email came from a gmail account"
+      ],
+      "near_miss_distinctions": [
+        "May refer to an account or origin rather than the human or organization acting as email_sender."
+      ],
+      "evidence_context_ids": [
+        "edge:9026907c4c735735b33cf1863873d5f7"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::email_source::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::email_to_delete::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "email_to_delete",
+      "definition": "The email that is the intended object of a deletion Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "this email"
+      ],
+      "near_miss_distinctions": [
+        "Unlike the general email role, the label specifically marks the email targeted for deletion."
+      ],
+      "evidence_context_ids": [
+        "edge:64db1f68145555b7b3e4467411122a97"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::email_to_delete::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::emails::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "emails",
+      "definition": "The emails associated with the Event; the example specifies two received emails, but the label itself does not encode their direction or status.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the 2 emails I have received"
+      ],
+      "near_miss_distinctions": [
+        "More general than emails_held or emails_without_response, which specify a particular status or circumstance."
+      ],
+      "evidence_context_ids": [
+        "edge:9250c7907b8f5868bc7149c76bd03893"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::emails::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::emails_held::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "emails_held",
+      "definition": "The emails possessed or received by the participant in connection with the Event; the example says two emails have been received so far.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I have 2 emails so far"
+      ],
+      "near_miss_distinctions": [
+        "Unlike emails_without_response, this label does not state that the emails received no reply."
+      ],
+      "evidence_context_ids": [
+        "edge:77f7df4f5f875d42ba7c510781b94ec1"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::emails_held::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::emails_without_response::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "emails_without_response",
+      "definition": "The emails sent in the Event for which no response was received, as stated in the example.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I've emailed them multiple times and got no response"
+      ],
+      "near_miss_distinctions": [
+        "Unlike emails_held, this role highlights unanswered outgoing communication."
+      ],
+      "evidence_context_ids": [
+        "edge:14bc1a81b04b5b0787842e6c22269908"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::emails_without_response::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::employee::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "employee",
+      "definition": "The Entity employed, working, or sought as an employee in the Event; examples include current work and a prospective employee, so tense and status vary.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "i join this stay at home base job",
+        "I was working at Paulson Investment",
+        "We need an employee for this positions in 2-3 business days",
+        "I worked",
+        "SHE WORK FOR FACEBOOK"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from employer, which is the employing organization or person."
+      ],
+      "evidence_context_ids": [
+        "edge:e3195e0bc16652e48f873b5cf0342393",
+        "edge:f316f1536aa7589c88eaaf0c96d8f394",
+        "edge:2107f4434ff6570caaad61f9da919d26",
+        "edge:19087a31b9205621820497c803132a9f",
+        "edge:e124d229f7d35caf9d3ebb10b0fff7a3"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::employee::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::employees::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "employees",
+      "definition": "Employees associated with the Event; the observed phrase refers to inexperienced employees, without specifying further whether they act or are affected.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "inexperienced employees"
+      ],
+      "near_miss_distinctions": [
+        "Plural employee participants are distinct from employers, the entities that employ them."
+      ],
+      "evidence_context_ids": [
+        "edge:e063f1ee7caa5cdcbbb8d9997546b177"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::employees::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::employer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "employer",
+      "definition": "The Entity employing, hiring, offering work to, or otherwise identified as the employer in the Event. Examples include an organization and a person, with some excerpts only indirectly signaling the relation.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a Hyatt employee",
+        "I hired",
+        "clock into work",
+        "by this employer",
+        "an employee of his",
+        "job called Sinoker Shipping Department",
+        "offered me a job at Exotic Flights Inc.",
+        "their service"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from employee, the person doing or seeking the work; the observed evidence sometimes names the employer only indirectly."
+      ],
+      "evidence_context_ids": [
+        "edge:49bbb11eeb725deb8c6da5ea1678ef4a",
+        "edge:9a047e4ef4855142b4435817e3e59635",
+        "edge:087943d3d39755c6866b76ab43264f53",
+        "edge:affa5b7b6e5d5e8182f4f3c811d538cf",
+        "edge:d2829f0eba5e54628344e6179b8ed11e",
+        "edge:4f6163fdf7a65c6a9f1176ffb47af195",
+        "edge:bcd69fa9e08a5ef3876ca4db4e3abd6e",
+        "edge:a4af055f818b5dbb855494ca8ad1b4ad"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::employer::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::employer_applied_to::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "employer_applied_to",
+      "definition": "The Entity to which an employment-related application in the Event was directed.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "to Trinity Advancement Group"
+      ],
+      "near_miss_distinctions": [
+        "Unlike employer, this role specifically identifies the target of an application and does not establish that the target hired the applicant."
+      ],
+      "evidence_context_ids": [
+        "edge:1d10874563ad51038ea6c477ba3c92ef"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::employer_applied_to::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::employer_or_company::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "employer_or_company",
+      "definition": "A company or possible employer associated with the Event; the wording does not establish which relation applies in the instance.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "for the company"
+      ],
+      "near_miss_distinctions": [
+        "Broader and explicitly less certain than employer, which asserts an employing relation."
+      ],
+      "evidence_context_ids": [
+        "edge:12e7ced13b0d5a85b1a1775c360bc86a"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::employer_or_company::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::employers::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "employers",
+      "definition": "Employers associated with the Event; the example is grammatically unclear and mentions organizations using inexperienced employees, so the precise role is uncertain.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "They also use inexperienced employees"
+      ],
+      "near_miss_distinctions": [
+        "Plural employer is not clearly distinguished here from organizations or actors using employees."
+      ],
+      "evidence_context_ids": [
+        "edge:0cadc7006a1e5cba86af4219d594cf17"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::employers::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::employment::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "employment",
+      "definition": "The employment or job position associated with the Event; the example specifies work as an administrative assistant.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "employment as an administrative assistant"
+      ],
+      "near_miss_distinctions": [
+        "Identifies employment or a position, not specifically the employee or employer."
+      ],
+      "evidence_context_ids": [
+        "edge:ccfd657148c25f468f560fb9942d673a",
+        "edge:a9653c14fda45ef692722c09893f3a01"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::employment::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::enclosed_check::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "enclosed_check",
+      "definition": "A check included with or enclosed in the item involved in the Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "with a check for $2,950"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from enclosed_letter, another item enclosed alongside the check."
+      ],
+      "evidence_context_ids": [
+        "edge:09168da75ef95c96a72ff538a6ed4cae"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::enclosed_check::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::enclosed_letter::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "enclosed_letter",
+      "definition": "A letter included with or enclosed in the item involved in the Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "and a letter"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from enclosed_check, which identifies a check included with the item."
+      ],
+      "evidence_context_ids": [
+        "edge:f19fff9f3e715e04b505cc0b102348b6"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::enclosed_letter::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::energy_customer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "energy_customer",
+      "definition": "The customer or prospective customer associated with the energy-related Event; the excerpt concerns discussing lower energy rates with a woman.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "talking to her about finding lower rates for energy"
+      ],
+      "near_miss_distinctions": [
+        "The evidence suggests a customer-related participant but does not establish whether she is an existing or prospective customer."
+      ],
+      "evidence_context_ids": [
+        "edge:766cbc50fa7751e2974f295895b2e112"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::energy_customer::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::enrolled_person::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "enrolled_person",
+      "definition": "The person enrolled in the Event; the example says someone signed the speaker up.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "signed me up"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from enrolling_party, which identifies the party performing the enrollment."
+      ],
+      "evidence_context_ids": [
+        "edge:7caf0c175e165f53b9abff3f65779e0e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::enrolled_person::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::enrolling_party::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "enrolling_party",
+      "definition": "The Entity performing or arranging the enrollment in the Event; the example says 'they' signed the speaker up.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they signed me up"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from enrolled_person, the person enrolled rather than the party doing the enrolling."
+      ],
+      "evidence_context_ids": [
+        "edge:a12582af5767540291249b2298cd1456"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::enrolling_party::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::entities_to_be_listed::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "entities_to_be_listed",
+      "definition": "The Entities intended to be added to a list in the Event; the example concerns placement on a BBB list.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "them to be put on the BBB list"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from entity_to_report, which concerns reporting an entity rather than listing it."
+      ],
+      "evidence_context_ids": [
+        "edge:9624887c77245998a2c0f7958f6f7dd5"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::entities_to_be_listed::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::entity_checked::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "entity_checked",
+      "definition": "The company or website serving as the subject or object of a checking Event; the excerpt does not clearly identify the checker or exact check.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "reference for the company or website",
+        "reference for the company or website"
+      ],
+      "near_miss_distinctions": [
+        "The wording indicates an entity being checked or looked up, not necessarily an entity already verified."
+      ],
+      "evidence_context_ids": [
+        "edge:bc1c18cbfacc5711b223048d376ee108",
+        "edge:5eaa02d6e8af5a15a34161027c5f81ff"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::entity_checked::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::entity_described::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "entity_described",
+      "definition": "The Entity characterized or described in the Event; the example gives a location-related description.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they are out of India"
+      ],
+      "near_miss_distinctions": [
+        "More general than entity_described_as_disappearing, which specifies a particular description."
+      ],
+      "evidence_context_ids": [
+        "edge:270d1f7caacb5ba7aa04896ae359a93b"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::entity_described::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::entity_described_as_disappearing::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "entity_described_as_disappearing",
+      "definition": "The Entity described in the Event as having disappeared or become unreachable.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they disappeared of the earth"
+      ],
+      "near_miss_distinctions": [
+        "More specific than entity_described, marking disappearance rather than an unspecified characterization."
+      ],
+      "evidence_context_ids": [
+        "edge:ea314efade8d55298514bc674eb150e9"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::entity_described_as_disappearing::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::entity_not_previously_known::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "entity_not_previously_known",
+      "definition": "The Entity that the speaker or relevant party says was not previously known to them.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "We have never heard of this bogus company"
+      ],
+      "near_miss_distinctions": [
+        "Marks lack of prior familiarity, not necessarily a claim that the entity is objectively new or nonexistent."
+      ],
+      "evidence_context_ids": [
+        "edge:39394f15160e5a69974547622e44ba2c"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::entity_not_previously_known::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::entity_to_report::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "entity_to_report",
+      "definition": "The Entity that is the intended target of a reporting Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "report them immediately",
+        "report them immediately"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from entity_without_available_listing, which describes a listing status rather than the reporting target."
+      ],
+      "evidence_context_ids": [
+        "edge:10ea03d363c6541aafbe276d235263fc",
+        "edge:eb6801511c985319a1838f10f0ba6659"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::entity_to_report::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::entity_without_available_listing::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "entity_without_available_listing",
+      "definition": "The Entity for which no listing is available in the context of the Event; the excerpt does not establish what kind of listing.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "no listing is available"
+      ],
+      "near_miss_distinctions": [
+        "Unlike entity_to_report, this label identifies an entity by lack of an available listing, not by being reported."
+      ],
+      "evidence_context_ids": [
+        "edge:906e0425932f5f3facbb21156e6e088e"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::entity_without_available_listing::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::envelope_received::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "envelope_received",
+      "definition": "An envelope received in the Event; the example identifies a priority envelope.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a priority envelope"
+      ],
+      "near_miss_distinctions": [
+        "Identifies the received container, not necessarily its contents."
+      ],
+      "evidence_context_ids": [
+        "edge:10e4442b5f535ecaae2353ad3ac753d8"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::envelope_received::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::equipment::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "equipment",
+      "definition": "Equipment associated with the Event, including equipment to be received and a dryer involved in inspection or service; the specific role varies across examples.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "you will receive your equipment",
+        "They will receive new equipment after July 3th.",
+        "Sears inspected the dryer",
+        "come take a look at the dryer again"
+      ],
+      "near_miss_distinctions": [
+        "More general than equipment_to_inspect or equipment_used, which specify the equipment's role in an event."
+      ],
+      "evidence_context_ids": [
+        "edge:722eeebd377c53e58a4524cb924b3519",
+        "edge:d444ed1f7bb55fb98e55a09eacd851c1",
+        "edge:705ba9335b975ebbab65bf6935038f52",
+        "edge:faa76045d94257ac9383dbb8fe3fe5dd"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::equipment::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::equipment_to_inspect::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "equipment_to_inspect",
+      "definition": "The equipment that is the intended object of an inspection or examination Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "come take a look at the dryer again"
+      ],
+      "near_miss_distinctions": [
+        "Unlike equipment_used, this role identifies an object to be examined, not equipment used to perform an activity."
+      ],
+      "evidence_context_ids": [
+        "edge:e1425a901281512890a9fa52c363b7c6"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::equipment_to_inspect::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::equipment_used::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "equipment_used",
+      "definition": "The equipment used in the Event; the example contrasts the equipment brought with some different equipment.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "brought completely different equipment"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from equipment_to_inspect, which is the object inspected rather than the tool or equipment used."
+      ],
+      "evidence_context_ids": [
+        "edge:8fbf527fb0655e10a64c7ce253172f60"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::equipment_used::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::escort::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "escort",
+      "definition": "The Entity accompanying or assigned to accompany another participant during the Event; the example names a female lawyer who was to escort the speaker.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "A female lawyer was to escort me"
+      ],
+      "near_miss_distinctions": [
+        "The evidence identifies the accompanying participant, not the person being escorted."
+      ],
+      "evidence_context_ids": [
+        "edge:b3ccc00e5f645296ba6d777517c555e7"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::escort::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::evaluated_content::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "evaluated_content",
+      "definition": "The content assessed in the evaluation Event; examples include videos and the grammar of a recording.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "his videos look promising",
+        "The grammar of the recording"
+      ],
+      "near_miss_distinctions": [
+        "More content-focused than evaluated_entity, which can identify an organization or other subject being judged."
+      ],
+      "evidence_context_ids": [
+        "edge:3c3205221bef52d0a24920bcdeb53974",
+        "edge:d54dc08ebc015fd8aae4c2be1d85ee4f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::evaluated_content::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::evaluated_entity::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "evaluated_entity",
+      "definition": "The Entity being judged or characterized in the evaluation Event; examples condemn a website and a named business.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "THEIR WEBSITE IS VERY DECEPTIVE",
+        "RADIANT REVIVE IS A SCAM."
+      ],
+      "near_miss_distinctions": [
+        "Broader than evaluated_product or evaluated_site, which specify a product or site as the evaluation target."
+      ],
+      "evidence_context_ids": [
+        "edge:830b8ba0a9af5e249de9cd99d45392e1",
+        "edge:107e2e131dff5860957daa85bc8c85c3"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::evaluated_entity::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::evaluated_feature::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "evaluated_feature",
+      "definition": "A feature or component evaluated in the Event; the example identifies included lunch and refreshments, but the evaluation itself is not explicit.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "\"Lunch and Refreshments\" are included"
+      ],
+      "near_miss_distinctions": [
+        "Unlike evaluated_product, this label targets a feature or offering rather than necessarily the whole product."
+      ],
+      "evidence_context_ids": [
+        "edge:4763e4535afe5300a7a416fa13bb3d6a"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::evaluated_feature::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::evaluated_product::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "evaluated_product",
+      "definition": "The product evaluated or assessed in the Event; examples identify a workout plan and a smoothie.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the workout plan",
+        "it sounds like a great smoothie"
+      ],
+      "near_miss_distinctions": [
+        "More specific than evaluated_entity, as it marks the evaluation target as a product."
+      ],
+      "evidence_context_ids": [
+        "edge:bb372f5efbd7593bb04a16f07b2f1656",
+        "edge:5ec25511ba6f5b77a0e96f0fd3405307"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::evaluated_product::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::evaluated_site::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "evaluated_site",
+      "definition": "The website or other site evaluated in the Event; the example assesses its prices.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the prices on this website looked good"
+      ],
+      "near_miss_distinctions": [
+        "More specific than evaluated_entity, identifying the target as a site."
+      ],
+      "evidence_context_ids": [
+        "edge:8b22df5d39705703afef8296b518b01c"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::evaluated_site::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::evaluated_technique::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "evaluated_technique",
+      "definition": "The technique or method assessed in the Event; the example says the technique seemed like a good idea.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "The whole technique was something I thought was really a good idea."
+      ],
+      "near_miss_distinctions": [
+        "Unlike evaluated_product, the evaluated target is a method or technique rather than a product."
+      ],
+      "evidence_context_ids": [
+        "edge:1c9ff65c35ee51cd88ce7736840b29ea"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::evaluated_technique::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::evaluator::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "evaluator",
+      "definition": "The Entity performing or expressing the evaluation in the Event; the evidence consists of judgments but does not explicitly identify who made them.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Big waste of time",
+        "the prices on this website looked good"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from evaluated_entity, the target being assessed; the excerpts do not clearly establish the evaluator argument."
+      ],
+      "evidence_context_ids": [
+        "edge:66c45013865350af8bb72eb25b386883",
+        "edge:c98accde2e7c5cc596f73989931b1aaf"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::evaluator::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::event::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "event",
+      "definition": "An event or occasion associated with the Event argument; the example identifies a Flyers game, but the specific relation between the two events is unclear.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "at a flyers game"
+      ],
+      "near_miss_distinctions": [
+        "The broad label does not establish attendance, which is explicitly marked by event_attended."
+      ],
+      "evidence_context_ids": [
+        "edge:1e4fe1a846065ac2b1bb4d3d6d87822b"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::event::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::event_attended::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "event_attended",
+      "definition": "The event attended by a participant in the Event; the example identifies an NHL game in San Jose.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "to a NHL game in San Jose"
+      ],
+      "near_miss_distinctions": [
+        "Unlike event, this label specifically marks attendance at the target event."
+      ],
+      "evidence_context_ids": [
+        "edge:dadeb3a457285a0ca813d83885a69d40"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::event_attended::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::event_that_did_not_occur_as_promised::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "event_that_did_not_occur_as_promised",
+      "definition": "The event that failed to occur as promised or did not follow its promised conditions; the example says the tour did not start at the promised time.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the tour doesn't start at the time promised"
+      ],
+      "near_miss_distinctions": [
+        "Narrower than event_attended or general event: it identifies a promised event described as not occurring as promised."
+      ],
+      "evidence_context_ids": [
+        "edge:4d6031eb3c5857658bbef1a68712a0da"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::event_that_did_not_occur_as_promised::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::examined_computer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "examined_computer",
+      "definition": "The computer examined or involved as the object of an examination Event; the evidence only says 'on my computer,' so the exact examination relation is uncertain.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "on my computer"
+      ],
+      "near_miss_distinctions": [
+        "The label suggests an examined object, but the excerpt alone does not distinguish a computer being examined from a location or medium."
+      ],
+      "evidence_context_ids": [
+        "edge:be8468484b495fcaa2127ff71f80d705"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::examined_computer::Event>Entity"
+    }
+  ]
+}

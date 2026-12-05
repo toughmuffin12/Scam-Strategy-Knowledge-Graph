@@ -1,0 +1,1168 @@
+{
+  "definitions": [
+    {
+      "definition_id": "semantic_role::item_labeled::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "item_labeled",
+      "definition": "The entity that an event involves labeling or identifying with a label; the evidence specifically mentions putting something on a package.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "put on the package"
+      ],
+      "near_miss_distinctions": [
+        "Unlike item_printed, this label does not specify printing the entity itself; unlike item_sent, it does not indicate dispatch."
+      ],
+      "evidence_context_ids": [
+        "edge:c332d5452d93543b83af583bda2fb5a9"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::item_labeled::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::item_listed::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "item_listed",
+      "definition": "The entity that an event makes available or includes in a listing, including an item posted for sale.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a piece of furniture",
+        "I posted a car for sale last night.",
+        "it hasn't been list 24hrs yet"
+      ],
+      "near_miss_distinctions": [
+        "Unlike item_offered, the evidence emphasizes being entered or posted in a listing, not merely being offered."
+      ],
+      "evidence_context_ids": [
+        "edge:3b5ec8233040574fbb3f6944be2924da",
+        "edge:9ea197d251025eda8ff2a55f07e5e190",
+        "edge:2bd41b8b131a55248526ca0af8ce95e8"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::item_listed::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::item_mentioned::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "item_mentioned",
+      "definition": "The entity referred to in an event without the evidence specifying a more particular relation to it.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "an iphone x"
+      ],
+      "near_miss_distinctions": [
+        "Unlike item_ordered or item_purchased, this label alone does not assert a transaction or a specific action involving the entity."
+      ],
+      "evidence_context_ids": [
+        "edge:ae96b1545c325fcfa43e7ddfab0cc5c8"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::item_mentioned::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::item_not_ordered::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "item_not_ordered",
+      "definition": "The entity that is explicitly described as not having been ordered in the event context.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a toner that you didn't order"
+      ],
+      "near_miss_distinctions": [
+        "Unlike item_ordered, this label marks the absence or denial of an order; it does not necessarily mean the item was never purchased by anyone."
+      ],
+      "evidence_context_ids": [
+        "edge:024afdaba3195deda59735c5f0717ca0"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::item_not_ordered::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::item_not_provided::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "item_not_provided",
+      "definition": "The entity that an event context indicates was not provided; the example identifies a missing tracking number.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a tracking number"
+      ],
+      "near_miss_distinctions": [
+        "Unlike item_not_received, this label concerns something not being provided, not necessarily a physical item failing to arrive."
+      ],
+      "evidence_context_ids": [
+        "edge:304fdd7ae0675c1989bddeadc5bccba9"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::item_not_provided::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::item_not_received::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "item_not_received",
+      "definition": "The entity that was expected or relevant to an event but is explicitly said not to have been received yet or at all.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I hadn't received the item",
+        "I have not yet received the quilt",
+        "your product",
+        "I ordered an extra large chunky blanket 11/26 and have recieved nothing",
+        "my product still"
+      ],
+      "near_miss_distinctions": [
+        "Unlike item_to_be_received, this describes nonreceipt as an existing state or complaint rather than an intended future receipt."
+      ],
+      "evidence_context_ids": [
+        "edge:8b3cfb16645357d3a8922be210a22fce",
+        "edge:9e43d70d392a5824bf0865bf1591d890",
+        "edge:da6b971139ab595da10abafa60b916b4",
+        "edge:8ad9f4563961558c8bd83d74b6acf71c",
+        "edge:e2666079a2db53689f93bf10f75cf63d"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::item_not_received::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::item_not_returned::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "item_not_returned",
+      "definition": "The entity that the event context says has not been returned, or that is the object of a stated failure to return.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "return this damaged, mis-sized merchandise"
+      ],
+      "near_miss_distinctions": [
+        "Unlike item_to_return, this label indicates nonreturn or a return failure rather than an intended return."
+      ],
+      "evidence_context_ids": [
+        "edge:60dcf82ac64f5ab7a36eefb995dec9b9"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::item_not_returned::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::item_offered::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "item_offered",
+      "definition": "The entity made available or proposed to another party in an event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "la rams and packers tickets"
+      ],
+      "near_miss_distinctions": [
+        "Unlike item_sold, an offer does not establish that a sale occurred; unlike item_listed, it need not be publicly listed."
+      ],
+      "evidence_context_ids": [
+        "edge:8bf9d2a342365106843ecc5b9c23cc82"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::item_offered::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::item_ordered::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "item_ordered",
+      "definition": "The entity that was ordered in an event, whether or not the evidence establishes later delivery or receipt.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "my product",
+        "a few dresses",
+        "I ordered one",
+        "ordered 2 hats",
+        "a medium sized, custom Pink Floyd t-shirt",
+        "INMATES CARE PACKAGE",
+        "an extra large chunky blanket",
+        "a king size Oregon Ducks quilt"
+      ],
+      "near_miss_distinctions": [
+        "Unlike item_purchased, this specifically marks an order; unlike item_received, it does not assert arrival."
+      ],
+      "evidence_context_ids": [
+        "edge:09f2b342b3ce526dac306a81efd647c4",
+        "edge:4fc5ebdcff58564daf2f99f140191f43",
+        "edge:876d60e3120a504b92c30f9dced217a2",
+        "edge:63f8e601ccc15c2fb407faae118ab6fe",
+        "edge:21876fa7f21053ef9e3f2e4abd9c9514",
+        "edge:3781ca90e75e5fa7bbb91a30bd11d1f7",
+        "edge:cacb7abc8c765d6fbcca31086ea82d1d",
+        "edge:3571ef5c67f8544a9e5be802e9c6296a"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::item_ordered::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::item_owner_or_seller::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "item_owner_or_seller",
+      "definition": "The entity associated with an event as the item belonging to, or being sold by, an owner or seller; the example is an item to pick up.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "pick up the item"
+      ],
+      "near_miss_distinctions": [
+        "The label explicitly combines owner and seller possibilities; the example does not resolve which applies. It is not simply a buyer's ordered item."
+      ],
+      "evidence_context_ids": [
+        "edge:cd15b99389f250b6b3135782627f8a7a"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::item_owner_or_seller::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::item_paid_for::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "item_paid_for",
+      "definition": "The entity for which payment was made in the event context.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I paid 89CAD",
+        "the costume I paid for",
+        "for a carseat"
+      ],
+      "near_miss_distinctions": [
+        "Unlike item_to_purchase, this indicates payment made or an item described as paid for, not merely an intended purchase."
+      ],
+      "evidence_context_ids": [
+        "edge:ada5088695556d5e891ec2f0ee5690a5",
+        "edge:c9a5b23877135fe097223f6c4de5f436",
+        "edge:1dc98cf8391b57fd8d0761b4f8a4a233"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::item_paid_for::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::item_priced::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "item_priced",
+      "definition": "The entity whose price or stated monetary value is associated with the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the puppy was for 570.00 dollars"
+      ],
+      "near_miss_distinctions": [
+        "Unlike item_paid_for, a stated price does not itself establish that payment occurred."
+      ],
+      "evidence_context_ids": [
+        "edge:2cd5b2f423c655929f73e023b36e4204"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::item_priced::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::item_printed::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "item_printed",
+      "definition": "The entity that is printed as part of the event; the example concerns printing a prepaid shipping label.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "prepaid shipping label in which i print out"
+      ],
+      "near_miss_distinctions": [
+        "Unlike item_labeled, this specifically involves printing; unlike item_sent, printing does not itself mean dispatch."
+      ],
+      "evidence_context_ids": [
+        "edge:5ad95ceb7fac528c950fcb90bd4c8b42"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::item_printed::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::item_purchased::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "item_purchased",
+      "definition": "The entity bought in an event, or identified as the object of a completed purchase.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Amazon cards",
+        "a sphynx cat",
+        "a predator helmet",
+        "a purchase of 3 roses",
+        "puchased product"
+      ],
+      "near_miss_distinctions": [
+        "Unlike item_to_purchase, this describes a purchase as completed or already made; it does not by itself establish receipt."
+      ],
+      "evidence_context_ids": [
+        "edge:d55cbf28e80d5a31bac1885545715a53",
+        "edge:b780b23505cf5ed2a7b8ec5aa352f0b8",
+        "edge:a4e866db5cbe5d68bbd0e625ffd4f149",
+        "edge:f99ecb681ff75a839c2d23d258af640a",
+        "edge:3d95b652a4535fbea25628c76fffb944"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::item_purchased::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::item_purportedly_purchased::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "item_purportedly_purchased",
+      "definition": "The entity represented or claimed as having been purchased in the event context, without the example establishing that the claim is true.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "receipt of his purchase"
+      ],
+      "near_miss_distinctions": [
+        "Unlike item_purchased, the label preserves uncertainty or attribution around the purchase claim."
+      ],
+      "evidence_context_ids": [
+        "edge:29bb2a82ec4f581c8c5b01205d88fe9c"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::item_purportedly_purchased::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::item_received::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "item_received",
+      "definition": "The entity that came into the recipient's possession or is described as received in the event context.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I get the check he promised",
+        "a 2XL shirt that had Nazi propaganda on it",
+        "a \"Final Notice\"",
+        "a check (fake) shows up for $1250.",
+        "a check to be received",
+        "w/a check for $9498.95",
+        "I received a large envelope",
+        "a “cashiers” check for $2900.00"
+      ],
+      "near_miss_distinctions": [
+        "Unlike item_sent, this is oriented to the receiving side; unlike item_not_received, it describes receipt or an item arriving."
+      ],
+      "evidence_context_ids": [
+        "edge:cecb1e4703cf5109a8f0d6cbdb280b69",
+        "edge:5f889fe4a0a25544b31b88687b4e4839",
+        "edge:5639eec4417c5e859621a7b5d4b1be38",
+        "edge:09148f8a064f5129bdda85f200afe4a3",
+        "edge:915fab1df8c952ebaee304ce8b19ea71",
+        "edge:3a5d33c54e3754a684b9bc8ad602528a",
+        "edge:11da9860c8f851e68080fdca06a8c4cd",
+        "edge:e177fbbaf5255eb9b0426abf94fe3b62"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::item_received::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::item_reported_out_of_stock::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "item_reported_out_of_stock",
+      "definition": "The entity reported as unavailable or not in stock in the event context.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the item I bought not being in stock"
+      ],
+      "near_miss_distinctions": [
+        "Unlike item_not_received, this concerns stated stock availability, not whether an ordered item arrived."
+      ],
+      "evidence_context_ids": [
+        "edge:c76807767e115590b76a9b89513e4898"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::item_reported_out_of_stock::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::item_reported_shipped::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "item_reported_shipped",
+      "definition": "The entity that is said or reported to have been shipped in the event context.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "one of the quilts shipped"
+      ],
+      "near_miss_distinctions": [
+        "Unlike item_shipped, the label explicitly frames shipment as reported rather than independently established."
+      ],
+      "evidence_context_ids": [
+        "edge:f4ff6469bacb59df8489006523d7da97"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::item_reported_shipped::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::item_seen::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "item_seen",
+      "definition": "The entity perceived or encountered visually in the event context.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I see it on Facebook",
+        "a BBB complaint"
+      ],
+      "near_miss_distinctions": [
+        "Unlike item_viewed, this label does not necessarily specify deliberate viewing; the examples include seeing something online or encountering a complaint."
+      ],
+      "evidence_context_ids": [
+        "edge:e0ae1481d784538f8e8c7ed3e48ab66b",
+        "edge:aa5b350da6f95555b4b25494c8902903"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::item_seen::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::item_sent::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "item_sent",
+      "definition": "The entity dispatched or sent by an actor in the event context, including checks, a shipping label, or a product.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "he sent me a check",
+        "this",
+        "Was sent a (fraudulent) I am 99.9% sure of",
+        "a cheap copy of the product made in china with a cheap fabric and defective",
+        "a 1850 dollar check",
+        "a prepaid shipping label",
+        "a copy of it"
+      ],
+      "near_miss_distinctions": [
+        "Unlike item_received, this is oriented to the sender's dispatch; unlike item_to_send, the label does not necessarily mark only a proposed action."
+      ],
+      "evidence_context_ids": [
+        "edge:3868479ceaa553f5b44f7ccdca86c23e",
+        "edge:2c5a2029c8385f4bb3c8f0dc13c7beda",
+        "edge:c3afbd35e0f951f5be12ed335a0c71a9",
+        "edge:e3c7f13bcda6538c9ccb17503c0c5dad",
+        "edge:360ac8ec88ba5c0a8009c6c5efa48674",
+        "edge:74ad5e0b335e5c2ca2dd29dbe893095c",
+        "edge:7a28ef3e1def54459fbb86df25389da3"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::item_sent::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::item_shipped::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "item_shipped",
+      "definition": "The entity transported or handled as shipped in the event context; examples include a check and toner, as well as an item tracked through states.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "went through several states",
+        "a check fedex ed overnight",
+        "a toner"
+      ],
+      "near_miss_distinctions": [
+        "Unlike item_to_ship, this concerns an entity described in a shipping event rather than merely intended for shipment; unlike item_reported_shipped, it is not explicitly framed as a report."
+      ],
+      "evidence_context_ids": [
+        "edge:4d4bc5ee227d5e1c821f12d74763d974",
+        "edge:f4f77634b7a35535b40b8f252fb10f95",
+        "edge:2d625f003ecb5b9f8d8c71b48f6e41c3"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::item_shipped::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::item_sold::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "item_sold",
+      "definition": "The entity sold, or identified as the object of a sale, in the event context.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Brooks running shoes",
+        "sells them a ticket"
+      ],
+      "near_miss_distinctions": [
+        "Unlike item_offered, this indicates a sale rather than just availability or an offer."
+      ],
+      "evidence_context_ids": [
+        "edge:93ff1d3064f156e0859fb08230c38f62",
+        "edge:ea268d69bc635976b975db2692ecd098"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::item_sold::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::item_sought::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "item_sought",
+      "definition": "The entity sought or requested in the event context.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "check for an invoice"
+      ],
+      "near_miss_distinctions": [
+        "Unlike item_wanted, this label indicates actively seeking or requesting the entity, not merely desiring it."
+      ],
+      "evidence_context_ids": [
+        "edge:36576dd2542c54fca295d9dbe2c4749e"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::item_sought::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::item_to_be_delivered::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "item_to_be_delivered",
+      "definition": "The entity designated for delivery in the event context.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the tapestry"
+      ],
+      "near_miss_distinctions": [
+        "Unlike item_received, this marks an intended or pending delivery and does not assert that delivery occurred."
+      ],
+      "evidence_context_ids": [
+        "edge:a0b61a23a221515fa96d08ccc23b8896"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::item_to_be_delivered::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::item_to_be_photographed::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "item_to_be_photographed",
+      "definition": "The entity that is to be photographed in the event context.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "take photos of the front and back"
+      ],
+      "near_miss_distinctions": [
+        "Unlike item_seen or item_viewed, this is the object of a planned photographic action, not visual perception."
+      ],
+      "evidence_context_ids": [
+        "edge:02e2c0eab79f59fe91ef77710c5320ad"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::item_to_be_photographed::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::item_to_be_received::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "item_to_be_received",
+      "definition": "The entity intended or expected to be received in the event context.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "to receive it"
+      ],
+      "near_miss_distinctions": [
+        "Unlike item_received, this marks a prospective or intended receipt and does not assert that it happened; unlike item_not_received, it does not state nonreceipt."
+      ],
+      "evidence_context_ids": [
+        "edge:5f95b0723c7057528a8de49571378a94"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::item_to_be_received::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::item_to_be_reshipped::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "item_to_be_reshipped",
+      "definition": "The entity or package designated for another shipment in the event context.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "on the package for reshipping"
+      ],
+      "near_miss_distinctions": [
+        "Unlike item_to_ship, this specifically indicates shipping again or onward after an earlier shipment or receipt."
+      ],
+      "evidence_context_ids": [
+        "edge:3eaf05d9014c5219948d30f8d85ffc3c"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::item_to_be_reshipped::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::item_to_be_secured::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "item_to_be_secured",
+      "definition": "The entity intended to be secured or held for someone in the event context.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "to secure the item for me"
+      ],
+      "near_miss_distinctions": [
+        "Unlike item_to_buy, this concerns arranging or reserving the entity, not purchasing it."
+      ],
+      "evidence_context_ids": [
+        "edge:1c5339225ba25527b3ef05d21af50d51"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::item_to_be_secured::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::item_to_buy::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "item_to_buy",
+      "definition": "The entity intended to be bought in the event context.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "so you can buy your GREENDOT CARD",
+        "EBay gift cards",
+        "ready to buy it",
+        "buy a Google Pay Gift card"
+      ],
+      "near_miss_distinctions": [
+        "Unlike item_purchased, this marks a prospective purchase or purchase target rather than a purchase already made."
+      ],
+      "evidence_context_ids": [
+        "edge:dc2afe14a03d5ca8810949e09bdb127a",
+        "edge:57c375073e98531c81d8d5223e28166d",
+        "edge:6e410cc1b59a523495eadd03d349751d",
+        "edge:46ea716cb975521392920bcae7518d7b"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::item_to_buy::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::item_to_deliver::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "item_to_deliver",
+      "definition": "The entity that an event is intended to deliver to someone.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "deliver a summons to me"
+      ],
+      "near_miss_distinctions": [
+        "Unlike item_to_be_delivered, this label emphasizes the entity as the object of an actor's delivery action; the single example does not establish a broader distinction."
+      ],
+      "evidence_context_ids": [
+        "edge:1df03939ef8a58f397fccc067b0ebb90"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::item_to_deliver::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::item_to_deposit::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "item_to_deposit",
+      "definition": "The entity designated to be deposited in the event context, with the examples specifically referring to checks.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a 1850 dollar check",
+        "deposit check",
+        "deposit the check"
+      ],
+      "near_miss_distinctions": [
+        "Unlike item_received, this identifies the object of a deposit action; it does not merely describe an item arriving."
+      ],
+      "evidence_context_ids": [
+        "edge:3fa327d230885543b2e37199e39364ec",
+        "edge:b105bf0c6df15eea826ee9f4767bda65",
+        "edge:8d1ac6af9543545eb9b407222f7aa061"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::item_to_deposit::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::item_to_photograph::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "item_to_photograph",
+      "definition": "The entity that is the object of an instruction or intention to photograph.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "and to take a picture of it.",
+        "the back of the card with the scratched off acct#.",
+        "and take a picture and send it to them"
+      ],
+      "near_miss_distinctions": [
+        "Unlike item_to_be_photographed, this label frames the entity as the object of a photographing action, sometimes with the act expressed as an instruction."
+      ],
+      "evidence_context_ids": [
+        "edge:4e68768681395c99ab3d9167e2716c1a",
+        "edge:4e47ee3108c051ef90a70a922db0f329",
+        "edge:9fc80bb7f55c505abbbb306ce730c812"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::item_to_photograph::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::item_to_pick_up::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "item_to_pick_up",
+      "definition": "The entity intended to be picked up in the event context.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "my winning check"
+      ],
+      "near_miss_distinctions": [
+        "Unlike item_received, this identifies a planned collection or pickup, not necessarily successful receipt."
+      ],
+      "evidence_context_ids": [
+        "edge:ab6ff660ee00595684238d7dd9cd5326"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::item_to_pick_up::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::item_to_post::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "item_to_post",
+      "definition": "The entity designated to be posted or mailed in the event context; the example specifies the back of a check.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the back of the check"
+      ],
+      "near_miss_distinctions": [
+        "Unlike item_to_send, the observed wording specifically indicates posting or mailing; it does not establish that dispatch occurred."
+      ],
+      "evidence_context_ids": [
+        "edge:8c077cddcf5c52979283330020e73dc3"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::item_to_post::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::item_to_purchase::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "item_to_purchase",
+      "definition": "The entity that is the intended object of a purchase in the event context.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "purchase a $250.00 GL gift card",
+        "$2500 worth of eBay cards",
+        "purchase of the item",
+        "purchase a Steam card",
+        "a toy poodle",
+        "purchase Walmart gift cards"
+      ],
+      "near_miss_distinctions": [
+        "Unlike item_purchased, this marks a purchase target or intended transaction and does not necessarily assert completion."
+      ],
+      "evidence_context_ids": [
+        "edge:8c3a258b96c25cc78fc1e7e80dee5bc3",
+        "edge:6108ece7f2f15768a855f5bda75a8c0e",
+        "edge:e52f56adf45c57f08ed85086a7cc89d3",
+        "edge:7ec8246df4055fff90c1004a4e9d04a8",
+        "edge:7afe83d8243a5ee4a4b7fa5392d9e614",
+        "edge:aff992770ad35255a411677421247642"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::item_to_purchase::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::item_to_reroute::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "item_to_reroute",
+      "definition": "The entity intended to be redirected to a different route or destination in the event context.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "“reroute” it"
+      ],
+      "near_miss_distinctions": [
+        "Unlike item_to_ship, rerouting changes or redirects an existing route rather than simply initiating shipment."
+      ],
+      "evidence_context_ids": [
+        "edge:ff920a5519f1510e8b7ea99840dfcc82"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::item_to_reroute::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::item_to_retrieve::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "item_to_retrieve",
+      "definition": "The entity that an actor intends to recover or get back in the event context.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "get it back",
+        "retrieve it"
+      ],
+      "near_miss_distinctions": [
+        "Unlike item_to_pick_up, this emphasizes recovery or retrieval, not simply collection; unlike item_received, it does not assert successful receipt."
+      ],
+      "evidence_context_ids": [
+        "edge:d76a3d5090de5d81943dec98ff524c9b",
+        "edge:6028fb2abd435ddea410a71e29e4999f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::item_to_retrieve::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::item_to_return::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "item_to_return",
+      "definition": "The entity intended to be returned by an actor in the event context.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "your signed agreement",
+        "return the item"
+      ],
+      "near_miss_distinctions": [
+        "Unlike item_not_returned, this indicates a return action or intended return, not a failure to return."
+      ],
+      "evidence_context_ids": [
+        "edge:dcb41cea315b5590bdc904401ecfbdf9",
+        "edge:2cd05a03929558e4be9a0fc7cf8659af"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::item_to_return::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::item_to_send::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "item_to_send",
+      "definition": "The entity intended or requested to be sent to another party in the event context.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I want to send this to the sender.",
+        "send that",
+        "send to me"
+      ],
+      "near_miss_distinctions": [
+        "Unlike item_sent, this marks a prospective or requested sending action and does not assert dispatch."
+      ],
+      "evidence_context_ids": [
+        "edge:dedd444752445954987404270e763fdc",
+        "edge:4ce32bcacd955012ab9fcb39ab82d156",
+        "edge:bc68bab33f425544801e46ffce300f70"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::item_to_send::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::item_to_ship::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "item_to_ship",
+      "definition": "The entity intended to be shipped, or involved in arranging shipment, in the event context.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "once shipped",
+        "handle shipping for us"
+      ],
+      "near_miss_distinctions": [
+        "Unlike item_shipped, this does not necessarily assert completed shipment; unlike item_sent, it specifically concerns shipping."
+      ],
+      "evidence_context_ids": [
+        "edge:24dd4ecc1df75aa2aa766a586b9979cd",
+        "edge:b7822394f8fd5afdac49efc54991efe9"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::item_to_ship::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::item_tracked::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "item_tracked",
+      "definition": "The entity monitored or followed through tracking in the event context.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "tracked the package"
+      ],
+      "near_miss_distinctions": [
+        "Unlike item_shipped, this identifies the entity being monitored and does not itself assert a shipping action."
+      ],
+      "evidence_context_ids": [
+        "edge:f75a45772ae75a948d11dc17282369a7"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::item_tracked::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::item_transferred::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "item_transferred",
+      "definition": "The entity involved in a transfer of possession or control in the event context.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a card belonging to his boss Jordan Maya"
+      ],
+      "near_miss_distinctions": [
+        "Unlike item_sent, transfer concerns a change in possession or control and need not describe mailing or shipping."
+      ],
+      "evidence_context_ids": [
+        "edge:83533abf8d725c9cad761e5abe60f097"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::item_transferred::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::item_viewed::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "item_viewed",
+      "definition": "The entity deliberately looked at or inspected in the event context.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "saw employment ad"
+      ],
+      "near_miss_distinctions": [
+        "Unlike item_seen, this label suggests viewing or inspection; the single example does not establish a sharp distinction."
+      ],
+      "evidence_context_ids": [
+        "edge:6b033d2a23f85e89ba9bc32b69964f46"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::item_viewed::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::item_wanted::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "item_wanted",
+      "definition": "The entity desired by an actor in the event context.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "he wanted it"
+      ],
+      "near_miss_distinctions": [
+        "Unlike item_to_buy, wanting does not establish an intention or plan to purchase the entity."
+      ],
+      "evidence_context_ids": [
+        "edge:70ed2fb140ca5717b396498298fe4803"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::item_wanted::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::item_whose_sender_is_unknown::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "item_whose_sender_is_unknown",
+      "definition": "The entity that was sent when the sender is unknown or unspecified in the event context.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "sent it"
+      ],
+      "near_miss_distinctions": [
+        "Unlike item_sent, this label specifically marks uncertainty about the sender; the short evidence does not independently identify the item."
+      ],
+      "evidence_context_ids": [
+        "edge:14108b7adea15805b0371779ff66f094"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::item_whose_sender_is_unknown::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::item_with_appearance::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "item_with_appearance",
+      "definition": "The entity characterized in the event context by an appearance or outward look; the example describes documents as looking official.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "documents that look official"
+      ],
+      "near_miss_distinctions": [
+        "Unlike item_seen, this describes an entity's apparent qualities rather than an act of perceiving it."
+      ],
+      "evidence_context_ids": [
+        "edge:48aa9be1661954dc8bd5951074707b2f"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::item_with_appearance::Event>Entity"
+    }
+  ]
+}

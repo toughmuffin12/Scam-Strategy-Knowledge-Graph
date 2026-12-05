@@ -1,0 +1,998 @@
+{
+  "report_id": "240186",
+  "narrative_sha256": "02900209e4fa34b8c6fde21dd4c8b3b79145edc3d5a8db173065b3c85cb64871",
+  "schema_version": "sskg_event_graph_v0.1",
+  "status": "partial",
+  "nodes": [
+    {
+      "node_id": "entity:6a2d09074f5a5f82b9ad9fe0a9a768a7",
+      "node_class": "Entity",
+      "local_id": "ent1",
+      "label": "Narrator",
+      "description": "The person reporting receipt of the messages and their own lack of an application and concerns.",
+      "entity_type_raw": "person",
+      "canonical_type_id": null,
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "I have not applied for any business lines of credit.",
+          "start_char": 287,
+          "end_char": 339,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent1",
+        "response_sha256": "a41f402e797e309a74447ff06738fb7c43a7bff2a3072ebcb2a812d3de884de1",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:4991994f0b59504f869b9021e88ef166",
+      "node_class": "Entity",
+      "local_id": "ent2",
+      "label": "Rachel",
+      "description": "The name given by the sender of the voice messages; no business name is provided.",
+      "entity_type_raw": "person",
+      "canonical_type_id": null,
+      "claimed_identity": "Rachel",
+      "evidence": [
+        {
+          "quote": "from \"Rachel\" (she does not give a business name)",
+          "start_char": 79,
+          "end_char": 128,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent2",
+        "response_sha256": "a41f402e797e309a74447ff06738fb7c43a7bff2a3072ebcb2a812d3de884de1",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:a727c8377a5e5f56b1d7808195f2f3f6",
+      "node_class": "Entity",
+      "local_id": "ent3",
+      "label": "$250,000 business line of credit",
+      "description": "A business line of credit described in the voice messages as preapproved for the narrator.",
+      "entity_type_raw": "financial_product",
+      "canonical_type_id": "can:9d31770eb01e69bc271bcf9e",
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "the $250,000 business line of credit that has been preapproved for me",
+          "start_char": 191,
+          "end_char": 260,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent3",
+        "response_sha256": "a41f402e797e309a74447ff06738fb7c43a7bff2a3072ebcb2a812d3de884de1",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:30857281f7975eacb6f60923fdaf5c96",
+      "node_class": "Event",
+      "local_id": "ev1",
+      "label": "Narrator receives recurring voice messages",
+      "description": "The narrator reports receiving voice messages from Rachel on a recurring basis over the past few months.",
+      "event_type_raw": "receive_voice_messages",
+      "canonical_type_id": "can:0b411627ee970ab755667154",
+      "event_kind": "occurrence",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:6a2d09074f5a5f82b9ad9fe0a9a768a7"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": "ent2",
+      "speaker_id": "entity:4991994f0b59504f869b9021e88ef166",
+      "temporal_mentions": [
+        {
+          "quote": "about once a week for the past few months",
+          "start_char": 37,
+          "end_char": 78,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "duration_text": "the past few months",
+      "frequency_text": "about once a week",
+      "evidence": [
+        {
+          "quote": "I have been receiving voice messages about once a week for the past few months from \"Rachel\"",
+          "start_char": 0,
+          "end_char": 92,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev1",
+        "response_sha256": "a41f402e797e309a74447ff06738fb7c43a7bff2a3072ebcb2a812d3de884de1",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:afd60f949dae57a7afe2675d117411cc",
+      "node_class": "Event",
+      "local_id": "ev2",
+      "label": "Rachel asks the narrator to call back",
+      "description": "In the voice messages, Rachel asks the narrator to call her back to go over rates and terms.",
+      "event_type_raw": "request",
+      "canonical_type_id": "can:fc27c6e333008b75419a4f8c",
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent2",
+        "source_entity_id": "entity:4991994f0b59504f869b9021e88ef166"
+      },
+      "polarity": "positive",
+      "speech_act": "request",
+      "speaker_local_id": "ent2",
+      "speaker_id": "entity:4991994f0b59504f869b9021e88ef166",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "asking me to call her back to \"go over the rates and terms on the $250,000 business line of credit that has been preapproved for me\"",
+          "start_char": 129,
+          "end_char": 261,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev2",
+        "response_sha256": "a41f402e797e309a74447ff06738fb7c43a7bff2a3072ebcb2a812d3de884de1",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:202902729b505d0499bf3acdf9007798",
+      "node_class": "Event",
+      "local_id": "ev4",
+      "label": "Claim that the credit line was preapproved",
+      "description": "The message presents the $250,000 business line of credit as having been preapproved for the narrator; the narrative does not establish that preapproval as fact.",
+      "event_type_raw": "preapproval_claim",
+      "canonical_type_id": "can:04175b8a037c3ae3e4909b51",
+      "event_kind": "proposition",
+      "realization_status": "unknown",
+      "modality": "unknown",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "alleged",
+        "source_entity_local_id": "ent2",
+        "source_entity_id": "entity:4991994f0b59504f869b9021e88ef166"
+      },
+      "polarity": "positive",
+      "speech_act": "claim",
+      "speaker_local_id": "ent2",
+      "speaker_id": "entity:4991994f0b59504f869b9021e88ef166",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "the $250,000 business line of credit that has been preapproved for me",
+          "start_char": 191,
+          "end_char": 260,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev4",
+        "response_sha256": "a41f402e797e309a74447ff06738fb7c43a7bff2a3072ebcb2a812d3de884de1",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:d0ba0c1e8fa350cdbcadca5b93095765",
+      "node_class": "Event",
+      "local_id": "ev5",
+      "label": "Narrator has not applied for a business line of credit",
+      "description": "The narrator states that they have not applied for any business lines of credit.",
+      "event_type_raw": "not_apply_for_credit",
+      "canonical_type_id": "can:20825b22d5d6c7b463ceddbf",
+      "event_kind": "state",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:6a2d09074f5a5f82b9ad9fe0a9a768a7"
+      },
+      "polarity": "negative",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "I have not applied for any business lines of credit.",
+          "start_char": 287,
+          "end_char": 339,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev5",
+        "response_sha256": "a41f402e797e309a74447ff06738fb7c43a7bff2a3072ebcb2a812d3de884de1",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:dce0c75f16e2510c8ed4ea95ddc7eeee",
+      "node_class": "Event",
+      "local_id": "ev6",
+      "label": "Narrator finds the situation suspicious",
+      "description": "The narrator expresses suspicion about the messages and the asserted credit offer.",
+      "event_type_raw": "suspicion",
+      "canonical_type_id": "can:5f2364520b449f287eb22528",
+      "event_kind": "state",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "believed",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:6a2d09074f5a5f82b9ad9fe0a9a768a7"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "I find it very suspicious",
+          "start_char": 340,
+          "end_char": 365,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev6",
+        "response_sha256": "a41f402e797e309a74447ff06738fb7c43a7bff2a3072ebcb2a812d3de884de1",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:d4d8f3c950075ded944a457bc0527cd5",
+      "node_class": "Event",
+      "local_id": "ev8",
+      "label": "Narrator does not want the callers to get more information",
+      "description": "The narrator states that they do not want the people behind the messages to obtain additional information from them.",
+      "event_type_raw": "unwanted_information_disclosure",
+      "canonical_type_id": "can:9180fa86077b4dcced39522d",
+      "event_kind": "state",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:6a2d09074f5a5f82b9ad9fe0a9a768a7"
+      },
+      "polarity": "negative",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "I do not want them to get any additional information from me",
+          "start_char": 406,
+          "end_char": 466,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev8",
+        "response_sha256": "a41f402e797e309a74447ff06738fb7c43a7bff2a3072ebcb2a812d3de884de1",
+        "response_attempt": 1
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "edge:27c4fcff66105c41b36d85508532ecae",
+      "source_id": "event:30857281f7975eacb6f60923fdaf5c96",
+      "target_id": "entity:6a2d09074f5a5f82b9ad9fe0a9a768a7",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": "can:766a8edd04ff79d35a8d0334",
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I have been receiving voice messages",
+          "start_char": 0,
+          "end_char": 36,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev1:1",
+        "response_sha256": "a41f402e797e309a74447ff06738fb7c43a7bff2a3072ebcb2a812d3de884de1",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:7ef65724966754c6993c860dcc5d58db",
+      "source_id": "event:30857281f7975eacb6f60923fdaf5c96",
+      "target_id": "entity:4991994f0b59504f869b9021e88ef166",
+      "relation_family": "semantic_role",
+      "predicate_raw": "sender",
+      "canonical_predicate_id": "can:b3004cf81da87c8cecb1af20",
+      "temporal_kind": null,
+      "description": "Role 'sender' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "from \"Rachel\"",
+          "start_char": 79,
+          "end_char": 92,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev1:2",
+        "response_sha256": "a41f402e797e309a74447ff06738fb7c43a7bff2a3072ebcb2a812d3de884de1",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:39f0164e5cc25060a17aec4d2757f7b7",
+      "source_id": "event:30857281f7975eacb6f60923fdaf5c96",
+      "target_id": "entity:4991994f0b59504f869b9021e88ef166",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I have been receiving voice messages about once a week for the past few months from \"Rachel\"",
+          "start_char": 0,
+          "end_char": 92,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev1:speaker_ref",
+        "response_sha256": "a41f402e797e309a74447ff06738fb7c43a7bff2a3072ebcb2a812d3de884de1",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:e3653fb50d47547eb8174437af23b94a",
+      "source_id": "event:afd60f949dae57a7afe2675d117411cc",
+      "target_id": "entity:6a2d09074f5a5f82b9ad9fe0a9a768a7",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": "can:766a8edd04ff79d35a8d0334",
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "asking me to call her back",
+          "start_char": 129,
+          "end_char": 155,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev2:1",
+        "response_sha256": "a41f402e797e309a74447ff06738fb7c43a7bff2a3072ebcb2a812d3de884de1",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:24f061a607535382a0e66cee1b1805ab",
+      "source_id": "event:afd60f949dae57a7afe2675d117411cc",
+      "target_id": "entity:6a2d09074f5a5f82b9ad9fe0a9a768a7",
+      "relation_family": "semantic_role",
+      "predicate_raw": "requested_action_actor",
+      "canonical_predicate_id": "can:91aaa7d2a80aec42e445dccf",
+      "temporal_kind": null,
+      "description": "Role 'requested_action_actor' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "asking me to call her back",
+          "start_char": 129,
+          "end_char": 155,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev2:2",
+        "response_sha256": "a41f402e797e309a74447ff06738fb7c43a7bff2a3072ebcb2a812d3de884de1",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:68758b2b7f405b0d8894a525804f2e15",
+      "source_id": "event:afd60f949dae57a7afe2675d117411cc",
+      "target_id": "entity:4991994f0b59504f869b9021e88ef166",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "asking me to call her back to \"go over the rates and terms on the $250,000 business line of credit that has been preapproved for me\"",
+          "start_char": 129,
+          "end_char": 261,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev2:speaker_ref",
+        "response_sha256": "a41f402e797e309a74447ff06738fb7c43a7bff2a3072ebcb2a812d3de884de1",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:d30cb10847c95998855b31679297a2a5",
+      "source_id": "event:202902729b505d0499bf3acdf9007798",
+      "target_id": "entity:6a2d09074f5a5f82b9ad9fe0a9a768a7",
+      "relation_family": "semantic_role",
+      "predicate_raw": "beneficiary",
+      "canonical_predicate_id": "can:81458180bef4177af42f7761",
+      "temporal_kind": null,
+      "description": "Role 'beneficiary' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "preapproved for me",
+          "start_char": 242,
+          "end_char": 260,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev4:1",
+        "response_sha256": "a41f402e797e309a74447ff06738fb7c43a7bff2a3072ebcb2a812d3de884de1",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:6e65fc05e0bd578087bee64938945624",
+      "source_id": "event:202902729b505d0499bf3acdf9007798",
+      "target_id": "entity:a727c8377a5e5f56b1d7808195f2f3f6",
+      "relation_family": "semantic_role",
+      "predicate_raw": "product",
+      "canonical_predicate_id": "can:908776e58a030b91acd8927b",
+      "temporal_kind": null,
+      "description": "Role 'product' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "the $250,000 business line of credit",
+          "start_char": 191,
+          "end_char": 227,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev4:2",
+        "response_sha256": "a41f402e797e309a74447ff06738fb7c43a7bff2a3072ebcb2a812d3de884de1",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:e9198fc79b075799a2026aaf8292c478",
+      "source_id": "event:202902729b505d0499bf3acdf9007798",
+      "target_id": "entity:4991994f0b59504f869b9021e88ef166",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "the $250,000 business line of credit that has been preapproved for me",
+          "start_char": 191,
+          "end_char": 260,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev4:speaker_ref",
+        "response_sha256": "a41f402e797e309a74447ff06738fb7c43a7bff2a3072ebcb2a812d3de884de1",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:b2c711258fc25d17ba59fa8503a7a1d6",
+      "source_id": "event:d0ba0c1e8fa350cdbcadca5b93095765",
+      "target_id": "entity:6a2d09074f5a5f82b9ad9fe0a9a768a7",
+      "relation_family": "semantic_role",
+      "predicate_raw": "applicant",
+      "canonical_predicate_id": "can:3bcede1914e23c3d8fe5e5a9",
+      "temporal_kind": null,
+      "description": "Role 'applicant' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I have not applied",
+          "start_char": 287,
+          "end_char": 305,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev5:1",
+        "response_sha256": "a41f402e797e309a74447ff06738fb7c43a7bff2a3072ebcb2a812d3de884de1",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:859a7463588c5a39b8e0da30c5164cb3",
+      "source_id": "event:d0ba0c1e8fa350cdbcadca5b93095765",
+      "target_id": "entity:a727c8377a5e5f56b1d7808195f2f3f6",
+      "relation_family": "semantic_role",
+      "predicate_raw": "product_type",
+      "canonical_predicate_id": "can:2f559e18d23555aac7f4f1bc",
+      "temporal_kind": null,
+      "description": "Role 'product_type' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "any business lines of credit",
+          "start_char": 310,
+          "end_char": 338,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev5:2",
+        "response_sha256": "a41f402e797e309a74447ff06738fb7c43a7bff2a3072ebcb2a812d3de884de1",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:3adb9511b4d0582e83723be52af3d0dd",
+      "source_id": "event:dce0c75f16e2510c8ed4ea95ddc7eeee",
+      "target_id": "entity:6a2d09074f5a5f82b9ad9fe0a9a768a7",
+      "relation_family": "semantic_role",
+      "predicate_raw": "experiencer",
+      "canonical_predicate_id": "can:8a7e5cc8727fb6ef23ef3393",
+      "temporal_kind": null,
+      "description": "Role 'experiencer' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I find it very suspicious",
+          "start_char": 340,
+          "end_char": 365,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev6:1",
+        "response_sha256": "a41f402e797e309a74447ff06738fb7c43a7bff2a3072ebcb2a812d3de884de1",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:c97ce40dd0265415a43859879c4082a7",
+      "source_id": "event:d4d8f3c950075ded944a457bc0527cd5",
+      "target_id": "entity:6a2d09074f5a5f82b9ad9fe0a9a768a7",
+      "relation_family": "semantic_role",
+      "predicate_raw": "information_source",
+      "canonical_predicate_id": "can:58e0616bdc402ccdaad72cc8",
+      "temporal_kind": null,
+      "description": "Role 'information_source' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "additional information from me",
+          "start_char": 436,
+          "end_char": 466,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev8:1",
+        "response_sha256": "a41f402e797e309a74447ff06738fb7c43a7bff2a3072ebcb2a812d3de884de1",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:693c30cd06435baeb3597186994932e5",
+      "source_id": "event:d4d8f3c950075ded944a457bc0527cd5",
+      "target_id": "entity:4991994f0b59504f869b9021e88ef166",
+      "relation_family": "semantic_role",
+      "predicate_raw": "unwanted_recipient",
+      "canonical_predicate_id": "can:665af5df2528beaa14bada1a",
+      "temporal_kind": null,
+      "description": "Role 'unwanted_recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I do not want them to get any additional information from me",
+          "start_char": 406,
+          "end_char": 466,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev8:2",
+        "response_sha256": "a41f402e797e309a74447ff06738fb7c43a7bff2a3072ebcb2a812d3de884de1",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:d90454f481f25265b1327ef07bc2dd9f",
+      "source_id": "event:30857281f7975eacb6f60923fdaf5c96",
+      "target_id": "event:afd60f949dae57a7afe2675d117411cc",
+      "relation_family": "interaction",
+      "predicate_raw": "conveys_request",
+      "canonical_predicate_id": "can:3783c47e308030085cc9effe",
+      "temporal_kind": null,
+      "description": "The recurring voice messages carry Rachel's request for the narrator to call back.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I have been receiving voice messages about once a week for the past few months from \"Rachel\"",
+          "start_char": 0,
+          "end_char": 92,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "asking me to call her back",
+          "start_char": 129,
+          "end_char": 155,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel1",
+        "response_sha256": "a41f402e797e309a74447ff06738fb7c43a7bff2a3072ebcb2a812d3de884de1",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:e5cfae6c72d452b7af52a65d95325bee",
+      "source_id": "event:30857281f7975eacb6f60923fdaf5c96",
+      "target_id": "event:202902729b505d0499bf3acdf9007798",
+      "relation_family": "interaction",
+      "predicate_raw": "conveys_claim",
+      "canonical_predicate_id": "can:850ec747d81e95bc8470e5fe",
+      "temporal_kind": null,
+      "description": "The voice messages communicate the claim that the credit line was preapproved.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I have been receiving voice messages",
+          "start_char": 0,
+          "end_char": 36,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "the $250,000 business line of credit that has been preapproved for me",
+          "start_char": 191,
+          "end_char": 260,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel2",
+        "response_sha256": "a41f402e797e309a74447ff06738fb7c43a7bff2a3072ebcb2a812d3de884de1",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:a7a35b1668ae5774a45c8f4badc8f44e",
+      "source_id": "event:202902729b505d0499bf3acdf9007798",
+      "target_id": "event:d0ba0c1e8fa350cdbcadca5b93095765",
+      "relation_family": "other",
+      "predicate_raw": "contrasts_with_narrator_nonapplication",
+      "canonical_predicate_id": "can:7e6b74b8426103b7fe217ff4",
+      "temporal_kind": null,
+      "description": "The claim of preapproval is presented in contrast with the narrator's statement that they did not apply for a business line of credit.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "the $250,000 business line of credit that has been preapproved for me",
+          "start_char": 191,
+          "end_char": 260,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "The only thing is that I have not applied for any business lines of credit.",
+          "start_char": 264,
+          "end_char": 339,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel4",
+        "response_sha256": "a41f402e797e309a74447ff06738fb7c43a7bff2a3072ebcb2a812d3de884de1",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:5fca72e3cd8f5b05955a4a8998202045",
+      "source_id": "event:30857281f7975eacb6f60923fdaf5c96",
+      "target_id": "event:dce0c75f16e2510c8ed4ea95ddc7eeee",
+      "relation_family": "causal",
+      "predicate_raw": "prompts_suspicion_about",
+      "canonical_predicate_id": "can:581df7cb216252564597ea6a",
+      "temporal_kind": null,
+      "description": "The narrator's suspicion concerns the recurring messages and their content.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "I have been receiving voice messages about once a week for the past few months from \"Rachel\"",
+          "start_char": 0,
+          "end_char": 92,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "I find it very suspicious",
+          "start_char": 340,
+          "end_char": 365,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel5",
+        "response_sha256": "a41f402e797e309a74447ff06738fb7c43a7bff2a3072ebcb2a812d3de884de1",
+        "response_attempt": 1
+      }
+    }
+  ],
+  "unresolved": [
+    {
+      "stage": "pass1",
+      "record_type": "Event",
+      "reason": "quote_not_found",
+      "raw_record": {
+        "local_id": "ev3",
+        "event_type": "call_and_discuss_terms",
+        "label": "Requested call back to discuss rates and terms",
+        "description": "The call and discussion Rachel requests; the narrative does not report that the narrator made the call.",
+        "event_kind": "occurrence",
+        "realization_status": "not_performed",
+        "modality": "requested",
+        "assertion": {
+          "source_kind": "narrator",
+          "source_entity_ref": "ent1",
+          "epistemic_status": "asserted"
+        },
+        "polarity": "positive",
+        "arguments": [
+          {
+            "role": "actor",
+            "entity_ref": "ent1",
+            "evidence": {
+              "quote": "asking me to call her back"
+            }
+          },
+          {
+            "role": "recipient",
+            "entity_ref": "ent2",
+            "evidence": {
+              "quote": "call her back"
+            }
+          },
+          {
+            "role": "topic",
+            "entity_ref": "ent3",
+            "evidence": {
+              "quote": "the rates and terms on the $250,000 business line of credit"
+            }
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "I am afraid to even call back"
+          }
+        ]
+      },
+      "related_ids": [
+        "ev3"
+      ]
+    },
+    {
+      "stage": "pass1",
+      "record_type": "Event",
+      "reason": "quote_not_found",
+      "raw_record": {
+        "local_id": "ev7",
+        "event_type": "fear",
+        "label": "Narrator is afraid to call back",
+        "description": "The narrator reports being afraid to call Rachel back.",
+        "event_kind": "state",
+        "realization_status": "performed",
+        "modality": "actual",
+        "assertion": {
+          "source_kind": "narrator",
+          "source_entity_ref": "ent1",
+          "epistemic_status": "asserted"
+        },
+        "polarity": "positive",
+        "arguments": [
+          {
+            "role": "experiencer",
+            "entity_ref": "ent1",
+            "evidence": {
+              "quote": "I am afraid"
+            }
+          },
+          {
+            "role": "feared_action_actor",
+            "entity_ref": "ent1",
+            "evidence": {
+              "quote": "to even call back"
+            }
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "I am afraid to even call back"
+          }
+        ]
+      },
+      "related_ids": [
+        "ev7"
+      ]
+    },
+    {
+      "stage": "pass2",
+      "record_type": "relation",
+      "reason": "unknown_or_rejected_endpoint",
+      "raw_record": {
+        "local_id": "rel3",
+        "source_ref": "ev2",
+        "target_ref": "ev3",
+        "predicate_raw": "requests_performance_of",
+        "relation_family": "interaction",
+        "description": "Rachel's request is for the narrator to call back and discuss the rates and terms.",
+        "certainty": "explicit",
+        "evidence": [
+          {
+            "quote": "asking me to call her back to \"go over the rates and terms"
+          }
+        ]
+      },
+      "related_ids": [
+        "ev2",
+        "ev3"
+      ]
+    },
+    {
+      "stage": "pass2",
+      "record_type": "relation",
+      "reason": "unknown_or_rejected_endpoint",
+      "raw_record": {
+        "local_id": "rel6",
+        "source_ref": "ev2",
+        "target_ref": "ev7",
+        "predicate_raw": "is_the_action_feared_in_response_to",
+        "relation_family": "interaction",
+        "description": "The narrator's fear concerns the call back Rachel requests.",
+        "certainty": "strongly_supported",
+        "evidence": [
+          {
+            "quote": "asking me to call her back"
+          },
+          {
+            "quote": "I am afraid to even call back"
+          }
+        ]
+      },
+      "related_ids": [
+        "ev2",
+        "ev7"
+      ]
+    },
+    {
+      "stage": "pass2",
+      "record_type": "relation",
+      "reason": "unknown_or_rejected_endpoint",
+      "raw_record": {
+        "local_id": "rel7",
+        "source_ref": "ev8",
+        "target_ref": "ev7",
+        "predicate_raw": "grounds_fear_of_calling_back",
+        "relation_family": "causal",
+        "description": "The narrator explicitly explains the fear of calling back by saying they do not want the callers to get additional information.",
+        "certainty": "explicit",
+        "evidence": [
+          {
+            "quote": "I am afraid to even call back because I do not want them to get any additional information from me."
+          }
+        ]
+      },
+      "related_ids": [
+        "ev8",
+        "ev7"
+      ]
+    }
+  ]
+}

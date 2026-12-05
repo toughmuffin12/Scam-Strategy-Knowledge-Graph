@@ -1,0 +1,1102 @@
+{
+  "report_id": "216277",
+  "narrative_sha256": "a983cd7af1a444e3c91e01725e60b7b4bc293a47c89c26be5e28b7209171a36d",
+  "schema_version": "sskg_event_graph_v0.1",
+  "status": "complete",
+  "nodes": [
+    {
+      "node_id": "entity:eda719aed91f592e8cc5225f1b710f62",
+      "node_class": "Entity",
+      "local_id": "ent1",
+      "label": "Narrator",
+      "description": "The person who received the phone message, called the number back, and hung up.",
+      "entity_type_raw": "person",
+      "canonical_type_id": null,
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "something I had done was considered fraud And a lawsuit was being brought against me",
+          "start_char": 55,
+          "end_char": 139,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent1",
+        "response_sha256": "98eb3c9d17fac8872166d1a31ec553bffe776859eb5683f5a00a3b5e9e6cd703",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:c5639e6fc7be53c3b9fd3c4893cc7cbf",
+      "node_class": "Entity",
+      "local_id": "ent2",
+      "label": "Initial caller",
+      "description": "The person who contacted the narrator by phone and left a message; the narrative does not establish whether this person was the woman who answered the return call.",
+      "entity_type_raw": "person",
+      "canonical_type_id": null,
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "A person contacted me by phone and left a message",
+          "start_char": 0,
+          "end_char": 49,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent2",
+        "response_sha256": "98eb3c9d17fac8872166d1a31ec553bffe776859eb5683f5a00a3b5e9e6cd703",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:f32cecb17608546ab792c6858e32ef20",
+      "node_class": "Entity",
+      "local_id": "ent3",
+      "label": "Woman who answered the return call",
+      "description": "A woman who answered when the narrator called the number back and spoke with an east Indian accent.",
+      "entity_type_raw": "person",
+      "canonical_type_id": null,
+      "claimed_identity": "Internal Revenue Service representative",
+      "evidence": [
+        {
+          "quote": "it was a woman who said Thank you for calling theinternal revenue serviceAnd I immediately hung up. She had an east Indian accent",
+          "start_char": 171,
+          "end_char": 300,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent3",
+        "response_sha256": "98eb3c9d17fac8872166d1a31ec553bffe776859eb5683f5a00a3b5e9e6cd703",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:1963e11a2e975f79af35c556453fed0f",
+      "node_class": "Entity",
+      "local_id": "ent4",
+      "label": "Internal Revenue Service",
+      "description": "The organization named in the woman's greeting when she answered the return call.",
+      "entity_type_raw": "organization",
+      "canonical_type_id": "can:39b8a450f419676707627828",
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "Thank you for calling theinternal revenue service",
+          "start_char": 195,
+          "end_char": 244,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent4",
+        "response_sha256": "98eb3c9d17fac8872166d1a31ec553bffe776859eb5683f5a00a3b5e9e6cd703",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:d2b333aad53850d281d10ece248bd317",
+      "node_class": "Event",
+      "local_id": "ev1",
+      "label": "Initial phone contact",
+      "description": "The initial caller contacted the narrator by phone.",
+      "event_type_raw": "phone_contact",
+      "canonical_type_id": "can:de3fada467c64435026e9695",
+      "event_kind": "occurrence",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:eda719aed91f592e8cc5225f1b710f62"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "A person contacted me by phone",
+          "start_char": 0,
+          "end_char": 30,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev1",
+        "response_sha256": "98eb3c9d17fac8872166d1a31ec553bffe776859eb5683f5a00a3b5e9e6cd703",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:0015579f68ed55a8abd604746cc9ac64",
+      "node_class": "Event",
+      "local_id": "ev2",
+      "label": "Message left for narrator",
+      "description": "The initial caller left the narrator a message containing claims about fraud and a lawsuit.",
+      "event_type_raw": "message_leaving",
+      "canonical_type_id": "can:cf5e5eef7e80045cdc445ecb",
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:eda719aed91f592e8cc5225f1b710f62"
+      },
+      "polarity": "positive",
+      "speech_act": "message",
+      "speaker_local_id": "ent2",
+      "speaker_id": "entity:c5639e6fc7be53c3b9fd3c4893cc7cbf",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "left a message",
+          "start_char": 35,
+          "end_char": 49,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev2",
+        "response_sha256": "98eb3c9d17fac8872166d1a31ec553bffe776859eb5683f5a00a3b5e9e6cd703",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:e3cb79e9da095eb6a91bb6a41f79ddb6",
+      "node_class": "Event",
+      "local_id": "ev3",
+      "label": "Narrator's conduct characterized as fraud",
+      "description": "The message said that something the narrator had done was considered fraud; this is conveyed as a claim, not an established finding.",
+      "event_type_raw": "fraud_assessment",
+      "canonical_type_id": "can:13298dc3525c526e3f883678",
+      "event_kind": "proposition",
+      "realization_status": "unknown",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "third_party",
+        "epistemic_status": "alleged",
+        "source_entity_local_id": "ent2",
+        "source_entity_id": "entity:c5639e6fc7be53c3b9fd3c4893cc7cbf"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": "ent2",
+      "speaker_id": "entity:c5639e6fc7be53c3b9fd3c4893cc7cbf",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "something I had done was considered fraud",
+          "start_char": 55,
+          "end_char": 96,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev3",
+        "response_sha256": "98eb3c9d17fac8872166d1a31ec553bffe776859eb5683f5a00a3b5e9e6cd703",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:ce06253d0bdd50378c5b57a7951864a7",
+      "node_class": "Event",
+      "local_id": "ev4",
+      "label": "Claim that a lawsuit was being brought",
+      "description": "The message claimed that a lawsuit was being brought against the narrator; the narrative does not independently establish that a lawsuit existed or was filed.",
+      "event_type_raw": "lawsuit_claim",
+      "canonical_type_id": "can:b7e5d18415e55848511701ef",
+      "event_kind": "proposition",
+      "realization_status": "unknown",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "third_party",
+        "epistemic_status": "alleged",
+        "source_entity_local_id": "ent2",
+        "source_entity_id": "entity:c5639e6fc7be53c3b9fd3c4893cc7cbf"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": "ent2",
+      "speaker_id": "entity:c5639e6fc7be53c3b9fd3c4893cc7cbf",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "a lawsuit was being brought against me",
+          "start_char": 101,
+          "end_char": 139,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev4",
+        "response_sha256": "98eb3c9d17fac8872166d1a31ec553bffe776859eb5683f5a00a3b5e9e6cd703",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:f0133a1d39ec5d818f8dc48d0f00015e",
+      "node_class": "Event",
+      "local_id": "ev5",
+      "label": "Narrator called the number back",
+      "description": "The narrator called back the number associated with the initial contact/message.",
+      "event_type_raw": "return_phone_call",
+      "canonical_type_id": "can:4ba55dd8a8fa0045734c6cbd",
+      "event_kind": "occurrence",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:eda719aed91f592e8cc5225f1b710f62"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "When I called the number back",
+          "start_char": 141,
+          "end_char": 170,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev5",
+        "response_sha256": "98eb3c9d17fac8872166d1a31ec553bffe776859eb5683f5a00a3b5e9e6cd703",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:00b464bef4e15452af12a9514dc56013",
+      "node_class": "Event",
+      "local_id": "ev6",
+      "label": "Woman answered the return call",
+      "description": "A woman was on the line when the narrator called the number back.",
+      "event_type_raw": "call_answered",
+      "canonical_type_id": "can:51d324b5a076c1ff2f49223d",
+      "event_kind": "occurrence",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:eda719aed91f592e8cc5225f1b710f62"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "When I called the number back it was a woman",
+          "start_char": 141,
+          "end_char": 185,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev6",
+        "response_sha256": "98eb3c9d17fac8872166d1a31ec553bffe776859eb5683f5a00a3b5e9e6cd703",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:f62ed0ec0f25522c865a1d5c5a38fb30",
+      "node_class": "Event",
+      "local_id": "ev7",
+      "label": "Woman greeted the caller as calling the Internal Revenue Service",
+      "description": "The woman said, “Thank you for calling the internal revenue service,” thereby presenting the call as one to that organization.",
+      "event_type_raw": "spoken_greeting",
+      "canonical_type_id": "can:862be506df69899ce78118cd",
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:eda719aed91f592e8cc5225f1b710f62"
+      },
+      "polarity": "positive",
+      "speech_act": "greeting",
+      "speaker_local_id": "ent3",
+      "speaker_id": "entity:f32cecb17608546ab792c6858e32ef20",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "Thank you for calling theinternal revenue service",
+          "start_char": 195,
+          "end_char": 244,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev7",
+        "response_sha256": "98eb3c9d17fac8872166d1a31ec553bffe776859eb5683f5a00a3b5e9e6cd703",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:c5bcd9af2dbe5ee8be663821f2bf186e",
+      "node_class": "Event",
+      "local_id": "ev8",
+      "label": "Narrator immediately hung up",
+      "description": "The narrator hung up after the woman spoke.",
+      "event_type_raw": "hang_up",
+      "canonical_type_id": "can:f95508e65a666fb362066ec2",
+      "event_kind": "occurrence",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:eda719aed91f592e8cc5225f1b710f62"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "I immediately hung up",
+          "start_char": 248,
+          "end_char": 269,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev8",
+        "response_sha256": "98eb3c9d17fac8872166d1a31ec553bffe776859eb5683f5a00a3b5e9e6cd703",
+        "response_attempt": 1
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "edge:8f6c8dc2bed1545fbe757ea395cba1ae",
+      "source_id": "event:d2b333aad53850d281d10ece248bd317",
+      "target_id": "entity:c5639e6fc7be53c3b9fd3c4893cc7cbf",
+      "relation_family": "semantic_role",
+      "predicate_raw": "caller",
+      "canonical_predicate_id": "can:209820c655cb507487dc64bd",
+      "temporal_kind": null,
+      "description": "Role 'caller' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "A person contacted me by phone",
+          "start_char": 0,
+          "end_char": 30,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev1:1",
+        "response_sha256": "98eb3c9d17fac8872166d1a31ec553bffe776859eb5683f5a00a3b5e9e6cd703",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:73a95b38fbdd5745835df086c9286709",
+      "source_id": "event:d2b333aad53850d281d10ece248bd317",
+      "target_id": "entity:eda719aed91f592e8cc5225f1b710f62",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": "can:766a8edd04ff79d35a8d0334",
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "contacted me by phone",
+          "start_char": 9,
+          "end_char": 30,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev1:2",
+        "response_sha256": "98eb3c9d17fac8872166d1a31ec553bffe776859eb5683f5a00a3b5e9e6cd703",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:c564a1c142c95f0a96da9d6897c05030",
+      "source_id": "event:0015579f68ed55a8abd604746cc9ac64",
+      "target_id": "entity:c5639e6fc7be53c3b9fd3c4893cc7cbf",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Role 'speaker' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "left a message",
+          "start_char": 35,
+          "end_char": 49,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev2:1",
+        "response_sha256": "98eb3c9d17fac8872166d1a31ec553bffe776859eb5683f5a00a3b5e9e6cd703",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:4d14ce17e12b52439d36a276700bafbb",
+      "source_id": "event:0015579f68ed55a8abd604746cc9ac64",
+      "target_id": "entity:eda719aed91f592e8cc5225f1b710f62",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": "can:766a8edd04ff79d35a8d0334",
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "left a message",
+          "start_char": 35,
+          "end_char": 49,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev2:2",
+        "response_sha256": "98eb3c9d17fac8872166d1a31ec553bffe776859eb5683f5a00a3b5e9e6cd703",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:d07867de696553adb5e5c627dad86e80",
+      "source_id": "event:0015579f68ed55a8abd604746cc9ac64",
+      "target_id": "entity:c5639e6fc7be53c3b9fd3c4893cc7cbf",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "left a message",
+          "start_char": 35,
+          "end_char": 49,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev2:speaker_ref",
+        "response_sha256": "98eb3c9d17fac8872166d1a31ec553bffe776859eb5683f5a00a3b5e9e6cd703",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:35409d93fe9552eebfc374f37c775590",
+      "source_id": "event:e3cb79e9da095eb6a91bb6a41f79ddb6",
+      "target_id": "entity:eda719aed91f592e8cc5225f1b710f62",
+      "relation_family": "semantic_role",
+      "predicate_raw": "person_whose_conduct_was_characterized",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'person_whose_conduct_was_characterized' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "something I had done was considered fraud",
+          "start_char": 55,
+          "end_char": 96,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev3:1",
+        "response_sha256": "98eb3c9d17fac8872166d1a31ec553bffe776859eb5683f5a00a3b5e9e6cd703",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:cc63781892c25e289a6c943acca9dadd",
+      "source_id": "event:e3cb79e9da095eb6a91bb6a41f79ddb6",
+      "target_id": "entity:c5639e6fc7be53c3b9fd3c4893cc7cbf",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "something I had done was considered fraud",
+          "start_char": 55,
+          "end_char": 96,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev3:speaker_ref",
+        "response_sha256": "98eb3c9d17fac8872166d1a31ec553bffe776859eb5683f5a00a3b5e9e6cd703",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:18cc987d3adf5665bbd81e0f68726e01",
+      "source_id": "event:ce06253d0bdd50378c5b57a7951864a7",
+      "target_id": "entity:eda719aed91f592e8cc5225f1b710f62",
+      "relation_family": "semantic_role",
+      "predicate_raw": "person_against_whom_lawsuit_was_claimed",
+      "canonical_predicate_id": "can:bfd83a9e7908f7e00ebfee30",
+      "temporal_kind": null,
+      "description": "Role 'person_against_whom_lawsuit_was_claimed' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "a lawsuit was being brought against me",
+          "start_char": 101,
+          "end_char": 139,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev4:1",
+        "response_sha256": "98eb3c9d17fac8872166d1a31ec553bffe776859eb5683f5a00a3b5e9e6cd703",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:0a3ed9f8b7095afabe6cb5be2caca30c",
+      "source_id": "event:ce06253d0bdd50378c5b57a7951864a7",
+      "target_id": "entity:c5639e6fc7be53c3b9fd3c4893cc7cbf",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "a lawsuit was being brought against me",
+          "start_char": 101,
+          "end_char": 139,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev4:speaker_ref",
+        "response_sha256": "98eb3c9d17fac8872166d1a31ec553bffe776859eb5683f5a00a3b5e9e6cd703",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:01b67859226455dea6efbda75c56a3ca",
+      "source_id": "event:f0133a1d39ec5d818f8dc48d0f00015e",
+      "target_id": "entity:eda719aed91f592e8cc5225f1b710f62",
+      "relation_family": "semantic_role",
+      "predicate_raw": "caller",
+      "canonical_predicate_id": "can:209820c655cb507487dc64bd",
+      "temporal_kind": null,
+      "description": "Role 'caller' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "When I called the number back",
+          "start_char": 141,
+          "end_char": 170,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev5:1",
+        "response_sha256": "98eb3c9d17fac8872166d1a31ec553bffe776859eb5683f5a00a3b5e9e6cd703",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:1b9a34f2b81c5e0ba36d4218abfd01cb",
+      "source_id": "event:00b464bef4e15452af12a9514dc56013",
+      "target_id": "entity:f32cecb17608546ab792c6858e32ef20",
+      "relation_family": "semantic_role",
+      "predicate_raw": "answering_party",
+      "canonical_predicate_id": "can:e37601b8ea2b27b446926d8a",
+      "temporal_kind": null,
+      "description": "Role 'answering_party' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "it was a woman",
+          "start_char": 171,
+          "end_char": 185,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev6:1",
+        "response_sha256": "98eb3c9d17fac8872166d1a31ec553bffe776859eb5683f5a00a3b5e9e6cd703",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:2f725839b8c05322b82108dc3ea41110",
+      "source_id": "event:00b464bef4e15452af12a9514dc56013",
+      "target_id": "entity:eda719aed91f592e8cc5225f1b710f62",
+      "relation_family": "semantic_role",
+      "predicate_raw": "caller",
+      "canonical_predicate_id": "can:209820c655cb507487dc64bd",
+      "temporal_kind": null,
+      "description": "Role 'caller' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "When I called the number back",
+          "start_char": 141,
+          "end_char": 170,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev6:2",
+        "response_sha256": "98eb3c9d17fac8872166d1a31ec553bffe776859eb5683f5a00a3b5e9e6cd703",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:75d6a786a081557886777e70e947469e",
+      "source_id": "event:f62ed0ec0f25522c865a1d5c5a38fb30",
+      "target_id": "entity:f32cecb17608546ab792c6858e32ef20",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Role 'speaker' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "it was a woman who said",
+          "start_char": 171,
+          "end_char": 194,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev7:1",
+        "response_sha256": "98eb3c9d17fac8872166d1a31ec553bffe776859eb5683f5a00a3b5e9e6cd703",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:3ad1e5370b3750a4a9f05695b7b5449e",
+      "source_id": "event:f62ed0ec0f25522c865a1d5c5a38fb30",
+      "target_id": "entity:1963e11a2e975f79af35c556453fed0f",
+      "relation_family": "semantic_role",
+      "predicate_raw": "organization_named",
+      "canonical_predicate_id": "can:1ebe23b958e94cd0bed4b329",
+      "temporal_kind": null,
+      "description": "Role 'organization_named' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Thank you for calling theinternal revenue service",
+          "start_char": 195,
+          "end_char": 244,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev7:2",
+        "response_sha256": "98eb3c9d17fac8872166d1a31ec553bffe776859eb5683f5a00a3b5e9e6cd703",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:4394270e60bb50bea62d306c7f06af66",
+      "source_id": "event:f62ed0ec0f25522c865a1d5c5a38fb30",
+      "target_id": "entity:f32cecb17608546ab792c6858e32ef20",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Thank you for calling theinternal revenue service",
+          "start_char": 195,
+          "end_char": 244,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev7:speaker_ref",
+        "response_sha256": "98eb3c9d17fac8872166d1a31ec553bffe776859eb5683f5a00a3b5e9e6cd703",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:3fcb8a8b2b8050d78927698b2ad92618",
+      "source_id": "event:c5bcd9af2dbe5ee8be663821f2bf186e",
+      "target_id": "entity:eda719aed91f592e8cc5225f1b710f62",
+      "relation_family": "semantic_role",
+      "predicate_raw": "actor",
+      "canonical_predicate_id": "can:841ee2b8eb36f459e8160bce",
+      "temporal_kind": null,
+      "description": "Role 'actor' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I immediately hung up",
+          "start_char": 248,
+          "end_char": 269,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev8:1",
+        "response_sha256": "98eb3c9d17fac8872166d1a31ec553bffe776859eb5683f5a00a3b5e9e6cd703",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:069fe4ba9b835e9f91f1100a6d093256",
+      "source_id": "event:d2b333aad53850d281d10ece248bd317",
+      "target_id": "event:0015579f68ed55a8abd604746cc9ac64",
+      "relation_family": "temporal",
+      "predicate_raw": "occurred during the phone contact",
+      "canonical_predicate_id": "can:3009a3cbe9ae15953969df4f",
+      "temporal_kind": "overlap",
+      "description": "The caller's message was left as part of the initial phone contact.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "A person contacted me by phone and left a message",
+          "start_char": 0,
+          "end_char": 49,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel1",
+        "response_sha256": "98eb3c9d17fac8872166d1a31ec553bffe776859eb5683f5a00a3b5e9e6cd703",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:39a68878300b51f4812602bc0265d0dd",
+      "source_id": "event:0015579f68ed55a8abd604746cc9ac64",
+      "target_id": "event:e3cb79e9da095eb6a91bb6a41f79ddb6",
+      "relation_family": "interaction",
+      "predicate_raw": "message conveyed claim that conduct was considered fraud",
+      "canonical_predicate_id": "can:d1763cc8141c854c08bc6aca",
+      "temporal_kind": null,
+      "description": "The message conveyed the fraud characterization.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "left a message that something I had done was considered fraud",
+          "start_char": 35,
+          "end_char": 96,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel2",
+        "response_sha256": "98eb3c9d17fac8872166d1a31ec553bffe776859eb5683f5a00a3b5e9e6cd703",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:8ab9dce57b0959cf8546cae0be000f8e",
+      "source_id": "event:0015579f68ed55a8abd604746cc9ac64",
+      "target_id": "event:ce06253d0bdd50378c5b57a7951864a7",
+      "relation_family": "interaction",
+      "predicate_raw": "message conveyed claim that a lawsuit was being brought",
+      "canonical_predicate_id": "can:9d79a2ca64ce269d3416913f",
+      "temporal_kind": null,
+      "description": "The message conveyed the claim about a lawsuit against the narrator.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "left a message that",
+          "start_char": 35,
+          "end_char": 54,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "a lawsuit was being brought against me",
+          "start_char": 101,
+          "end_char": 139,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel3",
+        "response_sha256": "98eb3c9d17fac8872166d1a31ec553bffe776859eb5683f5a00a3b5e9e6cd703",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:194d234e5a8058678941eec78d7e51c4",
+      "source_id": "event:0015579f68ed55a8abd604746cc9ac64",
+      "target_id": "event:f0133a1d39ec5d818f8dc48d0f00015e",
+      "relation_family": "interaction",
+      "predicate_raw": "prompted a return call",
+      "canonical_predicate_id": "can:4ebc2598bddbad2211a4f93c",
+      "temporal_kind": null,
+      "description": "The narrator's call back to the number is a response to the initial contact and message.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "left a message",
+          "start_char": 35,
+          "end_char": 49,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "When I called the number back",
+          "start_char": 141,
+          "end_char": 170,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel4",
+        "response_sha256": "98eb3c9d17fac8872166d1a31ec553bffe776859eb5683f5a00a3b5e9e6cd703",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:7967fb164ab05f24bf2a47fcdfa29831",
+      "source_id": "event:0015579f68ed55a8abd604746cc9ac64",
+      "target_id": "event:f0133a1d39ec5d818f8dc48d0f00015e",
+      "relation_family": "temporal",
+      "predicate_raw": "preceded",
+      "canonical_predicate_id": "can:f48a68ff63ea2b0feebcbc13",
+      "temporal_kind": "precedence",
+      "description": "The initial message occurred before the narrator called the number back.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "left a message",
+          "start_char": 35,
+          "end_char": 49,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "When I called the number back",
+          "start_char": 141,
+          "end_char": 170,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel5",
+        "response_sha256": "98eb3c9d17fac8872166d1a31ec553bffe776859eb5683f5a00a3b5e9e6cd703",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:5c9eb09bc50655bcba2c3d2a8a226a32",
+      "source_id": "event:f0133a1d39ec5d818f8dc48d0f00015e",
+      "target_id": "event:00b464bef4e15452af12a9514dc56013",
+      "relation_family": "interaction",
+      "predicate_raw": "was answered by",
+      "canonical_predicate_id": "can:64b2490b24d4dedd17be001b",
+      "temporal_kind": null,
+      "description": "The return call connected the narrator with the woman who was on the line.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "When I called the number back it was a woman",
+          "start_char": 141,
+          "end_char": 185,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel6",
+        "response_sha256": "98eb3c9d17fac8872166d1a31ec553bffe776859eb5683f5a00a3b5e9e6cd703",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:abfe102253045697a089af9031f6ea5b",
+      "source_id": "event:f0133a1d39ec5d818f8dc48d0f00015e",
+      "target_id": "event:00b464bef4e15452af12a9514dc56013",
+      "relation_family": "temporal",
+      "predicate_raw": "preceded",
+      "canonical_predicate_id": "can:f48a68ff63ea2b0feebcbc13",
+      "temporal_kind": "precedence",
+      "description": "The call back took place before the woman spoke on the call.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "When I called the number back it was a woman who said",
+          "start_char": 141,
+          "end_char": 194,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel7",
+        "response_sha256": "98eb3c9d17fac8872166d1a31ec553bffe776859eb5683f5a00a3b5e9e6cd703",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:686da7362e095b0abb31ab9a591ab5a1",
+      "source_id": "event:00b464bef4e15452af12a9514dc56013",
+      "target_id": "event:f62ed0ec0f25522c865a1d5c5a38fb30",
+      "relation_family": "interaction",
+      "predicate_raw": "spoke during the answered call",
+      "canonical_predicate_id": "can:af00e675cd49aab579f4818f",
+      "temporal_kind": null,
+      "description": "The woman who was on the line spoke during the return call.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "it was a woman who said Thank you for calling theinternal revenue service",
+          "start_char": 171,
+          "end_char": 244,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel8",
+        "response_sha256": "98eb3c9d17fac8872166d1a31ec553bffe776859eb5683f5a00a3b5e9e6cd703",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:6afee63c0c07553d96eb8908047ba9c8",
+      "source_id": "event:f62ed0ec0f25522c865a1d5c5a38fb30",
+      "target_id": "event:c5bcd9af2dbe5ee8be663821f2bf186e",
+      "relation_family": "temporal",
+      "predicate_raw": "was followed immediately by hanging up",
+      "canonical_predicate_id": "can:1af8e46d9520ab7a0f425ebb",
+      "temporal_kind": "immediate_precedence",
+      "description": "The narrator hung up immediately after the woman's greeting.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Thank you for calling theinternal revenue serviceAnd I immediately hung up",
+          "start_char": 195,
+          "end_char": 269,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel9",
+        "response_sha256": "98eb3c9d17fac8872166d1a31ec553bffe776859eb5683f5a00a3b5e9e6cd703",
+        "response_attempt": 1
+      }
+    }
+  ],
+  "unresolved": []
+}

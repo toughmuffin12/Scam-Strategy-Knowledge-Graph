@@ -1,0 +1,1207 @@
+{
+  "definitions": [
+    {
+      "definition_id": "semantic_role::destination::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "destination",
+      "definition": "The entity that an event is directed or leads toward, including a place, website, number, or other endpoint. This broad role does not specify a particular kind of endpoint.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "call an oversees number",
+        "a website www.helpme.net",
+        "to India",
+        "go to Wal-Mart",
+        "to another department",
+        "the website is https://www.courseinfotech.com/product/scrum-master-certification-premium-package/",
+        "another website",
+        "go to the site"
+      ],
+      "near_miss_distinctions": [
+        "Unlike destination_account, destination_bank, destination_number, destination_site, or other more specific destination labels, this usage does not constrain the endpoint to a particular type."
+      ],
+      "evidence_context_ids": [
+        "edge:b3c69f9bd45f5b1598fced6e46207133",
+        "edge:424e1bc023d55bc4b58500d8c5b9fe39",
+        "edge:e010dcfb6e055be8b4a8d002d5876dcc",
+        "edge:54dc6131aa805bdd8c82663d679248f1",
+        "edge:a51e390f71ad5e28a306e49ebd4e0102",
+        "edge:77188cb35b84595b89271f45590b3172",
+        "edge:d57c00d5819e5e8399bf9557e36ec069",
+        "edge:d3408ffc1678571eb1a8ccd62217b1ed"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::destination::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::destination_account::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "destination_account",
+      "definition": "The account entity intended to receive or hold something as a result of an event, especially a transfer or deposit. The event is the source of this role link; the account is its target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "your nominated account",
+        "into theirs",
+        "I was told that they would wire$5000 into my bank account.",
+        "in my checking account",
+        "to your personal credit card account",
+        "in my personal account",
+        "for the deposit. NOTHING!"
+      ],
+      "near_miss_distinctions": [
+        "Unlike destination_bank, this identifies an account rather than the bank or institution; unlike destination_instrument, it is the receiving account, not the means used."
+      ],
+      "evidence_context_ids": [
+        "edge:73c751999a0654e582240f844ebd44d9",
+        "edge:d3a35e2735745366bab0f366cdf171fd",
+        "edge:6efddd3ea67b5d36830e474f98a379f5",
+        "edge:08766623285051a491b7c4b899ee7186",
+        "edge:84ef48f6045b5d06a99d5ea026492a94",
+        "edge:4ae12ad3ac7e5f2ebe17c45fd556f432",
+        "edge:74876b9c65d054a6bdea05ba18831af8",
+        "edge:d76c71e0750e5f4abacc52b9d036c04d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::destination_account::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::destination_bank::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "destination_bank",
+      "definition": "The bank entity that an event directs money or banking activity toward; the event links to the bank as its destination, whether or not a particular account is named.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "to a Chase bank",
+        "in a Bank of America account"
+      ],
+      "near_miss_distinctions": [
+        "Unlike destination_account, the target is identified as a bank or banking institution, not necessarily as a specific receiving account."
+      ],
+      "evidence_context_ids": [
+        "edge:b8b9b053d6b1543fa7534de6de3c4ddc",
+        "edge:7ccd7a39c7645065b2e5805323f646bf"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::destination_bank::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::destination_browser::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "destination_browser",
+      "definition": "The browser entity associated with the destination of an event. The single example mentions Safari, but does not make clear whether the browser is a destination itself or a means of reaching one.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "your Safari browser"
+      ],
+      "near_miss_distinctions": [
+        "Unlike destination_website or destination_site, the observed argument is a browser, not a web address or site."
+      ],
+      "evidence_context_ids": [
+        "edge:00ec4f5590f55eaca1cbb2e38f26cba2"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::destination_browser::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::destination_channel::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "destination_channel",
+      "definition": "The communication channel entity toward which an event is directed. The example is a support email address or channel.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "their support email"
+      ],
+      "near_miss_distinctions": [
+        "Unlike destination_number, the observed communication endpoint is email rather than a phone number."
+      ],
+      "evidence_context_ids": [
+        "edge:c30101f56e19504eada99184f605efc9"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::destination_channel::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::destination_country::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "destination_country",
+      "definition": "The country entity toward which an event is directed or in which its destination is located.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "in the country Moldova"
+      ],
+      "near_miss_distinctions": [
+        "Unlike destination, this observed usage specifically identifies a country; it does not establish whether the country is a physical endpoint or a broader destination."
+      ],
+      "evidence_context_ids": [
+        "edge:7b596af42f35500ca5b2aad78c19f79d"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::destination_country::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::destination_department::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "destination_department",
+      "definition": "The department entity to which an event, such as forwarding, directs something.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "forwarded to the delivery Dept."
+      ],
+      "near_miss_distinctions": [
+        "Unlike destination, the target is a department within an organization rather than an unspecified endpoint."
+      ],
+      "evidence_context_ids": [
+        "edge:bc7e9f5d866954b59716973477a1ad1d"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::destination_department::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::destination_indicated_by_label::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "destination_indicated_by_label",
+      "definition": "An address or destination associated with a label in the event context. The example describes a new label bearing a different address, so the exact relation between the event and that address is only partially evident.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "The new label has a completely different address on it"
+      ],
+      "near_miss_distinctions": [
+        "Unlike different_address, which identifies an address as different, this label appears to mark the address as indicated by or associated with a label."
+      ],
+      "evidence_context_ids": [
+        "edge:d62ba490b70452e0a0e2587a1bb57d83"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::destination_indicated_by_label::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::destination_instrument::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "destination_instrument",
+      "definition": "The instrument or financial medium toward which an event directs value. The observed example is money being put on a card.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "put money on my card"
+      ],
+      "near_miss_distinctions": [
+        "Unlike destination_account, the example names a card as the destination or medium, not a specified account."
+      ],
+      "evidence_context_ids": [
+        "edge:fe265a7d25025755a369a494e0e2240e"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::destination_instrument::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::destination_list::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "destination_list",
+      "definition": "The list entity on which an event places or is intended to place something or someone.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "be placed on the Do Not Call list"
+      ],
+      "near_miss_distinctions": [
+        "Unlike destination as a general endpoint, the target is specifically a list."
+      ],
+      "evidence_context_ids": [
+        "edge:e7e5a7a9603f5d5399faf38c253eed8c"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::destination_list::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::destination_number::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "destination_number",
+      "definition": "A telephone number entity toward which a communication event is directed, including a number called or texted.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I called the number back",
+        "text to 350 203 7649",
+        "my phone especially my cell phone number",
+        "to a number",
+        "to 800-373-3411"
+      ],
+      "near_miss_distinctions": [
+        "Unlike destination_channel, the observed target is a phone number; unlike destination_site or destination_website, it is not a web address."
+      ],
+      "evidence_context_ids": [
+        "edge:00db3dca3596515fa628457bd1b8e2af",
+        "edge:ab1c0adf658b5e30bae4774135ec2750",
+        "edge:636abf8d63c95035a143ec1e84d562ef",
+        "edge:7f10f57d562352219cf5ed31abad893f",
+        "edge:fab5015925b2589eb2104ac11f4fc627"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::destination_number::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::destination_option::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "destination_option",
+      "definition": "An entity presented or selected as an option for where an event is directed. The examples name shipping or postal services, but the evidence does not fully clarify whether these are destination choices or service providers.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Fed Ex.",
+        "the Post Office",
+        "UPS"
+      ],
+      "near_miss_distinctions": [
+        "Unlike destination_store, the examples name delivery or postal services rather than a store; the distinction from destination_provider is uncertain."
+      ],
+      "evidence_context_ids": [
+        "edge:006a121e0888553e8ec49cddab5dbc2a",
+        "edge:ccce79ec224e50ec8b6ab1c6b93c140f",
+        "edge:d088b91837bd5867b9ed985a7d5a581e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::destination_option::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::destination_or_recipient::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "destination_or_recipient",
+      "definition": "An entity that may be the destination of an event or the recipient involved in it. The lone example refers to someone stopping by and does not resolve which reading applies.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "someone is stopping tomorrow"
+      ],
+      "near_miss_distinctions": [
+        "Unlike destination, this label explicitly leaves open a recipient reading; the available example does not distinguish the two."
+      ],
+      "evidence_context_ids": [
+        "edge:f56a204a78d95ac2a7113179dccb51fc"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::destination_or_recipient::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::destination_page::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "destination_page",
+      "definition": "A web page entity associated with the destination of an event. The example is a URL, but does not show whether a particular page or a broader site is intended.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "https://mswsysv2.com/mswbv2/?a=767&s1=10516&s2=114052794&reqid"
+      ],
+      "near_miss_distinctions": [
+        "Unlike destination_number, the observed argument is a web address; the evidence does not establish a clear boundary from destination_site or destination_website."
+      ],
+      "evidence_context_ids": [
+        "edge:a7ac111299a25cd4b01d900d714d97db"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::destination_page::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::destination_provider::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "destination_provider",
+      "definition": "A provider entity toward which an event is directed or with which it is intended to connect. The example names an internet provider.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "to our local internet provider"
+      ],
+      "near_miss_distinctions": [
+        "Unlike destination_option, the observed entity is described as a provider; unlike destination_site, it is not a web site."
+      ],
+      "evidence_context_ids": [
+        "edge:b3e3a0d03939558d9d2bc87b06ca3d34"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::destination_provider::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::destination_site::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "destination_site",
+      "definition": "A site entity to which an event leads or redirects, including a site identified as potentially fake.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "redirects to https://official.vin",
+        "a site for UPS which was clearly also a fake site"
+      ],
+      "near_miss_distinctions": [
+        "Unlike destination_number, the target is a site; unlike destination_website, the observed label does not specifically require a website."
+      ],
+      "evidence_context_ids": [
+        "edge:55a72cfac992592d8f4571a0714216e0",
+        "edge:48a09ddef0e4526e813c561654a3240b"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::destination_site::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::destination_store::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "destination_store",
+      "definition": "A store entity toward which an event directs a person or activity; the observed example specifies an online store.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "to their online store"
+      ],
+      "near_miss_distinctions": [
+        "Unlike destination_site, the example identifies the destination as a store rather than merely a site."
+      ],
+      "evidence_context_ids": [
+        "edge:8f787cbde9865a52b6321ba2f268608e"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::destination_store::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::destination_website::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "destination_website",
+      "definition": "A website entity associated with the destination of an event. The evidence identifies a web address but does not specify whether the event navigates, redirects, or otherwise leads there.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "at https://roziaro.com"
+      ],
+      "near_miss_distinctions": [
+        "Unlike destination_site, this label specifically identifies a website; the single example does not establish a broader distinction."
+      ],
+      "evidence_context_ids": [
+        "edge:4bfe1b48157f5ca3983634ca77b9368f"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::destination_website::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::destroyer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "destroyer",
+      "definition": "The entity identified as destroying something in an event. The example is first-person and does not expose the entity argument itself, so the role's exact realization is uncertain.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I have destroyed"
+      ],
+      "near_miss_distinctions": [
+        "Unlike the entity destroyed, this role refers to the entity performing the destruction."
+      ],
+      "evidence_context_ids": [
+        "edge:87e3a92d896e52d799917999cfb151e9"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::destroyer::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::details_about::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "details_about",
+      "definition": "An entity consisting of information or particulars associated with an event; the example gives a manager's phone number and name.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a manager's phone number and his name"
+      ],
+      "near_miss_distinctions": [
+        "Unlike details_location, the observed information is identifying or contact detail rather than a location."
+      ],
+      "evidence_context_ids": [
+        "edge:4e202e4501e057319b0ebf599763cb14"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::details_about::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::details_location::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "details_location",
+      "definition": "A location-related detail associated with an event. The example is a URL, so the exact sense of 'location' may be a web location rather than a physical place.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "https://invoicenotices.com/00121844"
+      ],
+      "near_miss_distinctions": [
+        "Unlike details_about, the label points to location information; the evidence does not establish whether this is physical or online."
+      ],
+      "evidence_context_ids": [
+        "edge:cf30098049035a93bed934f057ef1118"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::details_location::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::device brought::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "device brought",
+      "definition": "An entity described as a device brought in connection with an event. The only evidence, 'with a square,' does not clearly identify a device or its role.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "with a square"
+      ],
+      "near_miss_distinctions": [
+        "Unlike device or device_used, this label may refer to a device brought along, but the example is too unclear to establish that distinction."
+      ],
+      "evidence_context_ids": [
+        "edge:7d544d28cfa657028bd5abd8bfc20f67"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::device brought::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::device::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "device",
+      "definition": "A device entity involved in an event, including a computer or phone on which an event occurs or which is affected or used. The examples support a broad device role without specifying one consistent function.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "computer had been running slow",
+        "from my phone",
+        "my phone can't call this number",
+        "shut down computer",
+        "into my computer",
+        "They kept calling me back wanting to get back into my computer",
+        "I was on my computer"
+      ],
+      "near_miss_distinctions": [
+        "Unlike device_used, the label does not consistently assert that the device was actively used; unlike device_recipient, it is not specifically the recipient of calls."
+      ],
+      "evidence_context_ids": [
+        "edge:94bdf89a43595532a3abdd5757598694",
+        "edge:4f20a56bf1175ab7959d4d3c18327db6",
+        "edge:b00a0bcdeda0566da90019d0d2d686e8",
+        "edge:22c34a39a6b25cc0b76826082be96d47",
+        "edge:27e2827d6b2556b2abc4873464e3178c",
+        "edge:bcda5b1c5c7155d2bd241266a1f492b9",
+        "edge:15da175258b758a0a79af5350d4c2c83",
+        "edge:1451c5ecc82150df8f27cf59c3124ff4"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::device::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::device_recipient::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "device_recipient",
+      "definition": "A device entity that receives a communication event, specifically a phone call in the available example.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "each of our devices began getting phone calls"
+      ],
+      "near_miss_distinctions": [
+        "Unlike device, this role specifically marks a device as receiving calls; it does not identify the person who receives them."
+      ],
+      "evidence_context_ids": [
+        "edge:41c903b05ca1557f805ac5924f1f89d9",
+        "edge:c5134233fb205a86ae01ed4a0f42e228",
+        "edge:ea4ed9262c8d5a14ba48b75632e961b1"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::device_recipient::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::device_to_be_accessed::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "device_to_be_accessed",
+      "definition": "The device entity that an event involves accessing or attempting to access. The example uses 'it' and does not independently identify the device.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they need to access it"
+      ],
+      "near_miss_distinctions": [
+        "Unlike device_used, the role is specifically the target of access; the example alone leaves the referent of 'it' unclear."
+      ],
+      "evidence_context_ids": [
+        "edge:3d0254ca0f325099b35d53e2a1669228"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::device_to_be_accessed::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::device_to_connect::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "device_to_connect",
+      "definition": "The device entity that an event involves connecting to. The example names an Amazon Echo as the device.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "connecting Amazon Echo"
+      ],
+      "near_miss_distinctions": [
+        "Unlike device_used, this role specifically describes the device as the target of a connection."
+      ],
+      "evidence_context_ids": [
+        "edge:1b75bca5a6075592bfc8ba6732f4ab15"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::device_to_connect::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::device_used::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "device_used",
+      "definition": "A device entity actively used in carrying out or participating in an event, such as a tablet or computer.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I grabbed my tablet",
+        "on my computer",
+        "USE ONLY THROUGH LAP- TOP"
+      ],
+      "near_miss_distinctions": [
+        "Unlike device_to_be_accessed or device_to_connect, the observed examples describe a device used by a participant, not necessarily a target of access or connection."
+      ],
+      "evidence_context_ids": [
+        "edge:63cfcad03c1752878e8bda7aec5d0351",
+        "edge:76b2e08cfc1b5e5581af03a89fd6441c",
+        "edge:9a351c96bb7958019d505992ee7b4387"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::device_used::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::different name used::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "different name used",
+      "definition": "The different name entity used in connection with an event. The example states that a different name was used but does not establish who used it or whose name it was.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "using a diff name"
+      ],
+      "near_miss_distinctions": [
+        "Unlike different_address, this concerns a name rather than an address."
+      ],
+      "evidence_context_ids": [
+        "edge:35b24a8d70c85ab0807b1df5d7038d06"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::different name used::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::different_address::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "different_address",
+      "definition": "An address entity identified as different in the context of an event; the example says a new label bears a completely different address.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a completely different address on it"
+      ],
+      "near_miss_distinctions": [
+        "Unlike different name used, the differing entity is an address; unlike destination_indicated_by_label, this label emphasizes that it is different."
+      ],
+      "evidence_context_ids": [
+        "edge:12d294171df9529e81d596b09cb9a661"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::different_address::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::directed_actor::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "directed_actor",
+      "definition": "An actor entity toward whom an event's action, instruction, or advice is directed. The examples include not buying from someone, saving money, and not friending someone, so the exact actor relation varies by event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "don’t even buy from them",
+        "save your money",
+        "not to friend her"
+      ],
+      "near_miss_distinctions": [
+        "Unlike directed_person, the examples do not consistently identify a person; the role can be a broader actor or target of directed advice/action."
+      ],
+      "evidence_context_ids": [
+        "edge:367c97c24f205dd79995c85f71aa2d16",
+        "edge:b7a4bff8641c5a93a504fcccf26518da",
+        "edge:987d3f5c76d853868954eb666f94380f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::directed_actor::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::directed_person::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "directed_person",
+      "definition": "The person entity to whom an utterance or other directed event is addressed. The example is an imperative addressed to someone.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Get off my line"
+      ],
+      "near_miss_distinctions": [
+        "Unlike directed_actor, the label specifically names a person, though the single example does not reveal the annotation's full scope."
+      ],
+      "evidence_context_ids": [
+        "edge:44e6b0a4ec705746b6613e440f92c45e"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::directed_person::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::directions_source::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "directions_source",
+      "definition": "The entity from which instructions or directions associated with an event originate. The example identifies an email as the source.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "The email below gave the instructions."
+      ],
+      "near_miss_distinctions": [
+        "Unlike discoverer, this is the source of directions or instructions, not the entity that discovers something."
+      ],
+      "evidence_context_ids": [
+        "edge:f3218d05c5ef5017a4eaf9f232c7c0da"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::directions_source::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::director::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "director",
+      "definition": "The entity that directs or guides another participant in an event. The example says someone directed the speaker, without identifying that director in the excerpt.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "directed me"
+      ],
+      "near_miss_distinctions": [
+        "Unlike directions_source, this label appears to mark an entity doing the directing rather than the source from which directions came."
+      ],
+      "evidence_context_ids": [
+        "edge:1f15ef30445954e986f4e0bdd863ec99"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::director::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::disclosed_status::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "disclosed_status",
+      "definition": "A status or condition disclosed in an event. The observed status is being nearly two months behind, but the excerpt does not specify the full disclosure context.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "i was going on 2 months behind"
+      ],
+      "near_miss_distinctions": [
+        "Unlike disclosed_subject, this concerns a status or condition rather than the subject matter or content disclosed."
+      ],
+      "evidence_context_ids": [
+        "edge:5b60df687c305fcea40c5845ac297dac"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::disclosed_status::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::disclosed_subject::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "disclosed_subject",
+      "definition": "The subject or content disclosed in an event. The example is a warning that someone will be charged further; it is unclear whether the whole statement or its topic is the argument.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "THEY WILL CHARGE YOU FURTHER"
+      ],
+      "near_miss_distinctions": [
+        "Unlike disclosed_status, the example presents a communicated claim or warning rather than a personal status."
+      ],
+      "evidence_context_ids": [
+        "edge:63df3f19e5b05ec4b1792ac7e7c99f94"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::disclosed_subject::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::discloser::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "discloser",
+      "definition": "The entity that gives, provides, or communicates information or sensitive data in an event. Examples include giving a card number, name, PIN, or release code; the role may be the person making the disclosure, although one excerpt does not make the argument explicit.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I gave them my debit card number.",
+        "i gave her",
+        "after I gave him my name",
+        "I gave it to him",
+        "scratch off the pin and give them the number",
+        "I called and a foreigner asked for the release code.",
+        "I gave them the pin #"
+      ],
+      "near_miss_distinctions": [
+        "Unlike disclosure_target, this is the entity that discloses or provides information, not the recipient of the disclosure."
+      ],
+      "evidence_context_ids": [
+        "edge:bad9eee288a05592bb33998ea09dcb10",
+        "edge:6228a67a3d175164b94459e2810bb90c",
+        "edge:418378d6a59852c2bacdcb0c6cfb7d69",
+        "edge:7ac563a8c88d58aca6f4fd0a7c6c4725",
+        "edge:bc7b96349d5d52a08b8ad2aedb1ac5f8",
+        "edge:e30b6a8e971655af964489fa89419b7b",
+        "edge:cce7343b0a5551a692e2aa06e9ce2b6f",
+        "edge:349e5d8aa13e5db8b1bc8fd467345801"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::discloser::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::disclosure_target::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "disclosure_target",
+      "definition": "The entity to which information or a disclosure is directed. The example identifies all of a person's contacts as the target audience.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "to all your contacts"
+      ],
+      "near_miss_distinctions": [
+        "Unlike discloser, this is the recipient or audience of disclosed information, not the entity providing it."
+      ],
+      "evidence_context_ids": [
+        "edge:9c72573207ea53c78ffb524bff716ddd"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::disclosure_target::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::discounted_product::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "discounted_product",
+      "definition": "A product entity offered at a discount in an event. The examples include kayaks and inflatable paddle boards.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "and kayaks",
+        "75% off of inflatable paddle boards"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a discount amount or offer, this role identifies the product receiving the discount."
+      ],
+      "evidence_context_ids": [
+        "edge:8786c015486f55e68c6e6b8ee87f289b",
+        "edge:8d2e8452697855bd9233985fe3af4632"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::discounted_product::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::discoverable_item::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "discoverable_item",
+      "definition": "An item or entity that can be found through an event or action. The example only says 'you can find' and does not identify the item.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "you can find"
+      ],
+      "near_miss_distinctions": [
+        "Unlike discoverer, this role concerns what can be found rather than who finds it."
+      ],
+      "evidence_context_ids": [
+        "edge:1cce74732d2f5fdf979e1f80aaad5d16"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::discoverable_item::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::discovered_business::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "discovered_business",
+      "definition": "A business entity identified as the thing found or discovered in an event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Found Amelia Quilt"
+      ],
+      "near_miss_distinctions": [
+        "Unlike discoverer, this is the business found, not the entity doing the finding."
+      ],
+      "evidence_context_ids": [
+        "edge:920f341a249955aa9e60d47bb5838d26"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::discovered_business::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::discovered_company::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "discovered_company",
+      "definition": "A company entity found or discovered in an event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "found paving company"
+      ],
+      "near_miss_distinctions": [
+        "Unlike discoverer, this is the company found rather than the entity that found it."
+      ],
+      "evidence_context_ids": [
+        "edge:fccacb7796755060bb3eb5f2267732de"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::discovered_company::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::discovered_site::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "discovered_site",
+      "definition": "A site entity found or discovered in an event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "found a site"
+      ],
+      "near_miss_distinctions": [
+        "Unlike discoverer, this is the site found rather than the entity that found it."
+      ],
+      "evidence_context_ids": [
+        "edge:c48d3447cffb5409b1e81fa69178bdc5"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::discovered_site::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::discovered_subject::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "discovered_subject",
+      "definition": "The entity or subject encountered or found in a discovery event. The example refers to coming across 'them' but does not identify the referent or establish whether discovery was deliberate.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "came across them"
+      ],
+      "near_miss_distinctions": [
+        "Unlike discoverer, this is the entity encountered rather than the entity making the discovery."
+      ],
+      "evidence_context_ids": [
+        "edge:4b39f675a55254e3871e97858de6d3f1"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::discovered_subject::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::discoverer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "discoverer",
+      "definition": "The entity that finds, discovers, locates, or comes across something in an event. The examples include a person, a consumer, or an institution-like actor; the target being found is distinct from this role.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Through google found paving company",
+        "the consumer was able to contact",
+        "I discovered",
+        "the consumer was able to contact and found",
+        "found an email address",
+        "finding out",
+        "I came across the site",
+        "I found this company"
+      ],
+      "near_miss_distinctions": [
+        "Unlike discovered_business, discovered_company, discovered_site, or discovered_subject, this role marks the finder, not the thing found."
+      ],
+      "evidence_context_ids": [
+        "edge:4e197ac2bd8156478132a99753cb05f4",
+        "edge:5f4d9fcf5ab05d9696dba715bb436c97",
+        "edge:dfa399d8b606545eaefd4fa28fa5f9a4",
+        "edge:b6e7ba3bdc4351679879db8a862244c4",
+        "edge:d93b650d0e445844b072ccdd85094a38",
+        "edge:08a34c20670b5185955b822524d19891",
+        "edge:4fd27e00455d5656be4f0b239cb53b2a",
+        "edge:ff117bde3d4f520ea72bc1db87a9bdcc"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::discoverer::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::discovering_institution::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "discovering_institution",
+      "definition": "An institution entity that recognizes or discovers something in an event. The example specifically says a bank realized something.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the bank realized"
+      ],
+      "near_miss_distinctions": [
+        "Unlike discoverer, this label specifically identifies an institution as the discovering entity."
+      ],
+      "evidence_context_ids": [
+        "edge:991ad9db7ce15a608f6a33e21a00f03e"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::discovering_institution::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::discovery_source::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "discovery_source",
+      "definition": "The source or means through which an entity is discovered. The example names Google as the means of finding a company.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Through google"
+      ],
+      "near_miss_distinctions": [
+        "Unlike discoverer, this is the source or instrument of discovery, not the entity that performs it."
+      ],
+      "evidence_context_ids": [
+        "edge:b4ac6a13b19552a6bd456ce0af29ad49"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::discovery_source::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::discussion_participant::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "discussion_participant",
+      "definition": "An entity participating in a discussion event. The example says 'we' can discuss a case, but the excerpts do not establish which participant each argument denotes.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "we can discuss about this case"
+      ],
+      "near_miss_distinctions": [
+        "Unlike discussion_topic, this role is a participant in the discussion rather than what is discussed; the observed excerpts do not clearly resolve the argument."
+      ],
+      "evidence_context_ids": [
+        "edge:58f34142dcf75992bfe09b3a36375b60",
+        "edge:cd029bee11bb559c874c18e0ffe84770"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::discussion_participant::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::discussion_topic::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "discussion_topic",
+      "definition": "The topic or subject entity discussed in a discussion event. The examples identify a case as what is discussed.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "discuss about the case",
+        "this case"
+      ],
+      "near_miss_distinctions": [
+        "Unlike discussion_participant, this role identifies the subject being discussed, not a participant."
+      ],
+      "evidence_context_ids": [
+        "edge:e8f8e2a653b052e884270168f2e7ff74",
+        "edge:a021a6125bb85158a75d6f202a9f469b",
+        "edge:c78397122c025a9c98f8b13d939c3420"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::discussion_topic::Event>Entity"
+    }
+  ]
+}

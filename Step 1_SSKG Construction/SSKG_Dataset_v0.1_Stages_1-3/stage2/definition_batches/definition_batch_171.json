@@ -1,0 +1,1386 @@
+{
+  "definitions": [
+    {
+      "definition_id": "semantic_role::card_with_funds::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "card_with_funds",
+      "definition": "The Entity is a card or card account described as having money or funds in the context of the Event. The excerpt does not establish whether the funds are a balance, credit, or another form of available money.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "it had money"
+      ],
+      "near_miss_distinctions": [
+        "Unlike card_with_funds_gone, this label reflects money being present, not gone."
+      ],
+      "evidence_context_ids": [
+        "edge:c42219565dba505f9888f6265c90849d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::card_with_funds::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::card_with_funds_gone::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "card_with_funds_gone",
+      "definition": "The Entity is a card or associated fund balance described as no longer having money in the context of the Event; the excerpt gives only the state that the money was gone.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the money was gone"
+      ],
+      "near_miss_distinctions": [
+        "Unlike card_with_funds, this label indicates funds are gone rather than present; the cause or timing is not specified."
+      ],
+      "evidence_context_ids": [
+        "edge:588cf06aae27556fb78722a59fbdae99"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::card_with_funds_gone::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::cardholder::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "cardholder",
+      "definition": "The Entity is the person or account-holder associated with a debit or credit card in the Event, including possession, use, payment, or a charge involving that person's card. The excerpts vary in how explicitly they identify the holder.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they have debit cards",
+        "my credit card number",
+        "My card was charged",
+        "you will pay your balance",
+        "I do not have a debit card"
+      ],
+      "near_miss_distinctions": [
+        "Unlike cards, which refers to the card objects themselves, this label concerns the person or account-holder associated with a card."
+      ],
+      "evidence_context_ids": [
+        "edge:d0048295847151c89b71d855b6217e3b",
+        "edge:8bc1eec2b35f59b19f108ea06d397cf0",
+        "edge:46dd4c4b080e5cea9fc769a077956167",
+        "edge:b9160bfbb08d5af2b54ba302c9840e9c",
+        "edge:a8fe509c526b51c881e532f798008c48",
+        "edge:d4a3f5c9c1665abfa71eceecc9896a39",
+        "edge:5782ebd4d6c25d12a8b65ca2f70aae0b",
+        "edge:53d405fb45d15cc4aa1f6f4644576e9a"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::cardholder::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::cards::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "cards",
+      "definition": "The Entity is one or more cards involved in the Event. Examples include payment, gift, or ATM cards, and cards that are canceled; the excerpt alone does not specify a single card function.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the back numbers",
+        "Walmart Gift Cards, scratch off",
+        "each card",
+        "specially programmed ATM cards",
+        "canceled the cards"
+      ],
+      "near_miss_distinctions": [
+        "Unlike cardholder, this role identifies the card object rather than its holder; unlike cards_used, it does not itself assert use."
+      ],
+      "evidence_context_ids": [
+        "edge:f7e2ae6cb3ed5f8d95a9f8187f7655e8",
+        "edge:2616b0ce5dd250e8a3880e9d52277873",
+        "edge:72ee5171ff0d554881a6a52c405c507d",
+        "edge:449d88845ad854329ba54201d928e702",
+        "edge:e5547845ca4e577b8220e0861b008560",
+        "edge:d5fc8beaa1ec5d3f947566da0aa858a4",
+        "edge:3ec245200ddf5a9da9f8645febca000d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::cards::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::cards_instructions_concern::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "cards_instructions_concern",
+      "definition": "The Entity is a set of gift cards that the Event's instructions or directions concern, in the observed example an instruction to buy them.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "buy (3) 500.00$ Walmart Gift Cards"
+      ],
+      "near_miss_distinctions": [
+        "Unlike cards, this label specifically ties the cards to instructions; it does not by itself indicate that the cards were obtained or used."
+      ],
+      "evidence_context_ids": [
+        "edge:aa826717f6025da693232552743f50b9"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::cards_instructions_concern::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::cards_obtained::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "cards_obtained",
+      "definition": "The Entity is a payment card or cards obtained in the context of the Event; the excerpt mentions payment cards being present on a service or account but leaves the manner of obtaining unclear.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "our payment cards on there"
+      ],
+      "near_miss_distinctions": [
+        "Unlike cards_used, this label concerns cards described as obtained or available, not expressly used."
+      ],
+      "evidence_context_ids": [
+        "edge:0fd985cf742a5afd8415784437fe4326"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::cards_obtained::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::cards_used::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "cards_used",
+      "definition": "The Entity is a card or card type used in the Event; the example names payment-card brands as cards used.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "using Cards such as Visa, Mastercard, Discover"
+      ],
+      "near_miss_distinctions": [
+        "Unlike cards, this label specifically conveys use in the Event."
+      ],
+      "evidence_context_ids": [
+        "edge:e87be599034853f8912076692a95d632"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::cards_used::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::career_outcome::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "career_outcome",
+      "definition": "The Entity is a prospective career result or opportunity associated with the Event; the example describes entry into a high-paying cybersecurity career.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "get your foot in the door of a 6 figure career in cybersecurity"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a career participant or employer, this role names the anticipated career outcome."
+      ],
+      "evidence_context_ids": [
+        "edge:41bda6077ce95c0f9c7fcf46159d9037"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::career_outcome::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::caregiver::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "caregiver",
+      "definition": "The Entity is the person performing a care-taking action in the Event; the sole example describes taking care of another person's computers, so the scope of care is not necessarily personal caregiving.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I take care of her computers"
+      ],
+      "near_miss_distinctions": [
+        "Unlike the cared-for object or person, this role is the Entity doing the taking care of."
+      ],
+      "evidence_context_ids": [
+        "edge:f64cf45be4fd52d185c7dc03126a3024"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::caregiver::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::carried_item::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "carried_item",
+      "definition": "The Entity is an item carried during the Event; the observed item is described as illegal weapons.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "illegal weapons"
+      ],
+      "near_miss_distinctions": [
+        "Unlike carrier, this role identifies what is carried rather than the person or service carrying it."
+      ],
+      "evidence_context_ids": [
+        "edge:f471ed33399d55e98e6f880fab209632"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::carried_item::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::carrier::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "carrier",
+      "definition": "The Entity is the means or agent that carries or transports something in the Event. Examples include delivery services and, in one instance, a person carrying weapons, so the observed usage spans transport service and physical carrier.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Fedex tracking number",
+        "fedex ed overnight",
+        "sent through China Post",
+        "He carried illegal weapons on him"
+      ],
+      "near_miss_distinctions": [
+        "Unlike carrier_named, this label is not limited to an explicitly named carrier; unlike carried_item, it identifies the carrier, not the transported item."
+      ],
+      "evidence_context_ids": [
+        "edge:13ab40770cb85af1b46c784a8de202c6",
+        "edge:d14234ec5e0b54a9ad43f968db2db8e7",
+        "edge:d2887d83cb145df987dcc8c076272a69",
+        "edge:1a55c6c9875250589f50213cdec39ae7",
+        "edge:f04b30eb4c4f5cbfb33cef808e4bfd78"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::carrier::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::carrier_named::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "carrier_named",
+      "definition": "The Entity is an explicitly identified delivery carrier associated with the Event; the example is a DHL tracking number.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "DHL tracking number"
+      ],
+      "near_miss_distinctions": [
+        "Unlike carrier, the observed label specifically marks a named carrier, though the excerpt itself names a tracking number rather than describing the carrier in a full sentence."
+      ],
+      "evidence_context_ids": [
+        "edge:be0b96d7923c584a9350ad1190675b51"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::carrier_named::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::case::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "case",
+      "definition": "The Entity is a court case or legal proceeding associated with the Event; the example refers to the process of a court case.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the process of the court case"
+      ],
+      "near_miss_distinctions": [
+        "Unlike case_filer, this role identifies the case itself rather than the person who filed it; unlike case_number, it is not an identifying number."
+      ],
+      "evidence_context_ids": [
+        "edge:d531bd8761a55c75bcab4663fb6fd9db"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::case::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::case_filer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "case_filer",
+      "definition": "The Entity is the person or party that filed or opened a case associated with the Event; the example is a first-person filer.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I have also opened a case"
+      ],
+      "near_miss_distinctions": [
+        "Unlike case, this role identifies the filer rather than the proceeding; the excerpt does not establish whether the filing was in court or with another organization."
+      ],
+      "evidence_context_ids": [
+        "edge:83959f550cd15d2690e9f615b4183895"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::case_filer::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::case_number::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "case_number",
+      "definition": "The Entity is an identifier assigned to a case associated with the Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "CASE NUMBER: HD187b253"
+      ],
+      "near_miss_distinctions": [
+        "Unlike case, this role is the case's identifying number or code, not the proceeding itself."
+      ],
+      "evidence_context_ids": [
+        "edge:d1bffde1ad215dd0b057f62ab3545c74"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::case_number::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::cash::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "cash",
+      "definition": "The Entity is cash or its balance involved in the Event; the excerpt refers to a balance of cash without clarifying whether it is physical currency or an account balance.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the balance of the cash"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a cashier, this role concerns money rather than a person handling a transaction."
+      ],
+      "evidence_context_ids": [
+        "edge:40a1c1c801885ddd90cae3adb44acf6e"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::cash::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::cashier::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "cashier",
+      "definition": "The Entity is a cashier involved in handling a transaction or payment in the Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "how the cashier handles"
+      ],
+      "near_miss_distinctions": [
+        "Unlike cash, this role is the person handling the transaction, not the money."
+      ],
+      "evidence_context_ids": [
+        "edge:a848240bc00950cda66a5ba217057944"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::cashier::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::cause::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "cause",
+      "definition": "The Entity is a circumstance presented as causing or preventing the Event; the example says weather prevented a flight from leaving.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "weather was not allowing flight to leave"
+      ],
+      "near_miss_distinctions": [
+        "Unlike cause_cited, this excerpt directly presents a circumstance as causative rather than merely naming a cited explanation."
+      ],
+      "evidence_context_ids": [
+        "edge:16065e5d59475629a5dd2c3f0136ed33"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::cause::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::cause_cited::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "cause_cited",
+      "definition": "The Entity is a stated or cited circumstance offered as a cause or explanation for the Event; the observed example is a slight supplier delay.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a slight delay with the supplier"
+      ],
+      "near_miss_distinctions": [
+        "Unlike cause, the label suggests a reported explanation, but the single excerpt does not show how explicitly it is asserted as causal."
+      ],
+      "evidence_context_ids": [
+        "edge:f78d87c80ba15f579b631b37fb3c1843"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::cause_cited::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::cause_of_emotion::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "cause_of_emotion",
+      "definition": "The Entity is what prompted an emotion in the Event; the example identifies a company's behavior as the object or cause of the narrator's emotional reaction.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "at the behavior of this \"company\""
+      ],
+      "near_miss_distinctions": [
+        "Unlike a general cause, this role is specifically tied to an emotional response."
+      ],
+      "evidence_context_ids": [
+        "edge:c93e4b1af4ba5af2918c204b0ace812f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::cause_of_emotion::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::cell_phone::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "cell_phone",
+      "definition": "The Entity is a cell phone involved in the Event; the excerpt does not indicate whether it is a communication channel, object, or account device.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "cell phone"
+      ],
+      "near_miss_distinctions": [
+        "Unlike channel, the label names a particular device and does not by itself establish that it was used to communicate."
+      ],
+      "evidence_context_ids": [
+        "edge:5245a0f503a35f259c7c004899967862"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::cell_phone::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::certification concerned::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "certification concerned",
+      "definition": "The Entity is a certification involved in or at issue in the Event; the excerpt says a certification was in process but does not give its type.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a certification was in process"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a general case or document, this role is limited by the observed wording to a certification."
+      ],
+      "evidence_context_ids": [
+        "edge:94da26b1a5265a40ad95ce6b2ad6a2d6"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::certification concerned::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::challenger::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "challenger",
+      "definition": "The Entity is the person being directly challenged or called out in the Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I called him out",
+        "I called the person out"
+      ],
+      "near_miss_distinctions": [
+        "Unlike the person initiating the challenge, this role identifies its target."
+      ],
+      "evidence_context_ids": [
+        "edge:1f1aa98dc46d5f3db771f67635cdaa2f",
+        "edge:4a6a3c559ac654d4b1727324b7da130a"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::challenger::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::changed_items::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "changed_items",
+      "definition": "The Entity is an item or set of items changed in the Event; the example identifies passwords as the changed items.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "all of my passwords"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a change-maker, this role identifies what was changed."
+      ],
+      "evidence_context_ids": [
+        "edge:4883994c54665461b17379fc1e3a144f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::changed_items::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::channel::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "channel",
+      "definition": "The Entity is a medium, route, or means through which the Event or associated communication occurs. Examples include mail, messengers, phone, email, and a post number; the label also appears with email-related text that may include an address.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "by Priority Mail",
+        "through messengers",
+        "on ** **** * phone",
+        "besides email",
+        "through his post number",
+        "emails",
+        "or Facebook Messenger",
+        "via email careerbuilder.com."
+      ],
+      "near_miss_distinctions": [
+        "Unlike channel_or_location, the observed examples generally identify a communication or delivery means rather than a physical meeting place; the boundary is not fully established."
+      ],
+      "evidence_context_ids": [
+        "edge:47164fafb7285567bf5a83b868a76865",
+        "edge:faf910cc74a75796acd2719058020028",
+        "edge:7aec3b578d125355ab300cd0fcc275d0",
+        "edge:00b65019ce1f5a9fb785c94bc8ce18a4",
+        "edge:8081ae65ff65564593d4ea5a4eae9101",
+        "edge:08caadbc49145906af37a0ec0c89f905",
+        "edge:13cd713587135e2e922f7cd707f67496",
+        "edge:b30ac221fc965070bc71cfac5be2b339"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::channel::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::channel_or_location::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "channel_or_location",
+      "definition": "The Entity is a means or place associated with carrying out the Event; the example describes an attempt to arrange pickup in person, leaving unclear whether the role marks the mode or the location.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I tried to get him to let me pick up in person"
+      ],
+      "near_miss_distinctions": [
+        "Unlike channel, this label explicitly allows a location reading as well as a means or mode; the single example does not resolve which applies."
+      ],
+      "evidence_context_ids": [
+        "edge:c606ed202c335301bffc4c38a135eb49"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::channel_or_location::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::channel_watched::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "channel_watched",
+      "definition": "The Entity is a broadcast or media channel watched during the Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I watched American Channel 7"
+      ],
+      "near_miss_distinctions": [
+        "Unlike channel, which is a means of communication or delivery in the examples, this label specifically identifies a channel viewed by the participant."
+      ],
+      "evidence_context_ids": [
+        "edge:678adc0130125fd4b0fb7c590ce03ff2"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::channel_watched::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::characterized_advertisement::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "characterized_advertisement",
+      "definition": "The Entity is an advertisement being described or evaluated in the Event; the excerpt characterizes it as misleading.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "very misleading"
+      ],
+      "near_miss_distinctions": [
+        "Unlike characterized_document or characterized_website, the characterized target here is an advertisement."
+      ],
+      "evidence_context_ids": [
+        "edge:7f30241613c654f582bc76ee9b70167c"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::characterized_advertisement::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::characterized_document::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "characterized_document",
+      "definition": "The Entity is a document described or evaluated in the Event; the example identifies it as a fraudulent invoice.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a fraudulent invoice"
+      ],
+      "near_miss_distinctions": [
+        "Unlike characterized_advertisement or characterized_website, the target is a document."
+      ],
+      "evidence_context_ids": [
+        "edge:069d61286f3f5e0caa7e40ab198b93fa"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::characterized_document::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::characterized_information::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "characterized_information",
+      "definition": "The Entity is information described or evaluated in the Event; the observed characterization is that it would have been false information.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "would of been \"false\" information"
+      ],
+      "near_miss_distinctions": [
+        "Unlike characterized_document, the excerpt concerns information rather than a specified document."
+      ],
+      "evidence_context_ids": [
+        "edge:45f6c66e88955074b03e2e06d9c5be68"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::characterized_information::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::characterized_person::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "characterized_person",
+      "definition": "The Entity is a person being described in the Event; the example attributes aggressive behavior to the narrator, though it does not establish whether the Entity is the narrator or another person.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I was acting aggressive"
+      ],
+      "near_miss_distinctions": [
+        "Unlike characterized_advertisement, characterized_document, or characterized_website, this role's target is a person."
+      ],
+      "evidence_context_ids": [
+        "edge:2125c5cada285f58b0c8161aa7747cf2"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::characterized_person::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::characterized_website::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "characterized_website",
+      "definition": "The Entity is a website described or evaluated in the Event; the example calls it fake.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "this was a fake website"
+      ],
+      "near_miss_distinctions": [
+        "Unlike characterized_document or characterized_advertisement, the target is a website."
+      ],
+      "evidence_context_ids": [
+        "edge:a14dfc27b22d5194a213d0a9fe76862c"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::characterized_website::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::characterizer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "characterizer",
+      "definition": "The Entity is a description or evaluative characterization applied to the Event or its subject; examples include a scam label and a harassment label. The examples do not establish whether the Entity is the speaker, the characterization itself, or both in every instance.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "This is a credit muling scam.",
+        "Harassment."
+      ],
+      "near_miss_distinctions": [
+        "Unlike characterized_* labels, which identify the thing being described, this label appears to identify the characterization or its content."
+      ],
+      "evidence_context_ids": [
+        "edge:f5d88644b4ef591fa85b4e65ec15327f",
+        "edge:20679e6c5c15548ba8d3052e6428c490"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::characterizer::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::characterizes_as_misleading::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "characterizes_as_misleading",
+      "definition": "The Entity is an advertisement characterized as misleading in the Event; the evidence connects an ad for a stated price with the judgment that it is a scam and very misleading.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "an ad advertising a price of $3.95USD",
+        "This is a scam and very misleading"
+      ],
+      "near_miss_distinctions": [
+        "Unlike characterized_advertisement, this label expressly encodes the misleading characterization rather than merely identifying an advertisement being characterized."
+      ],
+      "evidence_context_ids": [
+        "edge:50a4f4f0788055fc8740ff78f0a31e90"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::characterizes_as_misleading::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::charge discovered::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "charge discovered",
+      "definition": "The Entity is a charge discovered or noticed in the Event; the example describes an unauthorized charge, without specifying who discovered it.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "there was an unauthorized charge"
+      ],
+      "near_miss_distinctions": [
+        "Unlike charge, this label marks a charge as discovered; the excerpt does not specify the discoverer or discovery method."
+      ],
+      "evidence_context_ids": [
+        "edge:1dd47cf9a459572aa01c604f7ca22630"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::charge discovered::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::charge::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "charge",
+      "definition": "The Entity is a charge involved in the Event; the excerpt identifies only the charge itself, with no further role such as amount, source, or payer.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the charge"
+      ],
+      "near_miss_distinctions": [
+        "Unlike charge_amount or charge_associated_business, this label does not specify an amount or associated business."
+      ],
+      "evidence_context_ids": [
+        "edge:b9614265740c5c5ca82b5bcdefc3a514"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::charge::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::charge_amount::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "charge_amount",
+      "definition": "The Entity is an amount charged in the Event; the example describes an unauthorized charge of 89.95, with the amount embedded in the excerpt.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "charging me 89.95 which I did not authorize"
+      ],
+      "near_miss_distinctions": [
+        "Unlike charge, this label focuses on the monetary amount rather than the charge as a transaction."
+      ],
+      "evidence_context_ids": [
+        "edge:164d24b14fed5cc78e47fffd415490a6"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::charge_amount::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::charge_associated_business::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "charge_associated_business",
+      "definition": "The Entity is a business associated with a charge in the Event; the excerpt itself only says “the charge,” so the business link is not visible in the quoted evidence.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the charge"
+      ],
+      "near_miss_distinctions": [
+        "Unlike charges_from, which suggests a source or origin for charges, this label only supports an association with a business in the available description."
+      ],
+      "evidence_context_ids": [
+        "edge:639b98c259545c9688f7e613d94e9469"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::charge_associated_business::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::charge_basis_document::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "charge_basis_document",
+      "definition": "The Entity is a document presented as the basis or purpose for a charge; the example says a charge was for a legitimate document.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "charged $****** for a legit document"
+      ],
+      "near_miss_distinctions": [
+        "Unlike charged_for_items, this label identifies a document associated with the charge rather than a general set of purchased items."
+      ],
+      "evidence_context_ids": [
+        "edge:06ded494d360510b85dafe25b0b439f5"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::charge_basis_document::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::charge_not_authorized_under_condition::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "charge_not_authorized_under_condition",
+      "definition": "The Entity is a charge described as unauthorized under a condition or qualification associated with the Event; the excerpt identifies only “that charge,” so the condition is unavailable here.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "that charge"
+      ],
+      "near_miss_distinctions": [
+        "Unlike charge discovered, this label concerns authorization status; the supplied evidence does not reveal the condition or the asserted status."
+      ],
+      "evidence_context_ids": [
+        "edge:7c44cad185c6534db4e97ed355e8fc51"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::charge_not_authorized_under_condition::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::charge_reason::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "charge_reason",
+      "definition": "The Entity is the reason or circumstance for a charge in the Event; the example links the charge to a returned check.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "for the returned check"
+      ],
+      "near_miss_distinctions": [
+        "Unlike charge_basis_document, this role gives a reason for the charge rather than identifying a document on which it is based."
+      ],
+      "evidence_context_ids": [
+        "edge:d6c1248a78f75e0faaca1b7815c51b6a"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::charge_reason::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::charge_reversed_on::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "charge_reversed_on",
+      "definition": "The Entity is the payment instrument or account on which a charge was reversed or voided; the observed wording mentions an M/C being voided, but the relation is only partly clear from the excerpt.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "which m/c voided"
+      ],
+      "near_miss_distinctions": [
+        "Unlike charged_card, this label concerns reversal or voiding associated with the instrument, not simply a card being charged."
+      ],
+      "evidence_context_ids": [
+        "edge:e01310ae5e7e5734b19846c39d567b79"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::charge_reversed_on::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::charged for filling out::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "charged for filling out",
+      "definition": "The Entity is the activity or service for which the Event's narrator was charged; the example specifies filling out consolidation paperwork.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "charging me to fill out my consolidation paperwork"
+      ],
+      "near_miss_distinctions": [
+        "Unlike charged_for_items, this role identifies a service or task as the charge's purpose, not goods or items."
+      ],
+      "evidence_context_ids": [
+        "edge:960affffa6215d928eaf1b3a81d0276e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::charged for filling out::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::charged_account::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "charged_account",
+      "definition": "The Entity is the account or payment instrument charged in the Event; the example identifies a credit card as the account charged.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "my credit card would be charged"
+      ],
+      "near_miss_distinctions": [
+        "Unlike charged_customer, this role identifies the account or instrument, not the person charged."
+      ],
+      "evidence_context_ids": [
+        "edge:5033e516f1c3590d9d43af9d34cf3b68"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::charged_account::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::charged_amount::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "charged_amount",
+      "definition": "The Entity is the monetary amount charged in the Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the amount they charged on my credit card ($55.95)",
+        "$44.50"
+      ],
+      "near_miss_distinctions": [
+        "Unlike charged_product, this role identifies the monetary value rather than the product charged."
+      ],
+      "evidence_context_ids": [
+        "edge:3842cbbc82d659cbbaaaa9bb5a6137cf",
+        "edge:a78bf0e1fe225bc4b1972371b42aa623"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::charged_amount::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::charged_by::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "charged_by",
+      "definition": "The Entity is the person or organization that imposed a charge in the Event; the excerpt describes an unspecified “they” charging fraudulently.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "They, fraudulently, charged"
+      ],
+      "near_miss_distinctions": [
+        "Unlike charged_customer, this role identifies the charging actor rather than the person or account charged."
+      ],
+      "evidence_context_ids": [
+        "edge:104787e76054559ca5f3ecea681d4204"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::charged_by::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::charged_card::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "charged_card",
+      "definition": "The Entity is a card associated with the Event's charge; the quoted evidence only mentions a fee being charged and does not explicitly identify a card, leaving the exact role uncertain.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "They charged a $4.95 fee"
+      ],
+      "near_miss_distinctions": [
+        "Unlike charged_account, which identifies an account or instrument explicitly, the evidence here does not name the card itself."
+      ],
+      "evidence_context_ids": [
+        "edge:565640691a68553599f69f39a3d070e4"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::charged_card::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::charged_customer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "charged_customer",
+      "definition": "The Entity is the customer or other person/account-holder who bears or is associated with a charge in the Event. The evidence ranges from “charged me” to a bank or credit-card statement, so the exact customer/account distinction is not fully consistent.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "charged me",
+        "to my bank",
+        "my credit card statement shows",
+        "charging me"
+      ],
+      "near_miss_distinctions": [
+        "Unlike charged_by or charging party, this role identifies the recipient or bearer of the charge, not the party imposing it; some excerpts may refer to a bank or account rather than an individual."
+      ],
+      "evidence_context_ids": [
+        "edge:61b20e742c5850beb2bba36adb6a387b",
+        "edge:34e446b60ce25304982b1fc78689e603",
+        "edge:a53d01a90bcc5c19ba118f520e7b2d74",
+        "edge:e1b90da0d60a5bacb056e92dd5c5569e",
+        "edge:c38bc0462f7254c9b5006d74c8370803"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::charged_customer::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::charged_for_items::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "charged_for_items",
+      "definition": "The Entity is the set of items for which a charge was made in the Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "for multiple items"
+      ],
+      "near_miss_distinctions": [
+        "Unlike charged_item, this label can refer to multiple items and focuses on what the charge was for."
+      ],
+      "evidence_context_ids": [
+        "edge:9ab4ba71d39e5a209ad93db84d7f40aa"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::charged_for_items::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::charged_item::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "charged_item",
+      "definition": "The Entity is an item associated with a charge on a payment card; the excerpt does not establish whether the item was purchased or merely linked to the charge.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a charge on my card"
+      ],
+      "near_miss_distinctions": [
+        "Unlike charged_for_items, this label is singular in form, though the example does not expose the item itself."
+      ],
+      "evidence_context_ids": [
+        "edge:969356d9a1ba58b49abffbf631d4ae8e"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::charged_item::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::charged_party::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "charged_party",
+      "definition": "The Entity is a party associated with a charge in the Event, often the person or account charged. Evidence includes a person charged a fee, a person charged by “they,” and an account; the exact role varies or is obscured in the excerpts.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I was charged a fee",
+        "they charged me",
+        "charged $******",
+        "I was charged my acct"
+      ],
+      "near_miss_distinctions": [
+        "Unlike charged_by, which is the party imposing the charge, charged_party most often appears to be the party charged; some evidence is too fragmentary to resolve this consistently."
+      ],
+      "evidence_context_ids": [
+        "edge:b1327742e8145b529df3e677d84b66e2",
+        "edge:e6dae746d7165900ab6a253295289708",
+        "edge:eab6f0b004a85ed9bf322e707ab44b0b",
+        "edge:c777e5e801915179b69bef96883400bf",
+        "edge:f4330227a06157cea79baaf403db91f0"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::charged_party::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::charged_product::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "charged_product",
+      "definition": "The Entity is a product or products associated with a charge in the Event; the examples include repeated $89.95 amounts and the phrase “each product,” making amount-versus-product boundaries unclear.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "both of the second $89.95",
+        "$89.95 each product"
+      ],
+      "near_miss_distinctions": [
+        "Unlike charged_amount, which denotes a monetary amount, this label is intended for the product charged; the observed excerpts sometimes provide an amount in that position."
+      ],
+      "evidence_context_ids": [
+        "edge:e74e6b7015485836a66806189de5976a",
+        "edge:510cea210e495218a07f587d29d77163",
+        "edge:15650d090b3f5834947d51976232912b",
+        "edge:08f8fbb0d8ed5ccf8dccca954241ac6c"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::charged_product::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::charger::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "charger",
+      "definition": "The Entity is the company or other party that charged someone in the Event; the example identifies the company as the actor imposing a monetary charge.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the company charged me $119.99"
+      ],
+      "near_miss_distinctions": [
+        "Unlike charged_customer, the charger is the party imposing the charge; unlike charged_by, the example specifically identifies a company."
+      ],
+      "evidence_context_ids": [
+        "edge:413a3cb23c6f5c3db4657b983010077b"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::charger::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::charges::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "charges",
+      "definition": "The Entity is one or more charges discussed or incurred in the Event; the excerpts refer to multiple charges or said charges without specifying amount or source.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "multiple charges",
+        "said charges"
+      ],
+      "near_miss_distinctions": [
+        "Unlike charge_amount or charges_from, this label does not specify the value or origin of the charges."
+      ],
+      "evidence_context_ids": [
+        "edge:a4c257269aa35215abfb54ff3b41bcdf",
+        "edge:1c2543500df25c04ad32f48eefaf36b4"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::charges::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::charges_from::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "charges_from",
+      "definition": "The Entity is the company or source from which charges originate in the Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "charges from this company"
+      ],
+      "near_miss_distinctions": [
+        "Unlike charges, this label identifies the source of the charges rather than the charges themselves."
+      ],
+      "evidence_context_ids": [
+        "edge:51c73afbc6cd5125aa2b350c4a6c87f5"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::charges_from::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::charging party::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "charging party",
+      "definition": "The Entity is the party that imposes a charge in the Event; the example says “They charged my card,” indicating an actor distinct from the card charged.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "They charged my card"
+      ],
+      "near_miss_distinctions": [
+        "Unlike charged_party, this label identifies the party doing the charging, not the party or account charged."
+      ],
+      "evidence_context_ids": [
+        "edge:410d911959bc501098617fe67723039e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::charging party::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::charging_institution::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "charging_institution",
+      "definition": "The Entity is a financial institution associated with imposing or recording a charge in the Event; examples identify a bank as owed money or as the party that charged the narrator.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "owed to the bank",
+        "my bank charged me"
+      ],
+      "near_miss_distinctions": [
+        "Unlike charged_customer, this role identifies an institution associated with charging, not the person charged; the first example alone does not prove the institution itself imposed the charge."
+      ],
+      "evidence_context_ids": [
+        "edge:82b2c71513e25348bd70dcfdddaf726c",
+        "edge:d9b6752bfcee5fc2a4242944fa920072"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::charging_institution::Event>Entity"
+    }
+  ]
+}

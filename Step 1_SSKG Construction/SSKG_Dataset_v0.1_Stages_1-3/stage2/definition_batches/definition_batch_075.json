@@ -1,0 +1,1059 @@
+{
+  "definitions": [
+    {
+      "definition_id": "event_type::verification_attempt::",
+      "semantic_class": "event_type",
+      "raw_label": "verification_attempt",
+      "definition": "An effort to determine whether a person, business, number, or claim is genuine or valid; the attempt need not produce a result.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Trying to find out whether a business is legitimate."
+      ],
+      "near_miss_distinctions": [
+        "A reported result belongs to verification_finding; merely saying a number is fake does not establish who attempted to verify it."
+      ],
+      "evidence_context_ids": [
+        "event:2e33e98e88d8516685829f4466684986",
+        "event:0a96b0f6f84c5c219b811d9c7efb573f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::verification_attempt::"
+    },
+    {
+      "definition_id": "event_type::verification_finding::",
+      "semantic_class": "event_type",
+      "raw_label": "verification_finding",
+      "definition": "A result learned through checking a claim or source, here that an earlier caller was not acting on behalf of the company checked.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Learning from the known support number that the earlier call was not made by the company."
+      ],
+      "near_miss_distinctions": [
+        "Unlike verification_attempt, this records a finding rather than an effort to check; it reports what was learned, not independent proof beyond the account."
+      ],
+      "evidence_context_ids": [
+        "event:fa792e604a555d1dadf8840e08b0301a"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::verification_finding::"
+    },
+    {
+      "definition_id": "event_type::verification_gathering::",
+      "semantic_class": "event_type",
+      "raw_label": "verification_gathering",
+      "definition": "Gathering or soliciting additional information from a recipient for verification purposes, presented as the purpose of an action.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A request to click “Message Received” so additional verification can be gathered with the recipient."
+      ],
+      "near_miss_distinctions": [
+        "This is the stated purpose of collecting verification, not a verification result or evidence that the information was actually gathered."
+      ],
+      "evidence_context_ids": [
+        "event:7e3123a07aef5ba3a02738040ac2e56b"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::verification_gathering::"
+    },
+    {
+      "definition_id": "event_type::verification_need::",
+      "semantic_class": "event_type",
+      "raw_label": "verification_need",
+      "definition": "A stated need to establish a fact about someone, specifically whether the person was a customer; it does not imply that verification was completed or explicitly communicated.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A representative needed to verify that the narrator was a ComEd customer."
+      ],
+      "near_miss_distinctions": [
+        "Unlike verification_request, this expresses a need rather than a request made to the person; unlike verification_finding, it gives no result."
+      ],
+      "evidence_context_ids": [
+        "event:308da17c3e7e593a8dfa7ae56d0c014e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::verification_need::"
+    },
+    {
+      "definition_id": "event_type::verification_process::",
+      "semantic_class": "event_type",
+      "raw_label": "verification_process",
+      "definition": "A described procedure for company verification, including its stated types or duration, without requiring that a particular person complete it.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A reviewer says there are two kinds of verification process and that it takes about a month."
+      ],
+      "near_miss_distinctions": [
+        "A process description is distinct from an individual verification attempt, request, or finding."
+      ],
+      "evidence_context_ids": [
+        "event:90bc7769d22156b799de70097262a69e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::verification_process::"
+    },
+    {
+      "definition_id": "event_type::verification_request::",
+      "semantic_class": "event_type",
+      "raw_label": "verification_request",
+      "definition": "A communicated request or requirement to verify a person or circumstance, including a stated method; the requested action need not occur.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Telling a daughter she must verify herself by sending money.",
+        "A caller calling back to verify that the narrator did not want money."
+      ],
+      "near_miss_distinctions": [
+        "The examples cover both an imposed verification method and a caller's stated purpose in calling back; do not infer compliance or a successful check."
+      ],
+      "evidence_context_ids": [
+        "event:654d1392591d5b7891b801f8bf4b304e",
+        "event:0dcb6812d9ab5951ae98370bb28dc596"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::verification_request::"
+    },
+    {
+      "definition_id": "event_type::verification_response::",
+      "semantic_class": "event_type",
+      "raw_label": "verification_response",
+      "definition": "A response given after a person reports or asks about a suspected claim, here explaining that a payment method is not used and that the person was scammed.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "AppleCare responding that Apple does not ask for payment that way and that the narrator had been scammed."
+      ],
+      "near_miss_distinctions": [
+        "This is a response to a report, not the checking activity itself or an independently established verification result."
+      ],
+      "evidence_context_ids": [
+        "event:5683ce1c43755789975e868d66a213cc"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::verification_response::"
+    },
+    {
+      "definition_id": "event_type::verification_search::",
+      "semantic_class": "event_type",
+      "raw_label": "verification_search",
+      "definition": "Searching for external evidence about a company, website, or claimed credential, including reporting that no confirming evidence was found.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Being unable to find third-party references for a company.",
+        "Being unable to find evidence of claimed BBB accreditation."
+      ],
+      "near_miss_distinctions": [
+        "Unlike verification_search_and_call, the observed instances do not include contacting a person by phone."
+      ],
+      "evidence_context_ids": [
+        "event:21f10aa242b45ae085e332eab4154254",
+        "event:de9593baf6d85a87b295fc21415d94f9"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::verification_search::"
+    },
+    {
+      "definition_id": "event_type::verification_search_and_call::",
+      "semantic_class": "event_type",
+      "raw_label": "verification_search_and_call",
+      "definition": "Checking a contact or organization by searching online and then speaking with a representative to ask about a matter or identity.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Searching for a law firm's number, calling its receptionist, and learning there was no record of the name or legal matter."
+      ],
+      "near_miss_distinctions": [
+        "Unlike verification_search alone, this instance includes a call and conversation; the reported absence of a record is the outcome of that check."
+      ],
+      "evidence_context_ids": [
+        "event:7b90474376e65753846569a53255674f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::verification_search_and_call::"
+    },
+    {
+      "definition_id": "event_type::verification_statement::",
+      "semantic_class": "event_type",
+      "raw_label": "verification_statement",
+      "definition": "A statement reported as having been given in response to a check or inquiry, asserting that a claim was valid or a prize had been won.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Being told by an agency that a claim was valid and a second prize had been won."
+      ],
+      "near_miss_distinctions": [
+        "The label concerns a reported assertion, not independent confirmation that the asserted claim was true."
+      ],
+      "evidence_context_ids": [
+        "event:4173e709b5825a4fbc926d838ad52f20"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::verification_statement::"
+    },
+    {
+      "definition_id": "event_type::victimization::",
+      "semantic_class": "event_type",
+      "raw_label": "victimization",
+      "definition": "The narrator's reported experience of falling for or being taken in by a scam.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The narrator says they fell for a scam involving a game-cheat product."
+      ],
+      "near_miss_distinctions": [
+        "This records the narrator's characterization of their experience, not a separate belief that some other party was victimized."
+      ],
+      "evidence_context_ids": [
+        "event:2062ab56d0a657dcad7e9fec74cef312"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::victimization::"
+    },
+    {
+      "definition_id": "event_type::victimization_belief::",
+      "semantic_class": "event_type",
+      "raw_label": "victimization_belief",
+      "definition": "A person's belief or suspicion that another party is also being scammed, without asserting that this is established fact.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The narrator thinks two companies are being scammed too."
+      ],
+      "near_miss_distinctions": [
+        "Unlike victimization, this is a belief about others' possible victimization rather than a report that the speaker fell for a scam."
+      ],
+      "evidence_context_ids": [
+        "event:9b75eff10c875101a988791d3a860585"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::victimization_belief::"
+    },
+    {
+      "definition_id": "event_type::video_creation_claim::",
+      "semantic_class": "event_type",
+      "raw_label": "video_creation_claim",
+      "definition": "A sender's assertion that they made videos from captured material.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The sender says they made a lot of interesting videos."
+      ],
+      "near_miss_distinctions": [
+        "This records the sender's claim, not independent confirmation that videos were created or that their contents are as described."
+      ],
+      "evidence_context_ids": [
+        "event:4ba5111783015161b1377c5b120fc7d6"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::video_creation_claim::"
+    },
+    {
+      "definition_id": "event_type::video_editing_claim::",
+      "semantic_class": "event_type",
+      "raw_label": "video_editing_claim",
+      "definition": "A sender's assertion that they joined or edited video material from two sources, such as a recipient's screen and webcam.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The sender says they spent ten minutes joining a screen image and webcam video."
+      ],
+      "near_miss_distinctions": [
+        "This is an asserted editing activity, distinct from merely creating videos or presenting a video to someone."
+      ],
+      "evidence_context_ids": [
+        "event:89b5a1d7a5ff5d1ba4a87a11177caa93"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::video_editing_claim::"
+    },
+    {
+      "definition_id": "event_type::video_link_email_received::",
+      "semantic_class": "event_type",
+      "raw_label": "video_link_email_received",
+      "definition": "Receiving an email containing a link to a video, with the video described as relevant to a company or job.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Being emailed a link to a video explaining a company's history and job duties."
+      ],
+      "near_miss_distinctions": [
+        "Receipt of the link does not establish that the recipient opened or watched the video."
+      ],
+      "evidence_context_ids": [
+        "event:58a090cbe3ae540badc27f4f5e1b4f73"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::video_link_email_received::"
+    },
+    {
+      "definition_id": "event_type::video_presentation::",
+      "semantic_class": "event_type",
+      "raw_label": "video_presentation",
+      "definition": "A reported appearance or presentation in a video concerning a company and its purported creator.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The narrator says Jason appeared in a video about a company he created."
+      ],
+      "near_miss_distinctions": [
+        "The account describes what the video showed and does not independently verify the creation claim."
+      ],
+      "evidence_context_ids": [
+        "event:88d51cbb56bb5c38bf3fbf96cde757c5"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::video_presentation::"
+    },
+    {
+      "definition_id": "event_type::video_sending::",
+      "semantic_class": "event_type",
+      "raw_label": "video_sending",
+      "definition": "The non-occurrence or failure of an expected sending of a video, as reported in the context of a promise to send one.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The representative never sent the video she said she would send."
+      ],
+      "near_miss_distinctions": [
+        "This instance marks a promised transmission that did not happen, not receipt or viewing of a video."
+      ],
+      "evidence_context_ids": [
+        "event:2b343cbe685655edba6a5ffca9754a81"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::video_sending::"
+    },
+    {
+      "definition_id": "event_type::view_advertisement::",
+      "semantic_class": "event_type",
+      "raw_label": "view_advertisement",
+      "definition": "Seeing or encountering an advertisement, including an advertisement on social media or online.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Seeing an online retailer's Instagram ad.",
+        "Seeing an online ad for camping apparel."
+      ],
+      "near_miss_distinctions": [
+        "The label concerns exposure to an advertisement, not necessarily viewing a particular product image, listing, or subsequent purchase."
+      ],
+      "evidence_context_ids": [
+        "event:9fe17354d4645456abf968e72ba19952",
+        "event:9d5049a293ee5c4db062dba79d4abd02"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::view_advertisement::"
+    },
+    {
+      "definition_id": "event_type::view_listing::",
+      "semantic_class": "event_type",
+      "raw_label": "view_listing",
+      "definition": "Seeing a listing offering an item for sale, here a vehicle at a notably low price.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Seeing an AutoTrader listing for a 2014 Toyota Sienna at a very low price."
+      ],
+      "near_miss_distinctions": [
+        "A listing is a specific offer entry, distinct from a general advertisement or viewing product images."
+      ],
+      "evidence_context_ids": [
+        "event:8c84764ce75a54f885f488ac31fbe370"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::view_listing::"
+    },
+    {
+      "definition_id": "event_type::view_product_images::",
+      "semantic_class": "event_type",
+      "raw_label": "view_product_images",
+      "definition": "Seeing images of products and their displayed appearance, quality, or prices.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Seeing pictures of clothes that looked nice and appeared good quality, with prices marked 50–70% off."
+      ],
+      "near_miss_distinctions": [
+        "This concerns product images and their visual presentation, rather than simply encountering an advertisement or listing."
+      ],
+      "evidence_context_ids": [
+        "event:974cda888b6654c19c601fc0eaaef0f3"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::view_product_images::"
+    },
+    {
+      "definition_id": "event_type::viewing::",
+      "semantic_class": "event_type",
+      "raw_label": "viewing",
+      "definition": "Looking at or seeing an online page, advertisement, story, or offer; the observed usages cover several kinds of viewed content, not one narrower medium.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Looking at a website.",
+        "Seeing an advertisement, a story, an employment ad, or a special offer."
+      ],
+      "near_miss_distinctions": [
+        "The label is broad and does not itself mean the content was verified, acted on, or purchased from."
+      ],
+      "evidence_context_ids": [
+        "event:05da8e96b915569783f010477144a6a9",
+        "event:c1557ce80be35c3aab15218c023e12b5",
+        "event:646d55b1979b5c7eb0658c9da8cf88e6",
+        "event:f263f517a44354da8c28fa176a78d783",
+        "event:a0f22da59c245a13aefce62dd55dbeec",
+        "event:89cebd035fbd5e04b7d688515b613856"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::viewing::"
+    },
+    {
+      "definition_id": "event_type::viewing_online_post::",
+      "semantic_class": "event_type",
+      "raw_label": "viewing_online_post",
+      "definition": "Encountering or viewing a post on an online site, here a BBB posting about a scam and a reported loss.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Being on BBB.org and seeing a scam post with a reported loss."
+      ],
+      "near_miss_distinctions": [
+        "This denotes viewing an online post, not authoring the post or independently confirming its claims."
+      ],
+      "evidence_context_ids": [
+        "event:1b3dbe63f2ef537ebfb60191662deccb"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::viewing_online_post::"
+    },
+    {
+      "definition_id": "event_type::virus_claim::",
+      "semantic_class": "event_type",
+      "raw_label": "virus_claim",
+      "definition": "A communicated assertion that a computer has one or more viruses, attributed either to operators or to a pop-up.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Operators say they saw viruses on the narrator's computer.",
+        "A pop-up says the computer has viruses."
+      ],
+      "near_miss_distinctions": [
+        "The label records the assertion and does not establish that the computer was infected."
+      ],
+      "evidence_context_ids": [
+        "event:5275d5b4b62e5a11b896cb5202e559ad",
+        "event:4eddcbd8c47251f08d3c4fd92027d357"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::virus_claim::"
+    },
+    {
+      "definition_id": "event_type::virus_removal_claim::",
+      "semantic_class": "event_type",
+      "raw_label": "virus_removal_claim",
+      "definition": "A representative's reported claim that they were removing a virus from the narrator's computer.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A representative tells the narrator he is removing the virus while accessing the computer."
+      ],
+      "near_miss_distinctions": [
+        "This is a claim about removal activity, not evidence that a virus existed or was successfully removed."
+      ],
+      "evidence_context_ids": [
+        "event:70b13f60766e5ab4b2ab82ad9d108053"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::virus_removal_claim::"
+    },
+    {
+      "definition_id": "event_type::virus_warning_message::",
+      "semantic_class": "event_type",
+      "raw_label": "virus_warning_message",
+      "definition": "A message reporting that a virus was found and directing the recipient to contact someone to fix it.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A computer message says security software found another virus and instructs the narrator to call a representative."
+      ],
+      "near_miss_distinctions": [
+        "This is a warning message containing a claim and instruction, not confirmation of infection or successful repair."
+      ],
+      "evidence_context_ids": [
+        "event:92ffe81f81f35669b07df0ad87e709df"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::virus_warning_message::"
+    },
+    {
+      "definition_id": "event_type::visit::",
+      "semantic_class": "event_type",
+      "raw_label": "visit",
+      "definition": "Going to or being at a place, or a recurring act of going to see a person or place. Some instances use the label for a prospective or reported visit that did not necessarily occur.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Visiting the BBB or one's mother.",
+        "A person coming to the narrator's door.",
+        "Going to a property to see what is happening."
+      ],
+      "near_miss_distinctions": [
+        "The label's examples mix completed visits with instructions, predictions, and a statement that a visit did not occur; do not infer an actual visit from a proposed or reported future one."
+      ],
+      "evidence_context_ids": [
+        "event:11bc6fc0c2f65e2d8b38a090710c5c14",
+        "event:6adbbcfbc6385a6c8fd90b555f9a7c77",
+        "event:3eb80dbc562057289c5cb00df2c44fd9",
+        "event:b0e2dd1b0de6554d93905e91e23f9e23",
+        "event:9128b6a1f1ca586bbf230fe219b00801",
+        "event:f38a67cf9c375433b377acae70decba1",
+        "event:883cec9da4795a1aa1465be9d7ad8e75",
+        "event:3240340ab8865000916c4a135cea3901"
+      ],
+      "uncertainty": "high",
+      "context_key": "event_type::visit::"
+    },
+    {
+      "definition_id": "event_type::visit_facebook_page::",
+      "semantic_class": "event_type",
+      "raw_label": "visit_facebook_page",
+      "definition": "Returning to or opening a Facebook page after a prior encounter with it.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Going back to a Facebook page after seeing a site-shut-down message."
+      ],
+      "near_miss_distinctions": [
+        "This is a visit to a specific online page, not a physical visit or merely viewing an advertisement."
+      ],
+      "evidence_context_ids": [
+        "event:a15137c6d4da5544adcd22ebca33d3c9"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::visit_facebook_page::"
+    },
+    {
+      "definition_id": "event_type::visit_permission::",
+      "semantic_class": "event_type",
+      "raw_label": "visit_permission",
+      "definition": "Communication that a person is permitted to go to a property or location, without establishing that the person went or carried out the associated activity.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Being told one could go to a property and look in the windows."
+      ],
+      "near_miss_distinctions": [
+        "Permission is distinct from a completed visit or viewing."
+      ],
+      "evidence_context_ids": [
+        "event:d24cde8634a85af1aee5c2a75ce6a03a"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::visit_permission::"
+    },
+    {
+      "definition_id": "event_type::visit_website::",
+      "semantic_class": "event_type",
+      "raw_label": "visit_website",
+      "definition": "Going to a website to inspect it or find out what it concerns.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Going to a website after receiving a voicemail to see what it was about."
+      ],
+      "near_miss_distinctions": [
+        "Unlike receiving a link or merely hearing about a site, this usage reports actually going to the website."
+      ],
+      "evidence_context_ids": [
+        "event:3a4c3803ce055d9e85ebfe3e6d2d519f"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::visit_website::"
+    },
+    {
+      "definition_id": "event_type::voice_change::",
+      "semantic_class": "event_type",
+      "raw_label": "voice_change",
+      "definition": "An attempt by a caller to alter or raise their voice during a later call; success is not established.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A caller tried to change his voice during a callback."
+      ],
+      "near_miss_distinctions": [
+        "This is an attempted change in vocal presentation, not a description of the speaker's perceived accent or language ability."
+      ],
+      "evidence_context_ids": [
+        "event:3efbd419065a5619944c2032df14641e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::voice_change::"
+    },
+    {
+      "definition_id": "event_type::voice_impression::",
+      "semantic_class": "event_type",
+      "raw_label": "voice_impression",
+      "definition": "A listener's perception of a speaker's voice, accent, or apparent language proficiency, as a subjective impression rather than established identity.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Listeners say a man sounded Indian and did not speak English very well."
+      ],
+      "near_miss_distinctions": [
+        "The perception does not establish the speaker's nationality, identity, or actual language proficiency."
+      ],
+      "evidence_context_ids": [
+        "event:8dfea46498955ab48aadd48ac7abcaa0"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::voice_impression::"
+    },
+    {
+      "definition_id": "event_type::voice_mail_receipt::",
+      "semantic_class": "event_type",
+      "raw_label": "voice_mail_receipt",
+      "definition": "Receiving multiple voice mails from an organization or sender.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Receiving 10–15 voice mails from an organization."
+      ],
+      "near_miss_distinctions": [
+        "This emphasizes the recipient's receipt of messages, rather than the sender's act of sending them."
+      ],
+      "evidence_context_ids": [
+        "event:f3ff82363b34530bbcea80058d78caf8"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::voice_mail_receipt::"
+    },
+    {
+      "definition_id": "event_type::voice_mail_sending::",
+      "semantic_class": "event_type",
+      "raw_label": "voice_mail_sending",
+      "definition": "A reported or suspected act of sending another voice mail, here repeatedly and shortly after the recipient listens to a previous one.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The narrator thinks the organization sends another voice mail within minutes of the previous one being heard."
+      ],
+      "near_miss_distinctions": [
+        "The sending pattern is presented as the narrator's impression, not independently verified; it differs from receipt of the messages."
+      ],
+      "evidence_context_ids": [
+        "event:d26ad25729335e3a8093900e9979cfdd"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::voice_mail_sending::"
+    },
+    {
+      "definition_id": "event_type::voice_message::",
+      "semantic_class": "event_type",
+      "raw_label": "voice_message",
+      "definition": "A recorded spoken message left on a recipient's phone, here conveying an assertion about IRS taxes and an instruction to call.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A voice message left on a phone says the IRS will place a lien and directs a call."
+      ],
+      "near_miss_distinctions": [
+        "This label identifies the recorded communication and its contents; it does not itself specify a separate call event or establish the message's claims."
+      ],
+      "evidence_context_ids": [
+        "event:a371d394ffd45e249ba32723276aabe8"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::voice_message::"
+    },
+    {
+      "definition_id": "event_type::voicemail and call::",
+      "semantic_class": "event_type",
+      "raw_label": "voicemail and call",
+      "definition": "A combined reported contact in which a caller calls the recipient and leaves a voicemail, here about loan approval.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "CashUsa calls the narrator and leaves a voicemail saying a loan was approved."
+      ],
+      "near_miss_distinctions": [
+        "The observed label combines a call with voicemail left; it is not solely the recipient's receipt of a voicemail."
+      ],
+      "evidence_context_ids": [
+        "event:6a09e0fe4b2c5708a3bfec21cc0865d5"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::voicemail and call::"
+    },
+    {
+      "definition_id": "event_type::voicemail::",
+      "semantic_class": "event_type",
+      "raw_label": "voicemail",
+      "definition": "Leaving a voicemail message, either by the narrator or another caller; the observed instances include outgoing messages, incoming messages, and repeated message-leaving.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The narrator leaves a voicemail with a company.",
+        "A caller or robocaller leaves a voicemail for the narrator.",
+        "A caller leaves threatening messages."
+      ],
+      "near_miss_distinctions": [
+        "The label does not consistently specify whether the narrator sends or receives the voicemail; use surrounding context to identify the direction and avoid treating availability of voicemail as a message left."
+      ],
+      "evidence_context_ids": [
+        "event:86794cec2b335ef79c2c5fda86f13cb3",
+        "event:0f1107c15f7b57439cebdfd5d4c8ec39",
+        "event:70391f9b5d8752d99a609a00f0f2721a",
+        "event:b068e4e4822b5d0ebff426374357108d",
+        "event:76d91742dba05c20996b045bd46c5631",
+        "event:883eeff620fa58d492ba1cd59537f09b",
+        "event:16098b4940465605971045d4dc42434d",
+        "event:19b259b80412503a8fc3dae21f95e99d"
+      ],
+      "uncertainty": "high",
+      "context_key": "event_type::voicemail::"
+    },
+    {
+      "definition_id": "event_type::voicemail_availability::",
+      "semantic_class": "event_type",
+      "raw_label": "voicemail_availability",
+      "definition": "A report that a phone number or line offers only voicemail as the available means of response.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "There is only a voicemail available at the number."
+      ],
+      "near_miss_distinctions": [
+        "This describes availability of a voicemail option, not a voicemail left or received."
+      ],
+      "evidence_context_ids": [
+        "event:336e2ac0d2c45f6d840b442b08021a1d"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::voicemail_availability::"
+    },
+    {
+      "definition_id": "event_type::voicemail_call::",
+      "semantic_class": "event_type",
+      "raw_label": "voicemail_call",
+      "definition": "A robocall to a recipient's phone that results in a voicemail being left.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A robocall to a cell phone leaves a voicemail."
+      ],
+      "near_miss_distinctions": [
+        "This usage explicitly combines the call and the resulting voicemail; it is more specific than a voicemail receipt alone."
+      ],
+      "evidence_context_ids": [
+        "event:359a7f71008059fe94e945cf6d4028ef"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::voicemail_call::"
+    },
+    {
+      "definition_id": "event_type::voicemail_communication::",
+      "semantic_class": "event_type",
+      "raw_label": "voicemail_communication",
+      "definition": "Communication conveyed through a voicemail, with attention to the information, assertions, or requests in the recorded message.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A voicemail communicates a caller's identity and recruitment statements.",
+        "A voicemail communicates legal-case and forfeiture claims."
+      ],
+      "near_miss_distinctions": [
+        "This concerns message content and communication, not merely the fact that a voicemail was delivered or received."
+      ],
+      "evidence_context_ids": [
+        "event:81860ca0208e56d7b239975331df5938",
+        "event:7abe7a9142045aeeb7a5f9cc362d9d50",
+        "event:3d92fc0c81de51918feb9fc1ea261b16"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::voicemail_communication::"
+    },
+    {
+      "definition_id": "event_type::voicemail_delivery::",
+      "semantic_class": "event_type",
+      "raw_label": "voicemail_delivery",
+      "definition": "Repeated delivery of voicemails to a recipient's phone, here multiple times daily.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A number leaves multiple voicemails on a cell phone each day."
+      ],
+      "near_miss_distinctions": [
+        "This emphasizes recurring delivery and frequency, rather than the content of the messages or a single receipt."
+      ],
+      "evidence_context_ids": [
+        "event:d800cd48a82b564f90e177ebb1abce8f"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::voicemail_delivery::"
+    },
+    {
+      "definition_id": "event_type::voicemail_left::",
+      "semantic_class": "event_type",
+      "raw_label": "voicemail_left",
+      "definition": "An event in which a caller leaves a voicemail for a recipient, sometimes with specified message content.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "An unidentified caller leaves a voicemail.",
+        "A voicemail containing recruitment statements and a registration request is left."
+      ],
+      "near_miss_distinctions": [
+        "The label marks the leaving of a message; it need not identify the recipient's later receipt or focus on the message's content."
+      ],
+      "evidence_context_ids": [
+        "event:d7151347cdbb5ca7aa8b659ad726aa05",
+        "event:4da64003a07851358ebdd52eb3d151ac"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::voicemail_left::"
+    },
+    {
+      "definition_id": "event_type::voicemail_message::",
+      "semantic_class": "event_type",
+      "raw_label": "voicemail_message",
+      "definition": "A message or message content associated with voicemail; instances include a transcribed incoming message and a narrator's outgoing response left after a prompt.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A narrator presents a voicemail transcription.",
+        "A narrator leaves a message in response to a recording's prompt."
+      ],
+      "near_miss_distinctions": [
+        "The examples have opposite communication directions, so the label alone does not specify whether the message is incoming or outgoing."
+      ],
+      "evidence_context_ids": [
+        "event:59838e2da13d51b2b5e4881570b688a3",
+        "event:bf082407a86e5ef48aaf756eabd096b2"
+      ],
+      "uncertainty": "high",
+      "context_key": "event_type::voicemail_message::"
+    },
+    {
+      "definition_id": "event_type::voicemail_receipt::",
+      "semantic_class": "event_type",
+      "raw_label": "voicemail_receipt",
+      "definition": "A recipient's receipt of one or more voicemails, including messages whose content may be transcribed or summarized.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Being left two voicemails.",
+        "Receiving a voicemail from a caller.",
+        "Receiving a voicemail offering employment."
+      ],
+      "near_miss_distinctions": [
+        "This is recipient-focused and distinct from the sender leaving or delivering a voicemail."
+      ],
+      "evidence_context_ids": [
+        "event:40f05f8835485bea8558606b6ff52aa5",
+        "event:e9390cfd384756ba9b8b7e00c67d0a9b",
+        "event:8d3a92793f735a8dafef8604ac212888"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::voicemail_receipt::"
+    },
+    {
+      "definition_id": "event_type::voicemail_reception::",
+      "semantic_class": "event_type",
+      "raw_label": "voicemail_reception",
+      "definition": "A narrator reports receiving a voicemail from a specified phone number.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Receiving a voicemail from 443-327-3764."
+      ],
+      "near_miss_distinctions": [
+        "The observed usage is a simple receipt report; no message content or repeated delivery is specified."
+      ],
+      "evidence_context_ids": [
+        "event:6b7f106346cc5151a6d73ea1fc375f4f"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::voicemail_reception::"
+    },
+    {
+      "definition_id": "event_type::wage_garnishment::",
+      "semantic_class": "event_type",
+      "raw_label": "wage_garnishment",
+      "definition": "A reported or threatened future withholding of wages, often conditional on failure to pay; the instances do not report that garnishment actually occurred.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A caller says wages will be garnished.",
+        "A warning says wages will be garnished if payment is not made."
+      ],
+      "near_miss_distinctions": [
+        "Distinguish a threatened or conditional garnishment from an actual completed withholding."
+      ],
+      "evidence_context_ids": [
+        "event:145ed01b56c352b6b3e3badb7b1eb915",
+        "event:72564765f4d75c82bdf48bbe10431090"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::wage_garnishment::"
+    },
+    {
+      "definition_id": "event_type::wage_payment::",
+      "semantic_class": "event_type",
+      "raw_label": "wage_payment",
+      "definition": "An expected or promised payment for work, with a specified due date or amount; the example does not establish that payment was made.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A payment of $3,250 was expected on November 29, 2021."
+      ],
+      "near_miss_distinctions": [
+        "This records anticipated payment, not actual receipt of wages or an effort to recover them."
+      ],
+      "evidence_context_ids": [
+        "event:61c465c348a4507c992441df300d3b57"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::wage_payment::"
+    },
+    {
+      "definition_id": "event_type::wage_recovery_intention::",
+      "semantic_class": "event_type",
+      "raw_label": "wage_recovery_intention",
+      "definition": "An expressed intention or effort to obtain a paycheck that the speaker says was earned and promised.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Patrice says they are trying to get a promised $3,250 paycheck."
+      ],
+      "near_miss_distinctions": [
+        "This is an effort to recover unpaid wages, not the payment itself or proof that the paycheck was recovered."
+      ],
+      "evidence_context_ids": [
+        "event:d0681b383a345a53a5524e18fd1effd8"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::wage_recovery_intention::"
+    },
+    {
+      "definition_id": "event_type::waiting::",
+      "semantic_class": "event_type",
+      "raw_label": "waiting",
+      "definition": "Remaining for a period or until an expected event or response, including completed waiting, instructed waiting, and waiting described as a condition of a process.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Waiting another week for a response.",
+        "Waiting to see whether an email arrives.",
+        "Being told to wait at home for officers."
+      ],
+      "near_miss_distinctions": [
+        "Several instances describe hypothetical procedures or instructions rather than confirmed compliance; do not infer that the person actually waited unless stated."
+      ],
+      "evidence_context_ids": [
+        "event:17ad97da27cc504fa10a9c481682aa2f",
+        "event:15e7846034725eadb33379cbaf7253e9",
+        "event:afad4ed7718b5fcd824737be8e718b2f",
+        "event:e9f1daec75dc55fa8ef993d74bf707fd",
+        "event:19981693668f534084aa5f79d6108580",
+        "event:e688275dec9d5a09a47a618ce8b4c6d8",
+        "event:5613212af4055156945d75192b6c4d22",
+        "event:8314561304d15835babe46ab864afd6e"
+      ],
+      "uncertainty": "high",
+      "context_key": "event_type::waiting::"
+    },
+    {
+      "definition_id": "event_type::wallet_blacklisting_claim::",
+      "semantic_class": "event_type",
+      "raw_label": "wallet_blacklisting_claim",
+      "definition": "A sender's claim that their wallets are frequently blacklisted, offered as an explanation for a restriction imposed on the recipient.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A sender says their wallets are often blacklisted and uses that to explain restricted time."
+      ],
+      "near_miss_distinctions": [
+        "This is an attributed claim, not independent confirmation that wallets were blacklisted or that the explanation is true."
+      ],
+      "evidence_context_ids": [
+        "event:3c9fe6bb5dc35945a377e6ead6c2fe0f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::wallet_blacklisting_claim::"
+    },
+    {
+      "definition_id": "event_type::wariness::",
+      "semantic_class": "event_type",
+      "raw_label": "wariness",
+      "definition": "A person's reported cautious or distrustful attitude toward an activity, here looking for employment online.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The narrator says they are now wary of looking for employment online."
+      ],
+      "near_miss_distinctions": [
+        "This is a state of caution, not itself a warning communicated to others or a concrete avoidance action."
+      ],
+      "evidence_context_ids": [
+        "event:39dac19115c651f9a63e0bf67d6ca891"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::wariness::"
+    },
+    {
+      "definition_id": "event_type::warning communication::",
+      "semantic_class": "event_type",
+      "raw_label": "warning communication",
+      "definition": "Communicating caution about a possible consequence or danger, including a specific conditional penalty warning or a direct warning not to trust an offer.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A paper warns that not sending $95 may result in penalties and fines.",
+        "A narrator says not to trust an offer and calls it a scam."
+      ],
+      "near_miss_distinctions": [
+        "The examples range from a notice of possible consequences to a direct caution; distinguish the communicated warning from the threatened consequence itself."
+      ],
+      "evidence_context_ids": [
+        "event:f59e11214c76518291c6fae300536520",
+        "event:3a2f46ef53e0555caa16440afb57534d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::warning communication::"
+    },
+    {
+      "definition_id": "event_type::warning::",
+      "semantic_class": "event_type",
+      "raw_label": "warning",
+      "definition": "A communicated caution, alert, or directive intended to alert an audience to a company, person, offer, risk, or action to avoid; one instance is a pop-up warning of a computer virus.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Warning readers to beware of a company.",
+        "Advising friends not to connect with someone.",
+        "Telling readers not to provide personal or financial information.",
+        "A pop-up says the computer has a virus."
+      ],
+      "near_miss_distinctions": [
+        "The observed instances span public advice and a system warning message, so the label alone does not specify the source or recipient; it differs from warning communication only insofar as that label's examples emphasize a communicated consequence or distrust."
+      ],
+      "evidence_context_ids": [
+        "event:3f16845ccc6e5c048095a92ec65ad992",
+        "event:9f020da053115396bb145546b13eecb8",
+        "event:e86ffbdbceda5de4877939f942cc25cb",
+        "event:6586e6d636f651f4b38e44c3053d4284",
+        "event:b502ff0d99495d93a3a61130faee9d96",
+        "event:e169dc929d5c58b69514d4427037bd40",
+        "event:af93fdde79c5594fad72beffca530787",
+        "event:f5f87009b3365a629f0c4b4dfea1e4eb"
+      ],
+      "uncertainty": "high",
+      "context_key": "event_type::warning::"
+    }
+  ]
+}

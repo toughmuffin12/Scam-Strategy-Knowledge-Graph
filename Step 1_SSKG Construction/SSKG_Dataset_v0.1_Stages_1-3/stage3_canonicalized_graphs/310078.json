@@ -1,0 +1,1962 @@
+{
+  "report_id": "310078",
+  "narrative_sha256": "32595c525da3a4bcd047105a51c52e577ff7159f98ab5e58437895c16567d6e1",
+  "schema_version": "sskg_event_graph_v0.1",
+  "status": "partial",
+  "nodes": [
+    {
+      "node_id": "entity:198284a8ae6f59d987263bed705873a3",
+      "node_class": "Entity",
+      "local_id": "ent1",
+      "label": "Narrator / call recipient",
+      "description": "The narrator, addressed by the voicemail as the recipient of the call and Social Security number reference.",
+      "entity_type_raw": "person",
+      "canonical_type_id": null,
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "Received a call that I did not answer.",
+          "start_char": 0,
+          "end_char": 38,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent1",
+        "response_sha256": "8a4b1e6c8bff47dca20b6d02e36b415d07e35c42482458fc1816cc7e3b3efafd",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:275ec96de087546eb1e5d55ef9f4a247",
+      "node_class": "Entity",
+      "local_id": "ent2",
+      "label": "Unidentified caller / voicemail speaker",
+      "description": "The unidentified source of the incoming call and voicemail; the speaker claims the call is from the named department.",
+      "entity_type_raw": "person_or_system",
+      "canonical_type_id": "can:d62c3501f9d7085bc59f5c41",
+      "claimed_identity": "Department of social security administration",
+      "evidence": [
+        {
+          "quote": "This is the transcription of the voicemail",
+          "start_char": 62,
+          "end_char": 104,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent2",
+        "response_sha256": "8a4b1e6c8bff47dca20b6d02e36b415d07e35c42482458fc1816cc7e3b3efafd",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:0de1644ca06a57cd97e36eaee4ddbf70",
+      "node_class": "Entity",
+      "local_id": "ent3",
+      "label": "Department of social security administration",
+      "description": "Organization named by the voicemail speaker as the source of the call; the narrative does not independently verify that identity.",
+      "entity_type_raw": "organization",
+      "canonical_type_id": "can:39b8a450f419676707627828",
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "this call is from the Department of social security administration",
+          "start_char": 251,
+          "end_char": 317,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent3",
+        "response_sha256": "8a4b1e6c8bff47dca20b6d02e36b415d07e35c42482458fc1816cc7e3b3efafd",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:4bb1297d5e5650c7b929688304125198",
+      "node_class": "Event",
+      "local_id": "ev1",
+      "label": "Incoming call received",
+      "description": "The narrator received a call from the unidentified caller.",
+      "event_type_raw": "incoming_call",
+      "canonical_type_id": null,
+      "event_kind": "occurrence",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:198284a8ae6f59d987263bed705873a3"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "Received a call",
+          "start_char": 0,
+          "end_char": 15,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev1",
+        "response_sha256": "8a4b1e6c8bff47dca20b6d02e36b415d07e35c42482458fc1816cc7e3b3efafd",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:e6734f53d57f5b81962ef68669988dc7",
+      "node_class": "Event",
+      "local_id": "ev2",
+      "label": "Call not answered",
+      "description": "The narrator did not answer the incoming call.",
+      "event_type_raw": "answer_call",
+      "canonical_type_id": "can:c00b07af1d092f87b8559462",
+      "event_kind": "occurrence",
+      "realization_status": "not_performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:198284a8ae6f59d987263bed705873a3"
+      },
+      "polarity": "negative",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "I did not answer",
+          "start_char": 21,
+          "end_char": 37,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev2",
+        "response_sha256": "8a4b1e6c8bff47dca20b6d02e36b415d07e35c42482458fc1816cc7e3b3efafd",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:fd4d8ea1c1cb5f68b5b255536c6fa86f",
+      "node_class": "Event",
+      "local_id": "ev3",
+      "label": "Call went to voicemail",
+      "description": "The unanswered call went to voicemail.",
+      "event_type_raw": "call_routed_to_voicemail",
+      "canonical_type_id": "can:15ef2a6af7f870f5f193dde8",
+      "event_kind": "occurrence",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:198284a8ae6f59d987263bed705873a3"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "It went to voicemail",
+          "start_char": 40,
+          "end_char": 60,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev3",
+        "response_sha256": "8a4b1e6c8bff47dca20b6d02e36b415d07e35c42482458fc1816cc7e3b3efafd",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:59838e2da13d51b2b5e4881570b688a3",
+      "node_class": "Event",
+      "local_id": "ev4",
+      "label": "Voicemail message",
+      "description": "The voicemail message from the unidentified speaker, transcribed by the narrator, contains the claims and request represented below.",
+      "event_type_raw": "voicemail_message",
+      "canonical_type_id": "can:8253f5b12223a7317f29ade9",
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:198284a8ae6f59d987263bed705873a3"
+      },
+      "polarity": "positive",
+      "speech_act": "voicemail message",
+      "speaker_local_id": "ent2",
+      "speaker_id": "entity:275ec96de087546eb1e5d55ef9f4a247",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "This is the transcription of the voicemail",
+          "start_char": 62,
+          "end_char": 104,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev4",
+        "response_sha256": "8a4b1e6c8bff47dca20b6d02e36b415d07e35c42482458fc1816cc7e3b3efafd",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:2d8db8ccf2d35a829c1f8dd0dbc9c728",
+      "node_class": "Event",
+      "local_id": "ev5",
+      "label": "Speaker claims call is from the department",
+      "description": "The speaker states that the call is from the Department of social security administration; the identity is not independently verified.",
+      "event_type_raw": "identity_claim",
+      "canonical_type_id": null,
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent2",
+        "source_entity_id": "entity:275ec96de087546eb1e5d55ef9f4a247"
+      },
+      "polarity": "positive",
+      "speech_act": "claim",
+      "speaker_local_id": "ent2",
+      "speaker_id": "entity:275ec96de087546eb1e5d55ef9f4a247",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "this call is from the Department of social security administration",
+          "start_char": 251,
+          "end_char": 317,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev5",
+        "response_sha256": "8a4b1e6c8bff47dca20b6d02e36b415d07e35c42482458fc1816cc7e3b3efafd",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:bce4866cb81950a588d4505ec8e826ec",
+      "node_class": "Event",
+      "local_id": "ev6",
+      "label": "Call attributed to the named department",
+      "description": "The voicemail's proposition that the call originates from the named department; this is only the speaker's claim.",
+      "event_type_raw": "claimed_call_origin",
+      "canonical_type_id": "can:39f37f92631d4cc461b45371",
+      "event_kind": "proposition",
+      "realization_status": "unknown",
+      "modality": "unknown",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "alleged",
+        "source_entity_local_id": "ent2",
+        "source_entity_id": "entity:275ec96de087546eb1e5d55ef9f4a247"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": "ent2",
+      "speaker_id": "entity:275ec96de087546eb1e5d55ef9f4a247",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "this call is from the Department of social security administration",
+          "start_char": 251,
+          "end_char": 317,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev6",
+        "response_sha256": "8a4b1e6c8bff47dca20b6d02e36b415d07e35c42482458fc1816cc7e3b3efafd",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:2ac0c4a55ae4537a98f13503ef89b19e",
+      "node_class": "Event",
+      "local_id": "ev14",
+      "label": "Repeated unclear claim involving the recipient's number",
+      "description": "The voicemail repeats an unclear statement concerning the recipient's Social Security number. The action cannot be determined from the transcription.",
+      "event_type_raw": "claim_about_social_security_number",
+      "canonical_type_id": null,
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent2",
+        "source_entity_id": "entity:275ec96de087546eb1e5d55ef9f4a247"
+      },
+      "polarity": "positive",
+      "speech_act": "claim",
+      "speaker_local_id": "ent2",
+      "speaker_id": "entity:275ec96de087546eb1e5d55ef9f4a247",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "we just _?_?_?_?_?_?_ your Social Security number",
+          "start_char": 404,
+          "end_char": 453,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev14",
+        "response_sha256": "8a4b1e6c8bff47dca20b6d02e36b415d07e35c42482458fc1816cc7e3b3efafd",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:d386dee998b55c6083059930ae78ef16",
+      "node_class": "Event",
+      "local_id": "ev15",
+      "label": "Repeated unclear proposition about the number",
+      "description": "The repeated proposition content concerning the Social Security number is unrecoverable because the relevant wording is unclear.",
+      "event_type_raw": "unclear_social_security_number_proposition",
+      "canonical_type_id": "can:b9392add1fd43a656d032259",
+      "event_kind": "proposition",
+      "realization_status": "unknown",
+      "modality": "unknown",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "uncertain",
+        "source_entity_local_id": "ent2",
+        "source_entity_id": "entity:275ec96de087546eb1e5d55ef9f4a247"
+      },
+      "polarity": "uncertain",
+      "speech_act": null,
+      "speaker_local_id": "ent2",
+      "speaker_id": "entity:275ec96de087546eb1e5d55ef9f4a247",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "we just _?_?_?_?_?_?_ your Social Security number",
+          "start_char": 404,
+          "end_char": 453,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev15",
+        "response_sha256": "8a4b1e6c8bff47dca20b6d02e36b415d07e35c42482458fc1816cc7e3b3efafd",
+        "response_attempt": 1
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "edge:9ebe2cb4e0425aa286ce181d83d7a8f4",
+      "source_id": "event:4bb1297d5e5650c7b929688304125198",
+      "target_id": "entity:198284a8ae6f59d987263bed705873a3",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": "can:766a8edd04ff79d35a8d0334",
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Received a call",
+          "start_char": 0,
+          "end_char": 15,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev1:1",
+        "response_sha256": "8a4b1e6c8bff47dca20b6d02e36b415d07e35c42482458fc1816cc7e3b3efafd",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:f5bc10767849534f95e3978751048911",
+      "source_id": "event:4bb1297d5e5650c7b929688304125198",
+      "target_id": "entity:275ec96de087546eb1e5d55ef9f4a247",
+      "relation_family": "semantic_role",
+      "predicate_raw": "caller",
+      "canonical_predicate_id": "can:209820c655cb507487dc64bd",
+      "temporal_kind": null,
+      "description": "Role 'caller' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Received a call",
+          "start_char": 0,
+          "end_char": 15,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev1:2",
+        "response_sha256": "8a4b1e6c8bff47dca20b6d02e36b415d07e35c42482458fc1816cc7e3b3efafd",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:68938297f8f953758bc8a5e1eb270f8f",
+      "source_id": "event:e6734f53d57f5b81962ef68669988dc7",
+      "target_id": "entity:198284a8ae6f59d987263bed705873a3",
+      "relation_family": "semantic_role",
+      "predicate_raw": "person_who_did_not_answer",
+      "canonical_predicate_id": "can:6ef65beead6111e11e97289d",
+      "temporal_kind": null,
+      "description": "Role 'person_who_did_not_answer' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I did not answer",
+          "start_char": 21,
+          "end_char": 37,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev2:1",
+        "response_sha256": "8a4b1e6c8bff47dca20b6d02e36b415d07e35c42482458fc1816cc7e3b3efafd",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:3d43260484f0524f9256488083711438",
+      "source_id": "event:fd4d8ea1c1cb5f68b5b255536c6fa86f",
+      "target_id": "entity:275ec96de087546eb1e5d55ef9f4a247",
+      "relation_family": "semantic_role",
+      "predicate_raw": "call_source",
+      "canonical_predicate_id": "can:9feb098e932bd662fbde6925",
+      "temporal_kind": null,
+      "description": "Role 'call_source' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "It went to voicemail",
+          "start_char": 40,
+          "end_char": 60,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev3:1",
+        "response_sha256": "8a4b1e6c8bff47dca20b6d02e36b415d07e35c42482458fc1816cc7e3b3efafd",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:2baa315c91e653abb31c1a8d8f3965d1",
+      "source_id": "event:59838e2da13d51b2b5e4881570b688a3",
+      "target_id": "entity:275ec96de087546eb1e5d55ef9f4a247",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Role 'speaker' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "This is the transcription of the voicemail",
+          "start_char": 62,
+          "end_char": 104,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev4:1",
+        "response_sha256": "8a4b1e6c8bff47dca20b6d02e36b415d07e35c42482458fc1816cc7e3b3efafd",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:64ddfe71dfcd5878b8d57ee5598d81ad",
+      "source_id": "event:59838e2da13d51b2b5e4881570b688a3",
+      "target_id": "entity:275ec96de087546eb1e5d55ef9f4a247",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "This is the transcription of the voicemail",
+          "start_char": 62,
+          "end_char": 104,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev4:speaker_ref",
+        "response_sha256": "8a4b1e6c8bff47dca20b6d02e36b415d07e35c42482458fc1816cc7e3b3efafd",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:702b51ebcd265351b376ef36b3d815dc",
+      "source_id": "event:2d8db8ccf2d35a829c1f8dd0dbc9c728",
+      "target_id": "entity:0de1644ca06a57cd97e36eaee4ddbf70",
+      "relation_family": "semantic_role",
+      "predicate_raw": "claimed_source",
+      "canonical_predicate_id": "can:b93775f711a9aa5343bc6321",
+      "temporal_kind": null,
+      "description": "Role 'claimed_source' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "this call is from the Department of social security administration",
+          "start_char": 251,
+          "end_char": 317,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev5:1",
+        "response_sha256": "8a4b1e6c8bff47dca20b6d02e36b415d07e35c42482458fc1816cc7e3b3efafd",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:cec9b8d8b50c5473b2899c1583ad593b",
+      "source_id": "event:2d8db8ccf2d35a829c1f8dd0dbc9c728",
+      "target_id": "entity:275ec96de087546eb1e5d55ef9f4a247",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "this call is from the Department of social security administration",
+          "start_char": 251,
+          "end_char": 317,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev5:speaker_ref",
+        "response_sha256": "8a4b1e6c8bff47dca20b6d02e36b415d07e35c42482458fc1816cc7e3b3efafd",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:0b8c5b13f08957849826692c02b22fc1",
+      "source_id": "event:bce4866cb81950a588d4505ec8e826ec",
+      "target_id": "entity:0de1644ca06a57cd97e36eaee4ddbf70",
+      "relation_family": "semantic_role",
+      "predicate_raw": "claimed_origin",
+      "canonical_predicate_id": "can:eaf41ed87c3d414019cd3303",
+      "temporal_kind": null,
+      "description": "Role 'claimed_origin' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "this call is from the Department of social security administration",
+          "start_char": 251,
+          "end_char": 317,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev6:1",
+        "response_sha256": "8a4b1e6c8bff47dca20b6d02e36b415d07e35c42482458fc1816cc7e3b3efafd",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:33f50e04667e518b8f8dedb56ea051a3",
+      "source_id": "event:bce4866cb81950a588d4505ec8e826ec",
+      "target_id": "entity:275ec96de087546eb1e5d55ef9f4a247",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "this call is from the Department of social security administration",
+          "start_char": 251,
+          "end_char": 317,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev6:speaker_ref",
+        "response_sha256": "8a4b1e6c8bff47dca20b6d02e36b415d07e35c42482458fc1816cc7e3b3efafd",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:264e1288471c56aeb23e1ddcd46f9873",
+      "source_id": "event:2ac0c4a55ae4537a98f13503ef89b19e",
+      "target_id": "entity:275ec96de087546eb1e5d55ef9f4a247",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "we just _?_?_?_?_?_?_ your Social Security number",
+          "start_char": 404,
+          "end_char": 453,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev14:speaker_ref",
+        "response_sha256": "8a4b1e6c8bff47dca20b6d02e36b415d07e35c42482458fc1816cc7e3b3efafd",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:76a763a76d4350e298814c36af6584d0",
+      "source_id": "event:d386dee998b55c6083059930ae78ef16",
+      "target_id": "entity:275ec96de087546eb1e5d55ef9f4a247",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "we just _?_?_?_?_?_?_ your Social Security number",
+          "start_char": 404,
+          "end_char": 453,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev15:speaker_ref",
+        "response_sha256": "8a4b1e6c8bff47dca20b6d02e36b415d07e35c42482458fc1816cc7e3b3efafd",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:8962e184692b52c8990d8cbc0d6c8851",
+      "source_id": "event:4bb1297d5e5650c7b929688304125198",
+      "target_id": "event:e6734f53d57f5b81962ef68669988dc7",
+      "relation_family": "interaction",
+      "predicate_raw": "was not answered by the recipient",
+      "canonical_predicate_id": "can:aff4f65e931f7cd4a83e9991",
+      "temporal_kind": null,
+      "description": "The incoming call was not answered by the narrator.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Received a call that I did not answer.",
+          "start_char": 0,
+          "end_char": 38,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel1",
+        "response_sha256": "8a4b1e6c8bff47dca20b6d02e36b415d07e35c42482458fc1816cc7e3b3efafd",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:1321fa2a7ffd596b9a0ce6289bdf7c9d",
+      "source_id": "event:fd4d8ea1c1cb5f68b5b255536c6fa86f",
+      "target_id": "event:59838e2da13d51b2b5e4881570b688a3",
+      "relation_family": "interaction",
+      "predicate_raw": "voicemail contained the transcribed message",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The call went to voicemail, and the narrator provides the transcription of that voicemail.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "It went to voicemail. This is the transcription of the voicemail",
+          "start_char": 40,
+          "end_char": 104,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel4",
+        "response_sha256": "8a4b1e6c8bff47dca20b6d02e36b415d07e35c42482458fc1816cc7e3b3efafd",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:0c99adec97775a25beb19e6a80730da4",
+      "source_id": "event:59838e2da13d51b2b5e4881570b688a3",
+      "target_id": "event:2d8db8ccf2d35a829c1f8dd0dbc9c728",
+      "relation_family": "interaction",
+      "predicate_raw": "contains identity claim",
+      "canonical_predicate_id": "can:c640722b332cc93b2f2f632c",
+      "temporal_kind": null,
+      "description": "The voicemail includes the speaker's claim about the call's source.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "This is the transcription of the voicemail ““_?_?_?_?_ your Social Security number because we found some suspicious activity so if you want to know about this case just press one thank you this call is from the Department of social security administration",
+          "start_char": 62,
+          "end_char": 317,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel5",
+        "response_sha256": "8a4b1e6c8bff47dca20b6d02e36b415d07e35c42482458fc1816cc7e3b3efafd",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:1a3bc1a1800d52d0a1441dda3a4748f9",
+      "source_id": "event:2d8db8ccf2d35a829c1f8dd0dbc9c728",
+      "target_id": "event:bce4866cb81950a588d4505ec8e826ec",
+      "relation_family": "interaction",
+      "predicate_raw": "expresses proposition",
+      "canonical_predicate_id": "can:22f1ceec5e0048bb4c3c991d",
+      "temporal_kind": null,
+      "description": "The identity claim communicates the proposition that the call is from the named department.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "this call is from the Department of social security administration",
+          "start_char": 251,
+          "end_char": 317,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel6",
+        "response_sha256": "8a4b1e6c8bff47dca20b6d02e36b415d07e35c42482458fc1816cc7e3b3efafd",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:7665864381bd5beeb4cf865aa1a87e3a",
+      "source_id": "event:59838e2da13d51b2b5e4881570b688a3",
+      "target_id": "event:2ac0c4a55ae4537a98f13503ef89b19e",
+      "relation_family": "interaction",
+      "predicate_raw": "contains repeated unclear claim",
+      "canonical_predicate_id": "can:364ec19dadd3828815d1a43f",
+      "temporal_kind": null,
+      "description": "The voicemail later repeats an unclear claim involving the recipient's Social Security number.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "we just _?_?_?_?_?_?_ your Social Security number",
+          "start_char": 404,
+          "end_char": 453,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel15",
+        "response_sha256": "8a4b1e6c8bff47dca20b6d02e36b415d07e35c42482458fc1816cc7e3b3efafd",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:98b66f6469425c68adab747483ea6e36",
+      "source_id": "event:2ac0c4a55ae4537a98f13503ef89b19e",
+      "target_id": "event:d386dee998b55c6083059930ae78ef16",
+      "relation_family": "interaction",
+      "predicate_raw": "has unclear proposition content",
+      "canonical_predicate_id": "can:7a2099e1a01a765a9a378830",
+      "temporal_kind": null,
+      "description": "The repeated claim's proposition is unrecoverable from the transcription.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "we just _?_?_?_?_?_?_ your Social Security number",
+          "start_char": 404,
+          "end_char": 453,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel16",
+        "response_sha256": "8a4b1e6c8bff47dca20b6d02e36b415d07e35c42482458fc1816cc7e3b3efafd",
+        "response_attempt": 1
+      }
+    }
+  ],
+  "unresolved": [
+    {
+      "stage": "pass1",
+      "record_type": "Entity",
+      "reason": "ambiguous_quote",
+      "raw_record": {
+        "local_id": "ent4",
+        "entity_type": "information",
+        "name": "Recipient's Social Security number",
+        "description": "The recipient's Social Security number, referred to in the voicemail; no number is provided.",
+        "evidence": {
+          "quote": "your Social Security number"
+        }
+      },
+      "related_ids": [
+        "ent4"
+      ]
+    },
+    {
+      "stage": "pass1",
+      "record_type": "Entity",
+      "reason": "ambiguous_quote",
+      "raw_record": {
+        "local_id": "ent5",
+        "entity_type": "case",
+        "name": "Unspecified case",
+        "description": "The case the voicemail says the recipient may learn about by pressing one.",
+        "evidence": {
+          "quote": "if you want to know about this case"
+        }
+      },
+      "related_ids": [
+        "ent5"
+      ]
+    },
+    {
+      "stage": "pass1",
+      "record_type": "Entity",
+      "reason": "ambiguous_quote",
+      "raw_record": {
+        "local_id": "ent6",
+        "entity_type": "activity",
+        "name": "Unspecified suspicious activity",
+        "description": "Suspicious activity that the voicemail speaker claims was found; the activity is not described.",
+        "evidence": {
+          "quote": "we found some suspicious activity"
+        }
+      },
+      "related_ids": [
+        "ent6"
+      ]
+    },
+    {
+      "stage": "pass1",
+      "record_type": "Event",
+      "reason": "ambiguous_quote",
+      "raw_record": {
+        "local_id": "ev7",
+        "event_type": "claim_about_social_security_number",
+        "label": "First unclear claim involving the recipient's number",
+        "description": "The first part of the voicemail contains an unclear verb or phrase concerning the recipient's Social Security number. The action cannot be determined from the transcription.",
+        "event_kind": "communication",
+        "realization_status": "performed",
+        "modality": "actual",
+        "assertion": {
+          "source_kind": "quoted_actor",
+          "source_entity_ref": "ent2",
+          "epistemic_status": "asserted"
+        },
+        "polarity": "positive",
+        "speech_act": "claim",
+        "speaker_ref": "ent2",
+        "arguments": [
+          {
+            "role": "subject_of_unclear_claim",
+            "entity_ref": "ent4",
+            "evidence": {
+              "quote": "_?_?_?_?_ your Social Security number"
+            }
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "_?_?_?_?_ your Social Security number"
+          }
+        ]
+      },
+      "related_ids": [
+        "ev7"
+      ]
+    },
+    {
+      "stage": "pass1",
+      "record_type": "Event",
+      "reason": "ambiguous_quote",
+      "raw_record": {
+        "local_id": "ev8",
+        "event_type": "unclear_social_security_number_proposition",
+        "label": "Unclear proposition about the number",
+        "description": "The proposition content of the first Social Security number claim is unrecoverable because the relevant wording is unclear.",
+        "event_kind": "proposition",
+        "realization_status": "unknown",
+        "modality": "unknown",
+        "assertion": {
+          "source_kind": "quoted_actor",
+          "source_entity_ref": "ent2",
+          "epistemic_status": "uncertain"
+        },
+        "polarity": "uncertain",
+        "speaker_ref": "ent2",
+        "arguments": [
+          {
+            "role": "subject",
+            "entity_ref": "ent4",
+            "evidence": {
+              "quote": "_?_?_?_?_ your Social Security number"
+            }
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "_?_?_?_?_ your Social Security number"
+          }
+        ]
+      },
+      "related_ids": [
+        "ev8"
+      ]
+    },
+    {
+      "stage": "pass1",
+      "record_type": "Event",
+      "reason": "ambiguous_quote",
+      "raw_record": {
+        "local_id": "ev9",
+        "event_type": "suspicious_activity_claim",
+        "label": "First claim that suspicious activity was found",
+        "description": "The speaker claims that suspicious activity was found.",
+        "event_kind": "communication",
+        "realization_status": "performed",
+        "modality": "actual",
+        "assertion": {
+          "source_kind": "quoted_actor",
+          "source_entity_ref": "ent2",
+          "epistemic_status": "asserted"
+        },
+        "polarity": "positive",
+        "speech_act": "claim",
+        "speaker_ref": "ent2",
+        "arguments": [
+          {
+            "role": "claimed_finder",
+            "entity_ref": "ent2",
+            "evidence": {
+              "quote": "we found some suspicious activity"
+            }
+          },
+          {
+            "role": "activity",
+            "entity_ref": "ent6",
+            "evidence": {
+              "quote": "some suspicious activity"
+            }
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "because we found some suspicious activity"
+          }
+        ]
+      },
+      "related_ids": [
+        "ev9"
+      ]
+    },
+    {
+      "stage": "pass1",
+      "record_type": "Event",
+      "reason": "ambiguous_quote",
+      "raw_record": {
+        "local_id": "ev10",
+        "event_type": "finding_suspicious_activity",
+        "label": "First alleged finding of suspicious activity",
+        "description": "The proposition that the speaker found suspicious activity, presented as the speaker's explanation and not established independently by the narrative.",
+        "event_kind": "proposition",
+        "realization_status": "unknown",
+        "modality": "unknown",
+        "assertion": {
+          "source_kind": "quoted_actor",
+          "source_entity_ref": "ent2",
+          "epistemic_status": "alleged"
+        },
+        "polarity": "positive",
+        "speaker_ref": "ent2",
+        "arguments": [
+          {
+            "role": "finder",
+            "entity_ref": "ent2",
+            "evidence": {
+              "quote": "we found some suspicious activity"
+            }
+          },
+          {
+            "role": "activity_found",
+            "entity_ref": "ent6",
+            "evidence": {
+              "quote": "some suspicious activity"
+            }
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "because we found some suspicious activity"
+          }
+        ]
+      },
+      "related_ids": [
+        "ev10"
+      ]
+    },
+    {
+      "stage": "pass1",
+      "record_type": "Event",
+      "reason": "ambiguous_quote",
+      "raw_record": {
+        "local_id": "ev11",
+        "event_type": "request",
+        "label": "First request to press one",
+        "description": "The speaker requests that the recipient press one to learn about the case.",
+        "event_kind": "communication",
+        "realization_status": "performed",
+        "modality": "actual",
+        "assertion": {
+          "source_kind": "quoted_actor",
+          "source_entity_ref": "ent2",
+          "epistemic_status": "asserted"
+        },
+        "polarity": "positive",
+        "speech_act": "request",
+        "speaker_ref": "ent2",
+        "arguments": [
+          {
+            "role": "requester",
+            "entity_ref": "ent2",
+            "evidence": {
+              "quote": "just press one"
+            }
+          },
+          {
+            "role": "addressee",
+            "entity_ref": "ent1",
+            "evidence": {
+              "quote": "if you want to know about this case just press one"
+            }
+          },
+          {
+            "role": "case_discussed",
+            "entity_ref": "ent5",
+            "evidence": {
+              "quote": "this case"
+            }
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "if you want to know about this case just press one"
+          }
+        ]
+      },
+      "related_ids": [
+        "ev11"
+      ]
+    },
+    {
+      "stage": "pass1",
+      "record_type": "Event",
+      "reason": "ambiguous_quote",
+      "raw_record": {
+        "local_id": "ev12",
+        "event_type": "press_one_action",
+        "label": "Press one action requested",
+        "description": "The speaker asks the recipient to press one; the narrative does not say whether the recipient did so.",
+        "event_kind": "occurrence",
+        "realization_status": "unknown",
+        "modality": "requested",
+        "assertion": {
+          "source_kind": "quoted_actor",
+          "source_entity_ref": "ent2",
+          "epistemic_status": "asserted"
+        },
+        "polarity": "positive",
+        "arguments": [
+          {
+            "role": "requested_actor",
+            "entity_ref": "ent1",
+            "evidence": {
+              "quote": "just press one"
+            }
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "just press one"
+          }
+        ]
+      },
+      "related_ids": [
+        "ev12"
+      ]
+    },
+    {
+      "stage": "pass1",
+      "record_type": "Event",
+      "reason": "ambiguous_quote",
+      "raw_record": {
+        "local_id": "ev13",
+        "event_type": "conditional_desire",
+        "label": "Condition of wanting case information",
+        "description": "The request is framed as relevant if the recipient wants to know about the case; the narrative does not establish that the recipient has this desire.",
+        "event_kind": "proposition",
+        "realization_status": "unknown",
+        "modality": "conditional",
+        "assertion": {
+          "source_kind": "quoted_actor",
+          "source_entity_ref": "ent2",
+          "epistemic_status": "uncertain"
+        },
+        "polarity": "positive",
+        "speaker_ref": "ent2",
+        "arguments": [
+          {
+            "role": "potential_wanting_person",
+            "entity_ref": "ent1",
+            "evidence": {
+              "quote": "if you want to know about this case"
+            }
+          },
+          {
+            "role": "information_subject",
+            "entity_ref": "ent5",
+            "evidence": {
+              "quote": "know about this case"
+            }
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "if you want to know about this case"
+          }
+        ]
+      },
+      "related_ids": [
+        "ev13"
+      ]
+    },
+    {
+      "stage": "pass1",
+      "record_type": "Event",
+      "reason": "ambiguous_quote",
+      "raw_record": {
+        "local_id": "ev16",
+        "event_type": "suspicious_activity_claim",
+        "label": "Repeated claim that suspicious activity was found",
+        "description": "The speaker repeats the claim that suspicious activity was found.",
+        "event_kind": "communication",
+        "realization_status": "performed",
+        "modality": "actual",
+        "assertion": {
+          "source_kind": "quoted_actor",
+          "source_entity_ref": "ent2",
+          "epistemic_status": "asserted"
+        },
+        "polarity": "positive",
+        "speech_act": "claim",
+        "speaker_ref": "ent2",
+        "arguments": [
+          {
+            "role": "claimed_finder",
+            "entity_ref": "ent2",
+            "evidence": {
+              "quote": "we found some suspicious activity"
+            }
+          },
+          {
+            "role": "activity",
+            "entity_ref": "ent6",
+            "evidence": {
+              "quote": "some suspicious activity"
+            }
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "because we found some suspicious activity"
+          }
+        ]
+      },
+      "related_ids": [
+        "ev16"
+      ]
+    },
+    {
+      "stage": "pass1",
+      "record_type": "Event",
+      "reason": "ambiguous_quote",
+      "raw_record": {
+        "local_id": "ev17",
+        "event_type": "finding_suspicious_activity",
+        "label": "Repeated alleged finding of suspicious activity",
+        "description": "The repeated proposition that the speaker found suspicious activity; it is not independently established by the narrative.",
+        "event_kind": "proposition",
+        "realization_status": "unknown",
+        "modality": "unknown",
+        "assertion": {
+          "source_kind": "quoted_actor",
+          "source_entity_ref": "ent2",
+          "epistemic_status": "alleged"
+        },
+        "polarity": "positive",
+        "speaker_ref": "ent2",
+        "arguments": [
+          {
+            "role": "finder",
+            "entity_ref": "ent2",
+            "evidence": {
+              "quote": "we found some suspicious activity"
+            }
+          },
+          {
+            "role": "activity_found",
+            "entity_ref": "ent6",
+            "evidence": {
+              "quote": "some suspicious activity"
+            }
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "because we found some suspicious activity"
+          }
+        ]
+      },
+      "related_ids": [
+        "ev17"
+      ]
+    },
+    {
+      "stage": "pass1",
+      "record_type": "Event",
+      "reason": "ambiguous_quote",
+      "raw_record": {
+        "local_id": "ev18",
+        "event_type": "request",
+        "label": "Repeated request to press one",
+        "description": "The speaker repeats the request to press one to learn about the case.",
+        "event_kind": "communication",
+        "realization_status": "performed",
+        "modality": "actual",
+        "assertion": {
+          "source_kind": "quoted_actor",
+          "source_entity_ref": "ent2",
+          "epistemic_status": "asserted"
+        },
+        "polarity": "positive",
+        "speech_act": "request",
+        "speaker_ref": "ent2",
+        "arguments": [
+          {
+            "role": "requester",
+            "entity_ref": "ent2",
+            "evidence": {
+              "quote": "just press one"
+            }
+          },
+          {
+            "role": "addressee",
+            "entity_ref": "ent1",
+            "evidence": {
+              "quote": "if you want to know about this case just press one"
+            }
+          },
+          {
+            "role": "case_discussed",
+            "entity_ref": "ent5",
+            "evidence": {
+              "quote": "this case"
+            }
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "if you want to know about this case just press one"
+          }
+        ]
+      },
+      "related_ids": [
+        "ev18"
+      ]
+    },
+    {
+      "stage": "pass1",
+      "record_type": "Event",
+      "reason": "ambiguous_quote",
+      "raw_record": {
+        "local_id": "ev19",
+        "event_type": "press_one_action",
+        "label": "Repeated press one action requested",
+        "description": "The speaker repeats the request that the recipient press one; whether the action occurred is unstated.",
+        "event_kind": "occurrence",
+        "realization_status": "unknown",
+        "modality": "requested",
+        "assertion": {
+          "source_kind": "quoted_actor",
+          "source_entity_ref": "ent2",
+          "epistemic_status": "asserted"
+        },
+        "polarity": "positive",
+        "arguments": [
+          {
+            "role": "requested_actor",
+            "entity_ref": "ent1",
+            "evidence": {
+              "quote": "just press one"
+            }
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "just press one"
+          }
+        ]
+      },
+      "related_ids": [
+        "ev19"
+      ]
+    },
+    {
+      "stage": "pass1",
+      "record_type": "Event",
+      "reason": "ambiguous_quote",
+      "raw_record": {
+        "local_id": "ev20",
+        "event_type": "conditional_desire",
+        "label": "Repeated condition of wanting case information",
+        "description": "The repeated request is framed as relevant if the recipient wants to know about the case; the narrative does not establish that the recipient has this desire.",
+        "event_kind": "proposition",
+        "realization_status": "unknown",
+        "modality": "conditional",
+        "assertion": {
+          "source_kind": "quoted_actor",
+          "source_entity_ref": "ent2",
+          "epistemic_status": "uncertain"
+        },
+        "polarity": "positive",
+        "speaker_ref": "ent2",
+        "arguments": [
+          {
+            "role": "potential_wanting_person",
+            "entity_ref": "ent1",
+            "evidence": {
+              "quote": "if you want to know about this case"
+            }
+          },
+          {
+            "role": "information_subject",
+            "entity_ref": "ent5",
+            "evidence": {
+              "quote": "know about this case"
+            }
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "if you want to know about this case"
+          }
+        ]
+      },
+      "related_ids": [
+        "ev20"
+      ]
+    },
+    {
+      "stage": "pass1",
+      "record_type": "argument",
+      "reason": "ambiguous_quote",
+      "raw_record": {
+        "role": "intended_recipient",
+        "entity_ref": "ent1",
+        "evidence": {
+          "quote": "your Social Security number"
+        }
+      },
+      "related_ids": [
+        "ev4",
+        "ent1"
+      ]
+    },
+    {
+      "stage": "pass1",
+      "record_type": "argument",
+      "reason": "unresolved_entity_reference",
+      "raw_record": {
+        "role": "subject_of_unclear_claim",
+        "entity_ref": "ent4",
+        "evidence": {
+          "quote": "we just _?_?_?_?_?_?_ your Social Security number"
+        }
+      },
+      "related_ids": [
+        "ev14",
+        "ent4"
+      ]
+    },
+    {
+      "stage": "pass1",
+      "record_type": "argument",
+      "reason": "unresolved_entity_reference",
+      "raw_record": {
+        "role": "subject",
+        "entity_ref": "ent4",
+        "evidence": {
+          "quote": "we just _?_?_?_?_?_?_ your Social Security number"
+        }
+      },
+      "related_ids": [
+        "ev15",
+        "ent4"
+      ]
+    },
+    {
+      "stage": "pass2",
+      "record_type": "event_inventory_issue",
+      "reason": "pass2_cannot_rewrite_event_inventory",
+      "raw_record": {
+        "issue": "The voicemail transcription obscures the verb or phrase describing what was done to the recipient's Social Security number, so the content of both repeated claims cannot be resolved.",
+        "evidence": {
+          "quote": "_?_?_?_?_ your Social Security number"
+        }
+      },
+      "related_ids": []
+    },
+    {
+      "stage": "pass2",
+      "record_type": "event_inventory_issue",
+      "reason": "pass2_cannot_rewrite_event_inventory",
+      "raw_record": {
+        "issue": "The voicemail speaker's claimed department identity and the claims about suspicious activity are not independently verified in the narrative.",
+        "evidence": {
+          "quote": "this call is from the Department of social security administration"
+        }
+      },
+      "related_ids": []
+    },
+    {
+      "stage": "pass2",
+      "record_type": "relation",
+      "reason": "quote_not_found",
+      "raw_record": {
+        "local_id": "rel2",
+        "source_ref": "ev2",
+        "target_ref": "ev3",
+        "predicate_raw": "unanswered call went to voicemail",
+        "relation_family": "causal",
+        "description": "The narrative links the call going to voicemail with the fact that the narrator did not answer it.",
+        "certainty": "strongly_supported",
+        "evidence": [
+          {
+            "quote": "Received a call that I did not answer. It went to voicemail."
+          }
+        ]
+      },
+      "related_ids": []
+    },
+    {
+      "stage": "pass2",
+      "record_type": "relation",
+      "reason": "quote_not_found",
+      "raw_record": {
+        "local_id": "rel3",
+        "source_ref": "ev1",
+        "target_ref": "ev3",
+        "predicate_raw": "preceded routing to voicemail",
+        "relation_family": "temporal",
+        "temporal_kind": "precedence",
+        "description": "The call was received before it went to voicemail.",
+        "certainty": "explicit",
+        "evidence": [
+          {
+            "quote": "Received a call that I did not answer. It went to voicemail."
+          }
+        ]
+      },
+      "related_ids": []
+    },
+    {
+      "stage": "pass2",
+      "record_type": "relation",
+      "reason": "unknown_or_rejected_endpoint",
+      "raw_record": {
+        "local_id": "rel7",
+        "source_ref": "ev4",
+        "target_ref": "ev7",
+        "predicate_raw": "contains first unclear claim",
+        "relation_family": "interaction",
+        "description": "The voicemail begins with an unclear claim involving the recipient's Social Security number.",
+        "certainty": "explicit",
+        "evidence": [
+          {
+            "quote": "_?_?_?_?_ your Social Security number"
+          }
+        ]
+      },
+      "related_ids": [
+        "ev4",
+        "ev7"
+      ]
+    },
+    {
+      "stage": "pass2",
+      "record_type": "relation",
+      "reason": "unknown_or_rejected_endpoint",
+      "raw_record": {
+        "local_id": "rel8",
+        "source_ref": "ev7",
+        "target_ref": "ev8",
+        "predicate_raw": "has unclear proposition content",
+        "relation_family": "interaction",
+        "description": "The first unclear claim concerns an unrecoverable proposition about the recipient's number.",
+        "certainty": "explicit",
+        "evidence": [
+          {
+            "quote": "_?_?_?_?_ your Social Security number"
+          }
+        ]
+      },
+      "related_ids": [
+        "ev7",
+        "ev8"
+      ]
+    },
+    {
+      "stage": "pass2",
+      "record_type": "relation",
+      "reason": "unknown_or_rejected_endpoint",
+      "raw_record": {
+        "local_id": "rel9",
+        "source_ref": "ev4",
+        "target_ref": "ev9",
+        "predicate_raw": "contains first claim of finding suspicious activity",
+        "relation_family": "interaction",
+        "description": "The voicemail includes a claim that suspicious activity was found.",
+        "certainty": "explicit",
+        "evidence": [
+          {
+            "quote": "because we found some suspicious activity"
+          }
+        ]
+      },
+      "related_ids": [
+        "ev4",
+        "ev9"
+      ]
+    },
+    {
+      "stage": "pass2",
+      "record_type": "relation",
+      "reason": "unknown_or_rejected_endpoint",
+      "raw_record": {
+        "local_id": "rel10",
+        "source_ref": "ev9",
+        "target_ref": "ev10",
+        "predicate_raw": "expresses alleged finding",
+        "relation_family": "interaction",
+        "description": "The first claim expresses the proposition that the speaker found suspicious activity.",
+        "certainty": "explicit",
+        "evidence": [
+          {
+            "quote": "we found some suspicious activity"
+          }
+        ]
+      },
+      "related_ids": [
+        "ev9",
+        "ev10"
+      ]
+    },
+    {
+      "stage": "pass2",
+      "record_type": "relation",
+      "reason": "unknown_or_rejected_endpoint",
+      "raw_record": {
+        "local_id": "rel11",
+        "source_ref": "ev10",
+        "target_ref": "ev8",
+        "predicate_raw": "is given as reason for unclear number claim",
+        "relation_family": "causal",
+        "description": "The voicemail says the suspicious activity was the reason for the unclear action involving the number, though that action itself is unreadable.",
+        "certainty": "explicit",
+        "evidence": [
+          {
+            "quote": "your Social Security number because we found some suspicious activity"
+          }
+        ]
+      },
+      "related_ids": [
+        "ev10",
+        "ev8"
+      ]
+    },
+    {
+      "stage": "pass2",
+      "record_type": "relation",
+      "reason": "unknown_or_rejected_endpoint",
+      "raw_record": {
+        "local_id": "rel12",
+        "source_ref": "ev4",
+        "target_ref": "ev11",
+        "predicate_raw": "contains first request",
+        "relation_family": "interaction",
+        "description": "The voicemail requests that the recipient press one.",
+        "certainty": "explicit",
+        "evidence": [
+          {
+            "quote": "if you want to know about this case just press one"
+          }
+        ]
+      },
+      "related_ids": [
+        "ev4",
+        "ev11"
+      ]
+    },
+    {
+      "stage": "pass2",
+      "record_type": "relation",
+      "reason": "unknown_or_rejected_endpoint",
+      "raw_record": {
+        "local_id": "rel13",
+        "source_ref": "ev11",
+        "target_ref": "ev12",
+        "predicate_raw": "requests action",
+        "relation_family": "interaction",
+        "description": "The first request is for the recipient to press one; performance of that action is not reported.",
+        "certainty": "explicit",
+        "evidence": [
+          {
+            "quote": "just press one"
+          }
+        ]
+      },
+      "related_ids": [
+        "ev11",
+        "ev12"
+      ]
+    },
+    {
+      "stage": "pass2",
+      "record_type": "relation",
+      "reason": "unknown_or_rejected_endpoint",
+      "raw_record": {
+        "local_id": "rel14",
+        "source_ref": "ev13",
+        "target_ref": "ev11",
+        "predicate_raw": "conditions request",
+        "relation_family": "dependency",
+        "description": "The request is framed as applying if the recipient wants to know about the case.",
+        "certainty": "explicit",
+        "evidence": [
+          {
+            "quote": "if you want to know about this case just press one"
+          }
+        ]
+      },
+      "related_ids": [
+        "ev13",
+        "ev11"
+      ]
+    },
+    {
+      "stage": "pass2",
+      "record_type": "relation",
+      "reason": "unknown_or_rejected_endpoint",
+      "raw_record": {
+        "local_id": "rel17",
+        "source_ref": "ev4",
+        "target_ref": "ev16",
+        "predicate_raw": "contains repeated claim of finding suspicious activity",
+        "relation_family": "interaction",
+        "description": "The voicemail repeats the claim that suspicious activity was found.",
+        "certainty": "explicit",
+        "evidence": [
+          {
+            "quote": "the reason you have received his phone call from our department is to inform you that we just _?_?_?_?_?_?_ your Social Security number because we found some suspicious activity"
+          }
+        ]
+      },
+      "related_ids": [
+        "ev4",
+        "ev16"
+      ]
+    },
+    {
+      "stage": "pass2",
+      "record_type": "relation",
+      "reason": "unknown_or_rejected_endpoint",
+      "raw_record": {
+        "local_id": "rel18",
+        "source_ref": "ev16",
+        "target_ref": "ev17",
+        "predicate_raw": "expresses alleged finding",
+        "relation_family": "interaction",
+        "description": "The repeated claim expresses the proposition that the speaker found suspicious activity.",
+        "certainty": "explicit",
+        "evidence": [
+          {
+            "quote": "we found some suspicious activity"
+          }
+        ]
+      },
+      "related_ids": [
+        "ev16",
+        "ev17"
+      ]
+    },
+    {
+      "stage": "pass2",
+      "record_type": "relation",
+      "reason": "unknown_or_rejected_endpoint",
+      "raw_record": {
+        "local_id": "rel19",
+        "source_ref": "ev17",
+        "target_ref": "ev15",
+        "predicate_raw": "is given as reason for unclear number claim",
+        "relation_family": "causal",
+        "description": "The repeated statement gives the alleged suspicious activity as the reason for the unclear action involving the number.",
+        "certainty": "explicit",
+        "evidence": [
+          {
+            "quote": "your Social Security number because we found some suspicious activity"
+          }
+        ]
+      },
+      "related_ids": [
+        "ev17",
+        "ev15"
+      ]
+    },
+    {
+      "stage": "pass2",
+      "record_type": "relation",
+      "reason": "unknown_or_rejected_endpoint",
+      "raw_record": {
+        "local_id": "rel20",
+        "source_ref": "ev4",
+        "target_ref": "ev18",
+        "predicate_raw": "contains repeated request",
+        "relation_family": "interaction",
+        "description": "The voicemail repeats the request that the recipient press one.",
+        "certainty": "explicit",
+        "evidence": [
+          {
+            "quote": "so if you want to know about this case just press one thank you…"
+          }
+        ]
+      },
+      "related_ids": [
+        "ev4",
+        "ev18"
+      ]
+    },
+    {
+      "stage": "pass2",
+      "record_type": "relation",
+      "reason": "unknown_or_rejected_endpoint",
+      "raw_record": {
+        "local_id": "rel21",
+        "source_ref": "ev18",
+        "target_ref": "ev19",
+        "predicate_raw": "requests action",
+        "relation_family": "interaction",
+        "description": "The repeated request is for the recipient to press one; whether the recipient did so is unstated.",
+        "certainty": "explicit",
+        "evidence": [
+          {
+            "quote": "just press one"
+          }
+        ]
+      },
+      "related_ids": [
+        "ev18",
+        "ev19"
+      ]
+    },
+    {
+      "stage": "pass2",
+      "record_type": "relation",
+      "reason": "unknown_or_rejected_endpoint",
+      "raw_record": {
+        "local_id": "rel22",
+        "source_ref": "ev20",
+        "target_ref": "ev18",
+        "predicate_raw": "conditions repeated request",
+        "relation_family": "dependency",
+        "description": "The repeated request is framed as applying if the recipient wants to know about the case.",
+        "certainty": "explicit",
+        "evidence": [
+          {
+            "quote": "if you want to know about this case just press one"
+          }
+        ]
+      },
+      "related_ids": [
+        "ev20",
+        "ev18"
+      ]
+    },
+    {
+      "stage": "pass2",
+      "record_type": "relation",
+      "reason": "unknown_or_rejected_endpoint",
+      "raw_record": {
+        "local_id": "rel23",
+        "source_ref": "ev7",
+        "target_ref": "ev14",
+        "predicate_raw": "is repeated later in voicemail",
+        "relation_family": "temporal",
+        "temporal_kind": "precedence",
+        "description": "The first unclear Social Security number statement appears before the repeated statement later in the voicemail transcription.",
+        "certainty": "explicit",
+        "evidence": [
+          {
+            "quote": "_?_?_?_?_ your Social Security number because we found some suspicious activity so if you want to know about this case just press one thank you this call is from the Department of social security administration the reason you have received his phone call from our department is to inform you that we just _?_?_?_?_?_?_ your Social Security number"
+          }
+        ]
+      },
+      "related_ids": [
+        "ev7",
+        "ev14"
+      ]
+    },
+    {
+      "stage": "pass2",
+      "record_type": "relation",
+      "reason": "unknown_or_rejected_endpoint",
+      "raw_record": {
+        "local_id": "rel24",
+        "source_ref": "ev9",
+        "target_ref": "ev16",
+        "predicate_raw": "is repeated later in voicemail",
+        "relation_family": "temporal",
+        "temporal_kind": "precedence",
+        "description": "The suspicious-activity claim is made in the first part and repeated later in the voicemail transcription.",
+        "certainty": "explicit",
+        "evidence": [
+          {
+            "quote": "because we found some suspicious activity so if you want to know about this case just press one thank you this call is from the Department of social security administration the reason you have received his phone call from our department is to inform you that we just _?_?_?_?_?_?_ your Social Security number because we found some suspicious activity"
+          }
+        ]
+      },
+      "related_ids": [
+        "ev9",
+        "ev16"
+      ]
+    },
+    {
+      "stage": "pass2",
+      "record_type": "relation",
+      "reason": "unknown_or_rejected_endpoint",
+      "raw_record": {
+        "local_id": "rel25",
+        "source_ref": "ev11",
+        "target_ref": "ev18",
+        "predicate_raw": "is repeated later in voicemail",
+        "relation_family": "temporal",
+        "temporal_kind": "precedence",
+        "description": "The request to press one appears in the first part and is repeated near the end of the transcription.",
+        "certainty": "explicit",
+        "evidence": [
+          {
+            "quote": "if you want to know about this case just press one thank you this call is from the Department of social security administration the reason you have received his phone call from our department is to inform you that we just _?_?_?_?_?_?_ your Social Security number because we found some suspicious activity so if you want to know about this case just press one"
+          }
+        ]
+      },
+      "related_ids": [
+        "ev11",
+        "ev18"
+      ]
+    }
+  ]
+}

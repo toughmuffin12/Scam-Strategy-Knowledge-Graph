@@ -1,0 +1,1248 @@
+{
+  "definitions": [
+    {
+      "definition_id": "semantic_role::coin::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "coin",
+      "definition": "The entity that is the coin or cryptocurrency associated with the event; the excerpts point to an IEO called CNNS and an IEO getting listed, but do not establish whether the entity is the coin itself or the offering.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "an IEO called “CNNS”",
+        "the IEO got listed"
+      ],
+      "near_miss_distinctions": [
+        "Narrow to the coin/offering associated with the event; not necessarily the event's actor or platform."
+      ],
+      "evidence_context_ids": [
+        "edge:27322079909b595c8e9f5756ed7f5765",
+        "edge:faaf657b2c41533eba20a8f2167780f8"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::coin::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::collected_money::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "collected_money",
+      "definition": "The money that is collected in the event, treated as its monetary object or proceeds.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the money was collected"
+      ],
+      "near_miss_distinctions": [
+        "The collected funds themselves, rather than the collector or a goal of collection."
+      ],
+      "evidence_context_ids": [
+        "edge:d1f3d325814f5057b2621bd624f0bcb8"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::collected_money::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::collected_payment::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "collected_payment",
+      "definition": "The payment or cash picked up as part of the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Once the cash had been picked up"
+      ],
+      "near_miss_distinctions": [
+        "Refers to the payment collected, not the person collecting it or the broader collection objective."
+      ],
+      "evidence_context_ids": [
+        "edge:e638d685fcbd51ec888bab4af72639b6"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::collected_payment::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::collection_goal::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "collection_goal",
+      "definition": "The entity sought as the objective of a collection event; the example specifically identifies money as what is to be collected.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "In order for them to collect the money"
+      ],
+      "near_miss_distinctions": [
+        "The target/objective of collection, not the collector or the money already collected."
+      ],
+      "evidence_context_ids": [
+        "edge:a7c1beb7c5765c349a7afa4cd5b11d52"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::collection_goal::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::collector::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "collector",
+      "definition": "An entity that performs or is expected to perform the collecting in the event. The observed objects include personal identity or information and funds, so the role is not limited to money.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "after collecting my personal identity",
+        "can we collect",
+        "for them to collect the money",
+        "They have collected my personal information",
+        "collecting funds"
+      ],
+      "near_miss_distinctions": [
+        "The collecting participant, rather than the collected item or the objective of collection."
+      ],
+      "evidence_context_ids": [
+        "edge:ff44ab54ff5b54769f37d401b5f15bb9",
+        "edge:6d96e46f0cac5566a9e5bdebdcd9756e",
+        "edge:ead7279be4975c6a9e3567d733b8852e",
+        "edge:cc5325c197a052588736ec81b781070a",
+        "edge:55fca81f4a615191b6019031ffaed66a"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::collector::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::comment_destination::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "comment_destination",
+      "definition": "The page or other entity on which a comment is directed or posted.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the web page to comment"
+      ],
+      "near_miss_distinctions": [
+        "The destination receiving the comment, not its source or the person commenting."
+      ],
+      "evidence_context_ids": [
+        "edge:74e37e2e51465a00868ad9a0395f2c0e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::comment_destination::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::comment_source::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "comment_source",
+      "definition": "The source entity, such as a link, from which a comment-related event originates or is accessed.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "on the Facebook link"
+      ],
+      "near_miss_distinctions": [
+        "The source associated with the comment event, distinct from the page where the comment is posted."
+      ],
+      "evidence_context_ids": [
+        "edge:18e781a548765dd49df60de1213bec75"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::comment_source::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::commenter::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "commenter",
+      "definition": "An entity represented as making or supplying a comment in the event; the excerpts are comment text but do not identify its author explicitly.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "\"why isn't anyone responding to me\"",
+        "\"I've been waiting three months.\"",
+        "\"where are my items\""
+      ],
+      "near_miss_distinctions": [
+        "The intended commenter is distinct from the text of a comment and from other commenters as a group; the provided excerpts alone do not resolve the identity."
+      ],
+      "evidence_context_ids": [
+        "edge:00b1b6ca9625584da1c14be6799e6ef6",
+        "edge:d1c23cd332905a1fb787f2efe1d26d18",
+        "edge:21f31b67fcd65d1b8bd75a6745bf0372"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::commenter::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::commenters::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "commenters",
+      "definition": "A plurality or group of entities making comments in connection with the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "comments on the Facebook post where women"
+      ],
+      "near_miss_distinctions": [
+        "A group of commenting entities, not the comment content or its destination."
+      ],
+      "evidence_context_ids": [
+        "edge:c7b6e805a6905264ac29a7584008fd03"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::commenters::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::commission_basis::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "commission_basis",
+      "definition": "The commission arrangement or basis associated with the event; the excerpt indicates packages sent out on commission.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "40 dollars evdry package sent out on commision"
+      ],
+      "near_miss_distinctions": [
+        "The commission terms or basis, not necessarily the person paying or receiving a commission."
+      ],
+      "evidence_context_ids": [
+        "edge:568cb055d22354f19a2f49e8a4568c3f"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::commission_basis::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::commissioner::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "commissioner",
+      "definition": "The entity on whose behalf a commission-related action is done; the only excerpt is the underspecified phrase “for me.”",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "for me"
+      ],
+      "near_miss_distinctions": [
+        "The label suggests a commissioning participant, but the excerpt does not distinguish that participant from a beneficiary or other party."
+      ],
+      "evidence_context_ids": [
+        "edge:1035d2c7f0ae5e168f4f0fed453b4642"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::commissioner::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::committing_organization::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "committing_organization",
+      "definition": "An organization presented as making a commitment in the event; the excerpt only identifies a company as the speaker.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "The company stated"
+      ],
+      "near_miss_distinctions": [
+        "Narrowly the organization associated with the commitment; the excerpt does not show the commitment itself or distinguish it from a communicating organization."
+      ],
+      "evidence_context_ids": [
+        "edge:9e8547d9f4aa57869c36590decc0db5f"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::committing_organization::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::committing_party::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "committing_party",
+      "definition": "The entity presented as undertaking or being responsible for a commitment in the event; the excerpt does not clearly identify that party.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "we will look into this matter"
+      ],
+      "near_miss_distinctions": [
+        "The role implies a party to a commitment, not necessarily the organization specifically identified by committing_organization."
+      ],
+      "evidence_context_ids": [
+        "edge:fa37b996bb69543d8a7bd98436900ae6"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::committing_party::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::communicated by::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "communicated by",
+      "definition": "The entity that conveys the message or proposal in the communication event; the excerpt attributes the statement to “he.”",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "he said that he would have the money sent to me"
+      ],
+      "near_miss_distinctions": [
+        "The message source or speaker, not the communicated content or recipient."
+      ],
+      "evidence_context_ids": [
+        "edge:97ace080187b5b9390ea8c0c9e6051a1"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::communicated by::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::communicated_content::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "communicated_content",
+      "definition": "The information or proposition conveyed in a communication event, including a reported selection outcome or a statement about requested personal information.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "selected to receive 1400.00",
+        "my personal info would not be asked for"
+      ],
+      "near_miss_distinctions": [
+        "The content conveyed, rather than the communicator, communication medium, or recipient."
+      ],
+      "evidence_context_ids": [
+        "edge:ed99362f076a52eb9cd3a7abadd21c76",
+        "edge:29207f75b3af5aa998cc6851b0a9a392"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::communicated_content::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::communicated_proposition::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "communicated_proposition",
+      "definition": "A proposition conveyed in the communication event; the example is the claim that the speaker was hired.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I was hired"
+      ],
+      "near_miss_distinctions": [
+        "The proposition communicated, rather than the person communicating it or a concrete communication artifact."
+      ],
+      "evidence_context_ids": [
+        "edge:5e11d684b2685e77bf97176476526d68"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::communicated_proposition::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::communicated_requirement::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "communicated_requirement",
+      "definition": "A requirement conveyed in the event; the excerpt gives a required 30% down payment.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "we required a 30% down"
+      ],
+      "near_miss_distinctions": [
+        "A requirement as communicated content, not the person or organization communicating it."
+      ],
+      "evidence_context_ids": [
+        "edge:7c6198b25c155f3790105d303845f369"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::communicated_requirement::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::communicating_company::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "communicating_company",
+      "definition": "The company that communicates or is represented as communicating in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they do not have that position available"
+      ],
+      "near_miss_distinctions": [
+        "The company as communication source; distinct in focus from communicated content and from a generic communicator."
+      ],
+      "evidence_context_ids": [
+        "edge:0606b10340035f4aab6fba10dc233fe6"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::communicating_company::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::communicating_organization::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "communicating_organization",
+      "definition": "The organization that communicates or is represented as communicating in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "The company stated"
+      ],
+      "near_miss_distinctions": [
+        "The organization as communication source, rather than the content conveyed; the example does not establish a distinction from communicating_company beyond its organization wording."
+      ],
+      "evidence_context_ids": [
+        "edge:f67a85f94519561484a57644ec2fb81e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::communicating_organization::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::communication::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "communication",
+      "definition": "An entity associated with the communication event, which examples variously present as an email, voicemail, or act of responding. The precise participant facet is not consistent in the excerpts.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "The email states",
+        "A client of ours was contacted via email",
+        "emails",
+        "I received a voicemail on my cell phone",
+        "I received the initial email",
+        "an email with a position for Remote Mail Inspector",
+        "respond to the email"
+      ],
+      "near_miss_distinctions": [
+        "Unlike more specific labels, this label does not consistently specify communicator, channel, artifact, or content."
+      ],
+      "evidence_context_ids": [
+        "edge:ab19ffdab2665fa0891c2f25b30f2b57",
+        "edge:01c9a6d7e7cb551aaab34ab9cca463b0",
+        "edge:be2b9a731d7c5bd3be1e3acc4237a774",
+        "edge:4f7d1f5fb5255afe966fdc51aacbe1e5",
+        "edge:4ceb0e8f7d3f55a6bc8a32f70c914867",
+        "edge:92cc374ed4d25fbf8326b55f5fc2a3b5",
+        "edge:b1c880acf8ad5662a986678cff257865",
+        "edge:a19946ef410e57c68157cf4a4ee8e5be"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::communication::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::communication_artifact::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "communication_artifact",
+      "definition": "A concrete communication artifact, such as an email, involved in the communication event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "received email from Amazon",
+        "an email"
+      ],
+      "near_miss_distinctions": [
+        "The message artifact itself, not the means or platform used to send it, or the message content."
+      ],
+      "evidence_context_ids": [
+        "edge:e00ef375cc80550e8a793ef5784186ee",
+        "edge:55ff3a126291524191d8c622a8cb93f3"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::communication_artifact::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::communication_channel::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "communication_channel",
+      "definition": "The means or route through which a communication event takes place, including calls, email, or a phone line.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "called them",
+        "replied back to the original e-mail",
+        "hang up",
+        "on my home phone line",
+        "emails go unanswered",
+        "they called me again"
+      ],
+      "near_miss_distinctions": [
+        "A channel or route for communication, distinct from a particular message artifact or a named communication platform."
+      ],
+      "evidence_context_ids": [
+        "edge:f9ca8e9d521e50c88aade48747a13b0f",
+        "edge:7f420f3f20ce51c3b54b13ee5cf38596",
+        "edge:387bb2a3435251d98d3f6157c67881e8",
+        "edge:8cbe493434305d998b5c8c3a714cf549",
+        "edge:aefe838499945643b168667cd07c4f49",
+        "edge:28cca47803705c0db23cb9260ca7c235"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::communication_channel::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::communication_containing_notice::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "communication_containing_notice",
+      "definition": "A communication entity that contains or delivers a notice; the example is a letter from a postal office.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a letter from the postal office"
+      ],
+      "near_miss_distinctions": [
+        "The notice-bearing communication, not necessarily the notice content itself or the party sending it."
+      ],
+      "evidence_context_ids": [
+        "edge:1d617c0d2f7752afb9587946c0578632"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::communication_containing_notice::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::communication_content::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "communication_content",
+      "definition": "The content of a communication event; the excerpt identifies messaging but does not reveal what was said.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I messaged them multiple times this week"
+      ],
+      "near_miss_distinctions": [
+        "Content is distinct from the act of messaging, its artifact, and its recipient; the example provides little direct content evidence."
+      ],
+      "evidence_context_ids": [
+        "edge:5799d05647c65295865b53c62d486f50"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::communication_content::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::communication_context::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "communication_context",
+      "definition": "The purpose or situational context associated with a communication; the excerpt gives the aim of getting something moving.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "so they can \"get this moving\""
+      ],
+      "near_miss_distinctions": [
+        "Context or purpose for communicating, rather than the message itself or its channel."
+      ],
+      "evidence_context_ids": [
+        "edge:bc9d3c295dd75b1a98fabd41329ab4b4"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::communication_context::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::communication_counterpart::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "communication_counterpart",
+      "definition": "The other entity participating in the communication, referred to in the excerpt as “them.”",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "with them"
+      ],
+      "near_miss_distinctions": [
+        "A communication participant on the other side, not the communication channel or its content."
+      ],
+      "evidence_context_ids": [
+        "edge:1c3e4ecbe3dd5a97a34101637f250504"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::communication_counterpart::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::communication_device::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "communication_device",
+      "definition": "A device used for communication; the examples identify a home telephone.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "on my home telephone",
+        "my home telephone"
+      ],
+      "near_miss_distinctions": [
+        "The physical device used, not the channel or communication platform in the broader sense."
+      ],
+      "evidence_context_ids": [
+        "edge:e0b504b4f7ac589ab13dee231aee3abb",
+        "edge:52701a6e272754ee966ec3da5701e9f5"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::communication_device::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::communication_endpoint::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "communication_endpoint",
+      "definition": "An endpoint associated with a communication, such as the originating number identified in the excerpt.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the number that the initial order confirmation came from"
+      ],
+      "near_miss_distinctions": [
+        "An address or endpoint for a communication, distinct from the communication channel or device."
+      ],
+      "evidence_context_ids": [
+        "edge:cd3cf62a56785045a92300272e8b9376"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::communication_endpoint::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::communication_medium::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "communication_medium",
+      "definition": "The medium or form through which information or an impression is conveyed; examples include a video, solicitation, and listing.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "in the video",
+        "This solicitation gives the impression",
+        "On the listing the “landlord” put their email address"
+      ],
+      "near_miss_distinctions": [
+        "A medium or material carrying communication, rather than a participant or the content carried; the examples span different kinds of media."
+      ],
+      "evidence_context_ids": [
+        "edge:7e84d34f4b5d530eb12d878d7871d2a2",
+        "edge:b5b9153f22a75842aafe835fd566623d",
+        "edge:01d34f06757251209647daadda1353f1"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::communication_medium::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::communication_not_responded_to::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "communication_not_responded_to",
+      "definition": "The communication that did not receive a response; the example refers to an unanswered email.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "respond to the email which I didn't"
+      ],
+      "near_miss_distinctions": [
+        "The unanswered communication, not the person who failed to respond."
+      ],
+      "evidence_context_ids": [
+        "edge:0b7961ad980c5605bc38d61003b78a8d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::communication_not_responded_to::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::communication_platform::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "communication_platform",
+      "definition": "A named service or system used as the platform for communicating, including Hangouts, Messenger, or a verified messaging system.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "All contact was via google hangouts.",
+        "use Hangout to communicate",
+        "WE MESSAGER EACH OTHER",
+        "we operate via our company's verified messaging system",
+        "everything is via chat"
+      ],
+      "near_miss_distinctions": [
+        "A service or system used for communication, distinct from a generic channel, physical device, or individual message artifact."
+      ],
+      "evidence_context_ids": [
+        "edge:c68abe9a3c4e51818b5f3f77d7d0201d",
+        "edge:70963e4d75cf5fbf9ea4c45d5fba7dd7",
+        "edge:988f8f1ffa935733adae891ae2312899",
+        "edge:6b17568c2618569c9e6e15aa4cef010c",
+        "edge:ea6d8e89384a52479759fa4918a04911"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::communication_platform::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::communicator::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "communicator",
+      "definition": "An entity that sends, states, or otherwise participates as the source of communication. The examples include people and a company.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "The letter said",
+        "I was contacted by Benjamin Martin",
+        "One of my contacts on Linked in contacted me",
+        "Contacted my sister",
+        "the guy was super responsive and continued to assure us",
+        "The company only went through email",
+        "he would answer calls and text"
+      ],
+      "near_miss_distinctions": [
+        "The communicating entity, distinct from the communication content, channel, or recipient."
+      ],
+      "evidence_context_ids": [
+        "edge:8d0e0cf5e8265b6fa300a2c69710599f",
+        "edge:021cd4d7b4045aeda91fba485b48da51",
+        "edge:52749a4d68e55cea9a826f5f8049311a",
+        "edge:a018b0dcda085be6aa8f3feee9d2ede0",
+        "edge:e69513124cb850d2a01da9060fa2589e",
+        "edge:ee1bf82900dc50afbc0d9225e2e53372",
+        "edge:b649dfa5b01455189d277c4527d015c5",
+        "edge:281bcd4676dd5f358c8fe0c2c6262c2d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::communicator::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::communicators::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "communicators",
+      "definition": "Multiple entities that communicate in or in connection with the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "four different men saying they want to send her",
+        "they continued to message her",
+        "They then told her"
+      ],
+      "near_miss_distinctions": [
+        "A plurality of communicators, rather than a single communicator or the communication content."
+      ],
+      "evidence_context_ids": [
+        "edge:28a4550d5a54520e875eef70f3991c74",
+        "edge:6c764999657656d2b3f957fa783729dc",
+        "edge:f982ad9e0be95123ae711ac345d66dcc"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::communicators::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::companies_referenced::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "companies_referenced",
+      "definition": "Companies mentioned or referred to in the event; the excerpt is a question about companies for vacations.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "any companies for vacations"
+      ],
+      "near_miss_distinctions": [
+        "Companies mentioned in the event, not necessarily companies participating in it or being acted upon."
+      ],
+      "evidence_context_ids": [
+        "edge:ad88e38dd14b5424a78b71aaf5583fe2"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::companies_referenced::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::companies_set_up::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "companies_set_up",
+      "definition": "Companies that were established or set up in connection with the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the three major companies that were set up"
+      ],
+      "near_miss_distinctions": [
+        "The companies established, rather than the entity or agent establishing them."
+      ],
+      "evidence_context_ids": [
+        "edge:46bbfffb6f6055a594f2a91867248673"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::companies_set_up::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::companion::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "companion",
+      "definition": "An entity accompanying or staying with a participant in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "stay with me"
+      ],
+      "near_miss_distinctions": [
+        "An accompanying entity, not necessarily the event's agent or recipient."
+      ],
+      "evidence_context_ids": [
+        "edge:a131f73143785409aa9f38374d32bfdf"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::companion::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::company described::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "company described",
+      "definition": "The company characterized or described in the event; the excerpt describes it as a credit repair company.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they are a credit repair company only"
+      ],
+      "near_miss_distinctions": [
+        "The company being described, not the description or the entity making it."
+      ],
+      "evidence_context_ids": [
+        "edge:8ea7357fb2db550fbe832351d35ffe1c"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::company described::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::company discussed::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "company discussed",
+      "definition": "The company that is the subject of discussion or concern in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "suspicious about this company",
+        "easyhomeownership.net would not be communicating with the homeowners"
+      ],
+      "near_miss_distinctions": [
+        "The company under discussion, not necessarily the company speaking or being described in a specific way."
+      ],
+      "evidence_context_ids": [
+        "edge:c392ea5335a6580cb96ac24da515edbb",
+        "edge:c661a43ae2bd5b2e9b3fed65a4111d34"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::company discussed::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::company information mentioned::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "company information mentioned",
+      "definition": "Information identifying or describing a company that is mentioned in the event; the example is a company name appearing on caller ID.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "and the company name that came up on my phone ID"
+      ],
+      "near_miss_distinctions": [
+        "The company-related information mentioned, rather than the company itself as a discussion topic."
+      ],
+      "evidence_context_ids": [
+        "edge:c41655204e4e527799a5d30920ed2667"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::company information mentioned::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::company offering help::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "company offering help",
+      "definition": "The company represented as offering assistance in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they would definitely help"
+      ],
+      "near_miss_distinctions": [
+        "The company in its help-offering role, not simply any company discussed."
+      ],
+      "evidence_context_ids": [
+        "edge:642a2fed3bb059fca79e83f4c56cbf03"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::company offering help::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::company represented::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "company represented",
+      "definition": "The company on whose behalf an entity acts or is said to represent in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "who represented the company"
+      ],
+      "near_miss_distinctions": [
+        "The company being represented, not the representative entity."
+      ],
+      "evidence_context_ids": [
+        "edge:ad0906a83cbb581e8acf470e8b50dfe1"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::company represented::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::company that would be contacted and contact owners::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "company that would be contacted and contact owners",
+      "definition": "The company identified as the entity to be contacted before it contacts the owners; the label bundles both steps in the excerpt.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "contact easyhomeownership.net and they would contact the owners"
+      ],
+      "near_miss_distinctions": [
+        "Keep to the company serving as the first contact point; do not conflate it with the owners it would contact."
+      ],
+      "evidence_context_ids": [
+        "edge:39a830a73d3b5feab545922bc77d4553"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::company that would be contacted and contact owners::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::company that would contact homeowners::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "company that would contact homeowners",
+      "definition": "The company expected to contact homeowners in the described event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they would have to contact the homeowners"
+      ],
+      "near_miss_distinctions": [
+        "The company performing the outreach, distinct from the homeowners contacted."
+      ],
+      "evidence_context_ids": [
+        "edge:f0cef4a079a656358c389942c2dc356b"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::company that would contact homeowners::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::company to contact::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "company to contact",
+      "definition": "The company identified as the intended target of a contact event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the company"
+      ],
+      "near_miss_distinctions": [
+        "The company to be contacted, not the company doing the contacting; the excerpt does not reveal more."
+      ],
+      "evidence_context_ids": [
+        "edge:7cfdb618f7b950d7b93791faa3a4e7c9"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::company to contact::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::company unable to guarantee::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "company unable to guarantee",
+      "definition": "The company associated with an inability to guarantee something; the excerpt only supplies “they could not.”",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they could not"
+      ],
+      "near_miss_distinctions": [
+        "The role concerns the company tied to the inability; the object of the guarantee is not available in the evidence."
+      ],
+      "evidence_context_ids": [
+        "edge:a5f30da0a0315623b9b4b665101cee63"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::company unable to guarantee::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::company working with vendors::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "company working with vendors",
+      "definition": "The company described as working with vendors in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they do work with"
+      ],
+      "near_miss_distinctions": [
+        "The company in its vendor-working relationship, not the vendors themselves."
+      ],
+      "evidence_context_ids": [
+        "edge:15dff50115be5060a022ee197f3da389"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::company working with vendors::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::company::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "company",
+      "definition": "A company entity associated with the event. The excerpts show varying functions, including being discussed, advertised, worked with, or involved in a business action; no single narrower role is supported.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the company",
+        "they can't refund my shipping costs.",
+        "We are opening a new branch office",
+        "they didn't know anything about him",
+        "working with this company FXCrypts24.com",
+        "RR's ad",
+        "advertising for a company",
+        "cancel my auto shipping with RR"
+      ],
+      "near_miss_distinctions": [
+        "This is a broad company participant or topic label; do not infer a specific role such as communicator, contact target, or company assessed without evidence."
+      ],
+      "evidence_context_ids": [
+        "edge:b24ee4abcc095faf93499a71b4ca6dd2",
+        "edge:d9b63975648d53e9a756cc40ae0d1b45",
+        "edge:1c3ffe7ef2e352c4867244056d81c36b",
+        "edge:dc18ca88c3dd5de0a03846d1f968f352",
+        "edge:f8b1fce38b9a58289121cc793795fe9c",
+        "edge:91c00916b5715c2c8eaa73bf28bf1478",
+        "edge:c7fccd8c3d175afca0a422ef5cf0268d",
+        "edge:49c608dd311d5a8d82d794f32549fe71"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::company::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::company_about_which_complaints_are_made::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "company_about_which_complaints_are_made",
+      "definition": "The company that is the subject of complaints in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "regarding this company for taking over your computer"
+      ],
+      "near_miss_distinctions": [
+        "The complained-about company, not the complainant or the act of complaining."
+      ],
+      "evidence_context_ids": [
+        "edge:fca2a35753475423a658b29ba1a55180"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::company_about_which_complaints_are_made::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::company_assessed::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "company_assessed",
+      "definition": "The company that is evaluated, judged, or assessed in the event; examples include a scam accusation and references to a named company or company information.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "THIS IS A SCAM.",
+        "Vanguard Options in Chicago, Illinois",
+        "anything about the company"
+      ],
+      "near_miss_distinctions": [
+        "The company being assessed, rather than the entity making the assessment; the evidence does not establish whether the assessment is always evaluative."
+      ],
+      "evidence_context_ids": [
+        "edge:0bebc1c0d569542684f36b8a1fb986bb",
+        "edge:d7d19b8eec4e56ffaa1984ef184fc66d",
+        "edge:efb90aa0b57752969ecbb23458ca9bc3"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::company_assessed::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::company_at_return_address::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "company_at_return_address",
+      "definition": "A company identified in relation to a return address; the excerpts mention company names involved and a return address belonging to a different company.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "The two company names involved",
+        "the return address was a total different company"
+      ],
+      "near_miss_distinctions": [
+        "The company associated with the return-address detail, not necessarily the sender or the other company involved."
+      ],
+      "evidence_context_ids": [
+        "edge:8665f66a7e9c53649cde0441d0f55aca",
+        "edge:20a57b94e4b0599d850a9eeef803252d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::company_at_return_address::Event>Entity"
+    }
+  ]
+}

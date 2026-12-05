@@ -1,0 +1,1303 @@
+{
+  "definitions": [
+    {
+      "definition_id": "event_type::offer_claim::",
+      "semantic_class": "event_type",
+      "raw_label": "offer_claim",
+      "definition": "A reported assertion that an offer was made, without necessarily treating the offer as independently verified.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "claiming to be giving away a free bikini if the customer pays the shipping",
+        "They say items are free with shipping and handling",
+        "a company offering an $** bra for free"
+      ],
+      "near_miss_distinctions": [
+        "Concerns the represented existence or substance of an offer, not necessarily the act of communicating it or the offer's full terms."
+      ],
+      "evidence_context_ids": [
+        "event:13fb90a88abf51b9beee5f5c507508a0",
+        "event:a015ad0d09a1559aa0550e999ad7a073",
+        "event:fcb3550ea8945cf9841f67aa5e000e94"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::offer_claim::"
+    },
+    {
+      "definition_id": "event_type::offer_communication::",
+      "semantic_class": "event_type",
+      "raw_label": "offer_communication",
+      "definition": "Communication of an offer or proposed arrangement to another person, including a spoken cancellation proposal or an offer letter being provided; acceptance or completion is not implied.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "I could cancel the subscriptions if I paid them $199.00 to cancel the account",
+        "letter of offer with contract to be signed"
+      ],
+      "near_miss_distinctions": [
+        "Unlike offer_content or offer_terms, this focuses on conveying the offer rather than its particulars; it does not establish acceptance."
+      ],
+      "evidence_context_ids": [
+        "event:4c078faeeda95bf8ae33b1d882a3e719",
+        "event:5ae55fbe2cb15d86b718e8fc264f2d6f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::offer_communication::"
+    },
+    {
+      "definition_id": "event_type::offer_content::",
+      "semantic_class": "event_type",
+      "raw_label": "offer_content",
+      "definition": "The proposition expressed as an offer, here that items are free while the customer pays shipping.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "everything is free, you just pay shipping."
+      ],
+      "near_miss_distinctions": [
+        "Focuses on what the offer proposes, rather than an act of making or transmitting the offer."
+      ],
+      "evidence_context_ids": [
+        "event:b49cda52c31b55ea958be0f52567aba3"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::offer_content::"
+    },
+    {
+      "definition_id": "event_type::offer_nonacceptance::",
+      "semantic_class": "event_type",
+      "raw_label": "offer_nonacceptance",
+      "definition": "A person's stated nonacceptance of an offer; the instance does not specify a communicated rejection beyond saying it was not accepted.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "I never accepted the offer"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from an explicit offer_rejection, which is a response expressing that an offer is declined or unacceptable."
+      ],
+      "evidence_context_ids": [
+        "event:f20f396fe1905542aceb1ec04a20dc30"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::offer_nonacceptance::"
+    },
+    {
+      "definition_id": "event_type::offer_of_assistance::",
+      "semantic_class": "event_type",
+      "raw_label": "offer_of_assistance",
+      "definition": "An expression of readiness or availability to help someone.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "we are here to help"
+      ],
+      "near_miss_distinctions": [
+        "The instance expresses general availability to help, not a specific completed assistance action."
+      ],
+      "evidence_context_ids": [
+        "event:ee9c5f66f9f35eb4a6b27e593b5d631f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::offer_of_assistance::"
+    },
+    {
+      "definition_id": "event_type::offer_or_commitment::",
+      "semantic_class": "event_type",
+      "raw_label": "offer_or_commitment",
+      "definition": "A statement that someone would provide help in the future, ambiguous between an offer and a commitment; performance is not established.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "They would help me fill it out."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a completed assistance event, this is only a prospective statement; the context does not resolve whether it is an offer or firm commitment."
+      ],
+      "evidence_context_ids": [
+        "event:288fed8190fa56c9a797ea66bca3f5ec"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::offer_or_commitment::"
+    },
+    {
+      "definition_id": "event_type::offer_rejection::",
+      "semantic_class": "event_type",
+      "raw_label": "offer_rejection",
+      "definition": "A response declining an offer or saying that its proposal is unacceptable or unsatisfactory.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "I responded that that is not acceptable",
+        "which I declined",
+        "They offered 25% refund, which I said was not satisfactory."
+      ],
+      "near_miss_distinctions": [
+        "Unlike offer_nonacceptance, this label is supported by an expressed response rejecting or criticizing the offer."
+      ],
+      "evidence_context_ids": [
+        "event:ab4cec94728b5ab388960233c77ae917",
+        "event:1c963608840a593a8628dd2db5cdaa6d",
+        "event:a2a2eed6e52d503cb6061f2a61444db2"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::offer_rejection::"
+    },
+    {
+      "definition_id": "event_type::offer_terms::",
+      "semantic_class": "event_type",
+      "raw_label": "offer_terms",
+      "definition": "Terms or conditions stated as part of an offer, such as costs, discounts, limits, or the amount offered.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "without tracing was 9.99; if I wanted tracking would have cost extra",
+        "Use coupon \"GET100CNS\" and you'll get 100% off at checkout; offer valid until this month or until 100 cases are given away",
+        "a offer of double the amount I paid for it"
+      ],
+      "near_miss_distinctions": [
+        "Unlike offer_content, which captures the proposition generally, this label emphasizes specific stated conditions, limits, or amounts."
+      ],
+      "evidence_context_ids": [
+        "event:c7d11441c996589a9557ef05b082c1a2",
+        "event:4eca7667304a5ce7afdf500fd40c67cc",
+        "event:024064f5069550bab3f4f6353869c26b"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::offer_terms::"
+    },
+    {
+      "definition_id": "event_type::offer_to_provide_documents::",
+      "semantic_class": "event_type",
+      "raw_label": "offer_to_provide_documents",
+      "definition": "An offer to supply documents if another person needs them; actual provision is not implied.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "i have all the pdf files if you need them"
+      ],
+      "near_miss_distinctions": [
+        "Specific to offering documents, rather than information or assistance generally."
+      ],
+      "evidence_context_ids": [
+        "event:e76ea56bf55a546eb27116386b309f3c"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::offer_to_provide_documents::"
+    },
+    {
+      "definition_id": "event_type::offer_to_provide_information::",
+      "semantic_class": "event_type",
+      "raw_label": "offer_to_provide_information",
+      "definition": "A stated readiness to supply information and documentation needed by another person; the materials need not have been supplied.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "am ready to provide all information and Documentation needed"
+      ],
+      "near_miss_distinctions": [
+        "Unlike an actual information-provision event, this records an offer or readiness only."
+      ],
+      "evidence_context_ids": [
+        "event:8a0d543cd9cc51b08b6330c1f2e70107"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::offer_to_provide_information::"
+    },
+    {
+      "definition_id": "event_type::offer_to_remove_number::",
+      "semantic_class": "event_type",
+      "raw_label": "offer_to_remove_number",
+      "definition": "An offer to remove someone's phone number from a contact or contact record; removal itself is not established.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "She offered to remove my number from the contact."
+      ],
+      "near_miss_distinctions": [
+        "Distinguish the proposal to remove a number from completed removal."
+      ],
+      "evidence_context_ids": [
+        "event:1a03681f09995611b6d99973228d5fbb"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::offer_to_remove_number::"
+    },
+    {
+      "definition_id": "event_type::offer_transmission::",
+      "semantic_class": "event_type",
+      "raw_label": "offer_transmission",
+      "definition": "Sending an offer to another person, here an offer concerning a time share; details of the transmission method are not specified beyond sending.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "He then sent me a offer of double the amount I paid for it."
+      ],
+      "near_miss_distinctions": [
+        "Focuses on the offer being sent, not just the offer's terms or its acceptance."
+      ],
+      "evidence_context_ids": [
+        "event:fdd38888b59954c0b735403f7a547814"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::offer_transmission::"
+    },
+    {
+      "definition_id": "event_type::offered_benefits_and_work_arrangements::",
+      "semantic_class": "event_type",
+      "raw_label": "offered_benefits_and_work_arrangements",
+      "definition": "Description of benefits and work arrangements included in an offer, such as remote or office work and travel reimbursement.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "There is a benefit package included, option to work remotely or at an office and reimbursement for any travel."
+      ],
+      "near_miss_distinctions": [
+        "Unlike offered_compensation, this concerns benefits and work arrangements rather than pay."
+      ],
+      "evidence_context_ids": [
+        "event:66edcbefcfc45cbdbdf1a1efe92d616e"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::offered_benefits_and_work_arrangements::"
+    },
+    {
+      "definition_id": "event_type::offered_compensation::",
+      "semantic_class": "event_type",
+      "raw_label": "offered_compensation",
+      "definition": "Compensation stated as part of an offer, including salary, commissions, and bonuses.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "4300 base salary every two weeks plus commissions and bonuses."
+      ],
+      "near_miss_distinctions": [
+        "Unlike offered_benefits_and_work_arrangements, this is limited to monetary compensation."
+      ],
+      "evidence_context_ids": [
+        "event:00067a7288ab565f9a892be825def497"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::offered_compensation::"
+    },
+    {
+      "definition_id": "event_type::office_call::",
+      "semantic_class": "event_type",
+      "raw_label": "office_call",
+      "definition": "A telephone call made to an office, in this instance to arrange payment by phone.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "We called the office"
+      ],
+      "near_miss_distinctions": [
+        "The label concerns contacting an office, not establishing or setting up an office."
+      ],
+      "evidence_context_ids": [
+        "event:6e126dcc3cea5c818f956e919595a6e1"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::office_call::"
+    },
+    {
+      "definition_id": "event_type::office_establishment::",
+      "semantic_class": "event_type",
+      "raw_label": "office_establishment",
+      "definition": "A stated future plan or commitment to set up a new office in a location; the context does not report that setup as completed.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "the company will be setting up a new office in your location within the first six month of your employment with the company"
+      ],
+      "near_miss_distinctions": [
+        "Unlike office_setup_help, this concerns the office being established, not a person being asked to assist with setup."
+      ],
+      "evidence_context_ids": [
+        "event:7b07ac05b0b05ad79aeae7c475c4c034"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::office_establishment::"
+    },
+    {
+      "definition_id": "event_type::office_setup_help::",
+      "semantic_class": "event_type",
+      "raw_label": "office_setup_help",
+      "definition": "A request or question about whether someone would help set up a new office; the help is not reported as performed.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "they asked me if I wanted to help set up the new office"
+      ],
+      "near_miss_distinctions": [
+        "Unlike office_establishment, this concerns requested assistance with setup, not the future establishment itself."
+      ],
+      "evidence_context_ids": [
+        "event:f81414d4a6fc51d9afea6836098b869f"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::office_setup_help::"
+    },
+    {
+      "definition_id": "event_type::officers_approaching_proposition::",
+      "semantic_class": "event_type",
+      "raw_label": "officers_approaching_proposition",
+      "definition": "The content of a reported proposition that federal officers were on their way to handcuff someone; the proposition is not independently verified.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "federal officers were on the way to handcuff me"
+      ],
+      "near_miss_distinctions": [
+        "This captures the proposition's content, whereas officers_on_the_way_claim explicitly describes someone making the claim."
+      ],
+      "evidence_context_ids": [
+        "event:da87143c378b5a50bd8c88c20898a44c"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::officers_approaching_proposition::"
+    },
+    {
+      "definition_id": "event_type::officers_on_the_way_claim::",
+      "semantic_class": "event_type",
+      "raw_label": "officers_on_the_way_claim",
+      "definition": "A person's claim that federal officers were on their way to handcuff the narrator; the claim is not established as fact.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "She Claimed federal officers were on the way to handcuff me"
+      ],
+      "near_miss_distinctions": [
+        "Unlike officers_approaching_proposition, this explicitly includes the act of making the claim."
+      ],
+      "evidence_context_ids": [
+        "event:adbd693408a05d14a501032c21a848fe"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::officers_on_the_way_claim::"
+    },
+    {
+      "definition_id": "event_type::omission::",
+      "semantic_class": "event_type",
+      "raw_label": "omission",
+      "definition": "A reported absence of expected information or mention in a communication or advertisement.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "They make no mention of the Craigslist ad",
+        "do not say what credit card company they are from",
+        "nor was there any mention of auto shipment in RR's ad."
+      ],
+      "near_miss_distinctions": [
+        "Records an absence of mention, not an explicit denial or a claim that the omitted information is false."
+      ],
+      "evidence_context_ids": [
+        "event:1328cbe4cb9d55ada5d38d2e81121058",
+        "event:810086ea74375fceaa87c086ae7c9174",
+        "event:3867d47d71c054eab802f3ebb720fa28"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::omission::"
+    },
+    {
+      "definition_id": "event_type::onboarding_instructions::",
+      "semantic_class": "event_type",
+      "raw_label": "onboarding_instructions",
+      "definition": "Directions or instructional messages guiding someone to use an online onboarding system or its tutorials.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "they sent me several emails and texts... giving me directions to Watch Tutorials on How to Use Their Online Onboarding System"
+      ],
+      "near_miss_distinctions": [
+        "This label concerns guidance about onboarding, not merely sending messages or completing onboarding."
+      ],
+      "evidence_context_ids": [
+        "event:9926b74748385bc280db92a6cb02eaf2"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::onboarding_instructions::"
+    },
+    {
+      "definition_id": "event_type::ongoing_issue::",
+      "semantic_class": "event_type",
+      "raw_label": "ongoing_issue",
+      "definition": "A problem or issue reported as continuing over a period of time.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "I have been dealing with this issue since November"
+      ],
+      "near_miss_distinctions": [
+        "The excerpt indicates continuation but does not establish the issue's precise nature or start year."
+      ],
+      "evidence_context_ids": [
+        "event:01ac47f34760517487a780d954b82b6e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::ongoing_issue::"
+    },
+    {
+      "definition_id": "event_type::online class direction::",
+      "semantic_class": "event_type",
+      "raw_label": "online class direction",
+      "definition": "A reference to a website or destination where a consumer is sent to complete an online class.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "where they send you to do the online class"
+      ],
+      "near_miss_distinctions": [
+        "The context identifies a destination or direction, not evidence that the class was completed."
+      ],
+      "evidence_context_ids": [
+        "event:712b767e9ee35711876a47c61e0bef55"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::online class direction::"
+    },
+    {
+      "definition_id": "event_type::online_account_review::",
+      "semantic_class": "event_type",
+      "raw_label": "online_account_review",
+      "definition": "Reviewing an account online, here while also checking a phone screen.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "at the same time I was reviewing my account on line with Center Point Energy"
+      ],
+      "near_miss_distinctions": [
+        "More specific than a general online search: the object reviewed is an account."
+      ],
+      "evidence_context_ids": [
+        "event:1b2b4b25b6245e88a12cefc38a3949d9"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::online_account_review::"
+    },
+    {
+      "definition_id": "event_type::online_check::",
+      "semantic_class": "event_type",
+      "raw_label": "online_check",
+      "definition": "Checking information online about a company or its website.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "after checking online"
+      ],
+      "near_miss_distinctions": [
+        "The evidence is general and does not specify particular information sought or a more extensive research process."
+      ],
+      "evidence_context_ids": [
+        "event:38d3a3bfc9155fee9cd9a6d3e05436bd"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::online_check::"
+    },
+    {
+      "definition_id": "event_type::online_content_posting::",
+      "semantic_class": "event_type",
+      "raw_label": "online_content_posting",
+      "definition": "Making content available by posting it online, here a curriculum reportedly posted on GitHub for free.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "the same curriculum posted on GitHub.com for FREE"
+      ],
+      "near_miss_distinctions": [
+        "Unlike online_publication, the context does not characterize the posted material as a report or publication about someone."
+      ],
+      "evidence_context_ids": [
+        "event:f02caf03697f590c95466764bf8f28b2"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::online_content_posting::"
+    },
+    {
+      "definition_id": "event_type::online_information::",
+      "semantic_class": "event_type",
+      "raw_label": "online_information",
+      "definition": "Information encountered or reported as available online; the instance gives a factual location statement without specifying the search action.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "online it is in Paupau, New Guinia"
+      ],
+      "near_miss_distinctions": [
+        "Unlike online_information_viewing, it does not explicitly describe the person viewing or finding the information."
+      ],
+      "evidence_context_ids": [
+        "event:07a1f516a3535f54a2a36f7c3f7a6466"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::online_information::"
+    },
+    {
+      "definition_id": "event_type::online_information_viewing::",
+      "semantic_class": "event_type",
+      "raw_label": "online_information_viewing",
+      "definition": "Going online and viewing information, here about reported scams and the Better Business Bureau's awareness.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "when I went online I saw that people were getting scammed and the Better Business Bureau is aware of it."
+      ],
+      "near_miss_distinctions": [
+        "Unlike online_information, this explicitly includes a person viewing information online."
+      ],
+      "evidence_context_ids": [
+        "event:5058038bad145adaa39cb823a81342f1"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::online_information_viewing::"
+    },
+    {
+      "definition_id": "event_type::online_interview::",
+      "semantic_class": "event_type",
+      "raw_label": "online_interview",
+      "definition": "An interview conducted online, including interview and personal questions in the observed case.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Benz conducted this 2 hour online interview asking basic interview questions but also personal questions"
+      ],
+      "near_miss_distinctions": [
+        "The online medium is specified; the example does not establish the interview's legitimacy or outcome."
+      ],
+      "evidence_context_ids": [
+        "event:588b0e1d5f175193ae93ad97453d8c64"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::online_interview::"
+    },
+    {
+      "definition_id": "event_type::online_listing::",
+      "semantic_class": "event_type",
+      "raw_label": "online_listing",
+      "definition": "An online listing advertising or describing something, here Bengal kittens offered for adoption and described as fostered.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "a completely different listing on Craigslist about \"adopting\" out Bengal kittens"
+      ],
+      "near_miss_distinctions": [
+        "Refers to the listing itself and its content, not the act of encountering or finding a listing."
+      ],
+      "evidence_context_ids": [
+        "event:32ac5ca1292f53df88a03eed3d879f00"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::online_listing::"
+    },
+    {
+      "definition_id": "event_type::online_listing_encounter::",
+      "semantic_class": "event_type",
+      "raw_label": "online_listing_encounter",
+      "definition": "Finding or encountering an item online, here a puppy; the exact listing format is not specified.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "We found a puppy on line"
+      ],
+      "near_miss_distinctions": [
+        "Unlike online_listing, this captures the finder's encounter rather than the listing's creation or content."
+      ],
+      "evidence_context_ids": [
+        "event:38e3a3036fea5b0d85c7c77ac483620d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::online_listing_encounter::"
+    },
+    {
+      "definition_id": "event_type::online_lookup::",
+      "semantic_class": "event_type",
+      "raw_label": "online_lookup",
+      "definition": "Looking up a particular person, phone number, or organization online.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Looked up his phone number on line",
+        "Also looked up the bank he is using SunTrust"
+      ],
+      "near_miss_distinctions": [
+        "More targeted than a general online_search, with a specific lookup object in each instance."
+      ],
+      "evidence_context_ids": [
+        "event:9ffdc63215285e92a7a350c141d7cee2",
+        "event:bbbd811d926255caa40a7fc2a5284658"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::online_lookup::"
+    },
+    {
+      "definition_id": "event_type::online_order::",
+      "semantic_class": "event_type",
+      "raw_label": "online_order",
+      "definition": "An order described as potentially having been made online; the example presents a possibility and does not establish an actual order.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "a family member could have made an order online"
+      ],
+      "near_miss_distinctions": [
+        "Unlike order, this is hypothetical and specifically online; no completed transaction is asserted."
+      ],
+      "evidence_context_ids": [
+        "event:9809b8f80ba659ad8d544c4c050a7b8f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::online_order::"
+    },
+    {
+      "definition_id": "event_type::online_publication::",
+      "semantic_class": "event_type",
+      "raw_label": "online_publication",
+      "definition": "Publishing reports online, here reports characterized by the narrator as false and directed against named people.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "He even published false reports online against me and Minsoo"
+      ],
+      "near_miss_distinctions": [
+        "Unlike online_content_posting, this example specifically concerns reports published about people."
+      ],
+      "evidence_context_ids": [
+        "event:288cc6504e91560787db267bec629574"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::online_publication::"
+    },
+    {
+      "definition_id": "event_type::online_research::",
+      "semantic_class": "event_type",
+      "raw_label": "online_research",
+      "definition": "Researching a subject online, here a phone number, with the narrator reporting what search results indicated.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "I did further research on the phone number which all kept coming back as scams."
+      ],
+      "near_miss_distinctions": [
+        "More sustained or investigative in framing than a simple online_lookup, though the evidence is limited to one example."
+      ],
+      "evidence_context_ids": [
+        "event:ee6bdc8576605366833b2b26638dfc43"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::online_research::"
+    },
+    {
+      "definition_id": "event_type::online_search::",
+      "semantic_class": "event_type",
+      "raw_label": "online_search",
+      "definition": "Searching or looking online for information, a service, an item, or a business; the search may succeed or fail.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "I went on the internet to see about a loan",
+        "I went online to try to find out where my package was",
+        "I found Troy's Florist online",
+        "I couldn't find anything online about them",
+        "I look online",
+        "googled the company and gift card balance",
+        "I went online to see if anyone else had reported allergies",
+        "When we did look online didn't find anything for Postedjobs Inc"
+      ],
+      "near_miss_distinctions": [
+        "Unlike online_lookup, the examples cover broader information-seeking rather than only looking up a specific identifier or entity."
+      ],
+      "evidence_context_ids": [
+        "event:33265335c10a592380c3b7f959df5c77",
+        "event:0e56920aec6c5e9086f5e444a124a7e9",
+        "event:d3f195396a5e5b098ce36179c4c9de21",
+        "event:5e521e1446405e499bfe1b3c712a6d36",
+        "event:df22ec3ee8255852ae9fc888918b048f",
+        "event:36bc6c28a7b053b4ba708baf56ae4831",
+        "event:8153e7e516dd5ce9ba050c749700eb70",
+        "event:62a481157cac5b01b8fdeef0a965dc2e"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::online_search::"
+    },
+    {
+      "definition_id": "event_type::open_email::",
+      "semantic_class": "event_type",
+      "raw_label": "open_email",
+      "definition": "Opening an email is referenced as something the narrator is not doing; the instance records intended non-opening rather than a completed opening.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "I am saving the email not opening it up"
+      ],
+      "near_miss_distinctions": [
+        "Unlike opening, this instance explicitly says the email was not opened."
+      ],
+      "evidence_context_ids": [
+        "event:441839f7f4185761bab6e60fa9a4c4dc"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::open_email::"
+    },
+    {
+      "definition_id": "event_type::open_link::",
+      "semantic_class": "event_type",
+      "raw_label": "open_link",
+      "definition": "An instruction to open a link after copying it into a browser; execution is not reported.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "copy it into your Safari browser and open it"
+      ],
+      "near_miss_distinctions": [
+        "This is an instruction, not evidence that the link was opened."
+      ],
+      "evidence_context_ids": [
+        "event:fbd921cc8b405c5a9e8e903aa2db2f21"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::open_link::"
+    },
+    {
+      "definition_id": "event_type::opening::",
+      "semantic_class": "event_type",
+      "raw_label": "opening",
+      "definition": "Opening an object or package, whether reported as completed or described as a task in a proposed process; the object varies across instances.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Opened it up",
+        "You open the packages",
+        "When I opened it",
+        "When I opened what I thought was a survey"
+      ],
+      "near_miss_distinctions": [
+        "The examples differ in whether opening actually occurred and in the object opened; do not infer one specific object or completion status."
+      ],
+      "evidence_context_ids": [
+        "event:7a5aefb25be75ea6959530b6e58bbd5a",
+        "event:bec386d574435254b534427ecd6eccad",
+        "event:22629b3ce2375303ad45a34a73372fcd",
+        "event:9ec83d71d66e5ffbbcce7e6f16a7b974"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::opening::"
+    },
+    {
+      "definition_id": "event_type::opening_bank_account::",
+      "semantic_class": "event_type",
+      "raw_label": "opening_bank_account",
+      "definition": "Opening a bank account for another person, as reported by the narrator.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "they opened a bank account for me"
+      ],
+      "near_miss_distinctions": [
+        "Specific to creating a bank account, not opening a physical item or accessing an existing account."
+      ],
+      "evidence_context_ids": [
+        "event:198b1a4e96db5a81b87d58c7d62dcf0c"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::opening_bank_account::"
+    },
+    {
+      "definition_id": "event_type::opinion::",
+      "semantic_class": "event_type",
+      "raw_label": "opinion",
+      "definition": "An expressed personal assessment or view, here that a situation was beginning to sound like a scam.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "This to me, is starting to sound like a SCAM."
+      ],
+      "near_miss_distinctions": [
+        "This is an evaluative view, not an established finding that the situation is a scam."
+      ],
+      "evidence_context_ids": [
+        "event:91c6979eb1595f4d848fa25f9c31dd66"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::opinion::"
+    },
+    {
+      "definition_id": "event_type::opportunity::",
+      "semantic_class": "event_type",
+      "raw_label": "opportunity",
+      "definition": "A work opportunity described to someone, here work as a secret surveyor.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "about an opportunity to work as a secret surveyor"
+      ],
+      "near_miss_distinctions": [
+        "Unlike opportunity_assessment, this identifies the opportunity rather than evaluating its appeal."
+      ],
+      "evidence_context_ids": [
+        "event:46eb27a4a9ac52978d78ddc3c7138545"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::opportunity::"
+    },
+    {
+      "definition_id": "event_type::opportunity_assessment::",
+      "semantic_class": "event_type",
+      "raw_label": "opportunity_assessment",
+      "definition": "A tentative evaluation of an opportunity's appeal or quality.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "could be a cool chill opportunity"
+      ],
+      "near_miss_distinctions": [
+        "The wording is hypothetical and does not assert that the opportunity actually is appealing."
+      ],
+      "evidence_context_ids": [
+        "event:9cd1aaef6c695a14b53030e0b54cce35"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::opportunity_assessment::"
+    },
+    {
+      "definition_id": "event_type::opportunity_observation::",
+      "semantic_class": "event_type",
+      "raw_label": "opportunity_observation",
+      "definition": "Noticing or seeing an opportunity, here an opportunity to earn money as a secret shopper through LinkedIn.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Through Linkedin I saw an opportunity to make money as a secret shopper."
+      ],
+      "near_miss_distinctions": [
+        "Captures encountering or noticing an opportunity, not necessarily someone pitching it directly."
+      ],
+      "evidence_context_ids": [
+        "event:38461be4731e5f21bd54b9a73922d811"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::opportunity_observation::"
+    },
+    {
+      "definition_id": "event_type::opportunity_offer::",
+      "semantic_class": "event_type",
+      "raw_label": "opportunity_offer",
+      "definition": "A speaker's communication of an online work opportunity to another person.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "I'm calling about an online opportunity"
+      ],
+      "near_miss_distinctions": [
+        "The instance indicates an opportunity-related communication but gives little detail about its terms or whether it was a formal offer."
+      ],
+      "evidence_context_ids": [
+        "event:9c09691d43e15dd48671b6609cac512c"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::opportunity_offer::"
+    },
+    {
+      "definition_id": "event_type::opportunity_pitch::",
+      "semantic_class": "event_type",
+      "raw_label": "opportunity_pitch",
+      "definition": "A caller's presentation of an online opportunity to work with Amazon.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "I'm calling about an online opportunity working with Amazon"
+      ],
+      "near_miss_distinctions": [
+        "The example is a caller's pitch; it does not establish the opportunity's legitimacy or terms."
+      ],
+      "evidence_context_ids": [
+        "event:df485bfa68d75bd08803d1e9023b00c9"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::opportunity_pitch::"
+    },
+    {
+      "definition_id": "event_type::opportunity_presentation::",
+      "semantic_class": "event_type",
+      "raw_label": "opportunity_presentation",
+      "definition": "Presenting a call as concerning an online work opportunity involving Amazon.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "I'm calling about an online opportunity working with Amazon"
+      ],
+      "near_miss_distinctions": [
+        "The single example closely overlaps opportunity_pitch; the context does not reveal a reliable distinction beyond presenting the call's subject."
+      ],
+      "evidence_context_ids": [
+        "event:e6fc4b415cb855c3ad5d7516088b0c20"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::opportunity_presentation::"
+    },
+    {
+      "definition_id": "event_type::option_offered::",
+      "semantic_class": "event_type",
+      "raw_label": "option_offered",
+      "definition": "Providing someone with alternatives to choose from, here staying on a call for support or calling back.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "I was given an option of staying on the line for support or calling them back."
+      ],
+      "near_miss_distinctions": [
+        "Concerns alternatives made available, not whether the recipient selected or used one."
+      ],
+      "evidence_context_ids": [
+        "event:823bf7b1e3fc5c43884ff0ba4942b2f6"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::option_offered::"
+    },
+    {
+      "definition_id": "event_type::option_unavailable::",
+      "semantic_class": "event_type",
+      "raw_label": "option_unavailable",
+      "definition": "A person noticing that a particular option is not available, here cancellation through PayPal.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "the option was unavailable"
+      ],
+      "near_miss_distinctions": [
+        "Records lack of availability, not a choice to decline or an attempt that succeeded."
+      ],
+      "evidence_context_ids": [
+        "event:1b4f04f4389457eaa9432de1d8a1aa38"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::option_unavailable::"
+    },
+    {
+      "definition_id": "event_type::order confirmation content::",
+      "semantic_class": "event_type",
+      "raw_label": "order confirmation content",
+      "definition": "The content of emails representing a new order as confirmed; the narrative does not establish that a new order was actually placed.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "emails confirming a new order"
+      ],
+      "near_miss_distinctions": [
+        "Unlike order_confirmation, this concerns what emails said rather than receipt of a confirmation as an event."
+      ],
+      "evidence_context_ids": [
+        "event:f8ad31362e5059e0a4c6a902ea2d5541"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::order confirmation content::"
+    },
+    {
+      "definition_id": "event_type::order::",
+      "semantic_class": "event_type",
+      "raw_label": "order",
+      "definition": "Placing or referring to a purchase order for goods; instances include completed purchases and explicit statements that goods were not ordered.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "I ordered a quilt from US Good Gear",
+        "we ordered a pillow... Also we ordered 2 cat tags",
+        "I ordered a quilt",
+        "I ordered a medium sized, custom Pink Floyd t-shirt",
+        "a toner that you didn't order",
+        "I promptly ordered this quilt",
+        "multiple items which I didn't order",
+        "You order an item at a discounted rate."
+      ],
+      "near_miss_distinctions": [
+        "The examples vary between actual orders and negated or generic references to ordering; do not assume every instance asserts a completed purchase."
+      ],
+      "evidence_context_ids": [
+        "event:26d191e076a95a5f838c3ee93caf0e8e",
+        "event:0c867a5a247557c2a682693e64d43db9",
+        "event:252f72ab5848553e816fae0bfe3fbfc1",
+        "event:1368293897875245a4275b723e4447a9",
+        "event:916f6119c545534eab012f6806e1e38f",
+        "event:9afb5a1e6ac553cda4d9f4bcfaeefda8",
+        "event:e894e1bf57e75235b1f0bbb5bcb35e4df",
+        "event:95f24c64f45f553bbcc71c4949e884ce"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::order::"
+    },
+    {
+      "definition_id": "event_type::order_attempt::",
+      "semantic_class": "event_type",
+      "raw_label": "order_attempt",
+      "definition": "Trying to place an order without asserting that the order was completed.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "I was trying to order new bathing suits. One for me and one for my sister."
+      ],
+      "near_miss_distinctions": [
+        "Unlike order, this explicitly frames the purchase as an attempt."
+      ],
+      "evidence_context_ids": [
+        "event:2fa853d4d55550d5aa2532d4e571ec60"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::order_attempt::"
+    },
+    {
+      "definition_id": "event_type::order_cancellation::",
+      "semantic_class": "event_type",
+      "raw_label": "order_cancellation",
+      "definition": "Cancellation of an order, including a reported completed cancellation or a message stating cancellation will be processed or has occurred; the latter may be only reported content.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Your order cancellation will process today",
+        "had them cancelled my order",
+        "was told the order was cancelled"
+      ],
+      "near_miss_distinctions": [
+        "The examples differ between a customer's reported cancellation action and cancellation stated in a message; do not treat every notification as verified completion."
+      ],
+      "evidence_context_ids": [
+        "event:530bd815e2a958a5b09552dd1f7fa54a",
+        "event:6d05e72be34d5907a2f830cecaf3e702",
+        "event:f68a4ee61ffd57b9842a51c937d0bce8"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::order_cancellation::"
+    },
+    {
+      "definition_id": "event_type::order_card::",
+      "semantic_class": "event_type",
+      "raw_label": "order_card",
+      "definition": "An instruction or request for a recipient to order a blank ATM card; the context does not say the order was placed.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Order for a blank ATM card now"
+      ],
+      "near_miss_distinctions": [
+        "Unlike order, this is an imperative request rather than a reported purchase."
+      ],
+      "evidence_context_ids": [
+        "event:1b64d62d99f0542f82079090b668b87d"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::order_card::"
+    },
+    {
+      "definition_id": "event_type::order_completion_failure_claim::",
+      "semantic_class": "event_type",
+      "raw_label": "order_completion_failure_claim",
+      "definition": "A message's explanation that an order could not be completed because one or more items were out of stock.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "your order could not be completed; one or more items in your order were not in stock"
+      ],
+      "near_miss_distinctions": [
+        "This captures the message's stated failure and explanation, not independent verification of the cause."
+      ],
+      "evidence_context_ids": [
+        "event:06b57fbf1fb05208b1139590d27fcbc4"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::order_completion_failure_claim::"
+    },
+    {
+      "definition_id": "event_type::order_confirmation::",
+      "semantic_class": "event_type",
+      "raw_label": "order_confirmation",
+      "definition": "Receiving a confirmation of an order, through email or text and possibly with an order number.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "I received a confirmation email of my order with an order number attached",
+        "received a confirmation of the order then",
+        "Order number was sent via text to my husband",
+        "I received the order confirmation immediately from their site."
+      ],
+      "near_miss_distinctions": [
+        "Unlike order_confirmation_content, this label concerns a reported receipt or transmission of confirmation; it does not necessarily verify fulfillment."
+      ],
+      "evidence_context_ids": [
+        "event:3bceb9a244c157b98998bd1994414fbe",
+        "event:0203f75b50605b9abb1d9a18b4bbca83",
+        "event:10572e927edd54f6a239f68dd14b20d8",
+        "event:ad9b45f864be58f795049c490936df9f"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::order_confirmation::"
+    },
+    {
+      "definition_id": "event_type::order_confirmation_claim::",
+      "semantic_class": "event_type",
+      "raw_label": "order_confirmation_claim",
+      "definition": "A reported statement by another person that an order had been confirmed; confirmation is not independently verified.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "told me it was confirmed"
+      ],
+      "near_miss_distinctions": [
+        "Unlike order_confirmation, this explicitly attributes confirmation to another person's claim."
+      ],
+      "evidence_context_ids": [
+        "event:b67e8d844ea559b5956e4a5b4d72afdd"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::order_confirmation_claim::"
+    },
+    {
+      "definition_id": "event_type::order_confirmation_content::",
+      "semantic_class": "event_type",
+      "raw_label": "order_confirmation_content",
+      "definition": "The content of emails characterized as confirmations of the narrator's orders.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "I received email confirmations"
+      ],
+      "near_miss_distinctions": [
+        "This concerns what the emails represented, rather than the order itself or independently verified completion."
+      ],
+      "evidence_context_ids": [
+        "event:7f4af749de7a5dc7b42f5b8ea56e9dc7"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::order_confirmation_content::"
+    },
+    {
+      "definition_id": "event_type::order_handling::",
+      "semantic_class": "event_type",
+      "raw_label": "order_handling",
+      "definition": "A company's taking or handling a customer's order.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "the company that takes your order"
+      ],
+      "near_miss_distinctions": [
+        "The example is general and does not specify whether the order is placed, processed, or fulfilled."
+      ],
+      "evidence_context_ids": [
+        "event:2f03d4f147cf58d085df76875c69277b"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::order_handling::"
+    },
+    {
+      "definition_id": "event_type::order_lookup_attempt::",
+      "semantic_class": "event_type",
+      "raw_label": "order_lookup_attempt",
+      "definition": "An attempt to look up an order by returning to a receipt; success is not established.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "I tried going back to my receipt to look up my order"
+      ],
+      "near_miss_distinctions": [
+        "Unlike online_order, this is an attempt to retrieve order information, not to place an order."
+      ],
+      "evidence_context_ids": [
+        "event:8326a78fa9e55af7b264fc615595daed"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::order_lookup_attempt::"
+    },
+    {
+      "definition_id": "event_type::order_not_arrived::",
+      "semantic_class": "event_type",
+      "raw_label": "order_not_arrived",
+      "definition": "A report that an order had not arrived by the time it was checked or expected.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "when it didn’t arrived"
+      ],
+      "near_miss_distinctions": [
+        "Records non-arrival as of a point in time, not necessarily permanent loss."
+      ],
+      "evidence_context_ids": [
+        "event:a245a1d2d6b55741aa27563ebe371792"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::order_not_arrived::"
+    },
+    {
+      "definition_id": "event_type::order_not_found_claim::",
+      "semantic_class": "event_type",
+      "raw_label": "order_not_found_claim",
+      "definition": "A seller's reported claim that it cannot see or locate the narrator's order; the claim is not independently verified.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "They reply back, they don't see my order"
+      ],
+      "near_miss_distinctions": [
+        "Unlike order_not_arrived, this concerns the seller's access to or recognition of the order, not delivery status."
+      ],
+      "evidence_context_ids": [
+        "event:773a235120d75c83a1cbd9705c7f09a6"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::order_not_found_claim::"
+    },
+    {
+      "definition_id": "event_type::order_number_provided::",
+      "semantic_class": "event_type",
+      "raw_label": "order_number_provided",
+      "definition": "Providing an order number after submitting a purchase, as directed or requested.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "once I had submitted my purchase, which I did."
+      ],
+      "near_miss_distinctions": [
+        "The excerpt only indirectly supports provision and does not reproduce the order number itself."
+      ],
+      "evidence_context_ids": [
+        "event:ba99ab6d3e7057149361eb2492c9957d"
+      ],
+      "uncertainty": "high",
+      "context_key": "event_type::order_number_provided::"
+    },
+    {
+      "definition_id": "event_type::order_number_receipt::",
+      "semantic_class": "event_type",
+      "raw_label": "order_number_receipt",
+      "definition": "Receiving an order number associated with an order.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Received an order number"
+      ],
+      "near_miss_distinctions": [
+        "Unlike order_number_provided, this is receipt rather than giving an order number."
+      ],
+      "evidence_context_ids": [
+        "event:124bab20a422566aa92f6c96e435409b"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::order_number_receipt::"
+    },
+    {
+      "definition_id": "event_type::order_number_request::",
+      "semantic_class": "event_type",
+      "raw_label": "order_number_request",
+      "definition": "A request that someone provide an order number after submitting a purchase.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The scammer advised to give them the order number once I had submitted my purchase"
+      ],
+      "near_miss_distinctions": [
+        "Unlike order_number_provided, this is a request or instruction, not evidence that the number was supplied."
+      ],
+      "evidence_context_ids": [
+        "event:652985580a9f5c08a28c209e541d19b6"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::order_number_request::"
+    }
+  ]
+}

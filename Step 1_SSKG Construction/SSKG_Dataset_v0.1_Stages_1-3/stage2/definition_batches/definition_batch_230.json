@@ -1,0 +1,1724 @@
+{
+  "definitions": [
+    {
+      "definition_id": "semantic_role::related_payment::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "related_payment",
+      "definition": "The entity is a payment or payment-related matter associated with the event; the fragment suggests a payment date. The event is the source and the payment entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "my \"payment\" date"
+      ],
+      "near_miss_distinctions": [
+        "Narrowly concerns a payment associated with the event, not necessarily the amount or recipient."
+      ],
+      "evidence_context_ids": [
+        "edge:0a4c9f7df71c59128dcc3569217211fe"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::related_payment::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::related_product::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "related_product",
+      "definition": "The entity is a product associated with the event, here referenced in a fragment about a second item and its price. The event is the source and the product entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "both of the second $89.95"
+      ],
+      "near_miss_distinctions": [
+        "Distinguished from related_products only by the singular label; the evidence does not establish a reliable singular/plural distinction."
+      ],
+      "evidence_context_ids": [
+        "edge:06a907cbf8145a3da75b68fde22075ce",
+        "edge:7bd1ca60794659d6973c3dccd9ff5682"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::related_product::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::related_products::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "related_products",
+      "definition": "The entity comprises products associated with the event; the example concerns products the speaker did not want. The event is the source and the product entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "for products I did not want in the first place"
+      ],
+      "near_miss_distinctions": [
+        "The plural label suggests multiple products, but the single fragment is insufficient to establish a strict number distinction from related_product."
+      ],
+      "evidence_context_ids": [
+        "edge:a3bd4599eeb9573a8acb6d5e13f3bf50"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::related_products::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::related_service::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "related_service",
+      "definition": "The entity is a service associated with the event, including a service previously paid for or purchased. The event is the source and the service entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a service I had already paid for",
+        "for a service I had purchased"
+      ],
+      "near_miss_distinctions": [
+        "Identifies the associated service, not necessarily a payment event or service provider."
+      ],
+      "evidence_context_ids": [
+        "edge:1ef46b9daa8e5eceb26eab9eb6d87336",
+        "edge:d29da0f5715251418c66814dc509e769"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::related_service::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::related_site::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "related_site",
+      "definition": "The entity is a site associated with the event. The fragment identifies a confirmation email, so the exact site sense is not clear; the event is the source and the site entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "confirmation email"
+      ],
+      "near_miss_distinctions": [
+        "Do not assume this is specifically a website: the available fragment does not identify what kind of site is meant."
+      ],
+      "evidence_context_ids": [
+        "edge:9bfef813267f55499d8c5421fbfbf4e4"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::related_site::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::related_subscription::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "related_subscription",
+      "definition": "The entity is a subscription associated with the event, in a context where an attempted charge is mentioned. The event is the source and the subscription entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "for a subscription n tried charging me"
+      ],
+      "near_miss_distinctions": [
+        "The subscription is the associated entity; the label does not itself specify a successful payment or charge."
+      ],
+      "evidence_context_ids": [
+        "edge:bc2c972d4b215aa5af07c6b9877a67ac"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::related_subscription::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::related_tickets::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "related_tickets",
+      "definition": "The entity is one or more support tickets associated with the event, in a context mentioning no response. The event is the source and the ticket entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "support tickets but NO response at all"
+      ],
+      "near_miss_distinctions": [
+        "Names the tickets, not the response or the party responsible for responding."
+      ],
+      "evidence_context_ids": [
+        "edge:e9494c70ec365b6aa43834e2e5bdf7e9"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::related_tickets::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::related_transaction::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "related_transaction",
+      "definition": "The entity is a transaction associated with the event; the fragment refers to getting money back. The event is the source and the transaction entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "my money back"
+      ],
+      "near_miss_distinctions": [
+        "The fragment may refer to a refund or its transaction, but does not specify which transaction details are represented."
+      ],
+      "evidence_context_ids": [
+        "edge:d598ed1ef6235fb8903753122c74d3a9"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::related_transaction::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::related_transfer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "related_transfer",
+      "definition": "The entity is a transfer associated with the event; the evidence only mentions a stated 30-minute duration and does not make the transfer sense explicit. The event is the source and the transfer entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I was told that it would take 30 minutes."
+      ],
+      "near_miss_distinctions": [
+        "Do not infer the transfer's type or direction from the duration fragment."
+      ],
+      "evidence_context_ids": [
+        "edge:8dbe389805845c2986ea63e2261f264e"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::related_transfer::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::related_website::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "related_website",
+      "definition": "The entity is a website associated with the event, such as a website from which an email or other item came. The event is the source and the website entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Received an email with order# 1969",
+        "from this website"
+      ],
+      "near_miss_distinctions": [
+        "The evidence links a website to the event but does not establish that every associated website is the event's origin."
+      ],
+      "evidence_context_ids": [
+        "edge:82e3eb0a582851279bffd4779f0b0e5d",
+        "edge:c87a46da7c485564beb2732ec6f9dbb7",
+        "edge:ea88958adff8579a8f6ecf91d2a1c2e8"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::related_website::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::release_code::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "release_code",
+      "definition": "The entity is a release code associated with the event, represented by a code value. The event is the source and the code entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Release code: 52116534"
+      ],
+      "near_miss_distinctions": [
+        "A code associated with the event, not necessarily an order number or other identifier."
+      ],
+      "evidence_context_ids": [
+        "edge:620e2da11a395fdaa94a460a378847d2"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::release_code::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::relevant_cost::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "relevant_cost",
+      "definition": "The entity is a cost relevant to the event; the example concerns expensive shipping. The event is the source and the cost entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "shipping  which is  so expensive  that is not worth it"
+      ],
+      "near_miss_distinctions": [
+        "Refers to a relevant cost, not necessarily the overall price of a product or service."
+      ],
+      "evidence_context_ids": [
+        "edge:4ec32a6ce8435191ae5b909f3bb3b62d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::relevant_cost::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::relevant_device::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "relevant_device",
+      "definition": "The entity is a device relevant to the event, although the fragment only says \"move any further\" and does not identify a device. The event is the source and the device entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "move any further"
+      ],
+      "near_miss_distinctions": [
+        "The available text does not establish what device is involved or how it relates to the event."
+      ],
+      "evidence_context_ids": [
+        "edge:ff15f74cc38658d5b771390d74d397d8"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::relevant_device::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::relevant_measure::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "relevant_measure",
+      "definition": "The entity is a measure relevant to the event; the example mentions KWH values. The event is the source and the measure entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the KWH's didn't matter"
+      ],
+      "near_miss_distinctions": [
+        "The fragment does not specify whether the measure is a quantity, reading, or unit beyond the KWH reference."
+      ],
+      "evidence_context_ids": [
+        "edge:a9c3ae643fb45b9eab291fbfe7e10f54"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::relevant_measure::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::relevant_organization::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "relevant_organization",
+      "definition": "The entity is an organization relevant to the event; the evidence refers to a company. The event is the source and the organization entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "with said company"
+      ],
+      "near_miss_distinctions": [
+        "The organization is relevant to the event but is not necessarily its agent or recipient."
+      ],
+      "evidence_context_ids": [
+        "edge:62f08d7fe0a85856aaaab4103c938a9b"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::relevant_organization::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::relevant_payment::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "relevant_payment",
+      "definition": "The entity is a payment relevant to the event; the fragment refers to cash. The event is the source and the payment entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "that cash"
+      ],
+      "near_miss_distinctions": [
+        "The fragment does not establish whether the cash is a payment, amount, or payment method; keep the role to relevant payment-related entity."
+      ],
+      "evidence_context_ids": [
+        "edge:7abe35c51013506fa78c02338919f9e2"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::relevant_payment::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::relevant_service_area::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "relevant_service_area",
+      "definition": "The entity is an area relevant to the event, described as portions of a yard and areas around a house. The event is the source and the area entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "very small back yard and side strip by the house and small area on front of the house"
+      ],
+      "near_miss_distinctions": [
+        "Identifies a relevant physical area, not necessarily a geographic service region."
+      ],
+      "evidence_context_ids": [
+        "edge:a81f3a86436b56adb1078ec28818bf9d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::relevant_service_area::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::remainder_of::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "remainder_of",
+      "definition": "The entity is the whole or item of which something is the remainder in the event; the example specifies the remainder of a check. The event is the source and the entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the remainder of the check"
+      ],
+      "near_miss_distinctions": [
+        "Relates the remainder to its whole, rather than simply identifying remaining money."
+      ],
+      "evidence_context_ids": [
+        "edge:17f3f71556cc509a9989c4af86a1ed5d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::remainder_of::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::remaining_money::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "remaining_money",
+      "definition": "The entity is money remaining in connection with the event. The event is the source and the money entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "with the rest of the money"
+      ],
+      "near_miss_distinctions": [
+        "Concerns money that remains, rather than the whole of which some other item is a remainder."
+      ],
+      "evidence_context_ids": [
+        "edge:9de4407230dc5d55bc7c0c06402d2f7e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::remaining_money::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::remembered_content::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "remembered_content",
+      "definition": "The entity is content recalled in connection with the event; the example recalls ordering advertising services in the Yellow Pages USA. The event is the source and the content entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "ordering their services for advertising in the yellow pages usa"
+      ],
+      "near_miss_distinctions": [
+        "This is recalled content, not necessarily a document or a current order."
+      ],
+      "evidence_context_ids": [
+        "edge:d33dbd397c6e5fbb852bf0e54aed7e87"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::remembered_content::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::removed_information_associated_with::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "removed_information_associated_with",
+      "definition": "The entity is information removed in connection with the event; the example refers to removing a named company's information. The event is the source and the information entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "removing Secure4sure's info"
+      ],
+      "near_miss_distinctions": [
+        "Identifies the removed information, not the remover or the party that removed it."
+      ],
+      "evidence_context_ids": [
+        "edge:e610f3052ac852198407ba1b1a62121d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::removed_information_associated_with::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::removed_invoice::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "removed_invoice",
+      "definition": "The entity is an invoice removed in connection with the event; the evidence contains a misspelled reference to an invoice. The event is the source and the invoice entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the envoice"
+      ],
+      "near_miss_distinctions": [
+        "The fragment is short and misspelled; it does not clarify how or by whom the invoice was removed."
+      ],
+      "evidence_context_ids": [
+        "edge:39bc0cae4871595a86feaf2320b67a38"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::removed_invoice::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::removed_label::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "removed_label",
+      "definition": "The entity is a label removed in connection with the event; the example identifies a shipping label. The event is the source and the label entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the shipping label"
+      ],
+      "near_miss_distinctions": [
+        "Identifies the removed label, not the party that removed it."
+      ],
+      "evidence_context_ids": [
+        "edge:91cbc0483b425ae084c88bc73b80fd4d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::removed_label::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::removed_person::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "removed_person",
+      "definition": "The entity is a person removed from some context in the event; the fragment says \"took me out of their portal.\" The event is the source and the person entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "took me out of their portal"
+      ],
+      "near_miss_distinctions": [
+        "The wording indicates a person being taken out of a portal but does not establish whether this is account removal or another sense."
+      ],
+      "evidence_context_ids": [
+        "edge:8646cf6c049958869227cf23665b69f6"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::removed_person::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::removed_review::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "removed_review",
+      "definition": "The entity is a review removed or taken down in connection with the event. The event is the source and the review entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the review I posted, it had been taken down",
+        "another negative review"
+      ],
+      "near_miss_distinctions": [
+        "The role identifies the review, not the person or organization that took it down."
+      ],
+      "evidence_context_ids": [
+        "edge:c98d965246d55a47bb27434809dfb4e2",
+        "edge:600cb0b609195874abba8aebe0993fad"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::removed_review::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::removed_software::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "removed_software",
+      "definition": "The entity is software removed or being removed in connection with the event; the example names a security program. The event is the source and the software entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "getting rid of the SOPHOS SECURITY program"
+      ],
+      "near_miss_distinctions": [
+        "Identifies software being removed, not the person or tool performing removal."
+      ],
+      "evidence_context_ids": [
+        "edge:f8ba37e5bac450ab896c014862125dba"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::removed_software::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::remover::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "remover",
+      "definition": "The entity is the agent or instrument that removes something in the event; the fragment uses \"he\" in a context of cleaning something out and removing it. The event is the source and the remover entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "he has cleaned it out, including removing"
+      ],
+      "near_miss_distinctions": [
+        "Names the remover, unlike removed_* roles that identify what was removed; the fragment does not clarify whether the remover is a person or other agent."
+      ],
+      "evidence_context_ids": [
+        "edge:6a20dbb81fa8527a8717e04ad49733c8"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::remover::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::removing_party::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "removing_party",
+      "definition": "The entity is the party that carried out or was responsible for removing someone in the event; the example identifies a company as having taken the speaker out. The event is the source and the party entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the company already took me out"
+      ],
+      "near_miss_distinctions": [
+        "Specifically frames the remover as a party; unlike removed_person, it identifies the party performing the removal."
+      ],
+      "evidence_context_ids": [
+        "edge:efdbc4a165155a34afc7306854bb629b"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::removing_party::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::rental_property::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "rental_property",
+      "definition": "The entity is a property involved in a rental-related event; the available fragment is redacted and only indicates an inquiry. The event is the source and the property entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "inquired about **** ********** ***** *** ********** ***"
+      ],
+      "near_miss_distinctions": [
+        "The redacted evidence does not reveal the property's type or whether it was rented."
+      ],
+      "evidence_context_ids": [
+        "edge:1a3f098f149b52c385b64a90e4eaec5c"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::rental_property::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::rental_type::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "rental_type",
+      "definition": "The entity is a type or category of rental associated with the event; the example mentions a Vacation Rental property. The event is the source and the rental-type entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "rents a Vacation Rental property"
+      ],
+      "near_miss_distinctions": [
+        "This label appears to identify the rental category, not the property itself or the renter."
+      ],
+      "evidence_context_ids": [
+        "edge:84a52a49870f503381ccf2f772d76d93"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::rental_type::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::renter::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "renter",
+      "definition": "The entity is the person or party renting in the event; examples refer to someone renting a vacation rental property or rooms. The event is the source and the renter entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "rents a Vacation Rental property",
+        "he rented 3 rooms"
+      ],
+      "near_miss_distinctions": [
+        "Identifies the renter, not the rented property or rental type."
+      ],
+      "evidence_context_ids": [
+        "edge:4673b32dd6b85937b5910e81fc707bea",
+        "edge:e8617e4760135b6ba339b26dac012482"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::renter::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::repair_object::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "repair_object",
+      "definition": "The entity is the object to be repaired in the event; the example identifies a car to be fixed. The event is the source and the repair-object entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "to fix his car"
+      ],
+      "near_miss_distinctions": [
+        "Identifies what is repaired, not the party doing the repair."
+      ],
+      "evidence_context_ids": [
+        "edge:0094a7bc0f445fa3a8d0aeb786ffb691"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::repair_object::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::repairing_party::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "repairing_party",
+      "definition": "The entity is the party expected to return and perform the repair in the event; the examples refer to \"they\" coming back and fixing something. The event is the source and the repairing-party entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they would come back and fix it",
+        "they would come back"
+      ],
+      "near_miss_distinctions": [
+        "Identifies the repairer, not the object being repaired; the evidence does not identify the party by name."
+      ],
+      "evidence_context_ids": [
+        "edge:dc26ae7625e35e7293efda96ea8680ec",
+        "edge:0f55f441526d58b8b3df8f8097ceb5c5"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::repairing_party::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::repeated_number::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "repeated_number",
+      "definition": "The entity is a number repeated or restated in the event; the example explicitly repeats a phone number. The event is the source and the number entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I repeat 210-714-0998"
+      ],
+      "near_miss_distinctions": [
+        "Identifies the repeated number, not necessarily the person or organization associated with it."
+      ],
+      "evidence_context_ids": [
+        "edge:3317e2f411b45c098492aabbb22bf076"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::repeated_number::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::replacement_card::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "replacement_card",
+      "definition": "The entity is a replacement card associated with the event; examples mention a new pay card or debit card. The event is the source and the card entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a new pay card",
+        "a new debit card"
+      ],
+      "near_miss_distinctions": [
+        "A card is a specific kind of replacement item; the evidence does not require a particular card network or purpose."
+      ],
+      "evidence_context_ids": [
+        "edge:b4f5e4bbe23b5908a602f7b0144ac770",
+        "edge:3b8e4216aab3548e91a9a1a61427d33d"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::replacement_card::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::replacement_device::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "replacement_device",
+      "definition": "The entity is a replacement device associated with the event; the example identifies a new computer. The event is the source and the device entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a new computer"
+      ],
+      "near_miss_distinctions": [
+        "Identifies a device replacement, not a replacement card or an unspecified replacement item."
+      ],
+      "evidence_context_ids": [
+        "edge:1610e45ccb265305bf8589bbe8a0c018"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::replacement_device::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::replacement_item::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "replacement_item",
+      "definition": "The entity is an item supplied or used as a replacement in the event; the fragment identifies a new credit card with a different number. The event is the source and the replacement-item entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "new credit card with a different number"
+      ],
+      "near_miss_distinctions": [
+        "Broader wording than replacement_card or replacement_device; the single example happens to be a card and does not establish a narrower scope."
+      ],
+      "evidence_context_ids": [
+        "edge:4e045c85664e571c8554cd9dcbbe6695"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::replacement_item::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::replied_to_document::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "replied_to_document",
+      "definition": "The entity is the document to which the event's reply is directed; the fragment identifies an initial order confirmation. The event is the source and the document entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "from my initial order confirmation"
+      ],
+      "near_miss_distinctions": [
+        "Identifies the document replied to, not the response itself or its recipient."
+      ],
+      "evidence_context_ids": [
+        "edge:c7adc9303199501eac02f000db5e22dc"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::replied_to_document::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::report::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "report",
+      "definition": "The entity is a report associated with the event. The examples include doing a report, a credit report, and a history report, so the label covers report entities but their exact role in the event varies.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "doing the report",
+        "on my credit report",
+        "pull a history report"
+      ],
+      "near_miss_distinctions": [
+        "More general than report_filer, report_holder, report_printer, report_recipient, report_source, report_subject, and report_target, which specify a participant or aspect of a report."
+      ],
+      "evidence_context_ids": [
+        "edge:3bb75b4e6c255ffc968909b8c26f313b",
+        "edge:328ee21f6f985ef084036892083bbb93",
+        "edge:4fffd4cc9d2d5601a674d1f485a0e240",
+        "edge:bd65bad9bc1b508a942fe040b6b36da6"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::report::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::report_filer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "report_filer",
+      "definition": "The entity is the person or party filing a report in the event; examples refer to the speaker filing a report. The event is the source and the filer entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I will also file one",
+        "I am filing a scam report"
+      ],
+      "near_miss_distinctions": [
+        "Identifies who files the report, unlike report_recipient or report_source."
+      ],
+      "evidence_context_ids": [
+        "edge:c98b5f05da435c55a1e89a8fc85dba68",
+        "edge:be37e3a78d4b57c78530cf3438d499f3"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::report_filer::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::report_holder::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "report_holder",
+      "definition": "The entity is the person or party that has or should have a report in connection with the event; the fragment says \"You should have one.\" The precise holder is not clear from the fragment. The event is the source and the holder entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "You should have one"
+      ],
+      "near_miss_distinctions": [
+        "Not enough evidence to equate holding a report with filing, printing, or receiving it."
+      ],
+      "evidence_context_ids": [
+        "edge:a4faa4da66d8549ebd5750468bf1e157"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::report_holder::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::report_printer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "report_printer",
+      "definition": "The entity is the person or party that prints a report in the event; the evidence mentions printing a report but does not identify the printer. The event is the source and the printer entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "and printed a report"
+      ],
+      "near_miss_distinctions": [
+        "Identifies who prints the report, not who files or receives it; the agent is unresolved in the fragment."
+      ],
+      "evidence_context_ids": [
+        "edge:0660e6efd4295a87850355a34d7734c5"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::report_printer::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::report_recipient::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "report_recipient",
+      "definition": "The entity is the recipient to whom a report is directed in the event; the example names the FBI as the recipient. The event is the source and the recipient entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "to the fbi"
+      ],
+      "near_miss_distinctions": [
+        "Identifies the report's recipient, not its filer or source."
+      ],
+      "evidence_context_ids": [
+        "edge:76a5747aad2e585582b5127a869ade04"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::report_recipient::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::report_source::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "report_source",
+      "definition": "The entity is the source from which a report is obtained or generated; examples name websites used as sources. The event is the source and the report-source entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "from https://.vthreport.com.",
+        "from http://asapcarreport.com",
+        "generate it from globalvinus.com"
+      ],
+      "near_miss_distinctions": [
+        "Identifies where the report comes from, not the subject it describes or the recipient of the report."
+      ],
+      "evidence_context_ids": [
+        "edge:d494dc0f09b353598963b61d41ac51ec",
+        "edge:f763dffea8465a4c85713a6b314fdbf8",
+        "edge:6759c5865ad954edbdc6c8c26969e6bb"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::report_source::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::report_subject::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "report_subject",
+      "definition": "The entity is what a report is about; examples identify a vehicle or VIN as the subject of a report. The event is the source and the report-subject entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a vehicle report",
+        "generate a VIN history report"
+      ],
+      "near_miss_distinctions": [
+        "Identifies the report's subject, not the source from which the report is generated."
+      ],
+      "evidence_context_ids": [
+        "edge:acdbafd5483a5d3fa004f06c2657c077",
+        "edge:d3c0036e09d25ad3a4c62f9dee565696"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::report_subject::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::report_target::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "report_target",
+      "definition": "The entity is the target of the act of reporting in the event; the fragment says \"report them\" without specifying who or what the target is. The event is the source and the target entity is the argument.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "report them"
+      ],
+      "near_miss_distinctions": [
+        "This target of reporting is distinct from a report recipient, who receives a report; the evidence does not resolve the target's identity or type."
+      ],
+      "evidence_context_ids": [
+        "edge:01a61814dcc15097aeab1e82740025fd"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::report_target::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::reported information source::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "reported information source",
+      "definition": "The entity is the source of information reported in the event; the example identifies Nelnet as informing the speaker about scams. The event is the source and the information-source entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Nelnet was the company that informed me of these scams"
+      ],
+      "near_miss_distinctions": [
+        "This is a source of information, not necessarily the person or organization that reports an event to an authority."
+      ],
+      "evidence_context_ids": [
+        "edge:d13c5ef44d695cf1b51e91b8f139f3b3"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::reported information source::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::reported-actors::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "reported-actors",
+      "definition": "The entity is one of the actors mentioned in a reported event; the example names a company and employee in an account of driving past a home. The event is the source and the actor entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "The company and employee have drove pass my home"
+      ],
+      "near_miss_distinctions": [
+        "The plural, hyphenated label suggests reported actors generally; evidence does not show whether it applies to all actors or only a subset."
+      ],
+      "evidence_context_ids": [
+        "edge:156134b81d3f5d74bde7b9032e593746"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::reported-actors::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::reported_account_provider::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "reported_account_provider",
+      "definition": "The entity is the provider associated with accounts mentioned in the reported event; the example names HSBC in connection with two accounts. The event is the source and the provider entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "regarding 2 accounts with HSBC"
+      ],
+      "near_miss_distinctions": [
+        "Identifies an account provider, not necessarily the actor alleged to have performed the reported activity."
+      ],
+      "evidence_context_ids": [
+        "edge:2d422288e9865610a26227cff12584e1"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::reported_account_provider::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::reported_activity::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "reported_activity",
+      "definition": "The entity is an activity described in a report or account; the example characterizes conduct as scams of a particular nature. The event is the source and the activity entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "does many scams of this nature"
+      ],
+      "near_miss_distinctions": [
+        "Identifies the reported activity, not the actor performing it or the act of reporting itself."
+      ],
+      "evidence_context_ids": [
+        "edge:4001de8c23335d10a9a555db6fef4eaa"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::reported_activity::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::reported_actor::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "reported_actor",
+      "definition": "The entity is an actor described in the reported event, such as a caller, alleged fraudster, or the IRS in the supplied fragments. The event is the source and the actor entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "then do fraudulent charges",
+        "there are callers in Washington trying",
+        "the IRS"
+      ],
+      "near_miss_distinctions": [
+        "Identifies an actor in the reported matter, not the person making a report; examples vary in actor type and do not establish whether the actor is alleged or verified."
+      ],
+      "evidence_context_ids": [
+        "edge:bd21f34c70085545ae9185e214e02e93",
+        "edge:c1a2a79ceb3455b1ac15891f895a31bf",
+        "edge:240a2b4513b15a90945b7c47e2509727"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::reported_actor::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::reported_beneficiary::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "reported_beneficiary",
+      "definition": "The entity is a beneficiary in the reported event; the example says a woman received $50,000 but does not clearly establish that she was the beneficiary. The event is the source and the beneficiary entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Said she got $50,000 delivered"
+      ],
+      "near_miss_distinctions": [
+        "The fragment supports a reported recipient of money, but the beneficiary interpretation is uncertain and should not be extended beyond that."
+      ],
+      "evidence_context_ids": [
+        "edge:a05b187eb6375dc8bee29bde9f346311"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::reported_beneficiary::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::reported_by::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "reported_by",
+      "definition": "The entity is the source or party said to have reported or confirmed the information in the event; examples mention an IRS caller and Eversource customer service confirming information. The event is the source and the entity is the reported-by argument.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I got a call that they from IRS",
+        "Eversource customer service directly and they confirmed"
+      ],
+      "near_miss_distinctions": [
+        "Evidence may indicate an attributed source or confirmer rather than the person who formally filed a report; do not equate automatically with report_filer."
+      ],
+      "evidence_context_ids": [
+        "edge:531fe83127b7586d83002afa0e3a38ff",
+        "edge:f55178ef64df509b9b6a29265a786a37"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::reported_by::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::reported_call_origin::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "reported_call_origin",
+      "definition": "The entity is the origin or source attributed to a call mentioned in the event; the example says the call came from Publishers Clearing House. The event is the source and the call-origin entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "from Publishers Clearing House"
+      ],
+      "near_miss_distinctions": [
+        "Specific to the reported origin of a call; it may not establish the caller's verified identity."
+      ],
+      "evidence_context_ids": [
+        "edge:f2bb22aacc7f5c0cb7391d60bdff2196"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::reported_call_origin::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::reported_caller::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "reported_caller",
+      "definition": "The entity is a caller associated with the reported event; the fragment refers to a man calling someone back. The event is the source and the caller entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "he has called her back"
+      ],
+      "near_miss_distinctions": [
+        "Identifies a caller, not necessarily the original source or origin of the call."
+      ],
+      "evidence_context_ids": [
+        "edge:f5c00eee1f5159bb8779fe3a2d258a68"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::reported_caller::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::reported_caller_id::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "reported_caller_id",
+      "definition": "The entity is the caller identification or displayed identity associated with a reported call; the example gives \"Anonymous.\" The event is the source and the caller-ID entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "\"Anonymous\""
+      ],
+      "near_miss_distinctions": [
+        "This is an identifier or label shown for a caller, not necessarily the actual caller or verified call origin."
+      ],
+      "evidence_context_ids": [
+        "edge:e7f3eddfddab54f2a81b03a072f6fac7"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::reported_caller_id::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::reported_cause::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "reported_cause",
+      "definition": "The entity is a stated cause of the event; the example attributes something to cold weather. The event is the source and the cause entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "due to cold weather"
+      ],
+      "near_miss_distinctions": [
+        "Captures a reported cause, not necessarily a proven causal explanation."
+      ],
+      "evidence_context_ids": [
+        "edge:1ee26be8f2a757cfae1080ea4c5b1d56"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::reported_cause::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::reported_charging_descriptor::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "reported_charging_descriptor",
+      "definition": "The entity is a descriptor associated with a reported charge; the fragment contains a partially redacted charging attribution. The event is the source and the descriptor entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "charged by a SP ********** ********** CA"
+      ],
+      "near_miss_distinctions": [
+        "The redaction prevents determining whether the descriptor is a party, location, or another charging detail."
+      ],
+      "evidence_context_ids": [
+        "edge:04bcb5ca8b9f5cee935a0232826ee5d1"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::reported_charging_descriptor::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::reported_conductor::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "reported_conductor",
+      "definition": "The entity is described as conducting or carrying out an activity in the reported event; the example says \"they did a background check\" but does not specify what conductor means here. The event is the source and the entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they did a background check"
+      ],
+      "near_miss_distinctions": [
+        "The label and fragment do not establish a specialized role beyond an entity associated with carrying out the reported activity."
+      ],
+      "evidence_context_ids": [
+        "edge:c5eb19dffec150968e87d2cac754e753"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::reported_conductor::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::reported_contact::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "reported_contact",
+      "definition": "The entity is a person or contact reported as communicating in the event; the example says Nicole Himler is writing to the speaker via Skype. The event is the source and the contact entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Nicole Himler is writing me under skype"
+      ],
+      "near_miss_distinctions": [
+        "Identifies a reported contact, not necessarily the caller or source of a separate call."
+      ],
+      "evidence_context_ids": [
+        "edge:3fe79cd66cf85cd6b2a8be9d46b86e6c"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::reported_contact::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::reported_content::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "reported_content",
+      "definition": "The entity is the content conveyed or described in the reported event; the example refers to a message and new ways of scamming. The event is the source and the content entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the very same message someone else received and the new ways of scamming"
+      ],
+      "near_miss_distinctions": [
+        "Identifies what was reported or communicated, not the reporter or the event being described."
+      ],
+      "evidence_context_ids": [
+        "edge:a6cb6111949955b5b0b42d3be0ad5fed"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::reported_content::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::reported_delivery_location::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "reported_delivery_location",
+      "definition": "The entity is the location where an item was reported as delivered; the example says tracking indicated delivery somewhere in Ohio. The event is the source and the delivery-location entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Tracking showed it was delivered somewhere in Ohio."
+      ],
+      "near_miss_distinctions": [
+        "Specific to a delivery destination, not any location mentioned in a report."
+      ],
+      "evidence_context_ids": [
+        "edge:83340ccf05ae5f6bb11ae8f06ca9c947"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::reported_delivery_location::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::reported_documents::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "reported_documents",
+      "definition": "The entity is a document or document-like material mentioned in the reported event; the example refers to fake employment offers. The event is the source and the document entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "fake offers of employment"
+      ],
+      "near_miss_distinctions": [
+        "The example may refer to offers rather than formal documents, so the exact document scope is uncertain."
+      ],
+      "evidence_context_ids": [
+        "edge:7406479fe3955c9d8a386602185044f0"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::reported_documents::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::reported_event::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "reported_event",
+      "definition": "The entity is an event or occurrence described within the reporting event; the example recounts a phone call asking someone for debit-card information. The event is the source and the described-event entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "that said he had received a phone call from my number asking for his debit card information"
+      ],
+      "near_miss_distinctions": [
+        "Distinguishes the occurrence being recounted from the event of reporting it; the example is second-hand testimony."
+      ],
+      "evidence_context_ids": [
+        "edge:a3e71f0a17755e4480198fd52981bdb5"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::reported_event::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::reported_history::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "reported_history",
+      "definition": "The entity is a history or past record mentioned in the event; the example refers to someone having been caught on multiple charges. The event is the source and the history entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "he’s been caught on multiple charges"
+      ],
+      "near_miss_distinctions": [
+        "The fragment suggests past history but does not establish whether it is an official record or an allegation."
+      ],
+      "evidence_context_ids": [
+        "edge:4a2cd3d2a6c056fc89ee03b392d665a4"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::reported_history::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::reported_information::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "reported_information",
+      "definition": "The entity is information stated or conveyed in the reported event; the example says a site was not valid. The event is the source and the information entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the site was not valid"
+      ],
+      "near_miss_distinctions": [
+        "A broad information role, distinct from more specific reported_content or reported_information_source."
+      ],
+      "evidence_context_ids": [
+        "edge:1d9eab4f4f6f57c1857ff32da284771f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::reported_information::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::reported_ip_address::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "reported_ip_address",
+      "definition": "The entity is an IP address reported or included in the event, here appearing in an email header. The event is the source and the IP-address entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "X-Originating-IP: [80.229.149.236]"
+      ],
+      "near_miss_distinctions": [
+        "Identifies the reported IP address, not necessarily the verified origin of the message."
+      ],
+      "evidence_context_ids": [
+        "edge:dc3692de5e625028bd2dbca78ed0bf49"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::reported_ip_address::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::reported_item::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "reported_item",
+      "definition": "The entity is an item mentioned in the reported event; examples include a quilt and anti-aging cream. The event is the source and the item entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "one of the quilts",
+        "Anti-aging cream."
+      ],
+      "near_miss_distinctions": [
+        "A general item role; the examples do not show that the item must be purchased, delivered, or alleged to be defective."
+      ],
+      "evidence_context_ids": [
+        "edge:53d4313243ea5eaead8386704bb41f54",
+        "edge:3b6c1fdd6d8159a3898fa55ff46da90a"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::reported_item::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::reported_location::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "reported_location",
+      "definition": "The entity is a location mentioned in the reported event; examples include a place, postal code, headquarters country, and named highway. The event is the source and the location entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "in Paupau, New Guinia",
+        "in zip code 66860",
+        "headquarted in Poland",
+        "on some highway they even named"
+      ],
+      "near_miss_distinctions": [
+        "Broadly covers locations mentioned in reported material; unlike reported_delivery_location, it is not restricted to a delivery destination."
+      ],
+      "evidence_context_ids": [
+        "edge:20cb379859825922bf62aef099ed7cf2",
+        "edge:e90aeba0ee44570da7a0462fbecb7326",
+        "edge:be23672230cb5bf8a9fd34cb6dcde2ee",
+        "edge:294e716b56c05b7fa1388dc17bd8073d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::reported_location::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::reported_logo::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "reported_logo",
+      "definition": "The entity is a logo mentioned in the reported event; the example refers to misuse of the speaker's logo. The event is the source and the logo entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the misuse of our logo"
+      ],
+      "near_miss_distinctions": [
+        "Identifies the logo involved, not the party misusing it."
+      ],
+      "evidence_context_ids": [
+        "edge:78faa52d6eae5994b11d74c85a1baac3"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::reported_logo::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::reported_orderers::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "reported_orderers",
+      "definition": "The entity is one or more parties described as having placed an order in the reported event; the fragment says \"they also ordered.\" The event is the source and the orderer entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they also ordered"
+      ],
+      "near_miss_distinctions": [
+        "Identifies the orderer, not the item ordered; the fragment does not identify the party."
+      ],
+      "evidence_context_ids": [
+        "edge:77a63a332dab5ebba284611e642b6fa0"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::reported_orderers::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::reported_origin::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "reported_origin",
+      "definition": "The entity is an origin attributed to something involved in the event; the example says an email originated in the UK. The event is the source and the origin entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Origin of email came from UK"
+      ],
+      "near_miss_distinctions": [
+        "The role is not restricted to call origin; the example concerns email origin, whereas reported_call_origin is specifically call-related."
+      ],
+      "evidence_context_ids": [
+        "edge:bceeb49ef44a592eb8f49996f55a4642"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::reported_origin::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::reported_origin_number::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "reported_origin_number",
+      "definition": "The entity is a number associated with the origin of a reported communication; the example says it is the phone number that left a message. The event is the source and the number entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "That is the same phone number that left the message."
+      ],
+      "near_miss_distinctions": [
+        "The evidence suggests a phone number linked to a message's origin but does not establish whether it is a caller ID, verified source number, or another origin identifier."
+      ],
+      "evidence_context_ids": [
+        "edge:2eaa9c55298d54018f0f9be0a3132722"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::reported_origin_number::Event>Entity"
+    }
+  ]
+}

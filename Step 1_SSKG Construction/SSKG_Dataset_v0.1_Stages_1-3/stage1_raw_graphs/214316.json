@@ -1,0 +1,2055 @@
+{
+  "report_id": "214316",
+  "narrative_sha256": "a61cadd2a40d253c21efd62ef37516f2506096f5f2d211f0604651aa09d3cdf5",
+  "schema_version": "sskg_event_graph_v0.1",
+  "status": "partial",
+  "nodes": [
+    {
+      "node_id": "entity:26553e73b2b55300a53a7f41c35ba386",
+      "node_class": "Entity",
+      "local_id": "ent1",
+      "label": "Narrator",
+      "description": "The person who received the voice message and made the return call.",
+      "entity_type_raw": "person",
+      "canonical_type_id": null,
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "I called the number from another telephone number",
+          "start_char": 202,
+          "end_char": 251,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent1",
+        "response_sha256": "8cd787331296b1cf996eb1295b19a84dd6d27c7f00b131122963835a6531a434",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:728686a83e3352cdba0df6d6af4b4971",
+      "node_class": "Entity",
+      "local_id": "ent2",
+      "label": "Woman caller",
+      "description": "The woman who spoke with the narrator on the return call; the message and call concerned an asserted IRS issue.",
+      "entity_type_raw": "person",
+      "canonical_type_id": null,
+      "claimed_identity": "Purported IRS representative",
+      "evidence": [
+        {
+          "quote": "The woman (thick Indian accent) said that they would not be able to share my situation with an Accountant",
+          "start_char": 345,
+          "end_char": 450,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent2",
+        "response_sha256": "8cd787331296b1cf996eb1295b19a84dd6d27c7f00b131122963835a6531a434",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:c8d740b075ce58f9bb0b3fe84595e504",
+      "node_class": "Entity",
+      "local_id": "ent3",
+      "label": "IRS",
+      "description": "The government agency invoked by the voice message and the caller; the narrative does not establish that the message or caller was genuinely from the IRS.",
+      "entity_type_raw": "organization",
+      "canonical_type_id": null,
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "stating that the IRS was going to put a lean against me for unpaid IRS taxes",
+          "start_char": 31,
+          "end_char": 107,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent3",
+        "response_sha256": "8cd787331296b1cf996eb1295b19a84dd6d27c7f00b131122963835a6531a434",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:270673c7e92a5672927920dfedf1f6b8",
+      "node_class": "Entity",
+      "local_id": "ent4",
+      "label": "Narrator's CPA",
+      "description": "The narrator's CPA, whom the narrator said they would have contact the callers.",
+      "entity_type_raw": "person",
+      "canonical_type_id": null,
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "I would have my CPA contact them",
+          "start_char": 311,
+          "end_char": 343,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent4",
+        "response_sha256": "8cd787331296b1cf996eb1295b19a84dd6d27c7f00b131122963835a6531a434",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:a371d394ffd45e249ba32723276aabe8",
+      "node_class": "Event",
+      "local_id": "ev1",
+      "label": "Voice message left",
+      "description": "A voice message was left on the narrator's phone concerning asserted IRS taxes and directing the narrator to call a number.",
+      "event_type_raw": "voice_message",
+      "canonical_type_id": null,
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:26553e73b2b55300a53a7f41c35ba386"
+      },
+      "polarity": "positive",
+      "speech_act": "message",
+      "speaker_local_id": "ent2",
+      "speaker_id": "entity:728686a83e3352cdba0df6d6af4b4971",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "Voice message left on my phone stating that the IRS was going to put a lean against me for unpaid IRS taxes",
+          "start_char": 0,
+          "end_char": 107,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev1",
+        "response_sha256": "8cd787331296b1cf996eb1295b19a84dd6d27c7f00b131122963835a6531a434",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:61af4d733dd55839a37cb762564d8bef",
+      "node_class": "Event",
+      "local_id": "ev2",
+      "label": "Claim that the IRS would impose a lien",
+      "description": "The message asserted that the IRS was going to put a lien against the narrator for unpaid IRS taxes; this is reported as a claim, not an established IRS action.",
+      "event_type_raw": "claim",
+      "canonical_type_id": null,
+      "event_kind": "proposition",
+      "realization_status": "unknown",
+      "modality": "intended",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "alleged",
+        "source_entity_local_id": "ent2",
+        "source_entity_id": "entity:728686a83e3352cdba0df6d6af4b4971"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": "ent2",
+      "speaker_id": "entity:728686a83e3352cdba0df6d6af4b4971",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "stating that the IRS was going to put a lean against me for unpaid IRS taxes",
+          "start_char": 31,
+          "end_char": 107,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev2",
+        "response_sha256": "8cd787331296b1cf996eb1295b19a84dd6d27c7f00b131122963835a6531a434",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:94f6a270841252a6ae3fcd5146f80d3d",
+      "node_class": "Event",
+      "local_id": "ev4",
+      "label": "Instruction to call the number",
+      "description": "The message directed the narrator to call the number it provided.",
+      "event_type_raw": "request",
+      "canonical_type_id": null,
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "ent2",
+        "source_entity_id": "entity:728686a83e3352cdba0df6d6af4b4971"
+      },
+      "polarity": "positive",
+      "speech_act": "request",
+      "speaker_local_id": "ent2",
+      "speaker_id": "entity:728686a83e3352cdba0df6d6af4b4971",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "They said to call the above telephone #",
+          "start_char": 161,
+          "end_char": 200,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev4",
+        "response_sha256": "8cd787331296b1cf996eb1295b19a84dd6d27c7f00b131122963835a6531a434",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:e22cb2d27a125e35b93b4252179946bc",
+      "node_class": "Event",
+      "local_id": "ev5",
+      "label": "Narrator called the number",
+      "description": "The narrator called the number from a different telephone number.",
+      "event_type_raw": "call",
+      "canonical_type_id": null,
+      "event_kind": "occurrence",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:26553e73b2b55300a53a7f41c35ba386"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "I called the number from another telephone number",
+          "start_char": 202,
+          "end_char": 251,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev5",
+        "response_sha256": "8cd787331296b1cf996eb1295b19a84dd6d27c7f00b131122963835a6531a434",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:07eef0b8b5f859b49c248846be1fa275",
+      "node_class": "Event",
+      "local_id": "ev6",
+      "label": "Narrator explained uncertainty and intended CPA contact",
+      "description": "During the call, the narrator said they were unsure why they had received the call and said they would have their CPA contact the callers.",
+      "event_type_raw": "statement",
+      "canonical_type_id": null,
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:26553e73b2b55300a53a7f41c35ba386"
+      },
+      "polarity": "positive",
+      "speech_act": "statement",
+      "speaker_local_id": "ent1",
+      "speaker_id": "entity:26553e73b2b55300a53a7f41c35ba386",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "said that I was unsure why I received the call, and that I would have my CPA contact them",
+          "start_char": 254,
+          "end_char": 343,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev6",
+        "response_sha256": "8cd787331296b1cf996eb1295b19a84dd6d27c7f00b131122963835a6531a434",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:ee999df821845653b7f0637446a10f88",
+      "node_class": "Event",
+      "local_id": "ev7",
+      "label": "Narrator was unsure why they received the call",
+      "description": "The narrator expressed uncertainty about the reason for the call.",
+      "event_type_raw": "uncertainty",
+      "canonical_type_id": null,
+      "event_kind": "state",
+      "realization_status": "unknown",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "believed",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:26553e73b2b55300a53a7f41c35ba386"
+      },
+      "polarity": "uncertain",
+      "speech_act": null,
+      "speaker_local_id": "ent1",
+      "speaker_id": "entity:26553e73b2b55300a53a7f41c35ba386",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "I was unsure why I received the call",
+          "start_char": 264,
+          "end_char": 300,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev7",
+        "response_sha256": "8cd787331296b1cf996eb1295b19a84dd6d27c7f00b131122963835a6531a434",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:125d1975fb0b51be8d5f9f7a59024a15",
+      "node_class": "Event",
+      "local_id": "ev8",
+      "label": "Intended CPA contact with the callers",
+      "description": "The narrator said they would have their CPA contact the callers. The narrative does not say that the contact occurred.",
+      "event_type_raw": "contact",
+      "canonical_type_id": null,
+      "event_kind": "occurrence",
+      "realization_status": "not_performed",
+      "modality": "intended",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:26553e73b2b55300a53a7f41c35ba386"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "I would have my CPA contact them",
+          "start_char": 311,
+          "end_char": 343,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev8",
+        "response_sha256": "8cd787331296b1cf996eb1295b19a84dd6d27c7f00b131122963835a6531a434",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:f1c95347fdf3585bbc49ac681d9dae95",
+      "node_class": "Event",
+      "local_id": "ev9",
+      "label": "Caller said she could not share the situation with an accountant",
+      "description": "The woman said the narrator's situation could not be shared with an accountant because the issue was the narrator's alone.",
+      "event_type_raw": "statement",
+      "canonical_type_id": null,
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:26553e73b2b55300a53a7f41c35ba386"
+      },
+      "polarity": "positive",
+      "speech_act": "statement",
+      "speaker_local_id": "ent2",
+      "speaker_id": "entity:728686a83e3352cdba0df6d6af4b4971",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "said that they would not be able to share my situation with an Accountant since the IRS issue was mine alone",
+          "start_char": 377,
+          "end_char": 485,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev9",
+        "response_sha256": "8cd787331296b1cf996eb1295b19a84dd6d27c7f00b131122963835a6531a434",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:7935936da6515385af39ebb5205e1478",
+      "node_class": "Event",
+      "local_id": "ev10",
+      "label": "Claim that the issue was the narrator's alone",
+      "description": "The caller's stated reason for not sharing the situation with an accountant was that the IRS issue was the narrator's alone.",
+      "event_type_raw": "claim",
+      "canonical_type_id": null,
+      "event_kind": "proposition",
+      "realization_status": "unknown",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "alleged",
+        "source_entity_local_id": "ent2",
+        "source_entity_id": "entity:728686a83e3352cdba0df6d6af4b4971"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": "ent2",
+      "speaker_id": "entity:728686a83e3352cdba0df6d6af4b4971",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "since the IRS issue was mine alone",
+          "start_char": 451,
+          "end_char": 485,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev10",
+        "response_sha256": "8cd787331296b1cf996eb1295b19a84dd6d27c7f00b131122963835a6531a434",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:9df9f8a20db9592d9d32d2ab50ec37e1",
+      "node_class": "Event",
+      "local_id": "ev11",
+      "label": "Caller asked for the narrator's last name",
+      "description": "The caller requested the narrator's last name, saying she would use it to search the issue.",
+      "event_type_raw": "request",
+      "canonical_type_id": null,
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:26553e73b2b55300a53a7f41c35ba386"
+      },
+      "polarity": "positive",
+      "speech_act": "request",
+      "speaker_local_id": "ent2",
+      "speaker_id": "entity:728686a83e3352cdba0df6d6af4b4971",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "She asked for my last name to search the issue",
+          "start_char": 487,
+          "end_char": 533,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev11",
+        "response_sha256": "8cd787331296b1cf996eb1295b19a84dd6d27c7f00b131122963835a6531a434",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:ecf8380588f15441931575572397ca67",
+      "node_class": "Event",
+      "local_id": "ev12",
+      "label": "Requested disclosure of last name",
+      "description": "The caller's request called for the narrator to provide their last name; the narrator did not provide it.",
+      "event_type_raw": "disclosure",
+      "canonical_type_id": null,
+      "event_kind": "occurrence",
+      "realization_status": "not_performed",
+      "modality": "requested",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "ent2",
+        "source_entity_id": "entity:728686a83e3352cdba0df6d6af4b4971"
+      },
+      "polarity": "negative",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "I didn't give it",
+          "start_char": 537,
+          "end_char": 553,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev12",
+        "response_sha256": "8cd787331296b1cf996eb1295b19a84dd6d27c7f00b131122963835a6531a434",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:7d3160e40b445478812ea4592d1a8eba",
+      "node_class": "Event",
+      "local_id": "ev13",
+      "label": "Narrator declined to handle the problem",
+      "description": "The narrator said they did not want to handle the problem and would let whatever happened happen.",
+      "event_type_raw": "statement",
+      "canonical_type_id": null,
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:26553e73b2b55300a53a7f41c35ba386"
+      },
+      "polarity": "positive",
+      "speech_act": "statement",
+      "speaker_local_id": "ent1",
+      "speaker_id": "entity:26553e73b2b55300a53a7f41c35ba386",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "I said that I don't want to handle the problem & let what may happen happen",
+          "start_char": 558,
+          "end_char": 633,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev13",
+        "response_sha256": "8cd787331296b1cf996eb1295b19a84dd6d27c7f00b131122963835a6531a434",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:73dfd4eb4ba25dfa80f80c853e4c32c5",
+      "node_class": "Event",
+      "local_id": "ev14",
+      "label": "Narrator's stated intention not to handle the problem",
+      "description": "The narrator expressed not wanting to handle the problem and leaving the outcome to happen as it may.",
+      "event_type_raw": "nonhandling",
+      "canonical_type_id": null,
+      "event_kind": "state",
+      "realization_status": "unknown",
+      "modality": "intended",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:26553e73b2b55300a53a7f41c35ba386"
+      },
+      "polarity": "negative",
+      "speech_act": null,
+      "speaker_local_id": "ent1",
+      "speaker_id": "entity:26553e73b2b55300a53a7f41c35ba386",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "I don't want to handle the problem & let what may happen happen",
+          "start_char": 570,
+          "end_char": 633,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev14",
+        "response_sha256": "8cd787331296b1cf996eb1295b19a84dd6d27c7f00b131122963835a6531a434",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:06acc6c7ca985b0bba90f39900c334e9",
+      "node_class": "Event",
+      "local_id": "ev15",
+      "label": "Caller said OK",
+      "description": "The caller acknowledged the narrator's response by saying OK.",
+      "event_type_raw": "acknowledgment",
+      "canonical_type_id": null,
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:26553e73b2b55300a53a7f41c35ba386"
+      },
+      "polarity": "positive",
+      "speech_act": "acknowledgment",
+      "speaker_local_id": "ent2",
+      "speaker_id": "entity:728686a83e3352cdba0df6d6af4b4971",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "She said OK",
+          "start_char": 635,
+          "end_char": 646,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev15",
+        "response_sha256": "8cd787331296b1cf996eb1295b19a84dd6d27c7f00b131122963835a6531a434",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:6800dded799659aa8621d7c9dff6b81f",
+      "node_class": "Event",
+      "local_id": "ev16",
+      "label": "Caller hung up",
+      "description": "The caller ended the call.",
+      "event_type_raw": "hang_up",
+      "canonical_type_id": null,
+      "event_kind": "occurrence",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:26553e73b2b55300a53a7f41c35ba386"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "She said OK and hung up",
+          "start_char": 635,
+          "end_char": 658,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev16",
+        "response_sha256": "8cd787331296b1cf996eb1295b19a84dd6d27c7f00b131122963835a6531a434",
+        "response_attempt": 1
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "edge:5a16726b45cb5be6bebbbdd14b38d20c",
+      "source_id": "event:a371d394ffd45e249ba32723276aabe8",
+      "target_id": "entity:26553e73b2b55300a53a7f41c35ba386",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Voice message left on my phone",
+          "start_char": 0,
+          "end_char": 30,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev1:1",
+        "response_sha256": "8cd787331296b1cf996eb1295b19a84dd6d27c7f00b131122963835a6531a434",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:607f4317eaef5f809fb7873fb406e64c",
+      "source_id": "event:a371d394ffd45e249ba32723276aabe8",
+      "target_id": "entity:728686a83e3352cdba0df6d6af4b4971",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Voice message left on my phone stating that the IRS was going to put a lean against me for unpaid IRS taxes",
+          "start_char": 0,
+          "end_char": 107,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev1:speaker_ref",
+        "response_sha256": "8cd787331296b1cf996eb1295b19a84dd6d27c7f00b131122963835a6531a434",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:2823a2e0fca45a5db56ab5652dc33e34",
+      "source_id": "event:61af4d733dd55839a37cb762564d8bef",
+      "target_id": "entity:c8d740b075ce58f9bb0b3fe84595e504",
+      "relation_family": "semantic_role",
+      "predicate_raw": "alleged_actor",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'alleged_actor' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "the IRS was going to put a lean against me",
+          "start_char": 44,
+          "end_char": 86,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev2:1",
+        "response_sha256": "8cd787331296b1cf996eb1295b19a84dd6d27c7f00b131122963835a6531a434",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:523c157829c659739c08bd97a84634af",
+      "source_id": "event:61af4d733dd55839a37cb762564d8bef",
+      "target_id": "entity:26553e73b2b55300a53a7f41c35ba386",
+      "relation_family": "semantic_role",
+      "predicate_raw": "affected_person",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'affected_person' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "put a lean against me",
+          "start_char": 65,
+          "end_char": 86,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev2:2",
+        "response_sha256": "8cd787331296b1cf996eb1295b19a84dd6d27c7f00b131122963835a6531a434",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:95c0b7d984c05191ba5da69d46436738",
+      "source_id": "event:61af4d733dd55839a37cb762564d8bef",
+      "target_id": "entity:728686a83e3352cdba0df6d6af4b4971",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "stating that the IRS was going to put a lean against me for unpaid IRS taxes",
+          "start_char": 31,
+          "end_char": 107,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev2:speaker_ref",
+        "response_sha256": "8cd787331296b1cf996eb1295b19a84dd6d27c7f00b131122963835a6531a434",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:c5c890bf0ea3563da9a3823138bad40a",
+      "source_id": "event:94f6a270841252a6ae3fcd5146f80d3d",
+      "target_id": "entity:26553e73b2b55300a53a7f41c35ba386",
+      "relation_family": "semantic_role",
+      "predicate_raw": "addressee",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'addressee' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "They said to call the above telephone #",
+          "start_char": 161,
+          "end_char": 200,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev4:1",
+        "response_sha256": "8cd787331296b1cf996eb1295b19a84dd6d27c7f00b131122963835a6531a434",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:9f02c67a8e8f50c185691e310584cdcd",
+      "source_id": "event:94f6a270841252a6ae3fcd5146f80d3d",
+      "target_id": "entity:728686a83e3352cdba0df6d6af4b4971",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "They said to call the above telephone #",
+          "start_char": 161,
+          "end_char": 200,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev4:speaker_ref",
+        "response_sha256": "8cd787331296b1cf996eb1295b19a84dd6d27c7f00b131122963835a6531a434",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:8eca9d06736859aeb55ebafa92a909e4",
+      "source_id": "event:e22cb2d27a125e35b93b4252179946bc",
+      "target_id": "entity:26553e73b2b55300a53a7f41c35ba386",
+      "relation_family": "semantic_role",
+      "predicate_raw": "caller",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'caller' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I called the number from another telephone number",
+          "start_char": 202,
+          "end_char": 251,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev5:1",
+        "response_sha256": "8cd787331296b1cf996eb1295b19a84dd6d27c7f00b131122963835a6531a434",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:4b45c5d35c845c8e8aa6ebf14dc02902",
+      "source_id": "event:e22cb2d27a125e35b93b4252179946bc",
+      "target_id": "entity:728686a83e3352cdba0df6d6af4b4971",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I called the number",
+          "start_char": 202,
+          "end_char": 221,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev5:2",
+        "response_sha256": "8cd787331296b1cf996eb1295b19a84dd6d27c7f00b131122963835a6531a434",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:9732120968cd5aa98ff300b9247eb44c",
+      "source_id": "event:07eef0b8b5f859b49c248846be1fa275",
+      "target_id": "entity:728686a83e3352cdba0df6d6af4b4971",
+      "relation_family": "semantic_role",
+      "predicate_raw": "addressee",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'addressee' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I called the number from another telephone number - said that I was unsure why I received the call",
+          "start_char": 202,
+          "end_char": 300,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev6:1",
+        "response_sha256": "8cd787331296b1cf996eb1295b19a84dd6d27c7f00b131122963835a6531a434",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:9e899b08488851c5b9c2a2008816240c",
+      "source_id": "event:07eef0b8b5f859b49c248846be1fa275",
+      "target_id": "entity:26553e73b2b55300a53a7f41c35ba386",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "said that I was unsure why I received the call, and that I would have my CPA contact them",
+          "start_char": 254,
+          "end_char": 343,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev6:speaker_ref",
+        "response_sha256": "8cd787331296b1cf996eb1295b19a84dd6d27c7f00b131122963835a6531a434",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:0ef5f1340363528ab0fbb81bf3675565",
+      "source_id": "event:ee999df821845653b7f0637446a10f88",
+      "target_id": "entity:26553e73b2b55300a53a7f41c35ba386",
+      "relation_family": "semantic_role",
+      "predicate_raw": "experiencer",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'experiencer' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I was unsure why I received the call",
+          "start_char": 264,
+          "end_char": 300,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev7:1",
+        "response_sha256": "8cd787331296b1cf996eb1295b19a84dd6d27c7f00b131122963835a6531a434",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:9ad80a4b946a5c16ad683f450f32dee8",
+      "source_id": "event:ee999df821845653b7f0637446a10f88",
+      "target_id": "entity:26553e73b2b55300a53a7f41c35ba386",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I was unsure why I received the call",
+          "start_char": 264,
+          "end_char": 300,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev7:speaker_ref",
+        "response_sha256": "8cd787331296b1cf996eb1295b19a84dd6d27c7f00b131122963835a6531a434",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:0a41d8e96209592eadcf1bbf36b2ca30",
+      "source_id": "event:125d1975fb0b51be8d5f9f7a59024a15",
+      "target_id": "entity:270673c7e92a5672927920dfedf1f6b8",
+      "relation_family": "semantic_role",
+      "predicate_raw": "intended_contact",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'intended_contact' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I would have my CPA contact them",
+          "start_char": 311,
+          "end_char": 343,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev8:1",
+        "response_sha256": "8cd787331296b1cf996eb1295b19a84dd6d27c7f00b131122963835a6531a434",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:6e7ef3ff23325acdaa99093884488874",
+      "source_id": "event:125d1975fb0b51be8d5f9f7a59024a15",
+      "target_id": "entity:728686a83e3352cdba0df6d6af4b4971",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "contact them",
+          "start_char": 331,
+          "end_char": 343,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev8:2",
+        "response_sha256": "8cd787331296b1cf996eb1295b19a84dd6d27c7f00b131122963835a6531a434",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:f42a5218e5c453638d4e15f28038dbb7",
+      "source_id": "event:f1c95347fdf3585bbc49ac681d9dae95",
+      "target_id": "entity:26553e73b2b55300a53a7f41c35ba386",
+      "relation_family": "semantic_role",
+      "predicate_raw": "addressee",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'addressee' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "The woman (thick Indian accent) said",
+          "start_char": 345,
+          "end_char": 381,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev9:1",
+        "response_sha256": "8cd787331296b1cf996eb1295b19a84dd6d27c7f00b131122963835a6531a434",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:8c629498d73450e39bafc24230628a03",
+      "source_id": "event:f1c95347fdf3585bbc49ac681d9dae95",
+      "target_id": "entity:728686a83e3352cdba0df6d6af4b4971",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "said that they would not be able to share my situation with an Accountant since the IRS issue was mine alone",
+          "start_char": 377,
+          "end_char": 485,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev9:speaker_ref",
+        "response_sha256": "8cd787331296b1cf996eb1295b19a84dd6d27c7f00b131122963835a6531a434",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:ade6d1013fbd5f8ab75777d180a467e6",
+      "source_id": "event:7935936da6515385af39ebb5205e1478",
+      "target_id": "entity:26553e73b2b55300a53a7f41c35ba386",
+      "relation_family": "semantic_role",
+      "predicate_raw": "person_concerned",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'person_concerned' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "the IRS issue was mine alone",
+          "start_char": 457,
+          "end_char": 485,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev10:1",
+        "response_sha256": "8cd787331296b1cf996eb1295b19a84dd6d27c7f00b131122963835a6531a434",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:2922be56019052deb292d3c610e24373",
+      "source_id": "event:7935936da6515385af39ebb5205e1478",
+      "target_id": "entity:728686a83e3352cdba0df6d6af4b4971",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "since the IRS issue was mine alone",
+          "start_char": 451,
+          "end_char": 485,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev10:speaker_ref",
+        "response_sha256": "8cd787331296b1cf996eb1295b19a84dd6d27c7f00b131122963835a6531a434",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:4910ac33361c5232a465868871181728",
+      "source_id": "event:9df9f8a20db9592d9d32d2ab50ec37e1",
+      "target_id": "entity:26553e73b2b55300a53a7f41c35ba386",
+      "relation_family": "semantic_role",
+      "predicate_raw": "addressee",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'addressee' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "She asked for my last name",
+          "start_char": 487,
+          "end_char": 513,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev11:1",
+        "response_sha256": "8cd787331296b1cf996eb1295b19a84dd6d27c7f00b131122963835a6531a434",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:789bbf4d17a358dbb7ce0c6508b8ce46",
+      "source_id": "event:9df9f8a20db9592d9d32d2ab50ec37e1",
+      "target_id": "entity:728686a83e3352cdba0df6d6af4b4971",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "She asked for my last name to search the issue",
+          "start_char": 487,
+          "end_char": 533,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev11:speaker_ref",
+        "response_sha256": "8cd787331296b1cf996eb1295b19a84dd6d27c7f00b131122963835a6531a434",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:0477e3ec0c7450038d67bd17e60a828b",
+      "source_id": "event:ecf8380588f15441931575572397ca67",
+      "target_id": "entity:26553e73b2b55300a53a7f41c35ba386",
+      "relation_family": "semantic_role",
+      "predicate_raw": "requested_actor",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'requested_actor' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "She asked for my last name",
+          "start_char": 487,
+          "end_char": 513,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev12:1",
+        "response_sha256": "8cd787331296b1cf996eb1295b19a84dd6d27c7f00b131122963835a6531a434",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:06ad0f508e94557f8918f2f0f98f7219",
+      "source_id": "event:ecf8380588f15441931575572397ca67",
+      "target_id": "entity:728686a83e3352cdba0df6d6af4b4971",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "She asked for my last name",
+          "start_char": 487,
+          "end_char": 513,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev12:2",
+        "response_sha256": "8cd787331296b1cf996eb1295b19a84dd6d27c7f00b131122963835a6531a434",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:e832c7ff420d5c8a8ad822c332cb7a3e",
+      "source_id": "event:7d3160e40b445478812ea4592d1a8eba",
+      "target_id": "entity:728686a83e3352cdba0df6d6af4b4971",
+      "relation_family": "semantic_role",
+      "predicate_raw": "addressee",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'addressee' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I said that I don't want to handle the problem",
+          "start_char": 558,
+          "end_char": 604,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev13:1",
+        "response_sha256": "8cd787331296b1cf996eb1295b19a84dd6d27c7f00b131122963835a6531a434",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:9271b4fc91d35b74a7a0541f399f8e4a",
+      "source_id": "event:7d3160e40b445478812ea4592d1a8eba",
+      "target_id": "entity:26553e73b2b55300a53a7f41c35ba386",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I said that I don't want to handle the problem & let what may happen happen",
+          "start_char": 558,
+          "end_char": 633,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev13:speaker_ref",
+        "response_sha256": "8cd787331296b1cf996eb1295b19a84dd6d27c7f00b131122963835a6531a434",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:bfb62604951a57208a717ebb31d84efa",
+      "source_id": "event:73dfd4eb4ba25dfa80f80c853e4c32c5",
+      "target_id": "entity:26553e73b2b55300a53a7f41c35ba386",
+      "relation_family": "semantic_role",
+      "predicate_raw": "actor",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'actor' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I don't want to handle the problem",
+          "start_char": 570,
+          "end_char": 604,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev14:1",
+        "response_sha256": "8cd787331296b1cf996eb1295b19a84dd6d27c7f00b131122963835a6531a434",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:27124ed613655444ab1c414ef389efd4",
+      "source_id": "event:73dfd4eb4ba25dfa80f80c853e4c32c5",
+      "target_id": "entity:26553e73b2b55300a53a7f41c35ba386",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I don't want to handle the problem & let what may happen happen",
+          "start_char": 570,
+          "end_char": 633,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev14:speaker_ref",
+        "response_sha256": "8cd787331296b1cf996eb1295b19a84dd6d27c7f00b131122963835a6531a434",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:644c691e5ff75c00bc8580133124d010",
+      "source_id": "event:06acc6c7ca985b0bba90f39900c334e9",
+      "target_id": "entity:26553e73b2b55300a53a7f41c35ba386",
+      "relation_family": "semantic_role",
+      "predicate_raw": "addressee",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'addressee' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "She said OK",
+          "start_char": 635,
+          "end_char": 646,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev15:1",
+        "response_sha256": "8cd787331296b1cf996eb1295b19a84dd6d27c7f00b131122963835a6531a434",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:3e8cd304979351c3a4a5c863bd913f76",
+      "source_id": "event:06acc6c7ca985b0bba90f39900c334e9",
+      "target_id": "entity:728686a83e3352cdba0df6d6af4b4971",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "She said OK",
+          "start_char": 635,
+          "end_char": 646,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev15:speaker_ref",
+        "response_sha256": "8cd787331296b1cf996eb1295b19a84dd6d27c7f00b131122963835a6531a434",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:cce7a3b7058b5de2bcc24de739d3259f",
+      "source_id": "event:a371d394ffd45e249ba32723276aabe8",
+      "target_id": "event:61af4d733dd55839a37cb762564d8bef",
+      "relation_family": "interaction",
+      "predicate_raw": "stated in",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The voice message contained the claim about a future IRS lien.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Voice message left on my phone stating that the IRS was going to put a lean against me",
+          "start_char": 0,
+          "end_char": 86,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel1",
+        "response_sha256": "8cd787331296b1cf996eb1295b19a84dd6d27c7f00b131122963835a6531a434",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:6f99225911195e24a451991e9aa0b5b3",
+      "source_id": "event:a371d394ffd45e249ba32723276aabe8",
+      "target_id": "event:94f6a270841252a6ae3fcd5146f80d3d",
+      "relation_family": "interaction",
+      "predicate_raw": "included instruction",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The voice message directed the narrator to call the number.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "They said to call the above telephone #",
+          "start_char": 161,
+          "end_char": 200,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel3",
+        "response_sha256": "8cd787331296b1cf996eb1295b19a84dd6d27c7f00b131122963835a6531a434",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:31f43f664f665274929130a9b5bf4604",
+      "source_id": "event:a371d394ffd45e249ba32723276aabe8",
+      "target_id": "event:e22cb2d27a125e35b93b4252179946bc",
+      "relation_family": "causal",
+      "predicate_raw": "prompted the return call",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The narrator's call to the number from the message is strongly supported as a response to that message and its instruction.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "They said to call the above telephone #",
+          "start_char": 161,
+          "end_char": 200,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "I called the number",
+          "start_char": 202,
+          "end_char": 221,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel4",
+        "response_sha256": "8cd787331296b1cf996eb1295b19a84dd6d27c7f00b131122963835a6531a434",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:64c9f00d18fd51d789d856b287b3ea81",
+      "source_id": "event:94f6a270841252a6ae3fcd5146f80d3d",
+      "target_id": "event:e22cb2d27a125e35b93b4252179946bc",
+      "relation_family": "dependency",
+      "predicate_raw": "was followed by fulfillment of requested call",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The requested call was subsequently performed by the narrator.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "They said to call the above telephone #",
+          "start_char": 161,
+          "end_char": 200,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "I called the number",
+          "start_char": 202,
+          "end_char": 221,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel5",
+        "response_sha256": "8cd787331296b1cf996eb1295b19a84dd6d27c7f00b131122963835a6531a434",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:e8cda91741aa51aead79dbba021b233b",
+      "source_id": "event:a371d394ffd45e249ba32723276aabe8",
+      "target_id": "event:e22cb2d27a125e35b93b4252179946bc",
+      "relation_family": "temporal",
+      "predicate_raw": "preceded",
+      "canonical_predicate_id": null,
+      "temporal_kind": "precedence",
+      "description": "The voice message was received before the narrator called the number.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Voice message left on my phone",
+          "start_char": 0,
+          "end_char": 30,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "I called the number",
+          "start_char": 202,
+          "end_char": 221,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel6",
+        "response_sha256": "8cd787331296b1cf996eb1295b19a84dd6d27c7f00b131122963835a6531a434",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:9282d6cf18fa52e089d10de44725dca6",
+      "source_id": "event:e22cb2d27a125e35b93b4252179946bc",
+      "target_id": "event:07eef0b8b5f859b49c248846be1fa275",
+      "relation_family": "interaction",
+      "predicate_raw": "was followed by conversation in which narrator stated",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The narrator made the statements during the return call.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I called the number from another telephone number - said that I was unsure why I received the call",
+          "start_char": 202,
+          "end_char": 300,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel7",
+        "response_sha256": "8cd787331296b1cf996eb1295b19a84dd6d27c7f00b131122963835a6531a434",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:0208978d213b5b83929309c9690d85e5",
+      "source_id": "event:07eef0b8b5f859b49c248846be1fa275",
+      "target_id": "event:ee999df821845653b7f0637446a10f88",
+      "relation_family": "interaction",
+      "predicate_raw": "expressed content",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The narrator's statement expressed uncertainty about why the call had been received.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "said that I was unsure why I received the call",
+          "start_char": 254,
+          "end_char": 300,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel8",
+        "response_sha256": "8cd787331296b1cf996eb1295b19a84dd6d27c7f00b131122963835a6531a434",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:de8b3d20340f5e18b069df634850ed26",
+      "source_id": "event:07eef0b8b5f859b49c248846be1fa275",
+      "target_id": "event:125d1975fb0b51be8d5f9f7a59024a15",
+      "relation_family": "interaction",
+      "predicate_raw": "stated intention",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The narrator's statement conveyed the intended CPA contact.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "and that I would have my CPA contact them",
+          "start_char": 302,
+          "end_char": 343,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel9",
+        "response_sha256": "8cd787331296b1cf996eb1295b19a84dd6d27c7f00b131122963835a6531a434",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:57a3f7f5a14e50409603f2ba28c0fde2",
+      "source_id": "event:f1c95347fdf3585bbc49ac681d9dae95",
+      "target_id": "event:7935936da6515385af39ebb5205e1478",
+      "relation_family": "interaction",
+      "predicate_raw": "gave as reason",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The caller's statement gave the claim that the issue was the narrator's alone as the reason for not sharing the situation with an accountant.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "would not be able to share my situation with an Accountant since the IRS issue was mine alone",
+          "start_char": 392,
+          "end_char": 485,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel11",
+        "response_sha256": "8cd787331296b1cf996eb1295b19a84dd6d27c7f00b131122963835a6531a434",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:ee203648705a545da91f551ccb33cc0e",
+      "source_id": "event:f1c95347fdf3585bbc49ac681d9dae95",
+      "target_id": "event:9df9f8a20db9592d9d32d2ab50ec37e1",
+      "relation_family": "temporal",
+      "predicate_raw": "preceded caller's request",
+      "canonical_predicate_id": null,
+      "temporal_kind": "precedence",
+      "description": "The caller's statement about not sharing the situation came before the request for the narrator's last name in the reported conversation.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "said that they would not be able to share my situation with an Accountant",
+          "start_char": 377,
+          "end_char": 450,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "She asked for my last name",
+          "start_char": 487,
+          "end_char": 513,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel12",
+        "response_sha256": "8cd787331296b1cf996eb1295b19a84dd6d27c7f00b131122963835a6531a434",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:6326b79aa5835394a0db19a139c7d317",
+      "source_id": "event:9df9f8a20db9592d9d32d2ab50ec37e1",
+      "target_id": "event:ecf8380588f15441931575572397ca67",
+      "relation_family": "dependency",
+      "predicate_raw": "requested",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The request called for the narrator to disclose their last name.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "She asked for my last name",
+          "start_char": 487,
+          "end_char": 513,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "I didn't give it",
+          "start_char": 537,
+          "end_char": 553,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel13",
+        "response_sha256": "8cd787331296b1cf996eb1295b19a84dd6d27c7f00b131122963835a6531a434",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:f4914b5bfdcc598f98f5eb2bec4b9f7c",
+      "source_id": "event:9df9f8a20db9592d9d32d2ab50ec37e1",
+      "target_id": "event:ecf8380588f15441931575572397ca67",
+      "relation_family": "interaction",
+      "predicate_raw": "was refused by non-disclosure",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The narrator did not provide the last name requested by the caller.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "She asked for my last name",
+          "start_char": 487,
+          "end_char": 513,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "I didn't give it",
+          "start_char": 537,
+          "end_char": 553,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel14",
+        "response_sha256": "8cd787331296b1cf996eb1295b19a84dd6d27c7f00b131122963835a6531a434",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:c165a7ed78155d48a6aab2204363cb58",
+      "source_id": "event:9df9f8a20db9592d9d32d2ab50ec37e1",
+      "target_id": "event:7d3160e40b445478812ea4592d1a8eba",
+      "relation_family": "interaction",
+      "predicate_raw": "was followed by narrator's response",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "After the request, the narrator said they did not want to handle the problem and would let events happen as they might.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "She asked for my last name",
+          "start_char": 487,
+          "end_char": 513,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "I said that I don't want to handle the problem & let what may happen happen",
+          "start_char": 558,
+          "end_char": 633,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel15",
+        "response_sha256": "8cd787331296b1cf996eb1295b19a84dd6d27c7f00b131122963835a6531a434",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:46dc0674adc0505fa7e488da5fb5f6ca",
+      "source_id": "event:7d3160e40b445478812ea4592d1a8eba",
+      "target_id": "event:73dfd4eb4ba25dfa80f80c853e4c32c5",
+      "relation_family": "interaction",
+      "predicate_raw": "expressed content",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The narrator's statement conveyed the stated intention not to handle the problem.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I said that I don't want to handle the problem",
+          "start_char": 558,
+          "end_char": 604,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel16",
+        "response_sha256": "8cd787331296b1cf996eb1295b19a84dd6d27c7f00b131122963835a6531a434",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:94f7ca8737c05e618f50b039840dcf38",
+      "source_id": "event:7d3160e40b445478812ea4592d1a8eba",
+      "target_id": "event:06acc6c7ca985b0bba90f39900c334e9",
+      "relation_family": "interaction",
+      "predicate_raw": "was acknowledged by",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The caller's OK acknowledged the narrator's response.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "I said that I don't want to handle the problem",
+          "start_char": 558,
+          "end_char": 604,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "She said OK",
+          "start_char": 635,
+          "end_char": 646,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel17",
+        "response_sha256": "8cd787331296b1cf996eb1295b19a84dd6d27c7f00b131122963835a6531a434",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:1a9362e16b53526f83cff25b1d7ce12f",
+      "source_id": "event:06acc6c7ca985b0bba90f39900c334e9",
+      "target_id": "event:6800dded799659aa8621d7c9dff6b81f",
+      "relation_family": "temporal",
+      "predicate_raw": "preceded",
+      "canonical_predicate_id": null,
+      "temporal_kind": "immediate_precedence",
+      "description": "The caller said OK and then hung up.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "She said OK and hung up",
+          "start_char": 635,
+          "end_char": 658,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel18",
+        "response_sha256": "8cd787331296b1cf996eb1295b19a84dd6d27c7f00b131122963835a6531a434",
+        "response_attempt": 1
+      }
+    }
+  ],
+  "unresolved": [
+    {
+      "stage": "pass1",
+      "record_type": "Entity",
+      "reason": "quote_not_found",
+      "raw_record": {
+        "local_id": "ent5",
+        "entity_type": "person",
+        "name": "Accountant",
+        "description": "An accountant referred to by the woman when explaining that she would not share the narrator's situation with one.",
+        "evidence": {
+          "quote": "They said that I was unsure why I received the call, and that I would have my CPA contact them. The woman (thick Indian accent) said that they would not be able to share my situation with an Accountant"
+        }
+      },
+      "related_ids": [
+        "ent5"
+      ]
+    },
+    {
+      "stage": "pass1",
+      "record_type": "Event",
+      "reason": "quote_not_found",
+      "raw_record": {
+        "local_id": "ev3",
+        "event_type": "claim",
+        "label": "Claim that this was the last contact attempt",
+        "description": "The message represented itself or its sender as making a last attempt to contact the narrator.",
+        "event_kind": "proposition",
+        "realization_status": "unknown",
+        "modality": "actual",
+        "assertion": {
+          "source_kind": "quoted_actor",
+          "source_entity_ref": "ent2",
+          "epistemic_status": "alleged"
+        },
+        "polarity": "positive",
+        "speaker_ref": "ent2",
+        "arguments": [
+          {
+            "role": "recipient",
+            "entity_ref": "ent1",
+            "evidence": {
+              "quote": "this was their last attempt to contact me"
+            }
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "this was their last attempt to contact me"
+          }
+        ]
+      },
+      "related_ids": [
+        "ev3"
+      ]
+    },
+    {
+      "stage": "pass1",
+      "record_type": "argument",
+      "reason": "quote_not_found",
+      "raw_record": {
+        "role": "actor",
+        "entity_ref": "ent2",
+        "evidence": {
+          "quote": "She ... hung up"
+        }
+      },
+      "related_ids": [
+        "ev16",
+        "ent2"
+      ]
+    },
+    {
+      "stage": "pass2",
+      "record_type": "relation",
+      "reason": "unknown_or_rejected_endpoint",
+      "raw_record": {
+        "local_id": "rel2",
+        "source_ref": "ev1",
+        "target_ref": "ev3",
+        "predicate_raw": "stated in",
+        "relation_family": "interaction",
+        "description": "The voice message contained the claim that this was the last attempt to contact the narrator.",
+        "certainty": "explicit",
+        "evidence": [
+          {
+            "quote": "Voice message left on my phone stating that the IRS was going to put a lean against me for unpaid IRS taxes and that this was their last attempt to contact me"
+          }
+        ]
+      },
+      "related_ids": [
+        "ev1",
+        "ev3"
+      ]
+    },
+    {
+      "stage": "pass2",
+      "record_type": "relation",
+      "reason": "quote_not_found",
+      "raw_record": {
+        "local_id": "rel10",
+        "source_ref": "ev6",
+        "target_ref": "ev9",
+        "predicate_raw": "was answered by caller's statement",
+        "relation_family": "interaction",
+        "description": "After the narrator explained they would have their CPA contact the callers, the woman responded that she could not share the situation with an accountant.",
+        "certainty": "strongly_supported",
+        "evidence": [
+          {
+            "quote": "I would have my CPA contact them"
+          },
+          {
+            "quote": "The woman ... said that they would not be able to share my situation with an Accountant"
+          }
+        ]
+      },
+      "related_ids": []
+    }
+  ]
+}

@@ -1,0 +1,355 @@
+{
+  "definitions": [
+    {
+      "definition_id": "semantic_role::would_be_message_leaver::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "would_be_message_leaver",
+      "definition": "The Entity is the person or party presented as the prospective or intended party who would leave a message in the Event. The single excerpt refers to a number trying to call, but does not directly establish that a message was left or intended; keep the role limited to a candidate message-leaving participant.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "same number tried to call me"
+      ],
+      "near_miss_distinctions": [
+        "A caller is not necessarily a message leaver; the excerpt does not say a message was left.",
+        "Do not treat the number itself as the message-leaving participant unless the surrounding context identifies it as an entity."
+      ],
+      "evidence_context_ids": [
+        "edge:a87eb10e61a95c23ab9921c5d482e523"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::would_be_message_leaver::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::would_be_orderer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "would_be_orderer",
+      "definition": "The Entity is the person or party alleged or expected to have placed the order associated with the Event. The excerpt is a denial that the addressee ordered, so it supports an orderer role without establishing that an order actually occurred.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "you didn't order"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish from a payer: ordering is placing an order, not necessarily paying for it.",
+        "The denial does not establish that the Entity actually placed an order."
+      ],
+      "evidence_context_ids": [
+        "edge:361353c17fa7540984198e17cd01aaea"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::would_be_orderer::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::would_be_payer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "would_be_payer",
+      "definition": "The Entity is the person or party presented as the prospective or expected payer in the Event. The excerpt denies sending money, which is consistent with an expected payer role but does not show that payment occurred.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I did not send any money"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish from an orderer, who places an order but need not pay.",
+        "Sending money is evidence relevant to payment, but the excerpt does not establish a completed payment."
+      ],
+      "evidence_context_ids": [
+        "edge:ca8ddf8a53cf5dbdaf4987816f463aa2"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::would_be_payer::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::would_be_provider::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "would_be_provider",
+      "definition": "The Entity is a candidate or expected provider associated with the Event. The excerpt only notes that no phone or physical location was provided, so it does not identify what the Entity would provide or establish that an act of providing occurred.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "No phone or physical location provided."
+      ],
+      "near_miss_distinctions": [
+        "Do not assume the role means provider of a phone number or physical location; the excerpt describes their absence, not who was expected to provide them.",
+        "Distinguish from a sender or shipper, whose role would concern sending or shipping."
+      ],
+      "evidence_context_ids": [
+        "edge:085f76ae964f5e30b0c7f4ecd108edac"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::would_be_provider::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::would_be_reporter::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "would_be_reporter",
+      "definition": "The Entity is the person or party presented as the prospective or expected reporter in the Event. The excerpt denies reporting, and gives no further detail about what was or would be reported.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I did not report"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish from a requester, who asks for something rather than reports something.",
+        "The excerpt does not specify the report's subject, recipient, or whether reporting occurred."
+      ],
+      "evidence_context_ids": [
+        "edge:8e234a4d8a3b54fdaa182660cb4231ab"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::would_be_reporter::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::would_be_requester::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "would_be_requester",
+      "definition": "The Entity is the person or party presented as the prospective or expected requester in the Event. The excerpt says the party did not ask, leaving the object or purpose of the request unspecified.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they did not ask"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish from an orderer: asking or requesting does not itself establish that an order was placed.",
+        "The excerpt does not establish that a request was actually made."
+      ],
+      "evidence_context_ids": [
+        "edge:cccefedeaf3b581e89d4b7bedfa36592"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::would_be_requester::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::would_be_sender::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "would_be_sender",
+      "definition": "The Entity is the person or party presented as a sender, or as the party expected or relevant to send something, in the Event. The excerpts include a lack of confirmation after money was taken, non-response, and a refusal; they do not consistently specify what would be sent, so the role should remain broad.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "They took my money and sent no confirmation",
+        "they won’t reply",
+        "She said no"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish from would_be_payer, which concerns paying or sending money rather than sending an unspecified item or communication.",
+        "The examples do not establish that the Entity completed a sending action; one mentions no confirmation, while the others are fragmentary."
+      ],
+      "evidence_context_ids": [
+        "edge:5734750330b6530194880170fe6c0044",
+        "edge:61e51f3d1a7c5cd3b232200118898cd6",
+        "edge:a2b71a5d863c54aba362a0507fd2b017"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::would_be_sender::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::would_be_senders::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "would_be_senders",
+      "definition": "The Entity is a person or party, potentially one of multiple senders, presented as expected or relevant to sending money in the Event. The excerpt says no more money was sent; it does not establish that the Entity sent money or explain why sending stopped.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "we just didn’t send anymore money"
+      ],
+      "near_miss_distinctions": [
+        "Keep this plural raw label distinct from would_be_sender; the supplied instance does not establish whether the Entity is a group or whether the plural form is merely label variation.",
+        "Distinguish from would_be_payer only cautiously: the excerpt concerns sending money, but does not explicitly describe a payment."
+      ],
+      "evidence_context_ids": [
+        "edge:5e766a3c220159fc9b2deecafca147c6",
+        "edge:7b764a725a495c3095001a24de05892e"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::would_be_senders::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::would_be_shipper::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "would_be_shipper",
+      "definition": "The Entity is a candidate or expected party responsible for shipping something in the Event. The excerpt describes taking money and not replying, but does not explicitly mention shipment, so the shipping interpretation is supported primarily by the label and remains uncertain.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they just take your money and don't reply"
+      ],
+      "near_miss_distinctions": [
+        "Do not equate shipping with sending a message or confirmation; the excerpt mentions non-response but no shipment.",
+        "Do not infer that anything was shipped or that the Entity's shipping role was fulfilled."
+      ],
+      "evidence_context_ids": [
+        "edge:2a69131064c3505e8e5939b6f597164d"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::would_be_shipper::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::would_be_speaker::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "would_be_speaker",
+      "definition": "The Entity is the person or party presented as a prospective or expected speaker in the Event. The excerpt says the speaker has not been able to speak, without specifying the setting or intended audience.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I have not been able to speak"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish from writer, which concerns producing written material rather than speaking.",
+        "The excerpt indicates inability to speak, not that speaking occurred."
+      ],
+      "evidence_context_ids": [
+        "edge:317f4d17534c529b9db7363840fcb0a1"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::would_be_speaker::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::writer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "writer",
+      "definition": "The Entity is the person or party who writes, or is identified as the writer of, the written content or item associated with the Event. The instances cover composing a message, writing a promissory note, and writing down a number; they also include a negated writing reference.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Im writing this",
+        "prompted me to write to you.",
+        "she did not write",
+        "He wrote me a promissory note",
+        "I wrote this number down",
+        "im writing this"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish from written_item, which is the content or object written rather than its writer.",
+        "The examples span different kinds of writing; they do not support narrowing the role to a particular genre or medium."
+      ],
+      "evidence_context_ids": [
+        "edge:9774377688c85ecbb52ed3029834bab7",
+        "edge:d00144d411ae5b77b100eb7d6558d90c",
+        "edge:cfe6053d56535447acc0717ca1b36355",
+        "edge:2e05cbbfd4e25d43bfa5393950e31891",
+        "edge:2f2438246b435c1e9f63b1c56996eb29",
+        "edge:4575e80576db59d4ad54c6c7d7983443"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::writer::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::written_item::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "written_item",
+      "definition": "The Entity is the item or content written in the Event. The sole excerpt points to a number written down; the evidence does not establish a broader range of item types.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "this number down as well"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish from writer, the person who produces the written item.",
+        "The observed item is a number, but the role should not be restricted to numbers beyond this single instance."
+      ],
+      "evidence_context_ids": [
+        "edge:88148524f7c55fcd81094b550ede560f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::written_item::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::wrong_number::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "wrong_number",
+      "definition": "The Entity is the number identified as incorrect or wrong in the Event. The excerpt supplies the phrase “the wrong number” but does not establish whether it is a phone number or another kind of number.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the wrong number"
+      ],
+      "near_miss_distinctions": [
+        "Do not assume the Entity is a person who called the wrong number; the observed role points to the number itself.",
+        "The excerpt does not specify what makes the number wrong or what type of number it is."
+      ],
+      "evidence_context_ids": [
+        "edge:42aa46eba86053218e179ac5b2d49570"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::wrong_number::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::zip_code_areas::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "zip_code_areas",
+      "definition": "The Entity is one or more ZIP-code area identifiers associated with the Event. The instance lists three codes under the heading “Zip Code Areas”; it does not specify the relationship beyond that association.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Zip Code Areas: 68701, 68702, & 68748"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish the listed area-code entities from a street address or a specific physical location.",
+        "The excerpt does not establish whether the codes are locations where an event occurred, service areas, or another kind of geographic association."
+      ],
+      "evidence_context_ids": [
+        "edge:1e5b27e2c5f45dfca830bec1b3db6e6d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::zip_code_areas::Event>Entity"
+    }
+  ]
+}

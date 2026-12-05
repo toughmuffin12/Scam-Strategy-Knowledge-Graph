@@ -154,3 +154,8 @@ not establish semantic correctness or grant permission for public redistribution
 ## Release verification
 
 The file inventory, privacy boundaries, offline test result, and known limitations are recorded in [release verification](docs/release_verification.md). File hashes are listed in [the release hash manifest](docs/release_hash_manifest.json).
+
+
+## Dataset v0.1: Stage 1–3 outputs
+
+The frozen 625-report dataset now has a separate [`SSKG_Dataset_v0.1_Stages_1-3/`](SSKG_Dataset_v0.1_Stages_1-3/README.md) folder containing Stage 1 raw graph outputs, Stage 2 semantic definitions and parsed batch results, and Stage 3 canonicalized graphs and mapping results. The original narratives and provider request/response logs are not included. The 625 Stage 4 final graphs remain in the existing sibling `SSKG_Dataset_v0.1_Final_Graphs/` folder. These are automated, unverified research outputs; the repository remains private because derived graphs can contain evidence excerpts and report-derived identifiers.

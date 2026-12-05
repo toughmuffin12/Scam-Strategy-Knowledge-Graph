@@ -1,0 +1,1731 @@
+{
+  "report_id": "259495",
+  "narrative_sha256": "e14f9202fe6a50c2271584a64adb477bb8ca18a30a05a958afcedeaa912277c2",
+  "schema_version": "sskg_event_graph_v0.1",
+  "status": "partial",
+  "nodes": [
+    {
+      "node_id": "entity:ab58a2d2b2785fc494f78c14639fb0b7",
+      "node_class": "Entity",
+      "local_id": "ent_company",
+      "label": "the company",
+      "description": "The online company that offers clothes and sends the customer a product.",
+      "entity_type_raw": "organization",
+      "canonical_type_id": null,
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "This company offers nice clothes online",
+          "start_char": 0,
+          "end_char": 39,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent_company",
+        "response_sha256": "b802ce8a709cd17b328199cb879657b764fb127bfbee1ed6d8d3181352c1129a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:6e031b872878555fa668fc56c2b3154c",
+      "node_class": "Entity",
+      "local_id": "ent_customer",
+      "label": "customer (you)",
+      "description": "The customer who orders the product and asks for money back; addressed as “you” in the narrative.",
+      "entity_type_raw": "person",
+      "canonical_type_id": null,
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "When you ask for your money back",
+          "start_char": 147,
+          "end_char": 179,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent_customer",
+        "response_sha256": "b802ce8a709cd17b328199cb879657b764fb127bfbee1ed6d8d3181352c1129a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:2f1d71ba188e54da9bd2808c3bf6320f",
+      "node_class": "Entity",
+      "local_id": "ent_clothes",
+      "label": "nice clothes / product",
+      "description": "The clothes offered online and the product the customer orders.",
+      "entity_type_raw": "product",
+      "canonical_type_id": null,
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "offers nice clothes online",
+          "start_char": 13,
+          "end_char": 39,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent_clothes",
+        "response_sha256": "b802ce8a709cd17b328199cb879657b764fb127bfbee1ed6d8d3181352c1129a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:e0b7e989cbca5725902135987acb2413",
+      "node_class": "Entity",
+      "local_id": "ent_copy",
+      "label": "cheap defective copy",
+      "description": "The cheap, defective copy sent to the customer instead of the product offered.",
+      "entity_type_raw": "product",
+      "canonical_type_id": null,
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "a cheap copy of the product made in china with a cheap fabric and defective",
+          "start_char": 70,
+          "end_char": 145,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent_copy",
+        "response_sha256": "b802ce8a709cd17b328199cb879657b764fb127bfbee1ed6d8d3181352c1129a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:0d13e0fb87f15bda9eac8d5e5c0ffd59",
+      "node_class": "Entity",
+      "local_id": "ent_china",
+      "label": "China",
+      "description": "The stated location to which the product would need to be sent back; also identified as where the copy was made.",
+      "entity_type_raw": "location",
+      "canonical_type_id": null,
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "send the product back to china",
+          "start_char": 206,
+          "end_char": 236,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent_china",
+        "response_sha256": "b802ce8a709cd17b328199cb879657b764fb127bfbee1ed6d8d3181352c1129a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:ffcdfacc48795418862f0fc0d4a23835",
+      "node_class": "Entity",
+      "local_id": "ent_shipping",
+      "label": "shipping",
+      "description": "Shipping that the customer is told to pay for returning the product.",
+      "entity_type_raw": "service",
+      "canonical_type_id": null,
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "pay for  shipping",
+          "start_char": 241,
+          "end_char": 258,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent_shipping",
+        "response_sha256": "b802ce8a709cd17b328199cb879657b764fb127bfbee1ed6d8d3181352c1129a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:fe783af18aaa56dfb96012533b65d144",
+      "node_class": "Event",
+      "local_id": "ev_offer",
+      "label": "Company offers clothes online",
+      "description": "The company offers nice clothes for sale online.",
+      "event_type_raw": "offer",
+      "canonical_type_id": null,
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent_customer",
+        "source_entity_id": "entity:6e031b872878555fa668fc56c2b3154c"
+      },
+      "polarity": "positive",
+      "speech_act": "offer",
+      "speaker_local_id": "ent_company",
+      "speaker_id": "entity:ab58a2d2b2785fc494f78c14639fb0b7",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "This company offers nice clothes online",
+          "start_char": 0,
+          "end_char": 39,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_offer",
+        "response_sha256": "b802ce8a709cd17b328199cb879657b764fb127bfbee1ed6d8d3181352c1129a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:c09b3134331754c0a7e580bf1ec07e8b",
+      "node_class": "Event",
+      "local_id": "ev_order",
+      "label": "Customer orders the product",
+      "description": "The customer orders the product offered online.",
+      "event_type_raw": "order",
+      "canonical_type_id": null,
+      "event_kind": "occurrence",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent_customer",
+        "source_entity_id": "entity:6e031b872878555fa668fc56c2b3154c"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "when you order",
+          "start_char": 41,
+          "end_char": 55,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_order",
+        "response_sha256": "b802ce8a709cd17b328199cb879657b764fb127bfbee1ed6d8d3181352c1129a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:6d8d01310bb851abac37dcf55897fa6d",
+      "node_class": "Event",
+      "local_id": "ev_send",
+      "label": "Company sends a cheap defective copy",
+      "description": "The company sends the customer a cheap, defective copy made in China with cheap fabric.",
+      "event_type_raw": "sending",
+      "canonical_type_id": null,
+      "event_kind": "occurrence",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent_customer",
+        "source_entity_id": "entity:6e031b872878555fa668fc56c2b3154c"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "when you order they send you a cheap copy of the product made in china with a cheap fabric and defective",
+          "start_char": 41,
+          "end_char": 145,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_send",
+        "response_sha256": "b802ce8a709cd17b328199cb879657b764fb127bfbee1ed6d8d3181352c1129a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:b04334d21720518b98fcea77b91b64e3",
+      "node_class": "Event",
+      "local_id": "ev_refund_request",
+      "label": "Customer asks for money back",
+      "description": "The customer asks the company to return the money paid for the product.",
+      "event_type_raw": "refund_request",
+      "canonical_type_id": null,
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent_customer",
+        "source_entity_id": "entity:6e031b872878555fa668fc56c2b3154c"
+      },
+      "polarity": "positive",
+      "speech_act": "request",
+      "speaker_local_id": "ent_customer",
+      "speaker_id": "entity:6e031b872878555fa668fc56c2b3154c",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "When you ask for your money back",
+          "start_char": 147,
+          "end_char": 179,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_refund_request",
+        "response_sha256": "b802ce8a709cd17b328199cb879657b764fb127bfbee1ed6d8d3181352c1129a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:65ac36679ff658a78a533ee1b7d3c1e5",
+      "node_class": "Event",
+      "local_id": "ev_return_terms_statement",
+      "label": "Company states return and shipping requirements",
+      "description": "The company tells the customer that the product needs to be sent back to China and that the customer needs to pay for shipping.",
+      "event_type_raw": "statement",
+      "canonical_type_id": null,
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent_customer",
+        "source_entity_id": "entity:6e031b872878555fa668fc56c2b3154c"
+      },
+      "polarity": "positive",
+      "speech_act": "states_requirement",
+      "speaker_local_id": "ent_company",
+      "speaker_id": "entity:ab58a2d2b2785fc494f78c14639fb0b7",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "they say that you need to send the product back to china and pay for  shipping",
+          "start_char": 180,
+          "end_char": 258,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_return_terms_statement",
+        "response_sha256": "b802ce8a709cd17b328199cb879657b764fb127bfbee1ed6d8d3181352c1129a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:7529089dd24a5c66aed02a468893e689",
+      "node_class": "Event",
+      "local_id": "ev_return",
+      "label": "Return product to China",
+      "description": "The stated requirement that the customer send the product back to China; the narrative does not say whether this return occurred.",
+      "event_type_raw": "return_product",
+      "canonical_type_id": null,
+      "event_kind": "proposition",
+      "realization_status": "unknown",
+      "modality": "requested",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "ent_company",
+        "source_entity_id": "entity:ab58a2d2b2785fc494f78c14639fb0b7"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "you need to send the product back to china",
+          "start_char": 194,
+          "end_char": 236,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_return",
+        "response_sha256": "b802ce8a709cd17b328199cb879657b764fb127bfbee1ed6d8d3181352c1129a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:b9ba91cc23785f6aaabd77b50e0e3f5c",
+      "node_class": "Event",
+      "local_id": "ev_pay_shipping",
+      "label": "Pay for return shipping",
+      "description": "The stated requirement that the customer pay for shipping the product back; the narrative does not say whether payment occurred.",
+      "event_type_raw": "shipping_payment",
+      "canonical_type_id": null,
+      "event_kind": "proposition",
+      "realization_status": "unknown",
+      "modality": "requested",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "ent_company",
+        "source_entity_id": "entity:ab58a2d2b2785fc494f78c14639fb0b7"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "pay for  shipping",
+          "start_char": 241,
+          "end_char": 258,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_pay_shipping",
+        "response_sha256": "b802ce8a709cd17b328199cb879657b764fb127bfbee1ed6d8d3181352c1129a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:10038ba81cc050e193bc6b8f3824fe27",
+      "node_class": "Event",
+      "local_id": "ev_shipping_expensive",
+      "label": "Return shipping is expensive",
+      "description": "The narrator describes the shipping cost as so expensive that returning the product is not worthwhile.",
+      "event_type_raw": "cost_assessment",
+      "canonical_type_id": null,
+      "event_kind": "state",
+      "realization_status": "unknown",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent_customer",
+        "source_entity_id": "entity:6e031b872878555fa668fc56c2b3154c"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "shipping  which is  so expensive",
+          "start_char": 250,
+          "end_char": 282,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_shipping_expensive",
+        "response_sha256": "b802ce8a709cd17b328199cb879657b764fb127bfbee1ed6d8d3181352c1129a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:3bb5eec1055a5aa78a17d723570c816e",
+      "node_class": "Event",
+      "local_id": "ev_return_not_worthwhile",
+      "label": "Returning the product is not worthwhile",
+      "description": "The narrator assesses that the return is not worth the expense of shipping.",
+      "event_type_raw": "assessment",
+      "canonical_type_id": null,
+      "event_kind": "proposition",
+      "realization_status": "unknown",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "believed",
+        "source_entity_local_id": "ent_customer",
+        "source_entity_id": "entity:6e031b872878555fa668fc56c2b3154c"
+      },
+      "polarity": "negative",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "so expensive  that is not worth it",
+          "start_char": 270,
+          "end_char": 304,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_return_not_worthwhile",
+        "response_sha256": "b802ce8a709cd17b328199cb879657b764fb127bfbee1ed6d8d3181352c1129a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:428c8c88ab705aef83f64a38de5ad2ff",
+      "node_class": "Event",
+      "local_id": "ev_loss",
+      "label": "Customer ends up losing money",
+      "description": "The customer ends up losing money in the incident.",
+      "event_type_raw": "financial_loss",
+      "canonical_type_id": null,
+      "event_kind": "occurrence",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent_customer",
+        "source_entity_id": "entity:6e031b872878555fa668fc56c2b3154c"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "You end up losing your money",
+          "start_char": 377,
+          "end_char": 405,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_loss",
+        "response_sha256": "b802ce8a709cd17b328199cb879657b764fb127bfbee1ed6d8d3181352c1129a",
+        "response_attempt": 1
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "edge:f02857d91868557b825ac9b7459fead2",
+      "source_id": "event:fe783af18aaa56dfb96012533b65d144",
+      "target_id": "entity:ab58a2d2b2785fc494f78c14639fb0b7",
+      "relation_family": "semantic_role",
+      "predicate_raw": "offeror",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'offeror' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "This company offers",
+          "start_char": 0,
+          "end_char": 19,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_offer:1",
+        "response_sha256": "b802ce8a709cd17b328199cb879657b764fb127bfbee1ed6d8d3181352c1129a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:b2916b7778c150c89bfa328fd341add0",
+      "source_id": "event:fe783af18aaa56dfb96012533b65d144",
+      "target_id": "entity:2f1d71ba188e54da9bd2808c3bf6320f",
+      "relation_family": "semantic_role",
+      "predicate_raw": "offered_product",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'offered_product' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "offers nice clothes online",
+          "start_char": 13,
+          "end_char": 39,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_offer:2",
+        "response_sha256": "b802ce8a709cd17b328199cb879657b764fb127bfbee1ed6d8d3181352c1129a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:b590ffdab39b5b9880f5ef1cd300d17f",
+      "source_id": "event:fe783af18aaa56dfb96012533b65d144",
+      "target_id": "entity:ab58a2d2b2785fc494f78c14639fb0b7",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "This company offers nice clothes online",
+          "start_char": 0,
+          "end_char": 39,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_offer:speaker_ref",
+        "response_sha256": "b802ce8a709cd17b328199cb879657b764fb127bfbee1ed6d8d3181352c1129a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:16686c9d5d3551b6b6b2a984046c8ff4",
+      "source_id": "event:c09b3134331754c0a7e580bf1ec07e8b",
+      "target_id": "entity:6e031b872878555fa668fc56c2b3154c",
+      "relation_family": "semantic_role",
+      "predicate_raw": "customer",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'customer' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "when you order",
+          "start_char": 41,
+          "end_char": 55,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_order:1",
+        "response_sha256": "b802ce8a709cd17b328199cb879657b764fb127bfbee1ed6d8d3181352c1129a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:6b09f405cea15d4882dd7f9b7f142053",
+      "source_id": "event:c09b3134331754c0a7e580bf1ec07e8b",
+      "target_id": "entity:2f1d71ba188e54da9bd2808c3bf6320f",
+      "relation_family": "semantic_role",
+      "predicate_raw": "ordered_product",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'ordered_product' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "when you order",
+          "start_char": 41,
+          "end_char": 55,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_order:2",
+        "response_sha256": "b802ce8a709cd17b328199cb879657b764fb127bfbee1ed6d8d3181352c1129a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:3aa500e3dbfc589ab57380dcb34de261",
+      "source_id": "event:6d8d01310bb851abac37dcf55897fa6d",
+      "target_id": "entity:ab58a2d2b2785fc494f78c14639fb0b7",
+      "relation_family": "semantic_role",
+      "predicate_raw": "sender",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'sender' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "they send you",
+          "start_char": 56,
+          "end_char": 69,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_send:1",
+        "response_sha256": "b802ce8a709cd17b328199cb879657b764fb127bfbee1ed6d8d3181352c1129a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:e11a075b612e5dc8b3a80915c0585a7b",
+      "source_id": "event:6d8d01310bb851abac37dcf55897fa6d",
+      "target_id": "entity:6e031b872878555fa668fc56c2b3154c",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "send you a cheap copy",
+          "start_char": 61,
+          "end_char": 82,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_send:2",
+        "response_sha256": "b802ce8a709cd17b328199cb879657b764fb127bfbee1ed6d8d3181352c1129a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:e3c7f13bcda6538c9ccb17503c0c5dad",
+      "source_id": "event:6d8d01310bb851abac37dcf55897fa6d",
+      "target_id": "entity:e0b7e989cbca5725902135987acb2413",
+      "relation_family": "semantic_role",
+      "predicate_raw": "item_sent",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'item_sent' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "a cheap copy of the product made in china with a cheap fabric and defective",
+          "start_char": 70,
+          "end_char": 145,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_send:3",
+        "response_sha256": "b802ce8a709cd17b328199cb879657b764fb127bfbee1ed6d8d3181352c1129a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:7b5172f8d7ec556a81b4f542a8473184",
+      "source_id": "event:6d8d01310bb851abac37dcf55897fa6d",
+      "target_id": "entity:0d13e0fb87f15bda9eac8d5e5c0ffd59",
+      "relation_family": "semantic_role",
+      "predicate_raw": "manufacturing_location",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'manufacturing_location' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "made in china",
+          "start_char": 98,
+          "end_char": 111,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_send:4",
+        "response_sha256": "b802ce8a709cd17b328199cb879657b764fb127bfbee1ed6d8d3181352c1129a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:06cf730d90005ac3b3ecdaa48570e8e3",
+      "source_id": "event:b04334d21720518b98fcea77b91b64e3",
+      "target_id": "entity:6e031b872878555fa668fc56c2b3154c",
+      "relation_family": "semantic_role",
+      "predicate_raw": "requester",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'requester' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "you ask",
+          "start_char": 152,
+          "end_char": 159,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_refund_request:1",
+        "response_sha256": "b802ce8a709cd17b328199cb879657b764fb127bfbee1ed6d8d3181352c1129a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:3a3e5cb08b9058378ba34af0199b70a9",
+      "source_id": "event:b04334d21720518b98fcea77b91b64e3",
+      "target_id": "entity:ab58a2d2b2785fc494f78c14639fb0b7",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "When you ask for your money back they say",
+          "start_char": 147,
+          "end_char": 188,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_refund_request:2",
+        "response_sha256": "b802ce8a709cd17b328199cb879657b764fb127bfbee1ed6d8d3181352c1129a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:e4e1495faf6e5dd3a124769dfc875238",
+      "source_id": "event:b04334d21720518b98fcea77b91b64e3",
+      "target_id": "entity:6e031b872878555fa668fc56c2b3154c",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "When you ask for your money back",
+          "start_char": 147,
+          "end_char": 179,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_refund_request:speaker_ref",
+        "response_sha256": "b802ce8a709cd17b328199cb879657b764fb127bfbee1ed6d8d3181352c1129a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:96b790ba2ac9537aaeff7c92a8fbddb3",
+      "source_id": "event:65ac36679ff658a78a533ee1b7d3c1e5",
+      "target_id": "entity:6e031b872878555fa668fc56c2b3154c",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "they say that you need",
+          "start_char": 180,
+          "end_char": 202,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_return_terms_statement:2",
+        "response_sha256": "b802ce8a709cd17b328199cb879657b764fb127bfbee1ed6d8d3181352c1129a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:6b65a99fa9b5587abb12d313dfea9ff2",
+      "source_id": "event:65ac36679ff658a78a533ee1b7d3c1e5",
+      "target_id": "entity:e0b7e989cbca5725902135987acb2413",
+      "relation_family": "semantic_role",
+      "predicate_raw": "subject_of_return",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'subject_of_return' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "send the product back to china",
+          "start_char": 206,
+          "end_char": 236,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_return_terms_statement:3",
+        "response_sha256": "b802ce8a709cd17b328199cb879657b764fb127bfbee1ed6d8d3181352c1129a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:e5991a834cf75b64aa66c72fcfeddf2a",
+      "source_id": "event:65ac36679ff658a78a533ee1b7d3c1e5",
+      "target_id": "entity:ffcdfacc48795418862f0fc0d4a23835",
+      "relation_family": "semantic_role",
+      "predicate_raw": "shipping_service",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'shipping_service' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "pay for  shipping",
+          "start_char": 241,
+          "end_char": 258,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_return_terms_statement:4",
+        "response_sha256": "b802ce8a709cd17b328199cb879657b764fb127bfbee1ed6d8d3181352c1129a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:08c391d97a2352698b3b8d9b598aefb6",
+      "source_id": "event:65ac36679ff658a78a533ee1b7d3c1e5",
+      "target_id": "entity:0d13e0fb87f15bda9eac8d5e5c0ffd59",
+      "relation_family": "semantic_role",
+      "predicate_raw": "return_destination",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'return_destination' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "back to china",
+          "start_char": 223,
+          "end_char": 236,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_return_terms_statement:5",
+        "response_sha256": "b802ce8a709cd17b328199cb879657b764fb127bfbee1ed6d8d3181352c1129a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:bc93bb759dcb5f9fbd0b626b619ee390",
+      "source_id": "event:65ac36679ff658a78a533ee1b7d3c1e5",
+      "target_id": "entity:ab58a2d2b2785fc494f78c14639fb0b7",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "they say that you need to send the product back to china and pay for  shipping",
+          "start_char": 180,
+          "end_char": 258,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_return_terms_statement:speaker_ref",
+        "response_sha256": "b802ce8a709cd17b328199cb879657b764fb127bfbee1ed6d8d3181352c1129a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:952c9a9098045e8dac503d0fd5fa6181",
+      "source_id": "event:7529089dd24a5c66aed02a468893e689",
+      "target_id": "entity:6e031b872878555fa668fc56c2b3154c",
+      "relation_family": "semantic_role",
+      "predicate_raw": "actor",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'actor' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "you need to send",
+          "start_char": 194,
+          "end_char": 210,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_return:1",
+        "response_sha256": "b802ce8a709cd17b328199cb879657b764fb127bfbee1ed6d8d3181352c1129a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:7fbf7ec7cd0351dd8115f34edb946f40",
+      "source_id": "event:7529089dd24a5c66aed02a468893e689",
+      "target_id": "entity:e0b7e989cbca5725902135987acb2413",
+      "relation_family": "semantic_role",
+      "predicate_raw": "item",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'item' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "send the product back",
+          "start_char": 206,
+          "end_char": 227,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_return:2",
+        "response_sha256": "b802ce8a709cd17b328199cb879657b764fb127bfbee1ed6d8d3181352c1129a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:65a6827aa6b15e229872ee21edf49ef4",
+      "source_id": "event:7529089dd24a5c66aed02a468893e689",
+      "target_id": "entity:0d13e0fb87f15bda9eac8d5e5c0ffd59",
+      "relation_family": "semantic_role",
+      "predicate_raw": "destination",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'destination' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "back to china",
+          "start_char": 223,
+          "end_char": 236,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_return:3",
+        "response_sha256": "b802ce8a709cd17b328199cb879657b764fb127bfbee1ed6d8d3181352c1129a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:90831146f818530482c817fe7c7e728e",
+      "source_id": "event:b9ba91cc23785f6aaabd77b50e0e3f5c",
+      "target_id": "entity:6e031b872878555fa668fc56c2b3154c",
+      "relation_family": "semantic_role",
+      "predicate_raw": "payer",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'payer' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "you need to send the product back to china and pay for  shipping",
+          "start_char": 194,
+          "end_char": 258,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_pay_shipping:1",
+        "response_sha256": "b802ce8a709cd17b328199cb879657b764fb127bfbee1ed6d8d3181352c1129a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:63dfb88b4e815585bbead41cec9b1193",
+      "source_id": "event:b9ba91cc23785f6aaabd77b50e0e3f5c",
+      "target_id": "entity:ffcdfacc48795418862f0fc0d4a23835",
+      "relation_family": "semantic_role",
+      "predicate_raw": "service",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'service' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "pay for  shipping",
+          "start_char": 241,
+          "end_char": 258,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_pay_shipping:2",
+        "response_sha256": "b802ce8a709cd17b328199cb879657b764fb127bfbee1ed6d8d3181352c1129a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:00361abf7b0256eba587b9210ce98da8",
+      "source_id": "event:10038ba81cc050e193bc6b8f3824fe27",
+      "target_id": "entity:ffcdfacc48795418862f0fc0d4a23835",
+      "relation_family": "semantic_role",
+      "predicate_raw": "service",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'service' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "shipping  which is  so expensive",
+          "start_char": 250,
+          "end_char": 282,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_shipping_expensive:1",
+        "response_sha256": "b802ce8a709cd17b328199cb879657b764fb127bfbee1ed6d8d3181352c1129a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:4b58bddc6dcd5caeb62948162877e7cf",
+      "source_id": "event:3bb5eec1055a5aa78a17d723570c816e",
+      "target_id": "entity:e0b7e989cbca5725902135987acb2413",
+      "relation_family": "semantic_role",
+      "predicate_raw": "assessed_action",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'assessed_action' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "send the product back to china",
+          "start_char": 206,
+          "end_char": 236,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_return_not_worthwhile:1",
+        "response_sha256": "b802ce8a709cd17b328199cb879657b764fb127bfbee1ed6d8d3181352c1129a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:4ec32a6ce8435191ae5b909f3bb3b62d",
+      "source_id": "event:3bb5eec1055a5aa78a17d723570c816e",
+      "target_id": "entity:ffcdfacc48795418862f0fc0d4a23835",
+      "relation_family": "semantic_role",
+      "predicate_raw": "relevant_cost",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'relevant_cost' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "shipping  which is  so expensive  that is not worth it",
+          "start_char": 250,
+          "end_char": 304,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_return_not_worthwhile:2",
+        "response_sha256": "b802ce8a709cd17b328199cb879657b764fb127bfbee1ed6d8d3181352c1129a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:def944cd872359c0b453166f9fe236cc",
+      "source_id": "event:428c8c88ab705aef83f64a38de5ad2ff",
+      "target_id": "entity:6e031b872878555fa668fc56c2b3154c",
+      "relation_family": "semantic_role",
+      "predicate_raw": "person_affected",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'person_affected' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "You end up losing your money",
+          "start_char": 377,
+          "end_char": 405,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_loss:1",
+        "response_sha256": "b802ce8a709cd17b328199cb879657b764fb127bfbee1ed6d8d3181352c1129a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:65f7234edd3a5057b3faccfaa8775c6c",
+      "source_id": "event:fe783af18aaa56dfb96012533b65d144",
+      "target_id": "event:c09b3134331754c0a7e580bf1ec07e8b",
+      "relation_family": "temporal",
+      "predicate_raw": "is followed by the customer ordering the offered product",
+      "canonical_predicate_id": null,
+      "temporal_kind": "precedence",
+      "description": "The company offers clothes online in the described process, and the customer orders the product.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "This company offers nice clothes online, when you order",
+          "start_char": 0,
+          "end_char": 55,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel_offer_order",
+        "response_sha256": "b802ce8a709cd17b328199cb879657b764fb127bfbee1ed6d8d3181352c1129a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:f9224d4763a65dd59998259a2412e6fc",
+      "source_id": "event:c09b3134331754c0a7e580bf1ec07e8b",
+      "target_id": "event:6d8d01310bb851abac37dcf55897fa6d",
+      "relation_family": "temporal",
+      "predicate_raw": "precedes",
+      "canonical_predicate_id": null,
+      "temporal_kind": "precedence",
+      "description": "The sending is presented as occurring when the customer orders.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "when you order they send you",
+          "start_char": 41,
+          "end_char": 69,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel_order_send",
+        "response_sha256": "b802ce8a709cd17b328199cb879657b764fb127bfbee1ed6d8d3181352c1129a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:1bd65cceb0f154d68d637c3c6dce99e6",
+      "source_id": "event:6d8d01310bb851abac37dcf55897fa6d",
+      "target_id": "event:b04334d21720518b98fcea77b91b64e3",
+      "relation_family": "temporal",
+      "predicate_raw": "precedes",
+      "canonical_predicate_id": null,
+      "temporal_kind": "precedence",
+      "description": "The customer asks for money back after the product is sent in the narrative sequence.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "when you order they send you a cheap copy of the product",
+          "start_char": 41,
+          "end_char": 97,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "When you ask for your money back",
+          "start_char": 147,
+          "end_char": 179,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel_send_request",
+        "response_sha256": "b802ce8a709cd17b328199cb879657b764fb127bfbee1ed6d8d3181352c1129a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:bbb72d4745cb53b8b823f62e236e8ace",
+      "source_id": "event:6d8d01310bb851abac37dcf55897fa6d",
+      "target_id": "event:b04334d21720518b98fcea77b91b64e3",
+      "relation_family": "causal",
+      "predicate_raw": "prompts the customer to ask for money back",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The defective copy provides the strongly supported context for the customer's refund request.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "they send you a cheap copy of the product made in china with a cheap fabric and defective",
+          "start_char": 56,
+          "end_char": 145,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "When you ask for your money back",
+          "start_char": 147,
+          "end_char": 179,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel_defective_prompts_request",
+        "response_sha256": "b802ce8a709cd17b328199cb879657b764fb127bfbee1ed6d8d3181352c1129a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:f663539b385a5f2bb9dd7c829b3c3cc5",
+      "source_id": "event:b04334d21720518b98fcea77b91b64e3",
+      "target_id": "event:65ac36679ff658a78a533ee1b7d3c1e5",
+      "relation_family": "interaction",
+      "predicate_raw": "is answered by the company's return and shipping requirements",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The company states the return and shipping requirements in response to the customer's request for money back.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "When you ask for your money back they say that you need to send the product back to china and pay for  shipping",
+          "start_char": 147,
+          "end_char": 258,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel_request_return_response",
+        "response_sha256": "b802ce8a709cd17b328199cb879657b764fb127bfbee1ed6d8d3181352c1129a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:7bced31bcfda59abb61f94be1290c720",
+      "source_id": "event:65ac36679ff658a78a533ee1b7d3c1e5",
+      "target_id": "event:7529089dd24a5c66aed02a468893e689",
+      "relation_family": "interaction",
+      "predicate_raw": "states that the customer needs to return the product",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The return proposition is the content of the company's stated requirement.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "they say that you need to send the product back to china",
+          "start_char": 180,
+          "end_char": 236,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel_statement_return_content",
+        "response_sha256": "b802ce8a709cd17b328199cb879657b764fb127bfbee1ed6d8d3181352c1129a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:8af42a67dddf52b28d1a6b55e53d3c27",
+      "source_id": "event:65ac36679ff658a78a533ee1b7d3c1e5",
+      "target_id": "event:b9ba91cc23785f6aaabd77b50e0e3f5c",
+      "relation_family": "interaction",
+      "predicate_raw": "states that the customer needs to pay for shipping",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The shipping-payment proposition is the content of the company's stated requirement.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "they say that you need to send the product back to china and pay for  shipping",
+          "start_char": 180,
+          "end_char": 258,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel_statement_shipping_content",
+        "response_sha256": "b802ce8a709cd17b328199cb879657b764fb127bfbee1ed6d8d3181352c1129a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:3574c90f8de65605a88ea33651d6eca4",
+      "source_id": "event:10038ba81cc050e193bc6b8f3824fe27",
+      "target_id": "event:3bb5eec1055a5aa78a17d723570c816e",
+      "relation_family": "causal",
+      "predicate_raw": "makes the return not worthwhile",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The narrative directly links the expense of shipping to the return not being worthwhile.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "shipping  which is  so expensive  that is not worth it",
+          "start_char": 250,
+          "end_char": 304,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel_shipping_cost_worth",
+        "response_sha256": "b802ce8a709cd17b328199cb879657b764fb127bfbee1ed6d8d3181352c1129a",
+        "response_attempt": 1
+      }
+    }
+  ],
+  "unresolved": [
+    {
+      "stage": "pass1",
+      "record_type": "Entity",
+      "reason": "quote_not_found",
+      "raw_record": {
+        "local_id": "ent_money",
+        "entity_type": "commodity",
+        "name": "money paid for the product",
+        "description": "The money paid by the customer, for which the customer seeks a refund.",
+        "evidence": {
+          "quote": "30% of what you paid"
+        }
+      },
+      "related_ids": [
+        "ent_money"
+      ]
+    },
+    {
+      "stage": "pass1",
+      "record_type": "Event",
+      "reason": "quote_not_found",
+      "raw_record": {
+        "local_id": "ev_partial_refund_statement",
+        "event_type": "statement",
+        "label": "Company says it will pay only 30%",
+        "description": "The company tells the customer that it will pay only 30% of the amount paid.",
+        "event_kind": "communication",
+        "realization_status": "performed",
+        "modality": "actual",
+        "assertion": {
+          "source_kind": "narrator",
+          "source_entity_ref": "ent_customer",
+          "epistemic_status": "asserted"
+        },
+        "polarity": "positive",
+        "speech_act": "states_payment_amount",
+        "speaker_ref": "ent_company",
+        "arguments": [
+          {
+            "role": "speaker",
+            "entity_ref": "ent_company",
+            "evidence": {
+              "quote": "they say they pay you"
+            }
+          },
+          {
+            "role": "recipient",
+            "entity_ref": "ent_customer",
+            "evidence": {
+              "quote": "pay you only 30%"
+            }
+          },
+          {
+            "role": "basis_for_percentage",
+            "entity_ref": "ent_money",
+            "evidence": {
+              "quote": "30% of what you paid"
+            }
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "so they say they pay you only 30% of what you paid"
+          }
+        ]
+      },
+      "related_ids": [
+        "ev_partial_refund_statement"
+      ]
+    },
+    {
+      "stage": "pass1",
+      "record_type": "Event",
+      "reason": "quote_not_found",
+      "raw_record": {
+        "local_id": "ev_partial_refund",
+        "event_type": "partial_refund",
+        "label": "Company says it will pay 30% of the amount paid",
+        "description": "The proposition communicated by the company that the customer will receive only 30% of what was paid; actual payment is not specified.",
+        "event_kind": "proposition",
+        "realization_status": "unknown",
+        "modality": "promised",
+        "assertion": {
+          "source_kind": "quoted_actor",
+          "source_entity_ref": "ent_company",
+          "epistemic_status": "reported"
+        },
+        "polarity": "positive",
+        "arguments": [
+          {
+            "role": "payer",
+            "entity_ref": "ent_company",
+            "evidence": {
+              "quote": "they pay you only 30%"
+            }
+          },
+          {
+            "role": "recipient",
+            "entity_ref": "ent_customer",
+            "evidence": {
+              "quote": "pay you only 30%"
+            }
+          },
+          {
+            "role": "amount_basis",
+            "entity_ref": "ent_money",
+            "evidence": {
+              "quote": "30% of what you paid"
+            }
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "they pay you only 30% of what you paid"
+          }
+        ]
+      },
+      "related_ids": [
+        "ev_partial_refund"
+      ]
+    },
+    {
+      "stage": "pass1",
+      "record_type": "argument",
+      "reason": "unresolved_entity_reference",
+      "raw_record": {
+        "role": "requested_refund_of",
+        "entity_ref": "ent_money",
+        "evidence": {
+          "quote": "ask for your money back"
+        }
+      },
+      "related_ids": [
+        "ev_refund_request",
+        "ent_money"
+      ]
+    },
+    {
+      "stage": "pass1",
+      "record_type": "argument",
+      "reason": "ambiguous_quote",
+      "raw_record": {
+        "role": "speaker",
+        "entity_ref": "ent_company",
+        "evidence": {
+          "quote": "they say"
+        }
+      },
+      "related_ids": [
+        "ev_return_terms_statement",
+        "ent_company"
+      ]
+    },
+    {
+      "stage": "pass1",
+      "record_type": "argument",
+      "reason": "unresolved_entity_reference",
+      "raw_record": {
+        "role": "money_lost",
+        "entity_ref": "ent_money",
+        "evidence": {
+          "quote": "losing your money"
+        }
+      },
+      "related_ids": [
+        "ev_loss",
+        "ent_money"
+      ]
+    },
+    {
+      "stage": "pass2",
+      "record_type": "relation",
+      "reason": "unknown_or_rejected_endpoint",
+      "raw_record": {
+        "local_id": "rel_request_partial_statement",
+        "source_ref": "ev_refund_request",
+        "target_ref": "ev_partial_refund_statement",
+        "predicate_raw": "is followed by the company's statement about paying only 30%",
+        "relation_family": "interaction",
+        "description": "The company's 30% payment statement occurs as part of its response to the request for money back.",
+        "certainty": "strongly_supported",
+        "evidence": [
+          {
+            "quote": "When you ask for your money back they say"
+          },
+          {
+            "quote": "so they say they pay you only 30% of what you paid"
+          }
+        ]
+      },
+      "related_ids": [
+        "ev_refund_request",
+        "ev_partial_refund_statement"
+      ]
+    },
+    {
+      "stage": "pass2",
+      "record_type": "relation",
+      "reason": "unknown_or_rejected_endpoint",
+      "raw_record": {
+        "local_id": "rel_return_statement_partial_statement",
+        "source_ref": "ev_return_terms_statement",
+        "target_ref": "ev_partial_refund_statement",
+        "predicate_raw": "is followed by the company's statement that it pays only 30%",
+        "relation_family": "temporal",
+        "temporal_kind": "precedence",
+        "description": "The company first states the return and shipping requirement, then the narrative says it states the 30% amount.",
+        "certainty": "explicit",
+        "evidence": [
+          {
+            "quote": "they say that you need to send the product back to china and pay for  shipping"
+          },
+          {
+            "quote": "so they say they pay you only 30% of what you paid"
+          }
+        ]
+      },
+      "related_ids": [
+        "ev_return_terms_statement",
+        "ev_partial_refund_statement"
+      ]
+    },
+    {
+      "stage": "pass2",
+      "record_type": "relation",
+      "reason": "unknown_or_rejected_endpoint",
+      "raw_record": {
+        "local_id": "rel_partial_statement_content",
+        "source_ref": "ev_partial_refund_statement",
+        "target_ref": "ev_partial_refund",
+        "predicate_raw": "communicates the proposition that the company will pay 30%",
+        "relation_family": "interaction",
+        "description": "The partial-refund proposition is the content of the company's statement.",
+        "certainty": "explicit",
+        "evidence": [
+          {
+            "quote": "they say they pay you only 30% of what you paid"
+          }
+        ]
+      },
+      "related_ids": [
+        "ev_partial_refund_statement",
+        "ev_partial_refund"
+      ]
+    },
+    {
+      "stage": "pass2",
+      "record_type": "relation",
+      "reason": "unknown_or_rejected_endpoint",
+      "raw_record": {
+        "local_id": "rel_partial_refund_loss",
+        "source_ref": "ev_partial_refund",
+        "target_ref": "ev_loss",
+        "predicate_raw": "is associated with the customer ending up losing money",
+        "relation_family": "causal",
+        "description": "The stated 30% payment and the resulting loss are connected in the account, which says the customer ends up losing money; the actual payment is not established.",
+        "certainty": "strongly_supported",
+        "evidence": [
+          {
+            "quote": "they pay you only 30% of what you paid"
+          },
+          {
+            "quote": "You end up losing your money"
+          }
+        ]
+      },
+      "related_ids": [
+        "ev_partial_refund",
+        "ev_loss"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1202 @@
+{
+  "definitions": [
+    {
+      "definition_id": "semantic_role::offered_item::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "offered_item",
+      "definition": "The entity presented or made available in the offering event, such as a grant, gift, piano, tickets, files, puppies, or products. This identifies what is offered, not the offerer or recipient.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I was offered a gov. grant",
+        "a free gift",
+        "free products"
+      ],
+      "near_miss_distinctions": [
+        "Unlike offered_product, this label is used broadly for offered things and does not limit the entity to a commercial product.",
+        "Unlike offeree, it identifies the offered entity rather than the recipient."
+      ],
+      "evidence_context_ids": [
+        "edge:c323c605902557df9105e5f2217008ee",
+        "edge:f9e997312e5c56a0a88a648867b08dcd",
+        "edge:fd12024b7c695b329e9d67b6c090a99b",
+        "edge:5b980e5e5a2e58d0b79569ee487d31d6",
+        "edge:b069d25fe50a5deeaaf5c0e1138c40cf",
+        "edge:45bc6bca596851b78c6893a8e5d41950",
+        "edge:4d6f5d4c24045135b4b498e68d103fda",
+        "edge:e2154367d0f459cea8eab1ead2f81f23"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::offered_item::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::offered_opportunity::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "offered_opportunity",
+      "definition": "The opportunity entity presented or made available by the offering event. The single example is a job offer, so the precise scope beyond an employment opportunity is not established.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Job offer"
+      ],
+      "near_miss_distinctions": [
+        "Unlike offered_position, the example refers to an opportunity or offer generally, not a specific job title."
+      ],
+      "evidence_context_ids": [
+        "edge:6e70136885c85363bb13a5f7550fb690"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::offered_opportunity::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::offered_position::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "offered_position",
+      "definition": "The job or position entity offered in an event, including a named role or position title.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "offering me a position for online manager",
+        "Position: Team Assistant",
+        "offering my Customer Service Manager position"
+      ],
+      "near_miss_distinctions": [
+        "Unlike offered_opportunity, this label specifically identifies the position itself rather than a general employment opportunity.",
+        "Unlike offering_organization, it identifies the position, not the organization making the offer."
+      ],
+      "evidence_context_ids": [
+        "edge:dea67756b8dc5667b893443c07ec40f2",
+        "edge:a81ec9ab2fb95005ad2c21f0de0d458c",
+        "edge:fcb0ab997e3a584b9111f769f8c7f049"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::offered_position::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::offered_product::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "offered_product",
+      "definition": "The product, good, or other purchasable item entity presented as available in an offering event. The examples include loans, a vacuum, cream, braces, and a cup; some evidence is fragmentary, so the boundary from a general offered item is not fully clear.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a loan for a real estate deal",
+        "with a vacuum",
+        "free face/eye cream",
+        "aFREE Yeti brand cup"
+      ],
+      "near_miss_distinctions": [
+        "Unlike offered_service, this label concerns an offered item or product rather than a service.",
+        "Unlike offered_item, the label appears more specifically product-oriented, though the observed examples do not establish a strict boundary."
+      ],
+      "evidence_context_ids": [
+        "edge:5556acf3cf365f6985ed9fc69332dbab",
+        "edge:06098cb9c7ae5104b97a49cb96916b5b",
+        "edge:2506b3cabf80539799e8e34c7e17e334",
+        "edge:efa980338ea250e99124b4550acbce51",
+        "edge:8e333ca20b49535ca56759a923fc1fb9",
+        "edge:cb35777f24235f89902a7f6195bce2b9",
+        "edge:debf2ec464a25d82877052ff3caf40dc",
+        "edge:f532237aaaac510f8d75fbd27f0180ca"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::offered_product::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::offered_service::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "offered_service",
+      "definition": "The service entity presented as available in an offering event. The one example is a Bitcoin mining pool, and the evidence does not establish a broader or more precise service category.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "offering Bitcoin mining pool"
+      ],
+      "near_miss_distinctions": [
+        "Unlike offered_product, this label is intended for a service rather than a tangible or purchasable product, although the single example leaves the boundary uncertain."
+      ],
+      "evidence_context_ids": [
+        "edge:d76eb810b76657408d406040ac6182b7"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::offered_service::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::offeree::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "offeree",
+      "definition": "The entity to whom an offer or other offered benefit is directed, including a person or group addressed as the recipient. The examples vary in clarity and include a recipient of employment, money, or a token bonus.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "offer you",
+        "pay me $2,000",
+        "offering me a position",
+        "they offered a good token bonus"
+      ],
+      "near_miss_distinctions": [
+        "Unlike offeror or offering_party, this is the recipient, not the entity making the offer.",
+        "offerees is a separate observed label; the available example suggests a plural recipient, but does not establish whether it is otherwise distinct."
+      ],
+      "evidence_context_ids": [
+        "edge:85e57180d80150d38c695617ca440b03",
+        "edge:62091073f8a55a4ba2766f576310ebf9",
+        "edge:989df0ca3c5e586e8d94f657a3aa2bd4",
+        "edge:b7d79dbaab6c5e9faa01cd7407407539",
+        "edge:d200efb5537c5fa1b0d2821213d017f7",
+        "edge:0e5d762a42f55032acdc49aaf0a8feb6",
+        "edge:75f4b22c036c530994fbb8f654cc7d2d",
+        "edge:476a3f413ab7524fbaa8f0b82dddb225"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::offeree::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::offerees::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "offerees",
+      "definition": "The entity or group receiving an offer in the event. The sole example refers to accountants as recipients; the plural form may mark multiple recipients, but that distinction is not established by the evidence.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "offered to our accountants"
+      ],
+      "near_miss_distinctions": [
+        "Related to offeree, but this observed plural label is kept distinct rather than assumed to be interchangeable."
+      ],
+      "evidence_context_ids": [
+        "edge:86879603dccb54c98bc593c7d7287fa9"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::offerees::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::offerer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "offerer",
+      "definition": "The entity that makes or presents the offer in the event. Examples include a site, director, website, or person; one example appears to refer to an offerer through an offer-related act rather than naming it explicitly.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Justfly offered",
+        "Our director just offered",
+        "This website was offering",
+        "He offered me a rate of 4% interest"
+      ],
+      "near_miss_distinctions": [
+        "Unlike offeree, this is the offering side, not the recipient.",
+        "offering_party and offeror are related labels for the offer-making entity, but the observed contexts do not establish whether they are interchangeable."
+      ],
+      "evidence_context_ids": [
+        "edge:f7228cf117a4518097159b3b739fd871",
+        "edge:f08e9ad86a6552408663bf5415e8bb90",
+        "edge:324672dfab265d7eaf144a8eee0474b0",
+        "edge:a83bc7473f315a78bff6cfeb1e507405",
+        "edge:1e14820ae8585000bf8d9fc036b9d0f8",
+        "edge:4787fb658d8f52de8a64b381be4603c1",
+        "edge:016aad448cab5e2db040650ed9f93af6",
+        "edge:445ccd38c78c5e3fbd9edb310c09c7b3"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::offerer::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::offering_characterized::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "offering_characterized",
+      "definition": "An entity used to characterize the offering event; the only evidence describes it as a counterfeit product scam. The exact argument role is unclear from this fragment, so the definition is limited to this characterization use.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "counterfeit product scam"
+      ],
+      "near_miss_distinctions": [
+        "Unlike offered_item or offered_product, this example characterizes the offering as a scam rather than clearly naming an item being offered."
+      ],
+      "evidence_context_ids": [
+        "edge:14d06799eecb597395d713b7617d2ddd"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::offering_characterized::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::offering_organization::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "offering_organization",
+      "definition": "The organization entity associated with making or presenting the offer. Examples include an employer or company named in an employment offer and a named business representative's company.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "offer of employment for the position of Assistance Manager with ME Company.",
+        "I'm Kelly with Case Fetish"
+      ],
+      "near_miss_distinctions": [
+        "Unlike offered_position, this identifies the organization, not the job being offered.",
+        "Unlike offerer, this label specifically marks an organization; the examples do not establish whether an individual offerer can also fill this role."
+      ],
+      "evidence_context_ids": [
+        "edge:95a864b28de053bf83e52271406c4944",
+        "edge:beaf9abee0ef55968762c81a1e9cc90d",
+        "edge:501ea9b434c256e5b10f5e072957bb92"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::offering_organization::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::offering_party::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "offering_party",
+      "definition": "The entity or party that makes the offer in the event. Examples use an unspecified plural party and a party offering an hourly wage; exact identity is not given.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "They then offered",
+        "They was offering $16-22 an hour"
+      ],
+      "near_miss_distinctions": [
+        "Related to offerer and offeror as the offer-making participant; the evidence does not support a sharper distinction.",
+        "Unlike offeree, this is the party making the offer."
+      ],
+      "evidence_context_ids": [
+        "edge:e9cb9c401bf3588aa04f64c8aee19e92",
+        "edge:7f3a92c582f456938c95b8a5fb08a794"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::offering_party::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::offeror::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "offeror",
+      "definition": "The entity making or issuing the offer in the event. Examples include a company, person, director, or website.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Justfly offered",
+        "Our director just offered",
+        "They are only offering to sell",
+        "He offered me a rate of 4% interest"
+      ],
+      "near_miss_distinctions": [
+        "Unlike offeree, this is the offering participant rather than the recipient.",
+        "Related to offerer and offering_party; the examples do not establish a reliable semantic distinction among these labels."
+      ],
+      "evidence_context_ids": [
+        "edge:f7228cf117a4518097159b3b739fd871",
+        "edge:f08e9ad86a6552408663bf5415e8bb90",
+        "edge:324672dfab265d7eaf144a8eee0474b0",
+        "edge:a83bc7473f315a78bff6cfeb1e507405",
+        "edge:1e14820ae8585000bf8d9fc036b9d0f8",
+        "edge:4787fb658d8f52de8a64b381be4603c1",
+        "edge:016aad448cab5e2db040650ed9f93af6",
+        "edge:445ccd38c78c5e3fbd9edb310c09c7b3"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::offeror::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::offeror_named_in_offer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "offeror_named_in_offer",
+      "definition": "The entity identified as the offeror in an offer-related context. The only evidence says the offer was never accepted and does not itself name the offeror, so the exact referent and role assignment cannot be verified.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I never accepted the offer"
+      ],
+      "near_miss_distinctions": [
+        "Unlike offeror, the label suggests the entity is named in an offer, but the supplied fragment does not show that name or establish the distinction."
+      ],
+      "evidence_context_ids": [
+        "edge:c96d35a22929542d850cdd93defad6d4"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::offeror_named_in_offer::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::offeror_or_payee::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "offeror_or_payee",
+      "definition": "An entity assigned an ambiguous role as either the offer-making party or the payee. The sole evidence mentions paying them, which supports a payee reading but does not clarify why the label includes offeror.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "pay them today"
+      ],
+      "near_miss_distinctions": [
+        "Unlike offeror, the example supports a payment recipient, not clearly an entity making an offer; the combined label leaves the role unresolved."
+      ],
+      "evidence_context_ids": [
+        "edge:8ee7b85709d156129b2301ffd9c110f4"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::offeror_or_payee::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::office::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "office",
+      "definition": "An office entity involved in the event, with the available example referring to setting up a new office. The fragment does not establish whether the office is a location, organizational unit, or other office-related entity.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "help set up the new office"
+      ],
+      "near_miss_distinctions": [
+        "Unlike office_location_region, this example identifies an office itself, not a geographic region."
+      ],
+      "evidence_context_ids": [
+        "edge:f5550403afd153a2a18ad5fd3ac33b80"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::office::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::office_location_region::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "office_location_region",
+      "definition": "The geographic region associated with an office in the event. The single example names various cities in North America, but does not clarify whether that region is where an office is located or where office activity occurs.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "various cities in North America"
+      ],
+      "near_miss_distinctions": [
+        "Unlike office, this label refers to a location region associated with the office rather than the office entity itself."
+      ],
+      "evidence_context_ids": [
+        "edge:96e011f0f19f5a76b9476652be9864bc"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::office_location_region::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::office_to_contact::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "office_to_contact",
+      "definition": "An office entity that is to be contacted in connection with the event. The example mentions an accountant's office, but the fragment does not make the intended contact action fully explicit.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "call down to her accountants office"
+      ],
+      "near_miss_distinctions": [
+        "Unlike office, this label appears to identify the office as a contact destination, rather than merely an office involved in the event."
+      ],
+      "evidence_context_ids": [
+        "edge:e946820b1a655427a5a8e95f2957c8d2"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::office_to_contact::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::officer_name_source::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "officer_name_source",
+      "definition": "An entity or information source associated with obtaining an officer's name. The example refers to a caller who knows the officer's name, leaving unclear whether the entity is the caller, the source of the name, or the name itself.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "The caller knows the officer's name that deals with registration."
+      ],
+      "near_miss_distinctions": [
+        "Unlike officers, the label concerns a source or entity associated with an officer's name, not clearly the officers themselves."
+      ],
+      "evidence_context_ids": [
+        "edge:6d238d085f435d55beaec64504d95062"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::officer_name_source::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::officers::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "officers",
+      "definition": "Officer entities involved in the event; the only example specifies federal officers. The fragment does not identify a more specific participation role.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "federal officers"
+      ],
+      "near_miss_distinctions": [
+        "Unlike officer_name_source, this label refers to the officers, not an apparent source of information about an officer."
+      ],
+      "evidence_context_ids": [
+        "edge:6419f89d22475a65b77e4e4d6e723254"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::officers::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::omitted_information::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "omitted_information",
+      "definition": "Information or an entity that is absent from, or not provided in, the event-related account. The example is the unlisted parents of kittens.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "The parents of the kittens are not listed"
+      ],
+      "near_miss_distinctions": [
+        "Unlike omitted_subject, this label applies broadly to missing information, not necessarily the subject of an event.",
+        "Unlike omitted_topic, it is not restricted to a topic that was not mentioned."
+      ],
+      "evidence_context_ids": [
+        "edge:142743d223d753a4b17ccc3cd69a9c4d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::omitted_information::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::omitted_subject::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "omitted_subject",
+      "definition": "An entity that is identified as a subject omitted from an event-related account. The lone fragment mentions auto shipment but does not clearly show what subject was omitted, so the role is tentative.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "mention of auto shipment"
+      ],
+      "near_miss_distinctions": [
+        "Unlike omitted_information, this label specifically indicates a subject; unlike omitted_topic, it does not clearly concern an unmentioned topic."
+      ],
+      "evidence_context_ids": [
+        "edge:994b4b40ee2e5982b7f1e8766599f9f6"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::omitted_subject::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::omitted_topic::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "omitted_topic",
+      "definition": "The topic entity that is not mentioned in the event-related account. The example says there is no mention of a Craigslist ad.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "They make no mention of the Craigslist ad"
+      ],
+      "near_miss_distinctions": [
+        "Unlike omitted_information, the label identifies a topic not mentioned rather than any missing information.",
+        "Unlike omitted_subject, it does not specify that the omitted entity is the event's subject."
+      ],
+      "evidence_context_ids": [
+        "edge:a165569ad71053d9ab047b3dc143230f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::omitted_topic::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::omitter::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "omitter",
+      "definition": "The entity that leaves information out or fails to provide it in the event. The example implies an unspecified actor who did not give a business name.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Never gave a business name."
+      ],
+      "near_miss_distinctions": [
+        "Unlike omitted_information, this is the entity responsible for the omission, not the missing content.",
+        "Unlike omitted_topic, it identifies the apparent omitting participant rather than what was left unmentioned."
+      ],
+      "evidence_context_ids": [
+        "edge:f6247958a0a35a7d8bc930f5e1cdbbe8"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::omitter::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::on_behalf_of::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "on_behalf_of",
+      "definition": "The entity for whose benefit or representation an event is carried out. The sole fragment is 'for me,' suggesting a represented or benefiting person, but the surrounding event is unavailable.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "for me"
+      ],
+      "near_miss_distinctions": [
+        "Unlike on_envelope, this indicates a beneficiary or represented party, not a location on a physical envelope."
+      ],
+      "evidence_context_ids": [
+        "edge:d7d609d51c775c98a44d836cb2409c53"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::on_behalf_of::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::on_envelope::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "on_envelope",
+      "definition": "An entity or location on an envelope associated with the event. The single fragment explicitly says 'on the envelope,' but does not reveal what was written or placed there.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "on the envelope"
+      ],
+      "near_miss_distinctions": [
+        "Unlike on_behalf_of, this is a physical or surface location on an envelope, not a represented beneficiary."
+      ],
+      "evidence_context_ids": [
+        "edge:290008d1f02a5e0ba4224d6d6ccc4c92"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::on_envelope::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::online_access_target::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "online_access_target",
+      "definition": "The online access service or destination through which the event's access is provided or directed. The sole example names online Banking Access.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "through online Banking Access"
+      ],
+      "near_miss_distinctions": [
+        "Unlike online_products, this concerns an online access destination or mechanism, not products offered online."
+      ],
+      "evidence_context_ids": [
+        "edge:4a76a05dac1b5477b8472b110a6d9fa8"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::online_access_target::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::online_products::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "online_products",
+      "definition": "The product entities offered or available online in the event. The example refers generally to products offered online, without specifying their kind.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "their products they offer online"
+      ],
+      "near_miss_distinctions": [
+        "Unlike online_access_target, this identifies products available online rather than a channel or destination for access."
+      ],
+      "evidence_context_ids": [
+        "edge:1df6341ecbea5183bcf6ca1592d5e815"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::online_products::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::only_available_payment_method::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "only_available_payment_method",
+      "definition": "The sole payment method available or permitted for the event. The example identifies Western Union as the only method the speaker could use.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "could only use Western Union"
+      ],
+      "near_miss_distinctions": [
+        "Unlike only_channel, this is specifically a payment method, not a general communication or transaction channel."
+      ],
+      "evidence_context_ids": [
+        "edge:3210fdcd587659c5858957f32252cdb2"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::only_available_payment_method::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::only_channel::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "only_channel",
+      "definition": "The sole or exclusive channel associated with the event. The evidence fragment 'besides email' does not establish which channel is exclusive or the full context, so the interpretation is tentative.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "besides email"
+      ],
+      "near_miss_distinctions": [
+        "Unlike only_available_payment_method, this label is not necessarily limited to payment methods."
+      ],
+      "evidence_context_ids": [
+        "edge:b7f2c0f7b51c56d5aec3641b58724ceb"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::only_channel::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::only_listed_friend::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "only_listed_friend",
+      "definition": "A friend entity that is the only one listed in the event-related account. The fragment 'but my friend' is too incomplete to confirm the exclusivity or listing relation.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "but my friend"
+      ],
+      "near_miss_distinctions": [
+        "Unlike offeree, the label concerns a friend characterized as the only listed one, not necessarily an offer recipient."
+      ],
+      "evidence_context_ids": [
+        "edge:c58881cd004051beb92bd9d0461255bb"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::only_listed_friend::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::opener::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "opener",
+      "definition": "The entity that opens an account or otherwise initiates the opening event. Examples mention opening an account and an unspecified 'I' who opened something.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Opening an account in this company",
+        "When I opened"
+      ],
+      "near_miss_distinctions": [
+        "Unlike operator, this label identifies an opener in an opening event, not a general entity operating a service or system."
+      ],
+      "evidence_context_ids": [
+        "edge:00058446d655523c84e1b0cbb01174cb",
+        "edge:11e4409b47c557bcb7a4856d5941de80"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::opener::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::operation_to_shutdown::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "operation_to_shutdown",
+      "definition": "The operation entity that is to be shut down in the event. The example refers to shutting down 'these operations.'",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "shut down these operations."
+      ],
+      "near_miss_distinctions": [
+        "Unlike operator, this identifies the operation being shut down, not the entity running it."
+      ],
+      "evidence_context_ids": [
+        "edge:94083b84a4de50a1b87af655653f5cfa"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::operation_to_shutdown::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::operator::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "operator",
+      "definition": "An entity that operates, runs, manages, or controls the system, service, website, exchange, or activity involved in the event. The examples span websites, an exchange, a chat box, a card, and call generation, so the precise scope is broad.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "The website",
+        "Their C2CX exchange",
+        "They shut down their site",
+        "they manage to generate calls"
+      ],
+      "near_miss_distinctions": [
+        "Unlike operation_to_shutdown, this is the operator or controller, not the operation being shut down.",
+        "Unlike offeror, this label concerns operation or control and does not require an offer."
+      ],
+      "evidence_context_ids": [
+        "edge:74726aa8a66057c3955cc1c50f5d6591",
+        "edge:8200bc843a0854f9ba5566cb3c6c3ad5",
+        "edge:ec0f0facffd85b8a8b13b9062d9c1831",
+        "edge:c3a912a6081454c180e0466be6d07aaf",
+        "edge:12675bf1f0f65f04b8f2e30f0c720b84",
+        "edge:3f6cf60000055625995b76b6fa713e39",
+        "edge:8e0f6d118dca55548dd55a32ebeda681"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::operator::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::opportunities::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "opportunities",
+      "definition": "The opportunity entities associated with the event, with the sole example specifying employment opportunities. The plural label does not establish a meaning different from opportunity.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a few employment opportunities"
+      ],
+      "near_miss_distinctions": [
+        "Related to opportunity and offered_opportunity, but this example does not itself state that the opportunities were offered or establish a distinction beyond plurality."
+      ],
+      "evidence_context_ids": [
+        "edge:e6fd9e4b025e5fbbaa76f9ede1eff1db"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::opportunities::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::opportunity::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "opportunity",
+      "definition": "An opportunity entity associated with the event; the example is employment opportunities to offer. The fragment does not specify whether the role marks the opportunity offered or another opportunity-related participant.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "employment opportunities to offer"
+      ],
+      "near_miss_distinctions": [
+        "Related to offered_opportunity, but the observed evidence does not establish that this label specifically marks an opportunity as the object of an offer."
+      ],
+      "evidence_context_ids": [
+        "edge:61b4b7acf1275f43a4552fec13630e65"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::opportunity::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::opportunity_associated_with::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "opportunity_associated_with",
+      "definition": "An entity associated with an opportunity in the event. The only evidence is the bare word 'opportunity,' so the nature and direction of the association cannot be determined more precisely.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "opportunity"
+      ],
+      "near_miss_distinctions": [
+        "Unlike opportunity, this label explicitly suggests an associated entity, but the fragment does not reveal what that entity is or how it is related."
+      ],
+      "evidence_context_ids": [
+        "edge:6dfa3a02ead45c2cb2740fe2e4352841"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::opportunity_associated_with::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::opposed_actor::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "opposed_actor",
+      "definition": "An entity acting in opposition to or against the event's action or outcome. The example is a fragment about allowing 'them' to download and does not clearly show the opposing relation.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "allow them to download"
+      ],
+      "near_miss_distinctions": [
+        "Related to opposed_participant, but the evidence does not show whether opposed_actor is limited to an actor performing an opposed action or is otherwise distinct."
+      ],
+      "evidence_context_ids": [
+        "edge:b6b4342874525c82be272174d0f2b0c3"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::opposed_actor::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::opposed_participant::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "opposed_participant",
+      "definition": "An entity participating in opposition to the event or its outcome. The example says 'He wouldn't take NO for an answer,' suggesting a person resisting a refusal, but the exact event relation is not explicit.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "He wouldn't take NO for an answer"
+      ],
+      "near_miss_distinctions": [
+        "Related to opposed_actor; the available evidence does not establish a semantic distinction, though participant may be broader than actor."
+      ],
+      "evidence_context_ids": [
+        "edge:e1b8e1433a1e5ee4bdf3e9151d4839a9"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::opposed_participant::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::option_provider::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "option_provider",
+      "definition": "The entity that provides or makes an option available in the event. The sole fragment says 'I took the non tracking,' which does not identify the provider, so the role assignment is uncertain.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I took the non tracking"
+      ],
+      "near_miss_distinctions": [
+        "Unlike offered_item, this label is intended for the entity providing an option, not the option itself; the evidence does not clearly identify either participant."
+      ],
+      "evidence_context_ids": [
+        "edge:3c95676d130f5150a9af2e31d86ff865"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::option_provider::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::order::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "order",
+      "definition": "An order entity involved in an ordering, fulfillment, purchase, or related event. Examples refer to placing, checking, confirming, shipping, and not receiving an order; the label is broad and may cover the order record or transaction.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "my order should've shipped by now",
+        "I was sent confirmation",
+        "add to order",
+        "I placed an order"
+      ],
+      "near_miss_distinctions": [
+        "Unlike ordered_item, this is the order or transaction, not the item contained in it.",
+        "Unlike order_identifier, it refers to the order itself rather than its identifying string."
+      ],
+      "evidence_context_ids": [
+        "edge:299fed4e734d560ba28ee65418eb7377",
+        "edge:56b2b9b5264d595fba57b4f07eb6e452",
+        "edge:3d0a049653da55cd90bc68c52c8d54de",
+        "edge:bb64d35a2cc45752a5048f14e8278c42",
+        "edge:b5bb19bd942051f3ac419848680fb1d7",
+        "edge:4754ca0926e4546aabc3fb97250e544d",
+        "edge:494a2bd8eea85c789b974de30240bb15",
+        "edge:63c6fa94b83154cda3708e3c36b1f43c"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::order::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::order_account::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "order_account",
+      "definition": "An account entity associated with an order event. The only evidence says 'a new order' and does not visibly identify an account, so the intended argument is unclear.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a new order"
+      ],
+      "near_miss_distinctions": [
+        "Unlike order, this label suggests an account associated with the order rather than the order itself, but the example does not confirm this distinction."
+      ],
+      "evidence_context_ids": [
+        "edge:a1afa511c555506fa903b4d06bc38fca"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::order_account::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::order_cancelled::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "order_cancelled",
+      "definition": "The order entity that is cancelled in the event. The example explicitly describes cancelling the speaker's order.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "cancelled my order"
+      ],
+      "near_miss_distinctions": [
+        "Unlike order, this label identifies an order specifically in its cancelled status or cancellation context.",
+        "Unlike order_described_as_refunded, it concerns cancellation rather than a refund description."
+      ],
+      "evidence_context_ids": [
+        "edge:63457e1e516350f0bd7d72652e1a986b"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::order_cancelled::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::order_described_as_refunded::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "order_described_as_refunded",
+      "definition": "The order entity described in the event as having been refunded. The example is a notification stating that an order has been refunded.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Your order on WiXiZi.com has been refunded."
+      ],
+      "near_miss_distinctions": [
+        "Unlike order_cancelled, this label concerns an order described as refunded, not one described as cancelled."
+      ],
+      "evidence_context_ids": [
+        "edge:d2b7b48ad0fb56b5b2ef6196ed0aba73"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::order_described_as_refunded::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::order_identifier::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "order_identifier",
+      "definition": "The identifier or reference string associated with an order. The example supplies an order number and item-related text, so the exact span of the identifier may be noisy.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Order # is ***** Hockey #1109-10 BN-TWIN."
+      ],
+      "near_miss_distinctions": [
+        "Unlike order, this is an identifier for the order rather than the order entity itself."
+      ],
+      "evidence_context_ids": [
+        "edge:fbb395bd2c865e2a866199401159c04f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::order_identifier::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::order_repacked::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "order_repacked",
+      "definition": "The order entity that is repacked during the event. The example explicitly refers to repacking the order.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "when they repacked the order"
+      ],
+      "near_miss_distinctions": [
+        "Unlike order, this label identifies the order specifically as the object of a repacking action."
+      ],
+      "evidence_context_ids": [
+        "edge:6894319f197651d48f00dc052fa225a6"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::order_repacked::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::order_sought::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "order_sought",
+      "definition": "The order entity being sought, looked up, or searched for in the event. The example refers to looking up the speaker's order.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "to look up my order"
+      ],
+      "near_miss_distinctions": [
+        "Unlike order, this label specifies that the order is the object being sought or looked up."
+      ],
+      "evidence_context_ids": [
+        "edge:bfb2254c87ed5f1f81aa605c1acfa809"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::order_sought::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::order_subject::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "order_subject",
+      "definition": "An order entity that is the subject or topic of a confirmation email. The example links an email to the speaker's order, but the precise intended relation is not otherwise specified.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "confirmation email of my order"
+      ],
+      "near_miss_distinctions": [
+        "Unlike order_identifier, this concerns the order as the subject of a communication, not its reference number.",
+        "Unlike ordered_item, it is the order rather than an item within the order."
+      ],
+      "evidence_context_ids": [
+        "edge:ce4b22b76fdc5aff876a6e28acd8987d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::order_subject::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::ordered_item::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "ordered_item",
+      "definition": "The item entity placed in or requested through an order. The example names four quilts as the ordered items.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "4 quilts"
+      ],
+      "near_miss_distinctions": [
+        "Unlike order, this is the product or item ordered, not the purchase or order record itself."
+      ],
+      "evidence_context_ids": [
+        "edge:04b809e09b1e5db3a57b4dc8f062d85f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::ordered_item::Event>Entity"
+    }
+  ]
+}

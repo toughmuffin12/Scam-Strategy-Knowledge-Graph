@@ -1,0 +1,1642 @@
+{
+  "definitions": [
+    {
+      "definition_id": "d1",
+      "semantic_class": "relation_predicate",
+      "raw_label": "refund processing may precede availability of the money in the card balance",
+      "definition": "Links a refund-processing event to the later possible availability of the refunded money in a card balance; it expresses a stated delay, not guaranteed availability.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Refund is being processed; money may take 7–21 days to become available."
+      ],
+      "near_miss_distinctions": [
+        "Does not assert that the money has already become available."
+      ],
+      "evidence_context_ids": [
+        "edge:b427dcfda5185f53bb88db7882852f8c"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::refund processing may precede availability of the money in the card balance::Event>Event"
+    },
+    {
+      "definition_id": "d2",
+      "semantic_class": "relation_predicate",
+      "raw_label": "refund promise was conditional on receiving the grant funds",
+      "definition": "Links a promise to refund someone to the condition that grant funds first be received; the source event is the conditional refund promise and the target is receipt of the funds.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A caller promised an immediate refund upon the narrator receiving grant funds."
+      ],
+      "near_miss_distinctions": [
+        "A refund promise without an expressed prerequisite is not established by this example."
+      ],
+      "evidence_context_ids": [
+        "edge:c99082529a195686b7b9fae40b5e5aaa"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::refund promise was conditional on receiving the grant funds::Event>Event"
+    },
+    {
+      "definition_id": "d3",
+      "semantic_class": "relation_predicate",
+      "raw_label": "refund request was followed by receipt of the refund",
+      "definition": "Links a request for a refund to the subsequent receipt of that refund by the requester.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The narrator requested a refund and thankfully received it."
+      ],
+      "near_miss_distinctions": [
+        "Does not specify who processed or issued the refund."
+      ],
+      "evidence_context_ids": [
+        "edge:5b48ada42628564bba2ad2896e1a49fa"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::refund request was followed by receipt of the refund::Event>Event"
+    },
+    {
+      "definition_id": "d4",
+      "semantic_class": "relation_predicate",
+      "raw_label": "refund statement follows email communications",
+      "definition": "Places a business's statement that it would give a refund after prior email communications; the direction is from the communications to the statement.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "They said they would give a refund after many emails."
+      ],
+      "near_miss_distinctions": [
+        "Temporal sequence alone does not establish that the emails caused the statement."
+      ],
+      "evidence_context_ids": [
+        "edge:0488bf03ee8f5c40a54781a4f908992c"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::refund statement follows email communications::Event>Event"
+    },
+    {
+      "definition_id": "d5",
+      "semantic_class": "relation_predicate",
+      "raw_label": "refund statement responds to email communications",
+      "definition": "Links a refund statement to preceding email communications as its conversational context or response.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A refund statement is presented in the context of many emails."
+      ],
+      "near_miss_distinctions": [
+        "The wording also supports temporal succession, but does not clearly prove the emails prompted the statement."
+      ],
+      "evidence_context_ids": [
+        "edge:3bd617289e545d699065aaf40ff5c10d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::refund statement responds to email communications::Event>Event"
+    },
+    {
+      "definition_id": "d6",
+      "semantic_class": "relation_predicate",
+      "raw_label": "refund unavailability reported in connection with Western Union report",
+      "definition": "Links reporting an incident to Western Union with a statement that a refund cannot be obtained; the example presents them together but does not establish a causal connection.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The narrator reported it to Western Union but could not get a refund."
+      ],
+      "near_miss_distinctions": [
+        "Does not mean the Western Union report caused the refund to be unavailable."
+      ],
+      "evidence_context_ids": [
+        "edge:5bbc4baa4c425dca99c7f44c6ed05b5b"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::refund unavailability reported in connection with Western Union report::Event>Event"
+    },
+    {
+      "definition_id": "d7",
+      "semantic_class": "relation_predicate",
+      "raw_label": "refund_arrangement_allows_retention",
+      "definition": "Links a proposed refund arrangement to permission for the recipient to keep part of the money.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A proposed $1500 payment allowed the narrator to keep $600."
+      ],
+      "near_miss_distinctions": [
+        "Distinct from a requirement to return the remainder, which is represented separately."
+      ],
+      "evidence_context_ids": [
+        "edge:4235d532b360527884c4eae69ba68240"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::refund_arrangement_allows_retention::Event>Event"
+    },
+    {
+      "definition_id": "d8",
+      "semantic_class": "relation_predicate",
+      "raw_label": "refund_arrangement_requires_return",
+      "definition": "Links a proposed refund arrangement to a requirement that the recipient send back some or all of the money received.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "After a proposed $1500 payment, the narrator would have to send the rest back on gift cards."
+      ],
+      "near_miss_distinctions": [
+        "Distinct from permission to retain a portion of the funds."
+      ],
+      "evidence_context_ids": [
+        "edge:6d0e989c3468507fa54b28a9280206ae"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::refund_arrangement_requires_return::Event>Event"
+    },
+    {
+      "definition_id": "d9",
+      "semantic_class": "relation_predicate",
+      "raw_label": "refusal preceded the couple's decision not to send more money",
+      "definition": "Links a person's refusal to the couple's subsequent decision to send no further money; the example presents the refusal as a likely trigger.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "He refused, and the couple did not send any more money."
+      ],
+      "near_miss_distinctions": [
+        "The example supports sequence and a strong triggering connection, but not a general rule of causation."
+      ],
+      "evidence_context_ids": [
+        "edge:a5b702f9a67e58a08e57efded827e0f0"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::refusal preceded the couple's decision not to send more money::Event>Event"
+    },
+    {
+      "definition_id": "d10",
+      "semantic_class": "relation_predicate",
+      "raw_label": "refusal precedes callback",
+      "definition": "Links a refusal or statement of disinterest to a later callback by the other party.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "After the narrator said they were not interested, the man called back."
+      ],
+      "near_miss_distinctions": [
+        "The example establishes order, not that the refusal caused the callback."
+      ],
+      "evidence_context_ids": [
+        "edge:0ae8920cc9f35bf4991a317bdeb70d99"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::refusal precedes callback::Event>Event"
+    },
+    {
+      "definition_id": "d11",
+      "semantic_class": "relation_predicate",
+      "raw_label": "refusal resulted in the time card not being obtained",
+      "definition": "Links a refusal to obtain a time card with the resulting non-acquisition of that card.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "He refused to get a time card, so it was not obtained."
+      ],
+      "near_miss_distinctions": [
+        "The outcome is non-acquisition, not merely a refusal to perform an unrelated action."
+      ],
+      "evidence_context_ids": [
+        "edge:c40519365c9b5209adbd6a829dfe97fc"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::refusal resulted in the time card not being obtained::Event>Event"
+    },
+    {
+      "definition_id": "d12",
+      "semantic_class": "relation_predicate",
+      "raw_label": "refusal was not accepted in response to",
+      "definition": "Links a person's refusal to the other party's subsequent failure to accept that refusal.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The narrator would not allow something, but the caller would not take no for an answer."
+      ],
+      "near_miss_distinctions": [
+        "The label describes nonacceptance of a refusal, not the refusal itself."
+      ],
+      "evidence_context_ids": [
+        "edge:669078a577a057929c7af1faf889e300"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::refusal was not accepted in response to::Event>Event"
+    },
+    {
+      "definition_id": "d13",
+      "semantic_class": "relation_predicate",
+      "raw_label": "refused a personal check and wanted PayPal instead",
+      "definition": "Links refusal of a personal check to a preference or demand to receive money through PayPal instead.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "He refused a personal check and wanted money by PayPal."
+      ],
+      "near_miss_distinctions": [
+        "The preferred alternative is part of the example; the label does not imply refusal of all payment."
+      ],
+      "evidence_context_ids": [
+        "edge:5480b0a760dd5f758591e9430f586a3b"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::refused a personal check and wanted PayPal instead::Event>Event"
+    },
+    {
+      "definition_id": "d14",
+      "semantic_class": "relation_predicate",
+      "raw_label": "refused requested crate upgrade",
+      "definition": "Links a refusal to pay for an upgraded crate with the request or need for that upgrade.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The narrator needed an upgraded crate but said they would not pay for it."
+      ],
+      "near_miss_distinctions": [
+        "Does not imply refusal of the underlying purchase or service."
+      ],
+      "evidence_context_ids": [
+        "edge:1802f3dd872b5e21a68240669683ca15"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::refused requested crate upgrade::Event>Event"
+    },
+    {
+      "definition_id": "d15",
+      "semantic_class": "relation_predicate",
+      "raw_label": "refuses performance of",
+      "definition": "Links a refusal to perform an action with that action's nonperformance; here, staff refused to put a manager or supervisor on the phone.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "They refused to put a manager or supervisor on the phone."
+      ],
+      "near_miss_distinctions": [
+        "The source and target are the refusal event and the action refused, rather than necessarily a later consequence."
+      ],
+      "evidence_context_ids": [
+        "edge:10eb6dc7f8e15b2089535e13054229a0"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::refuses performance of::Event>Event"
+    },
+    {
+      "definition_id": "d16",
+      "semantic_class": "relation_predicate",
+      "raw_label": "refuses to provide the item specified as required for return",
+      "definition": "Links a refusal to provide an item that a stated policy requires for a return; the example is an RMA number, and does not show that a return was attempted.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The site required an RMA number for returns, but customer service refused to provide one."
+      ],
+      "near_miss_distinctions": [
+        "Not a relation asserting that a return was refused or attempted."
+      ],
+      "evidence_context_ids": [
+        "edge:6ce2e6e7131158f99e21477628e7a15a"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::refuses to provide the item specified as required for return::Event>Event"
+    },
+    {
+      "definition_id": "d17",
+      "semantic_class": "relation_predicate",
+      "raw_label": "refuses",
+      "definition": "Links a refusal event to the requested action or provision being rejected; the example concerns a request for bank statements, with no evidence about whether statements were sent.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Asked for bank statements; the narrator responded, “absolutely not.”"
+      ],
+      "near_miss_distinctions": [
+        "Do not infer completion or noncompletion of the requested action beyond the expressed refusal."
+      ],
+      "evidence_context_ids": [
+        "edge:5062b8827c5e59f89bd0ad9d134d3476"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::refuses::Event>Event"
+    },
+    {
+      "definition_id": "d18",
+      "semantic_class": "relation_predicate",
+      "raw_label": "refuses_in_response_to",
+      "definition": "Links a refusal to the request or action that prompted it; direction is from the refusal event to the prompting event in the label's reading.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The narrator asked for something in writing and the contact refused."
+      ],
+      "near_miss_distinctions": [
+        "More specifically response-oriented than a bare refusal, but does not establish why the request was refused."
+      ],
+      "evidence_context_ids": [
+        "edge:c31ffaaeb95752869ebed30b4ec9c242"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::refuses_in_response_to::Event>Event"
+    },
+    {
+      "definition_id": "d19",
+      "semantic_class": "relation_predicate",
+      "raw_label": "reiterated the request for",
+      "definition": "Links a later insistence to the earlier request being repeated; the example is continued insistence that the narrator pay $650.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Mike first asked for $650 and still wanted the narrator to pay it."
+      ],
+      "near_miss_distinctions": [
+        "Repetition of a request is not merely a related payment event."
+      ],
+      "evidence_context_ids": [
+        "edge:3fc093f4f41e56e9aab9750702dd7b1f"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::reiterated the request for::Event>Event"
+    },
+    {
+      "definition_id": "d20",
+      "semantic_class": "relation_predicate",
+      "raw_label": "reiterates the earlier request to text",
+      "definition": "Links a later instruction to an earlier request to send a text message to a specified contact.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A recommender again told the person to text the contact."
+      ],
+      "near_miss_distinctions": [
+        "The repeated content is specifically a request to text, rather than merely repeated wording."
+      ],
+      "evidence_context_ids": [
+        "edge:9cb135f59e255e628a056ee420fc158e"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::reiterates the earlier request to text::Event>Event"
+    },
+    {
+      "definition_id": "d21",
+      "semantic_class": "relation_predicate",
+      "raw_label": "rejected calls contribute to buyer's scam conclusion",
+      "definition": "Links rejected calls to a buyer's conclusion that the transaction was a scam or fraud as circumstances supporting that conclusion.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The seller rejected the buyer's calls, and the buyer concluded it was a scam."
+      ],
+      "near_miss_distinctions": [
+        "Contribution to a conclusion does not establish that the calls alone caused or proved the conclusion."
+      ],
+      "evidence_context_ids": [
+        "edge:cf42e0d892645039add67b4a351e4eed"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::rejected calls contribute to buyer's scam conclusion::Event>Event"
+    },
+    {
+      "definition_id": "d22",
+      "semantic_class": "relation_predicate",
+      "raw_label": "rejects card as a means of payment for",
+      "definition": "Links rejection of a card as a payment method to the purchase or payment for which it was offered.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "They wanted a gift card bought and would not take a card as payment."
+      ],
+      "near_miss_distinctions": [
+        "Does not say the purchase itself was rejected; only the card payment method was."
+      ],
+      "evidence_context_ids": [
+        "edge:74b22059781658f29847a60e01e861cb"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::rejects card as a means of payment for::Event>Event"
+    },
+    {
+      "definition_id": "d23",
+      "semantic_class": "relation_predicate",
+      "raw_label": "remainder to be deposited after the wrap timing is communicated",
+      "definition": "Links communication about when a specialist will arrive to the instruction to deposit the remaining amount afterward.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Wait to hear when they will come to wrap the car, then deposit the rest."
+      ],
+      "near_miss_distinctions": [
+        "Expresses a stated ordering condition; does not establish that the deposit occurred."
+      ],
+      "evidence_context_ids": [
+        "edge:d047509e895c57c1bf052e7e6d447daf"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::remainder to be deposited after the wrap timing is communicated::Event>Event"
+    },
+    {
+      "definition_id": "d24",
+      "semantic_class": "relation_predicate",
+      "raw_label": "remained unopened after receipt",
+      "definition": "Links receipt of an item to its subsequent continued unopened state.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The narrator received an envelope but had not opened it."
+      ],
+      "near_miss_distinctions": [
+        "Does not imply that the item was opened later."
+      ],
+      "evidence_context_ids": [
+        "edge:6e8ce13f5b505daea0ebb4c15d9c185f"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::remained unopened after receipt::Event>Event"
+    },
+    {
+      "definition_id": "d25",
+      "semantic_class": "relation_predicate",
+      "raw_label": "removal precedes invoice upload",
+      "definition": "Links removal of an invoice from a package to the later uploading of that invoice by an employee.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The invoice was removed, and the employee then uploaded it."
+      ],
+      "near_miss_distinctions": [
+        "This is an ordering relation, not a claim that removal caused uploading."
+      ],
+      "evidence_context_ids": [
+        "edge:090d889583fb5cd29bb5c92f1c7d1718"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::removal precedes invoice upload::Event>Event"
+    },
+    {
+      "definition_id": "d26",
+      "semantic_class": "relation_predicate",
+      "raw_label": "removal_was_found_on_return",
+      "definition": "Links a later return to check a previously posted review with the discovery that the review had been removed.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "On returning to the review, the narrator found it had been taken down."
+      ],
+      "near_miss_distinctions": [
+        "The label concerns discovery upon checking, not necessarily who removed the review or when."
+      ],
+      "evidence_context_ids": [
+        "edge:4bc7fd9c31f956d0a65a06a0f1c51da3"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::removal_was_found_on_return::Event>Event"
+    },
+    {
+      "definition_id": "d27",
+      "semantic_class": "relation_predicate",
+      "raw_label": "removal_was_noticed",
+      "definition": "Links a noticing event to removal of another person's negative review as the thing noticed.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The narrator noticed another person's negative review had also been taken down."
+      ],
+      "near_miss_distinctions": [
+        "Does not specify that the narrator's own review was the one noticed."
+      ],
+      "evidence_context_ids": [
+        "edge:ddd32699cc7b58749cad58855a6cf7c7"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::removal_was_noticed::Event>Event"
+    },
+    {
+      "definition_id": "d28",
+      "semantic_class": "relation_predicate",
+      "raw_label": "removes_previously_posted_review",
+      "definition": "Links removal of a review to the earlier posting of that same review.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The review the narrator posted had been taken down."
+      ],
+      "near_miss_distinctions": [
+        "The example does not identify who performed the removal."
+      ],
+      "evidence_context_ids": [
+        "edge:29b71c056c855f10816b5cf53d18942b"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::removes_previously_posted_review::Event>Event"
+    },
+    {
+      "definition_id": "d29",
+      "semantic_class": "relation_predicate",
+      "raw_label": "repair outcome was judged unsuccessful because problem remained",
+      "definition": "Links the continued presence of a problem to the narrator's judgment that a repair had not fixed the computer.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The computer still had a problem, so the narrator knew it was not fixed."
+      ],
+      "near_miss_distinctions": [
+        "The relation is an explicitly stated evidential reason for the judgment, not an independent verification of repair quality."
+      ],
+      "evidence_context_ids": [
+        "edge:bec1a287e1755a90b8f84e191d986b03"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::repair outcome was judged unsuccessful because problem remained::Event>Event"
+    },
+    {
+      "definition_id": "d30",
+      "semantic_class": "relation_predicate",
+      "raw_label": "repayment is payment on the tuition loan",
+      "definition": "Links reported recurring payments to the student tuition loan they are paying down.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Students pay $425 per month on a student loan."
+      ],
+      "near_miss_distinctions": [
+        "The example associates the payments with the loan but does not detail the repayment terms."
+      ],
+      "evidence_context_ids": [
+        "edge:bb9c6b10cd7d5a68ab6a4eccf3458c01"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::repayment is payment on the tuition loan::Event>Event"
+    },
+    {
+      "definition_id": "d31",
+      "semantic_class": "relation_predicate",
+      "raw_label": "repayment rationale and cash requirement elaborated the warning",
+      "definition": "Links an explanation for repaying money in cash to the warning within which that repayment requirement is described.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The account explains that repayment had to be in cash so the bank would not notice a large amount."
+      ],
+      "near_miss_distinctions": [
+        "The example connects explanation and warning context; it does not establish the stated rationale as true."
+      ],
+      "evidence_context_ids": [
+        "edge:9596843e63c45cffbbe5ee67ff4b8771"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::repayment rationale and cash requirement elaborated the warning::Event>Event"
+    },
+    {
+      "definition_id": "d32",
+      "semantic_class": "relation_predicate",
+      "raw_label": "repeated calls did not result in contact",
+      "definition": "Links repeated attempts to call with failure to get hold of the intended party.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The narrator called several times but could not get ahold of them."
+      ],
+      "near_miss_distinctions": [
+        "Describes unsuccessful contact attempts, not simply repeated calls that reached the other party."
+      ],
+      "evidence_context_ids": [
+        "edge:c54ce77075df51ed8b816d71a16a2332"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::repeated calls did not result in contact::Event>Event"
+    },
+    {
+      "definition_id": "d33",
+      "semantic_class": "relation_predicate",
+      "raw_label": "repeated calls include the recurring question",
+      "definition": "Links a series of calls to the recurring question asked during them.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Calls repeatedly asked whether a new location had been found."
+      ],
+      "near_miss_distinctions": [
+        "The focus is the repeated question within the calls, not merely their frequency."
+      ],
+      "evidence_context_ids": [
+        "edge:f6cb55c9bfb75900bb88822f6987a2e1"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::repeated calls include the recurring question::Event>Event"
+    },
+    {
+      "definition_id": "d34",
+      "semantic_class": "relation_predicate",
+      "raw_label": "repeated the position expressed by",
+      "definition": "Links a later statement by one representative to the same position previously expressed by another representative.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A second representative repeated the first representative's position that a refund was unavailable."
+      ],
+      "near_miss_distinctions": [
+        "Repeating a position does not mean the underlying position is independently verified."
+      ],
+      "evidence_context_ids": [
+        "edge:705e72ef7d0a5e539c360d9448dade34"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::repeated the position expressed by::Event>Event"
+    },
+    {
+      "definition_id": "d35",
+      "semantic_class": "relation_predicate",
+      "raw_label": "repeated the request for payment",
+      "definition": "Links a later request for payment to an earlier payment requirement or request.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Payment was requested again after an insurance amount had to be paid before disbursement."
+      ],
+      "near_miss_distinctions": [
+        "The evidence identifies a renewed request; it does not establish that payment was made."
+      ],
+      "evidence_context_ids": [
+        "edge:834c35b8a9e4531e8a6c8dc7692fcdea"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::repeated the request for payment::Event>Event"
+    },
+    {
+      "definition_id": "d36",
+      "semantic_class": "relation_predicate",
+      "raw_label": "repeated_messages_did_not_resolve_dispute",
+      "definition": "Links repeated messages to the continuing lack of resolution of the dispute.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The narrator sent 15 support messages but remained frustrated by the lack of resolution."
+      ],
+      "near_miss_distinctions": [
+        "Does not establish that messages caused the lack of resolution."
+      ],
+      "evidence_context_ids": [
+        "edge:848eca964e0051e29a79597b7afd28ed"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::repeated_messages_did_not_resolve_dispute::Event>Event"
+    },
+    {
+      "definition_id": "d37",
+      "semantic_class": "relation_predicate",
+      "raw_label": "repeats the same information as",
+      "definition": "Links a communication or report to another communication whose information it repeats; the examples concern contacts to relatives repeating claims from a voicemail.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Contacts to relatives used the same information as a voicemail."
+      ],
+      "near_miss_distinctions": [
+        "The repeated content need not be word-for-word identical."
+      ],
+      "evidence_context_ids": [
+        "edge:d3890a30ff0858459fceabb37714f236",
+        "edge:891c6ce52c0854928a5d9621e78b2784"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::repeats the same information as::Event>Event"
+    },
+    {
+      "definition_id": "d38",
+      "semantic_class": "relation_predicate",
+      "raw_label": "report is chosen instead of buying in",
+      "definition": "Contrasts choosing to make a report with choosing to buy in to the proposition or offer; reporting is the selected alternative.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The narrator did not buy in and instead came to report it."
+      ],
+      "near_miss_distinctions": [
+        "The example expresses an alternative choice, not merely a report that happened after a purchase."
+      ],
+      "evidence_context_ids": [
+        "edge:0f1ffef1ce4e5015b80153486de59ad9"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::report is chosen instead of buying in::Event>Event"
+    },
+    {
+      "definition_id": "d39",
+      "semantic_class": "relation_predicate",
+      "raw_label": "report to Labor Board followed continued nonpayment",
+      "definition": "Places a report to the Labor Board after an account of continued nonpayment and unanswered emails.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "After reporting that they still had not paid and would not answer emails, the narrator said they had reported it to the Labor Board."
+      ],
+      "near_miss_distinctions": [
+        "The example supports narrative ordering, not a claim that nonpayment caused the report."
+      ],
+      "evidence_context_ids": [
+        "edge:ffedef1ae5a857149495cb99f5730fe6"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::report to Labor Board followed continued nonpayment::Event>Event"
+    },
+    {
+      "definition_id": "d40",
+      "semantic_class": "relation_predicate",
+      "raw_label": "report to Labor Board followed unanswered emails",
+      "definition": "Places a report to the Labor Board after the company's failure to answer the narrator's emails.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The narrator described unanswered emails and then said the matter had been reported to the Labor Board."
+      ],
+      "near_miss_distinctions": [
+        "Narrowly concerns unanswered emails; it does not necessarily include the separate nonpayment circumstance."
+      ],
+      "evidence_context_ids": [
+        "edge:268f0b58e50354f7b2cbf2c9184d9904"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::report to Labor Board followed unanswered emails::Event>Event"
+    },
+    {
+      "definition_id": "d41",
+      "semantic_class": "relation_predicate",
+      "raw_label": "report to the authority is presented as being for shutdown of the computer",
+      "definition": "Links reporting a person to an authority with the stated purpose or consequence of having that authority shut down the person's computer.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A threat said to report the narrator to an authority to shut down the computer."
+      ],
+      "near_miss_distinctions": [
+        "The evidence is a reported threat and does not establish that a report or shutdown occurred."
+      ],
+      "evidence_context_ids": [
+        "edge:a6d8cd8c417e59a7b5ca3ec5d7ba4f1d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::report to the authority is presented as being for shutdown of the computer::Event>Event"
+    },
+    {
+      "definition_id": "d42",
+      "semantic_class": "relation_predicate",
+      "raw_label": "report_comparison_preceded_warning",
+      "definition": "Links reading or finding similar reports to a later warning addressed to others.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The narrator found similar scam reports and then warned people to be careful."
+      ],
+      "near_miss_distinctions": [
+        "The example establishes narrative sequence, not that the comparison alone caused the warning."
+      ],
+      "evidence_context_ids": [
+        "edge:caed15f1e9b750d99be55c60ba8b5def"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::report_comparison_preceded_warning::Event>Event"
+    },
+    {
+      "definition_id": "d43",
+      "semantic_class": "relation_predicate",
+      "raw_label": "report_is_for_investigation",
+      "definition": "Links a report made to a service with the stated purpose of further investigation.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Misuse of a logo and fake job offers were reported for further investigation."
+      ],
+      "near_miss_distinctions": [
+        "States the report's purpose; it does not establish that an investigation occurred or succeeded."
+      ],
+      "evidence_context_ids": [
+        "edge:69960a7c24025ca48449ba8854b3f665"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::report_is_for_investigation::Event>Event"
+    },
+    {
+      "definition_id": "d44",
+      "semantic_class": "relation_predicate",
+      "raw_label": "reported after occurrence in message",
+      "definition": "Links a message to an occurrence it reports; in the example, a text message reports that the sender has destroyed a check.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A text says, “I have destroyed your check.”"
+      ],
+      "near_miss_distinctions": [
+        "The label concerns reporting the occurrence, not the message's timing relative to the destruction."
+      ],
+      "evidence_context_ids": [
+        "edge:f6d69f37f9e25095af62d09b3d8bfe14"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::reported after occurrence in message::Event>Event"
+    },
+    {
+      "definition_id": "d45",
+      "semantic_class": "relation_predicate",
+      "raw_label": "reported as a charge made without an agreement",
+      "definition": "Links a reported credit-card charge to the reporter's statement that no agreement was made; the evidence does not specify the authorization process.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A $97 charge was reported, alongside the statement that no agreement had been made."
+      ],
+      "near_miss_distinctions": [
+        "Does not specify a particular kind of authorization failure beyond the lack of agreement stated."
+      ],
+      "evidence_context_ids": [
+        "edge:8731719cdc6f5d86a9f289c3f838e51d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::reported as a charge made without an agreement::Event>Event"
+    },
+    {
+      "definition_id": "d46",
+      "semantic_class": "relation_predicate",
+      "raw_label": "reported experiences precede card closure",
+      "definition": "Places reports or accounts from other customers before the narrator's subsequent closure of a credit card.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "After contacting people who said they ordered and received nothing, the narrator immediately closed the credit card."
+      ],
+      "near_miss_distinctions": [
+        "Temporal sequence is explicit; the example does not by itself prove the reports caused closure."
+      ],
+      "evidence_context_ids": [
+        "edge:4d20898f86095dedac5cee357778c850"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::reported experiences precede card closure::Event>Event"
+    },
+    {
+      "definition_id": "d47",
+      "semantic_class": "relation_predicate",
+      "raw_label": "reported nonresponse existed before today's tracking check",
+      "definition": "Places an earlier lack of response before the narrator's tracking check on the current day.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The narrator received no response a week earlier, then went to track the order today."
+      ],
+      "near_miss_distinctions": [
+        "Does not imply the tracking check produced a response."
+      ],
+      "evidence_context_ids": [
+        "edge:e3b6c1f73b935eedb987c9d1f569c05e"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::reported nonresponse existed before today's tracking check::Event>Event"
+    },
+    {
+      "definition_id": "d48",
+      "semantic_class": "relation_predicate",
+      "raw_label": "reported prognosis supports stated reason for wanting to send daughter",
+      "definition": "Links a reported poor medical prognosis to the stated reason a person wants to send his daughter to the United States.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A person says he wants to send his daughter to the U.S. because doctors say he may not live long."
+      ],
+      "near_miss_distinctions": [
+        "The example reports the person's explanation; it does not independently verify the prognosis."
+      ],
+      "evidence_context_ids": [
+        "edge:e503bdcd2e365b54ae7b9098e232a112"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::reported prognosis supports stated reason for wanting to send daughter::Event>Event"
+    },
+    {
+      "definition_id": "d49",
+      "semantic_class": "relation_predicate",
+      "raw_label": "reported that other customers had ordered items",
+      "definition": "Links an observation or report to the proposition that other customers had placed orders.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The narrator saw that quite a few people had ordered items."
+      ],
+      "near_miss_distinctions": [
+        "This label covers the ordering report, not whether those customers received the items."
+      ],
+      "evidence_context_ids": [
+        "edge:f7c0a4d2fe355cbea3ecbfba07746041"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::reported that other customers had ordered items::Event>Event"
+    },
+    {
+      "definition_id": "d50",
+      "semantic_class": "relation_predicate",
+      "raw_label": "reported that other customers never received their orders",
+      "definition": "Links an observation or report to the proposition that other customers never received their orders.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The narrator saw reports that people ordered items and never received them, even after months."
+      ],
+      "near_miss_distinctions": [
+        "Distinct from reporting only that orders had been placed."
+      ],
+      "evidence_context_ids": [
+        "edge:83e9c2115fdd57aab8445612d9f118fa"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::reported that other customers never received their orders::Event>Event"
+    },
+    {
+      "definition_id": "d51",
+      "semantic_class": "relation_predicate",
+      "raw_label": "reported that the refund was currently being processed",
+      "definition": "Links a communication to its reported content that a refund was in the process of being handled at that time.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "An email stated that the refund was currently being processed."
+      ],
+      "near_miss_distinctions": [
+        "Does not assert that processing was completed or that the refund became available."
+      ],
+      "evidence_context_ids": [
+        "edge:d697b8a308ee52ecb302c5817b89fb18"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::reported that the refund was currently being processed::Event>Event"
+    },
+    {
+      "definition_id": "d52",
+      "semantic_class": "relation_predicate",
+      "raw_label": "reported that",
+      "definition": "Links a reporting or saying event to the event or proposition reported as its content; this instance concerns a former tenant saying that the building is under renovations.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A former tenant said the building was under renovations."
+      ],
+      "near_miss_distinctions": [
+        "This is a content-of-report relation, not evidence that the reported proposition is true."
+      ],
+      "evidence_context_ids": [
+        "edge:3f74c74ed6b65b16867b6f28fc1f300e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::reported that::Event>Event"
+    },
+    {
+      "definition_id": "d53",
+      "semantic_class": "relation_predicate",
+      "raw_label": "reported the occurrence of",
+      "definition": "Links a person's statement to an occurrence they say happened; here, a former tenant said she received a similar call.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "She said she had received a similar call two months earlier."
+      ],
+      "near_miss_distinctions": [
+        "Reports an occurrence without establishing its independent truth."
+      ],
+      "evidence_context_ids": [
+        "edge:58ecf067df5151429861d2ac8e7be88a"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::reported the occurrence of::Event>Event"
+    },
+    {
+      "definition_id": "d54",
+      "semantic_class": "relation_predicate",
+      "raw_label": "reported_as_from",
+      "definition": "Links a person or named entity to a place presented as their origin or location of residence; the example identifies Eric Coleman as from Little Rock, Arkansas.",
+      "domain": [
+        "Entity"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Eric Coleman is described as being from Little Rock, Arkansas."
+      ],
+      "near_miss_distinctions": [
+        "The single example does not distinguish birthplace, residence, or another sense of “from.”"
+      ],
+      "evidence_context_ids": [
+        "edge:5768e37968df5fcb95dedfa8f55ff40b"
+      ],
+      "uncertainty": "high",
+      "context_key": "relation_predicate::reported_as_from::Entity>Entity"
+    },
+    {
+      "definition_id": "d55",
+      "semantic_class": "relation_predicate",
+      "raw_label": "reported_charge_amount_exceeds_total_bill",
+      "definition": "Links the statement-reported card charge and fee to the stated bill total, indicating that the reported amounts together exceed that total.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A $62.95 total bill is compared with a $70.94 charge plus a $1.41 transaction fee."
+      ],
+      "near_miss_distinctions": [
+        "The relation concerns a reported comparison of amounts, not a separately established billing error."
+      ],
+      "evidence_context_ids": [
+        "edge:7427ce26bf6458fa8d12abb393009e8e"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::reported_charge_amount_exceeds_total_bill::Event>Event"
+    },
+    {
+      "definition_id": "d56",
+      "semantic_class": "relation_predicate",
+      "raw_label": "reportedly owned",
+      "definition": "Links an entity to another entity that is reported as owned by it; the examples describe search results indicating that a caller owned named web domains.",
+      "domain": [
+        "Entity"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Search results reportedly showed that they owned several similar-service domains."
+      ],
+      "near_miss_distinctions": [
+        "The ownership is presented as reported search-result content, not independently verified ownership."
+      ],
+      "evidence_context_ids": [
+        "edge:670c2769bd3e53378bd354dc39df4128",
+        "edge:bae4a9ea5b1f53fc939530cf99dad38b",
+        "edge:5435e87bab185ddb84ae959f7cb3ba4c",
+        "edge:72506f87d2f2524ca520a4f9ec0dc370"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::reportedly owned::Entity>Entity"
+    },
+    {
+      "definition_id": "d57",
+      "semantic_class": "relation_predicate",
+      "raw_label": "reporting person's non-recollection answered Lawrence's question",
+      "definition": "Links a reporting person's statement that they did not remember to Lawrence's question about whether they had filled out papers.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Lawrence asked whether the person remembered filling out papers; the person said they did not remember."
+      ],
+      "near_miss_distinctions": [
+        "The response is non-recollection, not an explicit denial that the papers were filled out."
+      ],
+      "evidence_context_ids": [
+        "edge:859b26ab2dc6581da992f7aa8a8073f5"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::reporting person's non-recollection answered Lawrence's question::Event>Event"
+    },
+    {
+      "definition_id": "d58",
+      "semantic_class": "relation_predicate",
+      "raw_label": "reports a situation similar to the narrator's nonreceipt situation",
+      "definition": "Links a report about other people's circumstances to the narrator's own situation of not having received an item.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The narrator had not received the quilt and said several people were in the same situation."
+      ],
+      "near_miss_distinctions": [
+        "Similarity is specifically anchored to the nonreceipt situation in this context."
+      ],
+      "evidence_context_ids": [
+        "edge:c3f9ebf210c35a15b9c39d089ea891c5"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::reports a situation similar to the narrator's nonreceipt situation::Event>Event"
+    },
+    {
+      "definition_id": "d59",
+      "semantic_class": "relation_predicate",
+      "raw_label": "reports alleged danger",
+      "definition": "Links a warning post to danger claims it reportedly includes; the instances mention attempted home invasions and kidnapping.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A warning post described attempted home invasions and kidnapping after product delivery."
+      ],
+      "near_miss_distinctions": [
+        "The events are described as allegations in a warning, not verified occurrences."
+      ],
+      "evidence_context_ids": [
+        "edge:c80e8547eeeb596c830c949da413eb05",
+        "edge:83a771acc645589f87259d715366850d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::reports alleged danger::Event>Event"
+    },
+    {
+      "definition_id": "d60",
+      "semantic_class": "relation_predicate",
+      "raw_label": "reports as a scam",
+      "definition": "Links an entity identified in a report with the activity or matter characterized as a scam; the example associates the named company with the scam being reported.",
+      "domain": [
+        "Entity"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "The narrator says they are reporting a scam associated with Pylo Fiance Inc."
+      ],
+      "near_miss_distinctions": [
+        "The example does not establish a formal finding that the entity committed fraud."
+      ],
+      "evidence_context_ids": [
+        "edge:d2b57ea71643557abaa729408f34726b"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::reports as a scam::Entity>Entity"
+    },
+    {
+      "definition_id": "d61",
+      "semantic_class": "relation_predicate",
+      "raw_label": "reports callers' questioning",
+      "definition": "Links a person's account to the callers' questioning, specifically questions intended to obtain account information.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The daughter said callers asked questions fishing for account information."
+      ],
+      "near_miss_distinctions": [
+        "The account reports the questions; it does not say that account information was provided."
+      ],
+      "evidence_context_ids": [
+        "edge:e76bb27366c25b7bb0cbe26b538acfb7"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::reports callers' questioning::Event>Event"
+    },
+    {
+      "definition_id": "d62",
+      "semantic_class": "relation_predicate",
+      "raw_label": "reports claim of impending court action",
+      "definition": "Links a person's report to callers' claim that a county was preparing to file a case and take someone to court.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The daughter reported that callers said the County was preparing court action."
+      ],
+      "near_miss_distinctions": [
+        "The relation reports the callers' claim, not an independently established court action."
+      ],
+      "evidence_context_ids": [
+        "edge:aa53bfbca7c75811bdc2859d2bf61545"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::reports claim of impending court action::Event>Event"
+    },
+    {
+      "definition_id": "d63",
+      "semantic_class": "relation_predicate",
+      "raw_label": "reports debt claim made by callers",
+      "definition": "Links a person's report to a debt claim made by callers, including their assertion that an outstanding debt needed to be paid.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The daughter reported that callers said she had outstanding debt to pay."
+      ],
+      "near_miss_distinctions": [
+        "Does not assert that the debt existed or was owed."
+      ],
+      "evidence_context_ids": [
+        "edge:7260b43dd95456f280beff88be184d31"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::reports debt claim made by callers::Event>Event"
+    },
+    {
+      "definition_id": "d64",
+      "semantic_class": "relation_predicate",
+      "raw_label": "reports existence of",
+      "definition": "Links a communication to the proposition that a charge exists on an account.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The credit card company said there was a charge on the narrator's account."
+      ],
+      "near_miss_distinctions": [
+        "Reports the charge's existence, without specifying its amount or legitimacy."
+      ],
+      "evidence_context_ids": [
+        "edge:d07d80aa098a5c0fb8ebacca45780a9a"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::reports existence of::Event>Event"
+    },
+    {
+      "definition_id": "d65",
+      "semantic_class": "relation_predicate",
+      "raw_label": "reports having observed",
+      "definition": "Links a speaker's report to something they say they observed; here, the observation is that a person uses different names for different dog breeds.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The narrator says they have seen that he goes by different names for different breeds of dogs."
+      ],
+      "near_miss_distinctions": [
+        "The label concerns reported observation, not whether the observed pattern has been independently confirmed."
+      ],
+      "evidence_context_ids": [
+        "edge:317aa5ac34715deb9403923325a63f1e"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::reports having observed::Event>Event"
+    },
+    {
+      "definition_id": "d66",
+      "semantic_class": "relation_predicate",
+      "raw_label": "reports incident after describing financial loss",
+      "definition": "Places the narrator's report of an incident to Western Union after the account of having lost money to a fake company.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The narrator described being scammed out of $620 and then reported it to Western Union."
+      ],
+      "near_miss_distinctions": [
+        "The relation is narrative sequence, not a claim that the loss caused the report."
+      ],
+      "evidence_context_ids": [
+        "edge:54738305f3dd50099d631ee6398c6ad5"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::reports incident after describing financial loss::Event>Event"
+    },
+    {
+      "definition_id": "d67",
+      "semantic_class": "relation_predicate",
+      "raw_label": "reports prior awareness of the scam pattern",
+      "definition": "Links a speaker's report of having heard about a scam pattern to the pattern described.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The narrator had heard of scams that record a person saying “yes.”"
+      ],
+      "near_miss_distinctions": [
+        "This records prior awareness, not firsthand experience of the scam."
+      ],
+      "evidence_context_ids": [
+        "edge:6f930609ad6458afb00c75b7fdb3245a"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::reports prior awareness of the scam pattern::Event>Event"
+    },
+    {
+      "definition_id": "d68",
+      "semantic_class": "relation_predicate",
+      "raw_label": "reports prior repeated requests",
+      "definition": "Links a communication reporting an earlier series of requests to the requests it describes; the example says an owner repeatedly asked a website to remove something.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The owner said he had repeatedly asked Craigslist."
+      ],
+      "near_miss_distinctions": [
+        "Reports prior repeated requests; it does not establish that the requests were acted upon."
+      ],
+      "evidence_context_ids": [
+        "edge:2aec0268b92a51249cc1f9392ef671ff"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::reports prior repeated requests::Event>Event"
+    },
+    {
+      "definition_id": "d69",
+      "semantic_class": "relation_predicate",
+      "raw_label": "reports that the loan officer requested a report",
+      "definition": "Links an email or communication to its claim that a loan officer requested a report; the request is not independently established by this instance.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "An email says the loan officer requested a report from a website."
+      ],
+      "near_miss_distinctions": [
+        "The relation captures the reported request, not verification of the loan officer's request."
+      ],
+      "evidence_context_ids": [
+        "edge:6be7785166fd52f3a0db2a5e6b63ce26"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::reports that the loan officer requested a report::Event>Event"
+    },
+    {
+      "definition_id": "d70",
+      "semantic_class": "relation_predicate",
+      "raw_label": "reports that the person was caught on multiple charges",
+      "definition": "Links a lookup finding or report to the claim that a named person was caught on multiple charges.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A lookup reportedly showed that Zane Collins had been caught on multiple charges."
+      ],
+      "near_miss_distinctions": [
+        "The relation reports a finding and does not independently verify the charges."
+      ],
+      "evidence_context_ids": [
+        "edge:1f8e6e640a2654f89c9e28efefc5b8b2"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::reports that the person was caught on multiple charges::Event>Event"
+    },
+    {
+      "definition_id": "d71",
+      "semantic_class": "relation_predicate",
+      "raw_label": "reports the allegation that",
+      "definition": "Links a filing or report to the allegation that Greatbuysmarket is a scam; the statement describes an allegation rather than an established finding.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Greatbuysmarket was reported as a scam and filed with the Federal Trade Commission."
+      ],
+      "near_miss_distinctions": [
+        "The example does not establish the allegation's truth or the outcome of the filing."
+      ],
+      "evidence_context_ids": [
+        "edge:c6d60fe8127355adbe700d9763cbbba6"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::reports the allegation that::Event>Event"
+    }
+  ]
+}

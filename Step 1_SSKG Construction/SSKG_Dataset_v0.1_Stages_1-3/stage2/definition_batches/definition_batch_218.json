@@ -1,0 +1,1298 @@
+{
+  "definitions": [
+    {
+      "definition_id": "semantic_role::phone::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "phone",
+      "definition": "The phone or phone line associated with an event, such as the house or home phone on which a call is received. The label does not specify a number or prove that the phone was used to initiate the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "We received a call on our house phone.",
+        "on my home phone"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish a phone device or line from phone_number, which denotes a number."
+      ],
+      "evidence_context_ids": [
+        "edge:b5244f191fe35bb68774408dde88a265",
+        "edge:e7620503f7a65b9db4eea5329619e891",
+        "edge:45425d7ed77659e0a123ea2a98cbf6fc"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::phone::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::phone_information_not_provided::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "phone_information_not_provided",
+      "definition": "An event-linked indication that phone information was not provided, as in the explicit phrase “No phone.” It represents missing information rather than a phone entity or number.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "No phone"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish an absent phone detail from phone, phone_number, or phone_number_used, which identify phone-related information."
+      ],
+      "evidence_context_ids": [
+        "edge:250fbf1bba7f5c598a231e8726e6309c"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::phone_information_not_provided::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::phone_number::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "phone_number",
+      "definition": "A telephone number associated with an event, including a cell number, an 800 number, or a number referenced as calling or not working. The examples do not establish a single required use for the number.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a cell phone number",
+        "a 800 number",
+        "the Phone number isn't working",
+        "phone # 877-276-5140"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish the number itself from phone, which can denote a phone or line, and phone_number_used, which specifically marks a number used."
+      ],
+      "evidence_context_ids": [
+        "edge:14c4cee00b7c563d9951108467da546f",
+        "edge:c6a66de6d5eb5363bf8a84f4fbc680fd",
+        "edge:52b220a21802511b89e55788c07730ad",
+        "edge:5785a76ec54b58c0bc03c0720e8b1ecd",
+        "edge:e6e7448ff1a35211b01ba3d03ccf69d3",
+        "edge:3ff1bc6b38f4565e8859fac8a8af0473",
+        "edge:e62b832c2eb55be29e26ad0c92699525",
+        "edge:1c5e1f84c61b5be7a110aadda491924c"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::phone_number::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::phone_number_displayed_with_transaction::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "phone_number_displayed_with_transaction",
+      "definition": "A phone number presented or displayed alongside a transaction. The available excerpt only identifies “and phone number,” so the exact display context is not clear.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "and phone number"
+      ],
+      "near_miss_distinctions": [
+        "Unlike phone_number_used, this label emphasizes display with a transaction rather than use to contact someone."
+      ],
+      "evidence_context_ids": [
+        "edge:1f7fb7395acd506c9a0f90a1448cb8ca"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::phone_number_displayed_with_transaction::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::phone_number_used::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "phone_number_used",
+      "definition": "A telephone number used in connection with an event, including a number cited as the means of attempting contact or as the number used in a call. The excerpts do not clarify whether every instance is an outgoing contact attempt.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "by above phone #",
+        "Tried contacting them with the phone number listed on their website"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish use of a number from phone_number, which may merely mention or identify a number."
+      ],
+      "evidence_context_ids": [
+        "edge:5d00be0e2a48559e92dd006be71e88e6",
+        "edge:4698b0ba1d205216a04d30633055f020"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::phone_number_used::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::phone_numbers::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "phone_numbers",
+      "definition": "A set or plural grouping of phone numbers associated with an event; the example refers to the same Wisconsin-based phone numbers.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the same Wisconsin based phone numbers"
+      ],
+      "near_miss_distinctions": [
+        "Unlike phone_number, this label is explicitly plural; no further role or use is established."
+      ],
+      "evidence_context_ids": [
+        "edge:24c20d0c86415757893fa320c5627b85"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::phone_numbers::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::phone_used::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "phone_used",
+      "definition": "A phone used in connection with an event. The example identifies a different phone, without establishing whether it means the device, line, or number.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "from a different phone"
+      ],
+      "near_miss_distinctions": [
+        "Unlike phone_number_used, this label names a phone rather than explicitly naming its number."
+      ],
+      "evidence_context_ids": [
+        "edge:2e64fdd1ff4c52dd97f4222fb7cb150f"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::phone_used::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::phone_used_by::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "phone_used_by",
+      "definition": "A phone from which a person made a call, associated with the event. The excerpt does not identify the person beyond “he.”",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "The phone he was calling from"
+      ],
+      "near_miss_distinctions": [
+        "Unlike phone_used, this label explicitly connects the phone to its user; unlike phone_number_used, it identifies the phone rather than its number."
+      ],
+      "evidence_context_ids": [
+        "edge:db581e8a55875f888fd407d983097f0b"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::phone_used_by::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::photo::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "photo",
+      "definition": "A photo associated with an event, in the example a photo taken with the intention of sending it. The excerpt does not establish whether the photo was actually sent.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I took a clear, beautiful photo to send"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish the photo as an object from photographer, which identifies the person taking it, and photos sent, which indicates sent photos."
+      ],
+      "evidence_context_ids": [
+        "edge:8e4c38aee6bf534ebda199f8a81a04c5"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::photo::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::photograph::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "photograph",
+      "definition": "A photograph or picture of an item associated with an event; the excerpts mention taking a picture of cards and a receipt.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "take a pic of cards",
+        "take a pic of cards and receite"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish the image from photographer, the person taking it, and photographed_receipt, the receipt identified as the photographed subject."
+      ],
+      "evidence_context_ids": [
+        "edge:a02bb13278375c08969aa41969ca111d",
+        "edge:c0bf1f687ec65489833ec9f423c12d1d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::photograph::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::photographed_receipt::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "photographed_receipt",
+      "definition": "The receipt identified as the subject or object of a photographing event. The excerpt names a store receipt but does not independently state that it was photographed.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the store receipt"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish the receipt as subject from photograph or pictures, which refer to an image."
+      ],
+      "evidence_context_ids": [
+        "edge:4abf4034a5345fb0996a75bc67648aef"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::photographed_receipt::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::photographer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "photographer",
+      "definition": "The person or entity that takes a picture or photograph in an event. Examples include first-person reports of taking pictures.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "took pictures",
+        "I took a picture",
+        "I took a clear, beautiful photo"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish the picture or photo itself from the person taking it."
+      ],
+      "evidence_context_ids": [
+        "edge:5e22519e3d73536584641db0dfd5aa09",
+        "edge:64633b4beadd54bf91d7744da4cfc1b3",
+        "edge:a21b2a3dd38d59e19c1e341a4b6c4ffd",
+        "edge:9d133b6f0e8256cebc392b8a89f77827",
+        "edge:d1e2b9c84b4654eab96e7ccad429744a"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::photographer::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::photos sent::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "photos sent",
+      "definition": "Photos associated with an event described as updated; the excerpt does not explicitly establish that they were sent, despite the label wording.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "updated photos of the puppies"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish the photos as content from photo or photographer; whether they were sent is not supported by the excerpt."
+      ],
+      "evidence_context_ids": [
+        "edge:5b62f306043c536297374d7a345c83ac"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::photos sent::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::physical_location_not_provided::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "physical_location_not_provided",
+      "definition": "An indication that a physical location was not provided for an event. The excerpt occurs in a phrase contrasting unavailable phone information with physical location provided, so the precise polarity is uncertain.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "or physical location provided."
+      ],
+      "near_miss_distinctions": [
+        "Distinguish missing-location information from a location that is actually named, such as pickup_location."
+      ],
+      "evidence_context_ids": [
+        "edge:4b746359f3a55ac2a117ed3ca10ee454"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::physical_location_not_provided::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::picker::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "picker",
+      "definition": "The person or entity who would pick up packages in the event described. The excerpt is prospective and does not say that pickup occurred.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I would pick up packages"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish the person doing the pickup from the pickup location, item, or arrangement."
+      ],
+      "evidence_context_ids": [
+        "edge:33e2332509dc5edeb4d08605bd3855d7"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::picker::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::pickup_agent::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "pickup_agent",
+      "definition": "An agent associated with arranging or carrying out a pickup; the example names a personal driver to be sent. The exact agent role is not fully explicit.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "send his personal driver"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish the pickup agent from pickup_person, which identifies a person described as having picked something up, and pickup_party, which can identify an organization."
+      ],
+      "evidence_context_ids": [
+        "edge:0df6ef1bd8225218affd6e45ff754574"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::pickup_agent::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::pickup_arrangement_for::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "pickup_arrangement_for",
+      "definition": "An arrangement associated with a pickup; the excerpt refers to arrangements for the pickup without identifying their contents or parties.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "arrangements for the pick up"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish the arrangement from the pickup location, agent, or party."
+      ],
+      "evidence_context_ids": [
+        "edge:36927cbf09975f979d2f20da3d3a6ca3"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::pickup_arrangement_for::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::pickup_location::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "pickup_location",
+      "definition": "A place where a pickup occurs or is expected to occur, including a city, store, or other named location. The examples include locations stated as pickup sites or where an item was picked up.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "in Huntsville, AL",
+        "the location of the pickup. It was at a CVS in MANASSAS, VA.",
+        "such as Home Depot",
+        "picked up in Madison AL"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish the place of pickup from the pickup person, agent, party, or item being picked up."
+      ],
+      "evidence_context_ids": [
+        "edge:cac9331d6ce95d4f8b1fd9e80690af5a",
+        "edge:e2b393eab5da578cbd58bbbcb45f7381",
+        "edge:260c81bff5425bc38f764aa2b1d2b6b0",
+        "edge:0f4418c356f65b9ab9244246eaffc224",
+        "edge:ac340e114f5b51c3b9072cc35ab630df",
+        "edge:7558137fb0765dcf88e34283cc0d4299"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::pickup_location::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::pickup_party::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "pickup_party",
+      "definition": "An organization or party associated with carrying out a pickup; the examples identify a moving company that would come to pick up an item.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the \"moving company\" would be by",
+        "the \"moving company\" would be by to pick up the window"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish an organization or party from an individual pickup_person or pickup_agent."
+      ],
+      "evidence_context_ids": [
+        "edge:f0d6a5507a09571aae40bd87781fc739",
+        "edge:6704d336a24b5cb29918cd2a8e3cf770"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::pickup_party::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::pickup_person::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "pickup_person",
+      "definition": "The person identified as having picked up an item in a pickup event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the person who picked it up"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish the person who completed pickup from a prospective picker or a pickup location."
+      ],
+      "evidence_context_ids": [
+        "edge:f29236c1cd3c55828439a88361f3693b"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::pickup_person::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::pictures::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "pictures",
+      "definition": "Pictures associated with a photographing event; the excerpt says pictures were taken but does not specify their subjects.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "took pictures"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish the pictures from photographer, the person taking them."
+      ],
+      "evidence_context_ids": [
+        "edge:3717620972365a3995f34451fb7f1459"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::pictures::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::place::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "place",
+      "definition": "A place associated with an event, broadly including a named venue, county, or landmark. The excerpts do not consistently establish whether it is the event's location, destination, or another place relation.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "we have not been to fairgrounds in years",
+        "the county I live in",
+        "the River Walk in San Antonio"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish this broad place association from more specific labels such as place_to_reach or pickup_location."
+      ],
+      "evidence_context_ids": [
+        "edge:6c919e56964859f49fb27ed8d627b51a",
+        "edge:537784f7110951f7afa3931b66859530",
+        "edge:0f34e8f046c051a19b362dc442d4dabf"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::place::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::place_described::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "place_described",
+      "definition": "A place that is described or referred to in the event; the only excerpt names a county court, without clarifying its precise relation to the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a county court"
+      ],
+      "near_miss_distinctions": [
+        "Unlike place_to_reach, the excerpt does not say that the place is a destination."
+      ],
+      "evidence_context_ids": [
+        "edge:ec33e7a4b02e59d7aca5f65f057b830b"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::place_described::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::place_to_reach::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "place_to_reach",
+      "definition": "A destination that someone is trying or intending to reach in an event; the example identifies Walmart as the destination.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "get to Walmart"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish a goal destination from a general place associated with an event or its origin."
+      ],
+      "evidence_context_ids": [
+        "edge:15916109d1665597a9902ea82941c096"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::place_to_reach::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::plan::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "plan",
+      "definition": "A plan that is kept or canceled in connection with an event. The examples identify the plan but do not specify its content.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "to keep the plan",
+        "cancel the plan"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish the plan itself from planner, the entity making plans, and planned_actor, an actor in a planned event."
+      ],
+      "evidence_context_ids": [
+        "edge:31c78f6cdf1b5f0498ed5d2fa7db1b04",
+        "edge:7a4888c4bad158ac94e9f6820af28398",
+        "edge:943508a271c25644b3f8c08f21fb5269",
+        "edge:538574d24d1b5b5da5d7a3a7ae3cd8f3"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::plan::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::planned conversation participant::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "planned conversation participant",
+      "definition": "The person intended to be spoken with in a planned conversation; the excerpt identifies a manager as the addressee of a planned conversation.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "talk to the manager"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish the intended conversation partner from the person planning or carrying out the conversation."
+      ],
+      "evidence_context_ids": [
+        "edge:7607fdd240bc5f48bb50ad54b4091d45"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::planned conversation participant::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::planned source of check and funds confirmation::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "planned source of check and funds confirmation",
+      "definition": "The source expected to confirm that a check is good and that funds are in an account; the excerpt names a bank as the source of that confirmation.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "until the bank told me that the check was good and the money was in my account"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish the confirming source from the check or funds being confirmed."
+      ],
+      "evidence_context_ids": [
+        "edge:5346bc5ae92c54b59bc2e91ae24de8d8"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::planned source of check and funds confirmation::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::planned_actor::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "planned_actor",
+      "definition": "The entity expected or intended to perform an action in a planned event; the example says “They were going to deposit.”",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "They were going to deposit"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish the planned performer from planned_recipient, which identifies the recipient of the planned action."
+      ],
+      "evidence_context_ids": [
+        "edge:4667c0e2792d5b95b9693848ea3e94cb"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::planned_actor::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::planned_recipient::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "planned_recipient",
+      "definition": "An entity or amount identified as the intended recipient or object of a planned action; the excerpt says a bit over $7,000 was to be deposited, but does not clearly identify a recipient entity.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "deposit a bit over $7,000"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish the intended recipient from the planned actor who performs the action; the excerpt leaves the recipient role unclear."
+      ],
+      "evidence_context_ids": [
+        "edge:955135a2c38553669b665aa18b27d974"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::planned_recipient::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::planner::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "planner",
+      "definition": "The entity making or arranging a plan; the example says “They” are planning another con.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "They are planning another con"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish the planner from the plan itself and from an actor planned to carry out a separate action."
+      ],
+      "evidence_context_ids": [
+        "edge:5879a7c384df5237ad25e40d41e2e5a1"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::planner::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::platform where ads appear::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "platform where ads appear",
+      "definition": "The platform or site on which advertisements appear; the excerpt names Craigslist as the place where ads appear.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "appear on Craigs List"
+      ],
+      "near_miss_distinctions": [
+        "Unlike the broad platform label, this label specifically concerns where ads are displayed."
+      ],
+      "evidence_context_ids": [
+        "edge:28ba770cab9459f3b8dcb137ffe3cbac"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::platform where ads appear::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::platform::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "platform",
+      "definition": "A website, online service, or communication channel used in or associated with an event, including Facebook, Kijiji, OfferUp, and FB Messenger. The examples do not impose one specific platform function.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "through Facebook",
+        "on Facebook",
+        "on Kijiji",
+        "through FB Messenger",
+        "on Offer Up"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish this broad platform association from platform where ads appear, which specifies ad display, and platform_listing, which concerns a listing."
+      ],
+      "evidence_context_ids": [
+        "edge:328c7c1ba5f3549e9d696bf627419809",
+        "edge:76a212ac5d4c582b853daa47e5b0eef4",
+        "edge:215d21394586535d925fec104f9756ac",
+        "edge:fe5a2a1897cf58bf92671b5a868eb45d",
+        "edge:0c5e12abedbb55c586f091bd6840c2e8",
+        "edge:d91df5f390295cf4b3456b516c809fd5",
+        "edge:b47253376ef853f09d79685f555e4968",
+        "edge:b7a6d1fe769555ea85850198a1f792ff"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::platform::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::platform_concerned::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "platform_concerned",
+      "definition": "A platform associated with claims or complaints in an event; the excerpt mentions hundreds of claims with PayPal, without clarifying whether PayPal is the platform acted upon or otherwise involved.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "hundreds of claims with PayPal"
+      ],
+      "near_miss_distinctions": [
+        "Unlike platform, this label suggests a platform specifically implicated in the claims; the exact relation is unclear."
+      ],
+      "evidence_context_ids": [
+        "edge:e59e2afc6bf95f6eaa1cebf19b900549"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::platform_concerned::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::platform_listing::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "platform_listing",
+      "definition": "A platform associated with a listing; the excerpt refers to a different listing on Craigslist.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a completely different listing on Craigslist"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish the platform-listing association from a general platform used for communication or other activity."
+      ],
+      "evidence_context_ids": [
+        "edge:3fa7638a4f5e5af4af42197c31fd2e52"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::platform_listing::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::platform_represented::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "platform_represented",
+      "definition": "A platform represented in or associated with an event, including Twitter or Facebook postings. The excerpts do not establish whether the platform is an account, source, or medium.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "twitter",
+        "FaceBook postings"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish a platform represented in the material from platform, which may be used to conduct an event."
+      ],
+      "evidence_context_ids": [
+        "edge:5df6f6c145b55ec29dce615f018aa31c",
+        "edge:f7516bcb1f0d52c6be706475662eef26"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::platform_represented::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::player::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "player",
+      "definition": "A person who plays a game or game-like activity associated with an event; examples mention Publishers Clearing House and Words With Friends.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "My husband plays Publishers Clearing House.",
+        "I play words with friends"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish the player from the game or activity being played."
+      ],
+      "evidence_context_ids": [
+        "edge:5bc60cf347635a81bc0b4e34a2258ed6",
+        "edge:2de43a4daa94565aa4d1e83722f38d0c"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::player::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::police department named::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "police department named",
+      "definition": "A police department identified in connection with an event; the excerpt mentions going to the police department but does not name a particular department.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "going to the police department"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish a named or referenced department from police as a general authority or group."
+      ],
+      "evidence_context_ids": [
+        "edge:5d23a213a4025b9f94a6aae19957aa0d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::police department named::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::police::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "police",
+      "definition": "The police as an authority or group associated with an event; the example presents them as the entity expected to arrest the speaker.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the police would arrest me"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish a general police entity from a specific police department named in a narrative."
+      ],
+      "evidence_context_ids": [
+        "edge:d93d6d2ec450528f95343b871ef22e02"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::police::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::policy-holder::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "policy-holder",
+      "definition": "A return policy associated with an event, despite the label wording; the only evidence is the phrase “The return policy,” so whether the argument is a policy or its holder is uncertain.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "The return policy"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish a policy document or rule from a policy issuer; the evidence does not identify a holder."
+      ],
+      "evidence_context_ids": [
+        "edge:546fb776d90d5288a5b056ffcf311b29",
+        "edge:59c8b9af7c0658f88b20e2dd589e39b5"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::policy-holder::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::policy::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "policy",
+      "definition": "A policy or set of rules associated with an event, including a stated policy or a policy that changed after purchase.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "part of their policy is that",
+        "Their policy changed after purchase."
+      ],
+      "near_miss_distinctions": [
+        "Distinguish the policy itself from policy_issuer or policy_source, which identify an entity presenting or supplying policy information."
+      ],
+      "evidence_context_ids": [
+        "edge:16d9368492b051b8a316c9e56ebac5e1",
+        "edge:8c5f731e03855bbe8a44918606103202"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::policy::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::policy_issuer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "policy_issuer",
+      "definition": "The entity associated with issuing or stating a policy; the excerpt says “Their policy states” but does not identify the issuer more specifically.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Their policy states"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish the entity associated with the policy from the policy text itself and from a source merely cited for policy information."
+      ],
+      "evidence_context_ids": [
+        "edge:6d99bcb3ed155869bd40e1a9528bcd3b"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::policy_issuer::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::policy_source::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "policy_source",
+      "definition": "An entity or source associated with a policy claim or policy information; excerpts refer to claims and to a return period read on a site, without fully clarifying the source relation.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "They claim",
+        "Read on site have 7 days to return"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish a source of policy information from the policy itself; the examples do not establish whether the source is an issuer."
+      ],
+      "evidence_context_ids": [
+        "edge:b31f92874c0f5c4eba71284196811fe0",
+        "edge:cffabb45be8758a19ba9d32aabf6ec34"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::policy_source::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::pool::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "pool",
+      "definition": "A pool associated with an event. The excerpts include a pool with a goal, an entity that could not reach that goal, and hosting a pool; they may reflect different pool senses.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "The pool goal was 100k",
+        "we couldn’t reach it",
+        "hosted a pool"
+      ],
+      "near_miss_distinctions": [
+        "The evidence does not establish whether all instances refer to the same kind of pool; keep distinct from a pool of funds unless context confirms it."
+      ],
+      "evidence_context_ids": [
+        "edge:5445a01a11b450d88291b3ed37147f95",
+        "edge:6c8608cccdae5c2b858d86eca2549ccd",
+        "edge:a3beca17551c517ab4cf88b60f7af167"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::pool::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::poor_quality_product::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "poor_quality_product",
+      "definition": "The product described as being of very poor quality in an event. The excerpt does not specify what the product is.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "It is very poor quality."
+      ],
+      "near_miss_distinctions": [
+        "Distinguish the product being evaluated from the quality judgment itself."
+      ],
+      "evidence_context_ids": [
+        "edge:de51fc773edf5193a9a254af5bef95ad"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::poor_quality_product::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::portal::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "portal",
+      "definition": "A portal associated with an event; the excerpt only refers to “their portal,” without specifying its function.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "their portal"
+      ],
+      "near_miss_distinctions": [
+        "Do not assume a particular platform, account, or service function beyond the portal reference."
+      ],
+      "evidence_context_ids": [
+        "edge:e97d4d3977845d02837c74520332cf17"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::portal::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::portrayed_as::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "portrayed_as",
+      "definition": "An entity or role that someone acts as or presents themselves to be; the example says they act as though they are a family breeder.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "act as though they are a family breeder"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish a presented identity or role from an independently established identity."
+      ],
+      "evidence_context_ids": [
+        "edge:28d17159a7c15e1282cffee17e21563c"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::portrayed_as::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::position::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "position",
+      "definition": "A job or work position associated with an event, including a position applied for, qualified for, offered, or held. Some excerpts are abbreviated, so not every instance identifies the same relation to the job.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the Data Entry Position you applied for",
+        "qualified for the Shipping Inspector position",
+        "The position was for an executive administrative manager.",
+        "My job Position was Quality Control Manager"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish the position itself from position_applicant, position_holder, position_location, and position_provider, which specify other participants or attributes."
+      ],
+      "evidence_context_ids": [
+        "edge:f632c12bcd225a55a182d4b9faf805e4",
+        "edge:dbff0c354d12559081178054bb7d901a",
+        "edge:dd6a9f0ed53c55c1b6d0d53cf8671b08",
+        "edge:eafbf62ce885550fbfb4cce276568070",
+        "edge:b87b20722551551aad326636288b0134",
+        "edge:d9f4ebf85f75532f8b57af45e7cd12b9",
+        "edge:59b2c920e4f25698b6e7b53ca498400a",
+        "edge:9c1742d169635b45be94dedf8252bd48"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::position::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::position_applicant::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "position_applicant",
+      "definition": "An applicant associated with a position; the excerpt refers only to “that position” and does not identify the applicant directly.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "that position"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish the applicant from the position being applied for; the available evidence is insufficient to identify the participant."
+      ],
+      "evidence_context_ids": [
+        "edge:3eb36bc6d5f2523d9d3ce5ee46036027"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::position_applicant::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::position_described::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "position_described",
+      "definition": "A job position as described or labeled in a posting or account; the excerpt gives the title Online Service Manager.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Position: Online Service Manager"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish the title or description of a position from the person holding or applying for it."
+      ],
+      "evidence_context_ids": [
+        "edge:c747a73a09c15d1cb65f729c9aeff9d3"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::position_described::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::position_holder::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "position_holder",
+      "definition": "An entity associated with holding or filling a position; the excerpt says that a position is not available, and does not clearly identify a current holder.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they do not have that position available"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish an incumbent or holder from the position itself or a position applicant; the evidence does not clearly identify a holder."
+      ],
+      "evidence_context_ids": [
+        "edge:6de85933ae24566aa9d506a94a03008d"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::position_holder::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::position_location::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "position_location",
+      "definition": "The location associated with a job position; the example says the position applied for was in Elizabeth, New Jersey.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the position I applied for was in Elizabeth, NJ"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish the job's location from the position itself and from the applicant."
+      ],
+      "evidence_context_ids": [
+        "edge:a53d22595d39582bbd5ea954c9350772"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::position_location::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::position_provider::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "position_provider",
+      "definition": "An entity associated with providing or offering a position; the excerpt only says “to accept this position,” so the provider is not directly identified.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "to accept this position"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish the provider from the applicant or position itself; the evidence does not name the provider."
+      ],
+      "evidence_context_ids": [
+        "edge:6017897934205bb6b00394d9bbdec9a6"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::position_provider::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::position_type::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "position_type",
+      "definition": "The type or category of a job position; the excerpt refers to “the same type of position” without specifying the category.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the same type of position"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish the category of a position from a specific job title, applicant, or location."
+      ],
+      "evidence_context_ids": [
+        "edge:85aadcc1c06e50cbb6b4f99095258882"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::position_type::Event>Entity"
+    }
+  ]
+}

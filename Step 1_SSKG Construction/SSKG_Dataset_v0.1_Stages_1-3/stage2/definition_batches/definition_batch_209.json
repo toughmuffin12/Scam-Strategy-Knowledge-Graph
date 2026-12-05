@@ -1,0 +1,1375 @@
+{
+  "definitions": [
+    {
+      "definition_id": "person_action_would_be_against",
+      "semantic_class": "semantic_role",
+      "raw_label": "person_action_would_be_against",
+      "definition": "The Entity is the target against whom the Event (an action, as described) is directed or would be directed. The excerpt mentions a “legal action against you”; it does not establish broader uses.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "legal action against you"
+      ],
+      "near_miss_distinctions": [
+        "Unlike person_affected, this specifically marks the target of an action, not any entity impacted by an event."
+      ],
+      "evidence_context_ids": [
+        "edge:ed53e653a5b95e6694bdf6680550d5b2"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::person_action_would_be_against::Event>Entity"
+    },
+    {
+      "definition_id": "person_added",
+      "semantic_class": "semantic_role",
+      "raw_label": "person_added",
+      "definition": "The Entity is the person or other item added through the Event, here being added to a list. The evidence does not distinguish adding a person from adding another kind of entity.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I can now be added to the list"
+      ],
+      "near_miss_distinctions": [
+        "Unlike person_allegedly_entered, this evidence says added to a list and does not specifically describe entry or allege that it happened."
+      ],
+      "evidence_context_ids": [
+        "edge:e29000e36f5951dcb902f60e950fbfce"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::person_added::Event>Entity"
+    },
+    {
+      "definition_id": "person_addressed",
+      "semantic_class": "semantic_role",
+      "raw_label": "person_addressed",
+      "definition": "The Entity is the recipient or intended target of communication or direction associated with the Event. The examples include a person being told something and a computer or page being given an instruction, so the target need not be a person.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I let him know I couldn't go today.",
+        "run a scan on your computer please",
+        "she said",
+        "I told him I didn't remember.",
+        "get him to let me",
+        "turn it on again",
+        "avoid that page"
+      ],
+      "near_miss_distinctions": [
+        "Unlike person_asked, this is not limited to asking a question; it covers other communication and directives. The evidence also includes entities that are not people."
+      ],
+      "evidence_context_ids": [
+        "edge:5777130b864a5682ae0d187dc6e4d561",
+        "edge:6b4b5356f5545fd8ae0a472556d12042",
+        "edge:3fc058db1b8c5536b39602ce97f02ce7",
+        "edge:284499ab622f53d084a8cb59c05f31ca",
+        "edge:9f9570839b585a978f69a5739227fb49",
+        "edge:ef787111d918571384558b6c9214790b",
+        "edge:4656c9b3a5625f5794fa2ab9e0756103"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::person_addressed::Event>Entity"
+    },
+    {
+      "definition_id": "person_advised",
+      "semantic_class": "semantic_role",
+      "raw_label": "person_advised",
+      "definition": "The Entity is the recipient of advice or warning associated with the Event. The sole example is an imperative warning not to fall for something.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "don't fall for it"
+      ],
+      "near_miss_distinctions": [
+        "Unlike person_addressed generally, this label narrows the recipient role to the person being advised or warned."
+      ],
+      "evidence_context_ids": [
+        "edge:efda42a3f15a5107a03e33692b90b3c7"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::person_advised::Event>Entity"
+    },
+    {
+      "definition_id": "person_affected",
+      "semantic_class": "semantic_role",
+      "raw_label": "person_affected",
+      "definition": "The Entity is presented as impacted by, experiencing, or bearing the consequences of the Event. The snippets vary from a person affected by contact, illness, legal action, theft, or financial matters to possessions or records such as taxes, email, and credit score.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "cut off contact",
+        "I live in the UK and have a medical issue",
+        "mechanics wife was dying of cancer",
+        "against me",
+        "i have had money stolen",
+        "my taxes",
+        "your email",
+        "my credit score"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a narrowly specified participant role such as person_action_would_be_against, this label marks impact broadly and may link to a non-person entity."
+      ],
+      "evidence_context_ids": [
+        "edge:be814f7fc9035b57a674b4f518d86510",
+        "edge:928e60d3c93d5c698c76dc99d5715896",
+        "edge:a4228193f633548c8d2410e2b409c208",
+        "edge:2c4f221efef0548d8c0a40c54dc39fd8",
+        "edge:ced2d2e7eea75d749323d1d0d1aab47f",
+        "edge:fe183b2548e45d10962c3c657b91ce9f",
+        "edge:cd78b38efaa55295a0fe8ced5e725991",
+        "edge:431a7fa99a95586b9c749b067b13fb2e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::person_affected::Event>Entity"
+    },
+    {
+      "definition_id": "person_against_whom_action_was_claimed",
+      "semantic_class": "semantic_role",
+      "raw_label": "person_against_whom_action_was_claimed",
+      "definition": "The Entity is the person against whom an action is said to have been brought or claimed in relation to the Event. The example is an action “against me”; the exact type of action is unspecified.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I have an action against me"
+      ],
+      "near_miss_distinctions": [
+        "Unlike person_action_would_be_against, this label explicitly concerns an action claimed or brought against the Entity."
+      ],
+      "evidence_context_ids": [
+        "edge:35006b6f1e4a5c9294976b64b4428244"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::person_against_whom_action_was_claimed::Event>Entity"
+    },
+    {
+      "definition_id": "person_against_whom_allegations_are_pressed",
+      "semantic_class": "semantic_role",
+      "raw_label": "person_against_whom_allegations_are_pressed",
+      "definition": "The Entity is the person against whom allegations are pressed in relation to the Event. The evidence describes allegations pressed on the person's name.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "four serious allegations pressed on your name"
+      ],
+      "near_miss_distinctions": [
+        "Unlike person_allegedly_named, this identifies the target of allegations, rather than merely someone named."
+      ],
+      "evidence_context_ids": [
+        "edge:d1d94dadbd4b5a01949168a1be2ba6e3"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::person_against_whom_allegations_are_pressed::Event>Entity"
+    },
+    {
+      "definition_id": "person_against_whom_lawsuit_was_claimed",
+      "semantic_class": "semantic_role",
+      "raw_label": "person_against_whom_lawsuit_was_claimed",
+      "definition": "The Entity is the person against whom a lawsuit was being brought in relation to the Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a lawsuit was being brought against me"
+      ],
+      "near_miss_distinctions": [
+        "Unlike person_against_whom_action_was_claimed, this observed use specifically identifies a lawsuit."
+      ],
+      "evidence_context_ids": [
+        "edge:18cc987d3adf5665bbd81e0f68726e01"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::person_against_whom_lawsuit_was_claimed::Event>Entity"
+    },
+    {
+      "definition_id": "person_alleged_to_have_intent",
+      "semantic_class": "semantic_role",
+      "raw_label": "person_alleged_to_have_intent",
+      "definition": "The Entity is the person alleged to have had a particular intention associated with the Event. The example concerns taking a loan with intent not to repay.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I took the loan with intent to not repay"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a role marking who performed an action, this specifically concerns an attributed or alleged intention."
+      ],
+      "evidence_context_ids": [
+        "edge:d33512479a61567890330d365d4596a8"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::person_alleged_to_have_intent::Event>Entity"
+    },
+    {
+      "definition_id": "person_alleged_to_have_paid",
+      "semantic_class": "semantic_role",
+      "raw_label": "person_alleged_to_have_paid",
+      "definition": "The Entity is the person said or alleged to have made a payment associated with the Event. The example mentions paying $100.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "which I paid $100"
+      ],
+      "near_miss_distinctions": [
+        "This identifies the alleged payer, not the recipient of payment or the amount paid."
+      ],
+      "evidence_context_ids": [
+        "edge:d13bf14ac5a354c0bc0156c522d92275"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::person_alleged_to_have_paid::Event>Entity"
+    },
+    {
+      "definition_id": "person_alleged_to_provide_advice",
+      "semantic_class": "semantic_role",
+      "raw_label": "person_alleged_to_provide_advice",
+      "definition": "The Entity is the person alleged to be providing something in the Event; the label suggests advice, but the excerpt only says “providing” and does not show what is provided.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Epperly is providing"
+      ],
+      "near_miss_distinctions": [
+        "Unlike person_advised, this appears to identify a provider rather than a recipient; the advice component is not confirmed by the snippet."
+      ],
+      "evidence_context_ids": [
+        "edge:7ba4de5efe9a51669cb68dd8a81d87f2"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::person_alleged_to_provide_advice::Event>Entity"
+    },
+    {
+      "definition_id": "person_allegedly_entered",
+      "semantic_class": "semantic_role",
+      "raw_label": "person_allegedly_entered",
+      "definition": "The Entity is the person or other entity said to have been entered through the Event. The example describes someone automatically entered, without specifying what they were entered into.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "she was automatically entered"
+      ],
+      "near_miss_distinctions": [
+        "Unlike person_added, this is framed as alleged and the evidence uses “entered,” not simply added."
+      ],
+      "evidence_context_ids": [
+        "edge:d5f2c771a0d5515f8122bfc9f2f53b23"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::person_allegedly_entered::Event>Entity"
+    },
+    {
+      "definition_id": "person_allegedly_named",
+      "semantic_class": "semantic_role",
+      "raw_label": "person_allegedly_named",
+      "definition": "The Entity is the person said to have been named or identified in the Event. The snippet refers to a name on which allegations were pressed, so the precise naming act is not fully clear.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "pressed on your name"
+      ],
+      "near_miss_distinctions": [
+        "Unlike person_against_whom_allegations_are_pressed, this label focuses on being named; the excerpt may overlap with that setting but does not resolve the distinction."
+      ],
+      "evidence_context_ids": [
+        "edge:50c4cdd397105aa4b567d5583a8e0a14"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::person_allegedly_named::Event>Entity"
+    },
+    {
+      "definition_id": "person_allegedly_subject_to_suit",
+      "semantic_class": "semantic_role",
+      "raw_label": "person_allegedly_subject_to_suit",
+      "definition": "The Entity is the person said to be subject to a civil suit or court action associated with the Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I was being taken to court on a civil suit"
+      ],
+      "near_miss_distinctions": [
+        "Unlike person_against_whom_lawsuit_was_claimed, this example describes being taken to court on a civil suit rather than explicitly saying a lawsuit was brought."
+      ],
+      "evidence_context_ids": [
+        "edge:17b50eb0610d58eb85d6b228c5adeb23"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::person_allegedly_subject_to_suit::Event>Entity"
+    },
+    {
+      "definition_id": "person_angry",
+      "semantic_class": "semantic_role",
+      "raw_label": "person_angry",
+      "definition": "The Entity is the person described as angry or becoming angry in the Event. The only excerpt uses an informal expression of anger.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "He got pissed"
+      ],
+      "near_miss_distinctions": [
+        "Unlike person_affected, this marks an emotional state rather than general impact."
+      ],
+      "evidence_context_ids": [
+        "edge:04d8cdbdf9615d699a5ca03fdce59073"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::person_angry::Event>Entity"
+    },
+    {
+      "definition_id": "person_answering",
+      "semantic_class": "semantic_role",
+      "raw_label": "person_answering",
+      "definition": "The Entity is the person who answers or responds in the Event. Examples include answering questions and answering a phone; one snippet only mentions answers and does not identify the responder explicitly.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "my answers",
+        "I answered once",
+        "he picked up",
+        "the same person answered the phone"
+      ],
+      "near_miss_distinctions": [
+        "Unlike person_asked, this marks the answering side of an exchange rather than the person asked."
+      ],
+      "evidence_context_ids": [
+        "edge:b80088d7fe2e5d3fa936961ad474f70c",
+        "edge:b7b1b6df867b53129057ecac16805183",
+        "edge:01d76921d210519baf4d7710b2ffc862",
+        "edge:03d6f98bfce151e2aa8da1c3d9fb7c90"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::person_answering::Event>Entity"
+    },
+    {
+      "definition_id": "person_approved",
+      "semantic_class": "semantic_role",
+      "raw_label": "person_approved",
+      "definition": "The Entity is the person or applicant who receives approval in the Event. The example uses a passive construction and does not specify the approving party or what was approved.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I was approved"
+      ],
+      "near_miss_distinctions": [
+        "This identifies the recipient of approval, not the person or organization granting it."
+      ],
+      "evidence_context_ids": [
+        "edge:f99de23c45c15f4d9d88d316140aae06"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::person_approved::Event>Entity"
+    },
+    {
+      "definition_id": "person_asked",
+      "semantic_class": "semantic_role",
+      "raw_label": "person_asked",
+      "definition": "The Entity is the person addressed with a question or request in the Event. The excerpts include requests for information, questions, and a request to go; the target is not always explicit in the short snippet.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "He asked for my name",
+        "if I have tried",
+        "ask me if I wanted",
+        "ask you a few questions",
+        "asked if I was a virgin",
+        "from him",
+        "“Do you have a lawyer?”",
+        "if you have any experience with Sulcata tortoises or tortoises in general"
+      ],
+      "near_miss_distinctions": [
+        "Unlike person_asked_about, this marks the recipient of the asking; unlike person_addressed, it is specific to asking."
+      ],
+      "evidence_context_ids": [
+        "edge:817dc3103c1f51be8a3f3c886f288f5b",
+        "edge:b99d45a71dd451c2854a85a5c56a7916",
+        "edge:207cb7e7303f52d387f659070257c614",
+        "edge:fdc09ae304235b8fb99b47dcdb784ccb",
+        "edge:0ad98387814b5182b5cd5a056e3ff273",
+        "edge:866116e6d6c9514299e33326f940e580",
+        "edge:f35d85aa519156258d5c6723592f9466",
+        "edge:8fe0167d1cce530f826494c6eca7e46d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::person_asked::Event>Entity"
+    },
+    {
+      "definition_id": "person_asked_about",
+      "semantic_class": "semantic_role",
+      "raw_label": "person_asked_about",
+      "definition": "The Entity is the person or topic that a question in the Event is about. The examples vary between a person and matters such as an issue, home ownership, or age; some snippets are too short to identify the question structure with certainty.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "what issue are you having",
+        "of who they were",
+        "if she owned her house",
+        "an Atty named, Michael Snow",
+        "she was a senior citizen"
+      ],
+      "near_miss_distinctions": [
+        "Unlike person_asked, this appears to mark the subject matter or person queried about, not necessarily the recipient of the question."
+      ],
+      "evidence_context_ids": [
+        "edge:ee18772ae8d556a2b426ec18d891268f",
+        "edge:86d03a4a5a4d557ba0667cd05f679da2",
+        "edge:3110a0e4da2e588f8cf5984779999017",
+        "edge:4ea1867b096e58ba961932bce5f18504",
+        "edge:9adf064300d55436ab69f1c66ca7f6ad"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::person_asked_about::Event>Entity"
+    },
+    {
+      "definition_id": "person_asked_to_go",
+      "semantic_class": "semantic_role",
+      "raw_label": "person_asked_to_go",
+      "definition": "The Entity is the person asked or directed to go somewhere as part of the Event. The excerpt names a Western Union location as the destination but does not explicitly include the addressee.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "go to a Western Union location"
+      ],
+      "near_miss_distinctions": [
+        "Unlike person_asked generally, this narrows the request to going to a location."
+      ],
+      "evidence_context_ids": [
+        "edge:3b570ea611d95805b195e0f66a1d081e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::person_asked_to_go::Event>Entity"
+    },
+    {
+      "definition_id": "person_asked_to_keep_private",
+      "semantic_class": "semantic_role",
+      "raw_label": "person_asked_to_keep_private",
+      "definition": "The Entity is the person asked to keep something private in the Event. The sole excerpt only says “we ask you,” so the privacy request itself is not visible in the supplied wording.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "we ask you"
+      ],
+      "near_miss_distinctions": [
+        "Unlike person_asked, the label specifies a request for confidentiality, but that content is not present in the excerpt."
+      ],
+      "evidence_context_ids": [
+        "edge:53711593e23f5e1091d38e106ff1273c"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::person_asked_to_keep_private::Event>Entity"
+    },
+    {
+      "definition_id": "person_asked_to_provide",
+      "semantic_class": "semantic_role",
+      "raw_label": "person_asked_to_provide",
+      "definition": "The Entity is the person asked to provide something in the Event. The example concerns whether the person wanted to give a bank account number.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "if I wanted to give my bank account number"
+      ],
+      "near_miss_distinctions": [
+        "Unlike person_asked, this specifies a request for provision of an item or information."
+      ],
+      "evidence_context_ids": [
+        "edge:baed1738716353539ec19e5572292123"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::person_asked_to_provide::Event>Entity"
+    },
+    {
+      "definition_id": "person_asked_to_respond",
+      "semantic_class": "semantic_role",
+      "raw_label": "person_asked_to_respond",
+      "definition": "The Entity is the person asked to respond to the Event or request. The example is a polite request to say whether something can be handled.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Kindly let me know if you can handle this."
+      ],
+      "near_miss_distinctions": [
+        "Unlike person_awaiting_response, this marks the requested respondent rather than the person waiting for a response."
+      ],
+      "evidence_context_ids": [
+        "edge:0f82edd531945dc68171c6aef18974d2"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::person_asked_to_respond::Event>Entity"
+    },
+    {
+      "definition_id": "person_asked_to_say_name",
+      "semantic_class": "semantic_role",
+      "raw_label": "person_asked_to_say_name",
+      "definition": "The Entity is the person asked or wanted to state their name in the Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "wanted me to say my name"
+      ],
+      "near_miss_distinctions": [
+        "Unlike person_asked_to_provide generally, this specifically concerns saying a name."
+      ],
+      "evidence_context_ids": [
+        "edge:ef73303f186f56e4a39efb9ae23e3ab7"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::person_asked_to_say_name::Event>Entity"
+    },
+    {
+      "definition_id": "person_assessed",
+      "semantic_class": "semantic_role",
+      "raw_label": "person_assessed",
+      "definition": "The Entity is the person or subject whose behavior, trustworthiness, or other quality is evaluated in the Event. The examples mention behavior and whether someone could be trusted.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "his behavior",
+        "I could be trusted"
+      ],
+      "near_miss_distinctions": [
+        "Unlike person_affected, this concerns evaluation or judgment; the excerpts do not consistently show whether the assessed Entity is a person or the person's behavior."
+      ],
+      "evidence_context_ids": [
+        "edge:bf8a7547a7dc54438859da1ba551131a",
+        "edge:44fd04525cd95c6f92a07b1f08bb8629"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::person_assessed::Event>Entity"
+    },
+    {
+      "definition_id": "person_associated_with_outflow",
+      "semantic_class": "semantic_role",
+      "raw_label": "person_associated_with_outflow",
+      "definition": "The Entity is associated with an outflow or financial obligation in the Event; the only example is a person saying they have a mortgage. The exact relation to the outflow is not shown.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I have a mortgage"
+      ],
+      "near_miss_distinctions": [
+        "Unlike person_bearing_loss, the evidence indicates an ongoing financial obligation rather than a stated realized loss."
+      ],
+      "evidence_context_ids": [
+        "edge:e75bfb4a67c55a05ab74e8c4c96e1c49"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::person_associated_with_outflow::Event>Entity"
+    },
+    {
+      "definition_id": "person_assumed_to_be_from_vendor",
+      "semantic_class": "semantic_role",
+      "raw_label": "person_assumed_to_be_from_vendor",
+      "definition": "The Entity is the person assumed to be affiliated with or from a vendor in the Event. The excerpt describes an individual from a vendor but does not state who made the assumption.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "an individual from a vendor"
+      ],
+      "near_miss_distinctions": [
+        "This is an attributed assumption about vendor affiliation, not necessarily confirmed vendor employment or identity."
+      ],
+      "evidence_context_ids": [
+        "edge:1b20f23fc6375b249a6d03653abc2776"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::person_assumed_to_be_from_vendor::Event>Entity"
+    },
+    {
+      "definition_id": "person_at_risk",
+      "semantic_class": "semantic_role",
+      "raw_label": "person_at_risk",
+      "definition": "The Entity is the person exposed to a possible adverse outcome associated with the Event, including being caught or arrested, losing a home, or being jailed. One excerpt states risk without naming the consequence.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "risk of being caught",
+        "being caught",
+        "before you get arrested",
+        "I lose my home",
+        "I may be in jail",
+        "I could be at risk"
+      ],
+      "near_miss_distinctions": [
+        "Unlike person_affected, this marks prospective exposure to harm or consequence, not necessarily an outcome already experienced."
+      ],
+      "evidence_context_ids": [
+        "edge:5a7bd5b30dfc5ae1b24887a6c7ece31c",
+        "edge:9dfbd265dfcb5c1c8347f7ef8c0f4400",
+        "edge:3d11a1dcc6605888a583c8c452c6f7a8",
+        "edge:7d30f8299b2153b1a63ff6e95eae30f6",
+        "edge:b9fa24c5d4a55ea19e4703ed3494bc52",
+        "edge:a3bce7ab074a562e9e652ed4f549fbf8"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::person_at_risk::Event>Entity"
+    },
+    {
+      "definition_id": "person_attaching",
+      "semantic_class": "semantic_role",
+      "raw_label": "person_attaching",
+      "definition": "The Entity is the person or agent performing an attachment associated with the Event. The two excerpts only say “I have attached,” and do not reveal what was attached or whether the Entity is the actor or item attached.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I have attached"
+      ],
+      "near_miss_distinctions": [
+        "The label suggests an attaching participant, but the snippets alone do not establish the direction of attachment or the argument's exact role."
+      ],
+      "evidence_context_ids": [
+        "edge:d1fe840baa5158f9aabd6b4f838bf4fe",
+        "edge:31ebf09ff2e153959353e352605becf5"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::person_attaching::Event>Entity"
+    },
+    {
+      "definition_id": "person_attempting",
+      "semantic_class": "semantic_role",
+      "raw_label": "person_attempting",
+      "definition": "The Entity is the person attempting an action associated with the Event. The excerpt only says “I even try” and does not identify the attempted action.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I even try"
+      ],
+      "near_miss_distinctions": [
+        "Unlike the more specific person_attempting_* labels, this does not identify what action is being attempted."
+      ],
+      "evidence_context_ids": [
+        "edge:6898e86aa197512e9fcdc03939c0be50"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::person_attempting::Event>Entity"
+    },
+    {
+      "definition_id": "person_attempting_access",
+      "semantic_class": "semantic_role",
+      "raw_label": "person_attempting_access",
+      "definition": "The Entity is the person attempting to access an account or other resource in the Event. The snippet describes being unable to log back into an account.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "i was unable to log back into the account"
+      ],
+      "near_miss_distinctions": [
+        "Unlike person_attempting generally, this narrows the attempt to gaining access; the excerpt reports failure to access rather than a successful login."
+      ],
+      "evidence_context_ids": [
+        "edge:87cd890cdc265e0cb6d923415f4b626d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::person_attempting_access::Event>Entity"
+    },
+    {
+      "definition_id": "person_attempting_cancellation",
+      "semantic_class": "semantic_role",
+      "raw_label": "person_attempting_cancellation",
+      "definition": "The Entity is the person attempting to cancel something in the Event. The excerpt states that the speaker immediately cancelled, so it does not clearly distinguish an attempt from a completed cancellation.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I immediately cancelled"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a completed cancellation role, this label implies an attempt; the supplied example may describe completion instead."
+      ],
+      "evidence_context_ids": [
+        "edge:9ce1b4424d1a5c3681e94a0fe833e329"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::person_attempting_cancellation::Event>Entity"
+    },
+    {
+      "definition_id": "person_attempting_contact",
+      "semantic_class": "semantic_role",
+      "raw_label": "person_attempting_contact",
+      "definition": "The Entity is the person trying to contact or reach another party in the Event. The examples describe being unable to reach someone and trying to contact them.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I can't reach",
+        "I tried to contact them"
+      ],
+      "near_miss_distinctions": [
+        "Unlike person_awaiting_response, this marks the initiator of attempted communication, not the person waiting for a reply."
+      ],
+      "evidence_context_ids": [
+        "edge:bc85a9291f0e5c5ea059df54c9cbf844",
+        "edge:1258d2904e0a5788adbc5e13fe2d1a7f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::person_attempting_contact::Event>Entity"
+    },
+    {
+      "definition_id": "person_attempting_lookup",
+      "semantic_class": "semantic_role",
+      "raw_label": "person_attempting_lookup",
+      "definition": "The Entity is the person attempting to look something up or find it through the Event. The excerpt only says they tried going back, so the lookup target and exact action are unclear.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I tried going back"
+      ],
+      "near_miss_distinctions": [
+        "Unlike person_attempting_access, the excerpt does not explicitly describe account access; unlike person_attempting_tracking, it does not say tracking."
+      ],
+      "evidence_context_ids": [
+        "edge:f68cda71dd435d13ad58c0225fbdb9e6"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::person_attempting_lookup::Event>Entity"
+    },
+    {
+      "definition_id": "person_attempting_return",
+      "semantic_class": "semantic_role",
+      "raw_label": "person_attempting_return",
+      "definition": "The Entity is the person attempting to return an item through the Event. The example describes going to a post office to return a package.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I went to Post Office to return package"
+      ],
+      "near_miss_distinctions": [
+        "Unlike person_attempting_cancellation, this concerns returning an item rather than cancelling something."
+      ],
+      "evidence_context_ids": [
+        "edge:1ed3c34c8c6c58128e069e29ea720431"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::person_attempting_return::Event>Entity"
+    },
+    {
+      "definition_id": "person_attempting_reversal",
+      "semantic_class": "semantic_role",
+      "raw_label": "person_attempting_reversal",
+      "definition": "The Entity is the person trying to reverse or undo a transaction or action in the Event. The example specifically concerns reversing a wire transfer.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I am currently trying to reverse the wire transfer"
+      ],
+      "near_miss_distinctions": [
+        "Unlike person_attempting_cancellation, this is evidenced as reversal of a transfer, not cancellation of a service or order."
+      ],
+      "evidence_context_ids": [
+        "edge:6807a9c919255d46872794fbd0fccd83"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::person_attempting_reversal::Event>Entity"
+    },
+    {
+      "definition_id": "person_attempting_tracking",
+      "semantic_class": "semantic_role",
+      "raw_label": "person_attempting_tracking",
+      "definition": "The Entity is the person attempting to track something in the Event. The excerpt does not identify what is being tracked.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "when I tried to track"
+      ],
+      "near_miss_distinctions": [
+        "Unlike person_attempting_lookup, the snippet explicitly uses “track”; the tracked object remains unspecified."
+      ],
+      "evidence_context_ids": [
+        "edge:c459d962200f59c4b1600872922d1b6a"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::person_attempting_tracking::Event>Entity"
+    },
+    {
+      "definition_id": "person_attempting_verification",
+      "semantic_class": "semantic_role",
+      "raw_label": "person_attempting_verification",
+      "definition": "The Entity is the person trying to verify something in the Event. The example specifies verifying a shipment.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "trying to verify shipment"
+      ],
+      "near_miss_distinctions": [
+        "Unlike person_attempting_tracking, this concerns checking or establishing correctness/status rather than following an item's progress."
+      ],
+      "evidence_context_ids": [
+        "edge:bc55cb8eb70a5a0ca459bc8009955835"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::person_attempting_verification::Event>Entity"
+    },
+    {
+      "definition_id": "person_attributed_as_responsible",
+      "semantic_class": "semantic_role",
+      "raw_label": "person_attributed_as_responsible",
+      "definition": "The Entity is the person credited or blamed as responsible for an outcome in the Event. The excerpt “thanks to this guy” conveys attribution but does not establish whether it is praise, blame, or responsibility in a literal sense.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "thanks to this guy"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a directly observed actor role, this marks responsibility attributed to the Entity; the polarity and certainty are unclear."
+      ],
+      "evidence_context_ids": [
+        "edge:8af52c4849e25654a6a3f43a177a7c91"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::person_attributed_as_responsible::Event>Entity"
+    },
+    {
+      "definition_id": "person_awaiting_call",
+      "semantic_class": "semantic_role",
+      "raw_label": "person_awaiting_call",
+      "definition": "The Entity is the person expecting a call or callback associated with the Event. The example says that “they” never call back, leaving the waiting person implicit.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "They never call back"
+      ],
+      "near_miss_distinctions": [
+        "Unlike person_awaiting_response generally, this specifically concerns a call or callback, though the example does not explicitly state who is waiting."
+      ],
+      "evidence_context_ids": [
+        "edge:141cb96ddde75a59a9d6e76069a8d400"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::person_awaiting_call::Event>Entity"
+    },
+    {
+      "definition_id": "person_awaiting_credit",
+      "semantic_class": "semantic_role",
+      "raw_label": "person_awaiting_credit",
+      "definition": "The Entity is the person waiting for credit associated with the Event. The excerpt only says “still waiting,” so it does not show what credit is expected or confirm the waiting party.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "still waiting"
+      ],
+      "near_miss_distinctions": [
+        "Unlike person_awaiting_response, this label specifies credit rather than a reply; that specification is not visible in the snippet."
+      ],
+      "evidence_context_ids": [
+        "edge:fbda43cbb65f5978b5139333e7f6e738"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::person_awaiting_credit::Event>Entity"
+    },
+    {
+      "definition_id": "person_awaiting_delivery",
+      "semantic_class": "semantic_role",
+      "raw_label": "person_awaiting_delivery",
+      "definition": "The Entity is the person waiting to receive a delivery in the Event. The excerpt says the speaker has still not received something but does not identify it.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I still have not received"
+      ],
+      "near_miss_distinctions": [
+        "Unlike person_awaiting_response, this concerns expected receipt of a delivery or item, not a reply."
+      ],
+      "evidence_context_ids": [
+        "edge:d21e332c46e453a0aabade3711629929"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::person_awaiting_delivery::Event>Entity"
+    },
+    {
+      "definition_id": "person_awaiting_item",
+      "semantic_class": "semantic_role",
+      "raw_label": "person_awaiting_item",
+      "definition": "The Entity is the person who has not received an expected item associated with the Event. The example refers to a product.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I never received the product"
+      ],
+      "near_miss_distinctions": [
+        "Unlike person_awaiting_response, this concerns an expected tangible item rather than a communication."
+      ],
+      "evidence_context_ids": [
+        "edge:6cf7ac343fcb5e5ea938c60d066e5435"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::person_awaiting_item::Event>Entity"
+    },
+    {
+      "definition_id": "person_awaiting_product",
+      "semantic_class": "semantic_role",
+      "raw_label": "person_awaiting_product",
+      "definition": "The Entity is the person waiting for a product that has not been received in the Event. Both examples explicitly describe not receiving a product.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I still never recieved",
+        "I had not received my product"
+      ],
+      "near_miss_distinctions": [
+        "Unlike person_awaiting_item generally, this narrows the expected item to a product."
+      ],
+      "evidence_context_ids": [
+        "edge:bf81dc34283351ca904167ed90eb3df6",
+        "edge:f21a7046ed6a50d4801766f2d276c115"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::person_awaiting_product::Event>Entity"
+    },
+    {
+      "definition_id": "person_awaiting_response",
+      "semantic_class": "semantic_role",
+      "raw_label": "person_awaiting_response",
+      "definition": "The Entity is the person waiting for another person or party to respond to communication in the Event. The evidence includes waiting for an email, text, or other response; one excerpt names “My husband” without further context.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "email me back",
+        "My husband",
+        "have not got a response",
+        "no one has responded",
+        "my text",
+        "received no response"
+      ],
+      "near_miss_distinctions": [
+        "Unlike person_asked_to_respond, this marks the person waiting for a reply rather than the person asked to provide one. It is distinct from waiting for delivery of an item."
+      ],
+      "evidence_context_ids": [
+        "edge:25ad83b41cc55a9e814715150ac381d8",
+        "edge:c076b92965335411a45beaef934af421",
+        "edge:1fab7c386eed50398f58bad5812a17e5",
+        "edge:46e96303d259515195e2f9f395f21134",
+        "edge:007f74a3495d540e86af8fc2609fcedf",
+        "edge:74de2c2d3cd15662b203092c58d462ea"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::person_awaiting_response::Event>Entity"
+    },
+    {
+      "definition_id": "person_awaiting_tickets",
+      "semantic_class": "semantic_role",
+      "raw_label": "person_awaiting_tickets",
+      "definition": "The Entity is the person waiting for tickets in the Event. The snippet only indicates that the wait could take hours, so the ticket-specific relation is not explicit in the quoted words.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "it could be hours"
+      ],
+      "near_miss_distinctions": [
+        "Unlike person_awaiting_delivery generally, this label specifies tickets, but the evidence excerpt does not show the tickets or who waits."
+      ],
+      "evidence_context_ids": [
+        "edge:cc7888f684dc589c9b94203ef48690c9"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::person_awaiting_tickets::Event>Entity"
+    },
+    {
+      "definition_id": "person_aware",
+      "semantic_class": "semantic_role",
+      "raw_label": "person_aware",
+      "definition": "The Entity is the person who is aware of something associated with the Event. The excerpt states that “he was aware” but does not identify what he knew.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "he was aware"
+      ],
+      "near_miss_distinctions": [
+        "Unlike person_becoming_aware, this indicates awareness as a state and does not itself mark a change into awareness."
+      ],
+      "evidence_context_ids": [
+        "edge:55aa7bfe9b965d6e8be2b35b70c4098d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::person_aware::Event>Entity"
+    },
+    {
+      "definition_id": "person_bearing_loss",
+      "semantic_class": "semantic_role",
+      "raw_label": "person_bearing_loss",
+      "definition": "The Entity is the person who has incurred or is bearing a loss in the Event. The example quantifies the speaker's loss as $750 so far.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I'm out$750 so far"
+      ],
+      "near_miss_distinctions": [
+        "Unlike person_at_risk, this describes a loss already incurred rather than only a possible future harm."
+      ],
+      "evidence_context_ids": [
+        "edge:0128c354fa1d52f49356ed95d7c69e88"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::person_bearing_loss::Event>Entity"
+    },
+    {
+      "definition_id": "person_becoming_aware",
+      "semantic_class": "semantic_role",
+      "raw_label": "person_becoming_aware",
+      "definition": "The Entity is the person who comes to know or become aware of something through the Event. The examples include a statement of awareness and learning that information had been stolen after receiving an email.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I was aware",
+        "I did not know info had been stolen until I received an email"
+      ],
+      "near_miss_distinctions": [
+        "Unlike person_aware, this label indicates awareness arising or changing; the first excerpt alone does not clearly express that change."
+      ],
+      "evidence_context_ids": [
+        "edge:e632ebfce0285979adcb33944ab849d5",
+        "edge:d57e2e467b7c5dedb928809d4241beea"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::person_becoming_aware::Event>Entity"
+    },
+    {
+      "definition_id": "person_becoming_suspicious",
+      "semantic_class": "semantic_role",
+      "raw_label": "person_becoming_suspicious",
+      "definition": "The Entity is the person who becomes suspicious in the Event. The excerpt does not specify the object or cause of suspicion.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "i became suspicious"
+      ],
+      "near_miss_distinctions": [
+        "Unlike person_aware, this is a change into suspicion rather than general knowledge or awareness."
+      ],
+      "evidence_context_ids": [
+        "edge:fba5c29d3477598793dc1eacf5fbb790"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::person_becoming_suspicious::Event>Entity"
+    },
+    {
+      "definition_id": "person_behind_on_payments",
+      "semantic_class": "semantic_role",
+      "raw_label": "person_behind_on_payments",
+      "definition": "The Entity is the person who is behind on payments in the Event. The example indicates being further behind but does not identify the payments.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I'm even more behind"
+      ],
+      "near_miss_distinctions": [
+        "Unlike person_associated_with_outflow, this indicates overdue or lagging payments rather than a financial obligation generally."
+      ],
+      "evidence_context_ids": [
+        "edge:f0703dbc9186554ca6269b2f203a1b4d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::person_behind_on_payments::Event>Entity"
+    },
+    {
+      "definition_id": "person_being_identified",
+      "semantic_class": "semantic_role",
+      "raw_label": "person_being_identified",
+      "definition": "The Entity is the person whose identity or name is being identified in the Event. The snippet mentions inserting a name but does not clarify who is identified or the full action.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "is this insert my name."
+      ],
+      "near_miss_distinctions": [
+        "Unlike person_allegedly_named, this does not itself indicate an allegation; the excerpt is too unclear to establish a more precise distinction."
+      ],
+      "evidence_context_ids": [
+        "edge:96fd8fc3917451eaae6ea84427714c96"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::person_being_identified::Event>Entity"
+    },
+    {
+      "definition_id": "person_being_impersonated",
+      "semantic_class": "semantic_role",
+      "raw_label": "person_being_impersonated",
+      "definition": "The Entity is the person whose identity someone is posing as in the Event. The example explicitly says “posing as him.”",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "posing as him"
+      ],
+      "near_miss_distinctions": [
+        "Unlike person_being_identified, this marks the person whose identity is falsely represented, not simply someone identified."
+      ],
+      "evidence_context_ids": [
+        "edge:33f5c83da7a55f5793200c38ee3dc9fd"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::person_being_impersonated::Event>Entity"
+    },
+    {
+      "definition_id": "person_being_understood",
+      "semantic_class": "semantic_role",
+      "raw_label": "person_being_understood",
+      "definition": "The Entity is the person whose speech or meaning another participant is trying to understand in the Event. The excerpt describes trying to understand what a woman was saying.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "with the woman I tried to understand what she was saying"
+      ],
+      "near_miss_distinctions": [
+        "Unlike person_understanding (not observed here), this label marks the person being understood rather than the person doing the understanding."
+      ],
+      "evidence_context_ids": [
+        "edge:ccaeee7c1f4950079821fd3b026318b8"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::person_being_understood::Event>Entity"
+    },
+    {
+      "definition_id": "person_believed_not_to_have_shared",
+      "semantic_class": "semantic_role",
+      "raw_label": "person_believed_not_to_have_shared",
+      "definition": "The Entity is the person believed not to have shared something in the Event. The excerpt says someone “didn’t share a bit,” but does not identify the person or what was not shared.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "didn’t share a bit"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a role for a confirmed non-sharing action, this label explicitly frames the non-sharing as a belief."
+      ],
+      "evidence_context_ids": [
+        "edge:90644313405d5a72bbc28f4d3f094d60"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::person_believed_not_to_have_shared::Event>Entity"
+    },
+    {
+      "definition_id": "person_believed_to_be_taken_to_court",
+      "semantic_class": "semantic_role",
+      "raw_label": "person_believed_to_be_taken_to_court",
+      "definition": "The Entity is the person believed or feared to be taken to court in the Event. The example describes someone trying to take the speaker to court, but does not explicitly mark the belief beyond the label.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "someone trying to take me to court"
+      ],
+      "near_miss_distinctions": [
+        "Unlike person_allegedly_subject_to_suit, this label frames being taken to court as believed or anticipated; the snippet alone does not establish an actual court action."
+      ],
+      "evidence_context_ids": [
+        "edge:05e0366dc6905870be7a7abbc2c7a1dd"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::person_believed_to_be_taken_to_court::Event>Entity"
+    }
+  ]
+}

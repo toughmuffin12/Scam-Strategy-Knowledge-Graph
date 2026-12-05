@@ -1,0 +1,1373 @@
+{
+  "definitions": [
+    {
+      "definition_id": "semantic_role::refund_source::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "refund_source",
+      "definition": "The entity from which or through which the event's refund is received, requested, or otherwise associated. Examples point to a company or an unspecified source of money; the precise source is not always explicit.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "my refund from this fraudulent company",
+        "We got $5 back."
+      ],
+      "near_miss_distinctions": [
+        "Unlike refunded amount, this points to a possible source or provider rather than the money returned."
+      ],
+      "evidence_context_ids": [
+        "edge:0e4a33a66fd450b69c518bfac7369083",
+        "edge:1836577cc4dd57ca9d6db2c26b60ad55",
+        "edge:0ce893f33581501eb4ff9232636eb497"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::refund_source::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::refunded amount::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "refunded amount",
+      "definition": "The money or monetary quantity returned in the refund event; the example refers to all of the speaker's money.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "all of my money was refunded"
+      ],
+      "near_miss_distinctions": [
+        "Unlike refund_source, this is the value returned, not the entity providing it."
+      ],
+      "evidence_context_ids": [
+        "edge:a7ed55ec899554c6a3abeb4e233fc339"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::refunded amount::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::refunded_amount::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "refunded_amount",
+      "definition": "The deposit identified as the thing to be returned in a refund event. The example identifies a deposit, without giving its numerical value.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "that deposit will be refunded"
+      ],
+      "near_miss_distinctions": [
+        "Unlike refunded products, the observed argument is a deposit rather than merchandise; unlike a refund source, it is what is returned."
+      ],
+      "evidence_context_ids": [
+        "edge:02f88d5bf18b50499a16ddc8758f3a78",
+        "edge:54e5b01057e35f9a906aef4d23ca019b"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::refunded_amount::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::refunded_product_purchase::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "refunded_product_purchase",
+      "definition": "The example associates this role with a stated share of money refunded, but does not clearly identify a product or purchase as its argument. Keep the role narrow to a refund-related amount or share; the label's product/purchase aspect is not confirmed by the evidence.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "35% of monies refunded"
+      ],
+      "near_miss_distinctions": [
+        "Unlike refunded_products, the evidence does not name a product; it gives a percentage of money."
+      ],
+      "evidence_context_ids": [
+        "edge:3d6a2f465503523c948c3fd073d7274c"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::refunded_product_purchase::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::refunded_products::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "refunded_products",
+      "definition": "The products associated with the refund event, identified in the evidence as two products. The excerpt does not explicitly establish whether they were already refunded or are the products for which a refund is sought.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "these two products"
+      ],
+      "near_miss_distinctions": [
+        "Unlike refunded_amount, the argument is product(s), not money or a deposit."
+      ],
+      "evidence_context_ids": [
+        "edge:42a4d9274bf85424b84b7ef428f14ccb"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::refunded_products::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::refused_action::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "refused_action",
+      "definition": "The action or proposed conduct that an event's participant declines to perform. The examples include withholding information or a name and rejecting an anticipated action.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "that was NOT going to happen",
+        "i won't give him my name"
+      ],
+      "near_miss_distinctions": [
+        "Unlike refuser, this is the declined action or conduct, not the person declining it; more general than labels specifying a method or object."
+      ],
+      "evidence_context_ids": [
+        "edge:bc5efa3cd9895aa0b5f593a18cac1fa1",
+        "edge:a16299def339500ba18e657f735d68b6"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::refused_action::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::refused_action_object::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "refused_action_object",
+      "definition": "The object or thing implicated in an action the speaker declines to undertake or pay for; the example is an upgraded crate. The excerpt does not fully disambiguate the declined action from its object.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I wasn't paying for an upgraded crate"
+      ],
+      "near_miss_distinctions": [
+        "Unlike refused_method, the example points to a thing or service rather than a way of acting."
+      ],
+      "evidence_context_ids": [
+        "edge:d48e0e8e07595ea982557a4ebe5883cd"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::refused_action_object::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::refused_item::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "refused_item",
+      "definition": "A document or other item that is refused in the event. The single example specifically names documents.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "refused these documents"
+      ],
+      "near_miss_distinctions": [
+        "Unlike refused_method, this is the thing refused, not the means or procedure."
+      ],
+      "evidence_context_ids": [
+        "edge:e8c5b9dff0685716b16755746d6e8599"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::refused_item::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::refused_method::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "refused_method",
+      "definition": "The payment method or means the participant says they will not use; the example is wire transfer.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I said I don't do wire transfer."
+      ],
+      "near_miss_distinctions": [
+        "Unlike refused_item, the example is a means of payment rather than a discrete item being refused."
+      ],
+      "evidence_context_ids": [
+        "edge:a7f6d26531fd56089d2891effe837be6"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::refused_method::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::refused_object::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "refused_object",
+      "definition": "An object or item that is refused in the event; the excerpt identifies a time card, though it does not include the refusal wording itself.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a time card"
+      ],
+      "near_miss_distinctions": [
+        "Unlike refused_method, the named argument is an object rather than a method."
+      ],
+      "evidence_context_ids": [
+        "edge:7adf2c0581645b909902d897f911d3c6"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::refused_object::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::refused_object_or_method::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "refused_object_or_method",
+      "definition": "The thing or means a participant declines to accept; the example is a card, which could be interpreted as an object or payment method, and the evidence does not resolve that distinction.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "wouldn't take a card"
+      ],
+      "near_miss_distinctions": [
+        "Unlike labels that specify only an object or only a method, this observed label explicitly leaves those readings open."
+      ],
+      "evidence_context_ids": [
+        "edge:1f44409c422d5335be5c2d0bbc2412d8"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::refused_object_or_method::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::refused_proposal::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "refused_proposal",
+      "definition": "A proposal or suggested course of action associated with a refusal. The excerpt refers to advice to recover money, but does not clearly show the proposal being refused, so the role's exact participant is uncertain.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "We advise him to get fronthe $5,057 we sent them"
+      ],
+      "near_miss_distinctions": [
+        "Unlike refused_action, which is an action declined, this label suggests a proposal; that distinction is not securely demonstrated by the excerpt."
+      ],
+      "evidence_context_ids": [
+        "edge:5240d1c6061c54c99105ba0b575abbef"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::refused_proposal::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::refuser::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "refuser",
+      "definition": "The person or party that refuses, declines, or says no in the event. Evidence ranges from explicit refusal to a bare 'NO' or 'he said no'; the participant may be the speaker or another person.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "she told them she would not give that information out",
+        "NO",
+        "He refused to let me speak",
+        "wouldn't take a card",
+        "He refused",
+        "he said no",
+        "I said no",
+        "When I refused to do this"
+      ],
+      "near_miss_distinctions": [
+        "Unlike refused_action or refused_item, this is the refusing participant, not the declined action or thing."
+      ],
+      "evidence_context_ids": [
+        "edge:7b9adf4c3c845431bdb21df5eb305d40",
+        "edge:354b77cc851d56a28041bf3c3790c93f",
+        "edge:694d8c23cb3257cd9ee14dfa57a09a0a",
+        "edge:0a1002fa25bd572d8338bf72c3bfbda9",
+        "edge:3b11d4bb69755531a2d7c0e167c037cf",
+        "edge:47a2c89a7a025ae18f516614c02cb444",
+        "edge:553a3152ef8357668ee898c7827c9dc6",
+        "edge:3cb94e2e101f53a9bb14599e3a91b4d8"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::refuser::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::refusing_agent::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "refusing_agent",
+      "definition": "The agent who refuses to perform the action; the example identifies 'He' as refusing to get a time card.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "He refused to get a time card"
+      ],
+      "near_miss_distinctions": [
+        "Like refuser, this is the refusing participant; unlike refused_action, it is not the action declined."
+      ],
+      "evidence_context_ids": [
+        "edge:5e705a1fa4b55ef794a4ee64021714c8"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::refusing_agent::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::refusing_party::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "refusing_party",
+      "definition": "The person, company, or other party that refuses an action, request, assistance, payment, information, or proof. The examples include both the reporter and an organization or unspecified 'they'.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "she said we don’t give that out",
+        "would not refund me",
+        "refused to send anymore",
+        "they refused",
+        "I refused",
+        "They refuse to help",
+        "This company has refused",
+        "they would not show any proof at all"
+      ],
+      "near_miss_distinctions": [
+        "Unlike refused_action, this identifies the refusing party rather than what is refused; the examples do not restrict the party to a company."
+      ],
+      "evidence_context_ids": [
+        "edge:909f32481534507d827439e251af2df5",
+        "edge:d2822722b5cc59878d46d5610ab955b3",
+        "edge:52817a577f86513aa8ebce9c85bfdc13",
+        "edge:f9b25939a9aa522999831c0eadb2c34a",
+        "edge:43749a4d63db5c5ca76b098cbd777542",
+        "edge:6655d83491505d7a97fcf782385d3f25",
+        "edge:e6635889180d5eaf92803a80edb8b5ef",
+        "edge:5eef78168f8f5b0da59e7119e65538f8"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::refusing_party::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::refusing_person::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "refusing_person",
+      "definition": "The person who refuses in the event; examples identify a fiancé and a person referred to as 'she'.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "my fiancé refused to pay it",
+        "she"
+      ],
+      "near_miss_distinctions": [
+        "Unlike refusing_party, the label specifically indicates a person, though the second excerpt alone provides little detail."
+      ],
+      "evidence_context_ids": [
+        "edge:7bc43d3ea71c5fa2b8719c64e4e015f8",
+        "edge:0fb82030212153b28d6a0ab6b02ecba2"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::refusing_person::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::regarded_detail::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "regarded_detail",
+      "definition": "A detail considered or regarded in the event; the example gives an out-of-state area code as such a detail, but does not establish the exact relation to the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "From an out of state area code"
+      ],
+      "near_miss_distinctions": [
+        "Unlike regarding, which can mark a general topic, this example supplies a particular descriptive detail."
+      ],
+      "evidence_context_ids": [
+        "edge:98039df6930a52de94d416499c6fd654"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::regarded_detail::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::regarding::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "regarding",
+      "definition": "The matter or topic that an event concerns; the example explicitly says 'regarding this matter'.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "regarding this matter"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a participant or instrument role, this marks the subject matter associated with the event."
+      ],
+      "evidence_context_ids": [
+        "edge:446c971e8e8655959705b61449160539"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::regarding::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::registered_domain::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "registered_domain",
+      "definition": "The domain name whose registration status or duration is discussed in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "The domain name has only been registered for 1 month and 4 days"
+      ],
+      "near_miss_distinctions": [
+        "Unlike registered_person or registrant, this is the domain being registered, not the person associated with registration."
+      ],
+      "evidence_context_ids": [
+        "edge:80fff4025a6a5ea7a7ab117516909fd1"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::registered_domain::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::registered_item::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "registered_item",
+      "definition": "The item being registered; the example identifies a puppy.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "registering the puppy"
+      ],
+      "near_miss_distinctions": [
+        "Unlike registrant, this is the item subject to registration, not the registering person or organization."
+      ],
+      "evidence_context_ids": [
+        "edge:b2172ee2bbca5c11bbb3cd88b6634e1c"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::registered_item::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::registered_number::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "registered_number",
+      "definition": "The number associated with a registration event. The excerpt only says 'it is registered' and does not reveal a number, so the argument's intended kind is unclear.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "it is registered"
+      ],
+      "near_miss_distinctions": [
+        "Unlike registered_item or registered_person, the label suggests a number, but the supplied evidence does not establish one."
+      ],
+      "evidence_context_ids": [
+        "edge:8a2e427d218c5642ba0a976b90420868"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::registered_number::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::registered_person::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "registered_person",
+      "definition": "A person identified in connection with the registration of an entity, here the person to whom a home is registered. It may denote the person registered to an asset rather than the person performing registration.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the home is registered to a Scott Gould"
+      ],
+      "near_miss_distinctions": [
+        "Unlike registrant, this evidence presents the person as associated with the registered home, without showing that they carried out the registration."
+      ],
+      "evidence_context_ids": [
+        "edge:4031126ae10a5fe99ee6d2be0d28efe8"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::registered_person::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::registrant::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "registrant",
+      "definition": "The person or entity that signs up or is registered in a registration event. Evidence includes a named person to whom something is registered and a first-person signup, so the exact participant direction is not fully consistent.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "it is registered to Ileta Wilson",
+        "I signed up"
+      ],
+      "near_miss_distinctions": [
+        "Unlike registered_item, this role concerns a person or entity associated with the registration rather than the thing being registered; overlap with registered_person is possible."
+      ],
+      "evidence_context_ids": [
+        "edge:e64034bfceb65498a0e51b597b24cd7d",
+        "edge:5aed3bf4e97f587aa03fcf5db2705e91"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::registrant::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::registrant_company::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "registrant_company",
+      "definition": "The company identified as the registrant in a registration record.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Registrant Company: PBN LLC - NE"
+      ],
+      "near_miss_distinctions": [
+        "More specific than registrant by identifying the registrant as a company."
+      ],
+      "evidence_context_ids": [
+        "edge:2f77becc565f5a199bb8e2d29850833d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::registrant_company::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::registration organization::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "registration organization",
+      "definition": "An organization associated with or involved in a registration event. The evidence only gives 'with the Better Business Bureau', so whether it is the registering authority or a destination is not clear.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "with the Better Business Bureau"
+      ],
+      "near_miss_distinctions": [
+        "The evidence does not securely distinguish this from registration_authority or registration_organization."
+      ],
+      "evidence_context_ids": [
+        "edge:1ea4ba6e9fd25baca90a8b0a35b9c673"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::registration organization::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::registration_about::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "registration_about",
+      "definition": "The entity or subject described as registered; the example concerns breeders represented as TICA-registered.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "whether or not they really are TICA-registered breeders"
+      ],
+      "near_miss_distinctions": [
+        "Unlike registration_organization, this points to what is registered or claims registration, not clearly to the registering body."
+      ],
+      "evidence_context_ids": [
+        "edge:38e182aefed05eb196e4e6ad957adbda"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::registration_about::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::registration_authority::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "registration_authority",
+      "definition": "The authority or governmental body associated with a registration, here the State of Illinois.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "with the State of IL"
+      ],
+      "near_miss_distinctions": [
+        "Unlike registration_site, this is an authority rather than a web location; the excerpt alone does not fully establish its formal role."
+      ],
+      "evidence_context_ids": [
+        "edge:6c722002d3de52549dd88667173936f4"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::registration_authority::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::registration_destination::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "registration_destination",
+      "definition": "The entity or service at which registration is directed or carried out; the example names Amazon.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "at Amazon"
+      ],
+      "near_miss_distinctions": [
+        "Unlike registration_site, the example names a service or organization rather than clearly a website."
+      ],
+      "evidence_context_ids": [
+        "edge:121944491fae580985cd7f5c9567865b"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::registration_destination::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::registration_organization::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "registration_organization",
+      "definition": "An organization represented as the organization with which a registration is made or claimed, including TICA or the IRS.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "They pretend to be TICA registered",
+        "registered with the IRS"
+      ],
+      "near_miss_distinctions": [
+        "Unlike registration_site or registration_website, this role identifies an organization rather than a web location; its exact authority may vary."
+      ],
+      "evidence_context_ids": [
+        "edge:e9ecbb24490d5756805b6dbc97616e08",
+        "edge:628765f0e8fb5828bd0f873ee7b115a9"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::registration_organization::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::registration_site::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "registration_site",
+      "definition": "The website or online site through which registration is performed or associated; examples include a team site and named job websites.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "through a wuufu team site",
+        "at Webstorejobs.org",
+        "at web store jobs dot org",
+        "at web store _?_?_?_?_?_?_?_"
+      ],
+      "near_miss_distinctions": [
+        "Overlaps with registration_website; the evidence supports an online site but does not establish a distinction beyond the wording of the labels."
+      ],
+      "evidence_context_ids": [
+        "edge:68231629a21f5649afe171d183765e4c",
+        "edge:4027fd71047d55e0914aca77684eea11",
+        "edge:e6e8d2797935537f8024e59c43cc347b",
+        "edge:198a965fb47555cbad2f2c0d7fff4266",
+        "edge:63a88081e5fe5132b254f07d159fd3fe"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::registration_site::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::registration_subject::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "registration_subject",
+      "definition": "The person, animal, or other subject for whom registration is undertaken; the example refers to registering a dog for transport.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "to register dog for transport"
+      ],
+      "near_miss_distinctions": [
+        "Unlike registrant, this is the subject of the registration rather than necessarily the person or organization completing it."
+      ],
+      "evidence_context_ids": [
+        "edge:d6eea10466755bb1b21558167b28c050",
+        "edge:d3d0b8c260a6513db4f0dda2733f52fa"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::registration_subject::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::registration_website::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "registration_website",
+      "definition": "The website associated with registration; the examples name web store jobs dot org in spoken and written forms.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "at web store jobs dot org",
+        "@webstorejobs.org"
+      ],
+      "near_miss_distinctions": [
+        "Closely overlaps with registration_site; the observed evidence supports a website but does not establish a semantic difference between these labels."
+      ],
+      "evidence_context_ids": [
+        "edge:a69f4e23ba8c5372b64373ff2e657e9f",
+        "edge:bc8136c193b55edb96e48541ba19f557"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::registration_website::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::registry::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "registry",
+      "definition": "A registry associated with the event; examples mention entering the Do Not Call Registry and doing so again, but do not clearly identify which phrase is the argument in each instance.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "do so again",
+        "into the DO NOT CALL REGISTRY"
+      ],
+      "near_miss_distinctions": [
+        "Unlike registration_site, this appears to refer to a registry or list rather than a website; the first excerpt is too incomplete to confirm."
+      ],
+      "evidence_context_ids": [
+        "edge:1b4ae940ee45528684d186aeea2eee34",
+        "edge:af31814bc3a9505c9efecdf443bb0c33"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::registry::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::reimbursement_amount::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "reimbursement_amount",
+      "definition": "The monetary amount to be reimbursed; the example identifies $1,500.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "reimburse the $1500"
+      ],
+      "near_miss_distinctions": [
+        "Unlike reimburser, this is the amount returned, not the party providing it."
+      ],
+      "evidence_context_ids": [
+        "edge:28d4dee8472b5c7cbbbdde0922c82bee"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::reimbursement_amount::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::reimburser::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "reimburser",
+      "definition": "The person or organization that promises or provides reimbursement. The example mentions a promise but does not identify the party explicitly.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "promising reimbursement"
+      ],
+      "near_miss_distinctions": [
+        "Unlike reimbursement_amount, this is the reimbursing participant rather than the value reimbursed."
+      ],
+      "evidence_context_ids": [
+        "edge:912b414192e854b287295b2224501093"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::reimburser::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::rejected payment method::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "rejected payment method",
+      "definition": "The payment method rejected in the event; the example identifies a personal check.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "refused a personal check"
+      ],
+      "near_miss_distinctions": [
+        "Unlike rejected_activity, this is a specific means of payment rather than a broader activity."
+      ],
+      "evidence_context_ids": [
+        "edge:9caf8f83bf6f567c81808bb96ba3b3d2"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::rejected payment method::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::rejected_activity::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "rejected_activity",
+      "definition": "An activity or course of conduct rejected in the event; the example calls it part of a scam, without specifying the exact activity.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "any part of this scam"
+      ],
+      "near_miss_distinctions": [
+        "Unlike rejected payment method, this is not specifically a payment instrument; the excerpt leaves the activity itself vague."
+      ],
+      "evidence_context_ids": [
+        "edge:7e7221c99b8f501a9b59bb300451b9f8"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::rejected_activity::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::rejected_offer_from::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "rejected_offer_from",
+      "definition": "The source or offeror of an offer that is rejected. The excerpt says 'They then offered' but does not include the rejection, leaving the role's attachment uncertain.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "They then offered"
+      ],
+      "near_miss_distinctions": [
+        "Unlike rejecting_person, this points to the source of an offer rather than the person declining it; the evidence does not directly confirm the relation."
+      ],
+      "evidence_context_ids": [
+        "edge:c928c577e0b557da8d935fdbf9501990"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::rejected_offer_from::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::rejected_offeror::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "rejected_offeror",
+      "definition": "The person or party making an offer that is rejected; the example says they offered a 25% refund but does not itself show the rejection.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "They offered 25% refund"
+      ],
+      "near_miss_distinctions": [
+        "Unlike rejecting_person, this is the offer-making party rather than the person who declines; overlap with rejected_offer_from is plausible."
+      ],
+      "evidence_context_ids": [
+        "edge:990d337871855c81943feb11dbddfb17"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::rejected_offeror::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::rejecting_person::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "rejecting_person",
+      "definition": "The person who rejects or declines an offer; the example identifies the speaker as the person who declined.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "which I declined"
+      ],
+      "near_miss_distinctions": [
+        "Unlike rejected_offeror, this is the person declining the offer, not the person making it."
+      ],
+      "evidence_context_ids": [
+        "edge:672938782e0d57c4b412fafc244789d3"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::rejecting_person::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::related job::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "related job",
+      "definition": "A job associated with the event; the excerpt describes a job call and a required CSM certification, without pinpointing which of these is the role argument.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "called me with a job but they needed a CSM certification"
+      ],
+      "near_miss_distinctions": [
+        "Unlike related_company, this points to an employment opportunity or job rather than the organization."
+      ],
+      "evidence_context_ids": [
+        "edge:a7ebcb46754657fda2dcbcd80d322e9c"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::related job::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::related_account::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "related_account",
+      "definition": "A bank or other account associated with the event; the example says 'my bank', so the specific account is not explicit.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "my bank"
+      ],
+      "near_miss_distinctions": [
+        "Unlike related_card, this points to a bank/account context rather than a payment card."
+      ],
+      "evidence_context_ids": [
+        "edge:5f67eddbc8e85e5a8a38b8fcd641de45"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::related_account::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::related_address::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "related_address",
+      "definition": "An address discussed in connection with the event; the example says the address does not exist.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "saying the address does not exist"
+      ],
+      "near_miss_distinctions": [
+        "Unlike related_account, the argument is an address rather than a financial account."
+      ],
+      "evidence_context_ids": [
+        "edge:f159713525395017a4426bd532dfcee6"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::related_address::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::related_card::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "related_card",
+      "definition": "A card associated with the event; the example says funds or activity came from the speaker's card.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "from my card"
+      ],
+      "near_miss_distinctions": [
+        "Unlike related_check, this is a card rather than a check."
+      ],
+      "evidence_context_ids": [
+        "edge:af16357bf6ce5b6a90fa7efc7ec1f8f7"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::related_card::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::related_check::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "related_check",
+      "definition": "A check associated with the event, including a check being deposited, sent, or otherwise discussed.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "on the check",
+        "before depositing the check",
+        "to send a check"
+      ],
+      "near_miss_distinctions": [
+        "Unlike related_card, the instrument is a check; the examples do not specify one single check-related function."
+      ],
+      "evidence_context_ids": [
+        "edge:61770300a4895182a21ecf961922a504",
+        "edge:7caf6dce3117558ea7df6dc00bdeb5e7",
+        "edge:39aa8324aa1e5c57ac0f639b5cb4307b"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::related_check::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::related_communication::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "related_communication",
+      "definition": "A communication associated with the event; the example refers to emails, without specifying whether they are sent, received, or discussed.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "to emails"
+      ],
+      "near_miss_distinctions": [
+        "Unlike related_document, which may refer to a particular document or offer letter, this evidence names a communication medium or message class."
+      ],
+      "evidence_context_ids": [
+        "edge:43999eb101f35a9892f680430831209d"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::related_communication::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::related_company::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "related_company",
+      "definition": "A company associated with the event, including a loan company or a company for which work had not yet been done.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "this same loan company",
+        "for this same loan company",
+        "before I had done any work for the company"
+      ],
+      "near_miss_distinctions": [
+        "Unlike related_job, this identifies an organization rather than the employment opportunity; the broad label does not specify the company's role."
+      ],
+      "evidence_context_ids": [
+        "edge:7ce78df43d77556cbdfd79148d95cb4f",
+        "edge:cfc21c56da80564e90cba6685e3c8b4b",
+        "edge:3fc7c6dcb2d55973a83cae82981ca5bc"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::related_company::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::related_document::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "related_document",
+      "definition": "A document associated with the event; the example identifies fake employment offer letters.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "for fake offer letters of employment"
+      ],
+      "near_miss_distinctions": [
+        "Unlike related_documents, this label is singular in form; the evidence alone does not establish a semantic difference."
+      ],
+      "evidence_context_ids": [
+        "edge:cba4d2de5b295d8eaecb9e7d9e7431c3"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::related_document::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::related_documents::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "related_documents",
+      "definition": "Documents associated with the event; the example identifies fake employment offers.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "fake offers of employment"
+      ],
+      "near_miss_distinctions": [
+        "Unlike related_document, this label is plural in form; the evidence does not establish a further difference in meaning."
+      ],
+      "evidence_context_ids": [
+        "edge:941f786f2abb53df88548ae0315a18f0"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::related_documents::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::related_item::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "related_item",
+      "definition": "An item associated with the event, broadly including merchandise, card information, a tracking number, a fee, or gift-card details in the examples.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "without even seeing item",
+        "the card info",
+        "a tracking number for the parcel",
+        "fee for the bad check",
+        "the gift cards details"
+      ],
+      "near_miss_distinctions": [
+        "Unlike labels that specify a particular kind of related entity, this label is broad; it may include physical goods, information, or a charge."
+      ],
+      "evidence_context_ids": [
+        "edge:a7d3146280c850e9af0eed4238711202",
+        "edge:562edbbc0d935c20ba4245f228e46cc7",
+        "edge:61330e858e6851a698f275f656022861",
+        "edge:9e47ed80df2354caa4466e5aedce5199",
+        "edge:237cbb41ed685d8d80190f929f0a3220"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::related_item::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::related_loan::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "related_loan",
+      "definition": "A loan associated with the event; the example specifies a cash advance loan.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "for a cash advance loan"
+      ],
+      "near_miss_distinctions": [
+        "Unlike related_money, this identifies a loan rather than money generally."
+      ],
+      "evidence_context_ids": [
+        "edge:b6619a81b6785fb0a1ebc92bd946150b"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::related_loan::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::related_material::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "related_material",
+      "definition": "Material associated with the event; the example names videos, but the precise connection is not stated.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "The most interesting videos"
+      ],
+      "near_miss_distinctions": [
+        "Unlike related_document, the example is audiovisual material rather than an identified document."
+      ],
+      "evidence_context_ids": [
+        "edge:fa382bfc1b675f24854fee7ae842bba2"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::related_material::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::related_membership::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "related_membership",
+      "definition": "A membership associated with the event; the example mentions repeated attempts to cancel and continued charges, suggesting a membership or subscription context without naming it explicitly.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "After several attempts to cancel, I am being charged"
+      ],
+      "near_miss_distinctions": [
+        "Unlike related_account, this suggests a membership or subscription rather than a financial account, though the excerpt is indirect."
+      ],
+      "evidence_context_ids": [
+        "edge:e15f86c7bd4854029ceff8936af5d336"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::related_membership::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::related_money::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "related_money",
+      "definition": "Money associated with the event; the example says the speaker received all the money, without specifying whether it was a refund, payment, or another transfer.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I recieved all the money which i thought was strange"
+      ],
+      "near_miss_distinctions": [
+        "Unlike related_loan, this does not specify a loan; unlike refund-related roles, the excerpt does not establish a refund."
+      ],
+      "evidence_context_ids": [
+        "edge:82e8cca5911357c39d3393a7d090ac97"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::related_money::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::related_order::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "related_order",
+      "definition": "An order, purchase, or order-related matter associated with the event. Evidence spans order confirmation, an unshipped purchase, pricing, delivery, tracking, and a receipt, so the label's exact scope is broad.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "confirmation of my order",
+        "Credit card got charged, the business never shipped the Havaianas I ordered",
+        "nothing is full priced",
+        "dont worry about delivery",
+        "on any full price",
+        "my order or tracking",
+        "i purchased and had a receipt for one total"
+      ],
+      "near_miss_distinctions": [
+        "Unlike related_item, this can refer to the broader transaction or its fulfillment context, not just an individual item; some excerpts do not explicitly name an order."
+      ],
+      "evidence_context_ids": [
+        "edge:ef844d1e8e5557bfb91cdf5f227568e9",
+        "edge:f93def96b02e5c0d9cb7934d50bdc1ca",
+        "edge:7a5e4d9f03c857aa81e1f0ad0db22a24",
+        "edge:7eb872969d9056bfad5dd95118c10d96",
+        "edge:3836b9451bde550a96c9f8d813a13b3c",
+        "edge:4f63d85a4f5e5649bd711188b68eb360",
+        "edge:f47d5092e13e59eeae3dfc8e980f3b69",
+        "edge:b7de39e2879f5b3daa64ed57b03b7b4d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::related_order::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::related_paycheck::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "related_paycheck",
+      "definition": "A paycheck associated with the event; the example refers to the speaker's first paycheck and its expected timing or status.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "My first paycheck was supposed to be"
+      ],
+      "near_miss_distinctions": [
+        "Unlike related_money, this identifies a paycheck specifically rather than money in general."
+      ],
+      "evidence_context_ids": [
+        "edge:2998c1dcdd8b58668c5a7cb9b355ae8c"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::related_paycheck::Event>Entity"
+    }
+  ]
+}

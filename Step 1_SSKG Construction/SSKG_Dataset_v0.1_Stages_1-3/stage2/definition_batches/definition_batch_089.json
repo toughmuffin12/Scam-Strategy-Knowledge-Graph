@@ -1,0 +1,1450 @@
+{
+  "definitions": [
+    {
+      "definition_id": "d01",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates payment demand",
+      "definition": "Relates a communication event to an event in which the sender demands payment. The source is the communication and the target is the conveyed payment demand.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "An email conveys the sender's demand for Bitcoin payment."
+      ],
+      "near_miss_distinctions": [
+        "A payment request may be phrased less forcefully; this observed label specifically marks a demand."
+      ],
+      "evidence_context_ids": [
+        "edge:ac13d4c076a95653a71fa88f1b3d42bb"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates payment demand::Event>Event"
+    },
+    {
+      "definition_id": "d02",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates payment promise",
+      "definition": "Relates a communication event to a promised payment event, with the communication as source and the future payment as target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "An employment message states that the company will pay $3,300 during training."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a payment request or demand, the conveyed content commits the speaker to paying."
+      ],
+      "evidence_context_ids": [
+        "edge:bec143203225576d8857bd24608eb4fc"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates payment promise::Event>Event"
+    },
+    {
+      "definition_id": "d03",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates payment request",
+      "definition": "Relates an offer or other communication event to a requested payment event. The communication is the source; the requested payment is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "An offer specifies paying $1,000 in cash at a kiosk."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a payment promise, the conveyed payment is requested from the recipient rather than promised by the speaker."
+      ],
+      "evidence_context_ids": [
+        "edge:a69ee825c61a569780cd87c5397a3cf5"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates payment request::Event>Event"
+    },
+    {
+      "definition_id": "d04",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates possession claim",
+      "definition": "Relates a communication event to a claim that someone possesses or has a stated amount of something. The communication is the source and the possession claim is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A letter conveys Ali's claim that he has $48,000,000 in U.S. money."
+      ],
+      "near_miss_distinctions": [
+        "This concerns a claim of possession, not a promise to transfer or pay the money."
+      ],
+      "evidence_context_ids": [
+        "edge:c25042830ab85e05974faa037fae33e3"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates possession claim::Event>Event"
+    },
+    {
+      "definition_id": "d05",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates possibility",
+      "definition": "Relates a statement event to a possibility proposition it conveys. The statement is the source and the possible circumstance is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A statement says the wait could last hours."
+      ],
+      "near_miss_distinctions": [
+        "The target is presented as possible, not as a definite assertion or promise."
+      ],
+      "evidence_context_ids": [
+        "edge:77ed0df9eac858f0ab79b64d126f86f7"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates possibility::Event>Event"
+    },
+    {
+      "definition_id": "d06",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates pressure to sell the home",
+      "definition": "Relates repeated calls or messages to the pressure they convey for the recipient to sell a home. The contact event is the source and the pressure-to-sell event is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Live and automated messages repeatedly press the recipient to sell a home."
+      ],
+      "near_miss_distinctions": [
+        "The label captures pressure directed toward selling the home, rather than generic unwanted contact."
+      ],
+      "evidence_context_ids": [
+        "edge:e4f34275d6d55d638215458dc888772a",
+        "edge:00766d09988c5e138b53f9566ed4465a"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates pressure to sell the home::Event>Event"
+    },
+    {
+      "definition_id": "d07",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates promise of",
+      "definition": "Relates a communication or claim event to a promised future event or action. The communication is the source and the promised occurrence is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A seller claims they will ship a truck to the buyer's door for free."
+      ],
+      "near_miss_distinctions": [
+        "This is a promise of a future occurrence; the label does not specify a particular payment or transfer."
+      ],
+      "evidence_context_ids": [
+        "edge:e56562b112c75f779a5c1dbee40beca6"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates promise of::Event>Event"
+    },
+    {
+      "definition_id": "d08",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates promise",
+      "definition": "Relates a communication event to a commitment it conveys that an event or action will occur. The communication is the source and the promised action or outcome is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "An automated email says the company will contact the customer within 24 hours; an email states the narrator will be refunded."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a general proposition, the conveyed content is framed as a commitment or assurance about the future."
+      ],
+      "evidence_context_ids": [
+        "edge:b51a7d26db9050a29e8af788bfe2ee9c",
+        "edge:1657f507828856bc9398bc02df8cd1c1"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates promise::Event>Event"
+    },
+    {
+      "definition_id": "d09",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates promised check",
+      "definition": "Relates a text or other communication event to a promise that a check will be sent. The communication is the source and the promised check-sending event is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A text says a check for $1,650.99 would be sent."
+      ],
+      "near_miss_distinctions": [
+        "This label specifies a promised check, rather than a payment promise with no instrument specified."
+      ],
+      "evidence_context_ids": [
+        "edge:a9377c3e5f645851a34df52a62b8766c"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates promised check::Event>Event"
+    },
+    {
+      "definition_id": "d10",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates promised content",
+      "definition": "Relates a communication event to a particular promised action or outcome conveyed by it. The communication is the source and the promised content is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A caller says they would not charge the consumer to fix a problem."
+      ],
+      "near_miss_distinctions": [
+        "The label applies to the content of a promise, without requiring that the promise concern payment to the recipient."
+      ],
+      "evidence_context_ids": [
+        "edge:633d400a442b5c96ac47274070dc7896"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates promised content::Event>Event"
+    },
+    {
+      "definition_id": "d11",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates promised payment arrangement",
+      "definition": "Relates a communication event to a promised arrangement for paying or providing funds. The communication is the source and the stated payment arrangement is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A message says payment for items to be purchased will be mailed to a home address."
+      ],
+      "near_miss_distinctions": [
+        "The conveyed content is an arrangement for payment, not necessarily a direct promise of a specific transfer method or check."
+      ],
+      "evidence_context_ids": [
+        "edge:9787f302ce5d50b48e4126e82e801fd4"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates promised payment arrangement::Event>Event"
+    },
+    {
+      "definition_id": "d12",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates promised transfer",
+      "definition": "Relates a communication event to a promised transfer of money. The communication is the source and the promised transfer event is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Callers say they would wire $5,000 into the recipient's bank account."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a general payment promise, the target is specifically a transfer of funds."
+      ],
+      "evidence_context_ids": [
+        "edge:39e1625370185b00a7a02a6f1701a949"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates promised transfer::Event>Event"
+    },
+    {
+      "definition_id": "d13",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates proposed fee reduction",
+      "definition": "Relates a representative's statement event to a proposal that a fee will be reduced. The statement is the source and the proposed reduction is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A representative says a manager would lower the cancellation fee to $35 per ticket."
+      ],
+      "near_miss_distinctions": [
+        "The target is a proposed reduction, not necessarily a completed fee change or an unconditional promise."
+      ],
+      "evidence_context_ids": [
+        "edge:c6f1477dee765e5fa8c4cb2154d72cc7"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates proposed fee reduction::Event>Event"
+    },
+    {
+      "definition_id": "d14",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates proposed future plan",
+      "definition": "Relates a communication event to a proposed plan for future activity. The communication is the source and the plan is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A letter presents a plan to do business together."
+      ],
+      "near_miss_distinctions": [
+        "A proposal or plan is conveyed, but the evidence does not establish that it is a promise or that it will be carried out."
+      ],
+      "evidence_context_ids": [
+        "edge:e58402c0e22f5d3faf7557e3a4a9d437"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates proposed future plan::Event>Event"
+    },
+    {
+      "definition_id": "d15",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates proposed rerouting",
+      "definition": "Relates an offer or communication event to a proposed rerouting of a person or service. The communication is the source and the rerouting proposal is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A speaker says they could reroute a technician for an hour."
+      ],
+      "near_miss_distinctions": [
+        "The rerouting is presented as a proposal or possibility, not as an accomplished rerouting."
+      ],
+      "evidence_context_ids": [
+        "edge:9e8ab0cbfdc853cf8f1d7893cdb6d9d3"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates proposed rerouting::Event>Event"
+    },
+    {
+      "definition_id": "d16",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates proposition about attempted service",
+      "definition": "Relates a communication event to a proposition that service of a document is being attempted. The communication is the source and the proposition about attempted service is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A caller says they are trying to serve someone with a legal document."
+      ],
+      "near_miss_distinctions": [
+        "The target concerns an attempt to serve a document, not confirmation that service was completed."
+      ],
+      "evidence_context_ids": [
+        "edge:1f1113c33835589d94306161fa927711"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates proposition about attempted service::Event>Event"
+    },
+    {
+      "definition_id": "d17",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates proposition that narrator was hired",
+      "definition": "Relates a hiring communication event to the proposition it conveys that the narrator was hired. The communication is the source and the hiring proposition is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A hiring contact says the narrator was hired."
+      ],
+      "near_miss_distinctions": [
+        "This records communicated hiring status, not a job offer or a claim that a position was available."
+      ],
+      "evidence_context_ids": [
+        "edge:e1be07bf8c6751e89057fa57c80992a3"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates proposition that narrator was hired::Event>Event"
+    },
+    {
+      "definition_id": "d18",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates proposition that position was unavailable",
+      "definition": "Relates a company communication event to the proposition that a position was not available. The communication is the source and the unavailability proposition is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A company says it does not have the position available."
+      ],
+      "near_miss_distinctions": [
+        "This concerns the position's unavailability, not a person's hiring status."
+      ],
+      "evidence_context_ids": [
+        "edge:98787eba1acf5d05b06511af13d61efa"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates proposition that position was unavailable::Event>Event"
+    },
+    {
+      "definition_id": "d19",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates proposition",
+      "definition": "Relates a communication event to the proposition or informational content it conveys, without specifying a narrower content type. The communication is the source and the proposition is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A warning says something is wrong with a computer; a claim says the recipient is eligible; a caller says the narrator owes money."
+      ],
+      "near_miss_distinctions": [
+        "Use this broad label for conveyed propositions when no more specific observed label applies; it does not by itself indicate a promise, request, or instruction."
+      ],
+      "evidence_context_ids": [
+        "edge:30bc49114857b79a344e0e0e0e46de",
+        "edge:57b78b56065a5da588b2fd7ca2626d3b",
+        "edge:e8f9bbddf21c5f6fa2f7cecf2111dce7",
+        "edge:eaf30e42c72d5679ae7eeb918c28b5b3",
+        "edge:c26f2d6da47051b7a1fdaf2964979255",
+        "edge:af132fd8b8355beb99df644c3ffd5a18",
+        "edge:ce902ec67b32559d8f54a43340088d88",
+        "edge:f82a03167c5f5cb9aeefb62e4ae0550e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::communicates proposition::Event>Event"
+    },
+    {
+      "definition_id": "d20",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates purchase options",
+      "definition": "Relates a communication event to alternatives for obtaining a purchase, such as shipping or pickup, that it presents. The communication is the source and the options are the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A communication says an item would either be shipped or picked up."
+      ],
+      "near_miss_distinctions": [
+        "This concerns alternative fulfillment options, not a request to purchase."
+      ],
+      "evidence_context_ids": [
+        "edge:06de97134e805f4a90c7987764cb25d5"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates purchase options::Event>Event"
+    },
+    {
+      "definition_id": "d21",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates readiness to come and discuss details",
+      "definition": "Relates a communication event to a stated readiness to come and discuss details. The communication is the source and the readiness proposition is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A buyer writes that they are ready to come and talk over the details."
+      ],
+      "near_miss_distinctions": [
+        "This conveys readiness for discussion, not a completed meeting or a request to inspect an item."
+      ],
+      "evidence_context_ids": [
+        "edge:b283d57fddfe5b3a8776e32340ccb639"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates readiness to come and discuss details::Event>Event"
+    },
+    {
+      "definition_id": "d22",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates refusal proposition",
+      "definition": "Relates a communication event to a proposition that the speaker cannot or will not perform a requested action. The communication is the source and the refusal proposition is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A representative states that he could not perform the requested placement."
+      ],
+      "near_miss_distinctions": [
+        "The target is a refusal or inability to comply, rather than a general negative proposition."
+      ],
+      "evidence_context_ids": [
+        "edge:106f0013dacd59abb7538cbadcbf58a4"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates refusal proposition::Event>Event"
+    },
+    {
+      "definition_id": "d23",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates reported number status",
+      "definition": "Relates a communication event to reported information about the status or existence of a number. The communication is the source and the number-status information is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The narrator tells someone that neither number existed."
+      ],
+      "near_miss_distinctions": [
+        "This is specifically reported number-status information, not a claim about a number's owner or a general contact event."
+      ],
+      "evidence_context_ids": [
+        "edge:cac0511d472c54b2b20654e9cd31b657"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates reported number status::Event>Event"
+    },
+    {
+      "definition_id": "d24",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates reported prognosis",
+      "definition": "Relates a communication event to a reported prognosis, including a prognosis attributed to another source. The communication is the source and the prognosis report is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A letter relays the writer's report of doctors saying he does not have long to live."
+      ],
+      "near_miss_distinctions": [
+        "This conveys a reported medical outlook, not necessarily the communicator's own assessment."
+      ],
+      "evidence_context_ids": [
+        "edge:3df6219c0ae858d8a60943fe8a9c7cb6"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates reported prognosis::Event>Event"
+    },
+    {
+      "definition_id": "d25",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates repurchase requirement",
+      "definition": "Relates a representative's communication event to the stated requirement that something be purchased again. The communication is the source and the repurchase requirement is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A representative says new tickets would have to be repurchased."
+      ],
+      "near_miss_distinctions": [
+        "This conveys a requirement to repurchase, rather than a general purchase option or a completed purchase."
+      ],
+      "evidence_context_ids": [
+        "edge:d427cb99c40d53e08a136579753cf004"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates repurchase requirement::Event>Event"
+    },
+    {
+      "definition_id": "d26",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates request",
+      "definition": "Relates a communication event to a request for the recipient to perform an action or review information. The communication is the source and the requested action is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "An employment message asks the recipient to complete an agreement and to review job details."
+      ],
+      "near_miss_distinctions": [
+        "A request asks for an action; an instruction may be more directive, and a payment request specifically concerns payment."
+      ],
+      "evidence_context_ids": [
+        "edge:a40024fd33775a04b3878020c45127f2",
+        "edge:c18b3434cc305678bb65f032596ce76a"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates request::Event>Event"
+    },
+    {
+      "definition_id": "d27",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates requested payment content",
+      "definition": "Relates a communication event to content requesting or requiring money or payment-related costs. The communication is the source and the requested payment content is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A money-transfer requirement, loan-insurance charge, or loan-origination fee is conveyed."
+      ],
+      "near_miss_distinctions": [
+        "This label covers payment-related requirements in the conveyed content; it does not imply that payment was made."
+      ],
+      "evidence_context_ids": [
+        "edge:bc65216be51f5089a5a051c962221882",
+        "edge:3f24073f27ec56ebb0a324745a55830c",
+        "edge:4491d8189dca58de8fe4478b7dbc555c"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::communicates requested payment content::Event>Event"
+    },
+    {
+      "definition_id": "d28",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates return instruction",
+      "definition": "Relates a communication event to an instruction to return an item or document. The communication is the source and the return instruction is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A message says to send back a signed agreement as a scanned copy or by fax."
+      ],
+      "near_miss_distinctions": [
+        "This is specifically an instruction to return something, rather than a general request to complete it."
+      ],
+      "evidence_context_ids": [
+        "edge:8a404fc0703a53dcacd0399af4a85a3c"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates return instruction::Event>Event"
+    },
+    {
+      "definition_id": "d29",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates shipping instruction",
+      "definition": "Relates a communication event to an instruction to ship items. The communication is the source and the shipping instruction is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A message asks the applicant to ship required items within one working day."
+      ],
+      "near_miss_distinctions": [
+        "This directs the recipient to ship items; it is distinct from a statement that an item will be shipped."
+      ],
+      "evidence_context_ids": [
+        "edge:cb24ec06e025544d871f8d6955ecc095"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates shipping instruction::Event>Event"
+    },
+    {
+      "definition_id": "d30",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates signing instruction",
+      "definition": "Relates a communication event to an instruction about signing a document. The communication is the source and the signing instruction is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A message says the agreement must be personally signed and rejects digital signatures."
+      ],
+      "near_miss_distinctions": [
+        "The target concerns how to sign, not a general request to complete or return a document."
+      ],
+      "evidence_context_ids": [
+        "edge:d127f027c48b59a29e0334df6c498b6a"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates signing instruction::Event>Event"
+    },
+    {
+      "definition_id": "d31",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates that a future assignment would be received",
+      "definition": "Relates a communication event to the proposition that the recipient would receive a future assignment. The communication is the source and that future-receipt proposition is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "An email says an accepted secret shopper would receive an assignment in about a week."
+      ],
+      "near_miss_distinctions": [
+        "The target is specifically future receipt of an assignment, not merely acceptance or hiring."
+      ],
+      "evidence_context_ids": [
+        "edge:4c7e6a7598a5522eb20c2cd02f6ca089"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates that a future assignment would be received::Event>Event"
+    },
+    {
+      "definition_id": "d32",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates that she can meet at her house",
+      "definition": "Relates a communication event to the proposition that a woman can meet someone at her house. The communication is the source and the stated meeting possibility is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A seller says she can meet the recipient at her house."
+      ],
+      "near_miss_distinctions": [
+        "This is a meeting-location possibility, distinct from the separate claim that she is safe."
+      ],
+      "evidence_context_ids": [
+        "edge:2408c157f1e75c45864d531fd8734110"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates that she can meet at her house::Event>Event"
+    },
+    {
+      "definition_id": "d33",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates that she is a safe person",
+      "definition": "Relates a communication event to the proposition that the woman describes herself as safe. The communication is the source and the self-description is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A seller tells the recipient that she is a safe person."
+      ],
+      "near_miss_distinctions": [
+        "This is an assertion about safety, not the separate proposition that she can meet at her house."
+      ],
+      "evidence_context_ids": [
+        "edge:5a2c7f1c5cdb5fdcbe60c4f52fdb1e18"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates that she is a safe person::Event>Event"
+    },
+    {
+      "definition_id": "d34",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates that the call cannot be completed",
+      "definition": "Relates a communication event to the proposition that a phone call cannot be completed as dialed. The response is the source and the call-status proposition is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A phone company's response says the call cannot be completed as dialed."
+      ],
+      "near_miss_distinctions": [
+        "This conveys a call-completion status, not a request or a claim about the caller's identity."
+      ],
+      "evidence_context_ids": [
+        "edge:009bb1594f665335b1cf65a6548963cf"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates that the call cannot be completed::Event>Event"
+    },
+    {
+      "definition_id": "d35",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates that the company is going into",
+      "definition": "Relates a message event to a statement about the company entering or moving into a described activity. The message is the source and the statement about the company's direction is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A message states that the company is going into work-from-home jobs."
+      ],
+      "near_miss_distinctions": [
+        "The supplied wording is incomplete, so the definition is limited to the observed statement about the company's move into work-from-home work."
+      ],
+      "evidence_context_ids": [
+        "edge:276346c976fe54449c9e6f33cde6fba7"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::communicates that the company is going into::Event>Event"
+    },
+    {
+      "definition_id": "d36",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates that the complaint filing is underway",
+      "definition": "Relates a communication event to the proposition that a complaint filing is in progress. The communication is the source and the filing-status proposition is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A speaker tells callers that a complaint is being filed and confirms that it is."
+      ],
+      "near_miss_distinctions": [
+        "This concerns the status of filing a complaint, not merely a threat or intention to file one."
+      ],
+      "evidence_context_ids": [
+        "edge:4fc8f16662dc5989a801abfada120c55"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates that the complaint filing is underway::Event>Event"
+    },
+    {
+      "definition_id": "d37",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates that the credit card company received a charge",
+      "definition": "Relates a contact event to the information that a credit card company received a charge for a company's product. The contact is the source and the received-charge proposition is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A credit card company contacts someone to say it received a charge for a product."
+      ],
+      "near_miss_distinctions": [
+        "This conveys receipt of a charge, not necessarily approval, settlement, or a payment made by the recipient."
+      ],
+      "evidence_context_ids": [
+        "edge:66229106004158bb8c5cd22cf775d0b2"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates that the credit card company received a charge::Event>Event"
+    },
+    {
+      "definition_id": "d38",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates that the narrator was approved for a loan",
+      "definition": "Relates a communication event to the proposition that the narrator was approved for a loan. The communication is the source and the loan-approval proposition is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A phone conversation says the narrator had been approved for a loan."
+      ],
+      "near_miss_distinctions": [
+        "This is specifically a loan-approval claim, not a general proposition or a promise that funds were transferred."
+      ],
+      "evidence_context_ids": [
+        "edge:54c16cd6ce2f54289e75b0dd40ab1d67"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates that the narrator was approved for a loan::Event>Event"
+    },
+    {
+      "definition_id": "d39",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates that",
+      "definition": "Relates a communication event to an unspecified proposition or content it conveys. The communication is the source and the proposition is the target; the observed example concerns a change of mind.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A text says, \"I have changed my mind.\""
+      ],
+      "near_miss_distinctions": [
+        "The label is underspecified; unlike more specific labels, it does not identify the type of proposition communicated."
+      ],
+      "evidence_context_ids": [
+        "edge:85b44cbdea2b5069b3b4a7517588b8d2"
+      ],
+      "uncertainty": "high",
+      "context_key": "relation_predicate::communicates that::Event>Event"
+    },
+    {
+      "definition_id": "d40",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates the advertised opportunity content",
+      "definition": "Relates a received promotional communication to the opportunity content it advertises. The communication is the source and the described work or advertising opportunity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A text offers Brand Ambassador work representing Lay's products by wrapping a vehicle and receiving weekly pay."
+      ],
+      "near_miss_distinctions": [
+        "This concerns the substance of an advertised opportunity, not merely a generic proposition or an acceptance of an offer."
+      ],
+      "evidence_context_ids": [
+        "edge:6e520e70126250bd8b1cfb3e9dc5300f"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates the advertised opportunity content::Event>Event"
+    },
+    {
+      "definition_id": "d41",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates the advice expressed by",
+      "definition": "Relates a communication event to advice expressed through it, specifically a warning to refrain from calling a number back. The communication is the source and the advice is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A warning says not to call the number back."
+      ],
+      "near_miss_distinctions": [
+        "The observed advice is a specific restraint; this label does not merely mark any proposition."
+      ],
+      "evidence_context_ids": [
+        "edge:b04ab36ed00b5c37935ceaab68625cb7"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::communicates the advice expressed by::Event>Event"
+    },
+    {
+      "definition_id": "d42",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates the advice",
+      "definition": "Relates a communication event to advice or guidance it conveys. In the observed instance, the advice is a directive not to trust an offer.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A warning says, \"DO NOT TRUST.\""
+      ],
+      "near_miss_distinctions": [
+        "This is advice or guidance, rather than a neutral factual proposition; the single example does not establish a broader subtype."
+      ],
+      "evidence_context_ids": [
+        "edge:f095c5cdf2e25d4c8f029b24203f4db0"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::communicates the advice::Event>Event"
+    },
+    {
+      "definition_id": "d43",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates the age claim",
+      "definition": "Relates a communication event to an assertion of someone's age. The communication is the source and the age claim is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A seller says Sasha was 9 1/2 weeks old."
+      ],
+      "near_miss_distinctions": [
+        "The target is specifically an age assertion, not a general description or availability claim."
+      ],
+      "evidence_context_ids": [
+        "edge:8e745c0ee90857ff867d62da82b25883",
+        "edge:e267d6aed72e519f9bf198951b4ccf74"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates the age claim::Event>Event"
+    },
+    {
+      "definition_id": "d44",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates the alleged prior payment proposition",
+      "definition": "Relates a claim or communication event to the proposition that a payment was allegedly made earlier. The communication is the source and the alleged prior payment is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Someone claims a $25 emergency payment had been made to register a dog for transport."
+      ],
+      "near_miss_distinctions": [
+        "The payment is presented as an allegation about a past event, not a current payment request or promise."
+      ],
+      "evidence_context_ids": [
+        "edge:95e7d76fe72159488bf8fb1a059c4374"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates the alleged prior payment proposition::Event>Event"
+    },
+    {
+      "definition_id": "d45",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates the asserted credential requirement",
+      "definition": "Relates a communication event to an assertion that credentials are required for an action. The communication is the source and the claimed credential requirement is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A communication says an account number and password are needed to transfer money."
+      ],
+      "near_miss_distinctions": [
+        "This concerns a stated requirement for credentials, not the transfer itself or a request specifically asking the recipient to provide them."
+      ],
+      "evidence_context_ids": [
+        "edge:1acebd3be0c05d3dbd22ffe21c9c8e40"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates the asserted credential requirement::Event>Event"
+    },
+    {
+      "definition_id": "d46",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates the assessment that",
+      "definition": "Relates a communication event to an assessment or evaluation it conveys. The communication is the source and the assessed proposition is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A bank says a check is a total fake."
+      ],
+      "near_miss_distinctions": [
+        "This marks an evaluative assessment, rather than merely reporting an unqualified factual claim."
+      ],
+      "evidence_context_ids": [
+        "edge:c816add6701a5fa08a92541e837f19ca"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates the assessment that::Event>Event"
+    },
+    {
+      "definition_id": "d47",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates the availability claim",
+      "definition": "Relates a communication event to a claim that an item or opportunity is available for purchase. The communication is the source and the availability proposition is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A seller tells someone that Sasha is available for purchase."
+      ],
+      "near_miss_distinctions": [
+        "This is specifically an availability claim, distinct from a claim about age or purchase options."
+      ],
+      "evidence_context_ids": [
+        "edge:5409b8dd49a45817a4f25c6afdd375dd"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates the availability claim::Event>Event"
+    },
+    {
+      "definition_id": "d48",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates the buyer’s wish to inspect the vehicle",
+      "definition": "Relates a communication event to the buyer's expressed wish to inspect or look at a vehicle. The communication is the source and the wish is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A buyer emails, \"I'd like to come look at it.\""
+      ],
+      "near_miss_distinctions": [
+        "This conveys a wish to inspect the vehicle, not a completed inspection or a general readiness to discuss details."
+      ],
+      "evidence_context_ids": [
+        "edge:00bbb3e5e9d250879d10ae680fe7dfa9"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates the buyer’s wish to inspect the vehicle::Event>Event"
+    },
+    {
+      "definition_id": "d49",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates the claim about financial relief",
+      "definition": "Relates a communication event to a claim that a sum of money will provide financial relief. The communication is the source and the financial-relief claim is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A message says $500,000 will be of great financial relief to the recipient."
+      ],
+      "near_miss_distinctions": [
+        "This concerns the claimed benefit of money, not a promise that the money will actually be paid."
+      ],
+      "evidence_context_ids": [
+        "edge:34fe2108fec35c27b0403853f19a857e"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates the claim about financial relief::Event>Event"
+    },
+    {
+      "definition_id": "d50",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates the claim that Mathew works for the courier service",
+      "definition": "Relates a communication event to the claim that Mathew works for a named courier service. The communication is the source and the employment claim is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A personal call message says Mathew worked for National Courier Service."
+      ],
+      "near_miss_distinctions": [
+        "The target is an employment-affiliation claim, not a request or an independently verified employment fact."
+      ],
+      "evidence_context_ids": [
+        "edge:7ac31100aff45f9fb9acbf1ff0cb1ae3"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates the claim that Mathew works for the courier service::Event>Event"
+    },
+    {
+      "definition_id": "d51",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates the claim that husband's information was used and he was in custody",
+      "definition": "Relates a reported phone threat to the combined claim that the husband's information was used by criminals and that he was in custody. The threat/contact event is the source and the reported claim is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A phone threat says the husband's information was used by criminals and he was in custody."
+      ],
+      "near_miss_distinctions": [
+        "The label captures this specific combined claim; the evidence does not establish whether either part was true."
+      ],
+      "evidence_context_ids": [
+        "edge:de00e7fe75955ef2907ec53471202341"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::communicates the claim that husband's information was used and he was in custody::Event>Event"
+    },
+    {
+      "definition_id": "d52",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates the claim that the machine is down and being looked at",
+      "definition": "Relates a communication event to the claim that a machine is not working and is being examined. The communication is the source and the machine-status explanation is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Representatives explain that a credit/debit machine is down but is being looked at."
+      ],
+      "near_miss_distinctions": [
+        "The target combines a down-status claim with a claim that the machine is under examination."
+      ],
+      "evidence_context_ids": [
+        "edge:d8594a5ce11e5c78973074906e2457f1"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates the claim that the machine is down and being looked at::Event>Event"
+    },
+    {
+      "definition_id": "d53",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates the claim that the narrator had four serious allegations",
+      "definition": "Relates a caller's message event to the claim that the narrator had four serious allegations against them. The message is the source and the allegations claim is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A caller leaves a message saying the recipient has four serious allegations in their name."
+      ],
+      "near_miss_distinctions": [
+        "This marks a conveyed allegation claim, not confirmation that the allegations exist."
+      ],
+      "evidence_context_ids": [
+        "edge:0fcf6d2e810e5506a6f6d0a6bb134933"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates the claim that the narrator had four serious allegations::Event>Event"
+    },
+    {
+      "definition_id": "d54",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates the claim that the received items were incorrect",
+      "definition": "Relates a complaint or communication event to an assertion that the items received were not the items ordered. The communication is the source and the incorrect-items claim is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A complaint says the received items are not the correct items that were ordered."
+      ],
+      "near_miss_distinctions": [
+        "This is a claim about a mismatch between received and ordered items, not a general dissatisfaction report."
+      ],
+      "evidence_context_ids": [
+        "edge:384d18bd831d577b906b321f2d0cb96a"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates the claim that the received items were incorrect::Event>Event"
+    },
+    {
+      "definition_id": "d55",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates the claim that the recipient has the malware",
+      "definition": "Relates a communication event to the sender's claim that the recipient has or possesses the sender's malware. The communication is the source and the malware-possession claim is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A blackmail email says the recipient has become the proprietor of the sender's modification of malware."
+      ],
+      "near_miss_distinctions": [
+        "This is a claim about malware possession, not by itself a demonstrated infection or a claim about malware capability."
+      ],
+      "evidence_context_ids": [
+        "edge:95601fa5b526509f9e033001c22d0606"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates the claim that the recipient has the malware::Event>Event"
+    },
+    {
+      "definition_id": "d56",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates the claim that the recipient won",
+      "definition": "Relates a communication event to a claim that the recipient won a sweepstakes or prize. The communication is the source and the winning claim is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "An email says the recipient won an online sweepstakes and was selected to receive an award."
+      ],
+      "near_miss_distinctions": [
+        "This conveys a winning claim, not proof of a prize award or a payment already received."
+      ],
+      "evidence_context_ids": [
+        "edge:af4128e6f9dd55e39cf7029ad5d964ce"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates the claim that the recipient won::Event>Event"
+    },
+    {
+      "definition_id": "d57",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates the claim that time is limited",
+      "definition": "Relates a communication event to a claim that only a limited amount of time remains. The communication is the source and the time-limitation proposition is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A message says, \"We have limited time left.\""
+      ],
+      "near_miss_distinctions": [
+        "This concerns a claim of time pressure, not a specific deadline unless one is stated."
+      ],
+      "evidence_context_ids": [
+        "edge:fa04b7d656995bef90d403cf1c880661"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates the claim that time is limited::Event>Event"
+    },
+    {
+      "definition_id": "d58",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates the claim that",
+      "definition": "Relates a communication event to a claim it conveys, without specifying the claim's subject matter. The communication is the source and the claimed proposition is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A letter claims money remains with a company; a voicemail claims there is a tax-fraud warrant; a message claims the IMF has money for the recipient."
+      ],
+      "near_miss_distinctions": [
+        "This broad label covers varied claims; use a more specific claim label when the content is specified by another observed label. The examples include assertions about funds, warrants, package delays, and acceptance."
+      ],
+      "evidence_context_ids": [
+        "edge:ae1416cd824f53f5a08add26f86695a6",
+        "edge:e7dd88a972e45ba6ba510f6f83a314b3",
+        "edge:127330a056d95a1ba1d387e8aa66134d",
+        "edge:f206b217e08d58c4ae7e069c65ff6a5f",
+        "edge:61c0b4fd5f485654b2f479e130a63836",
+        "edge:88882c9d1c1c58dfb67fb6bb01234be7",
+        "edge:27a03525c0ba5ba18ab1698814cc1734",
+        "edge:c24241602e155a819a7ec849ccd20d6f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::communicates the claim that::Event>Event"
+    },
+    {
+      "definition_id": "d59",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates the claim",
+      "definition": "Relates a communication event to a claim it conveys, with no further claim subtype specified. The communication is the source and the claim proposition is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Callers tell someone that a complaint has been filed against them."
+      ],
+      "near_miss_distinctions": [
+        "This is a broad claim-reporting relation; it does not specify the content or truth of the claim."
+      ],
+      "evidence_context_ids": [
+        "edge:99081a365b0451f8b6e1dd3a835af687"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates the claim::Event>Event"
+    },
+    {
+      "definition_id": "d60",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates the conditional commitment that",
+      "definition": "Relates a communication event to a commitment whose fulfillment is conditional on a stated event. The communication is the source and the conditional commitment is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A caller says that if the recipient sends $500, he will remove them."
+      ],
+      "near_miss_distinctions": [
+        "Unlike an unconditional promise, the commitment is explicitly contingent on a condition."
+      ],
+      "evidence_context_ids": [
+        "edge:75d3ce0d865550838f4c03226ab8b5d9"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates the conditional commitment that::Event>Event"
+    },
+    {
+      "definition_id": "d61",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates the conditional offer that",
+      "definition": "Relates an offer event to a proposition describing an offer whose outcomes depend on a condition. The offer is the source and the conditional offer content is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "An offer says subscriptions can be cancelled for $199 and the remaining $400 will not be owed."
+      ],
+      "near_miss_distinctions": [
+        "The target is the terms of a conditional offer; unlike a conditional commitment, the observed wording emphasizes a bundled offer and its conditions."
+      ],
+      "evidence_context_ids": [
+        "edge:ee95d48f10605582ad5516f905ec3613"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates the conditional offer that::Event>Event"
+    },
+    {
+      "definition_id": "d62",
+      "semantic_class": "relation_predicate",
+      "raw_label": "communicates the conditional proposition that",
+      "definition": "Relates a communication event to a proposition stating that an outcome will occur if a condition is met. The communication is the source and the conditional proposition is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A caller says the debt will be reported to credit bureaus if the recipient does not pay."
+      ],
+      "near_miss_distinctions": [
+        "The relation conveys a conditional proposition, not necessarily a commitment or offer by the speaker."
+      ],
+      "evidence_context_ids": [
+        "edge:54be6f6d0ffe5387bcf3849bb492ce9e"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::communicates the conditional proposition that::Event>Event"
+    }
+  ]
+}

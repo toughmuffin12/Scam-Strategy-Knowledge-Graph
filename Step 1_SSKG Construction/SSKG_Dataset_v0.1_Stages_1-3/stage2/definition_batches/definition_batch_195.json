@@ -1,0 +1,1355 @@
+{
+  "definitions": [
+    {
+      "definition_id": "semantic_role::link::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "link",
+      "definition": "The link entity associated with an event involving clicking, trying, or using a link. It identifies the link itself, without specifying its destination or intended use.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I click the link",
+        "a link to use to purchase Bitcoins",
+        "I tried the link"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from link_target, which identifies where a link leads, and link_to_be_used, which emphasizes intended future use."
+      ],
+      "evidence_context_ids": [
+        "edge:76264a1667935b178ca531c43ed78712",
+        "edge:29290c449fed5462a39ad1d7bc8de681",
+        "edge:426b539e50f35210993f54cc9250aa5a"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::link::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::link_in::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "link_in",
+      "definition": "The link entity that is the object of an event described as clicking on it; the evidence does not establish a more specific link function.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I did not click on the link"
+      ],
+      "near_miss_distinctions": [
+        "Unlike link_target, this identifies the link clicked or not clicked, not its destination."
+      ],
+      "evidence_context_ids": [
+        "edge:d6a7ba7d62475e3089f70bd5cc8cc099"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::link_in::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::link_target::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "link_target",
+      "definition": "The entity that a link points to or is associated with as its destination, such as an outside site or an article.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "link to the outside site",
+        "a link to the bogus article from Dubai"
+      ],
+      "near_miss_distinctions": [
+        "Unlike link, this is the destination rather than the link itself."
+      ],
+      "evidence_context_ids": [
+        "edge:7468de7b86c4576cb5de996d3f58b96b",
+        "edge:2d4c86d296ec545a87be97a86f624543"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::link_target::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::link_to_be_used::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "link_to_be_used",
+      "definition": "A link entity identified as available or intended for use in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I could use the link"
+      ],
+      "near_miss_distinctions": [
+        "Unlike link_target, it does not identify where the link leads; unlike link, it specifically conveys intended or possible use."
+      ],
+      "evidence_context_ids": [
+        "edge:e454a85df5415850b509af3f08c1e1b7"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::link_to_be_used::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::linked_document::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "linked_document",
+      "definition": "A document entity accessible through a link associated with the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Please follow the link for the Employment Agreement"
+      ],
+      "near_miss_distinctions": [
+        "Unlike linked_media, the linked entity here is identified as a document."
+      ],
+      "evidence_context_ids": [
+        "edge:14f26eff2b4e5781892802c1494ee811"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::linked_document::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::linked_domain::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "linked_domain",
+      "definition": "A domain entity to which something is linked in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "was linked to lumaslimdiet.com"
+      ],
+      "near_miss_distinctions": [
+        "Unlike link_target, this label specifically identifies a domain."
+      ],
+      "evidence_context_ids": [
+        "edge:af4f4a38a5d65458b311211273c6f3d6"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::linked_domain::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::linked_media::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "linked_media",
+      "definition": "Media entity, illustrated by a video, made accessible through a link associated with the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I was emailed a link for a video to watch explaning the companies history and job duties."
+      ],
+      "near_miss_distinctions": [
+        "Unlike linked_document, the linked entity is media rather than a document."
+      ],
+      "evidence_context_ids": [
+        "edge:9d42055ee70d542ca9d06d3d0e79fe1d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::linked_media::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::list::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "list",
+      "definition": "A list entity associated with an event, including a calling list, Do Not Call list, or another list. The evidence does not specify one uniform relation to the list.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "his calling list",
+        "put me on the Do Not Call list",
+        "their list",
+        "some list",
+        "the call list"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from listing, which refers to a listing or listing-related event rather than a list entity."
+      ],
+      "evidence_context_ids": [
+        "edge:58bc77a1392d558c822ad4e00e8ad657",
+        "edge:6ea993a260125512a1cbbc98192dd2be",
+        "edge:ff1a9672a1ae57af80931f33db67b141",
+        "edge:1b4f97a1e0e35d9cbc2be763660bb951",
+        "edge:ba1f338bbf2653b78b4922d4fc30c1a8",
+        "edge:62ad8efa8ae05e3aafcbf06c26f5f228",
+        "edge:5189049f5b425738998b1ef0a4e463b8",
+        "edge:f162ee15dbb75b6ba515a29ce819977e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::list::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::listed as a course location option::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "listed as a course location option",
+      "definition": "An entity named as one of the location choices for taking a course.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Houston, DFW and San Antonio"
+      ],
+      "near_miss_distinctions": [
+        "Unlike listed_location, this specifically represents an offered course-location choice."
+      ],
+      "evidence_context_ids": [
+        "edge:ee3a2a07f1045467b9a5b6fedbd331a4",
+        "edge:34bcd739ba4854f5b4d1fbdbb38e3056"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::listed as a course location option::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::listed breed::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "listed breed",
+      "definition": "A breed entity included in a list associated with the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "pugs",
+        "boxers",
+        "Great Dane"
+      ],
+      "near_miss_distinctions": [
+        "Unlike listed_animals, this specifies the animal's breed."
+      ],
+      "evidence_context_ids": [
+        "edge:adf928bc614f5fd8b886aaaee9291505",
+        "edge:ce52404ef0b250c68e3a3b8e55340985",
+        "edge:4ac99d23e1765a14bf1481a735fa2927"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::listed breed::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::listed_address::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "listed_address",
+      "definition": "An address entity that is listed in connection with the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a listed address"
+      ],
+      "near_miss_distinctions": [
+        "Unlike listed_location, this specifically identifies an address, not a general place."
+      ],
+      "evidence_context_ids": [
+        "edge:19def1242c77529b965e998a30ee2c69"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::listed_address::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::listed_animals::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "listed_animals",
+      "definition": "Animal entities included in a listing associated with the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Bengal kittens that have been under their foster care"
+      ],
+      "near_miss_distinctions": [
+        "Unlike listed breed, this identifies animals rather than their breed."
+      ],
+      "evidence_context_ids": [
+        "edge:850461ff22fd5e7690d6074c2b769f6d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::listed_animals::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::listed_entity::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "listed_entity",
+      "definition": "An entity included in a listing associated with the event; the example is a named business and place.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Treasure Enterprise in Flint MI"
+      ],
+      "near_miss_distinctions": [
+        "Unlike the more specific listed_* labels, this label does not specify the kind of entity."
+      ],
+      "evidence_context_ids": [
+        "edge:89410f1b34f55a54a551f2b34ef73e71"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::listed_entity::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::listed_for::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "listed_for",
+      "definition": "An entity or attribute presented as listed for or associated with a business; observed examples are a phone number, physical address, and website.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Datamax has a phone number",
+        "Datamax has a physical address",
+        "Datamax has a listed website"
+      ],
+      "near_miss_distinctions": [
+        "Unlike listed_on, this evidence associates listed details with a business without specifying the platform or document where they appear."
+      ],
+      "evidence_context_ids": [
+        "edge:aa3a177df5335b3786ccf6e61f621523",
+        "edge:a45da8fb23fe5575afd4332d72d8c547",
+        "edge:190df3dd51fa5453be4eaa50bcae3e9e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::listed_for::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::listed_item::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "listed_item",
+      "definition": "An item entity referred to as being listed in connection with the event; the available excerpt does not identify the item.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "its listed"
+      ],
+      "near_miss_distinctions": [
+        "Unlike the specific listed_* labels, the item type is not recoverable from this example."
+      ],
+      "evidence_context_ids": [
+        "edge:339feaff1ae25690aaeb6169547c4f71"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::listed_item::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::listed_legal_material::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "listed_legal_material",
+      "definition": "Legal material referenced or included in a listing associated with the event, here a state law and revised statutes.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the Colorado law and the revised statutes as they relate to the solicitation"
+      ],
+      "near_miss_distinctions": [
+        "Unlike listed_entity, this is specifically legal material."
+      ],
+      "evidence_context_ids": [
+        "edge:0b0a173b448757cd98294edbf0147203"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::listed_legal_material::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::listed_location::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "listed_location",
+      "definition": "A geographic location entity given as a listed location associated with an event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "City: Norfolk",
+        "State: Nc; City: charloote Zipcode: 28273"
+      ],
+      "near_miss_distinctions": [
+        "Unlike location_option, the examples do not establish that the location is one of several choices."
+      ],
+      "evidence_context_ids": [
+        "edge:fda0939ea24a5c878f7856e2bc4fe2bf",
+        "edge:bcb6f97fdd1d5b7e83f35f484664f769"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::listed_location::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::listed_number::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "listed_number",
+      "definition": "A number entity presented as listed in connection with the event; the example is a telephone number.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "402-347-8123"
+      ],
+      "near_miss_distinctions": [
+        "Unlike listed_phone_number, the label itself does not restrict the number to a phone number, although the observed example is one."
+      ],
+      "evidence_context_ids": [
+        "edge:f96e83a454f757429e05b061d44cf1c8"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::listed_number::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::listed_on::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "listed_on",
+      "definition": "An entity that carries or displays listed information; the observed entity is a website bearing a phone number.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the phone number on the website"
+      ],
+      "near_miss_distinctions": [
+        "Unlike listed_for, this identifies where information appears."
+      ],
+      "evidence_context_ids": [
+        "edge:2e823d2ea77958878fd1a40db53e75f0"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::listed_on::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::listed_organization::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "listed_organization",
+      "definition": "An organization entity identified in association with a listing or location in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the location of superior shippers"
+      ],
+      "near_miss_distinctions": [
+        "Unlike listed_location, the argument is an organization rather than the location itself."
+      ],
+      "evidence_context_ids": [
+        "edge:d25d4c395edb51d7a7dfddd34fee98be"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::listed_organization::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::listed_person::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "listed_person",
+      "definition": "A person entity whose phone number is on a list, as in the observed Do Not Call list example.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "My cell phone number is on the National Do Not Call list."
+      ],
+      "near_miss_distinctions": [
+        "Unlike listed_phone_number, this label identifies the person rather than the number."
+      ],
+      "evidence_context_ids": [
+        "edge:0a32af626659545592cd736bdb798999"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::listed_person::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::listed_phone_number::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "listed_phone_number",
+      "definition": "A phone-number entity identified as listed in a document or other event context.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the listed phone number on the document",
+        "only a phone number (877) 770-3555"
+      ],
+      "near_miss_distinctions": [
+        "Unlike listed_number, this explicitly specifies a phone number."
+      ],
+      "evidence_context_ids": [
+        "edge:87be46fa67ec5e25a0810885755efa64",
+        "edge:b64c8c8fafab5b7e8a7866d621164202"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::listed_phone_number::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::listed_school::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "listed_school",
+      "definition": "A school entity associated with a person's education in the event context.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "studied at San Francisco State Univ."
+      ],
+      "near_miss_distinctions": [
+        "Unlike listed_location, this identifies an educational institution in the role of school, not merely a place."
+      ],
+      "evidence_context_ids": [
+        "edge:8b7c090c121c56d49352f294e3338c3e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::listed_school::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::listed_services::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "listed_services",
+      "definition": "Services included in a listing associated with the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Affordable, effective search engine optimization - pinging services, directory submission, back-linking, etc."
+      ],
+      "near_miss_distinctions": [
+        "Unlike listed_item, the observed entities are services."
+      ],
+      "evidence_context_ids": [
+        "edge:8181157c5f7351ec91f8e7740da29852"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::listed_services::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::listed_vehicle::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "listed_vehicle",
+      "definition": "A vehicle entity associated with a listing or vehicle-related event; observed examples include a truck sale and a Toyota van.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "scam truck sale",
+        "a 2014 Toyota Sienna van"
+      ],
+      "near_miss_distinctions": [
+        "Unlike listed_item, this is specifically a vehicle; the examples do not establish whether the vehicle itself or its sale is listed in every case."
+      ],
+      "evidence_context_ids": [
+        "edge:71cade385432557d959379a9039180ec",
+        "edge:cc53364a1bb65828877f51403ed0e2da"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::listed_vehicle::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::listener::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "listener",
+      "definition": "An entity that receives, is addressed by, or participates as the hearer in a communication or call event. Examples vary from an explicit addressee to a party reached by phone or a recording addressed to a caller.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I mentioned to my husband",
+        "I heard from them",
+        "Recording stated your party is not available.",
+        "he hung up on her",
+        "a recording came on about magazine subscriptions",
+        "told them",
+        "I called the person and they said",
+        "When I called them back"
+      ],
+      "near_miss_distinctions": [
+        "The evidence spans direct speech, phone interlocutors, and recorded messages, so it does not support a narrower single communication subtype."
+      ],
+      "evidence_context_ids": [
+        "edge:8f0deb8dad96564faaf7daed3bc8afaa",
+        "edge:9206ee68517d57fea4dd7a7eb46436ee",
+        "edge:6cbb582431d25281a556132be4a9d440",
+        "edge:7dc22f35c957549a931b145e419dac06",
+        "edge:812ed5a513f751abac068fc55623047e",
+        "edge:c0e2a6ab10015201bf9929d214a5e487",
+        "edge:f3bc5f5ffba751acb82bd34666cf7097",
+        "edge:4c280f81a7ca564bba742726ba8cd2b3"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::listener::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::listening_number::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "listening_number",
+      "definition": "A number entity used to access or listen to a voice message.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Click here: 13608424004 to listen to full voice message."
+      ],
+      "near_miss_distinctions": [
+        "Unlike listed_phone_number, the number is specifically associated with listening to a message."
+      ],
+      "evidence_context_ids": [
+        "edge:378e4c598fdc5eb2a786655da7c24ae0"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::listening_number::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::listing-location::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "listing-location",
+      "definition": "A location entity associated with a listing, as in a place where something is listed.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "listed in West Bloomfield"
+      ],
+      "near_miss_distinctions": [
+        "Distinct raw label from listing_location; the observed example specifically describes where something is listed."
+      ],
+      "evidence_context_ids": [
+        "edge:4c6a0ef051175ce9a919524701c6cbf8"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::listing-location::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::listing::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "listing",
+      "definition": "A listing entity or listing-related object involved in an event, such as a rental or job listing, an advertisement for a listing, or a listing that is taken down. The examples do not resolve whether the role consistently denotes the listing itself or its subject.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "A rental listing was posted",
+        "an ad on Craig's List for a listing",
+        "take this listing down",
+        "a job"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from list, which denotes a collection; listing here is an individual advertised or posted entry."
+      ],
+      "evidence_context_ids": [
+        "edge:e9f81ceefe9c5a01b606517be2a5dd53",
+        "edge:b432f8cb4e5958e185361c7dda9302d8",
+        "edge:3ba2d99fa79a5d7aa00c9f40a8eae457",
+        "edge:52f62528472a5318b6eaf53c4915ded8",
+        "edge:1e96d1e7440f59578ecf65d3be30af59"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::listing::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::listing_authority::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "listing_authority",
+      "definition": "An entity understood as the authority or source responsible for a list or listing; the example refers to the BBB list but does not make the authority relation explicit.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the BBB list"
+      ],
+      "near_miss_distinctions": [
+        "Unlike listing_site, the evidence does not identify a website; the intended authority role is uncertain from the excerpt."
+      ],
+      "evidence_context_ids": [
+        "edge:2b05e9f80ce25f1cbb60ac279f1ec3bb"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::listing_authority::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::listing_location::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "listing_location",
+      "definition": "A location entity associated with a listing or a listed entity. Examples include a business's base location and a company described as Philippines-listed, leaving the precise location relation ambiguous.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "based out of Calgary",
+        "a Philippines listed company"
+      ],
+      "near_miss_distinctions": [
+        "Unlike listed_location, the evidence connects the location to a listing or listed entity, but does not establish a single consistent relation."
+      ],
+      "evidence_context_ids": [
+        "edge:2df24e62c9405feebd90934976bd1bde",
+        "edge:1be8be4af7cc5273ad1f7a99519de152"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::listing_location::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::listing_site::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "listing_site",
+      "definition": "A website or site on which an entity or information is listed.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "listed on their site"
+      ],
+      "near_miss_distinctions": [
+        "Unlike listing_authority, this identifies the site where listing occurs rather than the entity's authority."
+      ],
+      "evidence_context_ids": [
+        "edge:557d3241cf5b56018e8129a990221d90"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::listing_site::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::loan::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "loan",
+      "definition": "A loan entity associated with a loan-related event, including a loan being obtained, owed, referenced by identifier, or described by amount or type. The examples cover multiple loan contexts and do not establish one narrower participant function.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "it starts on the 10th of each month",
+        "I never got a loan",
+        "Loan 14197",
+        "$2000 loan",
+        "any loan",
+        "dollars(loan)",
+        "$4000 loan",
+        "a $12,955 student loan"
+      ],
+      "near_miss_distinctions": [
+        "Unlike loan_identifier, loan_source, and loan_subject, this label does not specify a particular relation of the entity to the loan."
+      ],
+      "evidence_context_ids": [
+        "edge:0d9bef4a36255d8eb36253981d6a25d5",
+        "edge:b28b151936255c9cacbf71dc0d323108",
+        "edge:a0a27307375d5e39b7a9202bc5821fe4",
+        "edge:2dfcfeeda46b5b5ba46e6f7aa6b7be39",
+        "edge:0d7df55d0133534b974d127b87cf1442",
+        "edge:971fe186c4295aae9bfd1b6403bc4c8f",
+        "edge:6291adf2d9d552079d989f6471d4a4ca",
+        "edge:86395a9eedfa575a8212fd935f502a91"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::loan::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::loan_denied::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "loan_denied",
+      "definition": "A loan entity described as not having been obtained or received from an entity in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I never got a loan with them"
+      ],
+      "near_miss_distinctions": [
+        "Unlike loan, this label is specifically associated with non-receipt or denial; the excerpt does not establish which."
+      ],
+      "evidence_context_ids": [
+        "edge:4e1eb785fec15801a19c503e307b5549"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::loan_denied::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::loan_identifier::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "loan_identifier",
+      "definition": "An identifier entity used to refer to a particular loan.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "loan # SL22142779"
+      ],
+      "near_miss_distinctions": [
+        "Unlike loan, this is the loan's identifying code rather than the loan itself."
+      ],
+      "evidence_context_ids": [
+        "edge:53a68955de2c5e7aa6f0fa27b7d12679"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::loan_identifier::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::loan_source::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "loan_source",
+      "definition": "An entity named as the source or provider associated with a loan.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a Cashnet USA loan"
+      ],
+      "near_miss_distinctions": [
+        "Unlike loan, this identifies the named source associated with the loan, rather than the loan itself."
+      ],
+      "evidence_context_ids": [
+        "edge:a79fd36fd05758daa87b03d234aa249c"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::loan_source::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::loan_subject::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "loan_subject",
+      "definition": "The person or entity for whom a loan is being finalized or arranged.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "finalize a loan for me"
+      ],
+      "near_miss_distinctions": [
+        "Unlike loan_source, this identifies the intended beneficiary or applicant, not the provider."
+      ],
+      "evidence_context_ids": [
+        "edge:bed5a9cd954750fcb921e6607f78c59f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::loan_subject::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::located_at::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "located_at",
+      "definition": "A location entity associated with the event, given as the location of a business.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the location of another business."
+      ],
+      "near_miss_distinctions": [
+        "Unlike location, which can be a place where an event occurs, this excerpt specifically associates the place with a business."
+      ],
+      "evidence_context_ids": [
+        "edge:bae2612fe74a5784b9f1884226b77488"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::located_at::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::location or source::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "location or source",
+      "definition": "An entity that may be either the location or the source from which something in the event comes; the example identifies a car-rental place and does not disambiguate these readings.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "from a car rental place"
+      ],
+      "near_miss_distinctions": [
+        "Do not force a choice between location and source based on this single excerpt."
+      ],
+      "evidence_context_ids": [
+        "edge:1ccbe47453fc5783845769aea40a161d"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::location or source::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::location qualifier::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "location qualifier",
+      "definition": "A qualifying geographic descriptor associated with the event's location, illustrated by a nearby border.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "near border"
+      ],
+      "near_miss_distinctions": [
+        "Unlike location, this example provides a qualifier or relative detail rather than a clearly identified destination."
+      ],
+      "evidence_context_ids": [
+        "edge:c4abfd8613c457a3b008a02c30fcf474"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::location qualifier::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::location::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "location",
+      "definition": "A place entity associated with an event, including a destination, a place where an event occurs, or a place described as containing or being attached to something. The examples span these uses, so the label is kept general.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I went to Post Office",
+        "at my work",
+        "go to Customer Service and purchase",
+        "it is in Bhagyanagar, Auraangabad India",
+        "is in Germany?",
+        "Richmon is were they told her they were located",
+        "go to the mechanic's apartment to make the payment",
+        "attached to the door"
+      ],
+      "near_miss_distinctions": [
+        "More specific labels such as location_address, location_option, and location_threatened identify narrower location roles."
+      ],
+      "evidence_context_ids": [
+        "edge:93cf64c341cb59cca54a7a8e18a420c9",
+        "edge:75a2eafc54295ce4b2643589ebfe7b5f",
+        "edge:3a90dbe1b2cc51aa871b92bc612d351e",
+        "edge:7f4c2e82822d50a7a4b142834d9bfa6b",
+        "edge:6db7be8e507950afa5bec29ae15233f5",
+        "edge:a1daeae4577159d9ba2b83111bd14215",
+        "edge:a1a4c3ea173650f593f90ee5964bc89e",
+        "edge:03b63c3c8f6950f6b3287dc53fa7b9e9"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::location::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::location_address::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "location_address",
+      "definition": "An address entity provided or referenced as the location for an event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the address provided on the email"
+      ],
+      "near_miss_distinctions": [
+        "Unlike location, this specifically denotes an address rather than a general place."
+      ],
+      "evidence_context_ids": [
+        "edge:2ecc61d6ea3054708112cba6ec943e5e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::location_address::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::location_description::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "location_description",
+      "definition": "A description of a location associated with the event; the example gives a state.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "in Florida"
+      ],
+      "near_miss_distinctions": [
+        "Unlike location_address, this is a geographic description, not an address."
+      ],
+      "evidence_context_ids": [
+        "edge:66261f0e71865ad5b2df07c185f06882"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::location_description::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::location_discussed::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "location_discussed",
+      "definition": "A location entity that is discussed in the event's context, rather than necessarily being the event's own location.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the warehouse was in turkey"
+      ],
+      "near_miss_distinctions": [
+        "Unlike location, this label only establishes that a place is discussed; it does not establish where the event itself occurs."
+      ],
+      "evidence_context_ids": [
+        "edge:7ae02bb1ccf35f449691f0d0f45b627d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::location_discussed::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::location_for_first_step::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "location_for_first_step",
+      "definition": "The location entity intended for the first step of a sequence of actions.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "go to a branch"
+      ],
+      "near_miss_distinctions": [
+        "Unlike location_for_later_step, this is associated with the first rather than a subsequent step."
+      ],
+      "evidence_context_ids": [
+        "edge:b0918ee5fb3355dbac0c44c4c41b59f3"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::location_for_first_step::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::location_for_later_step::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "location_for_later_step",
+      "definition": "The location entity intended for a later step in a sequence of actions.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "go to a gas station"
+      ],
+      "near_miss_distinctions": [
+        "Unlike location_for_first_step, this is associated with a subsequent step."
+      ],
+      "evidence_context_ids": [
+        "edge:0a2eee4c90b85779bc7026be627cc19f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::location_for_later_step::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::location_mentioned::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "location_mentioned",
+      "definition": "A location entity mentioned in the event's context; the evidence does not establish that it is the event's own location.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "at her house"
+      ],
+      "near_miss_distinctions": [
+        "Unlike location, the label only asserts mention of the place."
+      ],
+      "evidence_context_ids": [
+        "edge:fa3206316c12510cbaff291a252b5ded"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::location_mentioned::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::location_of_complaints::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "location_of_complaints",
+      "definition": "A site or place entity where complaints are made or gathered.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a site where lots of people are complaining"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a general location, this specifically associates the place with complaints."
+      ],
+      "evidence_context_ids": [
+        "edge:419b7786db325745b9f804f9cd1d4c71"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::location_of_complaints::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::location_of_computer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "location_of_computer",
+      "definition": "A geographic location where a computer is situated.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "computer located in Georgia"
+      ],
+      "near_miss_distinctions": [
+        "Unlike location, this specifically locates a computer rather than the event generally."
+      ],
+      "evidence_context_ids": [
+        "edge:c914ceddfa4c557985e9d0470b500c53"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::location_of_computer::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::location_option::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "location_option",
+      "definition": "A location entity offered as one of the available choices for an event or activity.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "DFW",
+        "Houston"
+      ],
+      "near_miss_distinctions": [
+        "Unlike listed_location, this specifically denotes an available choice."
+      ],
+      "evidence_context_ids": [
+        "edge:84ec322ce061588aa9c7094ba8b21e44",
+        "edge:a65f66645fee50b48ebd9149290ffc79"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::location_option::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::location_or_device::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "location_or_device",
+      "definition": "An entity that may serve as the event's location or as a device used in it; the example is an ATM machine and does not settle which aspect is intended.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "my nearest atm machine"
+      ],
+      "near_miss_distinctions": [
+        "The evidence leaves location and device readings unresolved; do not force one."
+      ],
+      "evidence_context_ids": [
+        "edge:cb60c8fb88c35293b9699951047e59a5"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::location_or_device::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::location_or_medium::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "location_or_medium",
+      "definition": "An entity that functions as either the location or medium for an event; the observed website example does not distinguish these readings.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "on their website"
+      ],
+      "near_miss_distinctions": [
+        "Keep the ambiguity between a place/platform and a medium; the excerpt alone does not resolve it."
+      ],
+      "evidence_context_ids": [
+        "edge:c38a6fc6e6995150995ba785c3dd0472",
+        "edge:6b51293852175a9eb415e39383a2d3f3"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::location_or_medium::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::location_or_provider::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "location_or_provider",
+      "definition": "An entity that may be a location or a provider associated with the event; the example names a bridal business as the place/provider.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "at David's Bridal"
+      ],
+      "near_miss_distinctions": [
+        "The evidence does not distinguish whether the business is primarily a venue or a provider."
+      ],
+      "evidence_context_ids": [
+        "edge:03ac6f6812cf586fa34a029ec74958de"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::location_or_provider::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::location_or_retailer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "location_or_retailer",
+      "definition": "A retailer entity associated with an event as the place or retailer involved.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "at Walmart"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a general location, this specifically identifies a retailer, though the excerpt does not separate retailer from venue."
+      ],
+      "evidence_context_ids": [
+        "edge:2372146577c850f6ac51e3898c23395e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::location_or_retailer::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::location_threatened::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "location_threatened",
+      "definition": "A place entity threatened as the site of a possible future action; the example is the speaker's workplace.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "showing up at my job"
+      ],
+      "near_miss_distinctions": [
+        "Unlike location, this place is specifically associated with a threat or threatened action."
+      ],
+      "evidence_context_ids": [
+        "edge:627eb6ce5dcd511ca8de181a2bec515e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::location_threatened::Event>Entity"
+    }
+  ]
+}

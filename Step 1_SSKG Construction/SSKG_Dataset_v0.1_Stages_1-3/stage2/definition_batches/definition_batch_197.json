@@ -1,0 +1,1404 @@
+{
+  "definitions": [
+    {
+      "definition_id": "semantic_role::message::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "message",
+      "definition": "The message, message instance, or message-related entity associated with an event; the excerpted evidence does not establish a narrower role such as sender, recipient, or content.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "The voicemail said as follows:",
+        "the first email",
+        "I received this text today."
+      ],
+      "near_miss_distinctions": [
+        "Unlike message_sender or message_recipient, this label alone does not identify who sent or received the message.",
+        "Unlike message_content, it does not necessarily denote the text conveyed."
+      ],
+      "evidence_context_ids": [
+        "edge:c1789c0caa7b5aa5a5d66f54772513cd",
+        "edge:705dce3047ff5f8b9181f9f746a8aafb",
+        "edge:436e7a1a820756acbead28570e7dc4f4"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::message::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::message_attributed_to::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "message_attributed_to",
+      "definition": "The entity to which a message in the event is attributed, according to the available description.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the true electric power company message"
+      ],
+      "near_miss_distinctions": [
+        "Attribution does not by itself establish that the entity actually sent or authored the message."
+      ],
+      "evidence_context_ids": [
+        "edge:5ff06f6e8b615ec183d21d4b47e2bdb4"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::message_attributed_to::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::message_content::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "message_content",
+      "definition": "The content or information conveyed by a message associated with the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Order number was sent"
+      ],
+      "near_miss_distinctions": [
+        "The content is what the message conveys, not necessarily the message document or communication medium."
+      ],
+      "evidence_context_ids": [
+        "edge:233c8a4941fd510294ad397ce4950e74"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::message_content::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::message_document::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "message_document",
+      "definition": "A document or message artifact associated with the event; the one example frames it as a reply.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Here is the reply:"
+      ],
+      "near_miss_distinctions": [
+        "The evidence does not show whether this is specifically an email, letter, or other document."
+      ],
+      "evidence_context_ids": [
+        "edge:eb85b35891155369b60628191fee9728"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::message_document::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::message_forwarded::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "message_forwarded",
+      "definition": "A message that is forwarded in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I forwarded the E mail"
+      ],
+      "near_miss_distinctions": [
+        "This denotes the forwarded message, not necessarily its original sender or recipient."
+      ],
+      "evidence_context_ids": [
+        "edge:b378c623d1aa5f1a9755682033030b1b"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::message_forwarded::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::message_leaver::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "message_leaver",
+      "definition": "The message left or deposited in the event, such as a message left for someone.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I left a message"
+      ],
+      "near_miss_distinctions": [
+        "The excerpt supports the message as what was left, but does not identify the person who left it as the argument."
+      ],
+      "evidence_context_ids": [
+        "edge:f2204795a6d2510faad445ec24a9a09a"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::message_leaver::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::message_medium::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "message_medium",
+      "definition": "The communication medium through which a message is sent or associated with the event; the example refers to email.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "my emails"
+      ],
+      "near_miss_distinctions": [
+        "A medium is the channel or format, rather than the message's content or a particular sender."
+      ],
+      "evidence_context_ids": [
+        "edge:bf2176c146665b62b29746434098a808"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::message_medium::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::message_perceived_as_cut_off::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "message_perceived_as_cut_off",
+      "definition": "A message or communication perceived in the event as though it had been cut off.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "conveniently sounded as though it has been cut off"
+      ],
+      "near_miss_distinctions": [
+        "The label reflects a perception or appearance of cutoff, not confirmed termination of the communication."
+      ],
+      "evidence_context_ids": [
+        "edge:c183822725a052c7b9e10e2456f75262"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::message_perceived_as_cut_off::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::message_received::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "message_received",
+      "definition": "A message received in the event, including its referenced message instance.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "an email that said “Walmart Survey”"
+      ],
+      "near_miss_distinctions": [
+        "This concerns receipt of the message, not necessarily the identity of its sender or recipient."
+      ],
+      "evidence_context_ids": [
+        "edge:37b4bdb46c2356978204c0edbae0b1b7"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::message_received::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::message_recipient::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "message_recipient",
+      "definition": "The person or entity the message is directed to or intended for in the event; examples also include text messages associated with the recipient role.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "needing me to contact him back",
+        "my text messages"
+      ],
+      "near_miss_distinctions": [
+        "A recipient is the intended addressee, not the sender; the second excerpt alone is insufficient to identify the addressee precisely."
+      ],
+      "evidence_context_ids": [
+        "edge:414662ed23d452409e1e15fcda9c2f30",
+        "edge:ea0181b8f0595de081128c25bec2b175"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::message_recipient::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::message_replied_to::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "message_replied_to",
+      "definition": "The earlier message that is the target of a response in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "respond to the email"
+      ],
+      "near_miss_distinctions": [
+        "This is the message being answered, not the reply itself."
+      ],
+      "evidence_context_ids": [
+        "edge:63b2d6ec79ef5839a37b3ca2e0b23295"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::message_replied_to::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::message_sender::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "message_sender",
+      "definition": "The sender or person/entity responsible for sending or leaving a message in the event; the excerpts include messaging and leaving a message.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "They never message back",
+        "left a message",
+        "my messages"
+      ],
+      "near_miss_distinctions": [
+        "Unlike message_recipient, this identifies the sending side; the excerpts provide limited detail about whether all instances denote an explicit sender."
+      ],
+      "evidence_context_ids": [
+        "edge:968f3356999a55fab6602317b8875f12",
+        "edge:7b25d7e095695782a928ab4cde034c47",
+        "edge:35433d2fb6c05eedaa339c405884868b"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::message_sender::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::message_sender_without_reply::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "message_sender_without_reply",
+      "definition": "A sender associated with messages for which no reply is described or received; the single excerpt mentions messages but does not independently make the no-reply relation explicit.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "any of your messages"
+      ],
+      "near_miss_distinctions": [
+        "Unlike message_sender, the label implies a no-reply circumstance, though that implication is not clearly visible in the quoted evidence."
+      ],
+      "evidence_context_ids": [
+        "edge:60b6b58ebc21577a9c0772fd33ea70b5"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::message_sender_without_reply::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::message_source::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "message_source",
+      "definition": "The source or originating entity associated with a message, including an automated or recorded message as described in the evidence.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "saying they will contact you within 24 hours",
+        "This was the last transcribed voice mail from the number I listed above",
+        "The recorded message states",
+        "They were automated messages"
+      ],
+      "near_miss_distinctions": [
+        "The source may be represented by the message's stated or recorded origin; the excerpts do not uniformly distinguish source from speaker or channel."
+      ],
+      "evidence_context_ids": [
+        "edge:c2e6b3d6abf556c7a11abe4e82496911",
+        "edge:aacd83b2811d58ef9ae870202b178034",
+        "edge:15840f7b035c5b8cb8f1ee95dbe2e25b",
+        "edge:3d10799f06b15864a5c66f4115c8fcda",
+        "edge:111c9dff14f45ae7b958d2a615953484"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::message_source::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::message_source_number::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "message_source_number",
+      "definition": "A number associated with the source of messages in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "all from different numbers"
+      ],
+      "near_miss_distinctions": [
+        "This specifically concerns a source number, not necessarily the source person or organization."
+      ],
+      "evidence_context_ids": [
+        "edge:146902d541825449a55b24fd29159673"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::message_source_number::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::message_subject::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "message_subject",
+      "definition": "The topic or subject matter of a message in the event, including a subject expressed as a title or topic.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "This Shop is Unavailable",
+        "about a \"virus\""
+      ],
+      "near_miss_distinctions": [
+        "The subject is what the message is about, not necessarily its full content or its sender."
+      ],
+      "evidence_context_ids": [
+        "edge:c792a9fe8465566691b1feca0182d6e4",
+        "edge:6006d949ca8154609d4ca42dc8a5e4e2"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::message_subject::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::messages::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "messages",
+      "definition": "One or more messages associated with the event, including emails or messages from multiple numbers.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I have two separate messages about this from 2 separate numbers",
+        "the 2 emails"
+      ],
+      "near_miss_distinctions": [
+        "The plural label refers to the message instances collectively and does not specify sender, recipient, or content."
+      ],
+      "evidence_context_ids": [
+        "edge:567c62539f935860aa7c6730b9b4c2b9",
+        "edge:b00eb0d60c3d52ff9bafc295fdd10978"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::messages::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::method_1_requested::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "method_1_requested",
+      "definition": "The first method requested in the event; the observed example is PayPal.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "would ask for PayPal"
+      ],
+      "near_miss_distinctions": [
+        "The ordinal distinguishes this from method_2_requested; no broader method category is established."
+      ],
+      "evidence_context_ids": [
+        "edge:2b033d3002505fb2b58a12a3849a6af3"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::method_1_requested::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::method_2_requested::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "method_2_requested",
+      "definition": "The second method requested in the event; the observed example is a debit card.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "or a debit card"
+      ],
+      "near_miss_distinctions": [
+        "The ordinal distinguishes this from method_1_requested; the single example does not establish other possible methods."
+      ],
+      "evidence_context_ids": [
+        "edge:c13c3efd4de456d0a852d506e89c5dec"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::method_2_requested::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::method_not_requested::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "method_not_requested",
+      "definition": "A payment or transfer method described as not being requested in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "would never ask for Walmart to Walmart"
+      ],
+      "near_miss_distinctions": [
+        "This marks a method as not requested, unlike method_1_requested and method_2_requested, which are requested methods."
+      ],
+      "evidence_context_ids": [
+        "edge:7c0e899e2d5b5f68aaf37a67243ffef0"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::method_not_requested::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::missing_document::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "missing_document",
+      "definition": "A document that is absent, needed, or otherwise missing in the event; the example is proof of ownership.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "proof of ownership"
+      ],
+      "near_miss_distinctions": [
+        "This is specifically a document-like item, rather than missing general information or a physical item."
+      ],
+      "evidence_context_ids": [
+        "edge:5b4f839788e9506c9d508137d5fe3ca8"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::missing_document::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::missing_information::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "missing_information",
+      "definition": "Information absent from or unavailable in the event, such as a bank address.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "no address for the bank"
+      ],
+      "near_miss_distinctions": [
+        "Unlike missing_document, the example is an informational detail rather than a document."
+      ],
+      "evidence_context_ids": [
+        "edge:f4de03798f545a858b7eb49532f1c419"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::missing_information::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::missing_item::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "missing_item",
+      "definition": "A physical or countable item that is absent or missing in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the blanket",
+        "no tickets"
+      ],
+      "near_miss_distinctions": [
+        "The examples are objects or things, unlike missing_information, which concerns absent facts or details."
+      ],
+      "evidence_context_ids": [
+        "edge:61521e1c93bf520da6bfc26baefa1a69",
+        "edge:dcec2e5f8f31584bac092526cb28aab0"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::missing_item::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::mistaken_for::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "mistaken_for",
+      "definition": "An entity or thing that something in the event was confused with or taken to be; the excerpt names a local yellow page ad but leaves the mistaken identification context unclear.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "for the local yellow page ad"
+      ],
+      "near_miss_distinctions": [
+        "The evidence does not specify the thing doing the mistaking or the exact direction of the confusion."
+      ],
+      "evidence_context_ids": [
+        "edge:84fbc3df26605e9b8f70cc399bed93e6"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::mistaken_for::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::mistakenly_identified_company::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "mistakenly_identified_company",
+      "definition": "A company or identity that is mistakenly believed to be the speaker or another party in the event; the excerpt only indicates that everyone thinks they are the speaker.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "everyone thinks they are me"
+      ],
+      "near_miss_distinctions": [
+        "The label specifically concerns mistaken company identification, but the excerpt does not clearly identify the company entity itself."
+      ],
+      "evidence_context_ids": [
+        "edge:61d7908f2dd65b43966124d5b3fde8b8"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::mistakenly_identified_company::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::monetary_prize::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "monetary_prize",
+      "definition": "A monetary prize associated with the event, including its stated amount.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a 3.5 Million US Dollar secondary prize"
+      ],
+      "near_miss_distinctions": [
+        "This is a prize amount, not money generally involved, received, or lost in an event."
+      ],
+      "evidence_context_ids": [
+        "edge:d2726f698f645ef5836a96baa280206f"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::monetary_prize::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::money::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "money",
+      "definition": "Money or monetary value involved in the event, without a more specific role necessarily indicated by the label.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "some money from it",
+        "the money",
+        "save your money",
+        "over 400 dollars worth"
+      ],
+      "near_miss_distinctions": [
+        "Unlike specialized labels such as money_lost or money_received, this label does not by itself specify what happened to the money."
+      ],
+      "evidence_context_ids": [
+        "edge:4fc5b83d8678545888d2f9cfd752b517",
+        "edge:19488cf497135f23a73602c423b14f79",
+        "edge:b9cdfc77328c5e88935e52b78e892b20",
+        "edge:4cb0020414ca5277908fd4276be9052c",
+        "edge:a55d6e2bc10b5613b0939d9b82352982",
+        "edge:9b33792635455a51a87f6708f8abb8c5",
+        "edge:f685c3c22d83595fb2561c751277784e",
+        "edge:6d62050f3665501188e46b5e4967895e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::money::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::money_discussed::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "money_discussed",
+      "definition": "Money that is discussed or referred to in the event, including money someone proposes to send or collect.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "in order to collect it",
+        "send you money in order to collect it"
+      ],
+      "near_miss_distinctions": [
+        "Discussion does not establish that the money was actually transferred, received, or lost."
+      ],
+      "evidence_context_ids": [
+        "edge:95fb3e6d09b8597b85e308b470e92e8e",
+        "edge:1871e66c53c45b2fa3f502666a4c7269"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::money_discussed::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::money_lost::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "money_lost",
+      "definition": "Money described as lost by a participant in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "all my money"
+      ],
+      "near_miss_distinctions": [
+        "The excerpt names the money but does not itself express the loss, so the narrower role is supported mainly by the raw label."
+      ],
+      "evidence_context_ids": [
+        "edge:6b5ab55746bf5d4182f78f2278454a79"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::money_lost::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::money_not_requested::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "money_not_requested",
+      "definition": "Money that is explicitly not requested in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they did not ask for money"
+      ],
+      "near_miss_distinctions": [
+        "This concerns the absence of a request, not whether money was paid, received, or lost."
+      ],
+      "evidence_context_ids": [
+        "edge:7cefdf3ec1cf5aefabf34f171d3ed5eb"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::money_not_requested::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::money_not_returned::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "money_not_returned",
+      "definition": "Money that has not been returned in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "my money back"
+      ],
+      "near_miss_distinctions": [
+        "The example mentions wanting money back but does not independently establish whether repayment was actually withheld."
+      ],
+      "evidence_context_ids": [
+        "edge:b127ab3f22fa5719ba4af3dabb1477dd"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::money_not_returned::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::money_of_unknown_location::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "money_of_unknown_location",
+      "definition": "Money whose location is unknown or being sought in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "where our money is"
+      ],
+      "near_miss_distinctions": [
+        "This concerns uncertainty about where money is, rather than the amount lost or the person receiving it."
+      ],
+      "evidence_context_ids": [
+        "edge:266e31931f1c5b09bfe8e9e0997b3492"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::money_of_unknown_location::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::money_order_source::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "money_order_source",
+      "definition": "The source or place from which money orders in the event originate.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "blank money orders from post office"
+      ],
+      "near_miss_distinctions": [
+        "This identifies a source of money orders, not necessarily the source of money in a broader transfer."
+      ],
+      "evidence_context_ids": [
+        "edge:9ede77d5315054209ae685349f480b85"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::money_order_source::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::money_received::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "money_received",
+      "definition": "Money received in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "all the money"
+      ],
+      "near_miss_distinctions": [
+        "The excerpt itself only names the money; the received status is not explicit in the quote."
+      ],
+      "evidence_context_ids": [
+        "edge:205a4773e0ea5fbfb506968b0650c5ec"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::money_received::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::money_recipient::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "money_recipient",
+      "definition": "The person or entity who receives or is to receive money in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "my money back"
+      ],
+      "near_miss_distinctions": [
+        "A recipient is the intended beneficiary of money, not necessarily the person who sends it; the excerpt alone does not settle whether receipt occurred."
+      ],
+      "evidence_context_ids": [
+        "edge:1ac05f41ff0257f19cb37886226e55a7"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::money_recipient::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::money_remitted::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "money_remitted",
+      "definition": "Money described as remitted in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "your money remitted"
+      ],
+      "near_miss_distinctions": [
+        "The evidence does not identify the remitter, recipient, or whether the remittance was completed."
+      ],
+      "evidence_context_ids": [
+        "edge:99c85ad28852536fada368b00720f3aa"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::money_remitted::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::money_taken::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "money_taken",
+      "definition": "Money that is taken or proposed to be taken in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "take the money"
+      ],
+      "near_miss_distinctions": [
+        "Taking money is distinct from receiving it as an intended beneficiary or losing it; the excerpt does not establish completion."
+      ],
+      "evidence_context_ids": [
+        "edge:a9cbe3c212e2586a9cf972ae5d4f1286"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::money_taken::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::money_to_be_recovered::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "money_to_be_recovered",
+      "definition": "Money that is intended to be recovered or obtained back in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "get all my money back"
+      ],
+      "near_miss_distinctions": [
+        "This expresses a recovery goal, not proof that the money was recovered."
+      ],
+      "evidence_context_ids": [
+        "edge:be0520f7c8ec502895253a28558246a4"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::money_to_be_recovered::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::money_wanted_back::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "money_wanted_back",
+      "definition": "Money that a participant wants returned to them in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "my money back"
+      ],
+      "near_miss_distinctions": [
+        "This marks a desire for return, whereas money_not_returned describes a non-return outcome and money_to_be_recovered a recovery goal."
+      ],
+      "evidence_context_ids": [
+        "edge:b329f3da94af52379fdfc87ef6a6d009"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::money_wanted_back::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::mortgage::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "mortgage",
+      "definition": "A mortgage associated with the event or participant.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I have a mortgage"
+      ],
+      "near_miss_distinctions": [
+        "The evidence only establishes mention or possession of a mortgage, not a mortgage transaction or its terms."
+      ],
+      "evidence_context_ids": [
+        "edge:2d7e05a6d4a95048be400eb5a2171dac"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::mortgage::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::name reportedly used::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "name reportedly used",
+      "definition": "A name reported as having been used in connection with the event; the evidence indicates use of the speaker's name but gives little further context.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "with my name"
+      ],
+      "near_miss_distinctions": [
+        "The label is about a reportedly used name and does not by itself identify who used it or in what manner."
+      ],
+      "evidence_context_ids": [
+        "edge:cde810b02b405bf6b0b4f0fd40f133a6"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::name reportedly used::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::name searched::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "name searched",
+      "definition": "A name used as the search term or target in a search associated with the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "by that name"
+      ],
+      "near_miss_distinctions": [
+        "This concerns searching using a name; it does not necessarily identify who owns the name or who performed the search."
+      ],
+      "evidence_context_ids": [
+        "edge:075a67a0b84f5c27825275e8399d354a",
+        "edge:30bcb2c1567453c1a774982d827f0957"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::name searched::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::name_displayed_with_transaction::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "name_displayed_with_transaction",
+      "definition": "A name shown in association with a transaction in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "with their name"
+      ],
+      "near_miss_distinctions": [
+        "The label concerns a name displayed alongside a transaction, not necessarily the person who performed it."
+      ],
+      "evidence_context_ids": [
+        "edge:3374b27338db55288d760c1108fce62d"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::name_displayed_with_transaction::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::name_given::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "name_given",
+      "definition": "A name provided or stated during the event, including a name identified as belonging to someone or a different name supplied.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "her name is David Brown",
+        "I gave a different name"
+      ],
+      "near_miss_distinctions": [
+        "Giving a name does not establish whether it is the speaker's true name or a name used deceptively."
+      ],
+      "evidence_context_ids": [
+        "edge:79967aec41d35a95a29e4a8e3d0556a9",
+        "edge:81fa1112d64f5e058a574cd2a3f24621"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::name_given::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::name_owner::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "name_owner",
+      "definition": "The person whose name is used or referred to in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "used my name"
+      ],
+      "near_miss_distinctions": [
+        "This identifies the name's owner, not necessarily the person who used the name."
+      ],
+      "evidence_context_ids": [
+        "edge:6fadaf1452cc505fa199d9a74d8afd92"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::name_owner::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::name_presented::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "name_presented",
+      "definition": "A name presented or stated in the event; the excerpt supplies a personal name without further context.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Amanda Long"
+      ],
+      "near_miss_distinctions": [
+        "The evidence does not establish whether the name was given, displayed, or used in some other way."
+      ],
+      "evidence_context_ids": [
+        "edge:c386aa5568a753fa9edaf66cbc66ee5f"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::name_presented::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::name_provided::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "name_provided",
+      "definition": "A name supplied or provided in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Linda Gomez",
+        "James Wilson."
+      ],
+      "near_miss_distinctions": [
+        "The examples provide names but do not establish who supplied them or whether they are accurate."
+      ],
+      "evidence_context_ids": [
+        "edge:9c72e2a4f23e5dccb673484e26645a9b",
+        "edge:9f8fd7fe4fca5a4c9240387187c05240"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::name_provided::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::name_reference::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "name_reference",
+      "definition": "A name used as a reference to identify or refer to an entity in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "by their name"
+      ],
+      "near_miss_distinctions": [
+        "Mentioning or referring to an entity by name does not necessarily mean the name was searched or newly provided."
+      ],
+      "evidence_context_ids": [
+        "edge:bf1da61a45b45f9dbf07960d88314888"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::name_reference::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::name_searched::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "name_searched",
+      "definition": "A person's name that is searched or looked up in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "she looked up my name"
+      ],
+      "near_miss_distinctions": [
+        "This is a name that is the object of a search, unlike name searched evidence that may merely mention a name used as a query."
+      ],
+      "evidence_context_ids": [
+        "edge:066a31e2578a543395bb9ac7e7b53472"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::name_searched::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::name_shown::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "name_shown",
+      "definition": "A name that is displayed or shown in the event, including a changed or substituted displayed name.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the name changed to Anthony Anderson instead of Kenzie Anderson"
+      ],
+      "near_miss_distinctions": [
+        "This concerns a name displayed to someone, not necessarily one spoken, supplied, or searched."
+      ],
+      "evidence_context_ids": [
+        "edge:3b22d0a977795c98b381e0c5283fbd94"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::name_shown::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::name_used::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "name_used",
+      "definition": "A name or named entity used in connection with the event, including organization, agency, and company names.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Alberta Economic",
+        "Touchdown",
+        "Backpack United",
+        "Government of Alberta",
+        "the FTC",
+        "Attorney General",
+        "using the company name of Freedom Plus Lending",
+        "this time it was Alberta Better Business Bureau"
+      ],
+      "near_miss_distinctions": [
+        "The evidence includes many kinds of names and does not consistently specify whether they were spoken, displayed, or used for identification."
+      ],
+      "evidence_context_ids": [
+        "edge:e3a1f9f60c915902a8c41c948e93be7b",
+        "edge:6f1762f31a5951c5b6fab82a7156ad26",
+        "edge:c5cc45fa088a562fa11057bfa7adb10b",
+        "edge:e2c5328292915f8d8e08253b7d06225e",
+        "edge:a2f6f61417bd5bbba4b2eaf94be17193",
+        "edge:bd981c60a9445329b33e81174684b8cc",
+        "edge:e280dcac206754dfb60c02b8c6b82150",
+        "edge:e946c60870a2543585f801d5d8580aaa"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::name_used::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::named_animal::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "named_animal",
+      "definition": "An animal that is named in the event, or the animal-name entity associated with the naming.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "My wife named her jenny"
+      ],
+      "near_miss_distinctions": [
+        "The excerpt may identify the name given rather than the animal itself; the precise argument is not clear."
+      ],
+      "evidence_context_ids": [
+        "edge:31725eac3f1f5cc58c9232cebd7ffced"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::named_animal::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::named_bank::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "named_bank",
+      "definition": "A bank identified or named in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "backed by PNC Bank",
+        "Fifth Third Bank , Lexington, Ky"
+      ],
+      "near_miss_distinctions": [
+        "This is a bank entity, not necessarily the entity that performed a particular transaction unless the context establishes that."
+      ],
+      "evidence_context_ids": [
+        "edge:3c5b5411df8e53d7beaf9217d4e50003",
+        "edge:1049a3b86653549c88a0f19511496613"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::named_bank::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::named_billed_entity::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "named_billed_entity",
+      "definition": "The entity named on or associated with a bill in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a bill with Check n go"
+      ],
+      "near_miss_distinctions": [
+        "The example indicates an entity on a bill but does not establish whether it is the biller, payee, or another named party."
+      ],
+      "evidence_context_ids": [
+        "edge:2b366f81e1725cbaba74375fb336d7b7"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::named_billed_entity::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::named_claims_department_director::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "named_claims_department_director",
+      "definition": "A person identified as the claims department director in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "John Delaney, claims dept director"
+      ],
+      "near_miss_distinctions": [
+        "The role is specifically a named claims-department director, not merely any company representative."
+      ],
+      "evidence_context_ids": [
+        "edge:614d0a063e725a5b9678d2ba2d5e72b2"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::named_claims_department_director::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::named_company::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "named_company",
+      "definition": "A company identified or named in the event, including a company discussed as an employer, counterparty, or other organization.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the company accidentally paid me all of the money",
+        "If they are such a \"Big Company\" why hire individuals out of state",
+        "the company that I was going to be shooting for",
+        "Bud Light are currently seeking to employ",
+        "he said capital one"
+      ],
+      "near_miss_distinctions": [
+        "The label identifies a company mentioned in the event; it does not by itself specify its role in the transaction or narrative."
+      ],
+      "evidence_context_ids": [
+        "edge:13afcbf060035823862b1aaeb0a52ac2",
+        "edge:b1b45e1794e9546b96c2a94979f2baf9",
+        "edge:aae59c719ee2578b9ea8def961b09480",
+        "edge:2eb022733b135b66a808b3d4b75fb29a",
+        "edge:09af28ebddc953389df0569fa89d0ae2"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::named_company::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::named_current_creditor::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "named_current_creditor",
+      "definition": "An entity identified as the current creditor in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "has AMS Litigations as the Current Creditor"
+      ],
+      "near_miss_distinctions": [
+        "This is specifically the current creditor, not necessarily the original creditor or any named company."
+      ],
+      "evidence_context_ids": [
+        "edge:47d3e5604bd35e8186f9eb85452aff37"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::named_current_creditor::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::named_endorser::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "named_endorser",
+      "definition": "A person identified as endorsing a product in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "products were endorsed by Kate Middleton and Dr Oz."
+      ],
+      "near_miss_distinctions": [
+        "This denotes the claimed endorser, not the product or the entity making the endorsement claim."
+      ],
+      "evidence_context_ids": [
+        "edge:3ac8e9c4abfa561cb397300513d6085c",
+        "edge:94afc356fa85597693a10dff77f7fc46"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::named_endorser::Event>Entity"
+    }
+  ]
+}

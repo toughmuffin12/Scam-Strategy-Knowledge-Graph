@@ -1,0 +1,1258 @@
+{
+  "definitions": [
+    {
+      "definition_id": "event_type::resume_submission::",
+      "semantic_class": "event_type",
+      "raw_label": "resume_submission",
+      "definition": "An actor sends or submits their résumé to a person or job posting, potentially with referral information. The instances describe completed submissions.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“I sent my resume stating that Wendy referred me.”",
+        "“I sent my resume to a jobs posting”"
+      ],
+      "near_miss_distinctions": [
+        "Not merely viewing or discussing a résumé; the observed event involves sending it."
+      ],
+      "evidence_context_ids": [
+        "event:6de61e68887e530d9d75d4450cdeb959",
+        "event:a1ce5d0d25ca5588a11370027e60726b"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::resume_submission::"
+    },
+    {
+      "definition_id": "event_type::resume_viewing::",
+      "semantic_class": "event_type",
+      "raw_label": "resume_viewing",
+      "definition": "A purported instance of someone viewing a résumé online. In this context it is only the content of a speaker's assertion, not an independently established viewing.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“I saw your resume online”"
+      ],
+      "near_miss_distinctions": [
+        "The label is attached to the alleged viewing itself; the related resume_viewing_claim records the communication of that assertion."
+      ],
+      "evidence_context_ids": [
+        "event:0b44d61cd6bf51268cd84fc2c3ac4342"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::resume_viewing::"
+    },
+    {
+      "definition_id": "event_type::resume_viewing_claim::",
+      "semantic_class": "event_type",
+      "raw_label": "resume_viewing_claim",
+      "definition": "A speaker communicates a claim that they viewed another person's résumé online; the claim need not be verified as true.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Sarah says, “I saw your resume online”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike resume_viewing, this label specifically represents the communicated claim rather than treating the viewing as established."
+      ],
+      "evidence_context_ids": [
+        "event:a62ab2e23c7b5b5d9ed7f014210fa2e4"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::resume_viewing_claim::"
+    },
+    {
+      "definition_id": "event_type::retailer limitation::",
+      "semantic_class": "event_type",
+      "raw_label": "retailer limitation",
+      "definition": "A retailer limits the amount it will provide in a transaction; the example is a stated maximum below the requested amount.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“They would only do $2k”"
+      ],
+      "near_miss_distinctions": [
+        "This concerns a limit on the amount offered, not information identifying retailers."
+      ],
+      "evidence_context_ids": [
+        "event:8fbb2940a14d51a19903b400a848abde"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::retailer limitation::"
+    },
+    {
+      "definition_id": "event_type::retailer_information::",
+      "semantic_class": "event_type",
+      "raw_label": "retailer_information",
+      "definition": "An actor offers to identify retailers where a recipient may purchase a specified gift card; the actual retailer names are not given in the instance.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“Offers names of the retailers where you may purchase the card for $360.00.”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a retailer limitation, this is an offer of purchase-location information, not a limit on an amount provided."
+      ],
+      "evidence_context_ids": [
+        "event:5c6e4d0f14015685b4d5169c0fb87a45"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::retailer_information::"
+    },
+    {
+      "definition_id": "event_type::retain_money::",
+      "semantic_class": "event_type",
+      "raw_label": "retain_money",
+      "definition": "A proposed, instructed, or intended act of keeping a sum of money, whether or not the keeping actually occurs. The examples include a cancellation fee, payment for work, and an assignment amount.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“they would keep my $300 as a cancellation fee”",
+        "“keep $400 for my work”",
+        "“I keep 400.00”"
+      ],
+      "near_miss_distinctions": [
+        "The instances do not consistently assert completed retention; distinguish an intention or instruction from an accomplished act."
+      ],
+      "evidence_context_ids": [
+        "event:b00c7fbff2655525ba60ecd3b4853647",
+        "event:ec1e9cf47fbc5b55a68f0c1856500111",
+        "event:f680cf857bde56989137ebfbe395e720"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::retain_money::"
+    },
+    {
+      "definition_id": "event_type::retaining_money::",
+      "semantic_class": "event_type",
+      "raw_label": "retaining_money",
+      "definition": "A contemplated act of keeping money, here described as part of another person's hope rather than as an action that occurred.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“I would ‘keep’ one months of rent”"
+      ],
+      "near_miss_distinctions": [
+        "The example is prospective or hypothetical, not evidence of completed retention."
+      ],
+      "evidence_context_ids": [
+        "event:618f5a73d36059afa4a102dbe10572ba"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::retaining_money::"
+    },
+    {
+      "definition_id": "event_type::retention::",
+      "semantic_class": "event_type",
+      "raw_label": "retention",
+      "definition": "Keeping or continuing to hold something, including documents, messages, or money. The instances include intentions, instructions, and a statement of keeping money, so actual completion is not uniform.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“I will retain them”",
+        "“I keep the 185”",
+        "“keep $175 for payment”"
+      ],
+      "near_miss_distinctions": [
+        "The retained item varies across instances; do not narrow this label to money or documents alone. Some examples report plans or instructions rather than completed retention."
+      ],
+      "evidence_context_ids": [
+        "event:4b442e14fbe1599ea4ae7ea595c4c94f",
+        "event:d576a90233c9532b8ead523a12165c9e",
+        "event:13c399e8d9eb5c06827c15b8b745bb58",
+        "event:97a4837d148354f0829713e52d550277",
+        "event:412de271821455188e0b3b435f1ff468"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::retention::"
+    },
+    {
+      "definition_id": "event_type::retention_of_cards::",
+      "semantic_class": "event_type",
+      "raw_label": "retention_of_cards",
+      "definition": "An instructed or planned act of keeping cards for a later assignment; the instance does not establish that they were kept.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“I was to keep the cards for next assignment.”"
+      ],
+      "near_miss_distinctions": [
+        "Specifically concerns cards and a future assignment; the wording expresses what was expected, not a confirmed outcome."
+      ],
+      "evidence_context_ids": [
+        "event:5242c5bc776954128011c4308f14a504"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::retention_of_cards::"
+    },
+    {
+      "definition_id": "event_type::retention_of_funds::",
+      "semantic_class": "event_type",
+      "raw_label": "retention_of_funds",
+      "definition": "A stated allocation under which a person would keep funds as commission or expense money; the instances report what a letter says, not that the funds were retained or spent.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“The letter says I keep $400 as commission”",
+        "“$100 for misc expense gas/transportation?”"
+      ],
+      "near_miss_distinctions": [
+        "The examples are reported proposed allocations, not confirmed transfers, expenditure, or retention."
+      ],
+      "evidence_context_ids": [
+        "event:b1f51b2c88855882860bc2a118792fe8",
+        "event:25265319170155948f045668e3d71226"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::retention_of_funds::"
+    },
+    {
+      "definition_id": "event_type::retention_of_money::",
+      "semantic_class": "event_type",
+      "raw_label": "retention_of_money",
+      "definition": "An instruction to keep a sum of money for a service; the instance does not establish that the money was actually kept.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“keep $400 for my service”"
+      ],
+      "near_miss_distinctions": [
+        "Narrowly concerns keeping money for a stated service, and is presented as an instruction rather than a completed act."
+      ],
+      "evidence_context_ids": [
+        "event:441a54287e5f5bc48bc333eb759d8c0a"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::retention_of_money::"
+    },
+    {
+      "definition_id": "event_type::retention_of_payment::",
+      "semantic_class": "event_type",
+      "raw_label": "retention_of_payment",
+      "definition": "An allegation that a business kept part of a customer's payment.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The reviewer alleges the business “kept 149$”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike the instruction- or plan-based money-retention instances, this is a reviewer’s allegation of completed withholding."
+      ],
+      "evidence_context_ids": [
+        "event:7ef53cb3e1ea5b0aadfe8d92c2fa83e0"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::retention_of_payment::"
+    },
+    {
+      "definition_id": "event_type::retrieval_expense_claim::",
+      "semantic_class": "event_type",
+      "raw_label": "retrieval_expense_claim",
+      "definition": "A reported claim that someone must pay an expense in order to retrieve an item. The example describes a supposed requirement and does not say payment occurred.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“they supposedly have to pay to get it back from the shipping place”"
+      ],
+      "near_miss_distinctions": [
+        "This is a claim about a cost required for retrieval, not a report that the item was retrieved or the cost paid."
+      ],
+      "evidence_context_ids": [
+        "event:529e2e102b0f5758bc740c32fc249e87"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::retrieval_expense_claim::"
+    },
+    {
+      "definition_id": "event_type::retrieval_plan::",
+      "semantic_class": "event_type",
+      "raw_label": "retrieval_plan",
+      "definition": "A reported plan for a representative to retrieve an item in the future; the retrieval is not reported as completed.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Mark “would send a representative to retrieve it”"
+      ],
+      "near_miss_distinctions": [
+        "A prospective plan, not an accomplished retrieval."
+      ],
+      "evidence_context_ids": [
+        "event:6f9ce6505a6f57a79735106a9e75c304"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::retrieval_plan::"
+    },
+    {
+      "definition_id": "event_type::retrieve_report::",
+      "semantic_class": "event_type",
+      "raw_label": "retrieve_report",
+      "definition": "A requested action to retrieve or obtain a report from a website. The instance says the recipient declined and does not report retrieval.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "They asked me to “pull a history report from the website (official.vin)”",
+        "“I told them I would not”"
+      ],
+      "near_miss_distinctions": [
+        "This is a requested but declined action, not a completed report retrieval."
+      ],
+      "evidence_context_ids": [
+        "event:247ec47acf9c55c88eb432de9f868759"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::retrieve_report::"
+    },
+    {
+      "definition_id": "event_type::return phone call::",
+      "semantic_class": "event_type",
+      "raw_label": "return phone call",
+      "definition": "A person calls back people who had called them; the example reports the call as completed.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“I called them back”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike return_call_request, this instance describes an actual callback, not a request to make one."
+      ],
+      "evidence_context_ids": [
+        "event:b0a714ae2b16571d9490d4d3f427fc15"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::return phone call::"
+    },
+    {
+      "definition_id": "event_type::return::",
+      "semantic_class": "event_type",
+      "raw_label": "return",
+      "definition": "The observed uses are heterogeneous: returning money, a person or vehicle coming back, going back to a place, returning merchandise or a sample, and someone showing up again. Some are completed, while others are promised, intended, or conditional. The label cannot be assigned one narrower sense from these instances.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“they would return money but nothing so far”",
+        "“afterwards I went back to look for contact information”",
+        "“They still sent more which I returned”",
+        "“They showed up the next day”",
+        "“if one even comes back for you”"
+      ],
+      "near_miss_distinctions": [
+        "Do not assume every use means repayment or product return: the contexts also include return to a location, a person’s return, and a callback-like appearance. Preserve whether the instance is completed, promised, intended, or conditional."
+      ],
+      "evidence_context_ids": [
+        "event:d1b5a7637ecd59768b81cca7e84a6402",
+        "event:be9e5c76a75259debfe11075b4bbd6d9",
+        "event:7953fcb73a415b788e443e1af7f5ade4",
+        "event:95f9e63fd9945b4d96f957392afb1861",
+        "event:5f02f70a7c9b5e1e9538f10b31b2cefa",
+        "event:425a4634b6ea51c3804959ff2ca74a25",
+        "event:5bdbc038e3bc5a2db512029ff44ade15",
+        "event:1e442522fd6a5b049555d88a3e5136d7"
+      ],
+      "uncertainty": "high",
+      "context_key": "event_type::return::"
+    },
+    {
+      "definition_id": "event_type::return_and_refund_outcome::",
+      "semantic_class": "event_type",
+      "raw_label": "return_and_refund_outcome",
+      "definition": "A stated or anticipated outcome concerning whether merchandise can be returned and a refund obtained. The instance expresses an expected inability; it does not report a completed attempt or result.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“I'm not going to be able to return this garbage merchandise or get my $83.23 refund”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a completed product return or refund, this is an anticipated negative outcome."
+      ],
+      "evidence_context_ids": [
+        "event:2b2a190a8c19581fbe8b7e41743f0aa5"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::return_and_refund_outcome::"
+    },
+    {
+      "definition_id": "event_type::return_call::",
+      "semantic_class": "event_type",
+      "raw_label": "return_call",
+      "definition": "A callback to a caller or number, including completed callbacks and callbacks requested or asked for without confirmation that they occurred.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“I called back 3 times”",
+        "“kindly call us back”",
+        "“She called the # back”",
+        "“asking me to call him with the reference number”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike return_call_request, this label includes both the requested call and the callback action; the instances vary in whether it was completed."
+      ],
+      "evidence_context_ids": [
+        "event:433869343e4e5b7c80727262f2f1a744",
+        "event:3a991ced0bc654c4bfaed7dc89efdfbf",
+        "event:c5264a0712f250818068efbc8009e864",
+        "event:9ef505e16d4a52a8b34335d341f478a7"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::return_call::"
+    },
+    {
+      "definition_id": "event_type::return_call_request::",
+      "semantic_class": "event_type",
+      "raw_label": "return_call_request",
+      "definition": "A speaker asks a recipient to call them back at a specified number if the recipient needs information or has questions.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“if you need any information or have any questions kindly call us back at 727-378-2911”"
+      ],
+      "near_miss_distinctions": [
+        "Represents the request itself; it does not imply the recipient made the callback."
+      ],
+      "evidence_context_ids": [
+        "event:b9426556d8295afc81352c4114cbac91"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::return_call_request::"
+    },
+    {
+      "definition_id": "event_type::return_contact::",
+      "semantic_class": "event_type",
+      "raw_label": "return_contact",
+      "definition": "A request for a recipient to get back in touch by phone or email. The instances do not report that the requested contact occurred.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“please call me back … or Email me”",
+        "“we would request you to get back to us”"
+      ],
+      "near_miss_distinctions": [
+        "Broader than a return_call_request because it can include email or unspecified contact, and remains a request rather than a completed contact."
+      ],
+      "evidence_context_ids": [
+        "event:78e9c9585bbb5c2aaee9f31ec7cf0226",
+        "event:a2f713a3c2005840bf1ecee3f6728ed6"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::return_contact::"
+    },
+    {
+      "definition_id": "event_type::return_evasion_claim::",
+      "semantic_class": "event_type",
+      "raw_label": "return_evasion_claim",
+      "definition": "An allegation or general assertion that a seller will avoid returning an item, including when the seller is at fault.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“they will find a way not to return your item even if it is their fault”"
+      ],
+      "near_miss_distinctions": [
+        "This is a claim about avoiding a return, not a request or completed act of returning an item."
+      ],
+      "evidence_context_ids": [
+        "event:6098ef7d71585a368504135e2bcfa09d"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::return_evasion_claim::"
+    },
+    {
+      "definition_id": "event_type::return_instruction::",
+      "semantic_class": "event_type",
+      "raw_label": "return_instruction",
+      "definition": "An instruction to send a signed agreement back by scan or fax; the instance does not report that it was returned.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“You should send back your signed agreement as scanned copy (or via fax).”"
+      ],
+      "near_miss_distinctions": [
+        "A directive about returning a document, not evidence of a completed return."
+      ],
+      "evidence_context_ids": [
+        "event:e6e1131fbe8a5db69d90ae9725eb5170"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::return_instruction::"
+    },
+    {
+      "definition_id": "event_type::return_intention::",
+      "semantic_class": "event_type",
+      "raw_label": "return_intention",
+      "definition": "An expressed intention or desire to send received materials back to a sender or address; completion is not reported.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“I am going to send it back to the address it has.”",
+        "“I want to send this to the sender.”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a completed return, this records a prospective intention or desire."
+      ],
+      "evidence_context_ids": [
+        "event:1549afd169d55cdbbef55ece438d5342",
+        "event:d741c908842a5a30b60015181c8f61e9"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::return_intention::"
+    },
+    {
+      "definition_id": "event_type::return_money::",
+      "semantic_class": "event_type",
+      "raw_label": "return_money",
+      "definition": "A contemplated or required act of returning some money, here part of a planned deposit for fees. The instance does not establish an attempt or completion.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“I was suppose to return part of it for filling fees and delivery fees”"
+      ],
+      "near_miss_distinctions": [
+        "This concerns returning money, but the example states an obligation rather than a completed repayment."
+      ],
+      "evidence_context_ids": [
+        "event:78ccd7aec09f55809617dc909c7df91e"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::return_money::"
+    },
+    {
+      "definition_id": "event_type::return_payment::",
+      "semantic_class": "event_type",
+      "raw_label": "return_payment",
+      "definition": "A requested action for a victim to give back an overage payment; the instance does not say the victim attempted or completed it.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The victim “needed the overage back”"
+      ],
+      "near_miss_distinctions": [
+        "This concerns repayment of an overage and is framed as a requested action, not a completed return."
+      ],
+      "evidence_context_ids": [
+        "event:0db7c6c9a4565a9c87036f77acddc640"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::return_payment::"
+    },
+    {
+      "definition_id": "event_type::return_phone_call::",
+      "semantic_class": "event_type",
+      "raw_label": "return_phone_call",
+      "definition": "A person calls back the number associated with an earlier contact or message; the instance reports the callback as performed.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“When I called the number back”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a call request, this is a completed callback. The label is close in meaning to return phone call, but these are distinct supplied labels."
+      ],
+      "evidence_context_ids": [
+        "event:f0133a1d39ec5d818f8dc48d0f00015e"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::return_phone_call::"
+    },
+    {
+      "definition_id": "event_type::return_policy::",
+      "semantic_class": "event_type",
+      "raw_label": "return_policy",
+      "definition": "A communicated or reported policy about whether and under what conditions a customer may return products. The instances include a seven-day return window and a report of no returns, so policy content varies.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“have 7 days to return from date of receipt”",
+        "“RR has no return policy … no returns.”"
+      ],
+      "near_miss_distinctions": [
+        "A policy or claim about return eligibility, not the act of returning a product."
+      ],
+      "evidence_context_ids": [
+        "event:4923288628615b0d96b6d3ad45971293",
+        "event:3e7d68637e6055e89be77f19cbd64263"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::return_policy::"
+    },
+    {
+      "definition_id": "event_type::return_product::",
+      "semantic_class": "event_type",
+      "raw_label": "return_product",
+      "definition": "A stated requirement for a customer to send a product back to China; whether the return occurred is unspecified.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“you need to send the product back to china”"
+      ],
+      "near_miss_distinctions": [
+        "This is a return requirement, not a report of a completed product return."
+      ],
+      "evidence_context_ids": [
+        "event:7529089dd24a5c66aed02a468893e689"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::return_product::"
+    },
+    {
+      "definition_id": "event_type::return_request_email::",
+      "semantic_class": "event_type",
+      "raw_label": "return_request_email",
+      "definition": "An email communication used to initiate a product return or state a desire to return items. The instances describe contacting the company and replying by email; the return itself is not necessarily completed.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“contact the company to initiate a return, which I did via email”",
+        "“saying that I wanted to return the items”"
+      ],
+      "near_miss_distinctions": [
+        "The label concerns email communication about starting or requesting a return, not the physical return of the items."
+      ],
+      "evidence_context_ids": [
+        "event:5826e01966645baa8ba4e20b13ea8282",
+        "event:550014c3c8635ba1af4b9ff47aa8d231"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::return_request_email::"
+    },
+    {
+      "definition_id": "event_type::return_restriction::",
+      "semantic_class": "event_type",
+      "raw_label": "return_restriction",
+      "definition": "A reported restriction that makes an item impossible to return, including before shipment, associated in the example with personalization.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“it is then impossible to return the item even if not shipped yet”"
+      ],
+      "near_miss_distinctions": [
+        "This concerns a constraint on return eligibility, not an instruction or act of returning."
+      ],
+      "evidence_context_ids": [
+        "event:bacbdbc9fcd35847aadb73a9dd9b1473"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::return_restriction::"
+    },
+    {
+      "definition_id": "event_type::return_signed_proposal::",
+      "semantic_class": "event_type",
+      "raw_label": "return_signed_proposal",
+      "definition": "A person sends a signed proposal back to a company; the example reports this as completed.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“He returned the proposal signed back to our company.”"
+      ],
+      "near_miss_distinctions": [
+        "Specifically a completed return of a signed proposal, rather than an instruction or intention to return a document."
+      ],
+      "evidence_context_ids": [
+        "event:62ed372dd123569e8fa71aa73bea3ce3"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::return_signed_proposal::"
+    },
+    {
+      "definition_id": "event_type::return_to_address::",
+      "semantic_class": "event_type",
+      "raw_label": "return_to_address",
+      "definition": "A person goes back to a previously encountered person's address; the example describes a completed visit or return.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“I went back the same day to the address of the initial person who gave me the interview”"
+      ],
+      "near_miss_distinctions": [
+        "This is movement back to a location, not returning an object or money."
+      ],
+      "evidence_context_ids": [
+        "event:281bfd052c94539782de8cf27f50fec5"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::return_to_address::"
+    },
+    {
+      "definition_id": "event_type::return_tracking_email::",
+      "semantic_class": "event_type",
+      "raw_label": "return_tracking_email",
+      "definition": "An email sent to a company with details about a return package on the day it was mailed.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“followed up on the same day with an email on the details of the package”"
+      ],
+      "near_miss_distinctions": [
+        "The labeled event is the email about the package, not the physical shipment itself."
+      ],
+      "evidence_context_ids": [
+        "event:922eb90ab86458b9a9913b3527fb0903"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::return_tracking_email::"
+    },
+    {
+      "definition_id": "event_type::return_transfer::",
+      "semantic_class": "event_type",
+      "raw_label": "return_transfer",
+      "definition": "A proposed arrangement requiring someone to send the remaining funds back using Google gift cards; the instance does not say the transfer occurred.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“I would have to send the rest back on Google gift cards”"
+      ],
+      "near_miss_distinctions": [
+        "A proposed funds transfer, not a confirmed payment or completed return."
+      ],
+      "evidence_context_ids": [
+        "event:e25dc8313bfb5703b7a1471475b6bddf"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::return_transfer::"
+    },
+    {
+      "definition_id": "event_type::reversal::",
+      "semantic_class": "event_type",
+      "raw_label": "reversal",
+      "definition": "A reported future reversal of temporary funds; the instance says it would occur and does not establish that it did.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“the temporary funds would be reversed”"
+      ],
+      "near_miss_distinctions": [
+        "A prospective reversal of funds, not a confirmed completed reversal."
+      ],
+      "evidence_context_ids": [
+        "event:a0e34e6236f3532d9f179ef9095f0c1e"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::reversal::"
+    },
+    {
+      "definition_id": "event_type::reverse_phone_lookup::",
+      "semantic_class": "event_type",
+      "raw_label": "reverse_phone_lookup",
+      "definition": "A conditional reference to performing a reverse lookup on a phone number; the narrative does not say a lookup was performed.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“if you do a reverse phone number lookup on the number”"
+      ],
+      "near_miss_distinctions": [
+        "This is a suggested or conditional lookup, not a completed search."
+      ],
+      "evidence_context_ids": [
+        "event:14fe431bbf9558f38ec25ba18ec2cfbf"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::reverse_phone_lookup::"
+    },
+    {
+      "definition_id": "event_type::review::",
+      "semantic_class": "event_type",
+      "raw_label": "review",
+      "definition": "The supplied instances use this label for different kinds of examination: looking into call notes, further examination of a company's online presence, and a knowledgeable person's examination of a PC. The common scope is limited to checking or examining information or an object; the exact sense varies.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“she looked into the notes”",
+        "“upon further review”",
+        "“a knowledgeable friend who reviewed my pc”"
+      ],
+      "near_miss_distinctions": [
+        "Do not assume this means reading a customer review: that sense is represented separately by labels such as review_reading and review_check."
+      ],
+      "evidence_context_ids": [
+        "event:2b8f6307658a5bdd9a0bfddc273b6af0",
+        "event:b769060c5b9b59b3b1da87f2fe3118c1",
+        "event:3f9ec8c9ab235583818786f44e0791b4"
+      ],
+      "uncertainty": "high",
+      "context_key": "event_type::review::"
+    },
+    {
+      "definition_id": "event_type::review_and_rejection::",
+      "semantic_class": "event_type",
+      "raw_label": "review_and_rejection",
+      "definition": "A complainant reads a proposed refund letter and rejects its terms or amount as inadequate.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“i read it and did not agree to the terms and the amount”"
+      ],
+      "near_miss_distinctions": [
+        "Combines consideration of a proposal with rejection; it is not merely reading or reviewing."
+      ],
+      "evidence_context_ids": [
+        "event:19012f286da15aafbfc8804a30087103"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::review_and_rejection::"
+    },
+    {
+      "definition_id": "event_type::review_check::",
+      "semantic_class": "event_type",
+      "raw_label": "review_check",
+      "definition": "Checking or returning to online reviews or a previously posted review. The instances cover checking a posted review's status and checking reviews of a seller.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“When I went back to the review I posted”",
+        "“I have also checked reviews”"
+      ],
+      "near_miss_distinctions": [
+        "Checking reviews is distinct from composing/posting one or reading its contents; the instances include checking status or presence."
+      ],
+      "evidence_context_ids": [
+        "event:80c572ef4ba25f278edcec9476e91f22",
+        "event:0bbd85427a5a504abbb5c4a8504b1b5e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::review_check::"
+    },
+    {
+      "definition_id": "event_type::review_claim::",
+      "semantic_class": "event_type",
+      "raw_label": "review_claim",
+      "definition": "A report of what one or more reviewers allegedly said, including claims about product delivery, contact options, delays, or other customers' experiences. The reported content is not independently established.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“Not one person who reviewed SPOCASE had gotten it yet.”",
+        "“SPOCASE would not respond to any emails”",
+        "Reviews reportedly said others “got ripped off”"
+      ],
+      "near_miss_distinctions": [
+        "The event is the narrator's report of review content, not necessarily the narrator's own observation or proof of the claims."
+      ],
+      "evidence_context_ids": [
+        "event:5763d25846a757358c7b1f55bc959889",
+        "event:8fd04fc5c7fd5684ad8b2d8419a3a11b",
+        "event:56f6591189a05a129cf743651fefd9ac",
+        "event:7cbe89f3a9dc59a990e3d783a8a7e0da",
+        "event:bd501aec93ca5f2ea930a8dd52b3b5e7",
+        "event:b2dce5a2c0295f2f8163c2fa9f4bf5de"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::review_claim::"
+    },
+    {
+      "definition_id": "event_type::review_observation::",
+      "semantic_class": "event_type",
+      "raw_label": "review_observation",
+      "definition": "An observation that reviews are present on products; the instance does not specify reading or evaluating their content.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“There was even reviews on each product.”"
+      ],
+      "near_miss_distinctions": [
+        "Presence of reviews is distinct from reading them, checking their ratings, or reporting what they say."
+      ],
+      "evidence_context_ids": [
+        "event:e5a1be8622015865b08203d01044ebd4"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::review_observation::"
+    },
+    {
+      "definition_id": "event_type::review_posting::",
+      "semantic_class": "event_type",
+      "raw_label": "review_posting",
+      "definition": "A person posts a review about a product on a website.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“I went to the website to post a review”"
+      ],
+      "near_miss_distinctions": [
+        "Posting a review is distinct from reading or checking existing reviews."
+      ],
+      "evidence_context_ids": [
+        "event:172aabc5b246536f8174db244444a27d"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::review_posting::"
+    },
+    {
+      "definition_id": "event_type::review_rating_observation::",
+      "semantic_class": "event_type",
+      "raw_label": "review_rating_observation",
+      "definition": "An observation about the ratings assigned to reviews, here that all observed reviews had one star.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“Every single review was 1 star”"
+      ],
+      "near_miss_distinctions": [
+        "Concerns the star ratings rather than the written content of the reviews."
+      ],
+      "evidence_context_ids": [
+        "event:a488db5b8f705a5f91f8bf8229eee4f6"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::review_rating_observation::"
+    },
+    {
+      "definition_id": "event_type::review_reading::",
+      "semantic_class": "event_type",
+      "raw_label": "review_reading",
+      "definition": "A person reads reviews, including positive reviews or reviews selected after noticing their ratings.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“read positive reviews”",
+        "“I began to read them”"
+      ],
+      "near_miss_distinctions": [
+        "Reading review content is distinct from merely observing that reviews or ratings exist."
+      ],
+      "evidence_context_ids": [
+        "event:d37043d0dfc9500d82016842082fde21",
+        "event:0221d03dde6059a596a70eff81d97ea8"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::review_reading::"
+    },
+    {
+      "definition_id": "event_type::review_records::",
+      "semantic_class": "event_type",
+      "raw_label": "review_records",
+      "definition": "A report that another person had seen the narrator's records before a call; the type of records and the nature of the review are unspecified.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“He had seen in my records”"
+      ],
+      "near_miss_distinctions": [
+        "The context does not establish that these are customer reviews; do not conflate records with online reviews."
+      ],
+      "evidence_context_ids": [
+        "event:e715448ff6bc53e085bf6560ffb4329b"
+      ],
+      "uncertainty": "high",
+      "context_key": "event_type::review_records::"
+    },
+    {
+      "definition_id": "event_type::review_removal::",
+      "semantic_class": "event_type",
+      "raw_label": "review_removal",
+      "definition": "A posted review is reported to have been taken down and no longer available.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“the review I posted … had been taken down”"
+      ],
+      "near_miss_distinctions": [
+        "This describes removal of a review, not merely checking its status."
+      ],
+      "evidence_context_ids": [
+        "event:828e983ec7145764b2a8369ae9cced34"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::review_removal::"
+    },
+    {
+      "definition_id": "event_type::review_reviews::",
+      "semantic_class": "event_type",
+      "raw_label": "review_reviews",
+      "definition": "A hoped-for action in which BBB would look at reviews; the instance does not report that BBB did so.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“I hope BBB look at the reviews”"
+      ],
+      "near_miss_distinctions": [
+        "This is a hoped-for examination by BBB, not the narrator's own reading or checking of reviews."
+      ],
+      "evidence_context_ids": [
+        "event:5ab4d6ceca6051479400d9d9dfc9fc3b"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::review_reviews::"
+    },
+    {
+      "definition_id": "event_type::review_search::",
+      "semantic_class": "event_type",
+      "raw_label": "review_search",
+      "definition": "A person looks further into reviews about an online business.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“I looked further into reviews about the online business”"
+      ],
+      "near_miss_distinctions": [
+        "A search or further investigation of reviews, rather than simply noticing their presence."
+      ],
+      "evidence_context_ids": [
+        "event:99dd0785a5925048a42289c325f3b36d"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::review_search::"
+    },
+    {
+      "definition_id": "event_type::reviews posted::",
+      "semantic_class": "event_type",
+      "raw_label": "reviews posted",
+      "definition": "A report that many reviews about a company had been posted; the instance does not identify who posted them or their content.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“many reviews were posted”"
+      ],
+      "near_miss_distinctions": [
+        "Reports that reviews were posted, not the act of this narrator posting a review."
+      ],
+      "evidence_context_ids": [
+        "event:d36371751cd05c129cf3ad56aedf5b3c"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::reviews posted::"
+    },
+    {
+      "definition_id": "event_type::reviews_report_experiences::",
+      "semantic_class": "event_type",
+      "raw_label": "reviews_report_experiences",
+      "definition": "A narrator reports that reviews described other people's alleged experiences, including being scammed, frustrated, or losing money; these reported experiences are not independently established.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“lots of American people got scam from this Website … they was frustration, lost money”"
+      ],
+      "near_miss_distinctions": [
+        "The label concerns experiences attributed to reviews, not the narrator's directly established experience."
+      ],
+      "evidence_context_ids": [
+        "event:1a91aa83688657ab9a71453221802a94"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::reviews_report_experiences::"
+    },
+    {
+      "definition_id": "event_type::risk proposition::",
+      "semantic_class": "event_type",
+      "raw_label": "risk proposition",
+      "definition": "A communicated proposition that a person could face a risk of penalties or fines under a stated condition; the possibility is not an established penalty.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“I could be at risk for penalties and fines.”"
+      ],
+      "near_miss_distinctions": [
+        "A stated possibility of harm or consequence, not proof that the consequence occurred."
+      ],
+      "evidence_context_ids": [
+        "event:a6cab1cc210d587f9797d7f1ecfe33c5"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::risk proposition::"
+    },
+    {
+      "definition_id": "event_type::risk_assessment::",
+      "semantic_class": "event_type",
+      "raw_label": "risk_assessment",
+      "definition": "An assessment of a situation or condition as risky, concerning, difficult, or hard to gauge. The instances differ substantially in what is assessed.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“Too many red flags.”",
+        "“it is difficult and likely impossible to gauge how much sodium … is absorbing through the gut”"
+      ],
+      "near_miss_distinctions": [
+        "The examples range from a general concern assessment to an assessment of measurability; no narrower common risk domain is established."
+      ],
+      "evidence_context_ids": [
+        "event:325550c825b35c268cddb817d86245e1",
+        "event:024ac52d708152cd81b5b2de410c438d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::risk_assessment::"
+    },
+    {
+      "definition_id": "event_type::risk_of_being_caught::",
+      "semantic_class": "event_type",
+      "raw_label": "risk_of_being_caught",
+      "definition": "A sender's claim that a recipient faces no risk of being caught; the claim is not independently verified.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“There is no risk of being caught”"
+      ],
+      "near_miss_distinctions": [
+        "A communicated assurance about risk, not an established fact that detection is impossible."
+      ],
+      "evidence_context_ids": [
+        "event:d41e139b3eba5be7ada404009c0df993"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::risk_of_being_caught::"
+    },
+    {
+      "definition_id": "event_type::robocall::",
+      "semantic_class": "event_type",
+      "raw_label": "robocall",
+      "definition": "The narrator reports receiving repeated automated calls from different numbers carrying the same recording.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“receiving MANY robocalls from different numbers, same ‘urgent’ recording”"
+      ],
+      "near_miss_distinctions": [
+        "The instance describes repeated robocalls and their shared recording, rather than a single call alone."
+      ],
+      "evidence_context_ids": [
+        "event:d8bdf2b474df55f39ff2c105d728dacf"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::robocall::"
+    },
+    {
+      "definition_id": "event_type::robocall_received::",
+      "semantic_class": "event_type",
+      "raw_label": "robocall_received",
+      "definition": "A recipient receives a robocall; the instance identifies phone numbers associated with the calls.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“A robo call was received”"
+      ],
+      "near_miss_distinctions": [
+        "This records receipt of a robocall; it does not require the repeated pattern described by robocall."
+      ],
+      "evidence_context_ids": [
+        "event:c48a989217df5be1bc04b8e6323badeb"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::robocall_received::"
+    },
+    {
+      "definition_id": "event_type::role_assignment::",
+      "semantic_class": "event_type",
+      "raw_label": "role_assignment",
+      "definition": "A statement identifying a job title assigned to or associated with a position.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“Title of the job was quality control inspector.”"
+      ],
+      "near_miss_distinctions": [
+        "The example identifies a position title; it does not establish that the narrator performed the role."
+      ],
+      "evidence_context_ids": [
+        "event:f1a15ef8a1d7536b9bbb9592801691e7"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::role_assignment::"
+    },
+    {
+      "definition_id": "event_type::role_claim::",
+      "semantic_class": "event_type",
+      "raw_label": "role_claim",
+      "definition": "A person's claim about their own occupational or organizational role, not independently verified in the instance.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“He said he was a director”"
+      ],
+      "near_miss_distinctions": [
+        "A reported self-description, distinct from an established role assignment."
+      ],
+      "evidence_context_ids": [
+        "event:d0ee46a90bf15815bbb545e58ce1b177"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::role_claim::"
+    },
+    {
+      "definition_id": "event_type::roof_replacement::",
+      "semantic_class": "event_type",
+      "raw_label": "roof_replacement",
+      "definition": "A proposed or discussed replacement of a roof; the instance concerns a proposal and does not say the work was performed.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“a proposal for the roof replacement”"
+      ],
+      "near_miss_distinctions": [
+        "A proposed job, not a completed construction or replacement event."
+      ],
+      "evidence_context_ids": [
+        "event:0573881e9c8b57549c4e0a640f604694"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::roof_replacement::"
+    },
+    {
+      "definition_id": "event_type::roofing_inspection::",
+      "semantic_class": "event_type",
+      "raw_label": "roofing_inspection",
+      "definition": "A reported future offer or plan to provide free roofing inspections; no inspection is reported as performed.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“tomorrow giving ‘free roofing inspections’”"
+      ],
+      "near_miss_distinctions": [
+        "A promised or prospective inspection, not an accomplished inspection."
+      ],
+      "evidence_context_ids": [
+        "event:0505499d541b5a95b91ab5a6ccebeb9b"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::roofing_inspection::"
+    },
+    {
+      "definition_id": "event_type::room_rental::",
+      "semantic_class": "event_type",
+      "raw_label": "room_rental",
+      "definition": "A person rents multiple rooms at a named lodging business.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“he rented 3 rooms at Extended Stay Glendale”"
+      ],
+      "near_miss_distinctions": [
+        "The instance concerns renting rooms, not merely visiting or staying without a reported rental."
+      ],
+      "evidence_context_ids": [
+        "event:7f540dd94d3058f6bd4148a750aeb876"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::room_rental::"
+    },
+    {
+      "definition_id": "event_type::root_color_observation::",
+      "semantic_class": "event_type",
+      "raw_label": "root_color_observation",
+      "definition": "An observation or report of the color of a wig's roots; the supplied description interprets the source wording as black.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“the roots of the wig were back”"
+      ],
+      "near_miss_distinctions": [
+        "The source quote appears to contain a typo (“back” for “black”); retain the narrow color-observation reading without treating the spelling as certain."
+      ],
+      "evidence_context_ids": [
+        "event:c59932dddf675464810668043ceaa01a"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::root_color_observation::"
+    },
+    {
+      "definition_id": "event_type::rumor_hearing::",
+      "semantic_class": "event_type",
+      "raw_label": "rumor_hearing",
+      "definition": "A person reports hearing rumors that other people had made threats; the threats are hearsay in this context.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“hearing rumors of them making threats”"
+      ],
+      "near_miss_distinctions": [
+        "Hearing a rumor is distinct from directly witnessing or establishing that threats were made."
+      ],
+      "evidence_context_ids": [
+        "event:4bb213cd65aa5bedb08e1a96455f6c72"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::rumor_hearing::"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "decisions": [
+    {
+      "raw_id": "relation_predicate::payment by deadline is stated to avoid::Event>Event",
+      "decision": "related",
+      "chosen_canonical_id": null,
+      "rationale": "The raw relation connects a deadline-based payment request to avoiding fines as its stated purpose; the candidates do not capture that purpose or condition. The requested-payment fulfillment candidate shares the payment-request context but describes a different relation."
+    },
+    {
+      "raw_id": "relation_predicate::payment explanation occurred during the visit::Event>Event",
+      "decision": "related",
+      "chosen_canonical_id": null,
+      "rationale": "The raw source is an explanation about payment occurring during a technician visit, not a payment event preceding a visit. The candidate about payment before a provider visit shares the event roles but differs in the source event and temporal relation."
+    },
+    {
+      "raw_id": "relation_predicate::payment followed agreement to a payment arrangement::Event>Event",
+      "decision": "related",
+      "chosen_canonical_id": null,
+      "rationale": "The candidates do not express agreement to a payment arrangement followed by payment. The demand-to-payment candidate shares the subsequent-payment pattern, but its source event is a demand rather than an agreement."
+    },
+    {
+      "raw_id": "relation_predicate::payment followed demand::Event>Event",
+      "decision": "narrower",
+      "chosen_canonical_id": null,
+      "rationale": "The raw relation specifies a demand for payment followed by payment as a response. The candidate describes the more general pattern of a payment request followed by fulfillment, without encoding that the request was a demand or that the payment was a response."
+    },
+    {
+      "raw_id": "relation_predicate::payment followed the scammer's mobile-app advice::Event>Event",
+      "decision": "inverse",
+      "chosen_canonical_id": null,
+      "rationale": "The raw relation runs from mobile-app advice to a payment made through the advised process. The closest candidate runs from the site-directed payment to accompanying advice, reversing the source and target roles."
+    },
+    {
+      "raw_id": "relation_predicate::payment for first order::Event>Event",
+      "decision": "related",
+      "chosen_canonical_id": null,
+      "rationale": "The candidate has the same payment-to-order relation but identifies the second order, whereas the raw relation identifies the first. The encoded ordinal distinction prevents substitution."
+    },
+    {
+      "raw_id": "relation_predicate::payment for second order::Event>Event",
+      "decision": "related",
+      "chosen_canonical_id": null,
+      "rationale": "The candidate has the same payment-to-order relation but identifies the first order, whereas the raw relation identifies the second. The encoded ordinal distinction prevents substitution."
+    },
+    {
+      "raw_id": "relation_predicate::payment for::Event>Event",
+      "decision": "equivalent",
+      "chosen_canonical_id": "can:9ad0574d241f765304f465a4",
+      "rationale": "Both relate a payment or debit event to the purchase/order event it pays for, with the payment as source and the purchase/order as target. The differing example items do not change the relation."
+    },
+    {
+      "raw_id": "relation_predicate::payment is condition for proposed rerouting::Event>Event",
+      "decision": "inverse",
+      "chosen_canonical_id": null,
+      "rationale": "The raw relation is directed from the proposed rerouting to the payment presented as its condition. The closest prerequisite candidate runs from payment to the event it enables, reversing the stated direction."
+    },
+    {
+      "raw_id": "relation_predicate::payment is for the order::Event>Event",
+      "decision": "equivalent",
+      "chosen_canonical_id": "can:9ad0574d241f765304f465a4",
+      "rationale": "Both relate a payment/debit event to the order it pays for, with payment as source and order as target."
+    },
+    {
+      "raw_id": "relation_predicate::payment is for the rendered services::Event>Event",
+      "decision": "related",
+      "chosen_canonical_id": null,
+      "rationale": "The raw relation identifies rendered services as the basis for an owed or expected payment. The service-offer candidate concerns an upfront payment after an offer, which differs in event status, timing, and direction."
+    },
+    {
+      "raw_id": "relation_predicate::payment is prerequisite to promised delivery::Event>Event",
+      "decision": "broader",
+      "chosen_canonical_id": null,
+      "rationale": "The raw relation states generally that payment is a condition for promised delivery. The closest candidate narrows this to payment of shipping as a condition for promised shipment."
+    },
+    {
+      "raw_id": "relation_predicate::payment made in connection with promised prize::Event>Event",
+      "decision": "broader",
+      "chosen_canonical_id": null,
+      "rationale": "The raw relation broadly connects a reported shipping payment with receiving a promised prize. The closest candidate specifically makes payment a prerequisite to a promised transfer of tickets, adding a condition and a more specific promised benefit."
+    },
+    {
+      "raw_id": "relation_predicate::payment name is not the site's company name::Entity>Entity",
+      "decision": "related",
+      "chosen_canonical_id": null,
+      "rationale": "Both express a non-identity comparison, but the raw relation compares a name associated with a payment to a website company's name, while the candidate compares two company entities."
+    },
+    {
+      "raw_id": "relation_predicate::payment occurred despite the stated need for the part to be ordered::Event>Event",
+      "decision": "related",
+      "chosen_canonical_id": null,
+      "rationale": "The raw relation connects an upfront payment to a stated need to order a part and marks the payment as occurring despite that need. The payment-order candidate shares the general subject matter but does not encode the stated-need or despite relation."
+    }
+  ]
+}

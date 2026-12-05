@@ -1,0 +1,1324 @@
+{
+  "definitions": [
+    {
+      "definition_id": "semantic_role::account_holder::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "account_holder",
+      "definition": "The account entity associated with the event as its holder’s account. The excerpts suggest an account belonging to, or maintained by, a person involved in the event; they do not consistently establish whether that person is the event’s actor or another participant.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "my account number and password",
+        "on my account",
+        "they have a bank account",
+        "my bank account"
+      ],
+      "near_miss_distinctions": [
+        "Keep distinct from account_identifier, which denotes an account number or other identifier, and account_to_be_charged/account_to_be_debited, which specify an account’s role in a charge or debit."
+      ],
+      "evidence_context_ids": [
+        "edge:79a0b28312a95550b0380cc6901bf049",
+        "edge:1dd35d85706b50eab645b34cb1df040a",
+        "edge:19c6f4f9eac85705987159e87df35812",
+        "edge:21c7c0510f5254e681e0c5cf331a5a8d",
+        "edge:3258046d142c54fa87da904935e06f3d",
+        "edge:83baa14a12fa5fb283f197143ecf97d6",
+        "edge:21a2e8be05e15b96aca5d32f0e9b595d",
+        "edge:005c2367019b511b9bf12752efde28a0"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::account_holder::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::account_holder_described_as_scammer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "account_holder_described_as_scammer",
+      "definition": "The account entity identified as belonging to someone described as a scammer. The single excerpt supports this narrow account-holder characterization, not a general account owner role.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the scammer’s bank account"
+      ],
+      "near_miss_distinctions": [
+        "Unlike account_holder, this label explicitly includes a characterization of the holder as a scammer; it does not identify an account number."
+      ],
+      "evidence_context_ids": [
+        "edge:fd22296b6f33561698e68541542b5b35"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::account_holder_described_as_scammer::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::account_identifier::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "account_identifier",
+      "definition": "An account number or other identifying reference associated with the event. The observed use is specifically an account number referenced on a fraudulent invoice.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the account number referenced on the fraudulent invoice"
+      ],
+      "near_miss_distinctions": [
+        "This is the identifier for an account, not the account itself or the person holding it."
+      ],
+      "evidence_context_ids": [
+        "edge:dfa282ee7739578ab16ee6d3dceea900"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::account_identifier::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::account_in_question::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "account_in_question",
+      "definition": "The account entity that is under discussion or at issue in the event, including an account whose existence or number is queried. The excerpts do not establish a more specific account function.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "if I have a G-mail account",
+        "the account number isnt even real",
+        "for same account"
+      ],
+      "near_miss_distinctions": [
+        "Broader than account_identifier: the argument can be an account rather than its identifying number; unlike account_to_verify, it is not necessarily being checked."
+      ],
+      "evidence_context_ids": [
+        "edge:f74cc246946853fdb8d44f80412a6e05",
+        "edge:60a519f5b4ce5f1c8f6ea62e7eace640",
+        "edge:b7ce4534ae63522cbcb9c5717f0615a0"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::account_in_question::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::account_information_concerning::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "account_information_concerning",
+      "definition": "Account information that an event concerns. The one example refers to valid account-number information associated with an electric-power-company account.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "valid account number for true electric power company account info"
+      ],
+      "near_miss_distinctions": [
+        "The observed argument is account-related information, not clearly the account holder or the account itself."
+      ],
+      "evidence_context_ids": [
+        "edge:0dfe7d87ab195a4f8d084aeeebaaee10"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::account_information_concerning::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::account_observed::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "account_observed",
+      "definition": "The account entity whose condition or status is observed in the event. The example describes a bank account as lacking money.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "my bank account was lacking the money"
+      ],
+      "near_miss_distinctions": [
+        "This is the account being observed, not necessarily the account holder or an account used for a transaction."
+      ],
+      "evidence_context_ids": [
+        "edge:b1d98faa878a574da76077cff8674f4d"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::account_observed::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::account_opener::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "account_opener",
+      "definition": "The entity that opens an account in the event. The excerpt indicates that someone was made to open an account but does not identify the opener explicitly.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "had me open"
+      ],
+      "near_miss_distinctions": [
+        "Unlike account_holder, this role concerns opening the account, not holding it afterward."
+      ],
+      "evidence_context_ids": [
+        "edge:3c4ca138786059cbabb04f22f248c94a"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::account_opener::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::account_or_profile::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "account_or_profile",
+      "definition": "An account or online profile associated with the event. The sole example is an online profile, so the evidence does not distinguish account from profile.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "an online profile"
+      ],
+      "near_miss_distinctions": [
+        "Do not narrow this to a financial account; the observed entity is an online profile."
+      ],
+      "evidence_context_ids": [
+        "edge:67172409cb875067b0345377658e7ccf"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::account_or_profile::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::account_owner::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "account_owner",
+      "definition": "The entity that owns or controls an account associated with the event. The example names an Instagram account but does not establish the owner’s identity beyond the phrasing of the role.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "their Instagram"
+      ],
+      "near_miss_distinctions": [
+        "Unlike account_platform, this label points to the owner rather than the service hosting the account."
+      ],
+      "evidence_context_ids": [
+        "edge:c64db473716d5a60bc9a7d15a298c4ea"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::account_owner::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::account_platform::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "account_platform",
+      "definition": "The platform or service at which an account associated with the event exists. The example names eBay as the place where an account is held.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "an account at Ebay"
+      ],
+      "near_miss_distinctions": [
+        "Unlike account_owner, this is the hosting service or platform, not the account holder."
+      ],
+      "evidence_context_ids": [
+        "edge:a43df22bd82a5e82a6687dd26d721a31"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::account_platform::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::account_referenced::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "account_referenced",
+      "definition": "An account mentioned or referred to in connection with the event. The examples include an aunt’s account and an account used for signing in; they do not specify a single more precise function.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "You come through on my aunts account.",
+        "from signing into my account"
+      ],
+      "near_miss_distinctions": [
+        "More general than account_used: an account may simply be mentioned rather than explicitly used in the event."
+      ],
+      "evidence_context_ids": [
+        "edge:581a56d6ea1250ddbad49d3b5538f63c",
+        "edge:4c738171f671594f83d64535128232d8"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::account_referenced::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::account_subject::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "account_subject",
+      "definition": "The account entity that is the subject of discussion or a claim in the event. The examples concern whether a number was the relevant account and what account a past-due payment related to.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "that number was not our account",
+        "what the account number related to the past due payment"
+      ],
+      "near_miss_distinctions": [
+        "The excerpts indicate an account under discussion, not necessarily an account being verified, charged, or debited."
+      ],
+      "evidence_context_ids": [
+        "edge:ac5006df04995c94b37aef46cbb6021e",
+        "edge:d65ad47e60085d8bac2331d5b6fe7ab3"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::account_subject::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::account_to_be_charged::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "account_to_be_charged",
+      "definition": "The account designated to receive a charge or automatic deduction in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "There will be auto deduction $299 from your bank account."
+      ],
+      "near_miss_distinctions": [
+        "The example specifically concerns a planned deduction; do not collapse it with account_to_be_debited, which is separately labeled."
+      ],
+      "evidence_context_ids": [
+        "edge:2a956c45b9b859bcae7747cd032395e7"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::account_to_be_charged::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::account_to_be_debited::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "account_to_be_debited",
+      "definition": "The account from which funds are to be debited in the event. The excerpt identifies a bank account but gives little further context.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "my bank account"
+      ],
+      "near_miss_distinctions": [
+        "Keep distinct from account_to_be_charged; the observed label specifically names debiting, while its excerpt alone does not establish whether that debit occurred."
+      ],
+      "evidence_context_ids": [
+        "edge:e2a7e3ec99d95e0e8823b3bab5a4a37d"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::account_to_be_debited::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::account_to_verify::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "account_to_verify",
+      "definition": "The account that is to be checked or confirmed in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "verify the account"
+      ],
+      "near_miss_distinctions": [
+        "Unlike account_in_question, the account is specifically the object of a verification action."
+      ],
+      "evidence_context_ids": [
+        "edge:6f92022104845a1b89d9439d0987d60c"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::account_to_verify::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::account_type::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "account_type",
+      "definition": "The kind of account associated with the event. The only excerpt mentions credit cards, so the precise interpretation of the account-type argument is not fully established.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "on your credit cards"
+      ],
+      "near_miss_distinctions": [
+        "This concerns an account category or form, not the specific account holder or account identifier."
+      ],
+      "evidence_context_ids": [
+        "edge:99704cfabbbb5e81aa4b71b1c6f38b0f"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::account_type::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::account_used::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "account_used",
+      "definition": "The account used in carrying out the event. The example describes use of an aunt’s account in Messenger.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "using my aunts account in Messenger"
+      ],
+      "near_miss_distinctions": [
+        "More specific than account_referenced: this label indicates use, not mere mention."
+      ],
+      "evidence_context_ids": [
+        "edge:871d622967dd5676aabb3bab051e3d55"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::account_used::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::accounts referred to::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "accounts referred to",
+      "definition": "Accounts mentioned in connection with the event. The only evidence indicates multiple accounts without clarifying their exact role.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "so many accounts"
+      ],
+      "near_miss_distinctions": [
+        "Unlike accounts, which may identify accounts participating in the event, this wording specifically marks accounts referred to."
+      ],
+      "evidence_context_ids": [
+        "edge:8b2a1d5bcf745abfa93f051bf7cb2da2"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::accounts referred to::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::accounts::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "accounts",
+      "definition": "One or more bank accounts associated with the event, with no more specific role recoverable from the excerpt.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Multiply bank accounts"
+      ],
+      "near_miss_distinctions": [
+        "Unlike accounts referred to, this label does not explicitly restrict the accounts to those merely mentioned."
+      ],
+      "evidence_context_ids": [
+        "edge:dc2afebb4df1599d891d2410963be8a9"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::accounts::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::accreditation_body::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "accreditation_body",
+      "definition": "The body or organization that grants or provides accreditation in the event. The example names BBB as the accrediting body.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "BBB accredited"
+      ],
+      "near_miss_distinctions": [
+        "Unlike accreditation_subject, this is the accrediting body rather than the entity being accredited."
+      ],
+      "evidence_context_ids": [
+        "edge:3e28ad91834c5ee38d7e31e1cb898228"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::accreditation_body::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::accreditation_subject::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "accreditation_subject",
+      "definition": "The entity whose accreditation by BBB or another body is at issue. The excerpt questions whether the entity was truly accredited.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "if they were truly BBB accreditated"
+      ],
+      "near_miss_distinctions": [
+        "Unlike accreditation_body, this is the entity purportedly receiving accreditation."
+      ],
+      "evidence_context_ids": [
+        "edge:ffa5fc7df57950a6bbcdfe7750d40a2e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::accreditation_subject::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::accrediting_organization::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "accrediting_organization",
+      "definition": "The organization associated with granting or providing accreditation in the event. The repeated excerpts identify BBB accreditation but do not reveal further distinctions in the role.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "BBB accreditation"
+      ],
+      "near_miss_distinctions": [
+        "Similar to accreditation_body in the observed use; the contexts do not show whether the labels encode a meaningful distinction."
+      ],
+      "evidence_context_ids": [
+        "edge:2fd4558ee62055f5be965b0ab6acd891",
+        "edge:d1275b0596e058b48c352ae676545931"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::accrediting_organization::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::accusation_topic::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "accusation_topic",
+      "definition": "The alleged conduct or matter that an accusation concerns. The example is an accusation about inability to spell.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "of not being able to spell"
+      ],
+      "near_miss_distinctions": [
+        "Unlike accused party, this is the topic or alleged matter, not the person or organization accused."
+      ],
+      "evidence_context_ids": [
+        "edge:62c396115ba95edb9d6de8c2d70a7a1c"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::accusation_topic::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::accused party::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "accused party",
+      "definition": "The party alleged to have acted improperly in the event. The example suggests a party said to have failed to honor its side of a deal, but the exact referent is not explicit in the excerpt.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "with no intention of keeping their end of the deal"
+      ],
+      "near_miss_distinctions": [
+        "The label identifies an alleged responsible party, not the accuser or the alleged conduct itself."
+      ],
+      "evidence_context_ids": [
+        "edge:6ea1d18d563e5f5abcdc8b131b9e5673"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::accused party::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::accused person::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "accused person",
+      "definition": "A person who is accused or characterized negatively in the event. The example reports being called a scammer.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Called me the scammer."
+      ],
+      "near_miss_distinctions": [
+        "Narrower than accused party where the accused entity is specifically a person; distinct from accuser, who makes or conveys the accusation."
+      ],
+      "evidence_context_ids": [
+        "edge:823b1cfdf6745090a897f0cee9843fa8"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::accused person::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::accused::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "accused",
+      "definition": "The entity against which an accusation or allegation is directed. Examples include entities called a scam and a person or company called out, so the label is not restricted to one entity kind or accusation form.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "he was committing a felony",
+        "they were a SCAM",
+        "This company is a complete scram.",
+        "called him out"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from accuser, who makes the accusation; the examples overlap broadly with accused_party and accused_entity, without establishing a consistent finer distinction."
+      ],
+      "evidence_context_ids": [
+        "edge:a7df59c866675ebfaab6ccbaca791cdf",
+        "edge:d2842b3590db5e8ab320b8f800800087",
+        "edge:c5ac1b69e4dd5a5484282b74e05f4a45",
+        "edge:8a5360254e295c03b2906cc255e6372e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::accused::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::accused_company::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "accused_company",
+      "definition": "The company alleged to have engaged in a scam or other wrongdoing in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "an online scam by this company"
+      ],
+      "near_miss_distinctions": [
+        "More specific to a company than accused or accused_party; not the accuser or the alleged scam itself."
+      ],
+      "evidence_context_ids": [
+        "edge:d55bee21423d5e70b4df6ab8c7d7c633"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::accused_company::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::accused_entity::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "accused_entity",
+      "definition": "The entity characterized as fraudulent, fake, or otherwise improper in the event. Examples refer to a company, but the label itself does not specify an entity subtype.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "This company is a SCAM.",
+        "This company is a fake"
+      ],
+      "near_miss_distinctions": [
+        "Broader in form than accused_company, though the observed examples also happen to concern companies."
+      ],
+      "evidence_context_ids": [
+        "edge:1a7ea7a4b0395abdac1f5b02c3d5b22e",
+        "edge:b749166d59925d69b205b5d6edb051c3"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::accused_entity::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::accused_organization::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "accused_organization",
+      "definition": "An organization alleged to have engaged in improper practices or to be a scam in the event. The excerpts name organizations accused of misconduct.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "practices by EdX and 2U",
+        "SHANKAR CONSULTING INC IS A SCAM"
+      ],
+      "near_miss_distinctions": [
+        "Specifically labels an organization, rather than an unspecified accused entity or an individual accused person."
+      ],
+      "evidence_context_ids": [
+        "edge:98f70985b6f650d0968f7ad86b8c9002",
+        "edge:6ea1aa2b0c6b5462804ad700008aef98",
+        "edge:f5262a82f4075fafb1d671efdaea1b0c"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::accused_organization::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::accused_parties::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "accused_parties",
+      "definition": "One or more parties alleged to have committed an offense or wrongdoing. The excerpt concerns people being reported for theft but does not identify them explicitly.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "put them on report for theft"
+      ],
+      "near_miss_distinctions": [
+        "Plural wording suggests multiple or collective parties; the evidence does not show whether they are people or organizations."
+      ],
+      "evidence_context_ids": [
+        "edge:34ccd3511f215d00b950bf53ff3584e1"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::accused_parties::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::accused_party::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "accused_party",
+      "definition": "A person, group, or organization alleged to have committed fraud, a scam, hacking, or other wrongdoing in the event. The examples vary in form and do not restrict the party to a particular entity type.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I said he hacked my relatives messenger!",
+        "they are committing fraudulent transactions",
+        "They're openly scamming me",
+        "reporting them for fraud",
+        "This company is a FRAUD"
+      ],
+      "near_miss_distinctions": [
+        "Unlike accuser, this is the target of the allegation. More general than accused_person or accused_company where those labels specify an entity type."
+      ],
+      "evidence_context_ids": [
+        "edge:c094f89b169459839f226c84f236938e",
+        "edge:4b5f18b7d572589fbd6038da3fdfa29f",
+        "edge:f7620a12ce715feba1e696cbf91d0103",
+        "edge:4263ce93cecc51eaac106f13b0275451",
+        "edge:b0c5e66959165fa0a044fa5fc00673ca",
+        "edge:c4d66046defe5b41b06726ee5705b76d",
+        "edge:5c01b9a408ad5b1dbeb25c21aea77978",
+        "edge:1687e8a2105053e1b8fa9db904d6d73b"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::accused_party::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::accused_person::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "accused_person",
+      "definition": "A person accused of being fake, a scammer, or otherwise implicated in wrongdoing in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "He's a fake",
+        "I was aware that she was a scammer"
+      ],
+      "near_miss_distinctions": [
+        "Specifically identifies a person, unlike the broader accused_party or accused_entity; distinct from accuser."
+      ],
+      "evidence_context_ids": [
+        "edge:90db0a874dc15255ac742bd9a747c3fb",
+        "edge:72ef12cf85d35cf1812709186c813a86"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::accused_person::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::accuser::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "accuser",
+      "definition": "The entity that makes or communicates an accusation in the event. Examples include telling or informing another person about an allegation; one excerpt also depicts an accusation being returned toward the speaker.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I let him know",
+        "I told him",
+        "“she” was upset. Called me the scammer."
+      ],
+      "near_miss_distinctions": [
+        "Opposite participant role from accused: the accuser communicates the allegation, while the accused is its target."
+      ],
+      "evidence_context_ids": [
+        "edge:795af9a17aa9511f84aca96fda0c4c8d",
+        "edge:142ef0e08b8659af9445a68f8790bb68",
+        "edge:662e7d8edb385ee592f430fc530ff3d8"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::accuser::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::acquirer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "acquirer",
+      "definition": "The entity that obtains or gets something in the event. The excerpts show getting something but do not identify the acquired item or establish a narrower acquisition sense.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "We ended up having to get",
+        "I went and got some"
+      ],
+      "near_miss_distinctions": [
+        "The role concerns the obtaining participant, not the thing acquired."
+      ],
+      "evidence_context_ids": [
+        "edge:6aa3611a0af759b8a1b8333165f729cc",
+        "edge:434b78194aa852bcba8e6b0c50706f51"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::acquirer::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::action::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "action",
+      "definition": "An action or course of action associated with the event. The examples range from legal actions to sending something back, so the label appears broad.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "legal actions",
+        "sending those backto them"
+      ],
+      "near_miss_distinctions": [
+        "Unlike actor, this identifies the action rather than the entity performing it; do not infer a specific action subtype from these examples."
+      ],
+      "evidence_context_ids": [
+        "edge:d938bcf8847c5e689aa514590d6b7322",
+        "edge:904d80ccd8775ea5b6956026ea305e7d",
+        "edge:df66e424087152438efe44875f693226"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::action::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::action_subject::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "action_subject",
+      "definition": "The action or matter that is the subject of an event or instruction. The example refers to proceeding with a change of address.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "proceed  with the change of address"
+      ],
+      "near_miss_distinctions": [
+        "This is the action under discussion, not necessarily the person who performs it or an action already completed."
+      ],
+      "evidence_context_ids": [
+        "edge:7aca324211f8560e8a3be4e3793ead06"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::action_subject::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::action_taken::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "action_taken",
+      "definition": "A precautionary or other action taken in connection with the event. The only excerpt mentions proper precautions without specifying them.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the proper precautions"
+      ],
+      "near_miss_distinctions": [
+        "The label suggests an action carried out, but the evidence does not establish which action or who performed it."
+      ],
+      "evidence_context_ids": [
+        "edge:0dc73da3e7905847b4c5615f2f03557b"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::action_taken::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::action_to_stop::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "action_to_stop",
+      "definition": "An action or behavior that is to be stopped in the event. The example specifies stopping calls.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "STOP all of these calls"
+      ],
+      "near_miss_distinctions": [
+        "Unlike action_taken, this identifies the action targeted for cessation, not an action already taken."
+      ],
+      "evidence_context_ids": [
+        "edge:c251be19273959518a3f01a9cd8f2710"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::action_to_stop::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::activity::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "activity",
+      "definition": "An activity performed or completed in connection with the event. The example refers to completing a survey.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "completed the survey"
+      ],
+      "near_miss_distinctions": [
+        "The label identifies the activity, not the participant performing it."
+      ],
+      "evidence_context_ids": [
+        "edge:737b443c47ef537e8f58d9c13ee0f8c9"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::activity::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::activity_found::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "activity_found",
+      "definition": "Activity discovered or identified during the event. The example is suspicious activity.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "we found some suspicious activity"
+      ],
+      "near_miss_distinctions": [
+        "Unlike activity, this label specifically marks activity that was found or detected."
+      ],
+      "evidence_context_ids": [
+        "edge:7fdff24ea92151deb01c03912c026528"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::activity_found::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::activity_not_continued::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "activity_not_continued",
+      "definition": "The activity that is not to be continued, or whose continuation is being discussed. The excerpt names continuing with a scam but does not clarify whether it was actually stopped.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "continue with the scam"
+      ],
+      "near_miss_distinctions": [
+        "Do not infer that the activity was completed or actually discontinued; the evidence only links it to non-continuation."
+      ],
+      "evidence_context_ids": [
+        "edge:b37e6a68503454b18ccdeb034525d534"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::activity_not_continued::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::actor::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "actor",
+      "definition": "An entity that performs, initiates, directs, or is otherwise responsible for the event’s action. Examples include people and organizations, and vary between completed, requested, and prospective actions.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "my husband hung up right away",
+        "EdX and 2U used a fake UConn email",
+        "which I did",
+        "told me to call",
+        "they were going to"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from actor_expected_to_change, which specifies an expected change-maker; these examples otherwise do not establish finer actor subtypes."
+      ],
+      "evidence_context_ids": [
+        "edge:cbd118f906d65fdb8edbcc902a88feab",
+        "edge:ce5e37828d56587ab36392d06e7043c6",
+        "edge:243b9e98392a5a079b974f70f3806dda",
+        "edge:74218558e4ce52858e8b511069edf65a",
+        "edge:7129850d5d5d512ca75a65071cc5453f",
+        "edge:3e8b3a823fb6532b9918a9e5af401cf1",
+        "edge:efe5f45be5f55db1886c1411559a936e",
+        "edge:ba1548227e1050649e95dccdaf1be9d3"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::actor::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::actor_expected_to_change::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "actor_expected_to_change",
+      "definition": "The entity expected to change its behavior or operation in connection with the event. The example expects a business to stop.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "this business to stop"
+      ],
+      "near_miss_distinctions": [
+        "More specific than actor: it identifies who is expected to change, not simply who performs an event action."
+      ],
+      "evidence_context_ids": [
+        "edge:3e5e38a3b97f56b0a9fb09b162644a17"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::actor_expected_to_change::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::actors::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "actors",
+      "definition": "One or more entities acting in connection with the event. The sole example identifies employees, without specifying their particular action.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "employees"
+      ],
+      "near_miss_distinctions": [
+        "Plural form suggests multiple actors; the excerpt does not establish whether they are direct performers or another actor subtype."
+      ],
+      "evidence_context_ids": [
+        "edge:85023907deab536d8485eec97de4492c"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::actors::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::ad::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "ad",
+      "definition": "The ad-related entity associated with the event. The only excerpt says “answered it,” leaving unclear whether the argument is an advertisement, an ad contact, or another ad-related item.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "answered it"
+      ],
+      "near_miss_distinctions": [
+        "The example does not support treating this as a clearly identified actor or action role."
+      ],
+      "evidence_context_ids": [
+        "edge:4bb56c2cb71252e68c94609fee84a3a6"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::ad::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::additional_item::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "additional_item",
+      "definition": "An extra item associated with the event, beyond another item already mentioned. The example names ankle and knee, without enough context to determine the item category.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "also ankle and knee"
+      ],
+      "near_miss_distinctions": [
+        "Broader than additional_ordered_product, which specifically concerns an ordered product."
+      ],
+      "evidence_context_ids": [
+        "edge:0f96542ccb005240be9d29d592f1d002"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::additional_item::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::additional_item_ordered::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "additional_item_ordered",
+      "definition": "An extra item ordered in connection with the event. The example mentions extra letters but does not provide further order details.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "along with extra letters"
+      ],
+      "near_miss_distinctions": [
+        "Unlike additional_item, this label specifically marks an item as ordered."
+      ],
+      "evidence_context_ids": [
+        "edge:f4bd87c7884b53459b9f652ec34de712"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::additional_item_ordered::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::additional_money::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "additional_money",
+      "definition": "Further money or an additional amount associated with the event. The example indicates more after an earlier amount but does not specify the sum.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "And more after that."
+      ],
+      "near_miss_distinctions": [
+        "The role concerns additional money, not an additional non-monetary item."
+      ],
+      "evidence_context_ids": [
+        "edge:c1839a40d1105346bebe83914e7b620d"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::additional_money::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::additional_ordered_product::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "additional_ordered_product",
+      "definition": "A further product ordered in connection with the event. The example identifies two cat tags as ordered products.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "we ordered 2 cat tags"
+      ],
+      "near_miss_distinctions": [
+        "More specifically denotes an ordered product than additional_item, which does not establish ordering or product status."
+      ],
+      "evidence_context_ids": [
+        "edge:92fbb61d87c45af1ae5ac6ca98105555"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::additional_ordered_product::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::additional_platforms::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "additional_platforms",
+      "definition": "Other platforms or sites in addition to a platform already mentioned in the event. The example refers to other rental sites.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "as well as a few other popular rental sites"
+      ],
+      "near_miss_distinctions": [
+        "The argument is a set of additional platforms, not the primary platform or a product listed on one."
+      ],
+      "evidence_context_ids": [
+        "edge:3d3fd8650cf55412b27ea8e77bb49445"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::additional_platforms::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::additional_prize::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "additional_prize",
+      "definition": "An extra prize associated with the event. The repeated evidence names a Consolidation Mercedes Benz Car as an additional prize.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "an additional Consolidation Mercedes Benz Car"
+      ],
+      "near_miss_distinctions": [
+        "This is specifically a prize, not simply any additional item or ordered product."
+      ],
+      "evidence_context_ids": [
+        "edge:1469b7c7f619548e8c3b2d052d8a5021",
+        "edge:e77640016ad45e1c8f9dcc6aa0517991"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::additional_prize::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::additional_promised_item::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "additional_promised_item",
+      "definition": "An extra item represented as promised in connection with the event. The example mentions ankle and knee, but its full context is insufficient to clarify what those items are.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "also ankle and knee"
+      ],
+      "near_miss_distinctions": [
+        "The label specifies an item as promised, unlike additional_item, which does not indicate a promise."
+      ],
+      "evidence_context_ids": [
+        "edge:aee4dbcbc38554e99c8f409d3976ff85"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::additional_promised_item::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::additional_to::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "additional_to",
+      "definition": "An entity or fee added on top of another amount or item in the event. The example is a fee added to a state-government fee.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "on top of a state government fee"
+      ],
+      "near_miss_distinctions": [
+        "This marks an additive relationship to another item, rather than simply naming an additional item."
+      ],
+      "evidence_context_ids": [
+        "edge:0faa92ebaa7c5cf485cbb590295737ac"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::additional_to::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::address::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "address",
+      "definition": "An address entity associated with the event. The examples include a physical street address, a website-provided address, a Bitcoin address, and an address someone wants removed; the specific address sense depends on context.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the address",
+        "the address provided on the website",
+        "to a specific Bitcoin address",
+        "at the special BTC Bitcoin address",
+        "214 E Dryden St. Glendale Ca 91207",
+        "to remove my address.",
+        "Datamax has a physical address",
+        "The address above"
+      ],
+      "near_miss_distinctions": [
+        "The examples span physical, digital/payment, and personal-address uses; do not force them into one narrower subtype."
+      ],
+      "evidence_context_ids": [
+        "edge:13407105c41e5313b35f1b689687ef1c",
+        "edge:5f1084f522f259b3b041d85892324aed",
+        "edge:f5f5e85f7b125bb0ba81e435374fe7a8",
+        "edge:baa28256190b50c981b6288c81e489da",
+        "edge:8790b574676d582f99508adc9608b3a6",
+        "edge:40069ed3244c5e8fab6f954935db9327",
+        "edge:e5646a6b0ebc5c53b7b3b6003b0eb724",
+        "edge:5fa0a90c909e5ff7af0477332a992dc5"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::address::Event>Entity"
+    }
+  ]
+}

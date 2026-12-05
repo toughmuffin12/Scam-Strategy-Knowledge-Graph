@@ -1,0 +1,1053 @@
+{
+  "definitions": [
+    {
+      "definition_id": "semantic_role::payment_card::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "payment_card",
+      "definition": "Entity argument of a payment-related event, specifically a credit or debit card involved in authorization, charging, or receiving money. The event is the source and the card entity is the target; this is narrower than payment_method, which can cover non-card methods.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "on my credit card",
+        "my credit card would be charged",
+        "my debit or credit card"
+      ],
+      "near_miss_distinctions": [
+        "payment_instrument is also used for payment means, including checks and cash; this label is specifically card-related.",
+        "payment_destination identifies where funds are sent, not a card used or involved in a charge."
+      ],
+      "evidence_context_ids": [
+        "edge:567bbd2afc615836848963e1cc3992b0",
+        "edge:49cbad717e14569789852eca010e6751",
+        "edge:09a448a5b6785bbe92bc0e4653519ad0",
+        "edge:92f939c313ed50c9a7862cba754f3e32",
+        "edge:090b5660686e5eed94603942fc3ee54d",
+        "edge:c6adcc2751055eed8b045cd96ae51c87"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::payment_card::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::payment_cards::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "payment_cards",
+      "definition": "Entity argument referring to payment cards involved in a payment-related event; the only observed instance concerns cards obtained and used to make purchases. The event is the source and the card entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "got ahold of our payment cards on there and started making purchases"
+      ],
+      "near_miss_distinctions": [
+        "payment_card is the singular label used for a card linked to an event; this plural label is observed only for cards used in purchases.",
+        "payment_recipient denotes who receives funds, rather than a card used in a transaction."
+      ],
+      "evidence_context_ids": [
+        "edge:2f483e31780857b89c94d9a0f3293a7e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::payment_cards::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::payment_channel::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "payment_channel",
+      "definition": "Entity argument identifying a channel through which a payment-related event occurs, such as a bank or unspecified channels. The event is the source and the channel entity is the target; the evidence does not establish whether this means a payment mechanism or a broader route.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "via my bank",
+        "through whatever channels theyre using at that particular time"
+      ],
+      "near_miss_distinctions": [
+        "payment_method names a means of payment; payment_channel can refer more broadly to the route or channel.",
+        "payment_service names a specific service such as PayPal or Western Union."
+      ],
+      "evidence_context_ids": [
+        "edge:2c54f79cbe19523c8379d4f014fa2204",
+        "edge:cbbb314d1a0f508e818a742be22988fd"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::payment_channel::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::payment_condition::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "payment_condition",
+      "definition": "Entity argument expressing a limitation or condition associated with a payment event; the observed condition is that only shipping is paid. The event is the source and the condition-related entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "only pay shipping"
+      ],
+      "near_miss_distinctions": [
+        "payment_context marks surrounding circumstances of payment; payment_condition is specifically a constraint or qualification."
+      ],
+      "evidence_context_ids": [
+        "edge:4aa88e3787d152e7bdf85b6f13db7c96"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::payment_condition::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::payment_context::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "payment_context",
+      "definition": "Entity argument associated with the circumstances or surrounding situation of a payment event, including paying something off, paying shipping, or payments from which money was taken. The event is the source and the context-related entity is the target; the examples do not identify one more specific context type.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "when I pay this off",
+        "except when paying the shipping",
+        "my payments then they took more out"
+      ],
+      "near_miss_distinctions": [
+        "payment_condition denotes a constraint on payment; this label is used more broadly for surrounding payment circumstances.",
+        "payment_for identifies what a payment is for."
+      ],
+      "evidence_context_ids": [
+        "edge:6611884cd4ff5ee7b48bf7ed6b109fc8",
+        "edge:684628f1ee8c51639b97835ccf5fbd81",
+        "edge:9a673cfffb0058648660487fba6a31e7"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::payment_context::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::payment_descriptor::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "payment_descriptor",
+      "definition": "Entity argument describing or characterizing a payment event; the observed phrase concerns the company name appearing on a transaction rather than the ordering site's name. The event is the source and the descriptor entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "it wasn't even from the company name of the site i ordered from"
+      ],
+      "near_miss_distinctions": [
+        "payment_name specifically denotes a name associated with payment; this descriptor example is also name-related, so the boundary is uncertain."
+      ],
+      "evidence_context_ids": [
+        "edge:5aa0c3bbfca95f92be11d218e1a13d5d"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::payment_descriptor::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::payment_destination::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "payment_destination",
+      "definition": "Entity toward which payment is directed or where payment is to be sent, including an office, email address, country, account, wallet, or account location. The payment event is the source and its destination entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "he needed to call the office",
+        "Send it to toxicscar@hotmail.com",
+        "pay to turkey",
+        "to this account wallet -",
+        "my Bitcoin wallet 188rqWHkgRf8mXfn7sj3iHeXeJ324SvGtH",
+        "to an account in London"
+      ],
+      "near_miss_distinctions": [
+        "payment_recipient identifies a receiving person or organization; payment_destination emphasizes the endpoint or address, though these may overlap.",
+        "payment_location identifies where a payment occurs, not necessarily where funds are directed."
+      ],
+      "evidence_context_ids": [
+        "edge:c38af2fd883a56ddbce3a05182b8403d",
+        "edge:8976be946f7c5717a440ed6c75ee0f35",
+        "edge:fec6a24bd4855580961d15b6fd4478ed",
+        "edge:c5427fd1293e5e3d8e1792505e8da060",
+        "edge:7487edf165635abfada1053df4f3c041",
+        "edge:609648965efe5f8885250c88b3fc608e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::payment_destination::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::payment_for::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "payment_for",
+      "definition": "Entity denoting the bill, item, service, debt, or other consideration that a payment event covers or settles. The payment event is the source and the covered entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I owed a bill",
+        "paying $425 per month",
+        "with the monkeys arrived",
+        "pay for the puppy",
+        "charged $64.90 for the quilt",
+        "they would settle the debt",
+        "I paid"
+      ],
+      "near_miss_distinctions": [
+        "payment_recipient identifies who receives the funds, rather than the bill, item, or debt covered.",
+        "payment_purpose can overlap when an entity is described as the reason for paying; this label is directly framed as what payment is for."
+      ],
+      "evidence_context_ids": [
+        "edge:233e0373aac75f61a825f9cd06e624cc",
+        "edge:1d4bccc438e4519d966e93a5e6ea0573",
+        "edge:5385faacc85955eca8ad55b93203a48b",
+        "edge:dee148e909285bc7a863536c6b11009b",
+        "edge:d23dd0c5dfa557eda3638f0b0fe02ca1",
+        "edge:f7b27182e5e55abb813c9bee182872a7",
+        "edge:b7a198a496125d83870b28ccfe945435",
+        "edge:5baacb4978a3526885870c93a1d08209"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::payment_for::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::payment_handler::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "payment_handler",
+      "definition": "Entity handling or facilitating a payment event; the only observed instance names a bank as the route through which payment occurs. The event is the source and the handler entity is the target, but the evidence may instead indicate a channel.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "through our bank"
+      ],
+      "near_miss_distinctions": [
+        "payment_processor suggests an entity actively processing or stopping a transaction; this single example does not clarify whether a bank is a handler or simply a channel.",
+        "payment_channel denotes a route through which payment occurs."
+      ],
+      "evidence_context_ids": [
+        "edge:c67c6c894feb551b8722c68fd23a0dc1"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::payment_handler::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::payment_information::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "payment_information",
+      "definition": "Entity consisting of information about payments made to another party. The payment-related event is the source and the information entity is the target; the example does not specify the information's format or content beyond payment history.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the payments you have made to them"
+      ],
+      "near_miss_distinctions": [
+        "payment_subject denotes the particular payment being discussed, not information about payments."
+      ],
+      "evidence_context_ids": [
+        "edge:a456149dc9ae5881a47800e3250bb074"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::payment_information::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::payment_instrument::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "payment_instrument",
+      "definition": "Entity used as a payment instrument or associated with executing a payment, including cards, a check, and a gift card; one example also refers to a card statement. The payment event is the source and the instrument-related entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "credit card statement",
+        "credit card",
+        "My credit card was charged",
+        "a ck",
+        "I will be paying with a Certified Check",
+        "The ITunes Gift Card is just a means of activation.",
+        "debit cards"
+      ],
+      "near_miss_distinctions": [
+        "payment_method also covers ways of paying, including cards and digital transfer; the observed instrument examples emphasize tangible or account-based payment instruments.",
+        "payment_service refers to a named transfer service rather than the card, check, or gift card itself."
+      ],
+      "evidence_context_ids": [
+        "edge:6129e4512aff55689d9641beea34b28c",
+        "edge:9bd191fba51553499a2d35f34993d07e",
+        "edge:61bc8ee0cbaf591e8782ff9a05bfc648",
+        "edge:7af41243e576590082c12113be860bc8",
+        "edge:966b6eb507d6554799868ad26ca4af7b",
+        "edge:8c9b8e33548659fea5ab718fc9a8ce57",
+        "edge:6ab160d101b4502f9e5d4f5b2bb5e11e",
+        "edge:c2692d57c7e950dea7ed368f4bba6267"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::payment_instrument::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::payment_location::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "payment_location",
+      "definition": "Entity identifying the physical place or site where a payment-related event takes place, such as a kiosk or an apartment. The event is the source and the location entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "one of their \"kiosks\"",
+        "go to the mechanic's apartment"
+      ],
+      "near_miss_distinctions": [
+        "payment_destination is where funds are sent; payment_location is where the payment activity occurs.",
+        "payment_location_option refers to a proposed location among alternatives."
+      ],
+      "evidence_context_ids": [
+        "edge:301058ffa9195fb6b18ccb0b30366be3",
+        "edge:de8cc36b8b7f54b2bb0cb14d2578d1a2"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::payment_location::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::payment_location_option::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "payment_location_option",
+      "definition": "Entity presented as an available location option for a payment-related event. The event is the source and the candidate location entity is the target; the example names banks as alternatives.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "at Bank America or Wells Fargo."
+      ],
+      "near_miss_distinctions": [
+        "payment_location identifies a payment location without necessarily presenting it as an option."
+      ],
+      "evidence_context_ids": [
+        "edge:29c91223f1ab55d6ad91344cdac6417f",
+        "edge:1fe818bb42e35aa49aa6e9b609b280e2"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::payment_location_option::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::payment_medium::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "payment_medium",
+      "definition": "Entity denoting the medium used to make a payment; the only observed example is cash. The payment event is the source and the medium entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "with cash"
+      ],
+      "near_miss_distinctions": [
+        "payment_instrument is used for cards, checks, and similar instruments; payment_medium is observed here for cash, but the broader distinction is not established."
+      ],
+      "evidence_context_ids": [
+        "edge:cffbcd1afffb5e20b5fbb0a3e0d4df69"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::payment_medium::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::payment_method::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "payment_method",
+      "definition": "Entity denoting a way or mechanism used or accepted for a payment, including credit cards, a Bitcoin address, e-transfers, PayPal, or a masked method. The payment event is the source and the method entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "my credit card would continue to be charged",
+        "credit cards",
+        "BTC type address",
+        "with my credit card via phone",
+        "via ******* *****",
+        "or e-transfers",
+        "they accept PayPal",
+        "the special BTC Bitcoin address"
+      ],
+      "near_miss_distinctions": [
+        "payment_service specifically labels a named service such as PayPal or Western Union; payment_method is broader and also covers cards, addresses, and transfer forms.",
+        "payment_instrument focuses on an instrument such as a card or check; the observed method label includes non-instrument mechanisms."
+      ],
+      "evidence_context_ids": [
+        "edge:6d79002e60335448966ebbdd1906cd51",
+        "edge:b8bcf8e4925f5e8abd818449715aa603",
+        "edge:b1de2ba489ae5ee89ecf93f3aa2d4a72",
+        "edge:ef71901a0af052cc8933e93868e3aead",
+        "edge:98a93e4501195ca1a26379cfade05aff",
+        "edge:f91c6bfb271c5a499bbe2946557723a7",
+        "edge:e91f0cdf76c35e1d8d32537ce0a04378",
+        "edge:ee323bd495d853799498e18c2f0bb86a"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::payment_method::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::payment_method_1::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "payment_method_1",
+      "definition": "Entity denoting one payment method, specifically PayPal, in a context distinguishing multiple methods. The payment event is the source and this method entity is the target; the suffix is retained as part of the observed label without inferring a general ordering convention.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they would ask for PayPal"
+      ],
+      "near_miss_distinctions": [
+        "payment_method_2 is the separate label used for the debit-card alternative in the same context.",
+        "payment_service labels named services, but this instance is explicitly the first method in a contrastive set."
+      ],
+      "evidence_context_ids": [
+        "edge:1ff257fb1e4e56b5993c16b50893c999"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::payment_method_1::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::payment_method_2::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "payment_method_2",
+      "definition": "Entity denoting a payment method, specifically a debit card, in a context distinguishing multiple methods. The payment event is the source and this method entity is the target; no broader ordering convention is established.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "or a debit card"
+      ],
+      "near_miss_distinctions": [
+        "payment_method_1 labels the other method in the same context, PayPal.",
+        "payment_method_contrasted labels a method explicitly contrasted with acceptable methods."
+      ],
+      "evidence_context_ids": [
+        "edge:4f3d94a3d0045eebb72fc3c24b296aa4"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::payment_method_2::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::payment_method_contrasted::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "payment_method_contrasted",
+      "definition": "Entity denoting a payment method or transfer type presented as disfavored or contrasted with another method. The payment event is the source and the contrasted method entity is the target; the evidence names Walmart-to-Walmart transfer.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they would never ask for Walmart to Walmart"
+      ],
+      "near_miss_distinctions": [
+        "payment_method names a method without signaling contrast; this label explicitly marks a contrasted method in the observed context."
+      ],
+      "evidence_context_ids": [
+        "edge:ae7441e3a2505a1a86bfe96c6b748fef"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::payment_method_contrasted::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::payment_method_example::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "payment_method_example",
+      "definition": "Entity offered as an example of a payment method; the only instance gives MoneyGram as an example of an untracked way to pay. The payment event is the source and the example method entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "an untracked way (i.e. moneygram)"
+      ],
+      "near_miss_distinctions": [
+        "payment_method labels a method directly, while this label marks the entity as an example."
+      ],
+      "evidence_context_ids": [
+        "edge:ba517c1b0c3f5958ab909c1f3dc44e17"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::payment_method_example::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::payment_name::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "payment_name",
+      "definition": "Entity denoting a name associated with a payment event; the observed phrase refers to the company name shown as the apparent source of a transaction. The event is the source and the name entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "it wasn't even from the company name"
+      ],
+      "near_miss_distinctions": [
+        "payment_descriptor also occurs with a company-name description, so the distinction between these labels is not clear from the examples."
+      ],
+      "evidence_context_ids": [
+        "edge:d3ae2e30e1a1510fb6dca6b6d931a151"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::payment_name::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::payment_not_received::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "payment_not_received",
+      "definition": "Entity associated with a payment that was not received or did not occur; the sole evidence is a phrase indicating that the expected event never happens. The payment event is the source and the unresolved entity argument is the target; its specific referent is unclear.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "which never happens"
+      ],
+      "near_miss_distinctions": [
+        "payment_refused concerns a refusal to pay; this label suggests nonreceipt or nonoccurrence, but the example does not identify what was not received."
+      ],
+      "evidence_context_ids": [
+        "edge:0cfc1f4a235a55ebbea0696a013ef28b"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::payment_not_received::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::payment_object::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "payment_object",
+      "definition": "Entity that is the object of a payment-related sending event; the only evidence is a fragment about not sending something anymore, so the entity's identity and precise role are not recoverable.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "send anymore"
+      ],
+      "near_miss_distinctions": [
+        "payment_for identifies what a payment covers; this fragment does not establish that the object is the item paid for rather than something sent in connection with payment."
+      ],
+      "evidence_context_ids": [
+        "edge:7de54116b74a5a649dc96f6963268f30"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::payment_object::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::payment_obligation::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "payment_obligation",
+      "definition": "Entity denoting an obligation to pay or a payment due, including a separately required payment or a payment referred to as the speaker's own. The payment event is the source and the obligation-related entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I had to pay separately",
+        "my payment"
+      ],
+      "near_miss_distinctions": [
+        "payment_required_from identifies the party from whom payment is required; payment_obligation identifies the obligation itself."
+      ],
+      "evidence_context_ids": [
+        "edge:537098d28e88535eac91af396701d37e",
+        "edge:5701661702235ce8883f6a15dc21efef"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::payment_obligation::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::payment_option::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "payment_option",
+      "definition": "Entity presented as an available payment option, with the observed alternatives being credit or bank cards. The payment event is the source and the candidate option entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "With a credit card or bank card."
+      ],
+      "near_miss_distinctions": [
+        "payment_method labels a way of paying without necessarily marking it as an option; payment_option marks candidate availability.",
+        "payment_location_option marks a location choice rather than a payment means."
+      ],
+      "evidence_context_ids": [
+        "edge:eb2801ad3bfc599c8655e9c2a0b352d3",
+        "edge:07303211e46952a48892646ceba4b5ab"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::payment_option::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::payment_processor::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "payment_processor",
+      "definition": "Entity participating in processing or controlling a payment transaction; observed examples include a bank stopping a transaction and an office through which a payment was made. The payment event is the source and the processor entity is the target, though the office example leaves the exact role uncertain.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "my bank stopped the 2nd transaction",
+        "We called the office and made the payment"
+      ],
+      "near_miss_distinctions": [
+        "payment_handler is another possible role for an intermediary, but these examples suggest transaction control or facilitation rather than establishing a distinct boundary.",
+        "payment_service names a payment service used to transfer funds."
+      ],
+      "evidence_context_ids": [
+        "edge:6a222a2e31105da8b6af070c6b5cde5e",
+        "edge:13e93de68e6a5fbf8bf9924419cc685e"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::payment_processor::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::payment_purpose::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "payment_purpose",
+      "definition": "Entity denoting the aim, reason, or thing for which a payment is made, such as obtaining a payment, a computer, property-damage compensation, or shipping service. The payment event is the source and the purpose entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "to get the payment",
+        "you have made a payment for your computer.",
+        "pay for the property damage",
+        "for the shipping service"
+      ],
+      "near_miss_distinctions": [
+        "payment_for identifies what the payment covers and can overlap with purpose; these examples include both purposes and goods or services paid for.",
+        "payment_destination identifies where funds go, not why the payment is made."
+      ],
+      "evidence_context_ids": [
+        "edge:79a58664e5575151957c30e28b216f69",
+        "edge:c2ab9b8274e25a7882aec7dc03e74d41",
+        "edge:92907e80fa0d5263826f612a8b061e22",
+        "edge:f66d2184b5ec58ed9e8611fc77d4a68c"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::payment_purpose::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::payment_recipient::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "payment_recipient",
+      "definition": "Entity that receives, is intended to receive, or is described as receiving the funds from a payment event; examples include a Bitcoin wallet and an auto mechanic, while some fragments do not identify the recipient clearly. The payment event is the source and the recipient entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "send the money to the online store's \"Bitcoin\" wallet",
+        "They are receiving the payments on their \"Bitcoin\" wallet only",
+        "to his auto mechanic",
+        "it did go out"
+      ],
+      "near_miss_distinctions": [
+        "payment_destination emphasizes the endpoint or address to which funds are directed; payment_recipient emphasizes the receiving party or account.",
+        "payment_for identifies the bill, item, or debt covered by payment, not its receiver."
+      ],
+      "evidence_context_ids": [
+        "edge:3094f261748e5332ac6e699ef3dbfa68",
+        "edge:aa5e99b18fdb52fe9e170a9158e24b47",
+        "edge:d4eac4d9ed785486a74b721ed4488f4f",
+        "edge:39b94e9fcb2d5184b2f4fbacd0371200",
+        "edge:1039b541dcce5ab8bd7f906f76d2c75f",
+        "edge:39c08524ffc552128feda8255793b63a",
+        "edge:e8ff2b3bb7c95864a024492175e3f2e1",
+        "edge:f02855b7fe125eb990719835043bfcd6"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::payment_recipient::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::payment_refused::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "payment_refused",
+      "definition": "Entity associated with a payment that the speaker or another party would not make; the only evidence is an incomplete refusal phrase, so the target and exact scope are uncertain.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I would not"
+      ],
+      "near_miss_distinctions": [
+        "payment_not_received indicates a payment was not received or did not occur; payment_refused indicates unwillingness or refusal, as suggested by the fragment."
+      ],
+      "evidence_context_ids": [
+        "edge:b06bf7ed9d645245b2c7a79a0bf50a66"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::payment_refused::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::payment_requested_for_sample::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "payment_requested_for_sample",
+      "definition": "Entity denoting what a requested payment is for; the sole example is postage, specified as the only requested charge. The payment event is the source and the requested-payment purpose entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "FOR POSTAGE ONLY"
+      ],
+      "near_miss_distinctions": [
+        "payment_purpose identifies the purpose of a payment more generally; this label specifically marks the purpose of a requested amount."
+      ],
+      "evidence_context_ids": [
+        "edge:afaef276ec52567caea223a541563720"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::payment_requested_for_sample::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::payment_required_from::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "payment_required_from",
+      "definition": "Entity from whom a payment is required, or otherwise associated with the party responsible for a required payment. The payment event is the source and the required-from entity is the target; the example states an amount required but does not clearly identify the payer.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "which required a payment of $800.00"
+      ],
+      "near_miss_distinctions": [
+        "payment_obligation identifies the due payment itself, while this label suggests the party from whom it is required; the single example does not make that distinction explicit."
+      ],
+      "evidence_context_ids": [
+        "edge:4fe1b3bd1f6352039b991d760a203a12"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::payment_required_from::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::payment_sender::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "payment_sender",
+      "definition": "Entity that sends or initiates a payment; the only example concerns a second transaction being blocked and does not clearly identify the sender. The payment event is the source and the putative sender entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "when the second one was blocked"
+      ],
+      "near_miss_distinctions": [
+        "payment_recipient is the receiving party; payment_sender would be the party originating the funds, but the example does not establish its identity."
+      ],
+      "evidence_context_ids": [
+        "edge:24bfc2b9ce995f3c9765918b37b9e885"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::payment_sender::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::payment_service::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "payment_service",
+      "definition": "Entity naming a service used to make or transfer a payment, including Western Union, Cash App, PayPal, Zelle, and Walmart-to-Walmart transfer. The payment event is the source and the service entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "western union only",
+        "through Cashapp",
+        "through PayPal",
+        "through zelle",
+        "via Wal-Mart Money to Money transfer",
+        "PayPal payment",
+        "use PayPal",
+        "through Pay Pal"
+      ],
+      "near_miss_distinctions": [
+        "payment_method is broader and includes cards, addresses, and payment forms; payment_service applies to named services or transfer systems.",
+        "payment_channel may denote a route more generally rather than a named payment service."
+      ],
+      "evidence_context_ids": [
+        "edge:2c4e15dd6f0e5894b6793a800f8fe966",
+        "edge:983cadabfd665dcfbee6ef6f91548da3",
+        "edge:09c97d83c40b580489c141a848b5ffe3",
+        "edge:1b3197a2606c5a5bb988f4064c870388",
+        "edge:a24e0eb4147f5b91af6ab434efc99ba2",
+        "edge:9afd722bf6e35830b31e6892d9ffa476",
+        "edge:cc491b7698e45b368e613534682213eb",
+        "edge:981c255f24aa52b2acbce19ef10643c3"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::payment_service::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::payment_service_not_used::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "payment_service_not_used",
+      "definition": "Entity naming a payment service that is not used in the payment-related situation; the example says PayPal is not used. The event is the source and the unused service entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they don't use pay pal"
+      ],
+      "near_miss_distinctions": [
+        "payment_service identifies a service used or available for payment; this label specifically marks nonuse."
+      ],
+      "evidence_context_ids": [
+        "edge:2732849de44556b59dd525bcea1dbbfe"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::payment_service_not_used::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::payment_service_option::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "payment_service_option",
+      "definition": "Entity naming a service presented as an available payment option, including Western Union or PayPal. The payment event is the source and the candidate service entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "or Western Union",
+        "can be paid via PayPal"
+      ],
+      "near_miss_distinctions": [
+        "payment_service names a service used for payment without necessarily marking it as an alternative.",
+        "payment_option is broader and can refer to a card or other payment means rather than a named service."
+      ],
+      "evidence_context_ids": [
+        "edge:a07c9e150280562daf6890f97ee71f4c",
+        "edge:5fe1728604255b80a20bbbf7d6ebd096"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::payment_service_option::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::payment_source::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "payment_source",
+      "definition": "Entity from which payment funds originate or are drawn, including a customer's payment, an available balance, or an account. The payment event is the source and the funding-origin entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a customers payment",
+        "couldn't be paid by the balance",
+        "They already took the money out of my account"
+      ],
+      "near_miss_distinctions": [
+        "payment_sender denotes the person or party initiating payment; payment_source here can instead be an account, balance, or funds.",
+        "payment_recipient is where funds go, not where they originate."
+      ],
+      "evidence_context_ids": [
+        "edge:729e13b0966b508faf41c5c7aef45bb7",
+        "edge:41f5acc6be27530b8ab29ce05a43c7ad",
+        "edge:269890b006e45eb3838f00f9a94e1992",
+        "edge:a77511794eb359eeb7624d90dce10b44"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::payment_source::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::payment_subject::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "payment_subject",
+      "definition": "Entity specifying which payment is being discussed, characterized as outstanding or past due and associated with a time period. The event is the source and the payment-related subject entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the outstanding payment was from February",
+        "a past due payment"
+      ],
+      "near_miss_distinctions": [
+        "payment_topic labels the broader topic of payment discussion; payment_subject appears to identify a particular payment or its status."
+      ],
+      "evidence_context_ids": [
+        "edge:9cef1ca7fd075cffad3a7019cfb72e60",
+        "edge:3a5ac4c34e1457faa3a52d555c9e42ae"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::payment_subject::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::payment_topic::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "payment_topic",
+      "definition": "Entity that is the subject matter of a payment-related event or discussion; the observed entity is student-loan payments being lowered. The event is the source and the topic entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "lowering my student loan payments"
+      ],
+      "near_miss_distinctions": [
+        "payment_subject can refer to a specific payment and its status; payment_topic denotes the broader matter being discussed."
+      ],
+      "evidence_context_ids": [
+        "edge:205e30db2d475f898afec203dc6728a1"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::payment_topic::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::payment_type::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "payment_type",
+      "definition": "Entity denoting a category or type of payment; the only example identifies handling and processing fees. The payment event is the source and the type entity is the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "handling and processing fees"
+      ],
+      "near_miss_distinctions": [
+        "payment_for identifies what a payment covers; payment_type classifies the payment itself, though the single example could also be interpreted as fees paid."
+      ],
+      "evidence_context_ids": [
+        "edge:9a8fee306fe5526aa7c17b46768c2754"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::payment_type::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::payments_subject_to_stop::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "payments_subject_to_stop",
+      "definition": "Entity denoting payments that are expected to occur and are candidates for being stopped, in the observed case payments due to come out for a scammer. The event is the source and the payments subject to stopping are the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "due to come out for payment to the scammer"
+      ],
+      "near_miss_distinctions": [
+        "payment_not_received concerns a payment that did not arrive or occur; this label concerns payments still expected and potentially stoppable."
+      ],
+      "evidence_context_ids": [
+        "edge:3bb6ae9f8928536294f7e7f00e9448bd"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::payments_subject_to_stop::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::pending_support_matter::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "pending_support_matter",
+      "definition": "Entity representing a matter awaiting support follow-up or resolution; the only example describes sending a trouble ticket and waiting another week. The event is the source and the pending support matter is the target; the evidence does not show that the matter is specifically a payment.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "sent a trouble ticked and waited another week"
+      ],
+      "near_miss_distinctions": [
+        "Payment-related roles above concern payment participants, means, or circumstances; this label's observed instance concerns an unresolved support issue, with no explicit payment link."
+      ],
+      "evidence_context_ids": [
+        "edge:9b54d8cefad55cd2b8611000e8d62906"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::pending_support_matter::Event>Entity"
+    }
+  ]
+}

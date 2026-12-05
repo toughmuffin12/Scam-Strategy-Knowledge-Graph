@@ -1,0 +1,1036 @@
+{
+  "definitions": [
+    {
+      "definition_id": "semantic_role::contacted_party::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "contacted_party",
+      "definition": "The Entity associated as a party to a contact event. Evidence includes entities contacted as well as passive or fragmentary references, so the label does not consistently identify whether the Entity initiated or received contact. Distinct from contacted_person and contacted_service only in their more specific label wording; the observed examples do not establish a reliable difference.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "contacted our local police",
+        "contacting the “owner” over email",
+        "I contacted them"
+      ],
+      "near_miss_distinctions": [
+        "Do not assume this always means the recipient: some evidence is passive or otherwise does not reveal contact direction.",
+        "contacted_person and contacted_service are narrower by label, but the examples do not demonstrate a consistent boundary."
+      ],
+      "evidence_context_ids": [
+        "edge:d3818de189f458d29eaa84ccbc67cfa7",
+        "edge:1c79e945de1f534a99d3101d70462591",
+        "edge:c682450b481552209a084bbcfe92c2de",
+        "edge:bad08b91a903515495f51e63d2c9bf95",
+        "edge:efd3ab24c67956d1b515977eadc44034",
+        "edge:85c6df6bb473555fb0ff2bd99cd238b3",
+        "edge:327e51a0e10c5283963bdbcf24a08fa9",
+        "edge:588a938f74275891a93df4f013aaa6b8"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::contacted_party::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::contacted_person::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "contacted_person",
+      "definition": "The Entity associated with a contact event, apparently a person or other individually identified contact. The evidence includes a person contacted, passive contact references, and incomplete call fragments; the exact direction is not consistent enough to define more narrowly. Distinct from contacted_party in its person-focused label, though the examples do not establish a strict distinction.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I contacted James Brown",
+        "contacted Jessica Cady",
+        "Was contacted"
+      ],
+      "near_miss_distinctions": [
+        "Do not infer that the Entity is always the recipient; passive and incomplete examples obscure direction.",
+        "The evidence does not establish a reliable boundary from contacted_party or contacting_person."
+      ],
+      "evidence_context_ids": [
+        "edge:de02b7d9f52e511784187c17bd76c3c3",
+        "edge:ff4db379fda750e58963ebcfed684cae",
+        "edge:0991fbaede39536dabedf0018d17b348",
+        "edge:d88d78cfc5b95277922e783d687b784a",
+        "edge:61ea775ffce9522ea920c2bef9011281",
+        "edge:662dc93c7b115f9ab6bc2e60ec9b118e",
+        "edge:207d62ceca4354a287bb8c278932d786",
+        "edge:991fd7f5eddc5f8ebff92d2e69a2a6a3"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::contacted_person::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::contacted_recipient::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "contacted_recipient",
+      "definition": "The Entity identified as the recipient of contact in the observed passive construction (“I was later contacted by Microsoft”). The wording of the evidence also allows the Entity to be the contacting source, so the role's actual direction is uncertain; keep it to the Entity associated with the contact event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I was later contacted by Microsoft"
+      ],
+      "near_miss_distinctions": [
+        "The phrase “by Microsoft” identifies the initiator in the quoted sentence, not its recipient; this makes the label's intended role uncertain.",
+        "Do not equate it confidently with contacted_party or contacting_party from this single example."
+      ],
+      "evidence_context_ids": [
+        "edge:52b91a989d9e5ad3abae33ccaf56209d"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::contacted_recipient::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::contacted_service::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "contacted_service",
+      "definition": "The Entity associated with a contact event and identified as a service or service provider in the available evidence. The role links the event to that service; the excerpts do not consistently specify whether contact was successful or its direction.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Squarecash which didn't help",
+        "contacting PayPal"
+      ],
+      "near_miss_distinctions": [
+        "Unlike contacted_person, the evidence points to named services rather than individuals.",
+        "Do not infer a successful resolution: one example explicitly says the service did not help."
+      ],
+      "evidence_context_ids": [
+        "edge:d925eaf24860509aafd79256d00016ea",
+        "edge:dcf1cfb25f2051369f2df44b33eac747"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::contacted_service::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::contacting_organization::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "contacting_organization",
+      "definition": "The organization Entity that initiates or is described as making contact in a contact event. Passive evidence (“contacted by…”) and active evidence (“company contacted me”) both associate the organization with the contacting side.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "contacted by Melrose Legal Services",
+        "This company contacted me"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from contacting_person by referring to an organization rather than an individual; the evidence gives only a small sample.",
+        "Do not confuse with the recipient of contact."
+      ],
+      "evidence_context_ids": [
+        "edge:841f6f11af615072abe64a5514885b49",
+        "edge:761dddbe4f7251329017d533a87808d4"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::contacting_organization::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::contacting_party::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "contacting_party",
+      "definition": "The Entity associated as a party to a contact event. Some examples identify a contacting or contacted party, but passive fragments and mixed active/passive excerpts do not support a consistent assignment of the Entity to the initiator or recipient. Keep the role broad to the contact participant.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I was contacted",
+        "contacted our local police",
+        "I contacted them"
+      ],
+      "near_miss_distinctions": [
+        "Do not force a contacting-side interpretation: examples include both active and passive constructions.",
+        "The evidence overlaps with contacted_party and contacting_person; no stable distinction is demonstrated."
+      ],
+      "evidence_context_ids": [
+        "edge:a7884304f1d55763936492372c2be98d",
+        "edge:eb41a64e11f05971b77c60466c420d19",
+        "edge:68770a6e746a51538588765e64b50bf8",
+        "edge:f5b8769f63225fa0a6f72ecc4b41b1b0",
+        "edge:d373d2806f4056788d55acfcfcfd5a27",
+        "edge:d37c355ddf1153599ee5015157a5cd45",
+        "edge:282d16a992b2505fb8c2bffd7bcb24a6",
+        "edge:96499a06bceb5202862e4d37131ed794"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::contacting_party::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::contacting_person::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "contacting_person",
+      "definition": "The person Entity associated with a contact event, apparently as the person who contacts or is involved in contact. Evidence includes both a person initiating contact and a person identified after a passive contact construction, so the direction is not uniform.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I contacted a psychic",
+        "contacted by Nancy McLean",
+        "by an HR person"
+      ],
+      "near_miss_distinctions": [
+        "Unlike contacting_organization, the label suggests an individual; observed examples include people and an HR person.",
+        "Do not infer that this is always the initiator, because passive examples place the named person after “by”."
+      ],
+      "evidence_context_ids": [
+        "edge:c02f35f2df5e5d17bc7a545e0c5a1336",
+        "edge:c38b250e934d5d4bad75fe1ee7857917",
+        "edge:4b766a93867f54fdaee3104c42c6d15a",
+        "edge:0cf739f38e4f53059a0383fde152b423",
+        "edge:53697148a3765614998398daba684288",
+        "edge:10b32be1f1d0540089c8e923b25a1fd5"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::contacting_person::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::contained_check::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "contained_check",
+      "definition": "A check Entity included in or associated as contained within the event's relevant item or transaction. The excerpt identifies a check and its amount but does not reveal more about the containing event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "and a check for $1,580"
+      ],
+      "near_miss_distinctions": [
+        "The label specifically identifies a check; contained_document refers to a letter of instructions in the same report, not the check itself."
+      ],
+      "evidence_context_ids": [
+        "edge:6871373a73af502996c29dc1815fb19c"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::contained_check::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::contained_document::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "contained_document",
+      "definition": "A document Entity included in or associated as contained within the event's relevant item or package. The available example is a letter of instructions; the surrounding event is not fully shown.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "with a letter of instructions"
+      ],
+      "near_miss_distinctions": [
+        "A check is separately labeled contained_check; do not broaden this role to every contained object."
+      ],
+      "evidence_context_ids": [
+        "edge:82493e15f05c5760981194b025630779"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::contained_document::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::contained_information::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "contained_information",
+      "definition": "Information associated with or present on an Entity relevant to the event. The example is an address appearing on an item; it does not establish whether the information itself or the carrier is the linked Entity.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "my address on it"
+      ],
+      "near_miss_distinctions": [
+        "Unlike containing_document, the label points to information rather than the document or carrier, but the excerpt leaves the argument's exact identity unclear."
+      ],
+      "evidence_context_ids": [
+        "edge:d59b944d9dc65e8391a65691451bd305"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::contained_information::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::contained_instrument::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "contained_instrument",
+      "definition": "An instrument Entity included in or associated with something sent in the event. The available example is a check sent in an envelope; it is unclear whether the label targets the check or another instrument-like item.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I was sent an envelope with a check."
+      ],
+      "near_miss_distinctions": [
+        "Do not treat this as a general container role: the envelope is separately represented by container in the same evidence context.",
+        "The distinction from contained_check and contained_item is uncertain."
+      ],
+      "evidence_context_ids": [
+        "edge:836116d538d05953bd9febef85a73a2a"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::contained_instrument::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::contained_item::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "contained_item",
+      "definition": "An item included in or associated with the event. The one excerpt identifies a check for a stated amount, but the label does not establish a more specific item category or containment structure.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a check for 1500 dollars"
+      ],
+      "near_miss_distinctions": [
+        "The evidence overlaps with contained_check and does not establish a consistent distinction between the two labels."
+      ],
+      "evidence_context_ids": [
+        "edge:57a244ca1be15cefab7d325bb76e8349"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::contained_item::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::container::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "container",
+      "definition": "The Entity that contains, encloses, packages, or carries something associated with the event. Examples include an envelope, package, letter, and shipping container; the relation points from the event to the container Entity.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I was sent an envelope with a check.",
+        "no receipt in my package",
+        "a letter inside",
+        "the shipping container"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish the container from its contents, which are identified by labels such as contained_item or contained_document.",
+        "The examples include both a physical package and a shipping container; no narrower container type is implied."
+      ],
+      "evidence_context_ids": [
+        "edge:b33c848ac16f56d0815d938f5ec756c6",
+        "edge:9db8008e637e57ec9f829c56c6a478bb",
+        "edge:05ca11ea9ee75ee6ba17b73c7b89dbf4",
+        "edge:8cf9810ece6e57219356397b053e24cb",
+        "edge:046402bac28f5193b99eed137c16eb57"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::container::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::containing_communication::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "containing_communication",
+      "definition": "A communication Entity that contains or carries material relevant to the event. The observed example is a link provided in an email, though it is unclear whether the linked Entity is the email or the link.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "The link provided in the email"
+      ],
+      "near_miss_distinctions": [
+        "Unlike containing_document, the label emphasizes a communication; the example's precise argument is ambiguous."
+      ],
+      "evidence_context_ids": [
+        "edge:ae575360530a5268958bd2ea4f0e447d"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::containing_communication::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::containing_document::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "containing_document",
+      "definition": "A document Entity that contains information relevant to the event. The example is a list bearing an address, though the excerpt does not fully resolve whether the Entity is the list or its contents.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a list that had my address on it"
+      ],
+      "near_miss_distinctions": [
+        "Unlike contained_document, this label describes the document as the container of information; the available evidence is too limited to confirm a strict distinction."
+      ],
+      "evidence_context_ids": [
+        "edge:4d22c7255c5d562e97c3fee521325dd1"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::containing_document::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::content::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "content",
+      "definition": "An Entity that constitutes or is conveyed, sent, stated, viewed, or otherwise forms the content associated with an event. Examples span images, a survey, a complaint, a product, pictures, and statements, so the role is broad and context-dependent.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "send images",
+        "Was sent a survey",
+        "lodge a complaint",
+        "they will ship you a product",
+        "the pictures"
+      ],
+      "near_miss_distinctions": [
+        "Do not narrow this to message text: examples also include physical products and images.",
+        "content_subject, content_seen, content_reviewed, and content_source indicate more specific associations than the broad observed use of content."
+      ],
+      "evidence_context_ids": [
+        "edge:4024881a1fd25d358e6cc71900fbb50e",
+        "edge:d3a2bd54689259389d7f1b62a433da09",
+        "edge:6bf3355e063e55af81013098ffd9b144",
+        "edge:06beb4c227485be2b39e41ebc5237759",
+        "edge:68edf35f02375c3e80741d2741071e78",
+        "edge:402022449388577d94a54823c79a3b80",
+        "edge:e4376ca8869659999d6c42dfd34d7be6",
+        "edge:363bf4fc4e445f2ab48d464bbddfd9f3"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::content::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::content_concern::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "content_concern",
+      "definition": "The subject matter or concern associated with the event's content. The excerpt concerns a claim for remaining funds and the other party's response; it does not make clear whether the Entity is the claim, funds, or response.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "try to claim the other 100k and they ignored me and told me that was it"
+      ],
+      "near_miss_distinctions": [
+        "Unlike broad content, this label suggests content that an event or communication concerns; the exact linked Entity is unclear."
+      ],
+      "evidence_context_ids": [
+        "edge:e8a5bbca6f095aacb58e92a8c6905539"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::content_concern::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::content_reviewed::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "content_reviewed",
+      "definition": "The Entity that is reviewed or consulted as content in the event. The observed example is an FAQ resource; the excerpt does not show the reviewing action itself.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the FAQs"
+      ],
+      "near_miss_distinctions": [
+        "The label is more specific than content by indicating review or consultation; it differs from content_seen only by the stated action."
+      ],
+      "evidence_context_ids": [
+        "edge:a24fb2b8acfe5b29b6c1d4d3cad158b8"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::content_reviewed::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::content_seen::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "content_seen",
+      "definition": "The Entity that is seen or viewed in the event. The example is a set of complaints; it does not establish whether the entire set or its representation is the argument.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I saw all the complaints"
+      ],
+      "near_miss_distinctions": [
+        "Unlike content_reviewed, the evidence supports seeing rather than deliberate review; only one example is available."
+      ],
+      "evidence_context_ids": [
+        "edge:08e48391aac25554a89327306c753289"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::content_seen::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::content_source::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "content_source",
+      "definition": "An Entity identified as the source or location of content associated with the event. The example refers to an “About us” section containing information about a location; whether the section or its publisher is the source is unclear.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the About us section which just mentions Irvine, Ca"
+      ],
+      "near_miss_distinctions": [
+        "Unlike content_subject, this label points toward a source or location of content rather than its topic, though the single example is ambiguous."
+      ],
+      "evidence_context_ids": [
+        "edge:cf3035d08cbe52769487a7f9561df4ae"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::content_source::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::content_subject::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "content_subject",
+      "definition": "The subject or topic represented in content associated with an event. The examples include conduct, refund or cancellation terms, and reporting someone for fraud; this broad evidence does not establish whether the argument is the topic, quoted content, or an associated action.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I was acting aggressive",
+        "no refunds no cancellation",
+        "reporting them for fraud"
+      ],
+      "near_miss_distinctions": [
+        "Unlike content_source, this label points to what content is about rather than where it came from.",
+        "The examples vary substantially, so avoid inferring a narrower subject-matter category."
+      ],
+      "evidence_context_ids": [
+        "edge:b8be7d2ebf485fe187c5266f2a95316b",
+        "edge:a9d60ff55b1259cbac13e5bbb73d1d57",
+        "edge:6d4c10198311536e93d784a67c5d1e81"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::content_subject::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::contest::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "contest",
+      "definition": "A contest Entity in which the event takes place or with which it is associated. The examples identify a Facebook contest and “this contest,” without specifying the event's precise role within it.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "IN A FACEBOOK CONTEST",
+        "in this contest"
+      ],
+      "near_miss_distinctions": [
+        "The role links to the contest itself, not necessarily a prize, participant, or outcome; none is established by the examples."
+      ],
+      "evidence_context_ids": [
+        "edge:cde5a8fb59b75be3adf3f28feb194c21",
+        "edge:c4e998cf7cfd56cdb2e49b70a33b5664"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::contest::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::context::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "context",
+      "definition": "An Entity or circumstance that situates the event, including a surrounding activity, source, or relevant situation. The examples include purchasing a home, a financial-relief message, a bank, and shopping on Amazon; the role is broad and its exact contextual relation varies.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "During the purchasing of our home",
+        "from my bank",
+        "While shopping on Amazon"
+      ],
+      "near_miss_distinctions": [
+        "Do not construe this as a single specific relation such as location or time: the examples cover different contextual circumstances.",
+        "The financial-relief excerpt is insufficient to identify its exact context relation."
+      ],
+      "evidence_context_ids": [
+        "edge:b3e84ed6e83e59febaf448d016540a98",
+        "edge:8db24179128352ea84a8f2ac612e687a",
+        "edge:2fae2dd376c25122bfd6b2358448becd",
+        "edge:99200a690fd75ec8a93d296f076a61db"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::context::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::contract sent::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "contract sent",
+      "definition": "A contract Entity associated with being sent in the event. The excerpt only says a contract for a puppy and does not clearly establish that it was actually sent, so retain the label's narrow association rather than infer a completed sending.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a contract for the puppy"
+      ],
+      "near_miss_distinctions": [
+        "Do not equate this with contract_referenced or contract without evidence of a sending relation; the example itself is incomplete."
+      ],
+      "evidence_context_ids": [
+        "edge:b1d5aad888395797b3aa8201925d714b"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::contract sent::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::contract::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "contract",
+      "definition": "A contract Entity involved in, signed in, or otherwise associated with the event. Evidence includes a signed contract, a service contract, and a contract being involved; it does not establish one more specific contract role.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "this contract that I had signed",
+        "a three year service contract",
+        "There was a contract involved."
+      ],
+      "near_miss_distinctions": [
+        "Unlike contract_referenced, this label is not explicitly limited to a contract merely being mentioned; observed examples include a signed or involved contract.",
+        "Do not infer that the event is always signing or sending the contract."
+      ],
+      "evidence_context_ids": [
+        "edge:1a25d3bd1f9d59e08b957300009bbee3",
+        "edge:074187cf85415d06863dea452b720724",
+        "edge:71fe54b08946504da890b8c98ded00c7"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::contract::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::contract_referenced::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "contract_referenced",
+      "definition": "A contract Entity referred to or needed in connection with the event. The example says the contract was needed, but the precise event and whether the contract was merely mentioned or used are not shown.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the reason I needed the contract in the first place"
+      ],
+      "near_miss_distinctions": [
+        "The label suggests reference or mention, but the example also indicates need; do not assume a strict mention-only role.",
+        "Distinct from the broader contract label only insofar as its wording signals reference."
+      ],
+      "evidence_context_ids": [
+        "edge:0a3b40778db65f188779426beb0c8515"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::contract_referenced::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::contractor::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "contractor",
+      "definition": "A contractor Entity hired or selected in connection with the event. The examples identify a person hired and a provider chosen, but do not show a more specific contractual function.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I hired the Scumbag Ganesh Kunapareddy",
+        "We went with \"Johnny\""
+      ],
+      "near_miss_distinctions": [
+        "Do not infer that the contractor is necessarily a party to a written contract; the evidence only supports hiring or selection."
+      ],
+      "evidence_context_ids": [
+        "edge:cf55c4880b835c5ab1f2ec1a8bbe0bdd",
+        "edge:7fe166281aef5165a747e1c5fdefeaa5"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::contractor::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::conversation_participant::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "conversation_participant",
+      "definition": "An Entity participating in a conversation associated with the event. The sole excerpt says a conversation was with a former tenant, identifying the other participant without establishing whether the Entity is always the other party.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "with a former tenant"
+      ],
+      "near_miss_distinctions": [
+        "Unlike correspondent, this label is tied specifically to participation in a conversation; the single example does not show whether written correspondence is included."
+      ],
+      "evidence_context_ids": [
+        "edge:bdbf3d77741f5d2a8dd5b7716ef2bbab"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::conversation_participant::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::copied_business::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "copied_business",
+      "definition": "A business Entity that is copied or imitated in connection with the event. The excerpt mentions “another real business” but does not make the precise copying relation fully explicit.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "another real business"
+      ],
+      "near_miss_distinctions": [
+        "copied_website identifies a website rather than the business itself; the one excerpt does not fully establish the boundary."
+      ],
+      "evidence_context_ids": [
+        "edge:421588f891635710b5b67563afcb6ac5"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::copied_business::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::copied_website::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "copied_website",
+      "definition": "A website Entity that is copied in connection with the event. The excerpt identifies a website as copied but provides no further details about who copied it or how.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the website copied"
+      ],
+      "near_miss_distinctions": [
+        "Unlike copied_business, the linked Entity is described as a website rather than a business; the evidence is limited to one fragment."
+      ],
+      "evidence_context_ids": [
+        "edge:8f5dae48b2ef523f91032701c9f085ac"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::copied_website::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::correct_number::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "correct_number",
+      "definition": "A number Entity identified as the correct number in connection with the event. The example is a telephone number; no broader number type or role is established.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the correct number was 877-770-6408"
+      ],
+      "near_miss_distinctions": [
+        "Do not assume all correct_number arguments are phone numbers, although that is the observed example."
+      ],
+      "evidence_context_ids": [
+        "edge:91e899eb868e55589a0f4c37bc85ddc5"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::correct_number::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::correspondent::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "correspondent",
+      "definition": "An Entity participating in correspondence associated with the event. Examples include a named person and an entity referred to as “them,” while another excerpt explicitly says “I initially corresponded”; the exact side of the correspondence is not consistently specified.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "with someone named Sally Kingswood",
+        "from them",
+        "I initially corresponded"
+      ],
+      "near_miss_distinctions": [
+        "The evidence supports a correspondence participant but does not consistently distinguish sender from recipient.",
+        "conversation_participant is supported specifically for conversation; the excerpts here suggest correspondence but do not define a strict contrast."
+      ],
+      "evidence_context_ids": [
+        "edge:0b7aa4a1452a5f13baff24223733ba9f",
+        "edge:c08c27cea28f53d48391520bc1b17815",
+        "edge:cdccc0627ca1553d96dc571d524bfd62"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::correspondent::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::cost_borne_by_customer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "cost_borne_by_customer",
+      "definition": "A cost associated with the event that is borne by the customer. The only example identifies shipping as the cost, but the excerpt does not explicitly establish who pays it.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "for only the cost of shipping"
+      ],
+      "near_miss_distinctions": [
+        "Do not infer the payer solely from the label: the evidence mentions shipping cost but does not identify the customer directly."
+      ],
+      "evidence_context_ids": [
+        "edge:0a6dc94e62d8531b896bed1b40f2bb1a"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::cost_borne_by_customer::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::counterfactual_acceptor::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "counterfactual_acceptor",
+      "definition": "An Entity described as the one that would or would not accept under a stated counterfactual condition. The excerpt says “I would not accept this” if a promise had been communicated; the conditional participant is identifiable, but the exact linked Entity is unclear.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "if you have told me that you promised I would not accept this"
+      ],
+      "near_miss_distinctions": [
+        "This is specifically conditional or counterfactual acceptance, not evidence of actual acceptance or rejection."
+      ],
+      "evidence_context_ids": [
+        "edge:beff28de925b51678269cec6e52f0b45"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::counterfactual_acceptor::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::counterparty::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "counterparty",
+      "definition": "An Entity on the other side of a deal, case, or transaction associated with the event. Examples include a company, credit card company, and Green Mountain; the role is reciprocal in concept, and the snippets do not consistently establish which participant is the event's focal party.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "this company",
+        "with my credit card company",
+        "deal with green mountain"
+      ],
+      "near_miss_distinctions": [
+        "Unlike contacted_party, the relation concerns a deal, case, or transaction rather than contact.",
+        "The evidence includes both an organization and less explicit fragments; do not infer a legal counterparty in every instance."
+      ],
+      "evidence_context_ids": [
+        "edge:75212d87feeb53f58546e9d8cdfaf5b6",
+        "edge:6801a9ddb82752f384981797dc27dca1",
+        "edge:39b145a223845227a275c13f25966a0e",
+        "edge:3363780efa1c5281ab099ecad0b0c46e",
+        "edge:ea62872c49e05c18b9f93f97fd7332e7"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::counterparty::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::county::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "county",
+      "definition": "A county Entity associated with the event or record. The excerpt gives a county field and its value, without indicating whether the county is a location, jurisdiction, or another attribute.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "County: Madison"
+      ],
+      "near_miss_distinctions": [
+        "Do not infer a more specific geographic relation such as event location from the field alone."
+      ],
+      "evidence_context_ids": [
+        "edge:547dbacd044b5275a0fb66ceaddf95cf"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::county::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::coupon::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "coupon",
+      "definition": "A coupon Entity associated with the event, apparently offered or used as a discount code. The example provides a quoted code but does not establish whether it was redeemed.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Use coupon \"GET100CNS\""
+      ],
+      "near_miss_distinctions": [
+        "Do not conflate the coupon or code with a confirmed discount or completed redemption."
+      ],
+      "evidence_context_ids": [
+        "edge:90c669a81f1b57d0949dbf7df38b660f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::coupon::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::courier::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "courier",
+      "definition": "A courier Entity involved in delivering or carrying something associated with the event. The examples mention paying a FedEx delivery person and a check arriving via FedEx; the argument can be a delivery worker or courier service.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "pay the FedEx guy",
+        "Check came via fed Ex."
+      ],
+      "near_miss_distinctions": [
+        "The examples vary between an individual delivery worker and a courier company, so do not restrict the role to either one."
+      ],
+      "evidence_context_ids": [
+        "edge:a785a0eab5105104ab1f328898cdfeeb",
+        "edge:bbd8198443bb56f19a98595868e42d32"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::courier::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::course offered::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "course offered",
+      "definition": "An Entity identifying the title of a program or course offered in connection with the event. The example explicitly identifies a program by title; it does not provide further details about enrollment or completion.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "The program is titled \"Lift Truck TRAIN - THE - TRAINER\""
+      ],
+      "near_miss_distinctions": [
+        "The evidence identifies the offered program by its title; course is the broader label used for a course Entity involved in the event."
+      ],
+      "evidence_context_ids": [
+        "edge:864d27d88fea56c3b73e7e1cbdb23a82"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::course offered::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::course::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "course",
+      "definition": "A course or training-program Entity associated with the event, including a course to take, a course's price or included amenities, its title, or its completion. The evidence includes both training programs and course-related descriptions; the precise relation varies by excerpt.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "to take this course at",
+        "a scrum master course",
+        "The course states that it is $425.00 per person.",
+        "“Lunch and Refreshments” are included"
+      ],
+      "near_miss_distinctions": [
+        "course offered specifically identifies an offered program by title; course is broader and may refer to the course involved in taking, pricing, or completion.",
+        "Some excerpts provide attributes of a course rather than an explicit event-course relation, so avoid inferring more than association."
+      ],
+      "evidence_context_ids": [
+        "edge:a06f1e4f9dd05b0981ec52c71dffb26a",
+        "edge:c1f7ed1a491e5d08a6876c329d2418e6",
+        "edge:3a373bebc950541681dce2f49b9fe8c6",
+        "edge:b6278c61168f57729b07d8105c60f191",
+        "edge:a369d5ba269a55b1b3944be7c8d774fc",
+        "edge:49fbfc1c7d265e11aaad0f9889045d33",
+        "edge:f2c750cfbfd25973a2befb1c99210616",
+        "edge:7fa63da53ba954888429af93bed53625"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::course::Event>Entity"
+    }
+  ]
+}

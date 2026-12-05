@@ -1,0 +1,996 @@
+{
+  "definitions": [
+    {
+      "definition_id": "semantic_role::requested_information_about::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "requested_information_about",
+      "definition": "The Entity argument is the information sought in the Event, such as a fact, identifier, contact detail, or other answer. It is not necessarily the person who provides that information.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "confirm it was my mother by asking for Medicare number",
+        "for the name of the company",
+        "for the website address"
+      ],
+      "near_miss_distinctions": [
+        "Unlike requested_information_provider, this identifies what information is sought, not who is to provide it.",
+        "Unlike requested_information_holder, it identifies the requested content rather than the entity that possesses it."
+      ],
+      "evidence_context_ids": [
+        "edge:87c260e978fa5abfb21a92c2ee4e7e36",
+        "edge:187d81fd8cec50d797284988f95dcc0a",
+        "edge:619976765ee05db6bc6ccaa20cbe43f0",
+        "edge:58a7ac5c89f151efb4c358997389c3e6",
+        "edge:7221066ed31351758dc89ffd2499d17b",
+        "edge:0dba882132e6590597b0aba04127d8f9",
+        "edge:a6c88f0ded2e501aac2ea5641f010a79"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::requested_information_about::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::requested_information_example::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "requested_information_example",
+      "definition": "The Entity argument is an example or particular instance of information requested in the Event. The lone example is an SSN, so the label's scope beyond such an instance is not established.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "including my SSN"
+      ],
+      "near_miss_distinctions": [
+        "Unlike requested_information_about, this label suggests an illustrative or specific example of requested information; the single context does not establish a sharper distinction."
+      ],
+      "evidence_context_ids": [
+        "edge:666674a6e8585153a662079f11d80262"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::requested_information_example::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::requested_information_holder::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "requested_information_holder",
+      "definition": "The Entity argument is the holder or possessor of information sought in the Event, here a person associated with banking credentials or account information. The examples do not establish whether the holder must personally provide it.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "her mobile banking username and password",
+        "she needed to give them her bank account information"
+      ],
+      "near_miss_distinctions": [
+        "Unlike requested_information_about, this denotes the information-holder rather than the content requested.",
+        "Unlike requested_information_provider, it need not identify the entity who actually supplies the information."
+      ],
+      "evidence_context_ids": [
+        "edge:e91ee00c44df55889d1a920d072a2b0f",
+        "edge:1a38637c4bfb5bd4a99e989d2bb4cc70"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::requested_information_holder::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::requested_information_provider::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "requested_information_provider",
+      "definition": "The Entity argument is the person or other entity from whom information is requested or expected in the Event. The single example uses the speaker as the source of information.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they need my information"
+      ],
+      "near_miss_distinctions": [
+        "Unlike requested_information_about, this identifies the expected source, not the information content.",
+        "Unlike requested_information_holder, it concerns the entity expected to provide information; the holder and provider may differ."
+      ],
+      "evidence_context_ids": [
+        "edge:bdcbd3ae6a195cceb83f75aa611e875d"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::requested_information_provider::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::requested_inspection_provider::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "requested_inspection_provider",
+      "definition": "The Entity argument is the party contacted or asked in connection with an inspection-related Event. The excerpt identifies Sears as the called party, but does not show precisely what inspection it would provide.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I called Sears"
+      ],
+      "near_miss_distinctions": [
+        "Unlike requested_provider, the label specifies an inspection-related provider; the single excerpt does not establish whether the entity performs, arranges, or merely responds about the inspection."
+      ],
+      "evidence_context_ids": [
+        "edge:9fcc51acee295b61b12408b2302cf0a2"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::requested_inspection_provider::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::requested_instrument::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "requested_instrument",
+      "definition": "The Entity argument is a means or instrument requested for use in carrying out the Event. The examples identify a money order as the requested instrument.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "get a moner order for $250.00",
+        "get a moner order"
+      ],
+      "near_miss_distinctions": [
+        "Unlike requested_item, this denotes a means used to perform or complete an Event, rather than simply an item being sought.",
+        "Unlike requested_payment_method, the examples do not establish that the instrument is specifically a payment method."
+      ],
+      "evidence_context_ids": [
+        "edge:a70e363f130d5b0ea1383576e17b9474",
+        "edge:67db3e79b30750d2b1a8d78a70280231"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::requested_instrument::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::requested_interlocutor::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "requested_interlocutor",
+      "definition": "The Entity argument is the person or party the requester seeks to speak with in the Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "to speak to the pet transporter"
+      ],
+      "near_miss_distinctions": [
+        "Unlike requested_interviewee, this identifies a sought conversation counterpart without specifying an interview.",
+        "Unlike requested_person, it is limited to the intended conversation counterpart in a speaking interaction."
+      ],
+      "evidence_context_ids": [
+        "edge:6cbb071e86625c3e95901a38b421b198"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::requested_interlocutor::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::requested_interviewee::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "requested_interviewee",
+      "definition": "The Entity argument is the person requested to be interviewed in the Event. The excerpt does not clarify whether the entity is the interviewer or the person to be interviewed.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "asking me to to interview"
+      ],
+      "near_miss_distinctions": [
+        "Unlike requested_interlocutor, this specifically invokes an interview, though the argument's precise interview role is unclear.",
+        "Unlike requested_person, this is limited to an interview-related role."
+      ],
+      "evidence_context_ids": [
+        "edge:e6c1593f298258e282bd9c7c095d6e18"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::requested_interviewee::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::requested_item::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "requested_item",
+      "definition": "The Entity argument is a particular tangible or otherwise identifiable item requested, bought, supplied, or acted on in the Event. Examples include gift cards, documentation, and credit-card pictures.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a Google Pay Gift card",
+        "the Car Proof",
+        "pictures of my credit card",
+        "the filled \"Application for Employment\" file from you today."
+      ],
+      "near_miss_distinctions": [
+        "Unlike requested_information_about, an item may be a physical object or document rather than information as such.",
+        "Unlike requested_payment, this identifies the requested item, not the payment or amount."
+      ],
+      "evidence_context_ids": [
+        "edge:b9abaea1bd2e5c6a83a14acd1b81c3ef",
+        "edge:daf3bd200d0f50869357022d7ec78a43",
+        "edge:f59bcedc29075ce389b192ab524ef7e3",
+        "edge:61edbfdc9f5856fe84e81040923f1fb1",
+        "edge:c201e12d71f35028aa7cebfb9176f47a",
+        "edge:f99914e475a05f73b07b147869ef3a21",
+        "edge:377b0a904ece57b290e4788b93bf6b9a",
+        "edge:f06071d131bf580982397c7b2f1d5694"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::requested_item::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::requested_items::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "requested_items",
+      "definition": "The Entity argument is a set or plural collection of items requested in the Event, illustrated by multiple gift cards.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "(6) $400 Walmart gift cards and (1) $100 card"
+      ],
+      "near_miss_distinctions": [
+        "Unlike requested_item, the plural label is evidenced for a collection of requested items; the example does not establish a deeper semantic distinction."
+      ],
+      "evidence_context_ids": [
+        "edge:34d7d56d70e55faeb2c87cfaae2e2066"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::requested_items::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::requested_list::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "requested_list",
+      "definition": "The Entity argument is a list or call/mailing-list status targeted by a request in the Event, such as being removed from a list or placed on a do-not-call list.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "do not call list",
+        "take me off the mailing list",
+        "to put me on the Do Not Call list"
+      ],
+      "near_miss_distinctions": [
+        "Unlike requested_item, this identifies a list or list membership rather than a general requested object.",
+        "The examples include both requests to be removed from and placed on a list; direction of the requested list change varies."
+      ],
+      "evidence_context_ids": [
+        "edge:22b3ff7483045bc3945ec1b73ee7e74a",
+        "edge:870ffb09406f547ebdc83485fac3f8bf",
+        "edge:3db3731034c0520e9315ab5d55f69015"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::requested_list::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::requested_location::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "requested_location",
+      "definition": "The Entity argument is a place the requester is asked or directed to go to as part of the Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "go to Walmart"
+      ],
+      "near_miss_distinctions": [
+        "Unlike requested_item, this identifies a destination or place rather than an object to obtain."
+      ],
+      "evidence_context_ids": [
+        "edge:9bf78ed1310f503ea5ab08812d1767a4"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::requested_location::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::requested_material::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "requested_material",
+      "definition": "The Entity argument is material requested for submission or use in the Event; the example is answers to be submitted.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "submit my answers"
+      ],
+      "near_miss_distinctions": [
+        "Unlike requested_item, this label may emphasize material to be submitted or used rather than a general requested object; the single example does not firmly establish a boundary."
+      ],
+      "evidence_context_ids": [
+        "edge:06d5c23c4ffd5f6e988d75aafb6b9c66"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::requested_material::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::requested_meeting_with::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "requested_meeting_with",
+      "definition": "The Entity argument is the person or party with whom a meeting is requested in the Event. The example specifies a face-to-face meeting but does not identify the other participant.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I asked for a face to face meeting."
+      ],
+      "near_miss_distinctions": [
+        "Unlike requested_interlocutor, this concerns a requested meeting rather than simply someone to speak with."
+      ],
+      "evidence_context_ids": [
+        "edge:34b2f86f828f51658461e44aa84f4152"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::requested_meeting_with::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::requested_object::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "requested_object",
+      "definition": "The Entity argument is an object, document, or transaction/service object that is requested to be acted on or provided in the Event. The examples include checks, deposit slips, work orders, and opening an account.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "deposit the check",
+        "open a bank account",
+        "bring in the work order",
+        "a copy of his deposit slip"
+      ],
+      "near_miss_distinctions": [
+        "Unlike requested_item, this label also appears with an action or service-like object, such as opening an account; the boundary is not fully clear.",
+        "Unlike requested_payment, it identifies the requested object or action target rather than the payment amount or obligation."
+      ],
+      "evidence_context_ids": [
+        "edge:919719cb30b258dc9e04cab1d245422f",
+        "edge:53aec185ef0d5734badd499ced469c9c",
+        "edge:8f9b530ac19453f88cd4d3c6229f2d66",
+        "edge:99462d6af4a85d5ca5e0ae03d35d20ea",
+        "edge:98396279a5e458a3bd8fa834a1a8f57e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::requested_object::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::requested_output::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "requested_output",
+      "definition": "The Entity argument is the output requested from the Event, here a picture to be created and sent.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Take a picture of gift card and send to me."
+      ],
+      "near_miss_distinctions": [
+        "Unlike requested_item, this emphasizes an output produced or transmitted by the requested action rather than merely an item sought."
+      ],
+      "evidence_context_ids": [
+        "edge:1962b261678156efaec9671f4966997e"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::requested_output::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::requested_painter::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "requested_painter",
+      "definition": "The Entity argument is the person requested to perform painting in the Event. The excerpt identifies a male person texted to paint.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "texted him to paint"
+      ],
+      "near_miss_distinctions": [
+        "Unlike requested_participant, this specifies the person requested to perform the painting action."
+      ],
+      "evidence_context_ids": [
+        "edge:be129093e4965154b07118156a94c221"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::requested_painter::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::requested_participant::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "requested_participant",
+      "definition": "The Entity argument is a person involved in an interaction or event whom the requester seeks to include or engage, such as someone to exchange information with or speak to.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "to exchange email info",
+        "speak to my mom"
+      ],
+      "near_miss_distinctions": [
+        "Unlike requested_interlocutor, the label is broader and may cover participation beyond speaking.",
+        "Unlike requested_party, the examples point to an interaction participant, not necessarily a party to a transaction or dispute."
+      ],
+      "evidence_context_ids": [
+        "edge:ec4f7bc676b450249cf6752554bc7e69",
+        "edge:64976d5d006f5b7a83ae41cfac6881dd"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::requested_participant::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::requested_party::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "requested_party",
+      "definition": "The Entity argument is a party requested or expected to take part in an Event or transaction. The excerpts are incomplete and do not consistently identify whether the argument is a counterparty, authority, or other party.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "wanted me to advance",
+        "to a a supervisor"
+      ],
+      "near_miss_distinctions": [
+        "Unlike requested_participant, this label may refer to a party in a transaction or process rather than any participant; the examples are too fragmentary to establish the distinction securely.",
+        "Do not infer that the party is always the requester, recipient, or supervisor."
+      ],
+      "evidence_context_ids": [
+        "edge:98903adc6fe75f8d9efcf17fbfeea0fc",
+        "edge:edad7f4473e55a0da6012a21aa2a399c"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::requested_party::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::requested_payee::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "requested_payee",
+      "definition": "The Entity argument is the person or organization designated to receive money in a requested payment, refund, or transfer. The snippets include refunding or sending money to them, but do not always make the recipient role explicit.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "refund them",
+        "send them $**"
+      ],
+      "near_miss_distinctions": [
+        "Unlike requested_payer, this is the intended recipient of money rather than the entity expected to pay.",
+        "Unlike requested_recipient, this label is specific to receiving payment."
+      ],
+      "evidence_context_ids": [
+        "edge:96385f902ee7538fbb38c7f339c58783",
+        "edge:4bcb4d5e113e5e4a97ec439f1d84c523",
+        "edge:3c9f50155919521cbcf76c52d548128c"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::requested_payee::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::requested_payer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "requested_payer",
+      "definition": "The Entity argument is the person or party asked, expected, or required to pay or send money in the Event. Examples include paying a fee, sending a stated amount, and paying an upfront request.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I must pay",
+        "He wanted me to send $499.99.",
+        "a request for a fee of 399.00",
+        "The text requested $2000 upfront"
+      ],
+      "near_miss_distinctions": [
+        "Unlike requested_payee, this identifies the payer or sender, not the money's destination.",
+        "Unlike requested_payment, this identifies the entity expected to pay rather than the amount, fee, or payment itself."
+      ],
+      "evidence_context_ids": [
+        "edge:d6f3bb9b840750459500541008b8b300",
+        "edge:015c37a9e8aa529c878361e624d7da07",
+        "edge:eab0246a68a45777bbbd77751811202d",
+        "edge:1e9497aa29d65df6b4027fd632ea9781",
+        "edge:bb66dab740255839854b1481c65b28ac",
+        "edge:d2d823516b185d68b9f34e3f87cc9bcc",
+        "edge:bbe2a61fb97d556d97d09d3e32be59d2",
+        "edge:77c9a055dd1d523f86bfce0514f251a6"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::requested_payer::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::requested_payment::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "requested_payment",
+      "definition": "The Entity argument is the payment or amount of money requested in the Event, including deposits, down payments, or additional payments. The label can refer to the payment itself rather than its payer or method.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "with the down payment",
+        "a deposit of $399",
+        "pay. $350",
+        "a 600.00 deposit"
+      ],
+      "near_miss_distinctions": [
+        "Unlike requested_payer, this identifies the payment or amount rather than who is to pay.",
+        "Unlike requested_payment_method or requested_payment_instrument, it does not specify how payment is made."
+      ],
+      "evidence_context_ids": [
+        "edge:67a2a667261f5e3ab1d639eef3f030e6",
+        "edge:adfe8b46847754cebd3b4e5613263702",
+        "edge:46554ca2fd3f5c9abcf4d5850900e8e3",
+        "edge:83ab5d5032ed501e896cb197ad92cd8b",
+        "edge:e423d74171c75c94b0e52d641e6fc757"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::requested_payment::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::requested_payment_instrument::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "requested_payment_instrument",
+      "definition": "The Entity argument is the instrument requested for making or reimbursing a payment. The example is a Google Play card used as reimbursement.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "send them google play card as reimbursement"
+      ],
+      "near_miss_distinctions": [
+        "Unlike requested_payment_method, this is evidenced by a concrete payment instrument (a card); the distinction from a method is not fully established by one example.",
+        "Unlike requested_payment, this identifies the means of payment, not the payment amount."
+      ],
+      "evidence_context_ids": [
+        "edge:aa6ad12ae41152e199925e063a6a31b7"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::requested_payment_instrument::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::requested_payment_method::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "requested_payment_method",
+      "definition": "The Entity argument is the method or channel specified for making a payment, such as wire transfer or a Bitcoin address.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "They ask for only wire transfer",
+        "to wire transfer",
+        "the special BTC Bitcoin address"
+      ],
+      "near_miss_distinctions": [
+        "Unlike requested_payment, this identifies how payment is to be made, not the money or amount.",
+        "Unlike requested_payment_instrument, the examples include a transfer method or address; the labels' boundary is not fully determined."
+      ],
+      "evidence_context_ids": [
+        "edge:5ce789fdb6f2530c9b78f53452a4282c",
+        "edge:2534716e520b5e72af9961d494e99074",
+        "edge:6a22a2ed4e6b5daaaca39ccd92984403"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::requested_payment_method::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::requested_person::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "requested_person",
+      "definition": "The Entity argument is a person sought, addressed, asked to act, or otherwise singled out in the Event. The examples range from a named or specifically sought person to a supervisor, attorney, or someone else, and some excerpts are fragmentary.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "asking for me specifically",
+        "asked for me by first and last name",
+        "asked to talk to a supervisor",
+        "I asked to speak to an attorney",
+        "someone else"
+      ],
+      "near_miss_distinctions": [
+        "Unlike requested_interlocutor, this broader label does not always establish that the person is sought specifically as a conversation counterpart.",
+        "Unlike requested_purchaser or requested_payer, it does not specify a particular action or transaction role."
+      ],
+      "evidence_context_ids": [
+        "edge:8914cb85929655958478841d544745c1",
+        "edge:4d9ad05e60395f8288aed81f8d972ba4",
+        "edge:ddffa5135dbf528ab22856b20256b1f2",
+        "edge:becaedf9349c5e7e8bdc1cd7bb2a5759",
+        "edge:b85194669de35a5d8bb922fc9b25c72a",
+        "edge:87d148c8de665a7d9ac016da9a0c36f9",
+        "edge:ce0d109d235150368353d7cf13af8963",
+        "edge:1c6e2922c57354b3afec6d4c4dfa61d7"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::requested_person::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::requested_product::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "requested_product",
+      "definition": "The Entity argument is a product requested in the Event, here iTunes cards. The single example does not establish a narrower product category.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "iTunes cards"
+      ],
+      "near_miss_distinctions": [
+        "Unlike requested_item, this label specifically calls the requested entity a product; the observed example overlaps with an item."
+      ],
+      "evidence_context_ids": [
+        "edge:965cf655d10b50899b5bd2cdb0c882f2"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::requested_product::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::requested_provider::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "requested_provider",
+      "definition": "The Entity argument is a person or organization asked or expected to provide something in the Event. The examples cover providers of information, documents, credentials, and other requested material, as well as a person addressed with a request.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "you to provide me",
+        "Can you provide a current Title Report?",
+        "asking for the shipping information and the tracking number",
+        "I asked him"
+      ],
+      "near_miss_distinctions": [
+        "Unlike requested_information_provider, the provider's requested offering is not limited to information in this label's observed uses.",
+        "Unlike requested_information_about, this identifies the source expected to provide something, not the content itself."
+      ],
+      "evidence_context_ids": [
+        "edge:679b6e2896e6517f9930215740a27f6b",
+        "edge:29af0d5efd7c5581ad95d85ec598ea35",
+        "edge:b4bf3cf043ad514a8cd00c14f719158f",
+        "edge:43156ab3bb1b536d920422dd8f70a7fa",
+        "edge:abd622068b865c0c89d2df8d0b9bbc0f",
+        "edge:30868069954f513b92d835d3a5d0f41e",
+        "edge:e59458f60a5e588ebe884d8e378b4aa5",
+        "edge:3935ba15cd06572f9cf0cfc2d9077ed6"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::requested_provider::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::requested_purchase::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "requested_purchase",
+      "definition": "The Entity argument is the purchase requested or directed in the Event, here buying mandatory pet insurance. The example does not show whether the argument is the purchased product or the purchase transaction.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "buy mandatory pet insurance"
+      ],
+      "near_miss_distinctions": [
+        "Unlike requested_purchaser, this denotes the purchase or thing to buy rather than the person asked to buy it."
+      ],
+      "evidence_context_ids": [
+        "edge:6796d343e57b5d69bf06c03b6ec1f50c"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::requested_purchase::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::requested_purchaser::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "requested_purchaser",
+      "definition": "The Entity argument is the person instructed or asked to make a purchase in the Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I was instructed to purchase",
+        "asked me to purchase"
+      ],
+      "near_miss_distinctions": [
+        "Unlike requested_purchase, this identifies the person asked to buy, not the purchase or product."
+      ],
+      "evidence_context_ids": [
+        "edge:c20f755aff1f567f9dbeaec556f79e2f",
+        "edge:8250edd4b954551e9f6191f3d34b773e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::requested_purchaser::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::requested_reader::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "requested_reader",
+      "definition": "The Entity argument is the person or audience requested to read material in the Event. The excerpt gives an imperative to read an article but does not explicitly identify the reader.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Please read this article"
+      ],
+      "near_miss_distinctions": [
+        "Unlike requested_recipient, this specifically identifies the intended reader rather than a general recipient of a communication or object."
+      ],
+      "evidence_context_ids": [
+        "edge:d119d2e6b8455b0daccf1737fee99664"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::requested_reader::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::requested_recipient::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "requested_recipient",
+      "definition": "The Entity argument is the person, organization, or endpoint requested to receive, be contacted by, or otherwise be addressed by an action in the Event. Examples include recipients of a PIN or money and contact destinations; some excerpts are fragmentary.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "give them the PIN number",
+        "wire them back",
+        "send him the other 1120",
+        "CALL ME AT ************ HOME NUMBER FIRST THEN CELL PHONE ************",
+        "Please call at once for details."
+      ],
+      "near_miss_distinctions": [
+        "Unlike requested_payee, this is not restricted to receiving money; it can include information or contact directed to an entity.",
+        "Unlike requested_recipient_action_actor, this is the target/recipient, not necessarily the person asked to perform the action."
+      ],
+      "evidence_context_ids": [
+        "edge:5ae182772ee65255b5f00bc9b829d692",
+        "edge:5a95a3cf131f5c95a9e7a980b04736f0",
+        "edge:f84eb6eb301b568c89d5917cc67dea24",
+        "edge:402322ed62ae5adba3ddea0abe862825",
+        "edge:a60a5489b2f75a1e8763c9c9c6890166",
+        "edge:a37043104ec1550fbb5daf8b1967a48a",
+        "edge:43c981fc946b5006be283ae7c653150b",
+        "edge:463f543c136a5230bb5c1ca1ead19950"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::requested_recipient::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::requested_recipient_action_actor::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "requested_recipient_action_actor",
+      "definition": "The Entity argument is the person asked to carry out the action requested in the Event. The single example identifies the speaker as the person asked to leave a message.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "it asks me to leave a message"
+      ],
+      "near_miss_distinctions": [
+        "Unlike requested_recipient, this identifies the actor asked to perform the action, not the recipient of its resulting message or other output."
+      ],
+      "evidence_context_ids": [
+        "edge:d0c4444f4449584bb05a1851d60f1fb3"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::requested_recipient_action_actor::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::requested_recipient_of_refund::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "requested_recipient_of_refund",
+      "definition": "The Entity argument is the person or party intended to receive a refund requested in the Event. The example mentions asking for a refund but does not identify the recipient explicitly.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "ask for a refund of the money"
+      ],
+      "near_miss_distinctions": [
+        "Unlike requested_refund_from, this concerns the intended receiver of the refunded money, not the source from which it is sought.",
+        "Unlike requested_payee, this role is specifically tied to a refund."
+      ],
+      "evidence_context_ids": [
+        "edge:9f84275c4b2d575a93acb8e4c6968092"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::requested_recipient_of_refund::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::requested_refund_from::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "requested_refund_from",
+      "definition": "The Entity argument is the person or organization from which a refund is sought in the Event. The excerpt identifies only a vague plural entity contacted, so the precise refund source is uncertain.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "When I reached out to them"
+      ],
+      "near_miss_distinctions": [
+        "Unlike requested_refund_recipient, this identifies the source expected to issue a refund rather than the party receiving it."
+      ],
+      "evidence_context_ids": [
+        "edge:7c6db18dd7a159bfa83a8bc0117ab4e6"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::requested_refund_from::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::requested_refund_recipient::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "requested_refund_recipient",
+      "definition": "The Entity argument is the person or party intended to receive a refund in the Event. The example describes the speaker seeking their money back.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "getting my money refunded"
+      ],
+      "near_miss_distinctions": [
+        "Unlike requested_refund_from, this is the recipient of refunded money rather than the party from whom it is requested.",
+        "Unlike requested_payee, it is specifically a refund recipient."
+      ],
+      "evidence_context_ids": [
+        "edge:fd91742d0bd754198df946c3ac438095"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::requested_refund_recipient::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::requested_registrant::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "requested_registrant",
+      "definition": "The Entity argument is the person requested to register in the Event. The excerpts contain an instruction to register but do not explicitly identify the registrant.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "please register today",
+        "please register"
+      ],
+      "near_miss_distinctions": [
+        "Unlike requested_person, this specifies the person in the registration role; who that person is remains implicit in the examples."
+      ],
+      "evidence_context_ids": [
+        "edge:6aabbc4de13d5b99beccb5bae07caf95",
+        "edge:1415949ff7665ea391b71049082d1ce4"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::requested_registrant::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::requested_reporter::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "requested_reporter",
+      "definition": "The Entity argument is a person requested to report an event or matter. The example urges more people to report but does not identify a particular reporter.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "more people need to report"
+      ],
+      "near_miss_distinctions": [
+        "Unlike requested_recipient, this concerns the person expected to submit a report rather than receive something."
+      ],
+      "evidence_context_ids": [
+        "edge:4ce7d17bed8957b380ff37c75153ac5e"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::requested_reporter::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::requested_resource::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "requested_resource",
+      "definition": "The Entity argument is a resource requested in the Event, here money. The single example does not establish whether the label extends to non-monetary resources.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "asking for money"
+      ],
+      "near_miss_distinctions": [
+        "Unlike requested_payment, the observed label names a resource broadly; the example overlaps with a monetary payment request, so the distinction is uncertain."
+      ],
+      "evidence_context_ids": [
+        "edge:b96e865b80ee5662a901e1e0b59216c4"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::requested_resource::Event>Entity"
+    }
+  ]
+}

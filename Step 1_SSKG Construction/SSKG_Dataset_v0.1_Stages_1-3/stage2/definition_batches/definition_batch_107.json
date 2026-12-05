@@ -1,0 +1,1515 @@
+{
+  "definitions": [
+    {
+      "definition_id": "relation_predicate::instructs requested return::Event>Event",
+      "semantic_class": "relation_predicate",
+      "raw_label": "instructs requested return",
+      "definition": "Directed relation from an instruction event to the requested event of returning or sending something back. It records what the instruction requests, not whether the return occurs.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "An instruction requests sending a signed agreement back."
+      ],
+      "near_miss_distinctions": [
+        "Does not assert that the requested return was completed.",
+        "Narrower than a general instruction relation by specifying a return action."
+      ],
+      "evidence_context_ids": [
+        "edge:b8fa4c55b24d5d8185e3ed32183cadee"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::instructs requested return::Event>Event"
+    },
+    {
+      "definition_id": "relation_predicate::instructs requested signing::Event>Event",
+      "semantic_class": "relation_predicate",
+      "raw_label": "instructs requested signing",
+      "definition": "Directed relation from an instruction event to the requested event of signing a document or agreement. It expresses the requested action, not its completion.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "An instruction says the agreement should be signed by the recipient."
+      ],
+      "near_miss_distinctions": [
+        "Does not imply the agreement was actually signed.",
+        "Distinct from an instruction to return an already signed document."
+      ],
+      "evidence_context_ids": [
+        "edge:8ea0df135e9d59858413e14e87c33b44"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::instructs requested signing::Event>Event"
+    },
+    {
+      "definition_id": "relation_predicate::instructs scratching::Event>Event",
+      "semantic_class": "relation_predicate",
+      "raw_label": "instructs scratching",
+      "definition": "Directed relation from an instruction event to a requested scratching action, here scratching off a marked area on a gift card.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A letter directs the recipient to scratch off a silver area."
+      ],
+      "near_miss_distinctions": [
+        "Does not establish that the scratching occurred.",
+        "More specific than a general instruction relation."
+      ],
+      "evidence_context_ids": [
+        "edge:5b17234f279059dcb1c7ee3e1e7ce9e2"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::instructs scratching::Event>Event"
+    },
+    {
+      "definition_id": "relation_predicate::instructs sending pictures::Event>Event",
+      "semantic_class": "relation_predicate",
+      "raw_label": "instructs sending pictures",
+      "definition": "Directed relation from an instruction event to the requested event of sending pictures, including pictures of specified items or their sides.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A letter requests pictures of the front and back of gift cards be emailed."
+      ],
+      "near_miss_distinctions": [
+        "Does not assert the pictures were sent.",
+        "Specifies sending pictures, rather than sending a text report or other message."
+      ],
+      "evidence_context_ids": [
+        "edge:98fb5919e1755f9a96e3bd07a6e026c3"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::instructs sending pictures::Event>Event"
+    },
+    {
+      "definition_id": "relation_predicate::instructs spending::Event>Event",
+      "semantic_class": "relation_predicate",
+      "raw_label": "instructs spending",
+      "definition": "Directed relation from an instruction event to a requested spending event, including any specified amount or merchant.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A letter instructs the recipient to spend $10 at Starbucks."
+      ],
+      "near_miss_distinctions": [
+        "Does not indicate that the spending took place.",
+        "Distinct from an instruction to wire or otherwise transfer funds."
+      ],
+      "evidence_context_ids": [
+        "edge:587c62895aba57118ae51453b715dc1f"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::instructs spending::Event>Event"
+    },
+    {
+      "definition_id": "relation_predicate::instructs texting report::Event>Event",
+      "semantic_class": "relation_predicate",
+      "raw_label": "instructs texting report",
+      "definition": "Directed relation from an instruction event to a requested event of texting a report, such as a completed report to a specified number.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A letter says to text the completed report to one of two numbers."
+      ],
+      "near_miss_distinctions": [
+        "Does not establish that the report was texted.",
+        "Specific to a report sent by text, not any communication or report."
+      ],
+      "evidence_context_ids": [
+        "edge:66aae357bd75594ca81e12ce109696f1"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::instructs texting report::Event>Event"
+    },
+    {
+      "definition_id": "relation_predicate::instructs the action described by::Event>Event",
+      "semantic_class": "relation_predicate",
+      "raw_label": "instructs the action described by",
+      "definition": "Directed relation from an instruction or telling event to the action that it conveys as requested. The action is identified by the associated description.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A person is told to scratch off the silver area."
+      ],
+      "near_miss_distinctions": [
+        "Does not imply the action was performed.",
+        "Unlike labels naming a specific action, this label leaves the requested action generic."
+      ],
+      "evidence_context_ids": [
+        "edge:9970d99105ef5eda92ee67d0cd7b9e03"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::instructs the action described by::Event>Event"
+    },
+    {
+      "definition_id": "relation_predicate::instructs the caller to make calls and leave the specified message::Event>Event",
+      "semantic_class": "relation_predicate",
+      "raw_label": "instructs the caller to make calls and leave the specified message",
+      "definition": "Directed relation from an instruction event to the requested event of making calls and leaving a specified message. The participant called the caller in this label is part of the described action, not the relation's source or target class.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "An instruction says to make calls and leave a stated message."
+      ],
+      "near_miss_distinctions": [
+        "Does not establish that any calls were made or a message was left.",
+        "More specific than a generic instruction to call."
+      ],
+      "evidence_context_ids": [
+        "edge:439337e60b5559f48e79a5555d236673"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::instructs the caller to make calls and leave the specified message::Event>Event"
+    },
+    {
+      "definition_id": "relation_predicate::instructs the intended notifications::Event>Event",
+      "semantic_class": "relation_predicate",
+      "raw_label": "instructs the intended notifications",
+      "definition": "Directed relation from an instruction event to notifications that a person intends to make in accordance with that instruction. The example links the intended notifications to an instruction from a credit card company.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The narrator intends to notify the FTC and BBB as instructed by a card company."
+      ],
+      "near_miss_distinctions": [
+        "Does not show that the notifications were made.",
+        "Unlike an instruction directly prescribing an action, this example relates the instruction to the narrator's intended notifications."
+      ],
+      "evidence_context_ids": [
+        "edge:239313bb747f59d6b6b6dad7ac9bdff1"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::instructs the intended notifications::Event>Event"
+    },
+    {
+      "definition_id": "relation_predicate::instructs the narrator to cash::Event>Event",
+      "semantic_class": "relation_predicate",
+      "raw_label": "instructs the narrator to cash",
+      "definition": "Directed relation from an instruction communication to the narrator's requested event of cashing a check.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A letter instructs the narrator to cash a check."
+      ],
+      "near_miss_distinctions": [
+        "Does not assert that the check was cashed.",
+        "Specific to cashing, not depositing or wiring funds."
+      ],
+      "evidence_context_ids": [
+        "edge:6a854e94943c50c8a549e2c6abe0e4ad"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::instructs the narrator to cash::Event>Event"
+    },
+    {
+      "definition_id": "relation_predicate::instructs the narrator to go to::Event>Event",
+      "semantic_class": "relation_predicate",
+      "raw_label": "instructs the narrator to go to",
+      "definition": "Directed relation from an instruction event to the narrator's requested event of going to a place. The destination varies across examples and may be a store or other location.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A packet says to go into an Apple store.",
+        "A letter says to go to Wal-Mart."
+      ],
+      "near_miss_distinctions": [
+        "Does not establish that the narrator went to the destination.",
+        "Distinct from an instruction to visit a website, which is labeled separately in the observed data."
+      ],
+      "evidence_context_ids": [
+        "edge:589184ba26275d22b9ffa4ab4e995575",
+        "edge:7f3110bcca9b53bea9eb00024931f34d"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::instructs the narrator to go to::Event>Event"
+    },
+    {
+      "definition_id": "relation_predicate::instructs the narrator to report completion by::Event>Event",
+      "semantic_class": "relation_predicate",
+      "raw_label": "instructs the narrator to report completion by",
+      "definition": "Directed relation from an instruction communication to a requested event of reporting that an activity has been completed, using the specified communication method or destination.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A letter says to send a text or email once the task is completed."
+      ],
+      "near_miss_distinctions": [
+        "Does not imply that the task was completed or that a report was sent.",
+        "Specifically concerns a completion report, not a report of an unrelated matter."
+      ],
+      "evidence_context_ids": [
+        "edge:5bb3fb6ce3d1580886c73ebec70bc6d1"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::instructs the narrator to report completion by::Event>Event"
+    },
+    {
+      "definition_id": "relation_predicate::instructs the narrator to spend 1200 on::Event>Event",
+      "semantic_class": "relation_predicate",
+      "raw_label": "instructs the narrator to spend 1200 on",
+      "definition": "Directed relation from an instruction event to the narrator's requested spending event, specified here as spending 1200 on a gift card.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A packet instructs the narrator to spend 1200 on an Apple gift card."
+      ],
+      "near_miss_distinctions": [
+        "Does not establish that the spending occurred.",
+        "The observed label specifies a particular amount and object; do not generalize it to every spending instruction."
+      ],
+      "evidence_context_ids": [
+        "edge:680afd22c1a357828553cd0b30d9357d"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::instructs the narrator to spend 1200 on::Event>Event"
+    },
+    {
+      "definition_id": "relation_predicate::instructs the narrator to verify identity by providing::Event>Event",
+      "semantic_class": "relation_predicate",
+      "raw_label": "instructs the narrator to verify identity by providing",
+      "definition": "Directed relation from an instruction event to a requested identity-verification event carried out by providing specified personal or financial information.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A caller asks the narrator to provide account, phone, and card information to verify identity."
+      ],
+      "near_miss_distinctions": [
+        "Does not mean identity was successfully verified or that information was actually provided.",
+        "Narrowly includes provision of information as the requested means of verification."
+      ],
+      "evidence_context_ids": [
+        "edge:412eaeedab5f5d19b328f16a29162272"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::instructs the narrator to verify identity by providing::Event>Event"
+    },
+    {
+      "definition_id": "relation_predicate::instructs the narrator to visit::Event>Event",
+      "semantic_class": "relation_predicate",
+      "raw_label": "instructs the narrator to visit",
+      "definition": "Directed relation from an instruction event to the narrator's requested event of visiting a named website.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A caller tells the narrator to go to a named website."
+      ],
+      "near_miss_distinctions": [
+        "Does not establish that the website was visited.",
+        "The observed instance is a website visit; it does not establish broader coverage of physical visits."
+      ],
+      "evidence_context_ids": [
+        "edge:f7815b79f1c95407bef33958967db6c0"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::instructs the narrator to visit::Event>Event"
+    },
+    {
+      "definition_id": "relation_predicate::instructs the narrator to wire::Event>Event",
+      "semantic_class": "relation_predicate",
+      "raw_label": "instructs the narrator to wire",
+      "definition": "Directed relation from an instruction communication to the narrator's requested event of wiring funds.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A letter instructs the narrator to wire funds after cashing a check and going to a store."
+      ],
+      "near_miss_distinctions": [
+        "Does not establish that the funds were wired.",
+        "Distinct from cashing a check or spending money at a merchant."
+      ],
+      "evidence_context_ids": [
+        "edge:cabb23463b8159ec82cae7ed2b4e64ae"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::instructs the narrator to wire::Event>Event"
+    },
+    {
+      "definition_id": "relation_predicate::instructs the recipient to perform::Event>Event",
+      "semantic_class": "relation_predicate",
+      "raw_label": "instructs the recipient to perform",
+      "definition": "Directed relation from an instruction event to an action the recipient is told to perform. The example specifies scratching a PIN and giving the resulting number.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Instructions tell a recipient to scratch off a PIN and provide its number."
+      ],
+      "near_miss_distinctions": [
+        "Does not itself indicate whether the action was completed; the example separately describes completion.",
+        "The action is generic in the label, unlike labels that name one specific requested action."
+      ],
+      "evidence_context_ids": [
+        "edge:77726474a5eb51fbb4651c949520e06f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::instructs the recipient to perform::Event>Event"
+    },
+    {
+      "definition_id": "relation_predicate::instructs::Event>Event",
+      "semantic_class": "relation_predicate",
+      "raw_label": "instructs",
+      "definition": "Directed relation from a communication or instruction event to an event it directs a recipient to perform. Observed actions include exiting or reopening a text, replying, clicking, depositing a check, purchasing gift cards, and paying a specialist.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A message says to exit or reopen a text, reply with Y, or click a link.",
+        "A text directs a person to deposit a check or pay a specialist."
+      ],
+      "near_miss_distinctions": [
+        "Does not imply the instructed action occurred; an example explicitly distinguishes an instruction to purchase gift cards from the purchase itself.",
+        "Unlike more specific instructs labels, this label does not name a particular action in its raw form."
+      ],
+      "evidence_context_ids": [
+        "edge:1eb0714533875ee7b5f4ade1eeb2ab42",
+        "edge:12ba3bbed7a255d6bf8289455ec90d33",
+        "edge:5a4cc5b1d57a535fa449c692fa0b2cdc",
+        "edge:85a205985eba52aabaf386e988eccaef",
+        "edge:8e33ef78fcf45bfb80df2ea2107ba9e0",
+        "edge:ca472c9e4e9659eea2c7ce091752aefe",
+        "edge:2db75bb50b33506ab162edbd84199033"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::instructs::Event>Event"
+    },
+    {
+      "definition_id": "relation_predicate::instructs_recipient_to::Event>Event",
+      "semantic_class": "relation_predicate",
+      "raw_label": "instructs_recipient_to",
+      "definition": "Directed relation from a notice or other instruction event to an event that the recipient is told or required to do. The example is a required call to a specified overseas number.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A notice states that the recipient must call an overseas number."
+      ],
+      "near_miss_distinctions": [
+        "Does not establish that the call was made.",
+        "Similar to instructs, but this spelling explicitly frames the recipient as the addressee."
+      ],
+      "evidence_context_ids": [
+        "edge:c40c6ac9c10a5d2f88b7966124d8274c"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::instructs_recipient_to::Event>Event"
+    },
+    {
+      "definition_id": "relation_predicate::instrument details precede mailing::Event>Event",
+      "semantic_class": "relation_predicate",
+      "raw_label": "instrument details precede mailing",
+      "definition": "Directed relation from the event or fact of an instrument's written details to the subsequent event of sending that instrument. The example identifies the check as written to the recipient and then sent.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A check is written in the recipient's name and is then sent."
+      ],
+      "near_miss_distinctions": [
+        "The evidence supports association and order, but does not clearly specify a separate writing event; keep the interpretation narrow.",
+        "Not a relation about instructions or the check being received."
+      ],
+      "evidence_context_ids": [
+        "edge:497146c6d61c596eb6ef70a038cac48d"
+      ],
+      "uncertainty": "high",
+      "context_key": "relation_predicate::instrument details precede mailing::Event>Event"
+    },
+    {
+      "definition_id": "relation_predicate::insufficient existing coverage led the callers to present an alternative insurance deal::Event>Event",
+      "semantic_class": "relation_predicate",
+      "raw_label": "insufficient existing coverage led the callers to present an alternative insurance deal",
+      "definition": "Directed relation from the callers' assessment that existing coverage was insufficient to their presentation of an alternative insurance deal. The label describes a stated causal or motivating connection.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Callers say the couple's coverage is inadequate and present a Hiscox insurance contract."
+      ],
+      "near_miss_distinctions": [
+        "Reports the narrative's stated link, not independent confirmation that coverage was insufficient or the deal valid.",
+        "Distinct from a simple temporal sequence."
+      ],
+      "evidence_context_ids": [
+        "edge:44b84ed26bd0500da9746dedbc146a77"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::insufficient existing coverage led the callers to present an alternative insurance deal::Event>Event"
+    },
+    {
+      "definition_id": "relation_predicate::insurance terms accompanied the required insurance payment::Event>Event",
+      "semantic_class": "relation_predicate",
+      "raw_label": "insurance terms accompanied the required insurance payment",
+      "definition": "Directed relation connecting the described insurance terms to a required payment specified as due before loan disbursement. The precise direction between the terms and payment is not strongly resolved by the example.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Loan insurance is described as a one-time payment, required before disbursement."
+      ],
+      "near_miss_distinctions": [
+        "Does not mean the payment was made or the loan disbursed.",
+        "The example provides an association and requirement, not a detailed temporal sequence beyond payment before disbursement."
+      ],
+      "evidence_context_ids": [
+        "edge:ab3bb2bd24d85403a9bc015f78c54dd3"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::insurance terms accompanied the required insurance payment::Event>Event"
+    },
+    {
+      "definition_id": "relation_predicate::intended check was subsequently received::Event>Event",
+      "semantic_class": "relation_predicate",
+      "raw_label": "intended check was subsequently received",
+      "definition": "Directed relation from an intention or plan to send a check to the later event of receiving a check. It records the reported subsequent correspondence, without proving the same check's provenance beyond the narrative link.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A buyer wanted to send a check; the narrator later received a check."
+      ],
+      "near_miss_distinctions": [
+        "Does not itself establish who sent the received check or whether it was the intended check.",
+        "Distinguishes a plan to send from the later receipt event."
+      ],
+      "evidence_context_ids": [
+        "edge:6163527af94959bca1454dbd17b4ca31"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::intended check was subsequently received::Event>Event"
+    },
+    {
+      "definition_id": "relation_predicate::intended for verification of::Event>Event",
+      "semantic_class": "relation_predicate",
+      "raw_label": "intended for verification of",
+      "definition": "Directed relation from an event performed or proposed for a purpose to the verification event that is its intended purpose. The example concerns asking questions in order to verify a person's identity.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Questions are asked for the purpose of verifying who a person is."
+      ],
+      "near_miss_distinctions": [
+        "Purpose does not imply successful verification.",
+        "Unlike a temporal relation, it connects an action to its intended function."
+      ],
+      "evidence_context_ids": [
+        "edge:e4161bc0d714530996d0d1061892a70a"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::intended for verification of::Event>Event"
+    },
+    {
+      "definition_id": "relation_predicate::intended_dispute_targets_charge::Event>Event",
+      "semantic_class": "relation_predicate",
+      "raw_label": "intended_dispute_targets_charge",
+      "definition": "Directed relation from an intended dispute event to the charge that is its target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A person says they will dispute a charge."
+      ],
+      "near_miss_distinctions": [
+        "Does not establish that the dispute was filed or resolved.",
+        "The charge is the object of the intended dispute, not its cause."
+      ],
+      "evidence_context_ids": [
+        "edge:873b2b08b9b35eccbf08706760746df6"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::intended_dispute_targets_charge::Event>Event"
+    },
+    {
+      "definition_id": "relation_predicate::intended_to_enable::Event>Event",
+      "semantic_class": "relation_predicate",
+      "raw_label": "intended_to_enable",
+      "definition": "Directed relation from an intended enabling event to the event it is meant to make possible. The example states that sending a check was intended to enable the consumer to purchase software.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A check was going to be sent so the consumer could purchase software."
+      ],
+      "near_miss_distinctions": [
+        "Expresses intended purpose, not a guarantee that the enabled event occurred.",
+        "Distinct from an actual causal relation."
+      ],
+      "evidence_context_ids": [
+        "edge:ff271573ed8259c6b53b7e091c71d2dd"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::intended_to_enable::Event>Event"
+    },
+    {
+      "definition_id": "relation_predicate::intends to communicate proposition::Event>Event",
+      "semantic_class": "relation_predicate",
+      "raw_label": "intends to communicate proposition",
+      "definition": "Directed relation from an intention-to-communicate event to the proposition or information intended to be communicated.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The narrator wanted to let people know that a scam was circulating."
+      ],
+      "near_miss_distinctions": [
+        "Does not imply the information was actually communicated.",
+        "The target is the intended content, not the audience."
+      ],
+      "evidence_context_ids": [
+        "edge:e8444195fad152669ca115a30971d538"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::intends to communicate proposition::Event>Event"
+    },
+    {
+      "definition_id": "relation_predicate::intends to continue the same kind of contact::Event>Event",
+      "semantic_class": "relation_predicate",
+      "raw_label": "intends to continue the same kind of contact",
+      "definition": "Directed relation from an intention to continue contacting someone to the prior contact activity of the same general kind. The example relates continued trying to previous repeated messages to a seller.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "After messaging a seller multiple times without success, the narrator says they will keep trying."
+      ],
+      "near_miss_distinctions": [
+        "The continued contact is intended, not yet established as performed.",
+        "The evidence does not specify a single precise contact method for the future attempts."
+      ],
+      "evidence_context_ids": [
+        "edge:9a22a102e8a451d9bf70303ce770f351"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::intends to continue the same kind of contact::Event>Event"
+    },
+    {
+      "definition_id": "relation_predicate::intends to continue trying despite no response::Event>Event",
+      "semantic_class": "relation_predicate",
+      "raw_label": "intends to continue trying despite no response",
+      "definition": "Directed relation from an intention to keep trying to the prior lack of response that forms its stated context.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The narrator reports no response but says they will keep trying."
+      ],
+      "near_miss_distinctions": [
+        "Does not mean further attempts have occurred.",
+        "More specifically includes persistence despite a stated absence of response."
+      ],
+      "evidence_context_ids": [
+        "edge:8a8af182eba051e1ab9ac4abbb9b8cb7"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::intends to continue trying despite no response::Event>Event"
+    },
+    {
+      "definition_id": "relation_predicate::intends to report the described scam::Event>Event",
+      "semantic_class": "relation_predicate",
+      "raw_label": "intends to report the described scam",
+      "definition": "Directed relation from an intention to report to the incident or conduct the narrator describes as a scam.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "After calling an incident a credit-muling scam, the narrator says they will report it to the FBI."
+      ],
+      "near_miss_distinctions": [
+        "Does not establish that the report was made or that the characterization was independently verified.",
+        "The scam event is the subject of the report, not the reporting destination."
+      ],
+      "evidence_context_ids": [
+        "edge:64896c4459005392b571eeaf73c2b079"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::intends to report the described scam::Event>Event"
+    },
+    {
+      "definition_id": "relation_predicate::intends_card_use_for::Event>Event",
+      "semantic_class": "relation_predicate",
+      "raw_label": "intends_card_use_for",
+      "definition": "Directed relation from an intended use of a card to the event or purpose for which the card is to be used. The example specifies a personal credit card being used to purchase office equipment.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Someone wanted to use a person's credit card to purchase office equipment."
+      ],
+      "near_miss_distinctions": [
+        "Describes intended use, not confirmed card use or purchase.",
+        "The target is the purchase purpose, not the card itself."
+      ],
+      "evidence_context_ids": [
+        "edge:d3e869a2a81d5e9e9a65f4f22d3e280a"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::intends_card_use_for::Event>Event"
+    },
+    {
+      "definition_id": "relation_predicate::interprets the call interaction as one of those scams::Event>Event",
+      "semantic_class": "relation_predicate",
+      "raw_label": "interprets the call interaction as one of those scams",
+      "definition": "Directed relation from a narrator's interpretive belief to the call interaction that the narrator regards as an instance of a scam type.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The narrator believes the call interaction was one of those scams after being kept on the line until responding yes."
+      ],
+      "near_miss_distinctions": [
+        "Records the narrator's interpretation, not proof that the caller actually carried out the suspected scheme.",
+        "Distinct from an event asserting that a scam occurred as fact."
+      ],
+      "evidence_context_ids": [
+        "edge:0797bf504c8b5c21af96954de402e8b9"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::interprets the call interaction as one of those scams::Event>Event"
+    },
+    {
+      "definition_id": "relation_predicate::interrupted before requested removal was resolved::Event>Event",
+      "semantic_class": "relation_predicate",
+      "raw_label": "interrupted before requested removal was resolved",
+      "definition": "Directed relation from an interruption or hang-up event to a requested removal process that had not been completed or resolved at that point.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The other party hung up before the narrator finished asking for removal."
+      ],
+      "near_miss_distinctions": [
+        "Does not establish whether the removal eventually occurred.",
+        "Captures interruption before resolution, not a completed refusal or removal."
+      ],
+      "evidence_context_ids": [
+        "edge:eb4251e1efc65a7d912935c39e2029d1"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::interrupted before requested removal was resolved::Event>Event"
+    },
+    {
+      "definition_id": "relation_predicate::interview followed by hiring communication::Event>Event",
+      "semantic_class": "relation_predicate",
+      "raw_label": "interview followed by hiring communication",
+      "definition": "Directed relation from an interview event to subsequent communication or declaration that the interviewee was hired. The example places the hiring statement during the in-person visit, on the spot.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "After going in person for an interview, the narrator was told they were hired on the spot."
+      ],
+      "near_miss_distinctions": [
+        "The example does not clearly separate the interview and hiring statement in time; do not infer a lengthy follow-up.",
+        "Distinct from an interview followed by a request to wait."
+      ],
+      "evidence_context_ids": [
+        "edge:b31b5ac2554558e7ab171a8e6339ad97"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::interview followed by hiring communication::Event>Event"
+    },
+    {
+      "definition_id": "relation_predicate::interview was followed by a request to wait::Event>Event",
+      "semantic_class": "relation_predicate",
+      "raw_label": "interview was followed by a request to wait",
+      "definition": "Directed relation from an interview event to a subsequent request that the interviewee wait.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "After a real interview with questions, the interviewers asked the person to wait for 20 minutes."
+      ],
+      "near_miss_distinctions": [
+        "Establishes the order of interview and request, not the reason for waiting or what followed.",
+        "Not a hiring communication."
+      ],
+      "evidence_context_ids": [
+        "edge:432a9490ff415018a237c4ff423d3b98"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::interview was followed by a request to wait::Event>Event"
+    },
+    {
+      "definition_id": "relation_predicate::interview_included_personal_questions::Event>Event",
+      "semantic_class": "relation_predicate",
+      "raw_label": "interview_included_personal_questions",
+      "definition": "Directed relation from an interview event to personal questions asked as part of that interview.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "An online interview included questions about family insurance, living alone, and banking."
+      ],
+      "near_miss_distinctions": [
+        "The questions are part of the interview, not necessarily a separate interview event.",
+        "Does not assert that any answers were given."
+      ],
+      "evidence_context_ids": [
+        "edge:db053ee91be8589e8f7a9a266a8dfd55"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::interview_included_personal_questions::Event>Event"
+    },
+    {
+      "definition_id": "relation_predicate::interview_preceded_check_statement::Event>Event",
+      "semantic_class": "relation_predicate",
+      "raw_label": "interview_preceded_check_statement",
+      "definition": "Directed temporal relation from an interview event to a later statement that the narrator would receive a check.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "After conducting an online interview, someone said the narrator would receive a check."
+      ],
+      "near_miss_distinctions": [
+        "The later event is a statement about future receipt, not necessarily receipt of the check itself.",
+        "Only temporal precedence is supported; no causal link is established."
+      ],
+      "evidence_context_ids": [
+        "edge:b96cd381c5c159ecab73accc82f6d2bf"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::interview_preceded_check_statement::Event>Event"
+    },
+    {
+      "definition_id": "relation_predicate::introduced debt claim::Event>Event",
+      "semantic_class": "relation_predicate",
+      "raw_label": "introduced debt claim",
+      "definition": "Directed relation from a speaker's statement event to the debt claim that the speaker introduces or makes.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A woman answering the phone says the narrator has a debt from a cash-advance company."
+      ],
+      "near_miss_distinctions": [
+        "Records that the claim was made, not that the alleged debt exists.",
+        "Not a temporal relation about introducing a person."
+      ],
+      "evidence_context_ids": [
+        "edge:043991845a6a5c90895d9879ac63b682"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::introduced debt claim::Event>Event"
+    },
+    {
+      "definition_id": "relation_predicate::introduced himself before describing the raid::Event>Event",
+      "semantic_class": "relation_predicate",
+      "raw_label": "introduced himself before describing the raid",
+      "definition": "Directed temporal relation from a man's self-introduction to his subsequent description of a raid.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A man introduces himself as an officer and then tells the narrator about a raid in Texas."
+      ],
+      "near_miss_distinctions": [
+        "The evidence supports reported order, not the truth of his identity or raid account.",
+        "The first event is self-introduction, not a third party introducing him."
+      ],
+      "evidence_context_ids": [
+        "edge:9101f1e4efcb5a0f80e8b4019307ed38"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::introduced himself before describing the raid::Event>Event"
+    },
+    {
+      "definition_id": "relation_predicate::introduced the reported content::Event>Event",
+      "semantic_class": "relation_predicate",
+      "raw_label": "introduced the reported content",
+      "definition": "Directed relation from an event of learning or being informed to the content learned or reported. The example's content is a claim about a common scam and identity compromise.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The narrator learned the claim that a scam seeks personal information to compromise identity."
+      ],
+      "near_miss_distinctions": [
+        "Does not validate the content as fact.",
+        "The target is informational content, not necessarily a separate physical event."
+      ],
+      "evidence_context_ids": [
+        "edge:beba8fc95c0c5c1daa382e791138ad75"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::introduced the reported content::Event>Event"
+    },
+    {
+      "definition_id": "relation_predicate::introduced::Event>Event",
+      "semantic_class": "relation_predicate",
+      "raw_label": "introduced",
+      "definition": "Directed relation from a communication event to information it introduces or conveys. In the observed instance, a company communicates its approval statement during a call.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A company calls and tells someone they are approved for $45,000."
+      ],
+      "near_miss_distinctions": [
+        "Does not establish that the approval was genuine or that funds were issued.",
+        "The label is broad; the example does not determine whether it denotes introducing a topic or simply communicating it."
+      ],
+      "evidence_context_ids": [
+        "edge:fece9b358aee5dcba7019fa4cb7b1155"
+      ],
+      "uncertainty": "high",
+      "context_key": "relation_predicate::introduced::Event>Event"
+    },
+    {
+      "definition_id": "relation_predicate::investigation discovers alleged use of expired-license identity information::Event>Event",
+      "semantic_class": "relation_predicate",
+      "raw_label": "investigation discovers alleged use of expired-license identity information",
+      "definition": "Directed relation from an investigation event to a finding that someone allegedly used the name and personal information on an expired license to claim another identity.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Further investigation is reported to have revealed use of information on an expired license to claim to be someone else."
+      ],
+      "near_miss_distinctions": [
+        "Represents a reported discovery, not independent verification of the alleged identity misuse.",
+        "Distinct from an investigation finding a different owner name in assessor records."
+      ],
+      "evidence_context_ids": [
+        "edge:36072daacec45016a52a825f92884105"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::investigation discovers alleged use of expired-license identity information::Event>Event"
+    },
+    {
+      "definition_id": "relation_predicate::investigation identifies the assessor's different owner name::Event>Event",
+      "semantic_class": "relation_predicate",
+      "raw_label": "investigation identifies the assessor's different owner name",
+      "definition": "Directed relation from an investigation event to a finding in assessor records that a property is listed under a different name.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Further investigation finds the property listed under a completely different name at the assessor's office."
+      ],
+      "near_miss_distinctions": [
+        "The finding is presented as relevant to an ownership claim; it does not alone establish legal ownership.",
+        "Distinct from discovery of alleged use of expired-license identity information."
+      ],
+      "evidence_context_ids": [
+        "edge:b810b9fe16b957149dd255e756a058c0"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::investigation identifies the assessor's different owner name::Event>Event"
+    },
+    {
+      "definition_id": "relation_predicate::investigation predates narrator's assessment of continuing operation::Event>Event",
+      "semantic_class": "relation_predicate",
+      "raw_label": "investigation predates narrator's assessment of continuing operation",
+      "definition": "Directed temporal relation from an investigation that began or was underway earlier to the narrator's later assessment that the business still appears to operate.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The BBB had been investigating since at least June 2017, yet the narrator says the business seems to remain open."
+      ],
+      "near_miss_distinctions": [
+        "The later assessment is an appearance, not confirmation of continued operation.",
+        "The relation states temporal precedence, not that the investigation caused the business to remain open."
+      ],
+      "evidence_context_ids": [
+        "edge:14be61f99ab35d9e9f19f9052ed214ab"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::investigation predates narrator's assessment of continuing operation::Event>Event"
+    },
+    {
+      "definition_id": "relation_predicate::investigation yielded observation::Event>Event",
+      "semantic_class": "relation_predicate",
+      "raw_label": "investigation yielded observation",
+      "definition": "Directed relation from an investigation event to an observation made during it.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "While investigating a business, the narrator notices that it is not BBB accredited."
+      ],
+      "near_miss_distinctions": [
+        "The observed status is not necessarily a comprehensive investigation result.",
+        "Does not imply formal verification or an official determination."
+      ],
+      "evidence_context_ids": [
+        "edge:5851243986c05b4089ee2a9564b0d857"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::investigation yielded observation::Event>Event"
+    },
+    {
+      "definition_id": "relation_predicate::invited participation preceded completion::Event>Event",
+      "semantic_class": "relation_predicate",
+      "raw_label": "invited participation preceded completion",
+      "definition": "Directed temporal relation from an invitation to participate in an activity to the later event of completing that activity.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The narrator receives an email invitation to an Amazon survey and later completes the survey."
+      ],
+      "near_miss_distinctions": [
+        "Does not claim the invitation caused completion.",
+        "The target is completion of the invited activity, not a reply to the invitation."
+      ],
+      "evidence_context_ids": [
+        "edge:d9c760dda31c5f28868d7bdcac3a5612"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::invited participation preceded completion::Event>Event"
+    },
+    {
+      "definition_id": "relation_predicate::invites response through::Event>Event",
+      "semantic_class": "relation_predicate",
+      "raw_label": "invites response through",
+      "definition": "Directed relation from an invitation event to a requested response or contact event conducted through the specified channel. The example asks prospective workers to send a direct message.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A post invites people to send a direct message for more details."
+      ],
+      "near_miss_distinctions": [
+        "Does not imply that anyone responded.",
+        "The label concerns the response channel, not the content of the additional details."
+      ],
+      "evidence_context_ids": [
+        "edge:f14d81c407b65819bcbd6912594fbeca"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::invites response through::Event>Event"
+    },
+    {
+      "definition_id": "relation_predicate::invites the narrator to take the proposed role::Event>Event",
+      "semantic_class": "relation_predicate",
+      "raw_label": "invites the narrator to take the proposed role",
+      "definition": "Directed relation from an invitation or contact event to the proposed role that the narrator is invited to undertake.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A text contacts the narrator to be a secret shopper for Walmart."
+      ],
+      "near_miss_distinctions": [
+        "Does not establish that the narrator accepted or performed the role.",
+        "The role is the invitation's content, not evidence of a valid job offer."
+      ],
+      "evidence_context_ids": [
+        "edge:fbbe67c51b585115885cf673b5b6cb26"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::invites the narrator to take the proposed role::Event>Event"
+    },
+    {
+      "definition_id": "relation_predicate::invoice concerns supplies that were never ordered::Event>Event",
+      "semantic_class": "relation_predicate",
+      "raw_label": "invoice concerns supplies that were never ordered",
+      "definition": "Directed relation from an invoicing event to the supplies named on the invoice, which the complainant says were never ordered.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A person is invoiced for printer supplies and says the supplies were never ordered."
+      ],
+      "near_miss_distinctions": [
+        "The non-ordering is the complainant's report; the relation does not determine the invoice's validity.",
+        "Distinct from the related label about supplies never received."
+      ],
+      "evidence_context_ids": [
+        "edge:38bdd5feac55555885663772128e30d6"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::invoice concerns supplies that were never ordered::Event>Event"
+    },
+    {
+      "definition_id": "relation_predicate::invoice concerns supplies that were never received::Event>Event",
+      "semantic_class": "relation_predicate",
+      "raw_label": "invoice concerns supplies that were never received",
+      "definition": "Directed relation from an invoicing event to the supplies named on the invoice, which the complainant says were never received.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A person is invoiced for printer supplies and says the supplies were never received."
+      ],
+      "near_miss_distinctions": [
+        "Does not establish whether the supplies were ordered; non-receipt is the stated issue.",
+        "Distinct from the related label about supplies never ordered."
+      ],
+      "evidence_context_ids": [
+        "edge:fa91d1de3a38515ebd2699db964be689"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::invoice concerns supplies that were never received::Event>Event"
+    },
+    {
+      "definition_id": "relation_predicate::invoice upload precedes new-label sending::Event>Event",
+      "semantic_class": "relation_predicate",
+      "raw_label": "invoice upload precedes new-label sending",
+      "definition": "Directed temporal relation from an invoice-upload event to a subsequent event of sending or shipping a new label.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "An employee uploads the invoice, then a new label is shipped via a website."
+      ],
+      "near_miss_distinctions": [
+        "The example supports sequence, not necessarily a causal link between upload and label shipping.",
+        "Does not specify who ultimately receives the label."
+      ],
+      "evidence_context_ids": [
+        "edge:1641cb3fb8db53f88168a38816e5baa0"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::invoice upload precedes new-label sending::Event>Event"
+    },
+    {
+      "definition_id": "relation_predicate::is a belief held before::Event>Event",
+      "semantic_class": "relation_predicate",
+      "raw_label": "is a belief held before",
+      "definition": "Directed temporal relation from a belief or belief-holding event to a later event, with the belief already held before that event. The example has a belief that a call is likely a scam before pressing 1.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Knowing a call was likely a scam, the narrator pressed 1."
+      ],
+      "near_miss_distinctions": [
+        "Does not say the belief caused the later action.",
+        "The first argument is a belief, not an objectively established fact."
+      ],
+      "evidence_context_ids": [
+        "edge:9b6e8cb98f5c584fb9e9d5663999f9ff"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::is a belief held before::Event>Event"
+    },
+    {
+      "definition_id": "relation_predicate::is a claim communicated in::Event>Event",
+      "semantic_class": "relation_predicate",
+      "raw_label": "is a claim communicated in",
+      "definition": "Directed relation from a claim or proposition to the communication event or medium in which it appears. Here the claims appear in an email.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "An email contains claims about company history, a recently launched store, and customer profiles."
+      ],
+      "near_miss_distinctions": [
+        "The direction is claim to containing communication, not communication to claim.",
+        "Does not establish the truth of any claim."
+      ],
+      "evidence_context_ids": [
+        "edge:54c8c14ed1655696825f5cc6027cc0a1",
+        "edge:017b7271812c5f108595308ffd055eef",
+        "edge:d577fdf585015a37ba7c019bf3beb233"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::is a claim communicated in::Event>Event"
+    },
+    {
+      "definition_id": "relation_predicate::is a condition for obtaining::Event>Event",
+      "semantic_class": "relation_predicate",
+      "raw_label": "is a condition for obtaining",
+      "definition": "Directed relation from a required or proposed condition to the event of obtaining something. The example presents paying shipping as a condition for obtaining a sample.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Paying $4.95 for shipping is presented as the way to get a free sample."
+      ],
+      "near_miss_distinctions": [
+        "Does not establish that the sample was obtained or the condition fulfilled.",
+        "More specifically concerns obtaining something than the generic condition relation."
+      ],
+      "evidence_context_ids": [
+        "edge:5030b552f2eb5193b1349483d8e8d77e"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::is a condition for obtaining::Event>Event"
+    },
+    {
+      "definition_id": "relation_predicate::is a condition for the proposed savings::Event>Event",
+      "semantic_class": "relation_predicate",
+      "raw_label": "is a condition for the proposed savings",
+      "definition": "Directed relation from a proposed condition to an event of obtaining savings. The example makes additional monthly savings conditional on allowing automatic bank debits.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Allowing auto-debit is presented as a condition for saving an additional $10 per month."
+      ],
+      "near_miss_distinctions": [
+        "The savings are proposed, not shown to have occurred.",
+        "The condition is the auto-debit permission, not the savings themselves."
+      ],
+      "evidence_context_ids": [
+        "edge:f1c31a6e67b158fba699338e8bc59fd2"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::is a condition for the proposed savings::Event>Event"
+    },
+    {
+      "definition_id": "relation_predicate::is a condition for the proposed sending of the prize::Event>Event",
+      "semantic_class": "relation_predicate",
+      "raw_label": "is a condition for the proposed sending of the prize",
+      "definition": "Directed relation from a requested payment or funds event to a proposed event of sending a prize. The example presents $1,200 as requested for sending a stated prize.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A message asks for $1,200 in funds to send a $500,000 prize."
+      ],
+      "near_miss_distinctions": [
+        "Records the message's proposed condition, not actual payment or prize delivery.",
+        "The example is ambiguous about the exact mechanism; do not infer more than the stated funds-for-sending connection."
+      ],
+      "evidence_context_ids": [
+        "edge:2d1998ed3b3956be87f2879ea0536450"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::is a condition for the proposed sending of the prize::Event>Event"
+    },
+    {
+      "definition_id": "relation_predicate::is a condition for::Event>Event",
+      "semantic_class": "relation_predicate",
+      "raw_label": "is a condition for",
+      "definition": "Directed relation from a condition event to an event that is contingent on it. Examples include a closing before promised reimbursement, a person returning before repayment, completing an assignment before entitlement to a bonus, shipment before sending a tracking number, and check deposit or clearance before pickup arrangements.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Closing is a condition for promised reimbursement.",
+        "Completing an assignment within 24 hours is a condition for a bonus.",
+        "A deposited and cleared check is a condition for pickup arrangements."
+      ],
+      "near_miss_distinctions": [
+        "A stated condition does not guarantee that the consequent event occurs.",
+        "The label covers several kinds of contingency, including temporal triggers and eligibility conditions; it does not by itself specify causality."
+      ],
+      "evidence_context_ids": [
+        "edge:de0c607aad515b8ca5c4e41b7e703e26",
+        "edge:58dd4a2943e05aa18fa0dc8acbe72c13",
+        "edge:72ecfc3a0de055ffa65e02d77bc2e51f",
+        "edge:5867af7d09975572ba5fc58894f40837",
+        "edge:360d7fb0c34a561dbfdfaaa26d711f88",
+        "edge:be12cdcc5ba959d6a10a7bbd74786998",
+        "edge:2248484720865da4b5008dad0df0c7c2",
+        "edge:4d2fbfddc7715c679644733e2f71dfd5"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::is a condition for::Event>Event"
+    },
+    {
+      "definition_id": "relation_predicate::is a conditional premise for the requested sending::Event>Event",
+      "semantic_class": "relation_predicate",
+      "raw_label": "is a conditional premise for the requested sending",
+      "definition": "Directed relation from a hypothetical circumstance or premise to a proposed sending event considered under that circumstance. The examples describe possible conditions involving a dog being ready, a payment being awaited, or shipping having been paid before requesting another photo or video.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "If the dog is ready to ship, the narrator asks why not send another photo or video.",
+        "If shipping has been paid, the narrator makes the same proposed request."
+      ],
+      "near_miss_distinctions": [
+        "The premise is hypothetical and does not assert that the sending occurred.",
+        "Unlike a fulfilled prerequisite, the examples frame conditional scenarios or arguments."
+      ],
+      "evidence_context_ids": [
+        "edge:eff84136715655ffbe830bd36afbf20f",
+        "edge:4271f5243baa5b16a17ec442da8e7b70",
+        "edge:6061ae366adf545a9021335a82a14a65"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::is a conditional premise for the requested sending::Event>Event"
+    },
+    {
+      "definition_id": "relation_predicate::is a current investigation concerning the reported account activity and fees::Event>Event",
+      "semantic_class": "relation_predicate",
+      "raw_label": "is a current investigation concerning the reported account activity and fees",
+      "definition": "Directed relation from a current bank investigation to the reported account activity and fees that are its subject.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A bank is currently investigating reported account consequences and NSF fees."
+      ],
+      "near_miss_distinctions": [
+        "Does not indicate the investigation's result or resolution.",
+        "The target comprises the reported activity and fees, not simply the bank."
+      ],
+      "evidence_context_ids": [
+        "edge:193e316bfb7e585a8c1827c299c9340f"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::is a current investigation concerning the reported account activity and fees::Event>Event"
+    },
+    {
+      "definition_id": "relation_predicate::is a different company from::Entity>Entity",
+      "semantic_class": "relation_predicate",
+      "raw_label": "is a different company from",
+      "definition": "Directed relation between two company entities that identifies them as distinct: the source company is not the same company as the target company. The observed direction links the company charging a card to the company taking an order.",
+      "domain": [
+        "Entity"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "The company charging a card is said to be different from the company taking the order."
+      ],
+      "near_miss_distinctions": [
+        "Does not specify ownership, affiliation, or any other relationship between the companies.",
+        "The predicate is symmetric in meaning, although the observed arguments have the stated order."
+      ],
+      "evidence_context_ids": [
+        "edge:08af7b3e4d5650968b3cdc57880f72cb"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::is a different company from::Entity>Entity"
+    },
+    {
+      "definition_id": "relation_predicate::is a follow-up within the proposed assignment process::Event>Event",
+      "semantic_class": "relation_predicate",
+      "raw_label": "is a follow-up within the proposed assignment process",
+      "definition": "Directed relation from a proposed assignment process to follow-up activity occurring within that process. The observed follow-up consists of repeated questions about whether the first-assignment packet arrived.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "After a secret-shopper contact, George repeatedly asks whether the first-assignment packet was received."
+      ],
+      "near_miss_distinctions": [
+        "Does not establish that the assignment was legitimate or completed.",
+        "The evidence supports process association, not a precise temporal or causal relation."
+      ],
+      "evidence_context_ids": [
+        "edge:845c76928b315a7da55a904152ed8f81"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::is a follow-up within the proposed assignment process::Event>Event"
+    },
+    {
+      "definition_id": "relation_predicate::is a prerequisite for buying::Event>Event",
+      "semantic_class": "relation_predicate",
+      "raw_label": "is a prerequisite for buying",
+      "definition": "Directed relation from an event that must occur first to a subsequent buying event. The example states that receiving a check comes before buying office supplies.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The recipient is told to wait for a check and then buy office supplies."
+      ],
+      "near_miss_distinctions": [
+        "The prerequisite is receipt of the check, not merely an intention to send it.",
+        "The evidence states an expected order; it does not prove either event occurred."
+      ],
+      "evidence_context_ids": [
+        "edge:3f78ceb4545354b5adfda21ec0817e33"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::is a prerequisite for buying::Event>Event"
+    }
+  ]
+}

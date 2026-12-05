@@ -1,0 +1,1452 @@
+{
+  "definitions": [
+    {
+      "definition_id": "event_type::refund_statement::",
+      "semantic_class": "event_type",
+      "raw_label": "refund_statement",
+      "definition": "A statement or assurance that a refund will be given, here concerning any full-price item. It records what was said, not that a refund was issued.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "They said they would give me a refund on any full-price item."
+      ],
+      "near_miss_distinctions": [
+        "Unlike refund_transfer, the instance emphasizes a verbal assurance rather than sending money."
+      ],
+      "evidence_context_ids": [
+        "event:6cc1cd65ddb2583fbc526800e08876e2"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::refund_statement::"
+    },
+    {
+      "definition_id": "event_type::refund_statement_content::",
+      "semantic_class": "event_type",
+      "raw_label": "refund_statement_content",
+      "definition": "The substantive content of a communication about refunding, here a statement that only a portion could be refunded. It does not establish that a refund occurred.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "They can only refund a portion."
+      ],
+      "near_miss_distinctions": [
+        "Unlike refund_status, this concerns the terms or content of the refund communication, not processing progress."
+      ],
+      "evidence_context_ids": [
+        "event:a8af976d1fbd50f8b261900b34a0ef53"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::refund_statement_content::"
+    },
+    {
+      "definition_id": "event_type::refund_status::",
+      "semantic_class": "event_type",
+      "raw_label": "refund_status",
+      "definition": "A reported status or progress update about a refund, here that it was being processed. The report may be quoted from a message and is not independently verified.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "We are currently processing your refund."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a refund promise, this describes claimed current processing rather than merely a future commitment."
+      ],
+      "evidence_context_ids": [
+        "event:f7e956fc4581598290579d50ed00a583"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::refund_status::"
+    },
+    {
+      "definition_id": "event_type::refund_transfer::",
+      "semantic_class": "event_type",
+      "raw_label": "refund_transfer",
+      "definition": "A described or proposed transfer of money to the narrator as a refund. In the observed instance, sending $1500 was stated as a future action and completion is not reported.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "They would send $1500 in order to refund me."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a completed payment, the cited transfer is only described as intended."
+      ],
+      "evidence_context_ids": [
+        "event:2cb98d75762d5d44a2529540627dc011"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::refund_transfer::"
+    },
+    {
+      "definition_id": "event_type::refund_unavailability::",
+      "semantic_class": "event_type",
+      "raw_label": "refund_unavailability",
+      "definition": "A statement that obtaining a refund is not possible, here because the payment was collected in cash. It reports the stated obstacle, not a general rule.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "Will not be able to get a refund as it was collected in cash."
+      ],
+      "near_miss_distinctions": [
+        "Unlike refusal_to_refund, the example frames inability to obtain a refund and its reason, not an explicit refusal by the payer."
+      ],
+      "evidence_context_ids": [
+        "event:67fde71c8c9a5d868557db2f044de07f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::refund_unavailability::"
+    },
+    {
+      "definition_id": "event_type::refusal::",
+      "semantic_class": "event_type",
+      "raw_label": "refusal",
+      "definition": "A refusal or negative response to an action, request, offer, or proposed participation. Observed cases range from explicitly declining to perform or provide something to refusing access or payment; some are direct statements and others are conveyed by conduct or a brief no. It does not necessarily include an explanation.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "I wasn't paying for an upgraded crate.",
+        "He refused a personal check.",
+        "He refused to let me speak to someone else."
+      ],
+      "near_miss_distinctions": [
+        "The label is broader than refusal_and_explanation, refusal_and_instruction, refusal_and_objection, and refusal_condition, which specify additional content.",
+        "A refusal_response instance describes someone not accepting a prior no, rather than the act of refusing itself."
+      ],
+      "evidence_context_ids": [
+        "event:39a981f70af45c858c8ced2b801caf08",
+        "event:49f2ab9982635272aa0315a0ad00d9a9",
+        "event:b03e7728a53c586c965aa36567861ec5",
+        "event:4ebca429ade351f096931fa78c2f2056",
+        "event:fe0644a2f5c453378fc51c7799d4a701",
+        "event:4910c90fd3ed58dd8f8632f917fa317",
+        "event:71ab3a6d233a5bb7a4a4406229c4401f",
+        "event:e5472401a4895399b1b18a68568839df"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::refusal::"
+    },
+    {
+      "definition_id": "event_type::refusal_and_explanation::",
+      "semantic_class": "event_type",
+      "raw_label": "refusal_and_explanation",
+      "definition": "A refusal accompanied by a reason or supporting account. The narrator declines to pay and cites prior payment, an alleged scam, and believing the matter was already handled.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "I would not pay, explaining that the same loan company had scammed me before and I had taken care of it."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a bare refusal, this observed event includes an explanation; unlike refusal_condition, the reason is not framed as a prerequisite for later compliance."
+      ],
+      "evidence_context_ids": [
+        "event:7693afc76b49578e9caa1a01cb5b7dee"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::refusal_and_explanation::"
+    },
+    {
+      "definition_id": "event_type::refusal_and_instruction::",
+      "semantic_class": "event_type",
+      "raw_label": "refusal_and_instruction",
+      "definition": "A refusal that also directs another person to take an alternative action. Here the caller would not contact the husband and said that he had to call them.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "They would not; he had to call them."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a simple refusal, the instance includes an instruction about who must act."
+      ],
+      "evidence_context_ids": [
+        "event:39f4bc5f31e55ed19f2bf0f422490511"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::refusal_and_instruction::"
+    },
+    {
+      "definition_id": "event_type::refusal_and_objection::",
+      "semantic_class": "event_type",
+      "raw_label": "refusal_and_objection",
+      "definition": "A refusal expressed together with an objection or warning against the proposed action. Here the narrator objects to a card charge and refuses to provide a credit-card number.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "They better not charge my card, and I was not giving out any credit card number."
+      ],
+      "near_miss_distinctions": [
+        "Unlike refusal_and_explanation, the added content is an objection or warning rather than an account of why the refusal is made."
+      ],
+      "evidence_context_ids": [
+        "event:b816d878661856e192b9ffce648e8c69"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::refusal_and_objection::"
+    },
+    {
+      "definition_id": "event_type::refusal_condition::",
+      "semantic_class": "event_type",
+      "raw_label": "refusal_condition",
+      "definition": "A refusal or withholding of payment made conditional on a requirement being met first. The observed condition is receiving proof in paperwork.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "I am not paying a dime until I have proof via paperwork."
+      ],
+      "near_miss_distinctions": [
+        "Unlike an unconditional refusal, this states a condition under which the refused action might occur."
+      ],
+      "evidence_context_ids": [
+        "event:224eed484d2d50b48932eb30b42a3c3d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::refusal_condition::"
+    },
+    {
+      "definition_id": "event_type::refusal_or_cessation::",
+      "semantic_class": "event_type",
+      "raw_label": "refusal_or_cessation",
+      "definition": "A refusal to continue or a decision to stop participating in an activity. Here the narrator says they quit, and the requested further card loading is not reported as performed.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "This is where I quit."
+      ],
+      "near_miss_distinctions": [
+        "Unlike refusal_to_allow_work, this concerns the narrator stopping their own participation, not denying permission for others to work."
+      ],
+      "evidence_context_ids": [
+        "event:cd2aaf9ea673579b8c678d6eef76422c"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::refusal_or_cessation::"
+    },
+    {
+      "definition_id": "event_type::refusal_or_disclaimer::",
+      "semantic_class": "event_type",
+      "raw_label": "refusal_or_disclaimer",
+      "definition": "A disclaimer of an obligation or willingness to answer questions. The example says the person did not have to answer any questions; it does not establish that a particular question was asked.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "He didn't have to answer any questions."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a refusal to answer a specific question, the instance is a general assertion of no obligation."
+      ],
+      "evidence_context_ids": [
+        "event:37c4270a176e56399331720bf614dc82"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::refusal_or_disclaimer::"
+    },
+    {
+      "definition_id": "event_type::refusal_or_noncompliance::",
+      "semantic_class": "event_type",
+      "raw_label": "refusal_or_noncompliance",
+      "definition": "A failure or refusal to comply with a request, here declining to state one's name during a call. The instance does not establish what reason, if any, was given.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "Wouldn't state his name."
+      ],
+      "near_miss_distinctions": [
+        "Unlike refusal_and_explanation, no reason for the noncompliance is included in the evidence."
+      ],
+      "evidence_context_ids": [
+        "event:cf00393947285279834325348ce5a1fa"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::refusal_or_noncompliance::"
+    },
+    {
+      "definition_id": "event_type::refusal_or_rejection::",
+      "semantic_class": "event_type",
+      "raw_label": "refusal_or_rejection",
+      "definition": "An unequivocal negative response or rejection. The observed evidence is a standalone expression of 'absolutely not'; whether it was communicated to another person is unclear.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "Absolutely not."
+      ],
+      "near_miss_distinctions": [
+        "Unlike rejection instances that explicitly decline an offer, this example does not identify the object of rejection or establish an addressee."
+      ],
+      "evidence_context_ids": [
+        "event:8b04082833cb561a99b1bf28dab476f3"
+      ],
+      "uncertainty": "high",
+      "context_key": "event_type::refusal_or_rejection::"
+    },
+    {
+      "definition_id": "event_type::refusal_response::",
+      "semantic_class": "event_type",
+      "raw_label": "refusal_response",
+      "definition": "A response to a refusal in which another person does not accept the stated no. The instance characterizes the caller's reaction, not a new refusal by that caller.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "He wouldn't take no for an answer."
+      ],
+      "near_miss_distinctions": [
+        "Unlike refusal, this event concerns the response to someone's refusal rather than the refusal itself."
+      ],
+      "evidence_context_ids": [
+        "event:5113069a25675631aa5829e02fff9def"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::refusal_response::"
+    },
+    {
+      "definition_id": "event_type::refusal_to_allow_work::",
+      "semantic_class": "event_type",
+      "raw_label": "refusal_to_allow_work",
+      "definition": "A person refuses to permit workers to carry out work unless a stated condition is met. The condition here is the person being present on site.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "Refused to allow us to work unless he was present on site."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a worker refusing to do a job, this is a person withholding permission for others to work."
+      ],
+      "evidence_context_ids": [
+        "event:26a01b6b52c455c39f619b9efbbdd53a"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::refusal_to_allow_work::"
+    },
+    {
+      "definition_id": "event_type::refusal_to_help::",
+      "semantic_class": "event_type",
+      "raw_label": "refusal_to_help",
+      "definition": "A refusal to provide assistance after help is sought or expected. The examples concern a seller declining to help a buyer, including in relation to tickets sold to someone else.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "The seller refused to help."
+      ],
+      "near_miss_distinctions": [
+        "Unlike refusal_to_allow_work, the declined action is assistance rather than permission to perform work."
+      ],
+      "evidence_context_ids": [
+        "event:229318a8020c5db388b7f15d8aadff04"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::refusal_to_help::"
+    },
+    {
+      "definition_id": "event_type::refuse_participation::",
+      "semantic_class": "event_type",
+      "raw_label": "refuse_participation",
+      "definition": "A communicated decision not to take part in an assignment or activity. The evidence does not specify further conditions or reasons.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "I would not participate."
+      ],
+      "near_miss_distinctions": [
+        "Unlike refusal_or_cessation, the instance is a stated decision not to participate, rather than an account of stopping an ongoing activity."
+      ],
+      "evidence_context_ids": [
+        "event:f4ee351392e6512ca5e32b5ddf7e9fb3"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::refuse_participation::"
+    },
+    {
+      "definition_id": "event_type::registration::",
+      "semantic_class": "event_type",
+      "raw_label": "registration",
+      "definition": "An event or reference involving registration, but the observed uses differ: an asserted registration or registered ownership, requests to register, and completed registration by the narrator. Keep the sense broad only as the supplied label; it does not consistently distinguish status, request, and completed action.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "I registered at the site.",
+        "Please register today.",
+        "The number is registered to Ileta Wilson."
+      ],
+      "near_miss_distinctions": [
+        "More specific labels in these contexts distinguish registration requests, claims, and states; this label alone does not resolve whether registration occurred."
+      ],
+      "evidence_context_ids": [
+        "event:a2c94525e27751a3857dc95456c9ff14",
+        "event:4617144a801450f3ad2d27713b0fbdb1",
+        "event:40ad608ee4f95cf8afcff8588fce91ee",
+        "event:f3acde85c4255ad1923b7400d8a0bb05",
+        "event:72e560a81eb25255a65122c96dc92767",
+        "event:5a6bffb3a8795159b8e12003a9035067",
+        "event:d0c69e15af945e57aed34ec39dfe6f68"
+      ],
+      "uncertainty": "high",
+      "context_key": "event_type::registration::"
+    },
+    {
+      "definition_id": "event_type::registration_action::",
+      "semantic_class": "event_type",
+      "raw_label": "registration_action",
+      "definition": "A requested action for the recipient to register at a website. The evidence records an instruction/request, not completion.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "Please register today."
+      ],
+      "near_miss_distinctions": [
+        "Unlike registration_request, the supplied example marks the action itself as requested without further context about the requester."
+      ],
+      "evidence_context_ids": [
+        "event:fd8f89dde528557abaa518eb7bcbb7df"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::registration_action::"
+    },
+    {
+      "definition_id": "event_type::registration_claim::",
+      "semantic_class": "event_type",
+      "raw_label": "registration_claim",
+      "definition": "A reported claim that an organization is registered with another organization, without independent verification of that claim.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "The website said that they are registered with the Better Business Bureau."
+      ],
+      "near_miss_distinctions": [
+        "Unlike registration_state, this explicitly attributes the registration assertion to a source rather than presenting it as a stated status."
+      ],
+      "evidence_context_ids": [
+        "event:34dafb33d490555f8bcb4d4f0119ef28"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::registration_claim::"
+    },
+    {
+      "definition_id": "event_type::registration_location_answer::",
+      "semantic_class": "event_type",
+      "raw_label": "registration_location_answer",
+      "definition": "An answer identifying where a company is registered. The evidence reports James's answer of California, not independently verified registration.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "He said California."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a registration claim generally, this is specifically an answer to a question about location."
+      ],
+      "evidence_context_ids": [
+        "event:0ec433eae98c57c7a8bcf82f49ec94bc"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::registration_location_answer::"
+    },
+    {
+      "definition_id": "event_type::registration_representation::",
+      "semantic_class": "event_type",
+      "raw_label": "registration_representation",
+      "definition": "A representation that someone is registered, here described by the narrator as pretended TICA registration. The event records the alleged representation, not actual registration.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "They pretend to be TICA registered."
+      ],
+      "near_miss_distinctions": [
+        "Unlike registration_state, the instance explicitly casts the status as represented or pretended rather than established."
+      ],
+      "evidence_context_ids": [
+        "event:d2540569881551288d28f76219692025"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::registration_representation::"
+    },
+    {
+      "definition_id": "event_type::registration_request::",
+      "semantic_class": "event_type",
+      "raw_label": "registration_request",
+      "definition": "A request that a recipient register at a named website or destination, often urging registration today. It records the request, not compliance.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "Please register today at Webstorejobs.org."
+      ],
+      "near_miss_distinctions": [
+        "Unlike registration itself, a request does not entail that the recipient registered or attempted to register."
+      ],
+      "evidence_context_ids": [
+        "event:c0a5ac675b625014a0a9aaa18a4f5233",
+        "event:4169d85c1bf952cab5cafc04be0c2765",
+        "event:6a0fa74196b152768e9038c026a427ad",
+        "event:cf03e28eae6357f49f2afd555aeb734f",
+        "event:1171d536a6e85e3b8c2e4be6c8278f91"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::registration_request::"
+    },
+    {
+      "definition_id": "event_type::registration_state::",
+      "semantic_class": "event_type",
+      "raw_label": "registration_state",
+      "definition": "A statement of an entity's registered status or registered ownership. The observed instance states that a home is registered to a named person; verification is not established.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "The home is registered to a Scott Gould."
+      ],
+      "near_miss_distinctions": [
+        "Unlike registration_request, this asserts a current state rather than requesting an action."
+      ],
+      "evidence_context_ids": [
+        "event:07287074c59557459c25fd4f17b55f04"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::registration_state::"
+    },
+    {
+      "definition_id": "event_type::registration_status::",
+      "semantic_class": "event_type",
+      "raw_label": "registration_status",
+      "definition": "A statement about registration or related business standing, including assertions that a business is not registered and a separate reference to involuntary dissolution. The examples do not consistently identify the subject of every status statement.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "This business is not registered in Prospect Heights.",
+        "Business not registered with the State of Illinois."
+      ],
+      "near_miss_distinctions": [
+        "Unlike registration_state, the examples emphasize whether registration exists or business standing, and one cited status statement may concern other businesses."
+      ],
+      "evidence_context_ids": [
+        "event:6723a42cadcf53fbb210ffcc243d7a10",
+        "event:ab0840b28712578fa779b9ef76da3364",
+        "event:50c77369ae3d59149b268c483af1efb1"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::registration_status::"
+    },
+    {
+      "definition_id": "event_type::regret::",
+      "semantic_class": "event_type",
+      "raw_label": "regret",
+      "definition": "An expression of regret, remorse, or disappointment about a past choice or experience. The examples range from wishing the narrator had not trusted someone to regretting use of a company and disappointment over lost time.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "I wish I had not trusted them.",
+        "I regret ever attempting to use his company."
+      ],
+      "near_miss_distinctions": [
+        "The observed usage includes both explicit regret and more general disappointment, so the boundary between regret and dissatisfaction is not fully clear."
+      ],
+      "evidence_context_ids": [
+        "event:2367a800d8355fc9acd0311f4d651ce0",
+        "event:6938e639fd4e5e9da7443dc0140bf348",
+        "event:facea34bbf77528e84d358038147075a"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::regret::"
+    },
+    {
+      "definition_id": "event_type::rehoming_decision::",
+      "semantic_class": "event_type",
+      "raw_label": "rehoming_decision",
+      "definition": "A decision or judgment that an animal should be given to a new home, here described as a home expected to provide care and attention.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "I thought it best to give her out to a new loving home."
+      ],
+      "near_miss_distinctions": [
+        "Unlike an established transfer, the example reports the decision or rationale and does not independently specify that rehoming was completed."
+      ],
+      "evidence_context_ids": [
+        "event:77ea33e3af545b28bf0a11ee4f44b601"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::rehoming_decision::"
+    },
+    {
+      "definition_id": "event_type::reimbursement request::",
+      "semantic_class": "event_type",
+      "raw_label": "reimbursement request",
+      "definition": "A communicated requirement or request that the recipient send a specified form of value as reimbursement or repayment. Here the speaker says a Google Play card would be needed; payment is not established.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "I would need to send them a Google Play card as reimbursement."
+      ],
+      "near_miss_distinctions": [
+        "Unlike reimbursement_promise, this concerns a request or required payment to another party, not a promise to reimburse the recipient."
+      ],
+      "evidence_context_ids": [
+        "event:55ec9d54ca0a5dc982d83fa35baa2d1f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::reimbursement request::"
+    },
+    {
+      "definition_id": "event_type::reimbursement::",
+      "semantic_class": "event_type",
+      "raw_label": "reimbursement",
+      "definition": "An intended, promised, or anticipated repayment of expenses or money to the recipient. All examples describe future reimbursement or an assurance, not a completed payment.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "They would reimburse the $1500 in cash.",
+        "Expenses will be reimbursed after closing."
+      ],
+      "near_miss_distinctions": [
+        "Unlike reimbursement request, the direction is toward paying back the recipient; unlike an accomplished transfer, the examples do not show payment occurred."
+      ],
+      "evidence_context_ids": [
+        "event:3b6b6fb0d2195152971281f08a95be12",
+        "event:dba8aa5fd5fc5438ba4c1cbdf4eb01f7",
+        "event:b1cf1ded887a55aea7b9cec2d9ac2dac"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::reimbursement::"
+    },
+    {
+      "definition_id": "event_type::reimbursement_promise::",
+      "semantic_class": "event_type",
+      "raw_label": "reimbursement_promise",
+      "definition": "A promise to pay the recipient back for items they were made to buy. The observed promise is future-facing and does not establish that payment occurred.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "He would also pay us for the things he made us buy."
+      ],
+      "near_miss_distinctions": [
+        "Unlike reimbursement, this instance specifically foregrounds a commitment to reimburse."
+      ],
+      "evidence_context_ids": [
+        "event:816f70be7b7d5ccca62674d9d8f39fac"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::reimbursement_promise::"
+    },
+    {
+      "definition_id": "event_type::rejection::",
+      "semantic_class": "event_type",
+      "raw_label": "rejection",
+      "definition": "A rejection or nonacceptance, with observed instances including address confirmations not being accepted and the narrator declining an employment position or offer.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "It kept coming back not accepted.",
+        "I told him I was not interested."
+      ],
+      "near_miss_distinctions": [
+        "The examples vary between an item or submission being rejected and a person rejecting an offer; the shared scope is nonacceptance, with the exact agent and object dependent on context."
+      ],
+      "evidence_context_ids": [
+        "event:47977b9078615c5d84313a4c706b0537",
+        "event:f0084afb05c55382be8bd9934bc0a8ad",
+        "event:58a0d65172395787ab9af8e01c9e26be"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::rejection::"
+    },
+    {
+      "definition_id": "event_type::relationship_creation::",
+      "semantic_class": "event_type",
+      "raw_label": "relationship_creation",
+      "definition": "A stated purpose of establishing a relationship with another party. The example gives this as the purpose for a requested wire transfer, rather than reporting that a relationship was successfully created.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "In order to create a relationship with them."
+      ],
+      "near_miss_distinctions": [
+        "Unlike an established relationship, the instance describes an intended purpose."
+      ],
+      "evidence_context_ids": [
+        "event:0df42efa8cf7502bbef5eda9e8635e89"
+      ],
+      "uncertainty": "high",
+      "context_key": "event_type::relationship_creation::"
+    },
+    {
+      "definition_id": "event_type::release::",
+      "semantic_class": "event_type",
+      "raw_label": "release",
+      "definition": "A described or anticipated release of cash to the narrator, which a person was said to be able to expedite. The evidence does not establish that cash was released.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "He can expedite the release of the cash to me the next business day."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a completed cash transfer, this is a projected release or capability claim."
+      ],
+      "evidence_context_ids": [
+        "event:0ada1aafe8765e189d45ee0aacdac4d0"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::release::"
+    },
+    {
+      "definition_id": "event_type::reliability_assessment::",
+      "semantic_class": "event_type",
+      "raw_label": "reliability_assessment",
+      "definition": "An assessment of whether a website or service appears dependable. The instance is the narrator's subjective impression that a website seemed unreliable.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "The website seemed unreliable."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a verified finding of misconduct or failure, this records an assessment or impression."
+      ],
+      "evidence_context_ids": [
+        "event:7cdd2bb8ba5e5d3792dba89a1d468685"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::reliability_assessment::"
+    },
+    {
+      "definition_id": "event_type::relocation::",
+      "semantic_class": "event_type",
+      "raw_label": "relocation",
+      "definition": "A proposed or desired move of a person to another country. The instance presents relocation as a future outcome wanted by the speaker, not a completed move.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "So I can be relocated to your country and meet with you."
+      ],
+      "near_miss_distinctions": [
+        "Unlike completed relocation, this is expressed as a desired future outcome."
+      ],
+      "evidence_context_ids": [
+        "event:c0e628e9e7eb565e8656e1246ea86910"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::relocation::"
+    },
+    {
+      "definition_id": "event_type::remedy_request::",
+      "semantic_class": "event_type",
+      "raw_label": "remedy_request",
+      "definition": "A request for a remedy to a product or service problem, here reimbursement or replacement with the correct items, along with a request to learn available options.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "I would like to be reimbursed or have products replaced with the correct items."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a specific reimbursement request, this allows more than one remedy and asks what options are available."
+      ],
+      "evidence_context_ids": [
+        "event:d6426d8dfc2254b89a15a461e6b838bd"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::remedy_request::"
+    },
+    {
+      "definition_id": "event_type::reminder_and_confirmation::",
+      "semantic_class": "event_type",
+      "raw_label": "reminder_and_confirmation",
+      "definition": "An interaction in which one person reminds another of information already provided and the other confirms it. Here the narrator reminds the caller that a husband's number was given, and the caller confirms it was correct.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "I reminded them that I had already given his number, which they confirmed correctly."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a reminder alone, the observed event also includes confirmation by the recipient."
+      ],
+      "evidence_context_ids": [
+        "event:221967d748f2518495e6be77e7674865"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::reminder_and_confirmation::"
+    },
+    {
+      "definition_id": "event_type::remote_access::",
+      "semantic_class": "event_type",
+      "raw_label": "remote_access",
+      "definition": "Remote access to a person's computer through a remote session. The examples report access occurring or operators using remote sessions, but do not consistently specify whether permission was granted.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "The gentleman logged on to our computer remotely.",
+        "He remote accessed my computer."
+      ],
+      "near_miss_distinctions": [
+        "Unlike remote_access_grant, this label does not itself require an explicit statement of consent; unlike remote_access_request, access is described as occurring."
+      ],
+      "evidence_context_ids": [
+        "event:c19439dd77bb5128a22b035f9b178a9f",
+        "event:eb7d1ddde00f5b3991793bc7a613fa70",
+        "event:7775de8756d2554894c761a364da1ea5"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::remote_access::"
+    },
+    {
+      "definition_id": "event_type::remote_access_grant::",
+      "semantic_class": "event_type",
+      "raw_label": "remote_access_grant",
+      "definition": "A person's act of allowing another person to remotely access their computer. The example explicitly reports that the narrator allowed Ryan Davis access.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "I allowed remote access to my computer by Ryan Davis."
+      ],
+      "near_miss_distinctions": [
+        "Unlike remote_access, this specifically includes permission from the computer user."
+      ],
+      "evidence_context_ids": [
+        "event:35d81b421e1c5b2a999668ec7dd3bbb5"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::remote_access_grant::"
+    },
+    {
+      "definition_id": "event_type::remote_access_refusal::",
+      "semantic_class": "event_type",
+      "raw_label": "remote_access_refusal",
+      "definition": "A refusal of a proposed remote-access procedure. The narrator categorically says no; the evidence does not report access being granted.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "I said absolutely no way."
+      ],
+      "near_miss_distinctions": [
+        "Unlike remote_access_request, this is the recipient's negative response rather than the request itself."
+      ],
+      "evidence_context_ids": [
+        "event:bb1d5100f7bb5ad7a1023931bce7870f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::remote_access_refusal::"
+    },
+    {
+      "definition_id": "event_type::remote_access_request::",
+      "semantic_class": "event_type",
+      "raw_label": "remote_access_request",
+      "definition": "A request by operators to remotely access a person's computer. The example reports the request without explicitly establishing acceptance.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "Eventually they asked to remote in."
+      ],
+      "near_miss_distinctions": [
+        "Unlike remote_access_grant, this records asking, not permission; unlike remote_access, it does not establish that access took place."
+      ],
+      "evidence_context_ids": [
+        "event:19af18b206245fffaba2930b17d84c3a"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::remote_access_request::"
+    },
+    {
+      "definition_id": "event_type::remote_computer_access::",
+      "semantic_class": "event_type",
+      "raw_label": "remote_computer_access",
+      "definition": "An event described as another person getting into the narrator's computer. The excerpt does not specify the access method or whether permission was given.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "Who got into my computer."
+      ],
+      "near_miss_distinctions": [
+        "Unlike remote_access_grant, consent is not specified; the remote nature of access is suggested by the label but not explicit in the quoted evidence."
+      ],
+      "evidence_context_ids": [
+        "event:d0c2db18acbb5828a57d2d696edfb39e"
+      ],
+      "uncertainty": "high",
+      "context_key": "event_type::remote_computer_access::"
+    },
+    {
+      "definition_id": "event_type::removal::",
+      "semantic_class": "event_type",
+      "raw_label": "removal",
+      "definition": "A request or instruction to remove the narrator's phone number from call lists. The evidence does not say that removal was completed.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "Remove my number from all call lists."
+      ],
+      "near_miss_distinctions": [
+        "Unlike removal_request, the excerpt does not explicitly mark the wording as a request, though performance is also unreported."
+      ],
+      "evidence_context_ids": [
+        "event:699b2108323f523785cd704795f95909"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::removal::"
+    },
+    {
+      "definition_id": "event_type::removal_from_list::",
+      "semantic_class": "event_type",
+      "raw_label": "removal_from_list",
+      "definition": "A request to have the narrator removed from a caller's list. Whether the recipient carried out the removal is not stated.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "To remove me from the list."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a completed removal, the observed event is the narrator's request."
+      ],
+      "evidence_context_ids": [
+        "event:4fbc114119ca54be81fc8e69200399f9"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::removal_from_list::"
+    },
+    {
+      "definition_id": "event_type::removal_request::",
+      "semantic_class": "event_type",
+      "raw_label": "removal_request",
+      "definition": "A request that a caller remove the narrator from a calling or call list. The examples report the request, not its fulfillment.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "Take me off his calling list.",
+        "I ask to be removed from their call list."
+      ],
+      "near_miss_distinctions": [
+        "Unlike removal_from_list, which is a single list-focused instance, these examples explicitly frame the event as a request."
+      ],
+      "evidence_context_ids": [
+        "event:32be8281440c5c9c91297074e7b8fa74",
+        "event:0b82a13c718458cca16aabf37d083e98"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::removal_request::"
+    },
+    {
+      "definition_id": "event_type::renovation::",
+      "semantic_class": "event_type",
+      "raw_label": "renovation",
+      "definition": "A reported state or activity of renovating a building. The evidence says the building is under renovations, based on a former tenant's account.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "The building is under renovations."
+      ],
+      "near_miss_distinctions": [
+        "Unlike renovation_claim, this wording reports a renovation state without specifically framing it as an attributed explanation for another claim."
+      ],
+      "evidence_context_ids": [
+        "event:1dc4b4a240335a778b4ae575ed753f3f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::renovation::"
+    },
+    {
+      "definition_id": "event_type::renovation_claim::",
+      "semantic_class": "event_type",
+      "raw_label": "renovation_claim",
+      "definition": "An attributed explanation or claim that a property was recently renovated, here given as the reason for a claimed vacancy. The renovation is not independently established.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "Because they just renovated."
+      ],
+      "near_miss_distinctions": [
+        "Unlike renovation, this instance is presented as a speaker's explanation for another claim."
+      ],
+      "evidence_context_ids": [
+        "event:093a273ab8575712b3d6961ef89aa95a"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::renovation_claim::"
+    },
+    {
+      "definition_id": "event_type::rental::",
+      "semantic_class": "event_type",
+      "raw_label": "rental",
+      "definition": "The act or arrangement of renting a vacation rental property for a period of visits. The instance says the consumer rents such a property for a couple of months each year.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "Rents a Vacation Rental property for a couple of months."
+      ],
+      "near_miss_distinctions": [
+        "Unlike rental_ad_presence, this concerns a consumer's renting activity rather than the appearance of rental advertisements."
+      ],
+      "evidence_context_ids": [
+        "event:e14b5f10edd65a0da704ba5aae99b6da"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::rental::"
+    },
+    {
+      "definition_id": "event_type::rental_ad_presence::",
+      "semantic_class": "event_type",
+      "raw_label": "rental_ad_presence",
+      "definition": "A statement that advertisements for rental homes appear on a specified platform. The instance does not establish that the named website operates or controls those advertisements.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "Ads for rental homes appear on Craigslist."
+      ],
+      "near_miss_distinctions": [
+        "Unlike rental_assistance_claim, this is about advertisements being present, not a promise to help someone find a rental."
+      ],
+      "evidence_context_ids": [
+        "event:8cfa6eeeebdd54a7bac600310a7f9a3a"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::rental_ad_presence::"
+    },
+    {
+      "definition_id": "event_type::rental_assistance_claim::",
+      "semantic_class": "event_type",
+      "raw_label": "rental_assistance_claim",
+      "definition": "A reported assurance that a representative or service would help the narrator find a home to rent. It is a claim of future assistance, not evidence that housing was found.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "They would definitely help me find a home to rent."
+      ],
+      "near_miss_distinctions": [
+        "Unlike rental_guarantee_question, this is an assurance by the service rather than the narrator asking how a rental outcome could be guaranteed."
+      ],
+      "evidence_context_ids": [
+        "event:facf381a7d575df190b392c7cc893374"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::rental_assistance_claim::"
+    },
+    {
+      "definition_id": "event_type::rental_guarantee_question::",
+      "semantic_class": "event_type",
+      "raw_label": "rental_guarantee_question",
+      "definition": "A question asking how a program could guarantee that the questioner would be able to rent a home through it.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "I asked how they could guarantee that I would be able to rent a home if I go through the program."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a rental assistance claim, this is a question challenging or seeking an explanation of a guarantee, not an assurance that assistance will occur."
+      ],
+      "evidence_context_ids": [
+        "event:192e30478d185793889ab04e115bf3eb"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::rental_guarantee_question::"
+    },
+    {
+      "definition_id": "event_type::reopen_message::",
+      "semantic_class": "event_type",
+      "raw_label": "reopen_message",
+      "definition": "An instruction to open a text message again. The example does not establish that the recipient followed the instruction.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "Open it again."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a completed reopening, this is an instruction to perform the action."
+      ],
+      "evidence_context_ids": [
+        "event:09cd99f25e955b27827d794ccdeb1a2f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::reopen_message::"
+    },
+    {
+      "definition_id": "event_type::repackaging::",
+      "semantic_class": "event_type",
+      "raw_label": "repackaging",
+      "definition": "Repacking or re-packaging products or packages as a proposed task or work activity. The examples do not establish that the proposed repackaging was completed.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "Repackage them.",
+        "Repack."
+      ],
+      "near_miss_distinctions": [
+        "Unlike repacking_explanation, this concerns the repackaging activity itself rather than an explanation blaming a shipping company for repacking."
+      ],
+      "evidence_context_ids": [
+        "event:85f92cc58fc3500eb0853e3b8a987282",
+        "event:108e3a28fe4650dbbb2ebe2a5473bf45"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::repackaging::"
+    },
+    {
+      "definition_id": "event_type::repacking_explanation::",
+      "semantic_class": "event_type",
+      "raw_label": "repacking_explanation",
+      "definition": "An explanation attributing a problem with an order to a shipping company's handling while repacking it. It is the contact's proposed explanation, not independently verified fact.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "The shipping company must have messed up when they repacked the order."
+      ],
+      "near_miss_distinctions": [
+        "Unlike repackaging, the focus is on an account of why an order was wrong, not on repacking as a task."
+      ],
+      "evidence_context_ids": [
+        "event:3898b54212dd50568c4769a7d430ecf2"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::repacking_explanation::"
+    },
+    {
+      "definition_id": "event_type::repair::",
+      "semantic_class": "event_type",
+      "raw_label": "repair",
+      "definition": "A claim that a computer was fixed. The instance reports that actors allegedly fixed it; the narrator does not independently verify the repair or its result.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "They allegedly fixed it."
+      ],
+      "near_miss_distinctions": [
+        "Unlike repair_offer, this describes an alleged completed repair rather than an offer or capability to repair."
+      ],
+      "evidence_context_ids": [
+        "event:f512d72f0b7454359bb295b9803b2988"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::repair::"
+    },
+    {
+      "definition_id": "event_type::repair_and_security_offer::",
+      "semantic_class": "event_type",
+      "raw_label": "repair_and_security_offer",
+      "definition": "An offer or communicated capability to fix a computer and secure it. The evidence records what the gentleman said he could do, not completed work.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "He could fix it for us and secure our computer."
+      ],
+      "near_miss_distinctions": [
+        "Unlike repair_and_security_proposition, which labels the content of the offer, this label describes the offer event itself."
+      ],
+      "evidence_context_ids": [
+        "event:e045a6624893551598cf828b2f50e5ed"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::repair_and_security_offer::"
+    },
+    {
+      "definition_id": "event_type::repair_and_security_proposition::",
+      "semantic_class": "event_type",
+      "raw_label": "repair_and_security_proposition",
+      "definition": "The content of a proposition that someone could fix and secure a computer. The evidence does not say the work was performed.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "He could fix it for us and secure our computer."
+      ],
+      "near_miss_distinctions": [
+        "Unlike repair_and_security_offer, this focuses on what the proposition says rather than the act of making an offer."
+      ],
+      "evidence_context_ids": [
+        "event:43fe0055d9325deb8db9781406037bd3"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::repair_and_security_proposition::"
+    },
+    {
+      "definition_id": "event_type::repair_capability_claim::",
+      "semantic_class": "event_type",
+      "raw_label": "repair_capability_claim",
+      "definition": "A claim that a particular party has the ability or exclusive capacity to fix a computer. The claim is conveyed by a pop-up and is not verified.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "Only they could fix it."
+      ],
+      "near_miss_distinctions": [
+        "Unlike repair_offer, this asserts capability or exclusivity rather than offering to perform the repair."
+      ],
+      "evidence_context_ids": [
+        "event:9b9125b85a6154a389cead0ed0764fa4"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::repair_capability_claim::"
+    },
+    {
+      "definition_id": "event_type::repair_offer::",
+      "semantic_class": "event_type",
+      "raw_label": "repair_offer",
+      "definition": "An offer or statement of willingness/capability to fix a laptop and help update it. The evidence does not say the repair was completed.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "They could fix my laptop and help get it updated."
+      ],
+      "near_miss_distinctions": [
+        "Unlike repair, this is prospective assistance rather than a claim of completed work."
+      ],
+      "evidence_context_ids": [
+        "event:f9d35d8c424f50129adaca610301bbb2"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::repair_offer::"
+    },
+    {
+      "definition_id": "event_type::repair_request::",
+      "semantic_class": "event_type",
+      "raw_label": "repair_request",
+      "definition": "The instance records the narrator contacting the laptop manufacturer in relation to a repair context. The supplied evidence itself says only that Dell was contacted because it made the laptop, so whether a repair was explicitly requested is unclear.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "I contacted Dell since they were the manufacturer of my laptop."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a clearly stated request for repair, the quoted evidence identifies contact and its rationale but not the request's content."
+      ],
+      "evidence_context_ids": [
+        "event:2fe1d026a90e5a6bac23d54e0c337055"
+      ],
+      "uncertainty": "high",
+      "context_key": "event_type::repair_request::"
+    },
+    {
+      "definition_id": "event_type::repair_statement::",
+      "semantic_class": "event_type",
+      "raw_label": "repair_statement",
+      "definition": "A statement that workers would return to clean up a poor concrete job and apply another coat. The label appears to cover a communicated future corrective-work plan, not completed repair.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "They said they would clean up the mess and put on another coat."
+      ],
+      "near_miss_distinctions": [
+        "Unlike repair_work, the observed event emphasizes a statement of intended work rather than work already claimed as done."
+      ],
+      "evidence_context_ids": [
+        "event:df16ac4765865db7bd3513b08551ad59"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::repair_statement::"
+    },
+    {
+      "definition_id": "event_type::repair_work::",
+      "semantic_class": "event_type",
+      "raw_label": "repair_work",
+      "definition": "Work represented by a caller as having been done to fix a problem. The narrative reports the caller's account, not independent verification of the work or outcome.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "The work they had done to fix the problem."
+      ],
+      "near_miss_distinctions": [
+        "Unlike repair_offer, this refers to work said to have already been performed."
+      ],
+      "evidence_context_ids": [
+        "event:68c07e1fe20b518c8cca33fe16507988"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::repair_work::"
+    },
+    {
+      "definition_id": "event_type::repayment::",
+      "semantic_class": "event_type",
+      "raw_label": "repayment",
+      "definition": "A promised or intended payment back to another person. The example is a future commitment to pay back once the sender returns; repayment is not reported as completed.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "I'll pay back as soon as I am back."
+      ],
+      "near_miss_distinctions": [
+        "Unlike repayment_claim, this describes a proposed future act rather than a claim that repayment is not required."
+      ],
+      "evidence_context_ids": [
+        "event:94bcd42c239a52aa8bc048a50d676e04"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::repayment::"
+    },
+    {
+      "definition_id": "event_type::repayment_claim::",
+      "semantic_class": "event_type",
+      "raw_label": "repayment_claim",
+      "definition": "A claim about whether money from a program must be repaid. The observed statement says it does not have to be paid back; its truth is not established.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "You don't have to pay it back."
+      ],
+      "near_miss_distinctions": [
+        "Unlike repayment_promise, this describes an assertion about repayment obligation rather than a commitment to repay."
+      ],
+      "evidence_context_ids": [
+        "event:eb41b58df6d15879a9377203bbb8e41e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::repayment_claim::"
+    },
+    {
+      "definition_id": "event_type::repayment_promise::",
+      "semantic_class": "event_type",
+      "raw_label": "repayment_promise",
+      "definition": "A promise to repay an amount or obligation at a specified future time. The instance says everything would be repaid in April 2016; it does not establish fulfillment.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "Promised to repay everything in April of 2016."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a completed repayment, this records a future promise."
+      ],
+      "evidence_context_ids": [
+        "event:6319254b326950799079b3d38485753c"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::repayment_promise::"
+    },
+    {
+      "definition_id": "event_type::repayment_proposal::",
+      "semantic_class": "event_type",
+      "raw_label": "repayment_proposal",
+      "definition": "A described proposal or necessity to pay money back in cash so a bank would not notice a large amount. The account does not explicitly identify who stated this rationale or specify whether repayment occurred.",
+      "domain": [
+        "Event"
+      ],
+      "range": [],
+      "positive_examples": [
+        "We had to pay it back with cash so the bank didn't notice the huge amount."
+      ],
+      "near_miss_distinctions": [
+        "Unlike repayment_promise, the evidence describes a proposed or required method and rationale, not an explicit promise by a named person."
+      ],
+      "evidence_context_ids": [
+        "event:4ebb52ea5b275b4fba11ac9011ac5e45"
+      ],
+      "uncertainty": "high",
+      "context_key": "event_type::repayment_proposal::"
+    }
+  ]
+}

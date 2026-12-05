@@ -1,0 +1,1165 @@
+{
+  "definitions": [
+    {
+      "definition_id": "semantic_role::called_business::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "called_business",
+      "definition": "Entity treated as the business contacted in the event. The excerpt identifies an office but does not establish whether it is the business itself or a particular office.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Called office"
+      ],
+      "near_miss_distinctions": [
+        "Unlike called_number, the argument is labeled as a business or office rather than a telephone number."
+      ],
+      "evidence_context_ids": [
+        "edge:e04230583c125078846567fb2ce18978"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::called_business::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::called_company::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "called_company",
+      "definition": "Entity identified as the company contacted in the event; the excerpt names Kleen Green in a calling context.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "by Kleen Green again"
+      ],
+      "near_miss_distinctions": [
+        "Unlike called_number, this is labeled as a company, not the number used to contact it."
+      ],
+      "evidence_context_ids": [
+        "edge:8840806216d155c6bb6565d17d9f33e9"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::called_company::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::called_entity::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "called_entity",
+      "definition": "Entity identified as the object of a calling event, without a more specific entity type supplied by the excerpt.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I called my credit card (Citi)"
+      ],
+      "near_miss_distinctions": [
+        "Unlike called_number, the excerpt identifies the contacted entity as a credit card/Citi rather than a telephone number."
+      ],
+      "evidence_context_ids": [
+        "edge:9cfc9cdde9545f9d94fdcb329f8d6278"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::called_entity::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::called_number::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "called_number",
+      "definition": "Telephone number or number-associated entity identified as the destination of a calling event, including a number called back. Evidence also includes bare references to a number, so precise distinctions between a number itself and its associated contact are not fully recoverable.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "this number (1-6263133669)",
+        "I tried to call the number back",
+        "I did call this number",
+        "the Iowa number",
+        "called the number"
+      ],
+      "near_miss_distinctions": [
+        "Unlike called_party, this label specifically indicates the number or number-linked destination; caller_number and calling_number identify a number associated with the originating caller/call instead."
+      ],
+      "evidence_context_ids": [
+        "edge:d8d670d7fa46562d80cc6aa972420b75",
+        "edge:b6c417a008215d12b97d53cd863307e0",
+        "edge:68338ea75fc85e7087c855ddae15b141",
+        "edge:9f1b5d98d3db517cad93f6abc8853ba4",
+        "edge:5ac038c16b48558f9e0f6cfcbefcca71",
+        "edge:515c941b85a35bd7bc09641ed33369a0",
+        "edge:71c4fe4190095bcfac9d61992a2beca0",
+        "edge:c3a222352a3e5ed7a31db5ff55f5ffe9"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::called_number::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::called_number_associated_with::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "called_number_associated_with",
+      "definition": "Number entity associated with the calling event; the single excerpt says “my work number” but does not make clear whether this is the destination number or another associated number.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "my work number"
+      ],
+      "near_miss_distinctions": [
+        "Unlike called_number, the label explicitly marks association and does not establish that this is the number dialed."
+      ],
+      "evidence_context_ids": [
+        "edge:f5e8bbae98ee5e1f8c56b5176efe6600"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::called_number_associated_with::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::called_organization::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "called_organization",
+      "definition": "Organization or institution identified as the target of a calling event. The excerpts include a power company, police department, corporate office, and other named businesses; one pronoun reference is underspecified.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I got the electric power company off google and called.",
+        "called Police Department",
+        "I called Lay’s corporate",
+        "Called them"
+      ],
+      "near_miss_distinctions": [
+        "Unlike called_number, this is the contacted organization rather than its phone number; unlike caller_organization, it is the target, not the apparent originator."
+      ],
+      "evidence_context_ids": [
+        "edge:eb7906c444f259dc836ad491a0242e06",
+        "edge:d31b675e6e305a439efcc3c3593364f7",
+        "edge:4b5910c406d15c178781d32fdac8c5f1",
+        "edge:ac6ef6a6b9495870bd386d720e86d60e",
+        "edge:0867389f1c335f5c98702d0f80547747"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::called_organization::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::called_party::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "called_party",
+      "definition": "Person, organization, or other party contacted in a calling event. The examples span a person, company, bank, and office, and some excerpts refer only to a pronoun or to calling back, so the exact party is not always explicit.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "The person answered",
+        "I called the actual company.",
+        "We called the office",
+        "to call them"
+      ],
+      "near_miss_distinctions": [
+        "Unlike called_number, this denotes the contacted party rather than the phone number; unlike callee, the label is attached to the party in the event without a clear indication that it is restricted to the receiving endpoint."
+      ],
+      "evidence_context_ids": [
+        "edge:bc817dcb14c955679c88a91a9ecccb36",
+        "edge:8d03928a0e1c50c0a84fa5f48f02ba26",
+        "edge:11018c292c1650c2b1f814881236d9ff",
+        "edge:956acfb7d6f257d5bfbd93f5928a68af",
+        "edge:b89393fc6ccb55e6b28ba3fdec082d48",
+        "edge:d34eaa1b206a53f3b0868f16c1780183",
+        "edge:a8fe2c9733da5c1981df75da4aa95855"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::called_party::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::callee::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "callee",
+      "definition": "Entity on the receiving end of a call, whether a person, organization, or number-linked contact. Instances also include calls in the opposite direction and fragments without a clear endpoint, so direction is not uniformly recoverable from the excerpts.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "This company calls my mother 3-4 times a day.",
+        "Call Marilyn Jenkins right away",
+        "called them",
+        "I called back"
+      ],
+      "near_miss_distinctions": [
+        "Unlike caller, this role is intended for the entity receiving a call; the supplied snippets include some ambiguous or directionally conflicting cases."
+      ],
+      "evidence_context_ids": [
+        "edge:b7663da4d5535e79a70d28dc3ba01291",
+        "edge:2f2b9e7ac3a751358f5c1bdb6ded3268",
+        "edge:a0f5a1068c455979a9fdbb4e0b161c32",
+        "edge:70adec4b98265e7a87292938afc25bf4",
+        "edge:c3d2acfb7fdd5c7ea25ae9221abe281d",
+        "edge:80a0c4cbb6e45ec6bd703f2db3c767dc",
+        "edge:e51a6311035f55adb3d5d986430d4084",
+        "edge:03118c4c9a0854af8ffa191ce8bbc8fb"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::callee::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::callee_number::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "callee_number",
+      "definition": "Entity labeled as the number associated with the receiving side of a call. The only excerpt (“When I called”) does not itself expose a number, leaving the specific interpretation uncertain.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "When I called"
+      ],
+      "near_miss_distinctions": [
+        "Unlike caller_number, the label points to a number associated with the callee rather than the caller, though the instance evidence is insufficient to verify this distinction."
+      ],
+      "evidence_context_ids": [
+        "edge:ebddcbc15b885d83b2e1160fb714211e"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::callee_number::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::caller and email sender::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "caller and email sender",
+      "definition": "Entity described as the actor making calls and sending emails in relation to the event. The excerpt indicates repeated calling and emailing but does not identify the actor apart from the speaker’s “I.”",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I called and emailed repeatedly"
+      ],
+      "near_miss_distinctions": [
+        "Unlike caller alone, this label explicitly combines calling with email-sending; the evidence does not establish whether it represents one entity performing both actions or a broader role."
+      ],
+      "evidence_context_ids": [
+        "edge:ba125af9da1b55698d0403a4266f18ec"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::caller and email sender::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::caller::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "caller",
+      "definition": "Entity acting as the initiator or speaker in a calling event. Several excerpts clearly describe calling, but others are fragments or do not identify the caller, so assignment of the argument is not always verifiable.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I called the number back",
+        "When I called the number back",
+        "my calls",
+        "The receptionist had phoned him"
+      ],
+      "near_miss_distinctions": [
+        "Unlike callee, this role is the calling/initiating side; unlike caller_number, it denotes the caller entity rather than a telephone number."
+      ],
+      "evidence_context_ids": [
+        "edge:2176d713950a57728d3a15b96c5e6943",
+        "edge:4876861d9ac15070878f6f9e6ab3071d",
+        "edge:fdfdd3e9611251ae97e0287ba853e2c2",
+        "edge:094120f0ada059ab9615943e175ec81b",
+        "edge:ce4a7327daae5b4eb8f8b172f92b92c0",
+        "edge:4ae6804cb60b544684824aef98162157",
+        "edge:f86232d3b29050d8a4f3686f8d875a42",
+        "edge:0d57130edfc157a58a844e02b204b6f2"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::caller::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::caller_id_user::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "caller_id_user",
+      "definition": "Entity associated with caller-ID information on a phone in the event. The excerpt mentions caller ID on the speaker’s phone but does not clarify whether the entity is the phone user, caller, or displayed identity.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "on my phone caller id"
+      ],
+      "near_miss_distinctions": [
+        "Unlike caller, this label is specifically connected to caller-ID information, not necessarily the person placing the call."
+      ],
+      "evidence_context_ids": [
+        "edge:f97adda0cff75366b18264535fcaecd1"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::caller_id_user::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::caller_in_queue::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "caller_in_queue",
+      "definition": "Entity described as occupying a position in a queue associated with a calling event; the excerpt indicates the speaker was seventeenth in line but does not clearly establish whether the entity is the caller or queue participant.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I was 17th in line"
+      ],
+      "near_miss_distinctions": [
+        "Unlike caller, this label emphasizes a queue position rather than simply initiating a call."
+      ],
+      "evidence_context_ids": [
+        "edge:325ace41932a5e82a5b8437db5f89e2f"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::caller_in_queue::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::caller_number::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "caller_number",
+      "definition": "Telephone number identified as belonging to or identifying the entity that placed a call. The excerpts refer to a number calling a business or the speaker, sometimes only indirectly.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "This number has called our business multiple times.",
+        "A local area code number called me"
+      ],
+      "near_miss_distinctions": [
+        "Unlike called_number, this is the originating caller’s number, not the number dialed."
+      ],
+      "evidence_context_ids": [
+        "edge:fa29f152dec15852840ffda02c806359",
+        "edge:ec3c1ad046c05e8984a43ab22b6c5bf0",
+        "edge:0997deae406e5ab9a03973c41b9a8d37"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::caller_number::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::caller_organization::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "caller_organization",
+      "definition": "Organization identified as the source of a call in the event. The excerpt refers to “this company” as the source, without independently confirming that the organization’s claimed identity is genuine.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "from this company"
+      ],
+      "near_miss_distinctions": [
+        "Unlike called_organization, this label identifies the apparent originating organization, not the organization contacted."
+      ],
+      "evidence_context_ids": [
+        "edge:185858449c07540cb26f7907fceca3d1"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::caller_organization::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::caller_organization_claimed::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "caller_organization_claimed",
+      "definition": "Organization presented as the caller or source of a message; the wording indicates a company left a message but does not state whether the attribution was verified or merely claimed.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "The company left a message"
+      ],
+      "near_miss_distinctions": [
+        "Unlike caller_organization, this label explicitly leaves room for the organization being only the claimed source."
+      ],
+      "evidence_context_ids": [
+        "edge:4678c29b213e5d04bab173b19653591f"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::caller_organization_claimed::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::callers::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "callers",
+      "definition": "Entity or group of entities identified as callers in a calling event. Excerpts variously refer to callers, repeated calls, and people, and some are too fragmentary to determine which participant the argument denotes.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they stopped calling us",
+        "Everytime they call, it's from a different phone number",
+        "these people"
+      ],
+      "near_miss_distinctions": [
+        "Unlike caller, the plural label can refer to multiple callers; unlike caller_number, it denotes caller entities rather than the phone numbers."
+      ],
+      "evidence_context_ids": [
+        "edge:261644be8eee55529923e28b7fa59d8e",
+        "edge:a0cb1fb2d5c7599bb0a82412e1060557",
+        "edge:e91ca2baa95b5fbf886aaea7ff431984",
+        "edge:1f099c87d0a45dfeb344713269b63ca2",
+        "edge:3f9ac58085c35b02ba4c1aa1202c1183",
+        "edge:7d97fc34ab5d542e81b355c3865ae2fc",
+        "edge:485e698a25385515b314118231a13d2e",
+        "edge:1441a89be63955b0b5b0bad7062d2b2f"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::callers::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::callers_whose_number_is_not_known::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "callers_whose_number_is_not_known",
+      "definition": "Caller entity characterized by an unknown or unavailable phone number. The only excerpt says “their phone number,” so the unknown-number qualification is suggested by the label rather than demonstrated in the quoted text.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "their phone number"
+      ],
+      "near_miss_distinctions": [
+        "Unlike callers, this label specifically limits the caller group by the number being unknown."
+      ],
+      "evidence_context_ids": [
+        "edge:7b24fb368bb759279ade0998d3168de2"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::callers_whose_number_is_not_known::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::calling_number::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "calling_number",
+      "definition": "Telephone number associated with a calling event, typically the number from which a call originates. Evidence includes explicit numbers and references to calls from a number, as well as less specific references to a local number.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "calls daily from 1-253-246-1310",
+        "2 times from (202) 801-0089",
+        "receives calls from this number excessively.",
+        "from a seemingly local number"
+      ],
+      "near_miss_distinctions": [
+        "Unlike called_number, this label concerns a number associated with the call’s source rather than its destination; the excerpts do not always establish the direction conclusively."
+      ],
+      "evidence_context_ids": [
+        "edge:c81427769f4f5c5284cd842144753775",
+        "edge:70a13eaa359f50d3b1d7230064efd4e5",
+        "edge:19b017f1ab5857de8766036a32fa3d36",
+        "edge:0661f8ebdac758b582e98281afd9fc6f",
+        "edge:dfb97d828973574e9009ad458521382f",
+        "edge:df1410d9d4b25b239f60cac196b5ed58",
+        "edge:e7ae7850f1ab5c369c2e938e3a683ab9",
+        "edge:26d3df27d3b556a3bb90e357f643f469"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::calling_number::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::calling_numbers::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "calling_numbers",
+      "definition": "Multiple telephone numbers associated with calls in the event; the excerpt describes numbers differing by a digit or two from a previously blocked number.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "from a similar phone number a digit or 2 off from said last blocked number"
+      ],
+      "near_miss_distinctions": [
+        "Unlike calling_number, this plural label indicates multiple or variant numbers rather than a single number."
+      ],
+      "evidence_context_ids": [
+        "edge:95e54ecdd01c51f3bd292154796424a0"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::calling_numbers::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::canceled_card::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "canceled_card",
+      "definition": "Card identified as the object canceled in an event. The excerpt supplies “my card” but does not itself state the cancellation; that interpretation follows the label.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "my card"
+      ],
+      "near_miss_distinctions": [
+        "Unlike canceler, this is the card affected by cancellation, not the entity performing it."
+      ],
+      "evidence_context_ids": [
+        "edge:0dba4f8cba045ad9b91312cd0a8d5fda"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::canceled_card::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::canceler::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "canceler",
+      "definition": "Entity that performs or is responsible for a cancellation. The excerpt is conditional and does not identify the canceling entity beyond “I.”",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "if I cancel"
+      ],
+      "near_miss_distinctions": [
+        "Unlike cancelled_order or canceled_card, this is the agent of cancellation rather than the item canceled."
+      ],
+      "evidence_context_ids": [
+        "edge:8c24fbfb85de5b1aabc398e3901d838b"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::canceler::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::cancelled_order::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "cancelled_order",
+      "definition": "Order that is the object or affected item of a cancellation event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the order was \"cancelled\""
+      ],
+      "near_miss_distinctions": [
+        "Unlike canceler, this is the order affected by cancellation, not the agent causing it."
+      ],
+      "evidence_context_ids": [
+        "edge:70ff520909035a618822dddaf8a4f601"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::cancelled_order::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::cancelled_shipment_program::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "cancelled_shipment_program",
+      "definition": "Shipment or recurring shipment program identified as the target of a cancellation request. The excerpt refers to canceling auto shipping and does not establish whether an individual shipment or the program is meant.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "cancel my auto shipping"
+      ],
+      "near_miss_distinctions": [
+        "Unlike cancelled_subscription, the label specifies a shipment program; the single example does not clarify the boundary between a program and a subscription."
+      ],
+      "evidence_context_ids": [
+        "edge:3d8d228bb37a52c3bd1320afa3c800dd"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::cancelled_shipment_program::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::cancelled_subscription::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "cancelled_subscription",
+      "definition": "Subscription identified as the object of a cancellation event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "canceling my subscription"
+      ],
+      "near_miss_distinctions": [
+        "Unlike cancelled_order, this is an ongoing subscription rather than an order."
+      ],
+      "evidence_context_ids": [
+        "edge:943fc1517067539b8baee442cf75b3b0"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::cancelled_subscription::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::cancelling_party::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "cancelling_party",
+      "definition": "Entity responsible for carrying out a cancellation. The excerpt says the speaker’s bank canceled, identifying the bank as the apparent cancelling party.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "my bank has canceled"
+      ],
+      "near_miss_distinctions": [
+        "Unlike card_cancelled or cancelled_order, this is the party performing the cancellation rather than the affected item."
+      ],
+      "evidence_context_ids": [
+        "edge:ed9d93e1d0565f06adbbbbb6e6121781"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::cancelling_party::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::cancelling_person::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "cancelling_person",
+      "definition": "Person who performs a cancellation. The excerpt says “I immediately canceled,” so the speaker is the apparent actor, while the canceled object is not shown.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I immediately canceled"
+      ],
+      "near_miss_distinctions": [
+        "Unlike cancelling_party, this label specifically identifies a person; unlike the canceled-item roles, it denotes the cancellation agent."
+      ],
+      "evidence_context_ids": [
+        "edge:2a3a8972ca2d5876b58b0911e8078046"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::cancelling_person::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::candidate::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "candidate",
+      "definition": "Entity treated as a candidate in the event, apparently in an interview or hiring context. The excerpt describes someone proceeding to set up an interview but does not clearly identify which participant is the candidate.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "he proceeded to setup an interview"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a general participant, this role is specifically labeled as a candidate; the excerpt alone does not verify the assignment."
+      ],
+      "evidence_context_ids": [
+        "edge:f1a7bac6f39f5c92adbf9374bcf30ee3"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::candidate::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::capable_person::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "capable_person",
+      "definition": "Person characterized as able to perform an action related to the event. The excerpt says “I could bypass that” but does not specify the person as a separate argument or the action’s full context.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I could bypass that"
+      ],
+      "near_miss_distinctions": [
+        "Unlike an agent role, this label emphasizes capability; the excerpt does not establish whether capability was exercised."
+      ],
+      "evidence_context_ids": [
+        "edge:662ef660387b5c00a6397f4fff69353c"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::capable_person::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::captured_material::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "captured_material",
+      "definition": "Material or item that is captured in the event. The excerpt says “capture every thing” but does not specify what material or whether capture occurred.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "capture every thing"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a capturer role, this is the material targeted by capture, not the entity doing the capturing."
+      ],
+      "evidence_context_ids": [
+        "edge:fcc7db6ce0b0516596f3b95ce4a3e94f"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::captured_material::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::car::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "car",
+      "definition": "Car associated with the event; the excerpt says someone had their eye on the car but does not specify the car’s precise role.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "their eye on the car"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a role specifying an action on a vehicle, this label only identifies the car as an associated entity."
+      ],
+      "evidence_context_ids": [
+        "edge:a057170679e154a4b08b1903e1b9ccaf"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::car::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::card associated with charge::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "card associated with charge",
+      "definition": "Card associated with a charge event, although the excerpt only states that an unauthorized charge occurred and does not identify a card.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "there was an unauthorized charge"
+      ],
+      "near_miss_distinctions": [
+        "Unlike card, this label specifically ties the card to a charge; the evidence does not reveal which card or whether it was a payment card."
+      ],
+      "evidence_context_ids": [
+        "edge:42786d5543c05015907370577f74bdf0"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::card associated with charge::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::card canceled::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "card canceled",
+      "definition": "Card identified as the object canceled in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "canceled my card"
+      ],
+      "near_miss_distinctions": [
+        "Unlike cancelling_party, this is the affected card rather than the cancellation agent."
+      ],
+      "evidence_context_ids": [
+        "edge:14003e8cd2b453438ce210acaabd2e85"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::card canceled::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::card swiped::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "card swiped",
+      "definition": "Card used or subjected to a swipe in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "swiped my card"
+      ],
+      "near_miss_distinctions": [
+        "Unlike card canceled, this label concerns a card swipe rather than cancellation."
+      ],
+      "evidence_context_ids": [
+        "edge:d5601d7e03be5531a46485f93f37f376"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::card swiped::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::card::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "card",
+      "definition": "Card entity involved in the event, with no narrower function recoverable consistently from the excerpts. Examples include credit, prepaid, gift, debit/check, and store-value cards; some fragments do not establish the card’s exact use.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "including the Visa Credit Card",
+        "on the back of my prepaid mastercard",
+        "buy a Amazon card",
+        "my check card",
+        "the billing zip code didn't match my card."
+      ],
+      "near_miss_distinctions": [
+        "Unlike card canceled, card swiped, or card_to_order, this label does not by itself specify what happened to or was done with the card."
+      ],
+      "evidence_context_ids": [
+        "edge:3f81030fbfed5623b3f2ed16ef736bf1",
+        "edge:de525f9df1e254f6b00559215245e083",
+        "edge:d8f1f554723a56b29ae711854c28a807",
+        "edge:477a93fc184a57498d2e84ab9153381e",
+        "edge:a8b847352ae05f16a50ae1f165207d9a",
+        "edge:78ea60a6f42159939b09e3494c0dff60",
+        "edge:79a8e6a2a98f56e499e6320c8c727cf9",
+        "edge:89486155cb1755069fcd88b93cae0a85"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::card::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::card_amount::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "card_amount",
+      "definition": "Amount associated with a card-related event. The only excerpt refers to a transaction fee but does not provide an amount or demonstrate whether the argument is a value or a card-linked entity.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "This was for some transaction fee"
+      ],
+      "near_miss_distinctions": [
+        "Unlike card, this label is intended for an amount associated with the card/event, not the card itself."
+      ],
+      "evidence_context_ids": [
+        "edge:c532013ed29b59838e2d3b848e0d6362"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::card_amount::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::card_belongs_to::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "card_belongs_to",
+      "definition": "Entity identified as the owner or associated possessor of a card. The excerpt says the card belonged to the person’s boss Jordan Maya.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "belonging to his boss Jordan Maya"
+      ],
+      "near_miss_distinctions": [
+        "Unlike card, this is the card’s associated owner rather than the card itself."
+      ],
+      "evidence_context_ids": [
+        "edge:0624d88986165da4832785beb58ab4ca"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::card_belongs_to::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::card_cancelled::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "card_cancelled",
+      "definition": "Card identified as the object of cancellation. The excerpt supplies “my card” without the cancellation wording, so the role depends on the label.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "my card"
+      ],
+      "near_miss_distinctions": [
+        "Unlike cancelling_party, this is the affected card, not the party performing cancellation."
+      ],
+      "evidence_context_ids": [
+        "edge:4a57a6bd60a15dc88953f7fe1ed27e65"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::card_cancelled::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::card_checked::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "card_checked",
+      "definition": "Card examined or checked in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I checked the card"
+      ],
+      "near_miss_distinctions": [
+        "Unlike card canceled, this label describes checking or examining the card, not canceling it."
+      ],
+      "evidence_context_ids": [
+        "edge:3a08414749975252888e378e3b241b53"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::card_checked::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::card_concerned::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "card_concerned",
+      "definition": "Card involved in or relevant to the event. The excerpt identifies a prepaid debit card but does not specify a more particular relation.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a vanilla pre-paid debit card for $50"
+      ],
+      "near_miss_distinctions": [
+        "Unlike card_information_requested, this label does not specify that card details were requested."
+      ],
+      "evidence_context_ids": [
+        "edge:d2c80b3124225381840453735e86f0fd"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::card_concerned::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::card_information_requested::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "card_information_requested",
+      "definition": "Card-related information requested in the event; the excerpt says “all card information” but does not specify the requested fields.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "also all card information"
+      ],
+      "near_miss_distinctions": [
+        "Unlike card, this refers to information about the card rather than the card entity itself."
+      ],
+      "evidence_context_ids": [
+        "edge:16f43a7a1a45593aa20d8de641d3407f"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::card_information_requested::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::card_issuer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "card_issuer",
+      "definition": "Entity that issues or is identified as the issuer of a card. The excerpt refers generally to “your card issuer” without naming it.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "depending on your card issuer"
+      ],
+      "near_miss_distinctions": [
+        "Unlike card, this is the issuing entity, not the card; the excerpt does not establish a specific issuer."
+      ],
+      "evidence_context_ids": [
+        "edge:2df1add5ec3650b9b640675172486371"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::card_issuer::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::card_of_interest::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "card_of_interest",
+      "definition": "Card that is the subject of attention or concern in the event. The excerpt refers to the balance of a gift card, suggesting the gift card is the relevant card.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the balance of a gift card"
+      ],
+      "near_miss_distinctions": [
+        "Unlike card_amount, this label identifies the card of interest rather than an amount associated with it."
+      ],
+      "evidence_context_ids": [
+        "edge:4576dcd8b0585ad4b9bbedd67dd0b1f1"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::card_of_interest::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::card_to_be_paid_down::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "card_to_be_paid_down",
+      "definition": "Card identified as the target of a payment or paydown action. The excerpt says “my credit card down,” with the action only partially visible.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "my credit card down"
+      ],
+      "near_miss_distinctions": [
+        "Unlike card_to_cancel, this label concerns paying down a card rather than canceling it."
+      ],
+      "evidence_context_ids": [
+        "edge:f781606dbac75d4389713d0754109e3f"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::card_to_be_paid_down::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::card_to_be_photographed::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "card_to_be_photographed",
+      "definition": "Card intended to be photographed; the excerpt mentions pictures of the front and back but does not explicitly state that the pictured object is a card.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "pictures of the front and back"
+      ],
+      "near_miss_distinctions": [
+        "Unlike card_checked, this label specifies photographing rather than examining or checking."
+      ],
+      "evidence_context_ids": [
+        "edge:83e0fad7efa354c6a9f7a57c868c6fad"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::card_to_be_photographed::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::card_to_cancel::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "card_to_cancel",
+      "definition": "Card intended to be canceled or targeted by a cancellation action. The excerpt only says “my card,” so the intended action is not independently visible.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "my card"
+      ],
+      "near_miss_distinctions": [
+        "Unlike card_cancelled, this label indicates a card targeted or intended for cancellation, not necessarily one already canceled."
+      ],
+      "evidence_context_ids": [
+        "edge:31c072c251cd5a14a0660826fd605239"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::card_to_cancel::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::card_to_order::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "card_to_order",
+      "definition": "Card intended to be ordered in the event. The excerpt identifies a blank ATM card but does not itself show an ordering action.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a blank ATM card"
+      ],
+      "near_miss_distinctions": [
+        "Unlike card, this label indicates an intended order target; unlike card_to_cancel, the intended action is ordering."
+      ],
+      "evidence_context_ids": [
+        "edge:b306a742720f572489d8cb4636390dfd"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::card_to_order::Event>Entity"
+    }
+  ]
+}

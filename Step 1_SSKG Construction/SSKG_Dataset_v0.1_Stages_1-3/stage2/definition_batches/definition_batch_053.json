@@ -1,0 +1,1061 @@
+{
+  "definitions": [
+    {
+      "definition_id": "event_type::payment_promise::",
+      "semantic_class": "event_type",
+      "raw_label": "payment_promise",
+      "definition": "A communicated commitment or stated plan that someone will pay or send payment to a recipient, often with an amount, method, or timing. It records the prospective payment, not that payment occurred.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "ME Company will pay the recipient $3,300 during training.",
+        "He will send payment through PayPal.",
+        "Payment will be mailed by FedEx and cover weekly wages."
+      ],
+      "near_miss_distinctions": [
+        "Unlike payment_submission or payment_transfer, the payment is promised rather than reported as completed.",
+        "Unlike payment_request, the speaker undertakes or predicts payment rather than asking the recipient to pay."
+      ],
+      "evidence_context_ids": [
+        "event:bb4ef479fd2552b797a4c1b4e7483af0",
+        "event:ca068eda62d05f75865b8fd7d1f1adf4",
+        "event:9f63b05ec32e54cba67a274e8defdfae",
+        "event:e2dc0253c0655fde8bddd0308a70f5a3"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::payment_promise::"
+    },
+    {
+      "definition_id": "event_type::payment_proposition::",
+      "semantic_class": "event_type",
+      "raw_label": "payment_proposition",
+      "definition": "Payment-related content presented or requested as part of a proposal or described transaction, without establishing that the payment was made. Examples include a requested transfer, fee, insurance payment, shipping payment, or proposed compensation.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A requested loan-origination fee or loan-insurance payment.",
+        "A proposal to send $300 for shipping a winning check.",
+        "A stated $500 shoot payment split before and after the shoot."
+      ],
+      "near_miss_distinctions": [
+        "Unlike payment_submission or payment_receipt, the examples do not establish a completed payment or receipt.",
+        "Unlike payment_request, the label covers payment content as a proposition, including proposed compensation, and need not be an explicit direct request."
+      ],
+      "evidence_context_ids": [
+        "event:7c8016acbab7577c8d80dafc9a3e7ec2",
+        "event:e35d13234f5057518dd6f1897a26d376",
+        "event:99a092ee33dc59d4bd98ce001490b286",
+        "event:21fda9f66caa573b9123d2465711711d",
+        "event:0c666faec02a5adbba1f23fdb6afa196",
+        "event:c488f017d8ff5ad18dc852f65cc75a2e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::payment_proposition::"
+    },
+    {
+      "definition_id": "event_type::payment_receipt::",
+      "semantic_class": "event_type",
+      "raw_label": "payment_receipt",
+      "definition": "A report about money being obtained or received in connection with a transaction, including an allegation that another party took or got the money. The observed usage also includes a negated report of the narrator not yet receiving payment.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "They took my money.",
+        "They got their money.",
+        "I have not received my payment yet."
+      ],
+      "near_miss_distinctions": [
+        "Unlike payment_submission, this focuses on receipt or acquisition by the recipient, not the payer's act of sending.",
+        "The examples include both receipt and an explicit non-receipt; do not treat every instance as an affirmative completed receipt."
+      ],
+      "evidence_context_ids": [
+        "event:7bc1980a2fd15f7b93ea00ac2405f5ae",
+        "event:a9b5f6998f395edc8624d12892be1c42",
+        "event:2a05041509295a74834d46b97db1c0d4"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::payment_receipt::"
+    },
+    {
+      "definition_id": "event_type::payment_refusal::",
+      "semantic_class": "event_type",
+      "raw_label": "payment_refusal",
+      "definition": "A person's decision not to make a further payment, without requiring that a payment attempt occurred.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The narrator refused to send any more."
+      ],
+      "near_miss_distinctions": [
+        "Unlike payment_refusal_statement, this records the refusal itself rather than specifically the communicated statement of refusal.",
+        "Unlike payment_request, it is the payer's rejection rather than a request by another party."
+      ],
+      "evidence_context_ids": [
+        "event:a9a15900f8cf5de191dd3f159c04c9a7"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::payment_refusal::"
+    },
+    {
+      "definition_id": "event_type::payment_refusal_statement::",
+      "semantic_class": "event_type",
+      "raw_label": "payment_refusal_statement",
+      "definition": "A communicated statement in which a person tells another party that they will not provide any further payment.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The narrator told them they were not getting another dime."
+      ],
+      "near_miss_distinctions": [
+        "Unlike payment_refusal, the observed focus is the verbal declaration to another party, not merely the decision to refuse."
+      ],
+      "evidence_context_ids": [
+        "event:126fb01dd9c058be97fb2a8ffd2466f9"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::payment_refusal_statement::"
+    },
+    {
+      "definition_id": "event_type::payment_request::",
+      "semantic_class": "event_type",
+      "raw_label": "payment_request",
+      "definition": "A communication directing, asking, or urging someone to provide money or settle a fee, possibly specifying amount, purpose, recipient, method, or timing. It does not imply payment occurred.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "They said a wire transfer was needed to pay fees.",
+        "The message requested $2,000 upfront.",
+        "The email directed the applicant to settle a fee via PayPal as soon as possible.",
+        "The caller wanted $499.99 sent at a bank."
+      ],
+      "near_miss_distinctions": [
+        "Unlike payment_requirement, this is a request or direction to pay, not simply a stated condition or necessity.",
+        "Unlike payment_submission, it records the request, not fulfillment."
+      ],
+      "evidence_context_ids": [
+        "event:8f1ae6de596a5bbdba14a2598c695fb7",
+        "event:3ea2ce3e68ef54319810e5bce19d93ae",
+        "event:64bad50003535ddeb6f75768c630b4a6",
+        "event:f69306b18e625b2ba5e7c27cf43cb132",
+        "event:1c000523d8a3586eb3e5fb744a152045",
+        "event:806e4e87287758c2814fdfffe2cc111f",
+        "event:7fe36138d1b45840a8b8590170a57030",
+        "event:fdc245f4c58953cbab408bcc2d291bb7"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::payment_request::"
+    },
+    {
+      "definition_id": "event_type::payment_requirement::",
+      "semantic_class": "event_type",
+      "raw_label": "payment_requirement",
+      "definition": "A stated condition, prerequisite, or need for a person to make a payment or have a valid means of payment. The instance captures the requirement being represented, not necessarily payment or the truth of the assertion.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Payment of another balance was said to be needed to avoid a lien.",
+        "A 30% down payment was required before a project could start.",
+        "A valid form of payment was said to be needed."
+      ],
+      "near_miss_distinctions": [
+        "Unlike payment_request, this emphasizes payment as necessary or required, not a direct request or instruction.",
+        "Unlike payment_submission, it does not state that the payment was made."
+      ],
+      "evidence_context_ids": [
+        "event:60b4d72dea16598abd5ac2651ae63e61",
+        "event:1a1a6cd7c62b5cc7883adf10c7b0d99e",
+        "event:446857d20d4e529392d29a0e38a83f35",
+        "event:ac1058bf81225989bee693629fb14206"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::payment_requirement::"
+    },
+    {
+      "definition_id": "event_type::payment_requirement_claim::",
+      "semantic_class": "event_type",
+      "raw_label": "payment_requirement_claim",
+      "definition": "A reported assertion that paying by a specified means is necessary to achieve a stated consequence, without independently establishing the requirement's truth or that payment occurred.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The caller said payment by credit card was needed to stop the court-case process."
+      ],
+      "near_miss_distinctions": [
+        "Unlike payment_requirement, the label explicitly frames the requirement as a claim attributed to a speaker.",
+        "Unlike payment_request, it records asserted necessity rather than only an ask to pay."
+      ],
+      "evidence_context_ids": [
+        "event:756e83492a485885b605dbcf2a0905fe"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::payment_requirement_claim::"
+    },
+    {
+      "definition_id": "event_type::payment_requirement_proposition::",
+      "semantic_class": "event_type",
+      "raw_label": "payment_requirement_proposition",
+      "definition": "The represented proposition that sending a specified payment is necessary to complete a process or obtain an outcome; the narrative does not establish that the purported requirement is true or fulfilled.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The solicitation conveyed that money had to be sent to complete the process and receive a deed."
+      ],
+      "near_miss_distinctions": [
+        "Unlike payment_requirement_claim, this records the requirement as proposition content understood from a solicitation, rather than highlighting an explicitly attributed claim.",
+        "Unlike payment_submission, no completed transfer is established."
+      ],
+      "evidence_context_ids": [
+        "event:829006e4013855738bdc84a224303c26"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::payment_requirement_proposition::"
+    },
+    {
+      "definition_id": "event_type::payment_route_state::",
+      "semantic_class": "event_type",
+      "raw_label": "payment_route_state",
+      "definition": "A reported state or configuration of the available or directed payment route, such as a website lacking a payment option and directing a transaction through a named service and bank.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The website had no payment option and instead led to a Zelle transaction through PNC."
+      ],
+      "near_miss_distinctions": [
+        "Unlike payment_service_use or payment_submission, this describes the route or interface rather than establishing that the service was used or money sent."
+      ],
+      "evidence_context_ids": [
+        "event:1fa567c251c450ab8e83aa1f3cb88f6d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::payment_route_state::"
+    },
+    {
+      "definition_id": "event_type::payment_service_use::",
+      "semantic_class": "event_type",
+      "raw_label": "payment_service_use",
+      "definition": "A reported or proposed use of a payment service; in the observed instance, another person wanted the narrator to use Zelle, but actual use is not established.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Nancy wanted the narrator to use Zelle."
+      ],
+      "near_miss_distinctions": [
+        "Unlike payment_submission, the observed instance does not establish that the narrator used the service or completed a payment.",
+        "Unlike payment_route_state, this concerns a person's intended or requested service use rather than the available transaction route."
+      ],
+      "evidence_context_ids": [
+        "event:1d93d3d004535777bad1b4e790403bd3"
+      ],
+      "uncertainty": "high",
+      "context_key": "event_type::payment_service_use::"
+    },
+    {
+      "definition_id": "event_type::payment_setup::",
+      "semantic_class": "event_type",
+      "raw_label": "payment_setup",
+      "definition": "An action of arranging or configuring payments, without specifying that a payment itself was made.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The narrator set up student-loan payments."
+      ],
+      "near_miss_distinctions": [
+        "Unlike payment_submission or payment_transfer, this is setup or configuration rather than a completed transaction."
+      ],
+      "evidence_context_ids": [
+        "event:825b57b712c450ecbd1ae21ad717cef3"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::payment_setup::"
+    },
+    {
+      "definition_id": "event_type::payment_statement::",
+      "semantic_class": "event_type",
+      "raw_label": "payment_statement",
+      "definition": "A communicated description or characterization of an amount as payment to someone, without establishing that the payment occurred.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A letter described $300 withheld from wired funds as payment to the narrator."
+      ],
+      "near_miss_distinctions": [
+        "Unlike payment_promise, the observed focus is what a letter says an amount is for, rather than a direct commitment to pay.",
+        "Unlike payment_receipt, no actual receipt is reported."
+      ],
+      "evidence_context_ids": [
+        "event:817961984042595296de3a3723a809f0"
+      ],
+      "uncertainty": "high",
+      "context_key": "event_type::payment_statement::"
+    },
+    {
+      "definition_id": "event_type::payment_submission::",
+      "semantic_class": "event_type",
+      "raw_label": "payment_submission",
+      "definition": "A payer's reported act of submitting a payment to a recipient through a described payment process.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The narrator submitted a $300 payment to Jarad Williams through the described Zelle/PNC process."
+      ],
+      "near_miss_distinctions": [
+        "Unlike payment_request or payment_proposition, this records the payer's completed submission rather than a proposed or requested payment.",
+        "Unlike payment_receipt, it focuses on the payer's act of sending, not the recipient's receipt."
+      ],
+      "evidence_context_ids": [
+        "event:f8541f6e77125503a3dfae928c8a2205"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::payment_submission::"
+    },
+    {
+      "definition_id": "event_type::payment_to_Johann::",
+      "semantic_class": "event_type",
+      "raw_label": "payment_to_Johann",
+      "definition": "A described arrangement or prospective action in which the narrator was to pay Johann; the instance does not report that payment occurred.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The narrator was to pay Johann."
+      ],
+      "near_miss_distinctions": [
+        "Unlike payment_submission or payment_transfer, this records an expected payment arrangement, not a completed transaction.",
+        "The label's observed scope is specifically payment to the named Johann; broader usage is not established."
+      ],
+      "evidence_context_ids": [
+        "event:06c1b9d65ac65c1c894d2f7d219ffa00"
+      ],
+      "uncertainty": "high",
+      "context_key": "event_type::payment_to_Johann::"
+    },
+    {
+      "definition_id": "event_type::payment_transfer::",
+      "semantic_class": "event_type",
+      "raw_label": "payment_transfer",
+      "definition": "A reported completed transfer of money as payment, with the observed instance specifying a Walmart-to-Walmart transfer in connection with a purchase.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The narrator completed a Walmart-to-Walmart money transfer for the purchase."
+      ],
+      "near_miss_distinctions": [
+        "Unlike payment_request or payment_promise, this describes a transfer reported as completed.",
+        "Unlike payment_withdrawal, it is a payer-initiated transfer rather than funds being withdrawn from an account."
+      ],
+      "evidence_context_ids": [
+        "event:47fc02d7149d5bb29b2a9668f0a3bf40"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::payment_transfer::"
+    },
+    {
+      "definition_id": "event_type::payment_withdrawal::",
+      "semantic_class": "event_type",
+      "raw_label": "payment_withdrawal",
+      "definition": "Money being taken out of a person's account as a payment or installment, whether or not the withdrawal was expected or successfully stopped.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A scheduled third payment came out despite stop-payment parameters.",
+        "The first payment came out of the narrator's account."
+      ],
+      "near_miss_distinctions": [
+        "Unlike payment_submission, this focuses on funds being withdrawn from an account, not the payer submitting a transfer.",
+        "Unlike payment_request, it describes a reported completed debit."
+      ],
+      "evidence_context_ids": [
+        "event:8de99fa5040f5562a306acaafcad9406",
+        "event:c35144ea5d275b719044b679aae41a58"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::payment_withdrawal::"
+    },
+    {
+      "definition_id": "event_type::payroll_deduction::",
+      "semantic_class": "event_type",
+      "raw_label": "payroll_deduction",
+      "definition": "A stated or anticipated deduction from a person's payroll, here described as repayment of sponsorship; the instance does not establish that a deduction occurred.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Letters said a dollar value would be deducted from each payroll to repay sponsorship."
+      ],
+      "near_miss_distinctions": [
+        "Unlike payroll_deposit, this concerns money taken from payroll rather than wages deposited into an account.",
+        "Unlike payment_withdrawal, the observed instance describes a proposed payroll deduction, not an established completed debit."
+      ],
+      "evidence_context_ids": [
+        "event:1c42a9c7a694597d9b0d9a97d867c058"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::payroll_deduction::"
+    },
+    {
+      "definition_id": "event_type::payroll_deposit::",
+      "semantic_class": "event_type",
+      "raw_label": "payroll_deposit",
+      "definition": "The deposit of a payroll check into an account, including direct deposit.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The narrator's payroll check was direct deposited into the account."
+      ],
+      "near_miss_distinctions": [
+        "Unlike payroll_deduction, this is an incoming deposit rather than an amount withheld from wages."
+      ],
+      "evidence_context_ids": [
+        "event:6bbbe844b4f95a43b681bf5dffce119c"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::payroll_deposit::"
+    },
+    {
+      "definition_id": "event_type::payroll_processing_claim::",
+      "semantic_class": "event_type",
+      "raw_label": "payroll_processing_claim",
+      "definition": "A reported claim by a speaker that payroll had been processed, without independent confirmation that processing occurred.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The manager said payroll was in fact processed."
+      ],
+      "near_miss_distinctions": [
+        "Unlike payroll_deposit, this records an attributed statement about processing rather than a reported deposit."
+      ],
+      "evidence_context_ids": [
+        "event:dfec1854c10a5cd9b3c1eff4137ce492"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::payroll_processing_claim::"
+    },
+    {
+      "definition_id": "event_type::perceived_communication_difficulty::",
+      "semantic_class": "event_type",
+      "raw_label": "perceived_communication_difficulty",
+      "definition": "A narrator's reported difficulty understanding another person's speech, possibly accompanied by an impression about the speaker's accent or origin.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The caller sounded foreign, and the narrator had trouble understanding him."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a phone conversation event, this emphasizes the narrator's difficulty understanding rather than the exchange itself."
+      ],
+      "evidence_context_ids": [
+        "event:7b667f18f5bc5e6fa5d57cb0431af4f6"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::perceived_communication_difficulty::"
+    },
+    {
+      "definition_id": "event_type::perceived_recording_state::",
+      "semantic_class": "event_type",
+      "raw_label": "perceived_recording_state",
+      "definition": "A narrator's impression of the condition or completeness of a recording, such as believing a voicemail sounds cut off.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The voicemail sounded as though it had been cut off before explaining the alleged legal action."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a verified recording interruption, this records a perception about how the recording sounded."
+      ],
+      "evidence_context_ids": [
+        "event:417123edf24d5a8e98cac7df3a4ad0ce"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::perceived_recording_state::"
+    },
+    {
+      "definition_id": "event_type::perceived_urgency::",
+      "semantic_class": "event_type",
+      "raw_label": "perceived_urgency",
+      "definition": "A narrator's impression that a message or communication sounded urgent.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The automated messages sounded urgent."
+      ],
+      "near_miss_distinctions": [
+        "Unlike an explicit urgent instruction, this records the narrator's perception of the communication's tone."
+      ],
+      "evidence_context_ids": [
+        "event:892e3cdeb24f519b8e4388a5cf01b864"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::perceived_urgency::"
+    },
+    {
+      "definition_id": "event_type::perception::",
+      "semantic_class": "event_type",
+      "raw_label": "perception",
+      "definition": "A narrator's sensory or interpretive noticing of something, including seeing, hearing, noticing, or judging how something appears or sounds. The instances cover varied perception types rather than one narrower sensory subtype.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The narrator noticed a negative review had been removed.",
+        "The narrator heard background voices.",
+        "The narrator saw an advertisement or pictures.",
+        "The site looked legitimate, or a caller sounded convincing."
+      ],
+      "near_miss_distinctions": [
+        "Unlike perceived_urgency or perceived_recording_state, the label is broad and does not specify a particular perceived quality.",
+        "Do not infer that a perceived appearance or sound is objectively true."
+      ],
+      "evidence_context_ids": [
+        "event:5d00c9f61d985b46a876692ef8ad74d3",
+        "event:95e00a48c3d25012b760b64d33cae329",
+        "event:a92718d181425e299f593f3a2fd7fd57",
+        "event:be1d3d2275235e3bae481b11e0e5e163",
+        "event:702db0ebc97251e99f81eb4f35a2ce59",
+        "event:b62eb80129685bd5a3cb4e6eb7678140",
+        "event:df23d41e62905381b1f5b2330565d87b"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::perception::"
+    },
+    {
+      "definition_id": "event_type::permission::",
+      "semantic_class": "event_type",
+      "raw_label": "permission",
+      "definition": "Permission or allowance represented as available or granted for an action, access, or outcome. The examples include general permission, another person's allowing an action, and a proposed arrangement allowing someone to retain money.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A company lets customers buy products and make an account.",
+        "A mother let people do something to her computer.",
+        "An arrangement allowed the narrator to keep $600."
+      ],
+      "near_miss_distinctions": [
+        "Unlike permission_obtained, the label does not specifically emphasize successfully securing consent from another party.",
+        "Unlike permission_state, it does not specifically describe whether rights were or were not granted."
+      ],
+      "evidence_context_ids": [
+        "event:675dec718d5951e4916ed20747cc6d64",
+        "event:a5c68119bb805295ae6f7f8676927748",
+        "event:6b24bb0a4bf45d8ba5dad2c4cf019786"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::permission::"
+    },
+    {
+      "definition_id": "event_type::permission_obtained::",
+      "semantic_class": "event_type",
+      "raw_label": "permission_obtained",
+      "definition": "Successfully getting another party to allow an action, in the observed case neighbors allowing trees to be cut down.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The pair got neighbors to allow them to cut down trees."
+      ],
+      "near_miss_distinctions": [
+        "Unlike permission, this specifically profiles the successful acquisition of consent rather than allowance in general."
+      ],
+      "evidence_context_ids": [
+        "event:5579830b44155e6cb19d03865cbc316f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::permission_obtained::"
+    },
+    {
+      "definition_id": "event_type::permission_promise_content::",
+      "semantic_class": "event_type",
+      "raw_label": "permission_promise_content",
+      "definition": "The content of an offer or promise that someone may keep or retain something.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A video offer said the customer could keep the steps for making money websites."
+      ],
+      "near_miss_distinctions": [
+        "Unlike permission_proposition, this instance specifically presents permission as content of an offer or promise."
+      ],
+      "evidence_context_ids": [
+        "event:ee939d6ebc375341b85e4099f45ab851"
+      ],
+      "uncertainty": "high",
+      "context_key": "event_type::permission_promise_content::"
+    },
+    {
+      "definition_id": "event_type::permission_proposition::",
+      "semantic_class": "event_type",
+      "raw_label": "permission_proposition",
+      "definition": "The content of a reported statement that someone was permitted to keep products, without necessarily establishing that the permission was acted on.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The company said the customer could keep the products."
+      ],
+      "near_miss_distinctions": [
+        "Unlike permission_promise_content, the observed instance is reported as a statement's proposition and is not specifically identified as an offer or promise."
+      ],
+      "evidence_context_ids": [
+        "event:fb4cca8716735f0d9f2c6c882b2ccfbf"
+      ],
+      "uncertainty": "high",
+      "context_key": "event_type::permission_proposition::"
+    },
+    {
+      "definition_id": "event_type::permission_state::",
+      "semantic_class": "event_type",
+      "raw_label": "permission_state",
+      "definition": "A stated status of permission or rights, including an explicit statement that permission was not granted.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The narrator said they gave the company no rights to use the images."
+      ],
+      "near_miss_distinctions": [
+        "Unlike permission_obtained, this describes the permission status and may be negative rather than an act of obtaining consent."
+      ],
+      "evidence_context_ids": [
+        "event:a956ac7f73c2573cb1944724214eab1e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::permission_state::"
+    },
+    {
+      "definition_id": "event_type::persistence::",
+      "semantic_class": "event_type",
+      "raw_label": "persistence",
+      "definition": "Continuing to press or follow up in pursuit of an answer or outcome, despite an unresolved matter.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The narrator persisted after not receiving a tracking number."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a single inquiry or contact, this implies continued effort; the instance gives little detail about the actions involved."
+      ],
+      "evidence_context_ids": [
+        "event:fc3ffd908f1c59c699c16d733d047d40"
+      ],
+      "uncertainty": "high",
+      "context_key": "event_type::persistence::"
+    },
+    {
+      "definition_id": "event_type::person_location::",
+      "semantic_class": "event_type",
+      "raw_label": "person_location",
+      "definition": "A statement locating a person in a place.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The narrator said the son was in Chicago."
+      ],
+      "near_miss_distinctions": [
+        "Unlike person_search, this states where a person is rather than looking up information about them."
+      ],
+      "evidence_context_ids": [
+        "event:f41d5ba37b825710bad01bcf0e6ee25d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::person_location::"
+    },
+    {
+      "definition_id": "event_type::person_search::",
+      "semantic_class": "event_type",
+      "raw_label": "person_search",
+      "definition": "Looking up or searching for information about a person.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The narrator looked Joyce up."
+      ],
+      "near_miss_distinctions": [
+        "Unlike person_location, this is a search action rather than a location statement."
+      ],
+      "evidence_context_ids": [
+        "event:e17cf1e2de145af08f97441e7bf09dec"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::person_search::"
+    },
+    {
+      "definition_id": "event_type::personal_information_disclosure::",
+      "semantic_class": "event_type",
+      "raw_label": "personal_information_disclosure",
+      "definition": "A person's act of providing personal information to another party, with the amount and kinds of information varying across the observed instances.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The narrator provided a name and address but no additional personal information.",
+        "The narrator gave personal information except for their Social Security number."
+      ],
+      "near_miss_distinctions": [
+        "Unlike personal_information_questions, this records the person's disclosure rather than another party's questions.",
+        "Unlike personal_information_display, it concerns information the narrator says they gave, not information another party was said to know."
+      ],
+      "evidence_context_ids": [
+        "event:38dfec812a115eb8a3c391dffe98874a",
+        "event:e996a2f5a98459638bfe1912d271b020"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::personal_information_disclosure::"
+    },
+    {
+      "definition_id": "event_type::personal_information_display::",
+      "semantic_class": "event_type",
+      "raw_label": "personal_information_display",
+      "definition": "A report that another person knew or had access to personal information about the narrator; the observed instance does not specify how that information was obtained or displayed.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The caller knew the narrator's Social Security information, birthdate, and previous addresses."
+      ],
+      "near_miss_distinctions": [
+        "Unlike personal_information_disclosure, this describes another person's knowledge, not the narrator's act of providing information."
+      ],
+      "evidence_context_ids": [
+        "event:62ffabe8478e5c5fa5be2a58c39ce831"
+      ],
+      "uncertainty": "high",
+      "context_key": "event_type::personal_information_display::"
+    },
+    {
+      "definition_id": "event_type::personal_information_provided::",
+      "semantic_class": "event_type",
+      "raw_label": "personal_information_provided",
+      "definition": "A person's reported provision of personal information, with the observed example including a resume, address, and unspecified additional information.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The narrator provided a resume, address, and other information."
+      ],
+      "near_miss_distinctions": [
+        "Near personal_information_disclosure; the single example does not establish a reliable distinction beyond the focus on information being provided."
+      ],
+      "evidence_context_ids": [
+        "event:52ee8f9a663a55a797db53cb735fc249"
+      ],
+      "uncertainty": "high",
+      "context_key": "event_type::personal_information_provided::"
+    },
+    {
+      "definition_id": "event_type::personal_information_questions::",
+      "semantic_class": "event_type",
+      "raw_label": "personal_information_questions",
+      "definition": "Questions asked of a person about personal or financial details, including age, credit, marital status, or bank information.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The caller asked about age, bank credit, and marital status."
+      ],
+      "near_miss_distinctions": [
+        "Unlike personal_information_disclosure, this records questions asked rather than information provided in response."
+      ],
+      "evidence_context_ids": [
+        "event:59c6c4d446715248b4601660693be8bb"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::personal_information_questions::"
+    },
+    {
+      "definition_id": "event_type::personal_information_removal_request::",
+      "semantic_class": "event_type",
+      "raw_label": "personal_information_removal_request",
+      "definition": "A request or question asking that personal information held by another party be erased; it does not imply that erasure occurred.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The narrator asked whether personal purchase information sent to the merchant could be erased."
+      ],
+      "near_miss_distinctions": [
+        "Unlike an information-removal event, this is only a request and does not report completion."
+      ],
+      "evidence_context_ids": [
+        "event:8a120e5476035b9d82182caa9c5e519f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::personal_information_removal_request::"
+    },
+    {
+      "definition_id": "event_type::personal_questions::",
+      "semantic_class": "event_type",
+      "raw_label": "personal_questions",
+      "definition": "Questions about a person's private circumstances or personal matters, including household, family insurance, or banking details.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "An interviewer asked whether the narrator lived alone, needed family insurance, and which bank they used."
+      ],
+      "near_miss_distinctions": [
+        "Unlike personal_information_questions, the observed questions include broader personal circumstances as well as financial details; the labels may overlap."
+      ],
+      "evidence_context_ids": [
+        "event:db622a31a2e8580dab92a87dfa74d34f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::personal_questions::"
+    },
+    {
+      "definition_id": "event_type::personal_state::",
+      "semantic_class": "event_type",
+      "raw_label": "personal_state",
+      "definition": "A person's stated personal circumstance or life status.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The narrator said they were getting divorced."
+      ],
+      "near_miss_distinctions": [
+        "Unlike personal_information_disclosure, this states a personal circumstance rather than describing the transfer of information to another party."
+      ],
+      "evidence_context_ids": [
+        "event:5c9d6d8c096759e9835e3871492019e5"
+      ],
+      "uncertainty": "high",
+      "context_key": "event_type::personal_state::"
+    },
+    {
+      "definition_id": "event_type::personalization_claim::",
+      "semantic_class": "event_type",
+      "raw_label": "personalization_claim",
+      "definition": "An attributed claim that an item or items have been personalized, without independently establishing that personalization occurred.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Tony Dash allegedly claimed each item had been personalized."
+      ],
+      "near_miss_distinctions": [
+        "Unlike personalization_proposition, this explicitly foregrounds that the personalization is claimed by a source."
+      ],
+      "evidence_context_ids": [
+        "event:01d5b8e66981548aa19d570d9e1c1646"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::personalization_claim::"
+    },
+    {
+      "definition_id": "event_type::personalization_proposition::",
+      "semantic_class": "event_type",
+      "raw_label": "personalization_proposition",
+      "definition": "The content of a proposition that an item has been personalized, without establishing that the personalization actually occurred.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The proposition was that each makeup item had been personalized."
+      ],
+      "near_miss_distinctions": [
+        "Unlike personalization_claim, this records the proposition's content rather than specifically characterizing it as a claim."
+      ],
+      "evidence_context_ids": [
+        "event:0c88efb8a6455a1fa2323a9430edff29"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::personalization_proposition::"
+    },
+    {
+      "definition_id": "event_type::persuasion::",
+      "semantic_class": "event_type",
+      "raw_label": "persuasion",
+      "definition": "An effort to influence another person to accept a belief, provide information, permit an action, consume something, or take another action. The instances include attempts and cases described as successful, so outcome is not uniform.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Callers tried to convince the narrator a sweepstakes was real.",
+        "A company talked someone into providing personal information.",
+        "People convinced someone to allow computer access or take an action."
+      ],
+      "near_miss_distinctions": [
+        "Unlike persuasion_attempt, the label is also used where the narrative says the target was convinced; it is not limited to an unsuccessful or unresolved attempt.",
+        "Do not infer that persuasion was successful unless the instance says so."
+      ],
+      "evidence_context_ids": [
+        "event:bc90cf825cf85961a2f763956f64b6aa",
+        "event:68a942e7240856269c447978320de762",
+        "event:761b3c2676b955c794fa6ff3c0e21c5f",
+        "event:769b1a7cbdd85a1fb79c1f6149a69854",
+        "event:9a1f703e350d5b39969cd2db3d543fb0",
+        "event:a9b31766adf356279cce893823987f4d",
+        "event:5200011011bc5db19d95c7056b12b509",
+        "event:785cb323b56b54dca084903ade23d45f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::persuasion::"
+    },
+    {
+      "definition_id": "event_type::persuasion_attempt::",
+      "semantic_class": "event_type",
+      "raw_label": "persuasion_attempt",
+      "definition": "An effort to induce another person to want or undertake an action, without establishing that the target agreed or acted.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "An interviewer tried to bully the narrator into wanting to travel around town selling items."
+      ],
+      "near_miss_distinctions": [
+        "Unlike persuasion, the observed use specifically emphasizes an attempt and leaves the target's agreement or action unstated."
+      ],
+      "evidence_context_ids": [
+        "event:c29d18d37c635ff7ba658f97f4d93c91"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::persuasion_attempt::"
+    },
+    {
+      "definition_id": "event_type::phone access state::",
+      "semantic_class": "event_type",
+      "raw_label": "phone access state",
+      "definition": "A reported condition of access to a phone number, specifically that the number reaches only an answering machine.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The provided phone number was only an answering machine."
+      ],
+      "near_miss_distinctions": [
+        "Unlike phone_accessibility, this describes the destination or state reached rather than whether calls can be accepted at all."
+      ],
+      "evidence_context_ids": [
+        "event:1613ddd78d7d5fa3b84372f63564aa8d"
+      ],
+      "uncertainty": "high",
+      "context_key": "event_type::phone access state::"
+    },
+    {
+      "definition_id": "event_type::phone answer::",
+      "semantic_class": "event_type",
+      "raw_label": "phone answer",
+      "definition": "A person answering a phone call, sometimes accompanied by a greeting or claimed identity.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A person answered and said “Customer Service.”"
+      ],
+      "near_miss_distinctions": [
+        "Near phone_answer; the available evidence does not establish a clear semantic distinction between the labels with and without the underscore."
+      ],
+      "evidence_context_ids": [
+        "event:82330c7c8bdf5787a32257eef89214a5"
+      ],
+      "uncertainty": "high",
+      "context_key": "event_type::phone answer::"
+    },
+    {
+      "definition_id": "event_type::phone call::",
+      "semantic_class": "event_type",
+      "raw_label": "phone call",
+      "definition": "Making or receiving a telephone call, including repeated incoming calls, callbacks, and calls to a company or bank.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A man continued calling the narrator.",
+        "The narrator called the company back or called the bank."
+      ],
+      "near_miss_distinctions": [
+        "Unlike phone_conversation, this records the call/contact action without necessarily stating that a conversation occurred."
+      ],
+      "evidence_context_ids": [
+        "event:ead5673d7f4d510aaa3a2144e56fe49f",
+        "event:a3ca69ed0dac552ba0de3db642fb7832",
+        "event:e20ade40dd4959768b2aa5f853a25ecb",
+        "event:247c8c39123657268ddf34b6bbdcca96"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::phone call::"
+    },
+    {
+      "definition_id": "event_type::phone conversation::",
+      "semantic_class": "event_type",
+      "raw_label": "phone conversation",
+      "definition": "A telephone interaction in which the narrator reports speaking with another person, such as a representative or employee.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The narrator called a number supplied by the bank and spoke with a representative.",
+        "The narrator spoke with a company employee about charges and an account."
+      ],
+      "near_miss_distinctions": [
+        "Unlike phone_call, this specifically includes speaking or conversation rather than merely placing or receiving a call."
+      ],
+      "evidence_context_ids": [
+        "event:a84fa1acfa9a57dfa8d94581cca35361",
+        "event:77d6525a95ad5bd5a84dda2bf3a6b96e"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::phone conversation::"
+    },
+    {
+      "definition_id": "event_type::phone_accessibility::",
+      "semantic_class": "event_type",
+      "raw_label": "phone_accessibility",
+      "definition": "A reported condition in which a phone number does not accept incoming calls.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A listed phone number for Datamax did not accept calls."
+      ],
+      "near_miss_distinctions": [
+        "Unlike phone access state, this instance says calls cannot be accepted, rather than that the number reaches an answering machine."
+      ],
+      "evidence_context_ids": [
+        "event:5937e2cb9c5c577a8af0711bd08653b9"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::phone_accessibility::"
+    },
+    {
+      "definition_id": "event_type::phone_answer::",
+      "semantic_class": "event_type",
+      "raw_label": "phone_answer",
+      "definition": "A person answering a telephone call.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A man with an accent answered.",
+        "A woman answered the call.",
+        "A person called “officer smith” answered a callback."
+      ],
+      "near_miss_distinctions": [
+        "Unlike phone_answer_and_identification, the observed instances do not necessarily include a distinct self-identification or named organizational greeting.",
+        "The separate raw label “phone answer” is also observed for a similar event; no reliable semantic distinction is established."
+      ],
+      "evidence_context_ids": [
+        "event:0ea83280dd5c524e8f0a13e46ebc5ec8",
+        "event:c68c9f0c448155baac1b7257049917f9",
+        "event:c704ad5fd96c5b32949925efdbd45312",
+        "event:e03c0ea7832a535b99b919debe34730d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::phone_answer::"
+    },
+    {
+      "definition_id": "event_type::phone_answer_and_identification::",
+      "semantic_class": "event_type",
+      "raw_label": "phone_answer_and_identification",
+      "definition": "A call being answered together with the person or organization speaking identifying themselves.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The call was answered as S&P group, and the speaker identified himself as Jesse Sanchez."
+      ],
+      "near_miss_distinctions": [
+        "Unlike phone_answer, this explicitly includes an identification as part of the event."
+      ],
+      "evidence_context_ids": [
+        "event:1928bbeec49a58bd9941bda80614cfe1"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::phone_answer_and_identification::"
+    },
+    {
+      "definition_id": "event_type::phone_association::",
+      "semantic_class": "event_type",
+      "raw_label": "phone_association",
+      "definition": "A statement about whether a phone number is associated with or attached to a person or entity; the observed instance reports that it was not attached to a doctor.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "An 800 number associated with a letter was not attached to the doctor."
+      ],
+      "near_miss_distinctions": [
+        "Unlike phone_accessibility, this concerns the number's association with a person, not whether the number accepts calls."
+      ],
+      "evidence_context_ids": [
+        "event:419274e9b017573dba164e3108f9ce2c"
+      ],
+      "uncertainty": "high",
+      "context_key": "event_type::phone_association::"
+    }
+  ]
+}

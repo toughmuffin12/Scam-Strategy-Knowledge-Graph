@@ -1,0 +1,1282 @@
+{
+  "report_id": "189288",
+  "narrative_sha256": "0a4de3d760ef93a0e852c296da1d89d9f37100969dc859d4ffff896bf53edd94",
+  "schema_version": "sskg_event_graph_v0.1",
+  "status": "partial",
+  "nodes": [
+    {
+      "node_id": "entity:91dde98529b85762bb8bf3a28a234cdd",
+      "node_class": "Entity",
+      "local_id": "ent1",
+      "label": "Reviewer",
+      "description": "The first-person reviewer and blanket purchaser.",
+      "entity_type_raw": "person",
+      "canonical_type_id": null,
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "I ordered an extra large chunky blanket",
+          "start_char": 0,
+          "end_char": 39,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent1",
+        "response_sha256": "6d8d95e7125f4c65eb624eb12c9be2f8dba42bfe97c9905b0060416883748f38",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:470f8b854c2d5bbe8235e710719320bb",
+      "node_class": "Entity",
+      "local_id": "ent2",
+      "label": "Unnamed company",
+      "description": "The company that the reviewer says supplied a tracking number and failed to deliver the blanket.",
+      "entity_type_raw": "organization",
+      "canonical_type_id": "can:39b8a450f419676707627828",
+      "claimed_identity": "fraudulent company",
+      "evidence": [
+        {
+          "quote": "this fraudulent company",
+          "start_char": 282,
+          "end_char": 305,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent2",
+        "response_sha256": "6d8d95e7125f4c65eb624eb12c9be2f8dba42bfe97c9905b0060416883748f38",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:3201dd5a545f5c8581a29490c882b155",
+      "node_class": "Entity",
+      "local_id": "ent3",
+      "label": "PayPal",
+      "description": "Payment service mentioned as the platform associated with the reviewer's claim; the narrative also uses the spelling “Pyapla.”",
+      "entity_type_raw": "organization",
+      "canonical_type_id": "can:39b8a450f419676707627828",
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "claims with PayPal",
+          "start_char": 106,
+          "end_char": 124,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent3",
+        "response_sha256": "6d8d95e7125f4c65eb624eb12c9be2f8dba42bfe97c9905b0060416883748f38",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:d7b25177bba45409a94ecd4e61e7e454",
+      "node_class": "Entity",
+      "local_id": "ent4",
+      "label": "Extra large chunky blanket",
+      "description": "The blanket ordered by the reviewer.",
+      "entity_type_raw": "product",
+      "canonical_type_id": "can:aa4f2155958d64c7017f95c9",
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "an extra large chunky blanket",
+          "start_char": 10,
+          "end_char": 39,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent4",
+        "response_sha256": "6d8d95e7125f4c65eb624eb12c9be2f8dba42bfe97c9905b0060416883748f38",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:cd6cfc40dc665127b59e860b4f12d409",
+      "node_class": "Event",
+      "local_id": "evt1",
+      "label": "Reviewer ordered blanket",
+      "description": "The reviewer says they ordered an extra large chunky blanket on 11/26.",
+      "event_type_raw": "order",
+      "canonical_type_id": null,
+      "event_kind": "occurrence",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:91dde98529b85762bb8bf3a28a234cdd"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [
+        {
+          "quote": "11/26",
+          "start_char": 40,
+          "end_char": 45,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "I ordered an extra large chunky blanket 11/26",
+          "start_char": 0,
+          "end_char": 45,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt1",
+        "response_sha256": "6d8d95e7125f4c65eb624eb12c9be2f8dba42bfe97c9905b0060416883748f38",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:64bbb6f1f32258bb8d86b40401f40342",
+      "node_class": "Event",
+      "local_id": "evt2",
+      "label": "Blanket not received",
+      "description": "The reviewer reports still having received nothing after placing the order.",
+      "event_type_raw": "non_delivery",
+      "canonical_type_id": "can:fff3983a8a6051b875211aa5",
+      "event_kind": "state",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:91dde98529b85762bb8bf3a28a234cdd"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "I ordered an extra large chunky blanket 11/26 and have recieved nothing",
+          "start_char": 0,
+          "end_char": 71,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt2",
+        "response_sha256": "6d8d95e7125f4c65eb624eb12c9be2f8dba42bfe97c9905b0060416883748f38",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:3021842533f15a5dbe9a4e5450808970",
+      "node_class": "Event",
+      "local_id": "evt3",
+      "label": "Reviewer's claim with PayPal",
+      "description": "The reviewer refers to their own claim among claims associated with PayPal; the claim was in the process of being decided in the reviewer's favor.",
+      "event_type_raw": "claim_state",
+      "canonical_type_id": "can:c2457430112a477cf77df7f0",
+      "event_kind": "state",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:91dde98529b85762bb8bf3a28a234cdd"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "i learned their are hundreds of claims with PayPal, including mine",
+          "start_char": 74,
+          "end_char": 140,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "the claim being decided in my favor",
+          "start_char": 207,
+          "end_char": 242,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt3",
+        "response_sha256": "6d8d95e7125f4c65eb624eb12c9be2f8dba42bfe97c9905b0060416883748f38",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:f1b185b2b9bd5804bd85d3c2d66a2e3f",
+      "node_class": "Event",
+      "local_id": "evt4",
+      "label": "Reviewer learned of many PayPal claims",
+      "description": "The reviewer says they learned that hundreds of claims were associated with PayPal, including their own claim.",
+      "event_type_raw": "learning",
+      "canonical_type_id": "can:93c2a4768bfc50afae90f949",
+      "event_kind": "occurrence",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:91dde98529b85762bb8bf3a28a234cdd"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "i learned their are hundreds of claims with PayPal, including mine",
+          "start_char": 74,
+          "end_char": 140,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt4",
+        "response_sha256": "6d8d95e7125f4c65eb624eb12c9be2f8dba42bfe97c9905b0060416883748f38",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:c3ef51fdf2b953ecbf6ead79f8d8141b",
+      "node_class": "Event",
+      "local_id": "evt5",
+      "label": "Company provided tracking number",
+      "description": "The reviewer says the company provided a tracking number on the last day of the claim being decided in the reviewer's favor. The reviewer characterizes the number as bogus.",
+      "event_type_raw": "provision_of_tracking_information",
+      "canonical_type_id": "can:9c88b8578c5b2bdf5026cc6f",
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:91dde98529b85762bb8bf3a28a234cdd"
+      },
+      "polarity": "positive",
+      "speech_act": "providing tracking information",
+      "speaker_local_id": "ent2",
+      "speaker_id": "entity:470f8b854c2d5bbe8235e710719320bb",
+      "temporal_mentions": [
+        {
+          "quote": "on the last day of the claim being decided in my favor",
+          "start_char": 188,
+          "end_char": 242,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "they provided a bogus tracking number on the last day of the claim being decided in my favor",
+          "start_char": 150,
+          "end_char": 242,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt5",
+        "response_sha256": "6d8d95e7125f4c65eb624eb12c9be2f8dba42bfe97c9905b0060416883748f38",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:bf26067c0c87503b916ce250bb9ab479",
+      "node_class": "Event",
+      "local_id": "evt7",
+      "label": "Claim decided in reviewer's favor",
+      "description": "The reviewer reports that their claim was being decided in their favor; the narrative presents this as a claim decision outcome.",
+      "event_type_raw": "claim_decision",
+      "canonical_type_id": "can:c912c8e05265c0aab7bcd920",
+      "event_kind": "occurrence",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:91dde98529b85762bb8bf3a28a234cdd"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [
+        {
+          "quote": "on the last day of the claim being decided in my favor",
+          "start_char": 188,
+          "end_char": 242,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "the last day of the claim being decided in my favor",
+          "start_char": 191,
+          "end_char": 242,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt7",
+        "response_sha256": "6d8d95e7125f4c65eb624eb12c9be2f8dba42bfe97c9905b0060416883748f38",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:50b8e41e63d55e8cac3d353a2903756e",
+      "node_class": "Event",
+      "local_id": "evt8",
+      "label": "Reviewer still waiting for refund",
+      "description": "The reviewer reports that the refund has not yet arrived, even though the claim was decided in their favor.",
+      "event_type_raw": "refund_pending",
+      "canonical_type_id": "can:a2fc557c83a4d5a9d4812266",
+      "event_kind": "state",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:91dde98529b85762bb8bf3a28a234cdd"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [
+        {
+          "quote": "still",
+          "start_char": 249,
+          "end_char": 254,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "I am still waiting for my refund from this fraudulent company",
+          "start_char": 244,
+          "end_char": 305,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt8",
+        "response_sha256": "6d8d95e7125f4c65eb624eb12c9be2f8dba42bfe97c9905b0060416883748f38",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:80753c120581558a9c36f0319b2be3ca",
+      "node_class": "Event",
+      "local_id": "evt9",
+      "label": "Reviewer describes PayPal experience as a nightmare",
+      "description": "The reviewer says PayPal has been a nightmare since the company provided the tracking number.",
+      "event_type_raw": "negative_experience",
+      "canonical_type_id": "can:0ce5fa06ef8376e18c9cc787",
+      "event_kind": "state",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:91dde98529b85762bb8bf3a28a234cdd"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [
+        {
+          "quote": "since they provided a bogus tracking number",
+          "start_char": 419,
+          "end_char": 462,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "And Pyapla has been a nightmare since they provided a bogus tracking number.",
+          "start_char": 387,
+          "end_char": 463,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt9",
+        "response_sha256": "6d8d95e7125f4c65eb624eb12c9be2f8dba42bfe97c9905b0060416883748f38",
+        "response_attempt": 1
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "edge:645e7788e0bd5768b5d5b66eff511734",
+      "source_id": "event:cd6cfc40dc665127b59e860b4f12d409",
+      "target_id": "entity:91dde98529b85762bb8bf3a28a234cdd",
+      "relation_family": "semantic_role",
+      "predicate_raw": "purchaser",
+      "canonical_predicate_id": "can:791e8bfe507cbd992f819132",
+      "temporal_kind": null,
+      "description": "Role 'purchaser' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I ordered",
+          "start_char": 0,
+          "end_char": 9,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt1:1",
+        "response_sha256": "6d8d95e7125f4c65eb624eb12c9be2f8dba42bfe97c9905b0060416883748f38",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:cacb7abc8c765d6fbcca31086ea82d1d",
+      "source_id": "event:cd6cfc40dc665127b59e860b4f12d409",
+      "target_id": "entity:d7b25177bba45409a94ecd4e61e7e454",
+      "relation_family": "semantic_role",
+      "predicate_raw": "item_ordered",
+      "canonical_predicate_id": "can:c004488383dd191c17a22689",
+      "temporal_kind": null,
+      "description": "Role 'item_ordered' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "an extra large chunky blanket",
+          "start_char": 10,
+          "end_char": 39,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt1:2",
+        "response_sha256": "6d8d95e7125f4c65eb624eb12c9be2f8dba42bfe97c9905b0060416883748f38",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:8ad9f4563961558c8bd83d74b6acf71c",
+      "source_id": "event:64bbb6f1f32258bb8d86b40401f40342",
+      "target_id": "entity:d7b25177bba45409a94ecd4e61e7e454",
+      "relation_family": "semantic_role",
+      "predicate_raw": "item_not_received",
+      "canonical_predicate_id": "can:1fa2f413f881b7cca73dac03",
+      "temporal_kind": null,
+      "description": "Role 'item_not_received' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I ordered an extra large chunky blanket 11/26 and have recieved nothing",
+          "start_char": 0,
+          "end_char": 71,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt2:2",
+        "response_sha256": "6d8d95e7125f4c65eb624eb12c9be2f8dba42bfe97c9905b0060416883748f38",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:cac8cabd09775f5face9074d2c4b18ce",
+      "source_id": "event:3021842533f15a5dbe9a4e5450808970",
+      "target_id": "entity:91dde98529b85762bb8bf3a28a234cdd",
+      "relation_family": "semantic_role",
+      "predicate_raw": "claimant",
+      "canonical_predicate_id": "can:38edb27c892ba039335f1aeb",
+      "temporal_kind": null,
+      "description": "Role 'claimant' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "including mine",
+          "start_char": 126,
+          "end_char": 140,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt3:1",
+        "response_sha256": "6d8d95e7125f4c65eb624eb12c9be2f8dba42bfe97c9905b0060416883748f38",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:5f5b241c8c8d51dba45caa53fc3b399c",
+      "source_id": "event:3021842533f15a5dbe9a4e5450808970",
+      "target_id": "entity:3201dd5a545f5c8581a29490c882b155",
+      "relation_family": "semantic_role",
+      "predicate_raw": "platform",
+      "canonical_predicate_id": "can:f42c2b9915575ff159be5b42",
+      "temporal_kind": null,
+      "description": "Role 'platform' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "claims with PayPal, including mine",
+          "start_char": 106,
+          "end_char": 140,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt3:2",
+        "response_sha256": "6d8d95e7125f4c65eb624eb12c9be2f8dba42bfe97c9905b0060416883748f38",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:35462d24f3a55474bff4c392cb0478f4",
+      "source_id": "event:f1b185b2b9bd5804bd85d3c2d66a2e3f",
+      "target_id": "entity:91dde98529b85762bb8bf3a28a234cdd",
+      "relation_family": "semantic_role",
+      "predicate_raw": "learner",
+      "canonical_predicate_id": "can:026b7e37da6a1f68f9438a6a",
+      "temporal_kind": null,
+      "description": "Role 'learner' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "i learned",
+          "start_char": 74,
+          "end_char": 83,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt4:1",
+        "response_sha256": "6d8d95e7125f4c65eb624eb12c9be2f8dba42bfe97c9905b0060416883748f38",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:e59e2afc6bf95f6eaa1cebf19b900549",
+      "source_id": "event:f1b185b2b9bd5804bd85d3c2d66a2e3f",
+      "target_id": "entity:3201dd5a545f5c8581a29490c882b155",
+      "relation_family": "semantic_role",
+      "predicate_raw": "platform_concerned",
+      "canonical_predicate_id": "can:861ed46fb27f2ffc269d96ed",
+      "temporal_kind": null,
+      "description": "Role 'platform_concerned' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "hundreds of claims with PayPal",
+          "start_char": 94,
+          "end_char": 124,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt4:2",
+        "response_sha256": "6d8d95e7125f4c65eb624eb12c9be2f8dba42bfe97c9905b0060416883748f38",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:99f4be8575025880a4e0283690196366",
+      "source_id": "event:c3ef51fdf2b953ecbf6ead79f8d8141b",
+      "target_id": "entity:3201dd5a545f5c8581a29490c882b155",
+      "relation_family": "semantic_role",
+      "predicate_raw": "claim_context",
+      "canonical_predicate_id": "can:20286798caaf049463fc3320",
+      "temporal_kind": null,
+      "description": "Role 'claim_context' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "the last day of the claim being decided in my favor",
+          "start_char": 191,
+          "end_char": 242,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt5:3",
+        "response_sha256": "6d8d95e7125f4c65eb624eb12c9be2f8dba42bfe97c9905b0060416883748f38",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:04c11d1b1ba45aa6807e2f044033dbbd",
+      "source_id": "event:c3ef51fdf2b953ecbf6ead79f8d8141b",
+      "target_id": "entity:470f8b854c2d5bbe8235e710719320bb",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "they provided a bogus tracking number on the last day of the claim being decided in my favor",
+          "start_char": 150,
+          "end_char": 242,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt5:speaker_ref",
+        "response_sha256": "6d8d95e7125f4c65eb624eb12c9be2f8dba42bfe97c9905b0060416883748f38",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:d09f73958bc95c2aac457327bb7a063a",
+      "source_id": "event:bf26067c0c87503b916ce250bb9ab479",
+      "target_id": "entity:91dde98529b85762bb8bf3a28a234cdd",
+      "relation_family": "semantic_role",
+      "predicate_raw": "claimant_and_beneficiary",
+      "canonical_predicate_id": "can:8f487d8ea556cc9ec1c6d2a4",
+      "temporal_kind": null,
+      "description": "Role 'claimant_and_beneficiary' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "in my favor",
+          "start_char": 231,
+          "end_char": 242,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt7:1",
+        "response_sha256": "6d8d95e7125f4c65eb624eb12c9be2f8dba42bfe97c9905b0060416883748f38",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:1dd91842d5a65df7bb75ef2cc2c9be3f",
+      "source_id": "event:bf26067c0c87503b916ce250bb9ab479",
+      "target_id": "entity:3201dd5a545f5c8581a29490c882b155",
+      "relation_family": "semantic_role",
+      "predicate_raw": "platform",
+      "canonical_predicate_id": "can:f42c2b9915575ff159be5b42",
+      "temporal_kind": null,
+      "description": "Role 'platform' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "claims with PayPal",
+          "start_char": 106,
+          "end_char": 124,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt7:2",
+        "response_sha256": "6d8d95e7125f4c65eb624eb12c9be2f8dba42bfe97c9905b0060416883748f38",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:db4d770a4e365f65bd7dbbb494daaf5b",
+      "source_id": "event:bf26067c0c87503b916ce250bb9ab479",
+      "target_id": "entity:3201dd5a545f5c8581a29490c882b155",
+      "relation_family": "semantic_role",
+      "predicate_raw": "claim_context",
+      "canonical_predicate_id": "can:20286798caaf049463fc3320",
+      "temporal_kind": null,
+      "description": "Role 'claim_context' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "the claim being decided in my favor",
+          "start_char": 207,
+          "end_char": 242,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt7:3",
+        "response_sha256": "6d8d95e7125f4c65eb624eb12c9be2f8dba42bfe97c9905b0060416883748f38",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:6e15b065ba1a5d45a948b239e1bdfe62",
+      "source_id": "event:50b8e41e63d55e8cac3d353a2903756e",
+      "target_id": "entity:91dde98529b85762bb8bf3a28a234cdd",
+      "relation_family": "semantic_role",
+      "predicate_raw": "person_waiting",
+      "canonical_predicate_id": "can:c658bd4db4eb3d3c533693e1",
+      "temporal_kind": null,
+      "description": "Role 'person_waiting' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I am still waiting",
+          "start_char": 244,
+          "end_char": 262,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt8:1",
+        "response_sha256": "6d8d95e7125f4c65eb624eb12c9be2f8dba42bfe97c9905b0060416883748f38",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:1836577cc4dd57ca9d6db2c26b60ad55",
+      "source_id": "event:50b8e41e63d55e8cac3d353a2903756e",
+      "target_id": "entity:470f8b854c2d5bbe8235e710719320bb",
+      "relation_family": "semantic_role",
+      "predicate_raw": "refund_source",
+      "canonical_predicate_id": "can:401674b4a35c243fcc4d42f8",
+      "temporal_kind": null,
+      "description": "Role 'refund_source' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "my refund from this fraudulent company",
+          "start_char": 267,
+          "end_char": 305,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt8:2",
+        "response_sha256": "6d8d95e7125f4c65eb624eb12c9be2f8dba42bfe97c9905b0060416883748f38",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:77108b9427b15b68bb3a2803d81b088e",
+      "source_id": "event:80753c120581558a9c36f0319b2be3ca",
+      "target_id": "entity:91dde98529b85762bb8bf3a28a234cdd",
+      "relation_family": "semantic_role",
+      "predicate_raw": "person_experiencing",
+      "canonical_predicate_id": "can:e2e171d5e30c4a4ee747b7b1",
+      "temporal_kind": null,
+      "description": "Role 'person_experiencing' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Pyapla has been a nightmare",
+          "start_char": 391,
+          "end_char": 418,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt9:1",
+        "response_sha256": "6d8d95e7125f4c65eb624eb12c9be2f8dba42bfe97c9905b0060416883748f38",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:246100ca21c55c868bf4477114f7790a",
+      "source_id": "event:80753c120581558a9c36f0319b2be3ca",
+      "target_id": "entity:3201dd5a545f5c8581a29490c882b155",
+      "relation_family": "semantic_role",
+      "predicate_raw": "service_concerned",
+      "canonical_predicate_id": "can:fdf4e1fd9cd7f41e721c26da",
+      "temporal_kind": null,
+      "description": "Role 'service_concerned' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Pyapla has been a nightmare",
+          "start_char": 391,
+          "end_char": 418,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt9:2",
+        "response_sha256": "6d8d95e7125f4c65eb624eb12c9be2f8dba42bfe97c9905b0060416883748f38",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:7c5a14abd191531c99f66e6c7f58acf6",
+      "source_id": "event:cd6cfc40dc665127b59e860b4f12d409",
+      "target_id": "event:64bbb6f1f32258bb8d86b40401f40342",
+      "relation_family": "temporal",
+      "predicate_raw": "precedes the reported nonreceipt of",
+      "canonical_predicate_id": "can:aab58dc73dda10e15cc3dcc0",
+      "temporal_kind": "precedence",
+      "description": "The order was placed before the reviewer reports having received nothing.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "I ordered an extra large chunky blanket 11/26 and have recieved nothing",
+          "start_char": 0,
+          "end_char": 71,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel1",
+        "response_sha256": "6d8d95e7125f4c65eb624eb12c9be2f8dba42bfe97c9905b0060416883748f38",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:46345b0e5f7d5addb119219bba637fae",
+      "source_id": "event:cd6cfc40dc665127b59e860b4f12d409",
+      "target_id": "event:3021842533f15a5dbe9a4e5450808970",
+      "relation_family": "dependency",
+      "predicate_raw": "is the purchase context for",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The reviewer's PayPal claim concerns the purchase for which the blanket was ordered and not received.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "I ordered an extra large chunky blanket 11/26 and have recieved nothing",
+          "start_char": 0,
+          "end_char": 71,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "claims with PayPal, including mine",
+          "start_char": 106,
+          "end_char": 140,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel2",
+        "response_sha256": "6d8d95e7125f4c65eb624eb12c9be2f8dba42bfe97c9905b0060416883748f38",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:b6391a87d2075f878de3fc099ed07cb0",
+      "source_id": "event:64bbb6f1f32258bb8d86b40401f40342",
+      "target_id": "event:3021842533f15a5dbe9a4e5450808970",
+      "relation_family": "dependency",
+      "predicate_raw": "is the reported nonreceipt context for",
+      "canonical_predicate_id": "can:bde591dd96ddd233ff670cf9",
+      "temporal_kind": null,
+      "description": "The nonreceipt is the incident context for the reviewer's claim, although the narrative does not explicitly state when the claim was initiated.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "I ordered an extra large chunky blanket 11/26 and have recieved nothing",
+          "start_char": 0,
+          "end_char": 71,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "claims with PayPal, including mine",
+          "start_char": 106,
+          "end_char": 140,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel3",
+        "response_sha256": "6d8d95e7125f4c65eb624eb12c9be2f8dba42bfe97c9905b0060416883748f38",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:c54a3ec78808567f907411a0fd914431",
+      "source_id": "event:f1b185b2b9bd5804bd85d3c2d66a2e3f",
+      "target_id": "event:3021842533f15a5dbe9a4e5450808970",
+      "relation_family": "interaction",
+      "predicate_raw": "includes the reviewer's claim among the claims learned about",
+      "canonical_predicate_id": "can:c9044fed86df0e689077164f",
+      "temporal_kind": null,
+      "description": "The reviewer says the many claims they learned about included their own claim.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "i learned their are hundreds of claims with PayPal, including mine",
+          "start_char": 74,
+          "end_char": 140,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel4",
+        "response_sha256": "6d8d95e7125f4c65eb624eb12c9be2f8dba42bfe97c9905b0060416883748f38",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:aa2311930296591f8f3fcfa878c59714",
+      "source_id": "event:3021842533f15a5dbe9a4e5450808970",
+      "target_id": "event:bf26067c0c87503b916ce250bb9ab479",
+      "relation_family": "dependency",
+      "predicate_raw": "is decided through",
+      "canonical_predicate_id": "can:6b0635e419153f7f01b97263",
+      "temporal_kind": "precedence",
+      "description": "The claim is the process that receives the reported favorable decision.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "including mine",
+          "start_char": 126,
+          "end_char": 140,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "the claim being decided in my favor",
+          "start_char": 207,
+          "end_char": 242,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel5",
+        "response_sha256": "6d8d95e7125f4c65eb624eb12c9be2f8dba42bfe97c9905b0060416883748f38",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:97f7788c33da5861a9e2dca5d177dff4",
+      "source_id": "event:c3ef51fdf2b953ecbf6ead79f8d8141b",
+      "target_id": "event:bf26067c0c87503b916ce250bb9ab479",
+      "relation_family": "temporal",
+      "predicate_raw": "occurs on the last day of the claim being decided",
+      "canonical_predicate_id": "can:b00030e6c189a944ccb34a14",
+      "temporal_kind": "overlap",
+      "description": "The company supplied the tracking number on the last day of the claim being decided in the reviewer's favor.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "they provided a bogus tracking number on the last day of the claim being decided in my favor",
+          "start_char": 150,
+          "end_char": 242,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel6",
+        "response_sha256": "6d8d95e7125f4c65eb624eb12c9be2f8dba42bfe97c9905b0060416883748f38",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:c0d7bad6fc255d8aa8978ac3a9c00d99",
+      "source_id": "event:bf26067c0c87503b916ce250bb9ab479",
+      "target_id": "event:50b8e41e63d55e8cac3d353a2903756e",
+      "relation_family": "temporal",
+      "predicate_raw": "precedes the continuing wait for",
+      "canonical_predicate_id": "can:c9a4a33035a507fc080ee6c8",
+      "temporal_kind": "precedence",
+      "description": "The reviewer reports a favorable claim decision and says they are still waiting for the refund.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "the claim being decided in my favor",
+          "start_char": 207,
+          "end_char": 242,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "I am still waiting for my refund",
+          "start_char": 244,
+          "end_char": 276,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel7",
+        "response_sha256": "6d8d95e7125f4c65eb624eb12c9be2f8dba42bfe97c9905b0060416883748f38",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:4d85d71f257950fbbedb4b3f5a2e328c",
+      "source_id": "event:c3ef51fdf2b953ecbf6ead79f8d8141b",
+      "target_id": "event:50b8e41e63d55e8cac3d353a2903756e",
+      "relation_family": "causal",
+      "predicate_raw": "is cited as the reason for continued waiting for",
+      "canonical_predicate_id": "can:ff0524c7bebb80ae1990f511",
+      "temporal_kind": null,
+      "description": "The reviewer explicitly says they are still waiting for the refund because the company provided the tracking number; the number's alleged bogus nature is not independently established.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Because they provided a bogus tracking number on the last day of the claim being decided in my favor, I am still waiting for my refund",
+          "start_char": 142,
+          "end_char": 276,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel8",
+        "response_sha256": "6d8d95e7125f4c65eb624eb12c9be2f8dba42bfe97c9905b0060416883748f38",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:653e3151dec95d1fb0dc2f6c50b3507b",
+      "source_id": "event:c3ef51fdf2b953ecbf6ead79f8d8141b",
+      "target_id": "event:80753c120581558a9c36f0319b2be3ca",
+      "relation_family": "temporal",
+      "predicate_raw": "precedes the reported onset or continuation of",
+      "canonical_predicate_id": "can:cd8739b8b7dfba93ce9e8041",
+      "temporal_kind": "precedence",
+      "description": "The reviewer says the negative PayPal experience has continued since the tracking number was provided.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Pyapla has been a nightmare since they provided a bogus tracking number",
+          "start_char": 391,
+          "end_char": 462,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel9",
+        "response_sha256": "6d8d95e7125f4c65eb624eb12c9be2f8dba42bfe97c9905b0060416883748f38",
+        "response_attempt": 1
+      }
+    }
+  ],
+  "unresolved": [
+    {
+      "stage": "pass1",
+      "record_type": "Entity",
+      "reason": "ambiguous_quote",
+      "raw_record": {
+        "local_id": "ent5",
+        "entity_type": "document_or_identifier",
+        "name": "Tracking number",
+        "description": "A tracking number the reviewer says the company supplied and characterizes as bogus.",
+        "evidence": {
+          "quote": "they provided a bogus tracking number"
+        }
+      },
+      "related_ids": [
+        "ent5"
+      ]
+    },
+    {
+      "stage": "pass1",
+      "record_type": "Event",
+      "reason": "ambiguous_quote",
+      "raw_record": {
+        "local_id": "evt6",
+        "event_type": "tracking_number_characterization",
+        "label": "Tracking number characterized as bogus",
+        "description": "The reviewer characterizes the tracking number supplied by the company as bogus; this is the reviewer's characterization, not an independently verified fact.",
+        "event_kind": "proposition",
+        "realization_status": "unknown",
+        "modality": "unknown",
+        "assertion": {
+          "source_kind": "narrator",
+          "source_entity_ref": "ent1",
+          "epistemic_status": "alleged"
+        },
+        "polarity": "positive",
+        "arguments": [
+          {
+            "role": "item_characterized",
+            "entity_ref": "ent5",
+            "evidence": {
+              "quote": "a bogus tracking number"
+            }
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "they provided a bogus tracking number"
+          }
+        ]
+      },
+      "related_ids": [
+        "evt6"
+      ]
+    },
+    {
+      "stage": "pass1",
+      "record_type": "argument",
+      "reason": "quote_not_found",
+      "raw_record": {
+        "role": "intended_recipient",
+        "entity_ref": "ent1",
+        "evidence": {
+          "quote": "I have recieved nothing"
+        }
+      },
+      "related_ids": [
+        "evt2",
+        "ent1"
+      ]
+    },
+    {
+      "stage": "pass1",
+      "record_type": "argument",
+      "reason": "ambiguous_quote",
+      "raw_record": {
+        "role": "provider",
+        "entity_ref": "ent2",
+        "evidence": {
+          "quote": "they provided"
+        }
+      },
+      "related_ids": [
+        "evt5",
+        "ent2"
+      ]
+    },
+    {
+      "stage": "pass1",
+      "record_type": "argument",
+      "reason": "unresolved_entity_reference",
+      "raw_record": {
+        "role": "information_provided",
+        "entity_ref": "ent5",
+        "evidence": {
+          "quote": "a bogus tracking number"
+        }
+      },
+      "related_ids": [
+        "evt5",
+        "ent5"
+      ]
+    },
+    {
+      "stage": "pass2",
+      "record_type": "relation",
+      "reason": "unknown_or_rejected_endpoint",
+      "raw_record": {
+        "local_id": "rel10",
+        "source_ref": "evt5",
+        "target_ref": "evt6",
+        "predicate_raw": "is the act whose content is characterized as bogus",
+        "relation_family": "semantic_role",
+        "description": "The tracking number characterized as bogus is the information the company provided.",
+        "certainty": "explicit",
+        "evidence": [
+          {
+            "quote": "they provided a bogus tracking number"
+          }
+        ]
+      },
+      "related_ids": [
+        "evt5",
+        "evt6"
+      ]
+    }
+  ]
+}

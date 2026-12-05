@@ -1,0 +1,1440 @@
+{
+  "definitions": [
+    {
+      "definition_id": "semantic_role::shared_image::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "shared_image",
+      "definition": "The entity that serves as, or is compared with, the same image associated with the event; the fragment suggests an image match but does not clarify the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the same person as their profile picture just different angels"
+      ],
+      "near_miss_distinctions": [],
+      "evidence_context_ids": [
+        "edge:0634528b9b6e5060810ce8b218bf24b6"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::shared_image::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::shared_information::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "shared_information",
+      "definition": "Information described as being the same as information associated with the event. The excerpt does not specify whether it was exchanged, copied, or merely matched.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "with the same information"
+      ],
+      "near_miss_distinctions": [],
+      "evidence_context_ids": [
+        "edge:e92ee0b9927252fa9fb13ff0ea12da38"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::shared_information::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::shipment::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "shipment",
+      "definition": "The shipment associated with the event, including a shipment referred to as automatic or one whose delivery status is tracked. Evidence does not establish a narrower participant role.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "an auto shipment from Radiant Revive",
+        "Track your shipment to see the delivery status."
+      ],
+      "near_miss_distinctions": [
+        "Unlike shipper, this label identifies the shipment, not necessarily the party sending it."
+      ],
+      "evidence_context_ids": [
+        "edge:0998d5739431583cb62e99b000d3b7cc",
+        "edge:dea4bbe9c9c354cfb57ffe3cb837f2d2"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::shipment::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::shipment_destination_context::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "shipment_destination_context",
+      "definition": "An entity providing the name or contextual identification of where the shipment was sent. The single fragment does not specify the destination itself.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "The name attached to where it was shipped"
+      ],
+      "near_miss_distinctions": [
+        "Unlike shipping_destination, the observed wording concerns a name attached to the destination, not necessarily the destination entity itself."
+      ],
+      "evidence_context_ids": [
+        "edge:a371bb6779835bd58a258328a5e0e0ba"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::shipment_destination_context::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::shipment_program::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "shipment_program",
+      "definition": "A shipment program, specifically an auto-shipment arrangement mentioned in the context of denying enrollment or prior notice. Whether the entity is the program or enrollment is unclear.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "signed up for nor was there any mention of auto shipment"
+      ],
+      "near_miss_distinctions": [
+        "Unlike shipment, this points to a recurring or programmatic arrangement rather than an individual parcel."
+      ],
+      "evidence_context_ids": [
+        "edge:9ac88bf36efb53dc8bdd2a9116be7c51"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::shipment_program::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::shipment_subject::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "shipment_subject",
+      "definition": "The item or information that a shipment-related event concerns. The examples are too fragmentary to establish whether this is always the parcel itself.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "saying its been shipped",
+        "itinerary information"
+      ],
+      "near_miss_distinctions": [
+        "Unlike shipped_item or shipped_product, the evidence does not consistently identify a physical object as the role filler."
+      ],
+      "evidence_context_ids": [
+        "edge:4fd7edb43c8656cf81a72674c6e55ce5",
+        "edge:9beffed18f0e56919ace38dedc55feb1"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::shipment_subject::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::shipment_to_verify::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "shipment_to_verify",
+      "definition": "The shipment that is to be checked or verified in the event. The excerpt only identifies it as 'my shipment' and does not show the verification action.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "my shipment"
+      ],
+      "near_miss_distinctions": [
+        "Unlike shipment, this label suggests the shipment is specifically the object of verification; that distinction is weakly evidenced."
+      ],
+      "evidence_context_ids": [
+        "edge:cbee4bd1acc45b538e71c4f02c1001cd"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::shipment_to_verify::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::shipped_item::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "shipped_item",
+      "definition": "The item that is sent out in the shipment event; the excerpt gives no further description of the item.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "it is shipped out"
+      ],
+      "near_miss_distinctions": [
+        "Unlike shipper, this is the object being sent, not the sending party."
+      ],
+      "evidence_context_ids": [
+        "edge:cb0b773c2eea5f6497491581058343a2"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::shipped_item::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::shipped_object::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "shipped_object",
+      "definition": "The object associated with a shipping event. The fragment 'the check was' is incomplete and does not establish whether the check was the object shipped or another participant.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the check was"
+      ],
+      "near_miss_distinctions": [
+        "The observed context is insufficient to distinguish this from shipped_item or shipped_product."
+      ],
+      "evidence_context_ids": [
+        "edge:bec4181447095009a29a4932147b5746"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::shipped_object::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::shipped_product::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "shipped_product",
+      "definition": "The product sent in the shipment event; the example identifies a wig as the product.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "The wig was shipped"
+      ],
+      "near_miss_distinctions": [
+        "More specifically product-oriented than shipped_item; the single example does not establish a systematic distinction."
+      ],
+      "evidence_context_ids": [
+        "edge:83091ea083ee522a9e2ac9978cf306aa"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::shipped_product::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::shipper::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "shipper",
+      "definition": "The person, business, or organization that sends, dispatches, or reships goods in the shipment event. Examples include a named source, a storefront, and an unspecified 'they'.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "ship them out",
+        "shipped from a Tiffani Fuafer",
+        "They then ship you a toner",
+        "then ship from out of storefront",
+        "auto shipment from Radiant Revive",
+        "reship it",
+        "they will ship you a product"
+      ],
+      "near_miss_distinctions": [
+        "Unlike shipped_item or shipped_product, this is the sender rather than the thing sent."
+      ],
+      "evidence_context_ids": [
+        "edge:958aeb7604f65a2c88ee94788758d5e5",
+        "edge:a757fbcd429b58e0ac17c0bbbfbd1e8f",
+        "edge:9cd34b90324150c093af7df75e3b3ca0",
+        "edge:da55d38c303250a58610f34cf67a51af",
+        "edge:57c35d383f845db79daeb946f2bbc11d",
+        "edge:609aaf103040575d9f589d860d0cda86",
+        "edge:1d4967988db6548c98927897904c1c7c"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::shipper::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::shipper_to_contact::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "shipper_to_contact",
+      "definition": "An entity identified as the shipper whom someone is to contact, or with whom contact is associated. The fragment does not make the contact action explicit.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "his \"shipper\""
+      ],
+      "near_miss_distinctions": [
+        "Unlike shipper, this label adds a contact-related qualification, though the excerpt does not show the contact itself."
+      ],
+      "evidence_context_ids": [
+        "edge:802e54c374355a1eb1a2a08e59b8135a"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::shipper_to_contact::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::shipping_department::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "shipping_department",
+      "definition": "The department responsible for filling out forms in the described shipping-related process.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "They are filled out by the Company’s shipping department"
+      ],
+      "near_miss_distinctions": [
+        "Unlike shipper, this identifies a department involved in paperwork, not necessarily the party that sends a package."
+      ],
+      "evidence_context_ids": [
+        "edge:3fed3aaa1f6553aa94acd90f59d26407"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::shipping_department::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::shipping_destination::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "shipping_destination",
+      "definition": "The place to which an entity or goods are shipped. The example names Vancouver, Canada.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "for the shipping to Vancouver Canada"
+      ],
+      "near_miss_distinctions": [
+        "Unlike shipment_destination_context, this identifies the destination itself rather than a name attached to it."
+      ],
+      "evidence_context_ids": [
+        "edge:df5661d8d43658e9b089e1faf20e79a8"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::shipping_destination::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::shipping_destination_scope::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "shipping_destination_scope",
+      "definition": "A geographic scope limiting where shipping is available or applies; the example specifies the USA.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "only within USA"
+      ],
+      "near_miss_distinctions": [
+        "Unlike shipping_destination, this expresses a boundary or range of destinations rather than one particular destination."
+      ],
+      "evidence_context_ids": [
+        "edge:9737e8f315945cab96edb673098e3294"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::shipping_destination_scope::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::shipping_for::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "shipping_for",
+      "definition": "The item or purpose for which shipping is being covered or paid; the example concerns shipping of a winning check.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "to cover the shipping of my winning check."
+      ],
+      "near_miss_distinctions": [
+        "Unlike shipping_payment, this identifies what the shipping charge is for, not the payment itself."
+      ],
+      "evidence_context_ids": [
+        "edge:58e1fc54a14c568584debecf818fc300"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::shipping_for::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::shipping_labels::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "shipping_labels",
+      "definition": "Shipping labels used in the shipping or return process, here described as prepaid and provided to the user.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "using the prepaid shipping labels provided."
+      ],
+      "near_miss_distinctions": [
+        "Unlike shipping_payment, this is a document or label used to arrange shipping, not a charge."
+      ],
+      "evidence_context_ids": [
+        "edge:c364c32268e8580cae24818dd63170ed"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::shipping_labels::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::shipping_payment::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "shipping_payment",
+      "definition": "The payment or amount paid for shipping; the example gives a charge of $4.95.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "paying $4.95 for shipping"
+      ],
+      "near_miss_distinctions": [
+        "Unlike shipping_labels, this concerns money paid rather than shipping paperwork."
+      ],
+      "evidence_context_ids": [
+        "edge:ea1bb7f953115ca68176eade0b0923ce"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::shipping_payment::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::shipping_promotion::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "shipping_promotion",
+      "definition": "A promotion or offer that reduces or waives shipping charges; the example is a coupon for free shipping.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "had a coupon for free shipping"
+      ],
+      "near_miss_distinctions": [
+        "Unlike shipping_payment, this is an offer affecting the charge rather than the payment itself."
+      ],
+      "evidence_context_ids": [
+        "edge:46fcd7b031f359b098c45b5d93906715"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::shipping_promotion::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::shipping_service::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "shipping_service",
+      "definition": "The shipping service for which a person is asked to pay. The fragment does not identify a carrier or particular service.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "pay for  shipping"
+      ],
+      "near_miss_distinctions": [
+        "Unlike shipping_payment, this points to the service rather than the amount paid."
+      ],
+      "evidence_context_ids": [
+        "edge:e5991a834cf75b64aa66c72fcfeddf2a"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::shipping_service::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::shoot_company::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "shoot_company",
+      "definition": "The company for which the event's speaker expected to do shooting work. The fragment does not clarify the type of shooting.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the name of the company that I was going to be shooting for"
+      ],
+      "near_miss_distinctions": [],
+      "evidence_context_ids": [
+        "edge:7dc350ee86e257128ad3300a0a3a5ea4"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::shoot_company::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::shop::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "shop",
+      "definition": "A shop associated with a shopping or ordering event. Examples indicate an online retailer or shop whose availability is being discussed; the exact role varies with fragmentary context.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I saw an ad online for camping shirts, hats etc. I ordered 2 hats",
+        "This Shop is Unavailable"
+      ],
+      "near_miss_distinctions": [
+        "Unlike shopper, this is the shop or seller, not the person shopping."
+      ],
+      "evidence_context_ids": [
+        "edge:8450ae36645a553c99d13adbcb813df6",
+        "edge:7902bf9d63d553d9be91f2c1aac6d706"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::shop::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::shopper::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "shopper",
+      "definition": "The person who shops or is described as shopping; the evidence includes online shopping and a statement about not shopping overseas.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I never shop overseas",
+        "Was shopping online"
+      ],
+      "near_miss_distinctions": [
+        "Unlike shop, this is the participant doing the shopping, not the store."
+      ],
+      "evidence_context_ids": [
+        "edge:e5adfd19591c5348b82d038f42f24f8c",
+        "edge:6adc924f9bdd570a867ca0e58edf18f7"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::shopper::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::shopping_location_category::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "shopping_location_category",
+      "definition": "A category of places where shopping occurred or was considered, here department stores.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "shopped at certain department stores"
+      ],
+      "near_miss_distinctions": [
+        "Unlike shop, this identifies a type of shopping location rather than a particular shop."
+      ],
+      "evidence_context_ids": [
+        "edge:c3f9d708c3435a5fa2761964fa9039f2"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::shopping_location_category::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::shown_location::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "shown_location",
+      "definition": "A location depicted or shown in the event; the excerpt describes it as an empty parking lot.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "to be an empty parking lot"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a location where an event occurs, this label specifically suggests a location represented in something shown."
+      ],
+      "evidence_context_ids": [
+        "edge:48328bb645315bdc92b6ae7fa28be03d"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::shown_location::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::shutdown_agent::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "shutdown_agent",
+      "definition": "An authority or other entity concerned with carrying out or ordering a shutdown. The fragment does not establish whether it performs the shutdown directly.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the Authority concerned to shutdown"
+      ],
+      "near_miss_distinctions": [
+        "Unlike the entity being shut down, this is associated with initiating or carrying out the shutdown."
+      ],
+      "evidence_context_ids": [
+        "edge:ccda468629735f508638c3f121bbde0d"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::shutdown_agent::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::sign::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "sign",
+      "definition": "A sign associated with the event, either a sign someone lacks or a sign proposed for placement on a lawn. These examples suggest a physical sign but do not establish a single event role.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "didn't have his signs",
+        "if they could put their sign on our lawn"
+      ],
+      "near_miss_distinctions": [
+        "Unlike signer, this is the sign itself, not a person who signs a document."
+      ],
+      "evidence_context_ids": [
+        "edge:20c809e4e99a50978eb6ba957f68f11f",
+        "edge:d584beb0eca656e9b3ac9c413cb30a72"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::sign::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::sign_up_for::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "sign_up_for",
+      "definition": "The offer, item, or benefit for which someone signs up; the example mentions a $100 card, but the signup context is not fully shown.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "for a $100 card"
+      ],
+      "near_miss_distinctions": [
+        "Unlike signup_actor, this is what signup is for, not the person or entity enrolling someone."
+      ],
+      "evidence_context_ids": [
+        "edge:47dd43d7611555fbb7e3ff09df98dc31"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::sign_up_for::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::signatory::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "signatory",
+      "definition": "A person who signs, or is identified in a signing-related record. One example explicitly says a document was signed by a named person; the other is an announcer line and leaves the relation unclear.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "signed by a Michael Lee",
+        "Anita Williams\nANNOUNCER"
+      ],
+      "near_miss_distinctions": [
+        "Unlike signer, this label may denote a person identified as a signatory, but the evidence does not establish a distinction."
+      ],
+      "evidence_context_ids": [
+        "edge:2de82f4bbb6f5fe0857ff042b2e6b824",
+        "edge:7d7e1b0f42d9562797d005e0d7ed460f"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::signatory::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::signatory_buyer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "signatory_buyer",
+      "definition": "The buyer who participates in signing the relevant document or agreement. The quoted passage mentions several people signing but does not individually identify which is the buyer.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "he, myself and his Financial Representative Peter Benson all signed"
+      ],
+      "near_miss_distinctions": [
+        "Unlike signatory_seller, this label specifies the buyer-side participant; the example alone does not confirm the assignment."
+      ],
+      "evidence_context_ids": [
+        "edge:23e84d1463b8576088569763328713bb"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::signatory_buyer::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::signatory_financial_representative::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "signatory_financial_representative",
+      "definition": "The financial representative who is included among the people signing. The excerpt names Peter Benson as a Financial Representative in a passage saying all listed parties signed.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "his Financial Representative Peter Benson all signed"
+      ],
+      "near_miss_distinctions": [
+        "Unlike signatory_buyer or signatory_seller, this specifies the representative's capacity rather than a transaction side."
+      ],
+      "evidence_context_ids": [
+        "edge:4a78a6f696c95e03a568312e515fb0f5"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::signatory_financial_representative::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::signatory_seller::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "signatory_seller",
+      "definition": "The seller who participates in signing the relevant document or agreement. The quoted passage mentions several people signing but does not individually identify which is the seller.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "he, myself and his Financial Representative Peter Benson all signed"
+      ],
+      "near_miss_distinctions": [
+        "Unlike signatory_buyer, this label specifies the seller-side participant; the example alone does not confirm the assignment."
+      ],
+      "evidence_context_ids": [
+        "edge:64039a76ea7458ada6d3cc3b3eee5400"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::signatory_seller::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::signature_named_person::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "signature_named_person",
+      "definition": "The person whose signature appears on, or is attributed to, an item. The evidence refers to a named person's signature, but does not establish whether the signature is authentic or authorized.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Mr. ******* ******'s signature",
+        "even though it had Mr. ******'s signature on it"
+      ],
+      "near_miss_distinctions": [
+        "Unlike signer, this emphasizes the person associated with the signature rather than the person performing the signing event."
+      ],
+      "evidence_context_ids": [
+        "edge:d5b8b7a307e053659eb9bdb8597fa478",
+        "edge:99de830330b55a9aacb354c216d16aad"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::signature_named_person::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::signed_document::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "signed_document",
+      "definition": "A document or record involved in a signing event. The example says a document was signed by an orthopedic surgeon, but the excerpt focuses on the signer rather than naming the document.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "signed by an orthopedic surgeon"
+      ],
+      "near_miss_distinctions": [
+        "Unlike signatory, this is the document being signed, not the person signing it."
+      ],
+      "evidence_context_ids": [
+        "edge:a159c59a71aa56daa7510c0620ee95fc"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::signed_document::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::signer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "signer",
+      "definition": "The person expected or reported to provide a signature in the signing event. Evidence includes a required signature and a speaker saying they signed.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "your required signature",
+        "I signed"
+      ],
+      "near_miss_distinctions": [
+        "Unlike signed_document, this is the person signing rather than the document."
+      ],
+      "evidence_context_ids": [
+        "edge:54e645ea024556078c1f60329e189748",
+        "edge:5a6470ff7e24582a8c1da2b141faddee"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::signer::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::signup_actor::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "signup_actor",
+      "definition": "The entity that enrolls or signs another person up; the example says 'They sign you up,' leaving the actor unspecified beyond 'they.'",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "They sign you up"
+      ],
+      "near_miss_distinctions": [
+        "Unlike sign_up_for, this is the actor performing signup, not the object or offer enrolled for."
+      ],
+      "evidence_context_ids": [
+        "edge:9c347a6f581f5794bcfc4709ad49204b"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::signup_actor::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::site::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "site",
+      "definition": "A website associated with the event, such as a site visited, ordered from, inspected, or described. Some fragments identify a website directly while others refer to it anaphorically.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "that isn't their website",
+        "at web store jobs dot org",
+        "Website: pms-int.com",
+        "It featured items",
+        "Everything looks legitimate on the site",
+        "theres no phone number to call on the site",
+        "the site i ordered from",
+        "it says its under construction"
+      ],
+      "near_miss_distinctions": [
+        "Unlike site_company_name, this is the website itself rather than its company name; unlike site_owner_as_claimed, it does not specify ownership."
+      ],
+      "evidence_context_ids": [
+        "edge:1411dd24d27b511d9a6ef74145580872",
+        "edge:bb020f77c4ee5539b26b58f6f6cfd7c7",
+        "edge:9e32a346ed115f649443fa989015c4dd",
+        "edge:7e212d11aeea5aaebea9221c870f7d84",
+        "edge:23f8b6feeb865fe094193047551dbbd2",
+        "edge:2ac3b91a3e6253349e61ce038dfdf6e2",
+        "edge:24ca019742e45ab9933c2bd1d1fd4df5",
+        "edge:ecece7489abb5a4fbba711692d6aa165"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::site::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::site_company_name::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "site_company_name",
+      "definition": "The company name associated with the website from which an order was placed. The excerpt does not provide the name itself.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the company name of the site i ordered from"
+      ],
+      "near_miss_distinctions": [
+        "Unlike site, this is the site's company name rather than the website."
+      ],
+      "evidence_context_ids": [
+        "edge:dda90fa579685a6291d8f9f784408edd"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::site_company_name::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::site_discovered::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "site_discovered",
+      "definition": "A website encountered or found during the event; the example identifies an Old Navy Outlet site, without clarifying how it was discovered.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the Old Navy Outlet site"
+      ],
+      "near_miss_distinctions": [
+        "Unlike site, this label specifically suggests discovery or finding, though the excerpt does not show the discovery action."
+      ],
+      "evidence_context_ids": [
+        "edge:3a56c9bce01554aea699fae6769384a7"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::site_discovered::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::site_owner_as_claimed::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "site_owner_as_claimed",
+      "definition": "The entity represented as the owner or operator of a site according to a claim made on the site. The fragment says the site describes the entity as a shipping company but does not name it.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Their site states they are a SHIPPING COMPANY!"
+      ],
+      "near_miss_distinctions": [
+        "Unlike site, this concerns a claimed site-owner identity, not the website itself."
+      ],
+      "evidence_context_ids": [
+        "edge:48758e9feee35cac824de6708889556f"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::site_owner_as_claimed::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::site_reported_shut_down::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "site_reported_shut_down",
+      "definition": "The website reported as having shut down. The excerpt does not identify who reported this or whether shutdown is permanent.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "site shut down"
+      ],
+      "near_miss_distinctions": [
+        "Unlike shutdown_agent, this is the site affected by shutdown, not an entity carrying it out."
+      ],
+      "evidence_context_ids": [
+        "edge:ffdd5f3cdeaf5c2dba05cee23e2db411"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::site_reported_shut_down::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::site_resembling::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "site_resembling",
+      "definition": "A site described as resembling another in its language, colors, or appearance. The fragment does not specify the compared site's identity.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "it had the same language and colors and appearance"
+      ],
+      "near_miss_distinctions": [
+        "Unlike site, this role adds a comparison or resemblance claim; the comparison target is unclear in the excerpt."
+      ],
+      "evidence_context_ids": [
+        "edge:c46e39dad15e54f0861d0f8c092a9f54"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::site_resembling::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::site_that_did_not_disclose::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "site_that_did_not_disclose",
+      "definition": "The site that allegedly failed to inform or disclose something to the speaker. The omitted information is not stated in the fragment.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "this site hadn't informed me"
+      ],
+      "near_miss_distinctions": [
+        "Unlike site, this labels the website by its alleged nondisclosure; the object of disclosure is unspecified."
+      ],
+      "evidence_context_ids": [
+        "edge:2e61b24cb1625e7795d4e4bef4d4d5b3"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::site_that_did_not_disclose::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::sites described::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "sites described",
+      "definition": "Sites that are being referred to or described in the surrounding event. The excerpt only says 'the other 4 sites,' so their specific role is unclear.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "The other 4 sites"
+      ],
+      "near_miss_distinctions": [
+        "The excerpt does not establish whether these are sites visited, reviewed, or otherwise discussed."
+      ],
+      "evidence_context_ids": [
+        "edge:119fb48083c650ea9cdd01452d9ab337"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::sites described::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::sites reporting the characterization::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "sites reporting the characterization",
+      "definition": "The sites that reported a characterization of a person; the fragment says two sites described him as a scammer.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the first 2 noted him as scammer"
+      ],
+      "near_miss_distinctions": [
+        "Unlike sites described, this label specifically assigns the sites a reporting role and identifies the reported characterization."
+      ],
+      "evidence_context_ids": [
+        "edge:054e005af56d5cb4a8e9900d0a5888b2"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::sites reporting the characterization::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::sites_viewed::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "sites_viewed",
+      "definition": "Websites viewed or considered during the event; the fragment refers to sites for internet jobs but does not explicitly describe the viewing action.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "sites for internet jobs"
+      ],
+      "near_miss_distinctions": [
+        "Unlike sites reporting the characterization, these sites are associated with being viewed or sought, not with reporting a claim."
+      ],
+      "evidence_context_ids": [
+        "edge:57d32fca74f551028ed2aa92b376a87b"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::sites_viewed::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::software::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "software",
+      "definition": "Software associated with the event, including programs, applications, operating systems, or software referred to generically. The examples span downloading, using, updating, installing, and checking software.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "105 dollars to download webroot",
+        "a free Download of Team Viewer",
+        "real antivirus",
+        "BLOCK CALLS app",
+        "with mcAfee i make sure that it is up to date",
+        "update Windows",
+        "with certain software",
+        "the newly installed Team Viewer program"
+      ],
+      "near_miss_distinctions": [
+        "Unlike software_named, this may be generic or identified by use; unlike software_present, it does not specifically assert that software is installed or present."
+      ],
+      "evidence_context_ids": [
+        "edge:c080677d3aa55f6fb59f34357505dcda",
+        "edge:bcc8c837c9ba5d37ae5d1da49006c2f1",
+        "edge:c7866bf001b25cbbb8ffbfe3e501fc89",
+        "edge:15e5dc10d1105f359772570493043820",
+        "edge:1a97f34c0d375b9d95dfb6738b800017",
+        "edge:c1468ffeb5325faba45b3a6c6c5c830a",
+        "edge:c44397ae069053f28d0954e455e2fcdb",
+        "edge:e1a5f1b8137b50748e1255793f0fa5e3"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::software::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::software_in_question::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "software_in_question",
+      "definition": "The software whose presence or alteration is under consideration; the excerpt mentions possible spyware or alteration without naming the software.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "if it has spyware or has been altered"
+      ],
+      "near_miss_distinctions": [
+        "Unlike software_named, the software is not identified by name in the evidence."
+      ],
+      "evidence_context_ids": [
+        "edge:614cf153bbc45435b47ef077d7a1be8a"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::software_in_question::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::software_named::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "software_named",
+      "definition": "A named software product associated with the event; the example names Sophos Security in connection with finding a virus.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "SOPHOS SECURITY had found another virus"
+      ],
+      "near_miss_distinctions": [
+        "Unlike software_in_question, this label specifically indicates software named in the evidence."
+      ],
+      "evidence_context_ids": [
+        "edge:5e0a0a52e5265cfc8460c1e03d4bac88"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::software_named::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::software_present::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "software_present",
+      "definition": "Software described as present on a device; the example says a Webroot program is on the speaker's PC.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "The webroot program is on my pc"
+      ],
+      "near_miss_distinctions": [
+        "Unlike software, this label specifically marks presence on a device rather than other software-related involvement."
+      ],
+      "evidence_context_ids": [
+        "edge:6baabeed1d545d2d866a3e8ac7f37176"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::software_present::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::solicitation::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "solicitation",
+      "definition": "A solicitation associated with the event; the single fragment uses the term without specifying its content or the soliciting party.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "This solicitation"
+      ],
+      "near_miss_distinctions": [],
+      "evidence_context_ids": [
+        "edge:e5da43a22c745b6aa479d0b482f533b1"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::solicitation::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::sometimes_used_funds::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "sometimes_used_funds",
+      "definition": "Funds or money used on some occasions in carrying out the event; the example says the speaker sometimes used their own money.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "sometimes using my own money to do so"
+      ],
+      "near_miss_distinctions": [
+        "Unlike sought_money, this is money used by the event participant, not money sought from another party."
+      ],
+      "evidence_context_ids": [
+        "edge:1131a41e2b7c519f87a323ee21c00178"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::sometimes_used_funds::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::sought_animals::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "sought_animals",
+      "definition": "Animals being sought in the event; the example specifies two Rottweiler puppies.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "for 2 Rottweiler puppies"
+      ],
+      "near_miss_distinctions": [
+        "Unlike sought_item, this label narrows the sought entity to animals."
+      ],
+      "evidence_context_ids": [
+        "edge:77c9ae14bf795c109f9ef973af7a14da"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::sought_animals::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::sought_entity::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "sought_entity",
+      "definition": "An entity that someone attempted to find; the example says the company could not be found.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "couldn’t find the company"
+      ],
+      "near_miss_distinctions": [
+        "Unlike sought_item, the example concerns locating an organization rather than a general item."
+      ],
+      "evidence_context_ids": [
+        "edge:fdcb78702f115899895b4ee5e72c680"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::sought_entity::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::sought_information::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "sought_information",
+      "definition": "Information requested or sought during the event; the example identifies account information.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "your account information"
+      ],
+      "near_miss_distinctions": [
+        "Unlike sought_item, this is informational content rather than a physical or purchasable item."
+      ],
+      "evidence_context_ids": [
+        "edge:654fd34fc40f513f9a2773bbed6f7859"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::sought_information::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::sought_item::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "sought_item",
+      "definition": "An item or resource sought in the event. Evidence includes an animal, money, and event tickets, so the label is broader than a specific product category.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I was looking for a beagle puppy",
+        "get money",
+        "looking for 2 day 3 Coachella tickets for weekend 2",
+        "get money"
+      ],
+      "near_miss_distinctions": [
+        "Unlike sought_information, this label does not specifically denote information; unlike sought_product, it is not limited to products."
+      ],
+      "evidence_context_ids": [
+        "edge:0adb611ddeba5bb79857cbabcdd7bd7d",
+        "edge:833e6f09495155cfa93801404904bec4",
+        "edge:1b7a366a7ef85916abc14281221155a8",
+        "edge:8ef872b992b351ef8f90b9ede2c1b3f8"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::sought_item::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::sought_money::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "sought_money",
+      "definition": "Money that a party allegedly sought to obtain from the speaker through the event; the example frames this as an attempted scam.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "scam me out of money"
+      ],
+      "near_miss_distinctions": [
+        "Unlike sought_recovery, this concerns money sought by another party, not money the speaker is trying to recover."
+      ],
+      "evidence_context_ids": [
+        "edge:ab4178094b3c5bfabfbccf298a37145c"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::sought_money::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::sought_product::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "sought_product",
+      "definition": "A product someone was seeking to obtain; examples include pool filters and CBD isolate.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "for pool filters",
+        "I was looking for CBD Isolate."
+      ],
+      "near_miss_distinctions": [
+        "Unlike sought_item, this label specifically concerns products; unlike sought_entity, it does not identify an organization being searched for."
+      ],
+      "evidence_context_ids": [
+        "edge:87a0cdd2c3115bab94afd635be4e9311",
+        "edge:40479163ba455f09a2482546349423c0"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::sought_product::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::sought_recovery::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "sought_recovery",
+      "definition": "Money or value that someone is trying to recover or get back; the example specifies getting one's money back.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "get your money back"
+      ],
+      "near_miss_distinctions": [
+        "Unlike sought_money, this is a recovery sought by the affected person, rather than money allegedly sought from them."
+      ],
+      "evidence_context_ids": [
+        "edge:59c22b996b1a5352ae7971d14dd20ce9"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::sought_recovery::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::sought_remedy::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "sought_remedy",
+      "definition": "A remedy requested to address a problem, with the example offering either receipt of the ordered shirt or a refund.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "get the shirt I ordered or money back"
+      ],
+      "near_miss_distinctions": [
+        "Unlike sought_recovery, the observed remedy includes fulfillment of the original order as well as a refund."
+      ],
+      "evidence_context_ids": [
+        "edge:72663fde4f985a6a9c6306dcf7c2f2f7"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::sought_remedy::Event>Entity"
+    }
+  ]
+}

@@ -1,0 +1,958 @@
+{
+  "definitions": [
+    {
+      "definition_id": "semantic_role::inquirer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "inquirer",
+      "definition": "The entity that seeks information, an answer, or a response in the event, including by asking, contacting, or reaching out. Distinct from inquiry_subject, which is what the inquiry concerns.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I tried to get an answer",
+        "I contacted Easyhomeownership.net to inquire",
+        "We inquired about the puppy"
+      ],
+      "near_miss_distinctions": [
+        "Do not use for the subject or topic being asked about; that is inquiry_subject.",
+        "The sparse examples also include 'checked' and 'reached out,' so the role is limited to the apparent information-seeking participant."
+      ],
+      "evidence_context_ids": [
+        "edge:710fc5cf5d6652db89495d3e7d7cf5f1",
+        "edge:870b69c9acbe5e6786d31667546cbebc",
+        "edge:84addbaa56af551e9b76bc2a7cb91f9c",
+        "edge:cb8b599510035b98af9ebfc0a571e046",
+        "edge:463643492fa85eb798babd3d798cbb57"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::inquirer::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::inquiry_subject::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "inquiry_subject",
+      "definition": "The entity, topic, or matter that an inquiry concerns or is about; the example refers to health insurance as the object of an inquiry.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "your inquiry for health insurance"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from inquirer, the participant who makes the inquiry."
+      ],
+      "evidence_context_ids": [
+        "edge:2101807def0851d68c17c5bb87ab9a84"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::inquiry_subject::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::inspected_computer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "inspected_computer",
+      "definition": "The computer that is looked at or examined in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "my computer looked at"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from inspector, the entity doing the inspecting."
+      ],
+      "evidence_context_ids": [
+        "edge:fe5e10cec61650538951dd7c24f1ae04"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::inspected_computer::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::inspected_items::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "inspected_items",
+      "definition": "The items that are examined or inspected in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "items"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from inspector, the entity conducting the inspection. The example alone does not establish what kinds of items are included."
+      ],
+      "evidence_context_ids": [
+        "edge:c55792873c905499b9518a112f743180"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::inspected_items::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::inspector::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "inspector",
+      "definition": "The entity that performs, carries out, or is identified with inspecting or examining something in the event. Examples include an IT expert and a person referred to as an inspector.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "by a Geek Squad IT expert",
+        "Our inspector",
+        "i just had to inspect"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from inspected_computer and inspected_items, which refer to what is examined.",
+        "Some examples are clipped or do not identify the actor clearly; keep the role to the entity conducting or designated to conduct the inspection."
+      ],
+      "evidence_context_ids": [
+        "edge:6cf202b8b8f353edb512cc615f638c16",
+        "edge:544ed60d17b850cd997eb54c2820f2ad",
+        "edge:6c1f239c05e95c78bdafbbb61cdec3d0",
+        "edge:b3cd8ce02bec5a2f934a0b10c66a8878"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::inspector::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::installed_software::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "installed_software",
+      "definition": "The software program installed as part of the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a program called SOPHOS SECURITY"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from installer, the entity that performs the installation."
+      ],
+      "evidence_context_ids": [
+        "edge:3dd2647a3f985108bcc99eb2f2e7868a"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::installed_software::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::installer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "installer",
+      "definition": "The entity that installs, or is to install, something in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "install it"
+      ],
+      "near_miss_distinctions": [
+        "The clipped example does not identify the installer explicitly; distinguish the installer from the item being installed."
+      ],
+      "evidence_context_ids": [
+        "edge:950a26cb60555fc59166501f48b55c5e"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::installer::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::institution::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "institution",
+      "definition": "An institution or organization involved in the event, as the relevant institutional body, such as a police organization or bank. The examples do not establish one more specific institutional function.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "to the police",
+        "my bank",
+        "with the World Bank"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from institution_named and institution_named_in_rule, whose labels suggest narrower named-institution uses; the supplied instances do not establish a consistent difference beyond the raw labels."
+      ],
+      "evidence_context_ids": [
+        "edge:6763ee7969805b87818c34716a18f4e5",
+        "edge:f13caa47ce5d53e9bce9f3217ace495b",
+        "edge:31a6404367b557f3a99eb20119184016"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::institution::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::institution_named::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "institution_named",
+      "definition": "The named institution involved in the event; the only example identifies the World Bank in an event involving it.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "with the World Bank"
+      ],
+      "near_miss_distinctions": [
+        "institution is used more generally for institutional participants; the single example does not show a firm boundary between the labels."
+      ],
+      "evidence_context_ids": [
+        "edge:dd18c4839d1f540c9a22b09f9ae2997a"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::institution_named::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::institution_named_in_rule::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "institution_named_in_rule",
+      "definition": "An institution identified in a rule or stipulation associated with the event; the example names an insurance company in a code that stipulates something.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "The insurance company code stipulates"
+      ],
+      "near_miss_distinctions": [
+        "institution_named is evidenced for a named institution involved in an event, without the rule-related framing present here."
+      ],
+      "evidence_context_ids": [
+        "edge:a30d6cc13a795b7d932fd1cbc73d34dc"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::institution_named_in_rule::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::instructed-seller::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "instructed-seller",
+      "definition": "The seller who is instructed in the event. The excerpt identifies employees, but does not independently establish their seller status; retain the narrow label-based interpretation.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "The employees"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from instructed_actor, which is evidenced for entities receiving instructions more generally; seller status is not clear from this excerpt alone."
+      ],
+      "evidence_context_ids": [
+        "edge:6493ffba95515e279cd15656003f2df3"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::instructed-seller::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::instructed_actor::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "instructed_actor",
+      "definition": "The entity directed or prompted to carry out an action in the event. Instances include entities told to click, open, compose or send something, or look.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "click the link",
+        "and open it",
+        "He told me to look"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from instructor or instructing_party, the entity giving the direction.",
+        "Some examples are imperative actions without an explicit addressee; the role is the apparent actor instructed to perform the action."
+      ],
+      "evidence_context_ids": [
+        "edge:25007aa35cec5e2fbd75defe1bb0e474",
+        "edge:70dc0587ba265f89934ecb81b866cd52",
+        "edge:7680daa65517555690eb99153c8cc3ff"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::instructed_actor::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::instructed_agent::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "instructed_agent",
+      "definition": "The entity characterized as an agent instructed to perform the event's action; the example gives an instruction to get calls and leave a message but does not clearly identify the addressee.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Get calls and leave message"
+      ],
+      "near_miss_distinctions": [
+        "The example is insufficient to distinguish this role from instructed_actor or instructed_person; do not infer an agent identity not stated in the evidence."
+      ],
+      "evidence_context_ids": [
+        "edge:935980a463a05a3493f576ed575c67bb"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::instructed_agent::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::instructed_by::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "instructed_by",
+      "definition": "The entity identified as the source or authority by which an instruction is given. The instance names a senior case analyst, though its excerpt does not state the instruction itself.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Allen Tate/Senior Case Analyst"
+      ],
+      "near_miss_distinctions": [
+        "instructor is evidenced with entities explicitly telling or instructing someone; this instance only names the apparent source."
+      ],
+      "evidence_context_ids": [
+        "edge:5ddf360bd31c51feb56bdf5e5744ddd1"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::instructed_by::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::instructed_person::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "instructed_person",
+      "definition": "The person or addressee who is told, advised, required, or otherwise directed to perform an action or follow a course of action in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "you need to go to your bank and deposit the check",
+        "he instructs you",
+        "I was supposed to"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from instructor, the entity giving the instruction.",
+        "The evidence ranges from explicit directions to less explicit 'was supposed to'; keep the role to the person subject to the direction."
+      ],
+      "evidence_context_ids": [
+        "edge:9a57240b35ce50788be6ad400e0358e6",
+        "edge:d7dce6efbfee5166b67f99be71488e3b",
+        "edge:1bb429b27bd95006a3d2147df66f3f79"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::instructed_person::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::instructed_recipient::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "instructed_recipient",
+      "definition": "The entity addressed as the recipient of an instruction, direction, or advice, including a person directed to act or an addressee of a prompt or message.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "go to Wal-Mart",
+        "I should send a text",
+        "Please reply with \"Y,\""
+      ],
+      "near_miss_distinctions": [
+        "Distinct from instructor, the source of the instruction.",
+        "The examples include both a person apparently addressed and actions in imperative text; exact identity can be unclear in clipped evidence."
+      ],
+      "evidence_context_ids": [
+        "edge:befaf6fcae0056cbb8adbd97cc846a58",
+        "edge:1392adb05f6553deae065e92e73d6526",
+        "edge:1bcdf7e21c3e544cb70df5194a29ebb2"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::instructed_recipient::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::instructing_party::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "instructing_party",
+      "definition": "The entity that directs or tells another participant to perform an action in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "had me call back",
+        "they told me"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from instructed_person or instructed_actor, which refer to the recipient of the direction."
+      ],
+      "evidence_context_ids": [
+        "edge:7ff55b3e25f4544394263d2595430b26",
+        "edge:a24194640e4c53298f84816490cfdef3"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::instructing_party::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::instructing_sender::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "instructing_sender",
+      "definition": "The entity that sends or is expected to send something under an instruction or intended course of action; the examples describe sending back a signed agreement or sending flowers.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Employment agreement should be signed by you only",
+        "You should send back your signed agreement"
+      ],
+      "near_miss_distinctions": [
+        "The evidence does not make clear whether the label means the sender of instructions or the entity who sends the item; define narrowly as the apparent sender in the described sending action."
+      ],
+      "evidence_context_ids": [
+        "edge:7d715ffef9c15773bdddd7f04242c621",
+        "edge:a668512774e250c2a17b64e51205b874"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::instructing_sender::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::instruction_carrier::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "instruction_carrier",
+      "definition": "The entity or medium that carries instructions associated with the event; the example is a mailed check accompanied by shopping instructions, but does not clearly separate carrier from accompanying item.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a check in the mail for 985.00 dollars with instructions on shopping"
+      ],
+      "near_miss_distinctions": [
+        "Distinct in apparent function from instruction_source, which is the source from which instructions originate; the sole example does not establish whether the check or mail is the carrier."
+      ],
+      "evidence_context_ids": [
+        "edge:0157e2baf6415adeaaeee46b158998fd"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::instruction_carrier::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::instruction_recipient::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "instruction_recipient",
+      "definition": "The person or entity instructed to arrange or perform the action described; the example indicates that the addressee was to have a third party clean the ducts.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "had instructed I have a third party come clean the ducts"
+      ],
+      "near_miss_distinctions": [
+        "May refer to the addressee of instructions, unlike instructed_actor which can be the actor carrying out the instructed action; this single example does not fully separate them."
+      ],
+      "evidence_context_ids": [
+        "edge:b591c3c6d0e95501877b1997282086a2"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::instruction_recipient::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::instruction_source::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "instruction_source",
+      "definition": "The entity or document from which instructions originate or are conveyed; the example is a letter containing suspicious instructions.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "letter with suspicious instructions"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from instruction_carrier only tentatively: the evidence does not establish whether the source and carrier must differ."
+      ],
+      "evidence_context_ids": [
+        "edge:69039442ee56589587eba1fca05bd961"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::instruction_source::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::instructions::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "instructions",
+      "definition": "The instructions associated with or received in the event, represented as an entity; the example refers to 'my instructions' without clarifying whether these are content, a source, or a document.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "my instructions"
+      ],
+      "near_miss_distinctions": [
+        "Unlike instructor or instructed_person, this label refers to instructions themselves rather than a clearly identified participant."
+      ],
+      "evidence_context_ids": [
+        "edge:d8299b3b28735524886be2225636892d"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::instructions::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::instructor::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "instructor",
+      "definition": "The entity that tells, instructs, or directs another entity in the event. Examples include a person or group directing someone to take an action.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "He told me",
+        "She instructs her followers",
+        "He told me to go to Walgreen's."
+      ],
+      "near_miss_distinctions": [
+        "Distinct from instructed_person, instructed_actor, or instructed_recipient, which identify the addressee or actor directed."
+      ],
+      "evidence_context_ids": [
+        "edge:12601bf35ca553cba74df9096705210c",
+        "edge:b884db24453355239315ea67db520062",
+        "edge:b02491477e3c5bd4a780e96b3f05ebd0"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::instructor::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::instrument::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "instrument",
+      "definition": "An entity used, involved, or presented as a means or instrument in the event. The examples include checks and a phone, but the specific function varies or is not always explicit.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a FAKE check",
+        "from my work phone",
+        "cash a check"
+      ],
+      "near_miss_distinctions": [
+        "instrument_received specifically marks a check as received; instrument_to_cancel marks an instrument as the object of cancellation.",
+        "Examples span tools, documents, and means, so avoid assuming one narrow instrument subtype."
+      ],
+      "evidence_context_ids": [
+        "edge:29b00313c75f53b89283ee3ca9550709",
+        "edge:b54e25c334625ffb80b1dcd5fbc272bd",
+        "edge:6c3bfba5868a54b080d182a25ca85aa4"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::instrument::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::instrument_received::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "instrument_received",
+      "definition": "The instrument received in the event; the only example is a check for a stated amount.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a check for $2900.00"
+      ],
+      "near_miss_distinctions": [
+        "instrument is broader and includes instruments used in an event; this label specifically marks receipt, though the excerpt alone does not state the receipt verb."
+      ],
+      "evidence_context_ids": [
+        "edge:6a965836437158f08c789af5e0e7c27d"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::instrument_received::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::instrument_to_cancel::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "instrument_to_cancel",
+      "definition": "The instrument that is the intended object of cancellation in the event; the example is a credit card.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "cancelling my credit card"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from instrument used as a means in an event; here the instrument is what is to be cancelled."
+      ],
+      "evidence_context_ids": [
+        "edge:d00059234bcd53b086c53875f81d9fd7"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::instrument_to_cancel::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::intended audience::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "intended audience",
+      "definition": "The entity or group for whom information or communication in the event is intended. The example suggests people who might want to know the information.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "you might want to know about that"
+      ],
+      "near_miss_distinctions": [
+        "intended recipient can refer to a recipient of a delivered item or communication; intended audience emphasizes the people for whom information is addressed or relevant."
+      ],
+      "evidence_context_ids": [
+        "edge:7f359587a3495d14ad12ba38d117317d"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::intended audience::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::intended delivery recipient::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "intended delivery recipient",
+      "definition": "The entity meant to receive a delivery in the event; the example involves flowers to be delivered, but does not identify the recipient.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "deliver the flowers on time"
+      ],
+      "near_miss_distinctions": [
+        "intended recipient is evidenced more broadly for recipients of items or communications; this label specifically frames receipt as a delivery."
+      ],
+      "evidence_context_ids": [
+        "edge:0d68cf5c5930551d95f090399c9ed971"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::intended delivery recipient::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::intended destination::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "intended destination",
+      "definition": "The entity or place toward which movement or an action is directed; the example names a police department as the destination.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "going to the police department"
+      ],
+      "near_miss_distinctions": [
+        "intended filer is the entity intended to receive a filing, whereas this label marks the destination of movement or action more generally."
+      ],
+      "evidence_context_ids": [
+        "edge:cbd4afb0a5ce5819be3be61f464b3bb5"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::intended destination::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::intended filer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "intended filer",
+      "definition": "The entity intended to submit or make a filing; the context describes going to a police department to file theft and forgery, but does not clearly identify the filer.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "going to the police department to file theft and forgery"
+      ],
+      "near_miss_distinctions": [
+        "intended destination is the place or entity approached; the intended filer is the entity doing the filing. The clipped instance leaves the participant identity uncertain."
+      ],
+      "evidence_context_ids": [
+        "edge:3e2d62034f2459228235d9d6ffaa0beb"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::intended filer::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::intended recipient::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "intended recipient",
+      "definition": "The entity meant to receive an item, communication, payment, or other transfer in the event. Examples range from a sick brother to a company or other recipients.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "my sick brother",
+        "to the company nelnet",
+        "to them"
+      ],
+      "near_miss_distinctions": [
+        "intended delivery recipient specifies delivery; intended audience specifies an audience for information; intended reporting destination specifies where a report is to be filed.",
+        "Some instances appear to refer to recipients of actions or requests, so the definition remains broad and does not require successful receipt."
+      ],
+      "evidence_context_ids": [
+        "edge:828b9c131e3c5a5fb0f8a1daa71c59b0",
+        "edge:4687d7c693cb5d90bb0a1d9b59a071d8",
+        "edge:f31ddd9dc068533b9e05537f4c870310"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::intended recipient::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::intended reporting destination::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "intended reporting destination",
+      "definition": "The entity or place to which a report is intended to be made or filed; the example mentions filing a report but does not explicitly name the destination.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "file a report"
+      ],
+      "near_miss_distinctions": [
+        "intended destination is broader; this label is limited to a destination for reporting. The evidence does not identify the actual destination."
+      ],
+      "evidence_context_ids": [
+        "edge:4afe160f31b05011b1869378dc0f20e5"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::intended reporting destination::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::intended sender::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "intended sender",
+      "definition": "The entity that intends or is expected to send an item in the event. The examples identify the speaker as wanting or being supposed to send flowers.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I wanted to send flowers",
+        "I was to send"
+      ],
+      "near_miss_distinctions": [
+        "intended recipient is the target of the sending, not the entity sending it.",
+        "Distinct from the uncertain instructing_sender examples, which are framed around instructions or signed agreements."
+      ],
+      "evidence_context_ids": [
+        "edge:038004c3fe425dddbb3ac0d79a40e0bd",
+        "edge:2bae49d9e44e5004aa6c471ae2641a9b"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::intended sender::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::intended visitor's relative::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "intended visitor's relative",
+      "definition": "The relative of the person intended to be visited; the example refers to visiting 'him' but does not establish the relative relationship or identity.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "him a visit"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from the intended visitor themselves, although the sole excerpt does not reveal whether the entity is the visitor or the visitor's relative."
+      ],
+      "evidence_context_ids": [
+        "edge:872d73aa6fd05b4b9a9e4523f1b5fb36"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::intended visitor's relative::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::intended-action-target::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "intended-action-target",
+      "definition": "The entity or matter toward which an intended action is directed; examples include a credit card and the BBB as targets of action.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "my credit card",
+        "taking action with the BBB"
+      ],
+      "near_miss_distinctions": [
+        "intended_action refers to the action itself, whereas this label refers to the target of that action."
+      ],
+      "evidence_context_ids": [
+        "edge:94a6a6267fae591f84156177437ee61f",
+        "edge:04c610a93fd950eab26b27190dca32e4"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::intended-action-target::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::intended-audience::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "intended-audience",
+      "definition": "The audience meant to receive or be aware of information in the event; the example refers to customers who could become aware.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "so all customer could be aware"
+      ],
+      "near_miss_distinctions": [
+        "intended recipient is broader and may identify a recipient of a transferred item; this label specifically concerns an audience for information."
+      ],
+      "evidence_context_ids": [
+        "edge:4c44079134a05eb2be6cb76a6bcddad8"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::intended-audience::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::intended_access_granter::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "intended_access_granter",
+      "definition": "The entity expected or sought to grant access to a resource; the examples concern others seeking access to the speaker's computer, but do not clearly identify the person who would grant access.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they need to get into my computer to do so.",
+        "They kept calling me back wanting to get back into my computer"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from the entity seeking or receiving access; the examples leave the access-granting participant implicit, so this role assignment is uncertain."
+      ],
+      "evidence_context_ids": [
+        "edge:6c15e561ae9d517da4225b128664f6e6",
+        "edge:77048a7fdfde58528ef18150626b8bba"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::intended_access_granter::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::intended_action::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "intended_action",
+      "definition": "The action intended in the event; the example is signing tuition loans.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "sign tuition loans"
+      ],
+      "near_miss_distinctions": [
+        "intended-action-target identifies the entity or matter acted upon, rather than the action itself. The single example's Entity argument is an action phrase, so the observed typing is retained without further assumptions."
+      ],
+      "evidence_context_ids": [
+        "edge:e36140edc965530286131fa0bc1e508e"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::intended_action::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::intended_activity_subject::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "intended_activity_subject",
+      "definition": "The entity that is the subject or object of an intended activity; the example is seeing a performer, with the performer as the activity's apparent object.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "to see a performer"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from intended_action, which refers to the activity itself; the single example does not establish whether the label covers an activity's agent as well as its object."
+      ],
+      "evidence_context_ids": [
+        "edge:a6173258c3e15fb48a3051633a6f665d"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::intended_activity_subject::Event>Entity"
+    }
+  ]
+}

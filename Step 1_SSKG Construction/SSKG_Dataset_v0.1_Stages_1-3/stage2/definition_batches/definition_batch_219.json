@@ -1,0 +1,1412 @@
+{
+  "definitions": [
+    {
+      "definition_id": "semantic_role::positions::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "positions",
+      "definition": "The entity that constitutes or identifies a position associated with the event; the examples include available job openings and a position selected through a website.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "with a number of positions that were available",
+        "Choose a position on our web site and click \"Apply\"."
+      ],
+      "near_miss_distinctions": [
+        "The evidence does not establish whether the role is limited to job positions or covers positions more broadly.",
+        "Distinguished from positions_to_choose_from, which specifically marks available options."
+      ],
+      "evidence_context_ids": [
+        "edge:46b529bca73a5b99b6cf3c0c093ba01f",
+        "edge:5590fb781faf506dbcb9c35ace5c277e",
+        "edge:6e504f8aa8615a4c92601fcb7e6261dd"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::positions::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::positions_to_choose_from::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "positions_to_choose_from",
+      "definition": "An entity consisting of positions presented as available choices in connection with an event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a number of positions that were available"
+      ],
+      "near_miss_distinctions": [
+        "More specifically identifies available choices than the general positions role; only one example is supplied."
+      ],
+      "evidence_context_ids": [
+        "edge:fed10ace42fa55d08792167de9cb5906"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::positions_to_choose_from::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::possessed_document::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "possessed_document",
+      "definition": "A document or report represented as possessed, held, or available to a participant in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a police report",
+        "BBB report",
+        "Consumer affairs complaint"
+      ],
+      "near_miss_distinctions": [
+        "Specifically concerns documents or reports, unlike possessed_item, whose examples include files and personal information."
+      ],
+      "evidence_context_ids": [
+        "edge:4fd4cbfd9eed565984cde961fea67f69",
+        "edge:9d201c5ed748567bbb722922b8f9304d",
+        "edge:80e7ced77fd35867b2d0d88ff618fcfd"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::possessed_document::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::possessed_item::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "possessed_item",
+      "definition": "An item or information represented as possessed or held in connection with the event; examples include digital files and personal information.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "all the pdf files",
+        "all of my personal information"
+      ],
+      "near_miss_distinctions": [
+        "Broader than possessed_document in the supplied evidence; possessed_items is a separate plural label used for pictures."
+      ],
+      "evidence_context_ids": [
+        "edge:8f7948807c73504c9a40178d76285762",
+        "edge:f30135464d62586eb7342629ba327e65"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::possessed_item::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::possessed_items::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "possessed_items",
+      "definition": "Items represented as possessed or held in connection with the event; the supplied example is pictures.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "pictures of the others"
+      ],
+      "near_miss_distinctions": [
+        "The evidence supports a possession-related role but is insufficient to establish a distinction from the singular possessed_item beyond the label's plural form."
+      ],
+      "evidence_context_ids": [
+        "edge:04309e36779d580095051df794b02d2d"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::possessed_items::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::possessor::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "possessor",
+      "definition": "The entity that has, holds, or possesses something in the event. Examples include people or parties associated with information, wallets, files, pictures, and unspecified held documents.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "They had some various information that was correct",
+        "my wallets",
+        "i have all the pdf files",
+        "They have all of my personal information",
+        "do have pictures",
+        "I have"
+      ],
+      "near_miss_distinctions": [
+        "Marks the holder, not the possessed entity; possessed_item and possessed_document mark the held thing."
+      ],
+      "evidence_context_ids": [
+        "edge:b514f261e0c252e4b545bf32fad6a3e3",
+        "edge:c4f2db6eb3265db6940be269d9aba039",
+        "edge:3a21f34ea3255efbbbf314e4e49c5eed",
+        "edge:5cef1a6d2cfb5f108a93b1b51b23fc9f",
+        "edge:387c913f5b055eeba0122868fdd5de94",
+        "edge:efdf1aa5f3dd5a02bfdeca965edb9049",
+        "edge:b147369891de53388f0c55e356a9ef24"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::possessor::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::possessor_or_provider::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "possessor_or_provider",
+      "definition": "An entity that has something or provides something in connection with the event; the single example only says \"We have,\" so the possession/provider distinction is unresolved.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "We have"
+      ],
+      "near_miss_distinctions": [
+        "Do not collapse this label into possessor: the label explicitly allows a provider reading, but the evidence does not disambiguate it."
+      ],
+      "evidence_context_ids": [
+        "edge:8abba66b69aa5cd9a70390cde5499b38"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::possessor_or_provider::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::possible legitimate sender::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "possible legitimate sender",
+      "definition": "An entity considered as a possible legitimate source or sender of something involved in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "could be from someone legit"
+      ],
+      "near_miss_distinctions": [
+        "Marks a possible sender specifically assessed as legitimate, rather than an unqualified possible_sender."
+      ],
+      "evidence_context_ids": [
+        "edge:e5effe70436c57699461d6837ebfca5c"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::possible legitimate sender::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::possible_actor::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "possible_actor",
+      "definition": "An entity proposed as a possible participant performing or undertaking the event's action; evidence includes an unspecified they, a he, and entities linked to evading or giving something.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they found a way",
+        "what he would do to me",
+        "They also you an iphone x",
+        "They might be evading"
+      ],
+      "near_miss_distinctions": [
+        "Broader and less specific than labels naming a particular role such as possible_caller or possible_orderer."
+      ],
+      "evidence_context_ids": [
+        "edge:a555fc3acbcc5c0aa9e4ed5076ae3af8",
+        "edge:78ca51019c1953d3bb9d261a3fc423fa",
+        "edge:4681f2fb317a5880a2c41336164d560e",
+        "edge:eef51f6b1ed7595fa8e729cc8b943f10"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::possible_actor::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::possible_affected_people::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "possible_affected_people",
+      "definition": "People who may also have been affected by the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I'm not the only one this has happened to"
+      ],
+      "near_miss_distinctions": [
+        "Concerns possible additional affected people, not necessarily the event's direct target."
+      ],
+      "evidence_context_ids": [
+        "edge:55ddd027990a500089f4cad6a736fab7"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::possible_affected_people::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::possible_affected_property::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "possible_affected_property",
+      "definition": "A property that may be affected by the event; the example is a home subject to a lien.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a lien on my home"
+      ],
+      "near_miss_distinctions": [
+        "Identifies a potentially affected property or asset, rather than an affected person."
+      ],
+      "evidence_context_ids": [
+        "edge:00a20059907c57fbb62dbeadef7c2607"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::possible_affected_property::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::possible_agent::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "possible_agent",
+      "definition": "An entity considered a possible agent responsible for or performing the event; examples refer to a potentially dangerous person and to him.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "this person could possibly be dangerous and want to inflict personal harm",
+        "him"
+      ],
+      "near_miss_distinctions": [
+        "Overlaps possible_actor, but the supplied examples do not establish a reliable distinction; retain the narrower possible-agent reading."
+      ],
+      "evidence_context_ids": [
+        "edge:ab59220c11565260b01e156b476891f8",
+        "edge:1b62c324fc775ebeae93a843a208308d"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::possible_agent::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::possible_asker::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "possible_asker",
+      "definition": "An entity that may be the one asking in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "them asking"
+      ],
+      "near_miss_distinctions": [
+        "Names the possible questioner, not the person asked or a general possible actor."
+      ],
+      "evidence_context_ids": [
+        "edge:e2c48e41b6db5311898ad8aef149ea2e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::possible_asker::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::possible_at_risk_person::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "possible_at_risk_person",
+      "definition": "A person who may be at risk in connection with the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "some other girl falling for this"
+      ],
+      "near_miss_distinctions": [
+        "The example suggests a person potentially vulnerable to the same situation; it does not establish a more specific kind of risk."
+      ],
+      "evidence_context_ids": [
+        "edge:004e21709137561e903cd932e6c1e213"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::possible_at_risk_person::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::possible_caller::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "possible_caller",
+      "definition": "An entity that may have made a call constituting or associated with the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "They may have called"
+      ],
+      "near_miss_distinctions": [
+        "Specifically concerns a possible caller, unlike possible_actor or possible_sender in general."
+      ],
+      "evidence_context_ids": [
+        "edge:9d292b4cccad5936a27dfb61c43b3244"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::possible_caller::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::possible_catcher::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "possible_catcher",
+      "definition": "An entity that may catch someone or something in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "being caught"
+      ],
+      "near_miss_distinctions": [
+        "The passive fragment does not identify who or what is caught; this role denotes the possible catcher, not the caught participant."
+      ],
+      "evidence_context_ids": [
+        "edge:348b30d5ab4152d08a0617fe9767b443"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::possible_catcher::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::possible_consequence::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "possible_consequence",
+      "definition": "An entity or outcome that may result from, or be avoided through, the event; examples include fines, arrest, and prison time.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "to avoid the accrual of fines",
+        "possible arrest",
+        "prison time"
+      ],
+      "near_miss_distinctions": [
+        "The evidence includes both a prospective consequence and outcomes someone seeks to avoid; it does not mean the consequence actually occurred."
+      ],
+      "evidence_context_ids": [
+        "edge:b34b4734e7c45307869f3611083c01ea",
+        "edge:9bc2f471b6955abba6ae7c4af71d42e8",
+        "edge:83b532ec23eb5d1e95ebaa4151087224"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::possible_consequence::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::possible_helper::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "possible_helper",
+      "definition": "An entity that might be able to help with the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "there might be nothing they can do to help"
+      ],
+      "near_miss_distinctions": [
+        "The example is phrased as uncertainty about ability to help; it does not establish that help was provided."
+      ],
+      "evidence_context_ids": [
+        "edge:90047ac5c9915c33a7e1c19f92802578"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::possible_helper::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::possible_holder::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "possible_holder",
+      "definition": "An entity that may hold or possess the information involved in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they have my information"
+      ],
+      "near_miss_distinctions": [
+        "Refers to a possible holder of information; possessor is a broader, unqualified possession label."
+      ],
+      "evidence_context_ids": [
+        "edge:604b32dc23fa5e79a74f324774b02929"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::possible_holder::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::possible_impersonators::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "possible_impersonators",
+      "definition": "Entities that may impersonate another participant in connection with the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they might impersonate me"
+      ],
+      "near_miss_distinctions": [
+        "Specifically identifies possible impersonators rather than a general possible actor; the evidence does not clarify number beyond the plural label."
+      ],
+      "evidence_context_ids": [
+        "edge:d1ffbfcc2ecf58819e7695a2bf538ed2"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::possible_impersonators::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::possible_locality::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "possible_locality",
+      "definition": "A locality considered as a possible geographic area associated with the event or its participant.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "maybe local to me here in Fort Mill."
+      ],
+      "near_miss_distinctions": [
+        "The fragment suggests an area relative to a person; it is not enough to distinguish locality from a specific event location."
+      ],
+      "evidence_context_ids": [
+        "edge:1aa449c4a02b506f8929fb409c42cab8"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::possible_locality::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::possible_location::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "possible_location",
+      "definition": "An entity identifying a place that may be the location of the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "at the shipping co"
+      ],
+      "near_miss_distinctions": [
+        "The evidence supports a possible place, but does not establish whether it is where an event occurred or another location associated with it."
+      ],
+      "evidence_context_ids": [
+        "edge:2b14be5a53e6522382f404f2312b6af9",
+        "edge:cf990c52d10a5b49afbd19e45635b244"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::possible_location::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::possible_orderer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "possible_orderer",
+      "definition": "An entity that may have placed the order involved in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a family member could have made an order online"
+      ],
+      "near_miss_distinctions": [
+        "Identifies a possible order placer, not necessarily the purchaser or recipient."
+      ],
+      "evidence_context_ids": [
+        "edge:2db7ae86bb805529a1b64a8ca9129f8d",
+        "edge:e9dd27b4e8ef5dab864c81724c837fca"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::possible_orderer::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::possible_people_involved::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "possible_people_involved",
+      "definition": "People who may be involved in the event; the example describes non-native English speakers as possible participants.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "by non-native speakers of english"
+      ],
+      "near_miss_distinctions": [
+        "Broader than a role specifying a particular action such as asker, caller, or orderer."
+      ],
+      "evidence_context_ids": [
+        "edge:893ced74480357e3827b21e02f6e34e2"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::possible_people_involved::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::possible_purchase_location::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "possible_purchase_location",
+      "definition": "A store or other place that may be where a purchase associated with the event occurred.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "more than one big store name"
+      ],
+      "near_miss_distinctions": [
+        "More specifically tied to a possible purchase than possible_location; the fragment does not provide an actual location name."
+      ],
+      "evidence_context_ids": [
+        "edge:3878a84dbd025b67acf12f8256d61187"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::possible_purchase_location::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::possible_purpose::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "possible_purpose",
+      "definition": "An entity or intended objective that may explain the purpose of an event or action.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "making me think that they were blocking the tracking code"
+      ],
+      "near_miss_distinctions": [
+        "The evidence expresses an inferred possible intention, not a confirmed purpose."
+      ],
+      "evidence_context_ids": [
+        "edge:e9d43881ee09520fa9f90d6a8a4b3b61"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::possible_purpose::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::possible_recipient::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "possible_recipient",
+      "definition": "An entity that may receive a communication or other transferred item in the event; the examples involve being called or emailed.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "continues to call me",
+        "I can't even get them to email me back."
+      ],
+      "near_miss_distinctions": [
+        "Marks the possible receiver, not the possible_sender; the evidence is limited to communication contexts."
+      ],
+      "evidence_context_ids": [
+        "edge:4831b5b2bdb159a6bcb1f495f3cb434a",
+        "edge:9e5a96b630fb510f953cabb26bec2731"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::possible_recipient::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::possible_retriever::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "possible_retriever",
+      "definition": "An entity that may retrieve or recover something in the event; examples refer to retrieving data or funds.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Hackers could indeed retrieve",
+        "a cyber security team could retrieve my funds"
+      ],
+      "near_miss_distinctions": [
+        "Identifies the possible actor retrieving, not the item retrieved; evidence covers both data and funds."
+      ],
+      "evidence_context_ids": [
+        "edge:938d240173665e76b37bde7a1ffe4727",
+        "edge:5036e150da4a5647b5cd307e858a2435"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::possible_retriever::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::possible_same_person::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "possible_same_person",
+      "definition": "An entity considered possibly identical to a person associated with another event or action.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "if this is the same person who stole our cards"
+      ],
+      "near_miss_distinctions": [
+        "Expresses a possible identity match, not an independent actor role."
+      ],
+      "evidence_context_ids": [
+        "edge:3f482ec3e1b25996b2af0453a05f4e13"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::possible_same_person::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::possible_sender::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "possible_sender",
+      "definition": "An entity that may have sent the communication or item involved in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "That email was sent on 12/29/18."
+      ],
+      "near_miss_distinctions": [
+        "Identifies a possible source/sender, although the example only establishes that an email was sent and does not name its sender; possible legitimate sender adds a legitimacy qualification."
+      ],
+      "evidence_context_ids": [
+        "edge:dafc0a37c4e0593b87a637871870af5f"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::possible_sender::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::possible_sender_identifier::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "possible_sender_identifier",
+      "definition": "An identifier that may identify or be associated with the sender of a communication; examples are a five-digit number and a texting number.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "or another 5 digit number",
+        "texts from 76965"
+      ],
+      "near_miss_distinctions": [
+        "The role concerns a possible sender identifier, not necessarily the sender entity itself."
+      ],
+      "evidence_context_ids": [
+        "edge:e6b82a51b85656749024a1c8e1b0a42f",
+        "edge:d92749fafd95536baba894a93cf30e14"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::possible_sender_identifier::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::possible_target::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "possible_target",
+      "definition": "An entity that may be the target or object of an event, including a person potentially targeted for harm.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I wasn't necessarily the target",
+        "inflict personal harm"
+      ],
+      "near_miss_distinctions": [
+        "The evidence ranges from an explicitly uncertain target to a possible recipient of harm; it does not establish that targeting occurred."
+      ],
+      "evidence_context_ids": [
+        "edge:8751e1acf760524f9d68b068a8f9b7d1",
+        "edge:fc8b6a502f9856d8b265ca9b36f25075"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::possible_target::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::possible_trade_name::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "possible_trade_name",
+      "definition": "An entity considered as a possible trade or business name associated with the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "perhaps is 9297-6125 Quebec Inc."
+      ],
+      "near_miss_distinctions": [
+        "The example suggests a possible business identity or name; it does not establish that the name is correct."
+      ],
+      "evidence_context_ids": [
+        "edge:122ffd65156e5ef5b38ef59b58748d58"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::possible_trade_name::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::possible_uploaded_item::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "possible_uploaded_item",
+      "definition": "An item that may be uploaded or provided as part of an event; examples include an invoice or tracking number.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "or tracking number",
+        "upload the invoice"
+      ],
+      "near_miss_distinctions": [
+        "Concerns the item that may be uploaded, not the person uploading it; the first fragment leaves the item type uncertain."
+      ],
+      "evidence_context_ids": [
+        "edge:be7282ed114c58e4a8ff27cb436e6212",
+        "edge:1d09f5e510b25dfc81fe5559475f7705"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::possible_uploaded_item::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::possibly requesting person::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "possibly requesting person",
+      "definition": "A person who may be making a request associated with the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Chris Major and then asked"
+      ],
+      "near_miss_distinctions": [
+        "The fragment suggests a person who asked, but does not make clear what was requested; keep distinct from possible_asker because the raw labels differ and evidence is sparse."
+      ],
+      "evidence_context_ids": [
+        "edge:6b5270740c6b5e1b97c4c263206542af"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::possibly requesting person::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::possibly_tracked_person::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "possibly_tracked_person",
+      "definition": "A person who may have been tracked in connection with the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "have probably been tracked"
+      ],
+      "near_miss_distinctions": [
+        "Identifies the possible person being tracked, not the tracker or tracking method."
+      ],
+      "evidence_context_ids": [
+        "edge:989724b39d775130a1c459dca4c2d9b7"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::possibly_tracked_person::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::possibly_unfound_number::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "possibly_unfound_number",
+      "definition": "A number that may be unfindable or not located after someone attempts to call it.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "called the number and couldn't be found"
+      ],
+      "near_miss_distinctions": [
+        "The wording is ambiguous as to whether the number itself could not be found or a person could not be found by calling it; the definition remains narrow."
+      ],
+      "evidence_context_ids": [
+        "edge:c53c722f611d5f98b44342503e93cc31"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::possibly_unfound_number::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::postage_and_handling_amount::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "postage_and_handling_amount",
+      "definition": "The monetary amount charged or paid for postage and handling in connection with the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "paid the $4.95 postage and handling"
+      ],
+      "near_miss_distinctions": [
+        "Refers to the postage-and-handling amount, not merely an item shipped or the act of paying."
+      ],
+      "evidence_context_ids": [
+        "edge:be25fbb7eb905a98baf1d14f0698a466"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::postage_and_handling_amount::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::posted_item::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "posted_item",
+      "definition": "An item that is posted in the event; the example is a resume.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "her resume"
+      ],
+      "near_miss_distinctions": [
+        "Marks the item posted, not the person who posts it (poster). The evidence does not specify whether posting is online or physical."
+      ],
+      "evidence_context_ids": [
+        "edge:4161b272a1e25b5c8cde587d51678757"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::posted_item::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::poster::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "poster",
+      "definition": "The entity that posts or causes content or an item to be posted; examples include people posting resumes, a car for sale, or a position.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I had posted my resume",
+        "had posted her resume",
+        "I posted a car for sale last night.",
+        "for them to post",
+        "They post a position"
+      ],
+      "near_miss_distinctions": [
+        "Marks the posting agent, unlike posted_item, which marks what is posted; the evidence includes both first-person posters and other entities."
+      ],
+      "evidence_context_ids": [
+        "edge:ad4b1670f47b555ba6301f793dc09f3c",
+        "edge:b55470acf4375a3ba26662bb8db04814",
+        "edge:bc05e0e3d9ef57c49d1c0035a0ac0384",
+        "edge:6b1d7767b75c5ea18865d96e83114927",
+        "edge:2c5f6706e6cb59a09ef71e57d43f96b2",
+        "edge:d2cf3bc515a35d07b9e3608745ef5cf7"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::poster::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::posters::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "posters",
+      "definition": "Entities who post in connection with the event; the example refers to family and friends who also post.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "had family and friends as well post."
+      ],
+      "near_miss_distinctions": [
+        "The plural label and example indicate multiple posters; the evidence does not establish a distinct role from poster beyond this."
+      ],
+      "evidence_context_ids": [
+        "edge:9abd511522265557a6bd31e4a197d3ef"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::posters::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::posting_location::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "posting_location",
+      "definition": "A site or platform on which content is posted in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "on all my social media sites"
+      ],
+      "near_miss_distinctions": [
+        "Identifies the platform or location for posting, rather than the poster or posted item."
+      ],
+      "evidence_context_ids": [
+        "edge:ce20d892b8fb532f8bb6bd89edddf0bf"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::posting_location::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::potential advertiser::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "potential advertiser",
+      "definition": "An entity that may advertise or undertake advertising as part of an event; the evidence only mentions a possibility of making extra money.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I could make extra money"
+      ],
+      "near_miss_distinctions": [
+        "The quote does not explicitly mention advertising, so the role's specific interpretation is uncertain and should not be broadened beyond the label."
+      ],
+      "evidence_context_ids": [
+        "edge:51142bb9176653be868c0ca65e2f0a40"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::potential advertiser::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::potential beneficiary::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "potential beneficiary",
+      "definition": "An entity that may benefit from the event; the example identifies the speaker as someone who can be helped.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "that can help me"
+      ],
+      "near_miss_distinctions": [
+        "Marks a possible beneficiary or recipient of benefit, not necessarily the entity providing help."
+      ],
+      "evidence_context_ids": [
+        "edge:db2819e15dad58fb9d78aa4deb3edd43"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::potential beneficiary::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::potential hearer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "potential hearer",
+      "definition": "An entity that may hear a sound or utterance in the event; examples include an addressed person and a person one might be able to hear.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Can you hear me now?",
+        "if I could hear her"
+      ],
+      "near_miss_distinctions": [
+        "Marks the perceiver/hearer, whereas potential speaker being heard marks the entity producing the speech or sound."
+      ],
+      "evidence_context_ids": [
+        "edge:1b5f376631b25c7eba84d7917824453a",
+        "edge:c602c1f1b6475404960eb862fdf05eb4"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::potential hearer::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::potential speaker being heard::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "potential speaker being heard",
+      "definition": "The entity whose voice or speech may be heard in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Can you hear me now?"
+      ],
+      "near_miss_distinctions": [
+        "Contrasts with potential hearer: in the example, \"me\" is the possible speaker and the person addressed is the hearer."
+      ],
+      "evidence_context_ids": [
+        "edge:36abad8daabb54f7a8ad0d8288b8c0f1"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::potential speaker being heard::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::potential_acceptor::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "potential_acceptor",
+      "definition": "An entity that may accept or decline an offer associated with the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I never accepted the offer"
+      ],
+      "near_miss_distinctions": [
+        "The example establishes an acceptor role but explicitly says acceptance did not occur; potential does not mean the action was completed."
+      ],
+      "evidence_context_ids": [
+        "edge:d95f35991c345fb88a1f12b0cdcd8b00"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::potential_acceptor::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::potential_action_actor::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "potential_action_actor",
+      "definition": "An entity that may carry out an action being considered or threatened; the lone example is an exclamation about a lawsuit and does not clearly identify the actor.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Lawsuit!!!"
+      ],
+      "near_miss_distinctions": [
+        "The specific action-actor interpretation is weakly supported; do not treat the lawsuit itself as a confirmed action or identify an actor from this fragment."
+      ],
+      "evidence_context_ids": [
+        "edge:1728fba9da165fa1962d3509c357a63d"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::potential_action_actor::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::potential_actor::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "potential_actor",
+      "definition": "An entity that may perform an action or participate as an agent in the event; examples span legal action, filing, calling back, accepting a job, and staying on a line.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "before taking any legal action",
+        "you can easily file",
+        "calling them back",
+        "if I would like to accept the job",
+        "it threatened legal action",
+        "staying on the line",
+        "by non participants"
+      ],
+      "near_miss_distinctions": [
+        "A broad possible action-performer role; more specific labels such as potential_acceptor and potential_asker name particular actions or roles. Some evidence does not clearly identify the actor."
+      ],
+      "evidence_context_ids": [
+        "edge:0811305fe48f5a40b3764c53e4f5377d",
+        "edge:4df6dfb4743a5c61904022fd58bee509",
+        "edge:b90778c6828151b598c3be0d48dfd53b",
+        "edge:395a7b4201c255c2b6c1f42a16c69f67",
+        "edge:198bd7416277589fa29ba7c60a381bfc",
+        "edge:cdce48ec672e577b939f3ba758f60234",
+        "edge:5896707629845225aa8bd5b4e7270b24",
+        "edge:af4f999e948756488bad85bc9bf18172"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::potential_actor::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::potential_addressee::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "potential_addressee",
+      "definition": "An entity that may be addressed or asked for something in the event; the example concerns asking for money.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "would have asked for money"
+      ],
+      "near_miss_distinctions": [
+        "Identifies the possible addressee or party approached, not necessarily the person making the request."
+      ],
+      "evidence_context_ids": [
+        "edge:26e892893d3858759f9ff5932cbc582d"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::potential_addressee::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::potential_advice_recipient::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "potential_advice_recipient",
+      "definition": "An entity that may receive advice or assistance sought through the event; the example is a request for help.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Please help."
+      ],
+      "near_miss_distinctions": [
+        "The evidence does not explicitly mention advice, so the advice-specific aspect is uncertain; distinguish this label from a general potential recipient only as indicated by its raw label."
+      ],
+      "evidence_context_ids": [
+        "edge:c36355f1ae7b5ec68cd645f430506ece"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::potential_advice_recipient::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::potential_agent::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "potential_agent",
+      "definition": "An entity that may act as the agent performing the event; the example refers to entities that quit sending something.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they quit sending"
+      ],
+      "near_miss_distinctions": [
+        "Overlaps the general actor/agent notion; the single fragment does not establish a distinct semantic boundary from potential_actor."
+      ],
+      "evidence_context_ids": [
+        "edge:fbe9f0a37424527084fd7d6bb0825066"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::potential_agent::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::potential_answerer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "potential_answerer",
+      "definition": "An entity that may answer in the event; the supplied example reports that \"we\" have not answered.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "We have NOT answered."
+      ],
+      "near_miss_distinctions": [
+        "Identifies the possible responder, but the example describes non-occurrence rather than an actual answer."
+      ],
+      "evidence_context_ids": [
+        "edge:7bc3e8281c6e5304a4fb7ce28fb8d1d4",
+        "edge:9bed6380debd5bcaa1b736da116f2c58"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::potential_answerer::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::potential_asker::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "potential_asker",
+      "definition": "An entity that may ask or make a request in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they never ask"
+      ],
+      "near_miss_distinctions": [
+        "Marks the person asking, not the addressee; compare possible_asker, whose evidence is a different label and a sparse asking fragment."
+      ],
+      "evidence_context_ids": [
+        "edge:cdd73076f2b95b10a6a6666e80decdc1"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::potential_asker::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::potential_asset::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "potential_asset",
+      "definition": "An asset or investment that may be acquired or involved in the event; examples include properties and other investments.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "buying properties",
+        "other investments"
+      ],
+      "near_miss_distinctions": [
+        "Marks the possible asset, not the actor buying it; the evidence does not establish whether all investments are assets in the same sense."
+      ],
+      "evidence_context_ids": [
+        "edge:db8c293918c657e69857f3367f1ee5c5",
+        "edge:3b4658034cdd59f28caf7d53b68dbc78"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::potential_asset::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::potential_assistant::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "potential_assistant",
+      "definition": "An entity that may assist or offer assistance in connection with the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "if you can help me",
+        "I will be glad to assist"
+      ],
+      "near_miss_distinctions": [
+        "Denotes a possible helper; potential_assisting_agency specifically names an agency, while these examples include a person or addressee."
+      ],
+      "evidence_context_ids": [
+        "edge:4694aeeba5495419a9ea00950c6eb6d0",
+        "edge:5b04d48dc4ef59eca105e9c0e358649a"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::potential_assistant::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::potential_assisting_agency::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "potential_assisting_agency",
+      "definition": "An agency that may assist with the event; the example names the CFPB.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the CFPB"
+      ],
+      "near_miss_distinctions": [
+        "Specifically identifies a possible assisting agency, rather than an individual assistant; the example alone does not establish whether assistance was provided."
+      ],
+      "evidence_context_ids": [
+        "edge:2f6e085d9272538e9552261bd1609392"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::potential_assisting_agency::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::potential_audience::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "potential_audience",
+      "definition": "An entity or group that may be shown or exposed to something as an audience in connection with the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "show it to other interested parties"
+      ],
+      "near_miss_distinctions": [
+        "The example suggests prospective viewers or recipients, not necessarily people who actually saw the material."
+      ],
+      "evidence_context_ids": [
+        "edge:852def694c185f97a2d4c5ab34840f6d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::potential_audience::Event>Entity"
+    }
+  ]
+}

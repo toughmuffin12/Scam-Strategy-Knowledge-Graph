@@ -1,0 +1,1487 @@
+{
+  "definitions": [
+    {
+      "definition_id": "d1",
+      "semantic_class": "relation_predicate",
+      "raw_label": "promise content",
+      "definition": "Links a promise event (source) to the event describing what was promised (target); it identifies content, not whether the promise was fulfilled.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "he would transfer me the tickets through tick master"
+      ],
+      "near_miss_distinctions": [
+        "Unlike fulfillment relations, this does not assert that the promised action occurred."
+      ],
+      "evidence_context_ids": [
+        "edge:c2516d999a4053b3a1075bfcaa50ead1"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::promise content::Event>Event"
+    },
+    {
+      "definition_id": "d2",
+      "semantic_class": "relation_predicate",
+      "raw_label": "promise expressed as part of the ticket offer",
+      "definition": "Links an offer event (source) to the commitment to transfer tickets after payment that forms part of that offer (target).",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "each ticket for $200 dls and once paid he would transfer me the tickets"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a general promise-content link, the source here is specifically the ticket offer."
+      ],
+      "evidence_context_ids": [
+        "edge:ff8db3605dfc5b1ba561e00b92db0a36"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::promise expressed as part of the ticket offer::Event>Event"
+    },
+    {
+      "definition_id": "d3",
+      "semantic_class": "relation_predicate",
+      "raw_label": "promise fulfilled",
+      "definition": "Links a promise event (source) to a later event reported as carrying out its promised content (target).",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "I was told that they would put $300 on my credit card, and they did."
+      ],
+      "near_miss_distinctions": [
+        "Unlike nonfulfillment relations, the target indicates reported completion."
+      ],
+      "evidence_context_ids": [
+        "edge:fb478d1ed6cb5602ad2876df098d18ea"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::promise fulfilled::Event>Event"
+    },
+    {
+      "definition_id": "d4",
+      "semantic_class": "relation_predicate",
+      "raw_label": "promise is qualified by request",
+      "definition": "Links a promise event (source) to a request or prerequisite that qualifies its performance (target), here buying a card before the check is sent.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "he stayed he would Fed ex my check but needed me to buy a Amazon card"
+      ],
+      "near_miss_distinctions": [
+        "The target is a condition attached to the promise, not its promised content or fulfillment."
+      ],
+      "evidence_context_ids": [
+        "edge:d8c125dfa509541c9c729798d2e182eb"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::promise is qualified by request::Event>Event"
+    },
+    {
+      "definition_id": "d5",
+      "semantic_class": "relation_predicate",
+      "raw_label": "promise preceded the promised attendance time",
+      "definition": "Links the promise event (source) to the later time or expected attendance event (target), with the promise preceding that time.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "six promised times with no shows"
+      ],
+      "near_miss_distinctions": [
+        "This expresses temporal order and does not itself assert either attendance or nonattendance."
+      ],
+      "evidence_context_ids": [
+        "edge:1bb04c1fbe505f8ebf816b6113b8c77d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::promise preceded the promised attendance time::Event>Event"
+    },
+    {
+      "definition_id": "d6",
+      "semantic_class": "relation_predicate",
+      "raw_label": "promise was fulfilled by texting the receipt",
+      "definition": "Links a promise to text a receipt (source) to the subsequent texting event that fulfills it (target).",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "they said they would text me one. They did"
+      ],
+      "near_miss_distinctions": [
+        "The target is an actual reported fulfillment, unlike a promised action or a promise's content alone."
+      ],
+      "evidence_context_ids": [
+        "edge:cf213dcfcabc54119c87bb634b355488"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::promise was fulfilled by texting the receipt::Event>Event"
+    },
+    {
+      "definition_id": "d7",
+      "semantic_class": "relation_predicate",
+      "raw_label": "promise was not fulfilled during the reported three-week interval",
+      "definition": "Links the promised return of money (source) to a reported three-week interval during which it had not occurred (target).",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "he said that he would return the money back, he didn’t, 3 weeks passed by"
+      ],
+      "near_miss_distinctions": [
+        "This indicates nonfulfillment within the stated interval, not necessarily that fulfillment never occurred."
+      ],
+      "evidence_context_ids": [
+        "edge:dfee10d812355b8ea29db3a06da90283"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::promise was not fulfilled during the reported three-week interval::Event>Event"
+    },
+    {
+      "definition_id": "d8",
+      "semantic_class": "relation_predicate",
+      "raw_label": "promise_content_is_payment",
+      "definition": "Links a promise (source) to a payment event as its content (target).",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "my paycheck that i work and was promise to be paid"
+      ],
+      "near_miss_distinctions": [
+        "Payment is the promised content; this label does not state that payment was received."
+      ],
+      "evidence_context_ids": [
+        "edge:aa70b8f414cf518aa5cd0c6c17cd6ece"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::promise_content_is_payment::Event>Event"
+    },
+    {
+      "definition_id": "d9",
+      "semantic_class": "relation_predicate",
+      "raw_label": "promised action is reported as unfulfilled",
+      "definition": "Links a promise to perform an action (source) to a report that the action did not occur (target).",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "He said he would email me all of the pertinent information",
+        "But the email never came."
+      ],
+      "near_miss_distinctions": [
+        "Unlike promise-content relations, the target is evidence of nonfulfillment rather than the proposed action itself."
+      ],
+      "evidence_context_ids": [
+        "edge:d4bfd9443ae75ab99cd48f60426027b8"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::promised action is reported as unfulfilled::Event>Event"
+    },
+    {
+      "definition_id": "d10",
+      "semantic_class": "relation_predicate",
+      "raw_label": "promised arrival had not occurred by March",
+      "definition": "Links promised delivery estimates (source) to the later report that the items still had not arrived by March (target).",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "it will arrive in 10 days",
+        "It is now March and I not only still don't have my items"
+      ],
+      "near_miss_distinctions": [
+        "The target establishes nonarrival by a specified later point, not necessarily permanent nonfulfillment."
+      ],
+      "evidence_context_ids": [
+        "edge:62ae10a3a2da5ad58d6c6fceffa3048e",
+        "edge:3d09de01c23a542c9f3106648557e487",
+        "edge:abe3d49af6395852bbda3196c86b07c4"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::promised arrival had not occurred by March::Event>Event"
+    },
+    {
+      "definition_id": "d11",
+      "semantic_class": "relation_predicate",
+      "raw_label": "promised as a term of",
+      "definition": "Links an offer or arrangement (source) to a promised benefit or provision described as one of its terms (target).",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Your first paycheck is $4000 with and advancement of %50 upfront",
+        "You would then receive a company credit card, computer/laptop and cell phone."
+      ],
+      "near_miss_distinctions": [
+        "The relation marks inclusion as a term, not subsequent fulfillment."
+      ],
+      "evidence_context_ids": [
+        "edge:e0760040acee5f359ec1f33d8b24476b",
+        "edge:57827ea666b55af7be8e292ed84b54f8"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::promised as a term of::Event>Event"
+    },
+    {
+      "definition_id": "d12",
+      "semantic_class": "relation_predicate",
+      "raw_label": "promised attendance that did not occur",
+      "definition": "Links promises to attend or show up (source) to the corresponding later nonattendance (target).",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "six promised times",
+        "six promised times with no shows"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a timing relation, this specifically relates the attendance commitment to its reported failure."
+      ],
+      "evidence_context_ids": [
+        "edge:8cb1e6dea4db5016ad023f7e42a5993a"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::promised attendance that did not occur::Event>Event"
+    },
+    {
+      "definition_id": "d13",
+      "semantic_class": "relation_predicate",
+      "raw_label": "promised check was subsequently delivered",
+      "definition": "Links a promise to send a check (source) to its later arrival (target), reported as fulfillment.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "said he would send me a check",
+        "it finally came yesterday"
+      ],
+      "near_miss_distinctions": [
+        "Unlike check-nonreceipt relations, the target is reported delivery."
+      ],
+      "evidence_context_ids": [
+        "edge:56d4734b1d165fe6a03d713545099b15"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::promised check was subsequently delivered::Event>Event"
+    },
+    {
+      "definition_id": "d14",
+      "semantic_class": "relation_predicate",
+      "raw_label": "promised compensation was not received",
+      "definition": "Links a promised compensation event (source) to the report that no compensation was received (target).",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "I would receive $2800 paid monthly for the first two months",
+        "I never received any compensation for my time."
+      ],
+      "near_miss_distinctions": [
+        "The target is nonreceipt, not merely the existence or content of the compensation promise."
+      ],
+      "evidence_context_ids": [
+        "edge:01fae6bbdb185ad4b35fa06189b4142b"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::promised compensation was not received::Event>Event"
+    },
+    {
+      "definition_id": "d15",
+      "semantic_class": "relation_predicate",
+      "raw_label": "promised contact is not fulfilled",
+      "definition": "Links a commitment to contact the recipient (source) to the reported failure to make that contact (target).",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "saying they will contact you within 24 hours",
+        "They never contact you."
+      ],
+      "near_miss_distinctions": [
+        "This concerns failure to contact, rather than a general promise or an unfulfilled delivery."
+      ],
+      "evidence_context_ids": [
+        "edge:a1a27d7a32eb5fa2b8e023091f0bb08c"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::promised contact is not fulfilled::Event>Event"
+    },
+    {
+      "definition_id": "d16",
+      "semantic_class": "relation_predicate",
+      "raw_label": "promised content",
+      "definition": "Links a promise event (source) to the event proposed as its content (target), without implying that the content occurred.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "promising a large payment",
+        "it would be refunded"
+      ],
+      "near_miss_distinctions": [
+        "Unlike fulfillment or nonfulfillment labels, this only identifies what was promised."
+      ],
+      "evidence_context_ids": [
+        "edge:089e99202ba853e3acdf74b01bb8a804",
+        "edge:9092297c1da458d6b4018952efc39153"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::promised content::Event>Event"
+    },
+    {
+      "definition_id": "d17",
+      "semantic_class": "relation_predicate",
+      "raw_label": "promised credit remains unfulfilled",
+      "definition": "Links a promise to credit an account (source) to the later report that the credit has still not been applied (target).",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "agreed to credit back to my Visa",
+        "I still have not been credited on my Visa"
+      ],
+      "near_miss_distinctions": [
+        "The target indicates pending nonfulfillment, rather than the content of the credit promise alone."
+      ],
+      "evidence_context_ids": [
+        "edge:e159d674c0655cfebeae4c26a7116aa7"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::promised credit remains unfulfilled::Event>Event"
+    },
+    {
+      "definition_id": "d18",
+      "semantic_class": "relation_predicate",
+      "raw_label": "promised delivery did not occur for the decals",
+      "definition": "Links a promised shipment including decals (source) to reported nonarrival of the decals (target).",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "They would send me and check and the decals",
+        "No decal came"
+      ],
+      "near_miss_distinctions": [
+        "The target is specifically nonreceipt of the decals, not necessarily every item in the shipment."
+      ],
+      "evidence_context_ids": [
+        "edge:8db1f4f6ecbb5ccebc98944403bf445a"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::promised delivery did not occur for the decals::Event>Event"
+    },
+    {
+      "definition_id": "d19",
+      "semantic_class": "relation_predicate",
+      "raw_label": "promised delivery was not fulfilled",
+      "definition": "Links a promised delivery (source) to a later report that the delivery did not happen (target).",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "promised it would be here by Halloween.",
+        "That never happened.",
+        "was told 2-4 weeks",
+        "never received the product"
+      ],
+      "near_miss_distinctions": [
+        "Unlike delivery-fulfillment labels, this reports nonoccurrence or nonreceipt; it need not specify a particular item type."
+      ],
+      "evidence_context_ids": [
+        "edge:756f25c256cf51a5bf053edacb48e53b",
+        "edge:d67618bc18f759cea81e81731a738a95",
+        "edge:0900a3c902b55060a28ebb59fe3ee387"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::promised delivery was not fulfilled::Event>Event"
+    },
+    {
+      "definition_id": "d20",
+      "semantic_class": "relation_predicate",
+      "raw_label": "promised email was not received",
+      "definition": "Links a promise to send an email (source) to the recipient's report of not receiving it (target).",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "he said he would email me how to do that",
+        "but never received anything from him."
+      ],
+      "near_miss_distinctions": [
+        "The target is nonreceipt of the promised email, rather than any other promised action."
+      ],
+      "evidence_context_ids": [
+        "edge:c6315ff2f44f5718bed420035c69d08d"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::promised email was not received::Event>Event"
+    },
+    {
+      "definition_id": "d21",
+      "semantic_class": "relation_predicate",
+      "raw_label": "promised in",
+      "definition": "Links a communication context, here an email reply (source), to the commitment made within it (target).",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "reply was to say he was moving and would put us in touch with the moving company"
+      ],
+      "near_miss_distinctions": [
+        "This identifies where or in what communication the promise was made, not whether it was fulfilled."
+      ],
+      "evidence_context_ids": [
+        "edge:c8ec0e42c467552a91238d016810ed6d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::promised in::Event>Event"
+    },
+    {
+      "definition_id": "d22",
+      "semantic_class": "relation_predicate",
+      "raw_label": "promised materials subsequently arrived",
+      "definition": "Links the promise to provide materials (source) to their later arrival (target).",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "I would be receiving my instructions and a check",
+        "An envelope arrived with a letter of instructions and a check for $1,580"
+      ],
+      "near_miss_distinctions": [
+        "Unlike nonreceipt relations, the target reports that the promised materials arrived."
+      ],
+      "evidence_context_ids": [
+        "edge:cd2a70c64c8350bc867064dead45e657"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::promised materials subsequently arrived::Event>Event"
+    },
+    {
+      "definition_id": "d23",
+      "semantic_class": "relation_predicate",
+      "raw_label": "promised price preceded the stated price outcome",
+      "definition": "Links a promised price or discount (source) to a later stated price outcome (target), in temporal or narrative order.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "promised a cost of $** plus 10% discount which turned out to be $**"
+      ],
+      "near_miss_distinctions": [
+        "The label does not itself assert whether the later price fulfilled the promise or constituted a discrepancy."
+      ],
+      "evidence_context_ids": [
+        "edge:2dbe92ef07a05fd0970b39f29dc60504"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::promised price preceded the stated price outcome::Event>Event"
+    },
+    {
+      "definition_id": "d24",
+      "semantic_class": "relation_predicate",
+      "raw_label": "promised product was not received",
+      "definition": "Links a promise to send a product (source) to the report that the product was still not received (target).",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "they would send me the proper lipstick free of charge",
+        "nearly THREE MONTHS later I still never recieved the promised product"
+      ],
+      "near_miss_distinctions": [
+        "The target is nonreceipt of the promised product, not merely delayed dispatch."
+      ],
+      "evidence_context_ids": [
+        "edge:6e43e3be8f4750c5b3bc0bd2ddfe1285"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::promised product was not received::Event>Event"
+    },
+    {
+      "definition_id": "d25",
+      "semantic_class": "relation_predicate",
+      "raw_label": "promised provision not fulfilled",
+      "definition": "Links a promised provision or benefit (source) to a report that it was not given (target).",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "bonus that as like 20% of the investment that equals 329,194 which they didn’t give me"
+      ],
+      "near_miss_distinctions": [
+        "The relation concerns failure to provide a promised benefit, not specifically delivery of a physical shipment."
+      ],
+      "evidence_context_ids": [
+        "edge:504ee1f4c13258418aaf775fa81cd5b7"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::promised provision not fulfilled::Event>Event"
+    },
+    {
+      "definition_id": "d26",
+      "semantic_class": "relation_predicate",
+      "raw_label": "promised recast was not completed as promised",
+      "definition": "Links a commitment to correct or recast a loan (source) to the report that the correction remained undone (target).",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "our loan has not been corrected",
+        "not correcting it as they promised"
+      ],
+      "near_miss_distinctions": [
+        "The target is an uncompleted correction, not simple nonreceipt of an item or payment."
+      ],
+      "evidence_context_ids": [
+        "edge:694bf44347f75c7abc3271685cb18803"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::promised recast was not completed as promised::Event>Event"
+    },
+    {
+      "definition_id": "d27",
+      "semantic_class": "relation_predicate",
+      "raw_label": "promised refund date precedes scheduled check delivery date",
+      "definition": "Links the promised refund date (source) to a later scheduled check-delivery date (target), expressing their date order only.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "would be refunded on January 15th",
+        "on Tuesday, January the 16th"
+      ],
+      "near_miss_distinctions": [
+        "The dates concern planned actions; their ordering does not establish that either action occurred."
+      ],
+      "evidence_context_ids": [
+        "edge:9a786d255ab455488a240a5efcfc4963"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::promised refund date precedes scheduled check delivery date::Event>Event"
+    },
+    {
+      "definition_id": "d28",
+      "semantic_class": "relation_predicate",
+      "raw_label": "promised refund remained pending",
+      "definition": "Links a promised refund (source) to a later status report that it was still pending (target).",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "would only refund me 50% in 7-10 days",
+        "Refund is still pending."
+      ],
+      "near_miss_distinctions": [
+        "Pending indicates not yet completed at the reported time, and is narrower than asserting it was never received."
+      ],
+      "evidence_context_ids": [
+        "edge:1e0e2f88232b5078a1ddd6c6178737d7"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::promised refund remained pending::Event>Event"
+    },
+    {
+      "definition_id": "d29",
+      "semantic_class": "relation_predicate",
+      "raw_label": "promised refund was not received",
+      "definition": "Links a promise of a refund (source) to a report that the refund was not received (target).",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "I will receive a refund",
+        "I never recived refund"
+      ],
+      "near_miss_distinctions": [
+        "Unlike pending status, this example reports nonreceipt without describing the refund as still pending."
+      ],
+      "evidence_context_ids": [
+        "edge:fec6c09528985d0f98b1ec9bf84a31cd"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::promised refund was not received::Event>Event"
+    },
+    {
+      "definition_id": "d30",
+      "semantic_class": "relation_predicate",
+      "raw_label": "promised return was not fulfilled",
+      "definition": "Links a promise to return money or a deposit (source) to a report that the return was not made (target).",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "they would give it back after the move",
+        "took the $400"
+      ],
+      "near_miss_distinctions": [
+        "This is specifically a promised return of funds, rather than an unspecified promise left undone."
+      ],
+      "evidence_context_ids": [
+        "edge:cc5eb01c5b635220b04c3c07584d7449"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::promised return was not fulfilled::Event>Event"
+    },
+    {
+      "definition_id": "d31",
+      "semantic_class": "relation_predicate",
+      "raw_label": "promised the action",
+      "definition": "Links a promise communication (source) to the action or actions it commits to perform (target).",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "They said they would send me a tracking number and email and text updates on my order.",
+        "They said they would send me a tracking number"
+      ],
+      "near_miss_distinctions": [
+        "This identifies promised action content without asserting fulfillment or nonfulfillment."
+      ],
+      "evidence_context_ids": [
+        "edge:a7c3384d10625201aba8187189074320",
+        "edge:b4cfe2f68c5e57129464961c25a72efd"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::promised the action::Event>Event"
+    },
+    {
+      "definition_id": "d32",
+      "semantic_class": "relation_predicate",
+      "raw_label": "promised the proposition that students would have a six-figure career",
+      "definition": "Links an alleged promise (source) to the proposition that students would have a six-figure career (target); the proposition is not established as realized.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "they PROMISED a 6 figure career to students"
+      ],
+      "near_miss_distinctions": [
+        "The target is a promised proposition, not an actual career outcome."
+      ],
+      "evidence_context_ids": [
+        "edge:dd9324a0a5fa5571b1664c3b41f1b26b"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::promised the proposition that students would have a six-figure career::Event>Event"
+    },
+    {
+      "definition_id": "d33",
+      "semantic_class": "relation_predicate",
+      "raw_label": "promised the state",
+      "definition": "Links a performed promise (source) to a future state of affairs as its content (target), here a future together.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "promising me a future together"
+      ],
+      "near_miss_distinctions": [
+        "The target is a state rather than a discrete action; realization is not reported."
+      ],
+      "evidence_context_ids": [
+        "edge:ce24e2672fff5fceb9bfe5c5b83796b1"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::promised the state::Event>Event"
+    },
+    {
+      "definition_id": "d34",
+      "semantic_class": "relation_predicate",
+      "raw_label": "promised to inform and check acceptability",
+      "definition": "Links a promise event (source) to the planned actions of informing the recipient and checking whether they accept (target).",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "promised to get estimate first and let me know if I am okay with any way"
+      ],
+      "near_miss_distinctions": [
+        "This specifies a communicative and acceptability-check action, not a promise that the recipient ultimately accepts."
+      ],
+      "evidence_context_ids": [
+        "edge:9312432a4d0f5423b3fe1c9744eaaaf9"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::promised to inform and check acceptability::Event>Event"
+    },
+    {
+      "definition_id": "d35",
+      "semantic_class": "relation_predicate",
+      "raw_label": "promised transfer not fulfilled; buyer reports nonreceipt",
+      "definition": "Links a promise to transfer tickets (source) to the buyer's report of not receiving them (target).",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "he would transfer me the tickets through tick master",
+        "I never received the tickets"
+      ],
+      "near_miss_distinctions": [
+        "The target is buyer-reported nonreceipt; it does not establish why the transfer failed."
+      ],
+      "evidence_context_ids": [
+        "edge:14ebd32afc3c59a9931ef199be7623b8"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::promised transfer not fulfilled; buyer reports nonreceipt::Event>Event"
+    },
+    {
+      "definition_id": "d36",
+      "semantic_class": "relation_predicate",
+      "raw_label": "promised",
+      "definition": "Links an event of making a promise (source) to its promised future action or outcome (target); observed contents vary across refunds, tracking, dispatch, estimates, and reimbursement.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "would refund my money",
+        "I would be sent a tracking number once shipped",
+        "they will send the police officer at my house to get the payment"
+      ],
+      "near_miss_distinctions": [
+        "This broad label specifies promise-to-content, not fulfillment; the examples do not support a narrower single promised action."
+      ],
+      "evidence_context_ids": [
+        "edge:7ba6d97a53e95df180697e2f23d9db3c",
+        "edge:d60138eccc395ed084e04288346c279d",
+        "edge:48ad09a8a63a5f9a8eac9eeeb454e393",
+        "edge:4be87a10ef645d039be4b42e407ef45f",
+        "edge:702447cb1baa55dbb8f9e1fff7a1cba2"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::promised::Event>Event"
+    },
+    {
+      "definition_id": "d37",
+      "semantic_class": "relation_predicate",
+      "raw_label": "promised_action",
+      "definition": "Links a promise event (source) to the future action represented as its content (target), with examples of a refund and a driver picking up an item.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "stating I would get my refund",
+        "would send his personal driver to pick up the item"
+      ],
+      "near_miss_distinctions": [
+        "Unlike failure or fulfillment labels, this does not state whether the action was performed."
+      ],
+      "evidence_context_ids": [
+        "edge:8a6671fc61f55c00bf49b86ec7468866",
+        "edge:f58725bc16c95e88a1dfaedba0503904"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::promised_action::Event>Event"
+    },
+    {
+      "definition_id": "d38",
+      "semantic_class": "relation_predicate",
+      "raw_label": "promised_but_not_received",
+      "definition": "Links a promise of payment or refund (source) to the report that the promised value was not received (target).",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "he will send payment thru PayPal.",
+        "I did the work but never got paid.",
+        "I would get my refund",
+        "I never got my refund"
+      ],
+      "near_miss_distinctions": [
+        "The target is nonreceipt of promised value, not merely failure to perform a nonfinancial action."
+      ],
+      "evidence_context_ids": [
+        "edge:4b72258cc8955d01913c5cd3a3cbb849",
+        "edge:4b3d346151ad5d83833617689b1a0a84"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::promised_but_not_received::Event>Event"
+    },
+    {
+      "definition_id": "d39",
+      "semantic_class": "relation_predicate",
+      "raw_label": "promised_check_was_later_received",
+      "definition": "Links a promise to provide a check (source) to the later event of the narrator receiving it (target).",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "She told me I would be receiving a check",
+        "I did receive this check via Fed Ex"
+      ],
+      "near_miss_distinctions": [
+        "The target establishes reported receipt, unlike check nonreceipt or promise-content labels."
+      ],
+      "evidence_context_ids": [
+        "edge:52e45ca6d15350b5825d24781aa366ba"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::promised_check_was_later_received::Event>Event"
+    },
+    {
+      "definition_id": "d40",
+      "semantic_class": "relation_predicate",
+      "raw_label": "promised_content",
+      "definition": "Links a promise event (source) to an event representing its content (target), here a deposit into an account.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "at that time the money would be deposited into my account"
+      ],
+      "near_miss_distinctions": [
+        "The label identifies content, without asserting that the deposit occurred."
+      ],
+      "evidence_context_ids": [
+        "edge:84456e9394da5106bae8229387d3f2aa"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::promised_content::Event>Event"
+    },
+    {
+      "definition_id": "d41",
+      "semantic_class": "relation_predicate",
+      "raw_label": "promised_fix_not_established_before_purchase",
+      "definition": "Links a claimed promise to fix a problem (source) to the purchase event that followed it (target); this context does not establish whether the fix was fulfilled.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "would fix the problem",
+        "scared me into purchasing the webroot subscription"
+      ],
+      "near_miss_distinctions": [
+        "This records the promise-before-purchase sequence, not a demonstrated failure or successful fix."
+      ],
+      "evidence_context_ids": [
+        "edge:53c0b4dfb43156bd8609d49016756ac5"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::promised_fix_not_established_before_purchase::Event>Event"
+    },
+    {
+      "definition_id": "d42",
+      "semantic_class": "relation_predicate",
+      "raw_label": "promised_payment_not_received",
+      "definition": "Links a salary or paycheck promise (source) to a report that the first paycheck was not received (target).",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "I was guaranteed a salary",
+        "I've not received my first paycheck"
+      ],
+      "near_miss_distinctions": [
+        "This is limited in the observed instance to nonreceipt of promised payment."
+      ],
+      "evidence_context_ids": [
+        "edge:92c7af7a46985567911001f6d1495187"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::promised_payment_not_received::Event>Event"
+    },
+    {
+      "definition_id": "d43",
+      "semantic_class": "relation_predicate",
+      "raw_label": "promises action that is not performed",
+      "definition": "Links a promise to perform an action (source) to the report that the action was never performed (target).",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "She said she would send a video when she got home from work.",
+        "She never did."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a content-only relation, this includes reported nonperformance."
+      ],
+      "evidence_context_ids": [
+        "edge:eb204040e00c57359ae91bffdb4517a2"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::promises action that is not performed::Event>Event"
+    },
+    {
+      "definition_id": "d44",
+      "semantic_class": "relation_predicate",
+      "raw_label": "promises that",
+      "definition": "Links a promise communication (source) to the proposition that the recipient will receive specified items (target).",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "They said I would receive a new back brace, (also ankle and knee)."
+      ],
+      "near_miss_distinctions": [
+        "The proposition is promised content, not evidence that the items were received."
+      ],
+      "evidence_context_ids": [
+        "edge:ca00b8c60ae358c296d96a4659114192"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::promises that::Event>Event"
+    },
+    {
+      "definition_id": "d45",
+      "semantic_class": "relation_predicate",
+      "raw_label": "promises the action described by",
+      "definition": "Links a promise (source) to the action described as its content (target), here reimbursement.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "promising reimbursement"
+      ],
+      "near_miss_distinctions": [
+        "This identifies the promised action without indicating whether reimbursement occurred."
+      ],
+      "evidence_context_ids": [
+        "edge:424060bf76fa53399941af1de1de183f"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::promises the action described by::Event>Event"
+    },
+    {
+      "definition_id": "d46",
+      "semantic_class": "relation_predicate",
+      "raw_label": "promises the content of",
+      "definition": "Links a promise event (source) to the event describing what is promised (target), here receipt of tickets within a stated period.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The site promised receipt within 20 minutes."
+      ],
+      "near_miss_distinctions": [
+        "The relation is about promise content, not whether the target event occurred."
+      ],
+      "evidence_context_ids": [
+        "edge:70baf65bacab504b96e2925ea2d35b17"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::promises the content of::Event>Event"
+    },
+    {
+      "definition_id": "d47",
+      "semantic_class": "relation_predicate",
+      "raw_label": "promises the content that tourists will return",
+      "definition": "Links a promise (source) to the promised return of tourists by a specified time (target).",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Promises a time that you'll be back"
+      ],
+      "near_miss_distinctions": [
+        "The target is the promised return proposition, not a report that tourists returned."
+      ],
+      "evidence_context_ids": [
+        "edge:11f364b880d7526f87cec6b1b4306cac"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::promises the content that tourists will return::Event>Event"
+    },
+    {
+      "definition_id": "d48",
+      "semantic_class": "relation_predicate",
+      "raw_label": "promises the proposition that it will pay",
+      "definition": "Links a promise (source) to the proposition that payment will be made (target).",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "They promise $500 per week."
+      ],
+      "near_miss_distinctions": [
+        "The target is the promised payment proposition, not payment receipt or fulfillment."
+      ],
+      "evidence_context_ids": [
+        "edge:9b22df9f9913540b8b46e8548c46a922"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::promises the proposition that it will pay::Event>Event"
+    },
+    {
+      "definition_id": "d49",
+      "semantic_class": "relation_predicate",
+      "raw_label": "promises the proposition that",
+      "definition": "Links a promise communication (source) to the proposition it asserts as a future outcome (target), here receipt of the remainder of a check.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "I would get the remainder of the check."
+      ],
+      "near_miss_distinctions": [
+        "This does not assert that the promised outcome occurred."
+      ],
+      "evidence_context_ids": [
+        "edge:5b863c8967195198acdd51c430298b34"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::promises the proposition that::Event>Event"
+    },
+    {
+      "definition_id": "d50",
+      "semantic_class": "relation_predicate",
+      "raw_label": "promises the shipment described by",
+      "definition": "Links a promise (source) to the shipment event it describes (target), here shipment of a check and decals.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "They would send me and check and the decals"
+      ],
+      "near_miss_distinctions": [
+        "This identifies the promised shipment, not whether its contents arrived."
+      ],
+      "evidence_context_ids": [
+        "edge:217068a9640051de814d85dace2a1253"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::promises the shipment described by::Event>Event"
+    },
+    {
+      "definition_id": "d51",
+      "semantic_class": "relation_predicate",
+      "raw_label": "promises",
+      "definition": "Links a promise or commitment event (source) to the future action or outcome promised (target); observed contents include payment, transfer, return of money, removal, and receipt of funds.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "We will deposit the amount into your bank account or mail a paper check within 1 to 2 business days.",
+        "then I will get you right over to an insurance specialist",
+        "told me they would return money but nothing so far"
+      ],
+      "near_miss_distinctions": [
+        "The broad label conveys promise-to-content and does not consistently encode fulfillment; one instance explicitly reports nonperformance while others state only commitment."
+      ],
+      "evidence_context_ids": [
+        "edge:09ab823a11a852aea470972fb7e2e8fb",
+        "edge:a3f68a8e3db659d399e0d9672dbbe4fa",
+        "edge:e2a8f212c5745f0f8bb60d9d7a582d29",
+        "edge:52c97aba4a275c2d8375621371565eeb",
+        "edge:8482886fc264578f99b22814b6cb7b15",
+        "edge:e6dde2f36f665a20a7637bd2ca112c1d",
+        "edge:0e77e383f54a5397a08790c1c1334356",
+        "edge:dedaacead205586dae84175435adc1c0"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::promises::Event>Event"
+    },
+    {
+      "definition_id": "d52",
+      "semantic_class": "relation_predicate",
+      "raw_label": "promises_future_document_provision",
+      "definition": "Links a promise communication (source) to the future provision of documents (target).",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "He will provide all relevant documents"
+      ],
+      "near_miss_distinctions": [
+        "The label identifies promised provision and does not indicate whether the documents were supplied."
+      ],
+      "evidence_context_ids": [
+        "edge:90f3b7ea31bf5e3086ec59f081d85d64"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::promises_future_document_provision::Event>Event"
+    },
+    {
+      "definition_id": "d53",
+      "semantic_class": "relation_predicate",
+      "raw_label": "promotion is tied to arrival of the offered case",
+      "definition": "Links a promotional action, such as a follow or shoutout (source), to arrival of the offered case (target), which is presented as its timing or condition.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "possibly give our page @casefetish a shoutout when your free case arrives in the mail."
+      ],
+      "near_miss_distinctions": [
+        "This is a conditional or temporal tie, not a promise-fulfillment relation."
+      ],
+      "evidence_context_ids": [
+        "edge:f75951541b1c5aa4932e271952485de0"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::promotion is tied to arrival of the offered case::Event>Event"
+    },
+    {
+      "definition_id": "d54",
+      "semantic_class": "relation_predicate",
+      "raw_label": "prompted a callback to Martin",
+      "definition": "Links the failed deposit event (source) to the narrator's subsequent callback to Martin (target), indicating the former prompted the latter.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "again no money was ever deposited I called back I spoke to Martin"
+      ],
+      "near_miss_distinctions": [
+        "The direction is cause or motivation from the preceding event to the follow-up; it is not merely chronological order."
+      ],
+      "evidence_context_ids": [
+        "edge:6819576b2aab5f70aea6c8b90a523a13"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::prompted a callback to Martin::Event>Event"
+    },
+    {
+      "definition_id": "d55",
+      "semantic_class": "relation_predicate",
+      "raw_label": "prompted a challenge to Jeffery",
+      "definition": "Links information that the check account was not valid (source) to Kris's confrontational challenge to Jeffery about the check (target).",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "the account number isnt even real, looks real but not.",
+        "You fake mutha fucka this check isn't even from a valid chase account."
+      ],
+      "near_miss_distinctions": [
+        "The relation indicates a reported trigger for the challenge, rather than simply that the two events occurred in sequence."
+      ],
+      "evidence_context_ids": [
+        "edge:a3ecea9b1f9155c0957dd38bee018833"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::prompted a challenge to Jeffery::Event>Event"
+    },
+    {
+      "definition_id": "d56",
+      "semantic_class": "relation_predicate",
+      "raw_label": "prompted a check of the claimed rating",
+      "definition": "Links the claim about a company's rating (source) to the reviewer's subsequent check of that rating (target).",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "They claim to have A+ with the Better Business Bureau but if checked on better business bureau website"
+      ],
+      "near_miss_distinctions": [
+        "The target is an investigative check prompted by a claim, not confirmation that the claim is true."
+      ],
+      "evidence_context_ids": [
+        "edge:6e850dac4eac5f26bbfc56eb696b334e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::prompted a check of the claimed rating::Event>Event"
+    },
+    {
+      "definition_id": "d57",
+      "semantic_class": "relation_predicate",
+      "raw_label": "prompted a check of the pictures",
+      "definition": "Links the statement that website pictures were up to date (source) to the narrator's looking at them again (target).",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "They said I could look at the pictures on the website cause they were up to date, I looked again"
+      ],
+      "near_miss_distinctions": [
+        "The target is an inspection prompted by the statement, not a finding about the pictures."
+      ],
+      "evidence_context_ids": [
+        "edge:da06020fd80e5e1b9d9707abc2df95f0"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::prompted a check of the pictures::Event>Event"
+    },
+    {
+      "definition_id": "d58",
+      "semantic_class": "relation_predicate",
+      "raw_label": "prompted a database search",
+      "definition": "Links the information that James named California (source) to the subsequent search for the company in the state database (target).",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "he said California, so I searched for the company name in the online state database"
+      ],
+      "near_miss_distinctions": [
+        "This expresses the reported trigger for a search, not the search result."
+      ],
+      "evidence_context_ids": [
+        "edge:762f080f96e957a3a9ee938a8cfd9c0c"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::prompted a database search::Event>Event"
+    },
+    {
+      "definition_id": "d59",
+      "semantic_class": "relation_predicate",
+      "raw_label": "prompted a follow-up email",
+      "definition": "Links the narrator's expression of interest (source) to the email received afterward (target).",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "After responding with an interest to learn more, you receive an email"
+      ],
+      "near_miss_distinctions": [
+        "The relation captures a preceding event prompting a follow-up communication, not the content or truth of that email."
+      ],
+      "evidence_context_ids": [
+        "edge:af09b905ef995409ba981318a8a8efd2"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::prompted a follow-up email::Event>Event"
+    },
+    {
+      "definition_id": "d60",
+      "semantic_class": "relation_predicate",
+      "raw_label": "prompted a follow-up question",
+      "definition": "Links the narrator's answer of no (source) to the woman's subsequent question (target).",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "I said NO. She then said, “Why are you wasting our time?”"
+      ],
+      "near_miss_distinctions": [
+        "This is a response-trigger relation, not simply a temporal sequence."
+      ],
+      "evidence_context_ids": [
+        "edge:3ffdef571d435b7a8da6a0d3cd91e8f3"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::prompted a follow-up question::Event>Event"
+    },
+    {
+      "definition_id": "d61",
+      "semantic_class": "relation_predicate",
+      "raw_label": "prompted a later refund call",
+      "definition": "Links realizing that a situation was a scam (source) to the narrator's later call to get money back (target).",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Called to get money back after now that realize was a scam"
+      ],
+      "near_miss_distinctions": [
+        "The source is the reason for the call; the label does not establish that a refund resulted."
+      ],
+      "evidence_context_ids": [
+        "edge:c3f98a5f28455831aae737d979b9165a"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::prompted a later refund call::Event>Event"
+    },
+    {
+      "definition_id": "d62",
+      "semantic_class": "relation_predicate",
+      "raw_label": "prompted a question about the arrangement",
+      "definition": "Links being told the job duties (source) to the narrator's subsequent question about why the process was arranged that way (target).",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "They said that my job was going to be receiving packages. Checking them for damages and then resending them out.",
+        "I even asked them why they did it like this."
+      ],
+      "near_miss_distinctions": [
+        "This relates disclosed information to the question it occasioned, not to an answer or resolution."
+      ],
+      "evidence_context_ids": [
+        "edge:815e08f640d959dd9ae505a3a09397c5"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::prompted a question about the arrangement::Event>Event"
+    }
+  ]
+}

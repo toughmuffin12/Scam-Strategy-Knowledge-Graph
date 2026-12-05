@@ -1,0 +1,1354 @@
+{
+  "definitions": [
+    {
+      "definition_id": "event_type::order_placement::",
+      "semantic_class": "event_type",
+      "raw_label": "order_placement",
+      "definition": "An action in which a customer places an order for goods, typically with a business or through its website. The orderer and the goods are the salient participants; the instances do not require that the goods be shipped or received.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Placed an order on July 13, 2018 for the DNA Kit.",
+        "I ordered a quilt from the website."
+      ],
+      "near_miss_distinctions": [
+        "Order placement is the act of placing the order, not processing, shipping, or receiving it."
+      ],
+      "evidence_context_ids": [
+        "event:8524fe82671652d7983d1b522d1cdab3",
+        "event:d081f0121703553e982bcbd116d65517",
+        "event:8a44a83fe963561da9eb1d5e15ea225a",
+        "event:d0fd7b5f57c65f4ab72fa704b96ca3e3",
+        "event:ea6753119ca85b3c8c6c1f5d52db07bd",
+        "event:4d56b9ef8d7f59f0b8ed16aedd1c8287",
+        "event:a2df157f010f5f20a10761f974846f75"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::order_placement::"
+    },
+    {
+      "definition_id": "event_type::order_processing::",
+      "semantic_class": "event_type",
+      "raw_label": "order_processing",
+      "definition": "An action by a business or other responsible party to process an order that has been placed. The example identifies the order as the affected item and the business as the processor, without specifying what processing entails.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "They processed my order."
+      ],
+      "near_miss_distinctions": [
+        "Processing is distinct from placing an order, shipping it, or receiving it."
+      ],
+      "evidence_context_ids": [
+        "event:f0552745a42459e8a64f05711f65da25"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::order_processing::"
+    },
+    {
+      "definition_id": "event_type::order_receipt::",
+      "semantic_class": "event_type",
+      "raw_label": "order_receipt",
+      "definition": "A customer's receipt of an order, described as receiving the ordered goods. The customer is the recipient and the order or its goods are what is received.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "I have received my order of 4 pairs of Okley sunglasses."
+      ],
+      "near_miss_distinctions": [
+        "Receipt concerns the customer's getting the order, not the seller's shipment of it."
+      ],
+      "evidence_context_ids": [
+        "event:e117942823bb57b7a08b53c7fa6acfec"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::order_receipt::"
+    },
+    {
+      "definition_id": "event_type::order_shipment::",
+      "semantic_class": "event_type",
+      "raw_label": "order_shipment",
+      "definition": "The shipment or non-shipment of an order by a business. The business is the prospective shipper and the order is the item to be shipped; the observed instance specifically reports that shipment did not occur.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The business never shipped the Havaianas I ordered.",
+        "Still, no order shipped."
+      ],
+      "near_miss_distinctions": [
+        "Shipment is distinct from order processing, package receipt, and order placement; the label can describe a reported failure to ship."
+      ],
+      "evidence_context_ids": [
+        "event:0b1ed12e4b4b5d788302cdb6890477f3"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::order_shipment::"
+    },
+    {
+      "definition_id": "event_type::order_status::",
+      "semantic_class": "event_type",
+      "raw_label": "order_status",
+      "definition": "A stated or displayed condition of an order, such as pending or still processing. The status is about the order; the evidence may be a person reporting it or an account displaying it.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "He said it was pending.",
+        "The account says it is still processing."
+      ],
+      "near_miss_distinctions": [
+        "A status is the reported condition itself, not necessarily a communication event, status inquiry, or verified fulfillment event."
+      ],
+      "evidence_context_ids": [
+        "event:0c6df5e8fc725edfbcce0e39882a2247",
+        "event:28c50b17613753febb90fcd764e9693f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::order_status::"
+    },
+    {
+      "definition_id": "event_type::order_status_claim::",
+      "semantic_class": "event_type",
+      "raw_label": "order_status_claim",
+      "definition": "A communication in which a speaker asserts a status for an order. The speaker is the source of the claim and the order is what the asserted status concerns; the claim need not be independently verified.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "They told me that my order was processed and out for delivery."
+      ],
+      "near_miss_distinctions": [
+        "Unlike order_status, this label foregrounds an attributed assertion rather than the status as a displayed or otherwise reported condition."
+      ],
+      "evidence_context_ids": [
+        "event:1e03c7e365c0598d8e33865fb852f84e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::order_status_claim::"
+    },
+    {
+      "definition_id": "event_type::order_status_communication::",
+      "semantic_class": "event_type",
+      "raw_label": "order_status_communication",
+      "definition": "A message associated with an order that communicates its status, such as being on the way, and may provide tracking guidance. The sender or message source communicates to an intended recipient about the order.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Your order is on the way. Track your shipment to see the delivery status."
+      ],
+      "near_miss_distinctions": [
+        "Distinct from a status claim attributed to a speaker in conversation and from a customer's request for status information."
+      ],
+      "evidence_context_ids": [
+        "event:9c614c3d66365ba5917a8b8c9bde589d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::order_status_communication::"
+    },
+    {
+      "definition_id": "event_type::order_status_requested::",
+      "semantic_class": "event_type",
+      "raw_label": "order_status_requested",
+      "definition": "A request for information about the status of one or more orders, here made through inquiries by email. The requester seeks information from an implied recipient who can provide it.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Emails inquiring on the status of my orders."
+      ],
+      "near_miss_distinctions": [
+        "This is a request for status information, not the status itself or a communication that supplies status."
+      ],
+      "evidence_context_ids": [
+        "event:b79df418c7fd54e8acb358932cd65776"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::order_status_requested::"
+    },
+    {
+      "definition_id": "event_type::order_submission::",
+      "semantic_class": "event_type",
+      "raw_label": "order_submission",
+      "definition": "An action of submitting an order purchase, following a link in the observed instance. The customer submits the purchase/order; the example distinguishes this from a later payment.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "I had gone through the shipping link and submitted the order purchase."
+      ],
+      "near_miss_distinctions": [
+        "Submission is the act of sending the order, not the later payment or the broader fact of having placed an order."
+      ],
+      "evidence_context_ids": [
+        "event:e39ed80b26955ea79e3cf4de1fe46103"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::order_submission::"
+    },
+    {
+      "definition_id": "event_type::order_tracking_state::",
+      "semantic_class": "event_type",
+      "raw_label": "order_tracking_state",
+      "definition": "A condition describing whether an order can be tracked. The order is the item whose trackability is at issue; the observed state is that it is not trackable.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "My order #15768 is not even trackable."
+      ],
+      "near_miss_distinctions": [
+        "This describes trackability of the order, rather than an action of tracking a package or a shipment's progress."
+      ],
+      "evidence_context_ids": [
+        "event:2987936b744458b0b4fed9c9837afade"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::order_tracking_state::"
+    },
+    {
+      "definition_id": "event_type::order_update_sending::",
+      "semantic_class": "event_type",
+      "raw_label": "order_update_sending",
+      "definition": "Sending or promised sending of email or text updates concerning an order. The sender provides updates to the customer about the order; the instance reports that promised email updates were not received.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Email and text updates on my order; have received no emails about it."
+      ],
+      "near_miss_distinctions": [
+        "Distinct from a single status communication: this label concerns sending ongoing or multiple updates, and the example includes an unmet expectation."
+      ],
+      "evidence_context_ids": [
+        "event:2e14d9c4dd9a501193f180969f870c04"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::order_update_sending::"
+    },
+    {
+      "definition_id": "event_type::order_volume::",
+      "semantic_class": "event_type",
+      "raw_label": "order_volume",
+      "definition": "A proposition that a seller or business has many orders, presented in the instance as that seller's explanation. It concerns the quantity or volume of orders, not a specific order's placement or fulfillment.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "She had many orders."
+      ],
+      "near_miss_distinctions": [
+        "Distinct from placing an individual order; the example is a reported proposition about aggregate order volume."
+      ],
+      "evidence_context_ids": [
+        "event:0481d13b8ac15f0795cf25595d52d116"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::order_volume::"
+    },
+    {
+      "definition_id": "event_type::ordering::",
+      "semantic_class": "event_type",
+      "raw_label": "ordering",
+      "definition": "Ordering or the occurrence or non-occurrence of ordering goods from a company. The observed examples include an order placed for a product and a statement that supplies were never ordered; the label does not consistently specify whether the event occurred.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "I click the link and place my order.",
+        "Supplies were never ordered from Datamax."
+      ],
+      "near_miss_distinctions": [
+        "The instances are less specifically framed than order_placement and include a negated order, so do not infer a completed purchase in every case."
+      ],
+      "evidence_context_ids": [
+        "event:7f81b73775cd50c993dff0128827a5eb",
+        "event:9cabdea6d63d5f4bba057d02eeeb90cb",
+        "event:cc9584ea20f0533f9f6ae58b83f67315"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::ordering::"
+    },
+    {
+      "definition_id": "event_type::ordering_practice::",
+      "semantic_class": "event_type",
+      "raw_label": "ordering_practice",
+      "definition": "A described habitual or organizational practice governing where or how orders are placed. The observed practice is that an office orders through the company that services its machines.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "We only order through the company that services our machines."
+      ],
+      "near_miss_distinctions": [
+        "Unlike an individual ordering event, this describes a recurring policy or practice."
+      ],
+      "evidence_context_ids": [
+        "event:f5631c369c345b298c60b026c772aae0"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::ordering_practice::"
+    },
+    {
+      "definition_id": "event_type::ordering_replacement_payment_card::",
+      "semantic_class": "event_type",
+      "raw_label": "ordering_replacement_payment_card",
+      "definition": "An intended or required action of ordering a replacement payment card. The person is the prospective orderer and the replacement card is the object; the example does not establish that the order was completed.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Now I have to order a new pay card."
+      ],
+      "near_miss_distinctions": [
+        "This label concerns the contemplated replacement-card order, not a completed order placement or the issuance/receipt of a card."
+      ],
+      "evidence_context_ids": [
+        "event:170011cc46245e78a7fe5cc543f0b51a"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::ordering_replacement_payment_card::"
+    },
+    {
+      "definition_id": "event_type::organization_and_phone_research::",
+      "semantic_class": "event_type",
+      "raw_label": "organization_and_phone_research",
+      "definition": "Investigation or reporting of findings about an organization's web/address information and associated phone numbers, including scam-alert results. The investigator seeks or reports information about the organization and its contact details.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "There is also no website or valid address on S&P group and the listed phone number has many scam alerts."
+      ],
+      "near_miss_distinctions": [
+        "The instance reports research findings and warning indicators, not a confirmed determination about the organization's identity or conduct."
+      ],
+      "evidence_context_ids": [
+        "event:0e0e24ce3e5359f596f24d7a7c9ca807"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::organization_and_phone_research::"
+    },
+    {
+      "definition_id": "event_type::organizational_confirmation::",
+      "semantic_class": "event_type",
+      "raw_label": "organizational_confirmation",
+      "definition": "An organization affirming information about its own operations or contact practices. The organization is the source of confirmation and the narrator or another inquirer is the recipient; the example concerns call-center location and whether unsolicited calls are made.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "They confirmed they have no call centers outside of the US, and that they do not call people unless asked to do so."
+      ],
+      "near_miss_distinctions": [
+        "Distinct from a general organizational identity claim: this is a confirmation of specific organizational facts or practices."
+      ],
+      "evidence_context_ids": [
+        "event:7c3ce5924ceb5592afcfffc1fd5c9df0"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::organizational_confirmation::"
+    },
+    {
+      "definition_id": "event_type::organizational_goal::",
+      "semantic_class": "event_type",
+      "raw_label": "organizational_goal",
+      "definition": "A stated objective that an organization aims to achieve or maintain. The organization is the goal holder; the example states a goal of maintaining capacity, competence, and flexibility to meet client needs.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Our goal is to always have the capacity, competence and flexibility to meet our clients' needs."
+      ],
+      "near_miss_distinctions": [
+        "A stated goal is not evidence that the organization has achieved it."
+      ],
+      "evidence_context_ids": [
+        "event:a5a9e74c64bd5914930ef8d34e52976e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::organizational_goal::"
+    },
+    {
+      "definition_id": "event_type::organizational_identity_claim::",
+      "semantic_class": "event_type",
+      "raw_label": "organizational_identity_claim",
+      "definition": "A characterization or assertion of what kind of organization an entity is. The claimant or speaker attributes an organizational identity; the example describes an organization as a nonprofit recruitment firm.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Webstore jobs.org a nonprofit recruitment firm."
+      ],
+      "near_miss_distinctions": [
+        "The label records an identity characterization, not independent verification of the organization's legal status or activities."
+      ],
+      "evidence_context_ids": [
+        "event:cfa38f0b3561589c9215f9120ab2560c"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::organizational_identity_claim::"
+    },
+    {
+      "definition_id": "event_type::organizational_purpose::",
+      "semantic_class": "event_type",
+      "raw_label": "organizational_purpose",
+      "definition": "A description of the purpose or mission an organization is dedicated to serving. The organization is the entity whose purpose is stated; the example describes youth development for girls and teens.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A youth organization dedicated to helping young girls and maturing teens develop into womanhood."
+      ],
+      "near_miss_distinctions": [
+        "Purpose describes an organization's stated mission, rather than a specific objective, completed activity, or demonstrated outcome."
+      ],
+      "evidence_context_ids": [
+        "event:ef4a9256b25d5091a9605b18e8ce77f1"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::organizational_purpose::"
+    },
+    {
+      "definition_id": "event_type::origin_belief::",
+      "semantic_class": "event_type",
+      "raw_label": "origin_belief",
+      "definition": "A person's belief or characterization about the geographic origin of another person or group. The narrator is the believer and the callers are the people attributed an origin; the instance is explicitly an impression, not an established fact.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Obviously from India."
+      ],
+      "near_miss_distinctions": [
+        "This records a belief about origin, not verified nationality, residence, or origin."
+      ],
+      "evidence_context_ids": [
+        "event:5f460641df3b521cb4fb0713f7b85838"
+      ],
+      "uncertainty": "high",
+      "context_key": "event_type::origin_belief::"
+    },
+    {
+      "definition_id": "event_type::other_customers_nonreceipt::",
+      "semantic_class": "event_type",
+      "raw_label": "other_customers_nonreceipt",
+      "definition": "A report that customers other than the narrator did not receive goods they had ordered or paid for. The customers are the affected recipients and the goods are what reportedly failed to arrive; the instance is hearsay from social-media stories, not independently verified.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "They ordered Halloween costumes from this company and never received the items they paid for."
+      ],
+      "near_miss_distinctions": [
+        "Distinct from the narrator's own nonreceipt; the label specifically concerns other customers and reported accounts."
+      ],
+      "evidence_context_ids": [
+        "event:6293b57a17f95dd5b06a0d4577d3e92c"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::other_customers_nonreceipt::"
+    },
+    {
+      "definition_id": "event_type::other_customers_orders::",
+      "semantic_class": "event_type",
+      "raw_label": "other_customers_orders",
+      "definition": "A report that people other than the narrator placed orders with a company. The other customers are the orderers, and the goods are the objects ordered; the example is part of reported social-media stories.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "They ordered Halloween costumes from this company."
+      ],
+      "near_miss_distinctions": [
+        "This concerns other customers' ordering, not the narrator's order or the subsequent receipt/nonreceipt of goods."
+      ],
+      "evidence_context_ids": [
+        "event:07ded0559ec158d896f78cfea0136094"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::other_customers_orders::"
+    },
+    {
+      "definition_id": "event_type::other_review_removal::",
+      "semantic_class": "event_type",
+      "raw_label": "other_review_removal",
+      "definition": "A report that a negative review written by someone other than the narrator was taken down. The review is the affected item and the party responsible for taking it down is unspecified.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "I noticed that they had also taken down another negative review by someone else."
+      ],
+      "near_miss_distinctions": [
+        "The instance concerns another person's review, not the narrator's own review; the responsible actor and reason are not established."
+      ],
+      "evidence_context_ids": [
+        "event:52cdfeb5965d5e18b4786c2ec0f5a222"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::other_review_removal::"
+    },
+    {
+      "definition_id": "event_type::out_of_pocket_expense::",
+      "semantic_class": "event_type",
+      "raw_label": "out_of_pocket_expense",
+      "definition": "A statement about whether a person personally paid money for an expense. The person is the prospective payer and the expense is the relevant cost; the instance asserts that no money came from the narrator's pocket.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "No money came out of pocket."
+      ],
+      "near_miss_distinctions": [
+        "This concerns personal payment or expenditure, not necessarily whether some other party paid or whether an expense existed."
+      ],
+      "evidence_context_ids": [
+        "event:359fc877a1f25a0bb3d7adff672aa1ec"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::out_of_pocket_expense::"
+    },
+    {
+      "definition_id": "event_type::outfitting::",
+      "semantic_class": "event_type",
+      "raw_label": "outfitting",
+      "definition": "The act or intended purpose of equipping or furnishing a place, here an office. The office is the place to be outfitted; the example gives a proposed purchase's purpose and does not establish completion.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "To outfit my office."
+      ],
+      "near_miss_distinctions": [
+        "The label concerns furnishing or equipping a place, not necessarily a completed purchase or installation."
+      ],
+      "evidence_context_ids": [
+        "event:d410ebfe880650beba27e726623846ef"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::outfitting::"
+    },
+    {
+      "definition_id": "event_type::outgoing_call::",
+      "semantic_class": "event_type",
+      "raw_label": "outgoing_call",
+      "definition": "A call initiated by the narrator to another party or a supplied phone number. The narrator is the caller and the number or contacted party is the call target. One instance is an explicit call; the other describes calls Ben stopped receiving or answering.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "I called the number they provided with the file number.",
+        "Ben Stewart suddenly stopped receiving my calls."
+      ],
+      "near_miss_distinctions": [
+        "The label concerns calls made by the narrator, not incoming calls; the second example is phrased retrospectively and leaves the exact call circumstances implicit."
+      ],
+      "evidence_context_ids": [
+        "event:4b258a5f49c854e19c85ea53e9766fa6",
+        "event:a7f858b56282543fa8dfb52eed1369df"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::outgoing_call::"
+    },
+    {
+      "definition_id": "event_type::outgoing_email::",
+      "semantic_class": "event_type",
+      "raw_label": "outgoing_email",
+      "definition": "An email sent by the narrator to another party. The narrator is the sender and the recipient is the target; the instance indicates the recipient stopped returning the emails.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Returning my emails."
+      ],
+      "near_miss_distinctions": [
+        "This is an outgoing message, not an incoming email or a reply; the evidence implies earlier sending but gives little detail about the messages."
+      ],
+      "evidence_context_ids": [
+        "event:365c517cc1cb5078afef38cce64b1217"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::outgoing_email::"
+    },
+    {
+      "definition_id": "event_type::outgoing_phone_call::",
+      "semantic_class": "event_type",
+      "raw_label": "outgoing_phone_call",
+      "definition": "A phone call initiated by the narrator to a company or phone number. The narrator is the caller and the company or number is the target.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "I got the electric power company off Google and called.",
+        "In calling the number."
+      ],
+      "near_miss_distinctions": [
+        "The label specifically identifies a phone call; it is narrower than outgoing_call only in making the phone medium explicit."
+      ],
+      "evidence_context_ids": [
+        "event:19c59402fc5b502985b6de95146da22e",
+        "event:6db51d9699e25196ba1e149c4a4bf6f8"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::outgoing_phone_call::"
+    },
+    {
+      "definition_id": "event_type::outreach::",
+      "semantic_class": "event_type",
+      "raw_label": "outreach",
+      "definition": "An instance of one party initiating contact with another, here an unidentified person claiming to represent a logistics company contacting the narrator through Indeed.com. The initiator is the contact source and the narrator is the recipient.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Someone claiming to be a representative of Wise Key logistics company reached out to me through Indeed.com."
+      ],
+      "near_miss_distinctions": [
+        "The label does not establish the contactor's claimed identity or the truth of the representation."
+      ],
+      "evidence_context_ids": [
+        "event:cc96fffc3e8a55639de99520d6876c80"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::outreach::"
+    },
+    {
+      "definition_id": "event_type::overcharge_claim::",
+      "semantic_class": "event_type",
+      "raw_label": "overcharge_claim",
+      "definition": "An assertion that a person was charged excessively or overcharged for a service or transaction. The claimant or speaker makes the allegation about a charge affecting the narrator; the examples do not independently establish an overcharge or payment.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "I was gauged 4,450% on a service.",
+        "They then claimed they overcharged me."
+      ],
+      "near_miss_distinctions": [
+        "This concerns an alleged excessive charge, not necessarily an actual completed payment or a claim of having paid too much in total."
+      ],
+      "evidence_context_ids": [
+        "event:5c04acfa65495072b07f02a8423b07a5",
+        "event:0195f989a10457d199c2e7d76a1ba860"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::overcharge_claim::"
+    },
+    {
+      "definition_id": "event_type::overpayment_claim::",
+      "semantic_class": "event_type",
+      "raw_label": "overpayment_claim",
+      "definition": "A reported assertion that the narrator paid or credited too much to an account. The speaker or recorded message is the source of the claim and the narrator is the alleged overpayer; the proposition is not independently established.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The recorded message said I overpaid my Microsoft account."
+      ],
+      "near_miss_distinctions": [
+        "Overpayment concerns an alleged excess amount paid or credited; it is distinct from an allegation that a seller charged an excessive price."
+      ],
+      "evidence_context_ids": [
+        "event:3fd0206ba5cc5ffa91e9e9f6dbc44faa"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::overpayment_claim::"
+    },
+    {
+      "definition_id": "event_type::overpayment_claim_communication::",
+      "semantic_class": "event_type",
+      "raw_label": "overpayment_claim_communication",
+      "definition": "A communication conveying a purported explanation that money was paid to the narrator by mistake and that some portion belonged to the sender or others. The purported agent is the speaker and the narrator is the recipient; the account is presented as a claim, not verified fact.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The supposed agent claimed the company accidentally paid me all of the money ($1,420), and that only $300 was supposed to be mine."
+      ],
+      "near_miss_distinctions": [
+        "This label foregrounds the communication of a detailed money-allocation claim, rather than the alleged overpayment proposition alone."
+      ],
+      "evidence_context_ids": [
+        "event:23a315dbf03c57749d6a131118b95c67"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::overpayment_claim_communication::"
+    },
+    {
+      "definition_id": "event_type::overpayment_proposition::",
+      "semantic_class": "event_type",
+      "raw_label": "overpayment_proposition",
+      "definition": "The content of a proposition that money was sent to the narrator accidentally and that only part of it was theirs, with the remainder attributed to other parties. The instance records an allegation communicated by a purported agent, not an established financial event.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The company accidentally paid me all of the money (1420), and only 300 was supposed to be mine."
+      ],
+      "near_miss_distinctions": [
+        "The proposition is the alleged content; overpayment_claim_communication foregrounds the act of conveying that content."
+      ],
+      "evidence_context_ids": [
+        "event:2eccb8a5fa2e59539d5f6bd2b4307326"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::overpayment_proposition::"
+    },
+    {
+      "definition_id": "event_type::owing_money::",
+      "semantic_class": "event_type",
+      "raw_label": "owing_money",
+      "definition": "A claim or communicated proposition that a person owes money. The person is the alleged debtor and another party is the implied creditor; the example does not establish the debt as true.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Owed money."
+      ],
+      "near_miss_distinctions": [
+        "The evidence presents an asserted debt, not verified liability or proof that payment was due."
+      ],
+      "evidence_context_ids": [
+        "event:91a3ac485fe6534f9a57ac4b4c609517"
+      ],
+      "uncertainty": "high",
+      "context_key": "event_type::owing_money::"
+    },
+    {
+      "definition_id": "event_type::ownership proposition",
+      "semantic_class": "event_type",
+      "raw_label": "ownership proposition",
+      "definition": "A proposition identifying a person as the owner of a company. The identified person is asserted to hold ownership and the company is the owned entity; the example reports the narrator's identification without further verification.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The owner is Steve Dufour."
+      ],
+      "near_miss_distinctions": [
+        "Unlike ownership_claim, this instance states an ownership proposition directly without explicitly framing it as someone else's claim."
+      ],
+      "evidence_context_ids": [
+        "event:dcf1011c0bd05d14a4afe53e33e25fe6"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::ownership proposition::"
+    },
+    {
+      "definition_id": "event_type::ownership::",
+      "semantic_class": "event_type",
+      "raw_label": "ownership",
+      "definition": "A speaker's statement that they own a business. The speaker identifies themself as owner and the business as the owned entity; the instance is a self-assertion.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "I am the owner of Sunnyside Swimwear."
+      ],
+      "near_miss_distinctions": [
+        "The evidence is a direct self-statement, unlike a third-party ownership claim; it does not independently verify the ownership."
+      ],
+      "evidence_context_ids": [
+        "event:6b0830c5108150b28ff2367d18a5b012"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::ownership::"
+    },
+    {
+      "definition_id": "event_type::ownership_claim::",
+      "semantic_class": "event_type",
+      "raw_label": "ownership_claim",
+      "definition": "An assertion or report that a person or party owns an entity or item, including an animal, company, or website. The claimed owner is attributed ownership of the target; the instances vary in attribution and do not uniformly establish whether the claim is verified.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The owner was Valery Hunter.",
+        "He told me that he owned a generator company in Jacksonville, NC.",
+        "These same guy owns [the named websites]."
+      ],
+      "near_miss_distinctions": [
+        "Distinct from confirmed ownership: several examples explicitly report another person's assertion, while one states an ownership relationship without clear verification context."
+      ],
+      "evidence_context_ids": [
+        "event:9d939e7a1f655d818c1730234985d7d6",
+        "event:a1c301c849dd5a6a99baded70a9d6ca2",
+        "event:ad277cad7cc355a0bbcd47e3b6f3135f",
+        "event:e5fae407b7cd5e089db9cc3198a72b71"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::ownership_claim::"
+    },
+    {
+      "definition_id": "event_type::ownership_structure::",
+      "semantic_class": "event_type",
+      "raw_label": "ownership_structure",
+      "definition": "A description of the organizational or familial form of a company's ownership. The instance characterizes the company as family owned; it does not specify individual owners or shares.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "This is a family owned company."
+      ],
+      "near_miss_distinctions": [
+        "This describes a type of ownership arrangement, not the identity of a particular owner."
+      ],
+      "evidence_context_ids": [
+        "event:49473fae2f015394845688982681d5bf"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::ownership_structure::"
+    },
+    {
+      "definition_id": "event_type::package_confirmation::",
+      "semantic_class": "event_type",
+      "raw_label": "package_confirmation",
+      "definition": "An act of confirming a package, described as a manager's step after receiving pictures. The manager is the prospective confirmer and the package is what is confirmed; the example describes a recurring workflow rather than a specific verified completion.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "He would then confirm the package."
+      ],
+      "near_miss_distinctions": [
+        "The evidence does not clarify what package confirmation entails, so it should not be equated with receipt, inspection, or shipment."
+      ],
+      "evidence_context_ids": [
+        "event:2aa6f1ec133a52ac9f613cafff2aff34"
+      ],
+      "uncertainty": "high",
+      "context_key": "event_type::package_confirmation::"
+    },
+    {
+      "definition_id": "event_type::package_inspection::",
+      "semantic_class": "event_type",
+      "raw_label": "package_inspection",
+      "definition": "Examination or inspection of a package, including its external markings or documentation. One instance concerns reporting package and packing-slip details; another describes a work task inspecting packages before shipment. The inspector examines packages or their associated information.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The work group had me inspecting packages that were being shipped to companies or people.",
+        "The return address did not have a company name but did have an address and phone number."
+      ],
+      "near_miss_distinctions": [
+        "The examples range from an explicit work inspection to reporting observations of packaging and paperwork; they do not establish that every observation involved opening the package."
+      ],
+      "evidence_context_ids": [
+        "event:5fd4d259b9ae52bf834f6bca1f64038d",
+        "event:0e32857ffa7c5104828ce8f3bc790723"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::package_inspection::"
+    },
+    {
+      "definition_id": "event_type::package_loss::",
+      "semantic_class": "event_type",
+      "raw_label": "package_loss",
+      "definition": "A described or intended outcome in which packages go missing, here presented as the purpose associated with using an employee as a middleman. The packages are the affected items; the instance does not establish that any package was actually lost.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "They are used as a middleman for the packages to get lost somewhere."
+      ],
+      "near_miss_distinctions": [
+        "This is a stated possibility or alleged purpose, not a confirmed loss event."
+      ],
+      "evidence_context_ids": [
+        "event:8c4440fe92a8588eb2de80206c71471f"
+      ],
+      "uncertainty": "high",
+      "context_key": "event_type::package_loss::"
+    },
+    {
+      "definition_id": "event_type::package_receipt::",
+      "semantic_class": "event_type",
+      "raw_label": "package_receipt",
+      "definition": "A person receives one or more packages, often by mail and sometimes as part of a work or reshipping arrangement. The person is the recipient and the package is the received item; the examples do not imply that claimed package contents are verified.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "I received packages in the mail.",
+        "I received several packages from the company.",
+        "I received the FedEx envelope."
+      ],
+      "near_miss_distinctions": [
+        "Receipt is the recipient's acquisition of a package, distinct from its shipment by a sender or later forwarding by the recipient."
+      ],
+      "evidence_context_ids": [
+        "event:84a2f9f6aff7503baa11fc77d6508100",
+        "event:c01e80538ec5514ea2815ae84ef30ce0",
+        "event:f787280a64c3555896ea3c416daceeb9",
+        "event:ddab6cd3c1ec5a0e9f24c13e32720461",
+        "event:8a4b0a71ebdd554181646435a3d971c5",
+        "event:ba19c3855a1c5a3db96cc27c2716cb85"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::package_receipt::"
+    },
+    {
+      "definition_id": "event_type::package_shipment::",
+      "semantic_class": "event_type",
+      "raw_label": "package_shipment",
+      "definition": "The sending or dispatch of a package, here occurring after the package has been relabeled. The shipper or process sends the package onward to an unspecified destination.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "And then it is shipped out."
+      ],
+      "near_miss_distinctions": [
+        "Shipment is the dispatch of the package, not its receipt or relabeling."
+      ],
+      "evidence_context_ids": [
+        "event:7fb42addd8dc5933be41b1edcc88b432"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::package_shipment::"
+    },
+    {
+      "definition_id": "event_type::package_tracking::",
+      "semantic_class": "event_type",
+      "raw_label": "package_tracking",
+      "definition": "An action of checking a package's tracking information, here through the seller's website. The narrator is the person tracking and the package is the item whose progress is checked.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Tracked the package online through their website."
+      ],
+      "near_miss_distinctions": [
+        "This is an action of tracking a package, distinct from an order's trackability state or a delivery-status message."
+      ],
+      "evidence_context_ids": [
+        "event:ec2b39b30fde5405b2df11c35d720bec"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::package_tracking::"
+    },
+    {
+      "definition_id": "event_type::packaging_valuation::",
+      "semantic_class": "event_type",
+      "raw_label": "packaging_valuation",
+      "definition": "A claim that products are assigned or marked with a high value on their packaging. The product or package bears the stated valuation; the instance reports the narrator's assertion without specifying the valuation method.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Marked at a high value on the packaging."
+      ],
+      "near_miss_distinctions": [
+        "This concerns a value indicated on packaging, not necessarily the product's actual market value or an amount paid."
+      ],
+      "evidence_context_ids": [
+        "event:32b46f1bfc33582d80673b708def4e56"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::packaging_valuation::"
+    },
+    {
+      "definition_id": "event_type::packet_arrival::",
+      "semantic_class": "event_type",
+      "raw_label": "packet_arrival",
+      "definition": "A forecast or message that a packet will arrive by mail. The packet is the expected item and the recipient is the implied destination; the example describes an anticipated future arrival, not a confirmed arrival.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Expect a packet in the mail with directions on what to do."
+      ],
+      "near_miss_distinctions": [
+        "Distinguished from packet_receipt: the instance predicts arrival rather than reporting that the packet was received."
+      ],
+      "evidence_context_ids": [
+        "event:fe2b1cf976dc5458b2f74ddf76af491f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::packet_arrival::"
+    },
+    {
+      "definition_id": "event_type::packet_contents::",
+      "semantic_class": "event_type",
+      "raw_label": "packet_contents",
+      "definition": "A description of what a packet contains. The packet is the container and the stated contents are an item or items; the example identifies a check and its amount.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Enclosed was a check for 1500 dollars."
+      ],
+      "near_miss_distinctions": [
+        "This describes contents, not the act of receiving or opening the packet."
+      ],
+      "evidence_context_ids": [
+        "event:634fe312b62b5940858b00c11cdbd1cc"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::packet_contents::"
+    },
+    {
+      "definition_id": "event_type::packet_receipt::",
+      "semantic_class": "event_type",
+      "raw_label": "packet_receipt",
+      "definition": "A person's receipt of a packet. The person is the recipient and the packet is the received item; the example reports receiving it without specifying further handling.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Until I got the packet."
+      ],
+      "near_miss_distinctions": [
+        "Receipt is distinct from the packet's contents and from a forecast that it will arrive."
+      ],
+      "evidence_context_ids": [
+        "event:0de41817284657f3887db223cef39e67"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::packet_receipt::"
+    },
+    {
+      "definition_id": "event_type::page_appearance::",
+      "semantic_class": "event_type",
+      "raw_label": "page_appearance",
+      "definition": "The appearance or popping up of a webpage on a user's computer. The page is what appears and the computer or display is the location; the example describes a page appearing during an incident.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Normally if a website pops up like this."
+      ],
+      "near_miss_distinctions": [
+        "This concerns a page appearing unexpectedly, not a user deliberately visiting a page or a page's contents being displayed after navigation."
+      ],
+      "evidence_context_ids": [
+        "event:166716dc850554c5a918e3d2f7a5157d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::page_appearance::"
+    },
+    {
+      "definition_id": "event_type::page_display::",
+      "semantic_class": "event_type",
+      "raw_label": "page_display",
+      "definition": "A webpage being presented or encountered as the result of following a link or entering a web address. The page is the displayed content and the user is the viewer; the instances include a page reached through a link and a page that appeared after typing an address.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The link led me to a web page full of fake folders.",
+        "I typed in webstorejobs.org and this site appeared."
+      ],
+      "near_miss_distinctions": [
+        "Unlike page_appearance, the examples connect the displayed page to user navigation or entry of an address; the label does not itself confirm the page's authenticity."
+      ],
+      "evidence_context_ids": [
+        "event:cdb64b9681d55c49992f5257c5756aa4",
+        "event:a23ff356e940570dbd0b5c97960f55e5"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::page_display::"
+    },
+    {
+      "definition_id": "event_type::page_unavailable::",
+      "semantic_class": "event_type",
+      "raw_label": "page_unavailable",
+      "definition": "A webpage or destination page being unavailable when a user attempts to access it. The page is the inaccessible target; the example reports a not-found result after clicking an order.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "When I click on my order it brings me to a page that is no longer found."
+      ],
+      "near_miss_distinctions": [
+        "This concerns failure to access a page, not the disappearance of an order or the inability to track a shipment."
+      ],
+      "evidence_context_ids": [
+        "event:62969528d8405f30899e91fdd24d980d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::page_unavailable::"
+    },
+    {
+      "definition_id": "event_type::page_visit::",
+      "semantic_class": "event_type",
+      "raw_label": "page_visit",
+      "definition": "A person navigates to or visits a webpage, here a company's Facebook page, to look for information about others' shipping experiences. The narrator is the visitor and the page is the destination.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "I went to their Facebook page to see if anyone else had their shipping take so long."
+      ],
+      "near_miss_distinctions": [
+        "A visit is the user's navigation to a page, distinct from the page's appearance or the content displayed there."
+      ],
+      "evidence_context_ids": [
+        "event:01d2308267f554099276a81646a27015"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::page_visit::"
+    },
+    {
+      "definition_id": "event_type::paid_advice_service::",
+      "semantic_class": "event_type",
+      "raw_label": "paid_advice_service",
+      "definition": "An offer or description of advice provided for a stated fee, here medical and nutritional advice priced by the hour or half hour. The provider offers advice to a client; the example does not prove a particular session occurred.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Provide medical and nutritional advice for $75/hr or $40/half hour."
+      ],
+      "near_miss_distinctions": [
+        "The observed wording can describe an offered service rather than a completed instance of advice being delivered."
+      ],
+      "evidence_context_ids": [
+        "event:72e5221ce8465eafabf799762eccebbf"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::paid_advice_service::"
+    },
+    {
+      "definition_id": "event_type::painting::",
+      "semantic_class": "event_type",
+      "raw_label": "painting",
+      "definition": "Painting work requested for a building or surface, here the exterior of a house. The painter is the prospective actor and the house is the object; the evidence states a request, not completion.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Texted him to paint a 3500+ sf house in Jacksonville TX."
+      ],
+      "near_miss_distinctions": [
+        "The instance records requested work and does not establish that painting took place."
+      ],
+      "evidence_context_ids": [
+        "event:cf41601bce5a5e42b3561efb07032dbf"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::painting::"
+    },
+    {
+      "definition_id": "event_type::parcel_opening::",
+      "semantic_class": "event_type",
+      "raw_label": "parcel_opening",
+      "definition": "An action of opening a parcel after receiving it. The recipient is the person opening it and the parcel is the object; the example says it was opened because it bore the narrator's name.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "As the parcel had my name on it I opened it."
+      ],
+      "near_miss_distinctions": [
+        "Opening is distinct from receiving the parcel and does not itself specify what was found inside."
+      ],
+      "evidence_context_ids": [
+        "event:ba4b33470c7e5edea3b03ca726dde342"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::parcel_opening::"
+    },
+    {
+      "definition_id": "event_type::parcel_receipt::",
+      "semantic_class": "event_type",
+      "raw_label": "parcel_receipt",
+      "definition": "A person's receipt of a parcel, with the example also reporting external information on its packaging and its stated origin. The person is the recipient and the parcel is the received item.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "After 4 weeks I received a parcel from Huanglong China, sent through China Post; it said it was a dress on the package."
+      ],
+      "near_miss_distinctions": [
+        "Receipt does not establish the truth of the parcel's label or its contents, and is distinct from opening the parcel."
+      ],
+      "evidence_context_ids": [
+        "event:591540e9e2fd581e84dadc0ddc6d3b4f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::parcel_receipt::"
+    },
+    {
+      "definition_id": "event_type::parenthood::",
+      "semantic_class": "event_type",
+      "raw_label": "parenthood",
+      "definition": "A statement that a person has a child, here a daughter of a specified age. The person is the parent and the daughter is the child; the instance gives a family relationship rather than an action.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Has 1 daughter age 12."
+      ],
+      "near_miss_distinctions": [
+        "The example asserts a parent-child relationship and does not describe a parenting event or the circumstances of parenthood."
+      ],
+      "evidence_context_ids": [
+        "event:752194eb5f85595d9abbe4607b58e4be"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::parenthood::"
+    },
+    {
+      "definition_id": "event_type::part_order_requirement::",
+      "semantic_class": "event_type",
+      "raw_label": "part_order_requirement",
+      "definition": "A requirement or stated need for a part to be ordered. The part is the item that would need ordering; the instance does not report that the order was actually placed.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Part needed to be ordered."
+      ],
+      "near_miss_distinctions": [
+        "This is a requirement for a future order, not a completed ordering event."
+      ],
+      "evidence_context_ids": [
+        "event:005fcc7cd7ee5083982442d4db787f69"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::part_order_requirement::"
+    },
+    {
+      "definition_id": "event_type::participation_in_arrangement::",
+      "semantic_class": "event_type",
+      "raw_label": "participation_in_arrangement",
+      "definition": "A report that people participated in or carried out an arrangement referred to in surrounding context. The participants are the people said to have done it; the specific steps or arrangement are not identifiable from the instance alone.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "I have friends who did this."
+      ],
+      "near_miss_distinctions": [
+        "The label is underspecified because the instance refers back to an arrangement without describing which actions the friends performed."
+      ],
+      "evidence_context_ids": [
+        "event:2bd9dd0283545c3686f66f79d9ebf92e"
+      ],
+      "uncertainty": "high",
+      "context_key": "event_type::participation_in_arrangement::"
+    },
+    {
+      "definition_id": "event_type::password_change::",
+      "semantic_class": "event_type",
+      "raw_label": "password_change",
+      "definition": "An action of changing one or more passwords, performed by the narrator or the narrator's group. The person or group changes passwords associated with their accounts; the examples report completed changes.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "We changed passwords.",
+        "I have changed all of my passwords."
+      ],
+      "near_miss_distinctions": [
+        "This is a reported completed change, distinct from a claim or suggestion that a password can be changed later."
+      ],
+      "evidence_context_ids": [
+        "event:ac53b049e409573ebfd90fdc709f9ec8",
+        "event:961c393dc88d5d21a2ed03a6f5fb27b9"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::password_change::"
+    },
+    {
+      "definition_id": "event_type::password_change_claim::",
+      "semantic_class": "event_type",
+      "raw_label": "password_change_claim",
+      "definition": "A claim by callers that a password can be canceled and replaced once money is secured in an account. The callers are the source of the claim and the narrator is the person whose password is discussed; the claim is not a report that the change occurred.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "I could cancel password and get a new one once money was secured in account."
+      ],
+      "near_miss_distinctions": [
+        "Unlike password_change, this is an attributed statement about a possible future password change, conditioned on another event."
+      ],
+      "evidence_context_ids": [
+        "event:ba14197c05a2558bb6174ec9493812be"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::password_change_claim::"
+    },
+    {
+      "definition_id": "event_type::password_possession_claim::",
+      "semantic_class": "event_type",
+      "raw_label": "password_possession_claim",
+      "definition": "An assertion by another person that they possess or know the narrator's password. The speaker is the claimant and the narrator's password is the alleged possessed information; the instance does not verify the claim.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "They said they have my password."
+      ],
+      "near_miss_distinctions": [
+        "This is a claim about possession of a password, not an actual password change or verified account access."
+      ],
+      "evidence_context_ids": [
+        "event:7685c247a43f5c4da2fb38c559f6d5f1"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::password_possession_claim::"
+    },
+    {
+      "definition_id": "event_type::past_call_episodes::",
+      "semantic_class": "event_type",
+      "raw_label": "past_call_episodes",
+      "definition": "A recollection of multiple prior episodes in which a caller made several calls within one day. The caller is the initiator and the narrator is the recipient; the instance specifies two recalled occasions.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "On two occasions that I recall, I have received several calls in one day from this caller."
+      ],
+      "near_miss_distinctions": [
+        "This concerns a repeated pattern of past incoming calls, not a single outgoing call or a current call."
+      ],
+      "evidence_context_ids": [
+        "event:84ca7f8d3f7857ad982256c5dfa792c7"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::past_call_episodes::"
+    },
+    {
+      "definition_id": "event_type::pause::",
+      "semantic_class": "event_type",
+      "raw_label": "pause",
+      "definition": "A brief interval of silence or inactivity during an interaction, here between the narrator answering and an automated message beginning. The pause is a temporal gap in the call.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "There was a pause then an automated message."
+      ],
+      "near_miss_distinctions": [
+        "The pause is an interval, not the subsequent automated message or a side conversation."
+      ],
+      "evidence_context_ids": [
+        "event:588567fe8c2f59ee86621e6276d04554"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::pause::"
+    },
+    {
+      "definition_id": "event_type::pause_and_side_conversation::",
+      "semantic_class": "event_type",
+      "raw_label": "pause_and_side_conversation",
+      "definition": "A pause in the primary interaction during which a caller or other participant shuffles and has a side conversation. The speaker or caller temporarily attends to a separate conversation; the example reports an interval of about 30 seconds.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "After 30 seconds or so of shuffling and a side conversation."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a simple pause, the instance includes a side conversation and activity during the interval."
+      ],
+      "evidence_context_ids": [
+        "event:4660e865568051a1bbf99775e1135da7"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::pause_and_side_conversation::"
+    },
+    {
+      "definition_id": "event_type::paving::",
+      "semantic_class": "event_type",
+      "raw_label": "paving",
+      "definition": "Paving work performed on a surface, here the household driveway. The work concerns paving that driveway; the example indicates the work was done and gives a cost.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "To pave our driveway.",
+        "Cost $32000 for shitty driveway."
+      ],
+      "near_miss_distinctions": [
+        "Paving is the physical work on the driveway, distinct from a request or estimate for work that has not occurred."
+      ],
+      "evidence_context_ids": [
+        "event:7937e8e7a1795fe9b8510045b9d496d4"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::paving::"
+    },
+    {
+      "definition_id": "event_type::pay_assessment::",
+      "semantic_class": "event_type",
+      "raw_label": "pay_assessment",
+      "definition": "An evaluation or comparison of pay rates, considering local starting wages and whether a stated offer is reasonable. The speaker assesses the compensation for a job or opportunity; the example presents a judgment rather than a payment event.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Jobs of this type in my area go for $10-$14 per hour to start. Wendy's offer of $16-$17 was reasonable. $25 is not."
+      ],
+      "near_miss_distinctions": [
+        "Distinct from pay_claim, which reports a stated pay range, and from actual payment of wages."
+      ],
+      "evidence_context_ids": [
+        "event:f8515cb0abac5e259194b548cf9ffa55"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::pay_assessment::"
+    },
+    {
+      "definition_id": "event_type::pay_claim::",
+      "semantic_class": "event_type",
+      "raw_label": "pay_claim",
+      "definition": "A statement or message asserting a pay rate or range for an opportunity. The claimant or message is the source and the prospective worker is the implied recipient; the examples state hourly pay of $17 to $32 without establishing that such pay was received.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Hourly pay ranges from $17-$32 an hour."
+      ],
+      "near_miss_distinctions": [
+        "A pay claim is an asserted compensation range, not an evaluation of whether pay is reasonable or evidence of wages paid."
+      ],
+      "evidence_context_ids": [
+        "event:7ba62ca11e3650ff95b0de2e752c0f92",
+        "event:9bbd1adae4cb56fc897c566a2d8bb50e"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::pay_claim::"
+    }
+  ]
+}

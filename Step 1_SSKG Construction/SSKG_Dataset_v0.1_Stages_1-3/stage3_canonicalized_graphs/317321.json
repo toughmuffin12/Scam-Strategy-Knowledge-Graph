@@ -1,0 +1,1440 @@
+{
+  "report_id": "317321",
+  "narrative_sha256": "6c1dcdf15580b364b5a2ef497859895b56321a8e910309fb921e8c151624059b",
+  "schema_version": "sskg_event_graph_v0.1",
+  "status": "partial",
+  "nodes": [
+    {
+      "node_id": "entity:4f02577d93af594bbce55c6635111c44",
+      "node_class": "Entity",
+      "local_id": "ent1",
+      "label": "Narrator",
+      "description": "The person addressed by the callers, who later hung up and called the police department.",
+      "entity_type_raw": "person",
+      "canonical_type_id": null,
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "I hung up and called Police Department",
+          "start_char": 305,
+          "end_char": 343,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent1",
+        "response_sha256": "05622de18cba100203af09c0aa37e9983adbf74f9511c00db20a532970ce09dc",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:54266b33460555fdb6a7e3afad621c45",
+      "node_class": "Entity",
+      "local_id": "ent2",
+      "label": "Unidentified initial caller",
+      "description": "The caller who claimed an association with Amarillo Police Department and asked about a contribution and its amount.",
+      "entity_type_raw": "person",
+      "canonical_type_id": null,
+      "claimed_identity": "With Amarillo Police Department",
+      "evidence": [
+        {
+          "quote": "Said they were with Amarillo Police Department",
+          "start_char": 0,
+          "end_char": 46,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent2",
+        "response_sha256": "05622de18cba100203af09c0aa37e9983adbf74f9511c00db20a532970ce09dc",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:6126997c5f65516b8d8402b427fb8561",
+      "node_class": "Entity",
+      "local_id": "ent3",
+      "label": "Unidentified person with a foreign accent",
+      "description": "The person the narrator was switched to, who asked how much the narrator had committed.",
+      "entity_type_raw": "person",
+      "canonical_type_id": null,
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "some one with a foreign accent",
+          "start_char": 228,
+          "end_char": 258,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent3",
+        "response_sha256": "05622de18cba100203af09c0aa37e9983adbf74f9511c00db20a532970ce09dc",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:dde156202c005dcd923f0de89da2dea0",
+      "node_class": "Entity",
+      "local_id": "ent4",
+      "label": "Amarillo Police Department",
+      "description": "The police department named by the initial caller and later called by the narrator.",
+      "entity_type_raw": "organization",
+      "canonical_type_id": "can:39b8a450f419676707627828",
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "Amarillo Police Department",
+          "start_char": 20,
+          "end_char": 46,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent4",
+        "response_sha256": "05622de18cba100203af09c0aa37e9983adbf74f9511c00db20a532970ce09dc",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:e1815e37f98054b6a613414206402c44",
+      "node_class": "Event",
+      "local_id": "ev1",
+      "label": "Initial caller claims affiliation with Amarillo Police Department",
+      "description": "The initial caller said they were with Amarillo Police Department; this is a reported claim, not independently established affiliation.",
+      "event_type_raw": "claim",
+      "canonical_type_id": "can:64b6e7297e67517b8d50e7d0",
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "ent2",
+        "source_entity_id": "entity:54266b33460555fdb6a7e3afad621c45"
+      },
+      "polarity": "positive",
+      "speech_act": "claim",
+      "speaker_local_id": "ent2",
+      "speaker_id": "entity:54266b33460555fdb6a7e3afad621c45",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "Said they were with Amarillo Police Department",
+          "start_char": 0,
+          "end_char": 46,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev1",
+        "response_sha256": "05622de18cba100203af09c0aa37e9983adbf74f9511c00db20a532970ce09dc",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:d0dda4e687345c7f9c0b3cd9e81fe750",
+      "node_class": "Event",
+      "local_id": "ev2",
+      "label": "Initial caller asks whether they can count on a contribution",
+      "description": "The initial caller wanted to know whether a contribution from the narrator could be counted on.",
+      "event_type_raw": "question",
+      "canonical_type_id": "can:0d4df43223defb7ce47f6552",
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "ent2",
+        "source_entity_id": "entity:54266b33460555fdb6a7e3afad621c45"
+      },
+      "polarity": "positive",
+      "speech_act": "question",
+      "speaker_local_id": "ent2",
+      "speaker_id": "entity:54266b33460555fdb6a7e3afad621c45",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "were wanting to know if they could count on our contribution",
+          "start_char": 51,
+          "end_char": 111,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev2",
+        "response_sha256": "05622de18cba100203af09c0aa37e9983adbf74f9511c00db20a532970ce09dc",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:5232d08d27e95b57bb93715e3df5613a",
+      "node_class": "Event",
+      "local_id": "ev3",
+      "label": "Possible contribution by the narrator",
+      "description": "The contribution is raised as a possibility in the caller's question; the narrative does not say that the narrator made or promised one.",
+      "event_type_raw": "contribution",
+      "canonical_type_id": "can:48480cdf8a82c1b93cd27e99",
+      "event_kind": "proposition",
+      "realization_status": "unknown",
+      "modality": "possible",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "uncertain",
+        "source_entity_local_id": "ent2",
+        "source_entity_id": "entity:54266b33460555fdb6a7e3afad621c45"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "if they could count on our contribution",
+          "start_char": 72,
+          "end_char": 111,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev3",
+        "response_sha256": "05622de18cba100203af09c0aa37e9983adbf74f9511c00db20a532970ce09dc",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:048bf024a54e54a6bfcf1527e2edee1e",
+      "node_class": "Event",
+      "local_id": "ev4",
+      "label": "Initial caller tries to pin the narrator down to an amount",
+      "description": "The initial caller tried to get the narrator to specify an amount; the narrative does not say an amount was given.",
+      "event_type_raw": "attempt_to_elicit_amount",
+      "canonical_type_id": "can:d5292ce5220b8ffc97d38811",
+      "event_kind": "occurrence",
+      "realization_status": "attempted",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:4f02577d93af594bbce55c6635111c44"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "Tried to nail me down to an amount",
+          "start_char": 113,
+          "end_char": 147,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev4",
+        "response_sha256": "05622de18cba100203af09c0aa37e9983adbf74f9511c00db20a532970ce09dc",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:1a03c50e0bc2502e84b405ef5ba04ff3",
+      "node_class": "Event",
+      "local_id": "ev5",
+      "label": "Narrator thinks the conversation is over",
+      "description": "The narrator thought the conversation had ended; this is the narrator's reported belief.",
+      "event_type_raw": "belief",
+      "canonical_type_id": "can:798e02f80845babf837206f9",
+      "event_kind": "state",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "believed",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:4f02577d93af594bbce55c6635111c44"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "Thought conversation was over",
+          "start_char": 149,
+          "end_char": 178,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev5",
+        "response_sha256": "05622de18cba100203af09c0aa37e9983adbf74f9511c00db20a532970ce09dc",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:267d121e06855464a47a9767e8fb55ed",
+      "node_class": "Event",
+      "local_id": "ev6",
+      "label": "Initial caller says hello",
+      "description": "The initial caller said hello after the narrator thought the conversation was over.",
+      "event_type_raw": "greeting",
+      "canonical_type_id": "can:b935b18153cf448df2183abb",
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "ent2",
+        "source_entity_id": "entity:54266b33460555fdb6a7e3afad621c45"
+      },
+      "polarity": "positive",
+      "speech_act": "greeting",
+      "speaker_local_id": "ent2",
+      "speaker_id": "entity:54266b33460555fdb6a7e3afad621c45",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "he said Hello",
+          "start_char": 183,
+          "end_char": 196,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev6",
+        "response_sha256": "05622de18cba100203af09c0aa37e9983adbf74f9511c00db20a532970ce09dc",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:b6e0fc7956ae5bb6aba7b2d50b2e050a",
+      "node_class": "Event",
+      "local_id": "ev7",
+      "label": "Narrator is switched to another person",
+      "description": "The narrator was switched to a different person, described as having a foreign accent.",
+      "event_type_raw": "transfer",
+      "canonical_type_id": "can:eb5f0282df5fa3bb5acdb8ef",
+      "event_kind": "occurrence",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:4f02577d93af594bbce55c6635111c44"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [
+        {
+          "quote": "suddenly",
+          "start_char": 201,
+          "end_char": 209,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "suddenly I was switched to some one with a foreign accent",
+          "start_char": 201,
+          "end_char": 258,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev7",
+        "response_sha256": "05622de18cba100203af09c0aa37e9983adbf74f9511c00db20a532970ce09dc",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:d10a3d7a969b526a9fbfb57a5e5f958f",
+      "node_class": "Event",
+      "local_id": "ev8",
+      "label": "Second person asks how much the narrator committed",
+      "description": "The person with a foreign accent asked the narrator how much they had committed; the question does not establish that any commitment was actually made.",
+      "event_type_raw": "question",
+      "canonical_type_id": "can:0d4df43223defb7ce47f6552",
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "ent3",
+        "source_entity_id": "entity:6126997c5f65516b8d8402b427fb8561"
+      },
+      "polarity": "positive",
+      "speech_act": "question",
+      "speaker_local_id": "ent3",
+      "speaker_id": "entity:6126997c5f65516b8d8402b427fb8561",
+      "temporal_mentions": [
+        {
+          "quote": "At that point",
+          "start_char": 291,
+          "end_char": 304,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "asking me how much I committed",
+          "start_char": 259,
+          "end_char": 289,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev8",
+        "response_sha256": "05622de18cba100203af09c0aa37e9983adbf74f9511c00db20a532970ce09dc",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:adbb4d63a1695af3923f203e64e8eca2",
+      "node_class": "Event",
+      "local_id": "ev9",
+      "label": "Commitment by the narrator queried by the second person",
+      "description": "The question refers to an alleged or presupposed commitment by the narrator, but the narrative does not establish that a commitment occurred.",
+      "event_type_raw": "commitment",
+      "canonical_type_id": "can:385e390fa5828b1d299da9fd",
+      "event_kind": "proposition",
+      "realization_status": "unknown",
+      "modality": "unknown",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "uncertain",
+        "source_entity_local_id": "ent3",
+        "source_entity_id": "entity:6126997c5f65516b8d8402b427fb8561"
+      },
+      "polarity": "uncertain",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "how much I committed",
+          "start_char": 269,
+          "end_char": 289,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev9",
+        "response_sha256": "05622de18cba100203af09c0aa37e9983adbf74f9511c00db20a532970ce09dc",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:db35099b49a2599a8cf7b8cf94757fd9",
+      "node_class": "Event",
+      "local_id": "ev10",
+      "label": "Narrator hangs up",
+      "description": "The narrator ended the call after being asked how much they had committed.",
+      "event_type_raw": "hang_up",
+      "canonical_type_id": "can:f95508e65a666fb362066ec2",
+      "event_kind": "occurrence",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:4f02577d93af594bbce55c6635111c44"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [
+        {
+          "quote": "At that point",
+          "start_char": 291,
+          "end_char": 304,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "At that point I hung up",
+          "start_char": 291,
+          "end_char": 314,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev10",
+        "response_sha256": "05622de18cba100203af09c0aa37e9983adbf74f9511c00db20a532970ce09dc",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:471289518c55579db1fbe33ec7ab19bb",
+      "node_class": "Event",
+      "local_id": "ev11",
+      "label": "Narrator calls Amarillo Police Department",
+      "description": "After hanging up, the narrator called the police department.",
+      "event_type_raw": "telephone_call",
+      "canonical_type_id": "can:4d8ee2517e27fe8333be2df2",
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:4f02577d93af594bbce55c6635111c44"
+      },
+      "polarity": "positive",
+      "speech_act": "call",
+      "speaker_local_id": "ent1",
+      "speaker_id": "entity:4f02577d93af594bbce55c6635111c44",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "called Police Department",
+          "start_char": 319,
+          "end_char": 343,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev11",
+        "response_sha256": "05622de18cba100203af09c0aa37e9983adbf74f9511c00db20a532970ce09dc",
+        "response_attempt": 1
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "edge:02ea647ae2775ea490688def12b5ca75",
+      "source_id": "event:e1815e37f98054b6a613414206402c44",
+      "target_id": "entity:54266b33460555fdb6a7e3afad621c45",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Role 'speaker' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Said they were",
+          "start_char": 0,
+          "end_char": 14,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev1:1",
+        "response_sha256": "05622de18cba100203af09c0aa37e9983adbf74f9511c00db20a532970ce09dc",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:bb82433def51568cbd6dcd91f3c64018",
+      "source_id": "event:e1815e37f98054b6a613414206402c44",
+      "target_id": "entity:4f02577d93af594bbce55c6635111c44",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": "can:766a8edd04ff79d35a8d0334",
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Said they were with Amarillo Police Department",
+          "start_char": 0,
+          "end_char": 46,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev1:2",
+        "response_sha256": "05622de18cba100203af09c0aa37e9983adbf74f9511c00db20a532970ce09dc",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:280190d5a7255ab3bc12a99c02aa81ca",
+      "source_id": "event:e1815e37f98054b6a613414206402c44",
+      "target_id": "entity:dde156202c005dcd923f0de89da2dea0",
+      "relation_family": "semantic_role",
+      "predicate_raw": "claimed_affiliation",
+      "canonical_predicate_id": "can:45ad41b26bb80e429933e013",
+      "temporal_kind": null,
+      "description": "Role 'claimed_affiliation' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "with Amarillo Police Department",
+          "start_char": 15,
+          "end_char": 46,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev1:3",
+        "response_sha256": "05622de18cba100203af09c0aa37e9983adbf74f9511c00db20a532970ce09dc",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:aa9719d993dd5743957ba2f3600de216",
+      "source_id": "event:e1815e37f98054b6a613414206402c44",
+      "target_id": "entity:54266b33460555fdb6a7e3afad621c45",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Said they were with Amarillo Police Department",
+          "start_char": 0,
+          "end_char": 46,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev1:speaker_ref",
+        "response_sha256": "05622de18cba100203af09c0aa37e9983adbf74f9511c00db20a532970ce09dc",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:f73af812ec865d6b927b9c683dbdf660",
+      "source_id": "event:d0dda4e687345c7f9c0b3cd9e81fe750",
+      "target_id": "entity:54266b33460555fdb6a7e3afad621c45",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Role 'speaker' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "were wanting to know",
+          "start_char": 51,
+          "end_char": 71,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev2:1",
+        "response_sha256": "05622de18cba100203af09c0aa37e9983adbf74f9511c00db20a532970ce09dc",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:6080e69f3ed758f9a1369eb676afef31",
+      "source_id": "event:d0dda4e687345c7f9c0b3cd9e81fe750",
+      "target_id": "entity:4f02577d93af594bbce55c6635111c44",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": "can:766a8edd04ff79d35a8d0334",
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "our contribution",
+          "start_char": 95,
+          "end_char": 111,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev2:2",
+        "response_sha256": "05622de18cba100203af09c0aa37e9983adbf74f9511c00db20a532970ce09dc",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:f41cdc44747c5a019f8373899db28bc2",
+      "source_id": "event:d0dda4e687345c7f9c0b3cd9e81fe750",
+      "target_id": "entity:54266b33460555fdb6a7e3afad621c45",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "were wanting to know if they could count on our contribution",
+          "start_char": 51,
+          "end_char": 111,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev2:speaker_ref",
+        "response_sha256": "05622de18cba100203af09c0aa37e9983adbf74f9511c00db20a532970ce09dc",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:a875c716120d5455bac7b6f3b9bcf0c8",
+      "source_id": "event:5232d08d27e95b57bb93715e3df5613a",
+      "target_id": "entity:4f02577d93af594bbce55c6635111c44",
+      "relation_family": "semantic_role",
+      "predicate_raw": "potential_contributor",
+      "canonical_predicate_id": "can:2d682e8d991d5aba4aa8b7b6",
+      "temporal_kind": null,
+      "description": "Role 'potential_contributor' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "our contribution",
+          "start_char": 95,
+          "end_char": 111,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev3:1",
+        "response_sha256": "05622de18cba100203af09c0aa37e9983adbf74f9511c00db20a532970ce09dc",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:077a3b31ee1e5ec99e9f6e52d441750a",
+      "source_id": "event:048bf024a54e54a6bfcf1527e2edee1e",
+      "target_id": "entity:54266b33460555fdb6a7e3afad621c45",
+      "relation_family": "semantic_role",
+      "predicate_raw": "actor",
+      "canonical_predicate_id": "can:841ee2b8eb36f459e8160bce",
+      "temporal_kind": null,
+      "description": "Role 'actor' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Tried to nail me down",
+          "start_char": 113,
+          "end_char": 134,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev4:1",
+        "response_sha256": "05622de18cba100203af09c0aa37e9983adbf74f9511c00db20a532970ce09dc",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:ce12574eca7353298c4174a4d77f9f8d",
+      "source_id": "event:1a03c50e0bc2502e84b405ef5ba04ff3",
+      "target_id": "entity:4f02577d93af594bbce55c6635111c44",
+      "relation_family": "semantic_role",
+      "predicate_raw": "experiencer",
+      "canonical_predicate_id": "can:8a7e5cc8727fb6ef23ef3393",
+      "temporal_kind": null,
+      "description": "Role 'experiencer' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Thought conversation was over",
+          "start_char": 149,
+          "end_char": 178,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev5:1",
+        "response_sha256": "05622de18cba100203af09c0aa37e9983adbf74f9511c00db20a532970ce09dc",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:4e3a2f82f47059ab858f00d0915d22be",
+      "source_id": "event:267d121e06855464a47a9767e8fb55ed",
+      "target_id": "entity:54266b33460555fdb6a7e3afad621c45",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Role 'speaker' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "he said Hello",
+          "start_char": 183,
+          "end_char": 196,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev6:1",
+        "response_sha256": "05622de18cba100203af09c0aa37e9983adbf74f9511c00db20a532970ce09dc",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:0135a93e825f5306baea70874fd24631",
+      "source_id": "event:267d121e06855464a47a9767e8fb55ed",
+      "target_id": "entity:4f02577d93af594bbce55c6635111c44",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": "can:766a8edd04ff79d35a8d0334",
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "he said Hello",
+          "start_char": 183,
+          "end_char": 196,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev6:2",
+        "response_sha256": "05622de18cba100203af09c0aa37e9983adbf74f9511c00db20a532970ce09dc",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:62a3dea0ed64521b91565f6ec4d0491b",
+      "source_id": "event:267d121e06855464a47a9767e8fb55ed",
+      "target_id": "entity:54266b33460555fdb6a7e3afad621c45",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "he said Hello",
+          "start_char": 183,
+          "end_char": 196,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev6:speaker_ref",
+        "response_sha256": "05622de18cba100203af09c0aa37e9983adbf74f9511c00db20a532970ce09dc",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:9fa3920cd05357d3a5a56c866d363ff5",
+      "source_id": "event:b6e0fc7956ae5bb6aba7b2d50b2e050a",
+      "target_id": "entity:4f02577d93af594bbce55c6635111c44",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient_of_transfer",
+      "canonical_predicate_id": "can:e1dee25ff79c79c48772440b",
+      "temporal_kind": null,
+      "description": "Role 'recipient_of_transfer' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I was switched",
+          "start_char": 210,
+          "end_char": 224,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev7:1",
+        "response_sha256": "05622de18cba100203af09c0aa37e9983adbf74f9511c00db20a532970ce09dc",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:b9760d354b4b5b4f9fe85413031d150b",
+      "source_id": "event:b6e0fc7956ae5bb6aba7b2d50b2e050a",
+      "target_id": "entity:6126997c5f65516b8d8402b427fb8561",
+      "relation_family": "semantic_role",
+      "predicate_raw": "person_switched_to",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'person_switched_to' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "to some one with a foreign accent",
+          "start_char": 225,
+          "end_char": 258,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev7:2",
+        "response_sha256": "05622de18cba100203af09c0aa37e9983adbf74f9511c00db20a532970ce09dc",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:d405d34e8fb55c33adcc0514fa4b8438",
+      "source_id": "event:d10a3d7a969b526a9fbfb57a5e5f958f",
+      "target_id": "entity:6126997c5f65516b8d8402b427fb8561",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Role 'speaker' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "asking me",
+          "start_char": 259,
+          "end_char": 268,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev8:1",
+        "response_sha256": "05622de18cba100203af09c0aa37e9983adbf74f9511c00db20a532970ce09dc",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:7831ee3d907e596db26f8bd402a712f7",
+      "source_id": "event:d10a3d7a969b526a9fbfb57a5e5f958f",
+      "target_id": "entity:4f02577d93af594bbce55c6635111c44",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": "can:766a8edd04ff79d35a8d0334",
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "asking me",
+          "start_char": 259,
+          "end_char": 268,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev8:2",
+        "response_sha256": "05622de18cba100203af09c0aa37e9983adbf74f9511c00db20a532970ce09dc",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:b2ca3232ac7a52f4a1e88322bc7f6728",
+      "source_id": "event:d10a3d7a969b526a9fbfb57a5e5f958f",
+      "target_id": "entity:6126997c5f65516b8d8402b427fb8561",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "asking me how much I committed",
+          "start_char": 259,
+          "end_char": 289,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev8:speaker_ref",
+        "response_sha256": "05622de18cba100203af09c0aa37e9983adbf74f9511c00db20a532970ce09dc",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:5d7142c1627f542c9211ad1ee0d91360",
+      "source_id": "event:adbb4d63a1695af3923f203e64e8eca2",
+      "target_id": "entity:4f02577d93af594bbce55c6635111c44",
+      "relation_family": "semantic_role",
+      "predicate_raw": "potential_committer",
+      "canonical_predicate_id": "can:abdefb6382751b4092b45428",
+      "temporal_kind": null,
+      "description": "Role 'potential_committer' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I committed",
+          "start_char": 278,
+          "end_char": 289,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev9:1",
+        "response_sha256": "05622de18cba100203af09c0aa37e9983adbf74f9511c00db20a532970ce09dc",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:fe20f295d592599999998f032f4f1358",
+      "source_id": "event:db35099b49a2599a8cf7b8cf94757fd9",
+      "target_id": "entity:4f02577d93af594bbce55c6635111c44",
+      "relation_family": "semantic_role",
+      "predicate_raw": "actor",
+      "canonical_predicate_id": "can:841ee2b8eb36f459e8160bce",
+      "temporal_kind": null,
+      "description": "Role 'actor' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I hung up",
+          "start_char": 305,
+          "end_char": 314,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev10:1",
+        "response_sha256": "05622de18cba100203af09c0aa37e9983adbf74f9511c00db20a532970ce09dc",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:4b5910c406d15c178781d32fdac8c5f1",
+      "source_id": "event:471289518c55579db1fbe33ec7ab19bb",
+      "target_id": "entity:dde156202c005dcd923f0de89da2dea0",
+      "relation_family": "semantic_role",
+      "predicate_raw": "called_organization",
+      "canonical_predicate_id": "can:c4a643a0592ca065dcbffcf5",
+      "temporal_kind": null,
+      "description": "Role 'called_organization' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "called Police Department",
+          "start_char": 319,
+          "end_char": 343,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev11:2",
+        "response_sha256": "05622de18cba100203af09c0aa37e9983adbf74f9511c00db20a532970ce09dc",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:a902f2f9d6c25ec4b47a633b8eb3fd8c",
+      "source_id": "event:471289518c55579db1fbe33ec7ab19bb",
+      "target_id": "entity:4f02577d93af594bbce55c6635111c44",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "called Police Department",
+          "start_char": 319,
+          "end_char": 343,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev11:speaker_ref",
+        "response_sha256": "05622de18cba100203af09c0aa37e9983adbf74f9511c00db20a532970ce09dc",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:87f73d17f5965d71bcfcc941f4f51a8a",
+      "source_id": "event:e1815e37f98054b6a613414206402c44",
+      "target_id": "event:d0dda4e687345c7f9c0b3cd9e81fe750",
+      "relation_family": "temporal",
+      "predicate_raw": "preceded in the initial caller's account",
+      "canonical_predicate_id": "can:7b50339e641d04306dbf7281",
+      "temporal_kind": "precedence",
+      "description": "The caller's affiliation claim is narrated before their inquiry about a contribution.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "Said they were with Amarillo Police Department and were wanting to know",
+          "start_char": 0,
+          "end_char": 71,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel1",
+        "response_sha256": "05622de18cba100203af09c0aa37e9983adbf74f9511c00db20a532970ce09dc",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:9a9a02deff855e218407f6ab9bb5eb68",
+      "source_id": "event:d0dda4e687345c7f9c0b3cd9e81fe750",
+      "target_id": "event:5232d08d27e95b57bb93715e3df5613a",
+      "relation_family": "interaction",
+      "predicate_raw": "asks whether the contribution can be counted on",
+      "canonical_predicate_id": "can:48ded0c84baf4a1eea21fd59",
+      "temporal_kind": null,
+      "description": "The contribution is the proposition being asked about in the caller's question.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "were wanting to know if they could count on our contribution",
+          "start_char": 51,
+          "end_char": 111,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel2",
+        "response_sha256": "05622de18cba100203af09c0aa37e9983adbf74f9511c00db20a532970ce09dc",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:7d041820088c522f9a45c0a55cd93ea5",
+      "source_id": "event:d0dda4e687345c7f9c0b3cd9e81fe750",
+      "target_id": "event:048bf024a54e54a6bfcf1527e2edee1e",
+      "relation_family": "temporal",
+      "predicate_raw": "is followed by an attempt to elicit an amount",
+      "canonical_predicate_id": "can:5b081e0e16a9fd533fd428ae",
+      "temporal_kind": "precedence",
+      "description": "After asking about the contribution, the initial caller tried to pin the narrator down to an amount.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "were wanting to know if they could count on our contribution. Tried to nail me down to an amount.",
+          "start_char": 51,
+          "end_char": 148,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel3",
+        "response_sha256": "05622de18cba100203af09c0aa37e9983adbf74f9511c00db20a532970ce09dc",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:cc2383e7be9253eca3488f2fc4e4e283",
+      "source_id": "event:048bf024a54e54a6bfcf1527e2edee1e",
+      "target_id": "event:1a03c50e0bc2502e84b405ef5ba04ff3",
+      "relation_family": "temporal",
+      "predicate_raw": "preceded the narrator's belief that the conversation was over",
+      "canonical_predicate_id": "can:0c567212ddc3e02e646bcddd",
+      "temporal_kind": "precedence",
+      "description": "The attempt to elicit an amount is narrated before the narrator's thought that the conversation was over.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "Tried to nail me down to an amount. Thought conversation was over",
+          "start_char": 113,
+          "end_char": 178,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel4",
+        "response_sha256": "05622de18cba100203af09c0aa37e9983adbf74f9511c00db20a532970ce09dc",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:34f3d945f0d45a0d8585c63cb7effae0",
+      "source_id": "event:1a03c50e0bc2502e84b405ef5ba04ff3",
+      "target_id": "event:267d121e06855464a47a9767e8fb55ed",
+      "relation_family": "temporal",
+      "predicate_raw": "was followed by the caller saying hello",
+      "canonical_predicate_id": null,
+      "temporal_kind": "precedence",
+      "description": "The narrator thought the conversation was over before the initial caller said hello.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Thought conversation was over and he said Hello",
+          "start_char": 149,
+          "end_char": 196,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel5",
+        "response_sha256": "05622de18cba100203af09c0aa37e9983adbf74f9511c00db20a532970ce09dc",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:1ab63a11be425aa69888490cc0a2460e",
+      "source_id": "event:267d121e06855464a47a9767e8fb55ed",
+      "target_id": "event:b6e0fc7956ae5bb6aba7b2d50b2e050a",
+      "relation_family": "temporal",
+      "predicate_raw": "was followed by the narrator being switched",
+      "canonical_predicate_id": null,
+      "temporal_kind": "precedence",
+      "description": "The caller said hello before the narrator was switched to another person.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "he said Hello and suddenly I was switched",
+          "start_char": 183,
+          "end_char": 224,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel6",
+        "response_sha256": "05622de18cba100203af09c0aa37e9983adbf74f9511c00db20a532970ce09dc",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:442dc8a607155cbf99444117c4c118a7",
+      "source_id": "event:b6e0fc7956ae5bb6aba7b2d50b2e050a",
+      "target_id": "event:d10a3d7a969b526a9fbfb57a5e5f958f",
+      "relation_family": "temporal",
+      "predicate_raw": "enables the second person's question to the narrator",
+      "canonical_predicate_id": "can:637d47eadf7d4b5a969a95af",
+      "temporal_kind": "precedence",
+      "description": "The narrator was switched to the person with a foreign accent, who then asked about the amount committed.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I was switched to some one with a foreign accent asking me how much I committed",
+          "start_char": 210,
+          "end_char": 289,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel7",
+        "response_sha256": "05622de18cba100203af09c0aa37e9983adbf74f9511c00db20a532970ce09dc",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:2199a99407b052b68884e5fbdcbddcea",
+      "source_id": "event:d10a3d7a969b526a9fbfb57a5e5f958f",
+      "target_id": "event:adbb4d63a1695af3923f203e64e8eca2",
+      "relation_family": "interaction",
+      "predicate_raw": "asks about the alleged commitment",
+      "canonical_predicate_id": "can:a8d2807e8de50d5a55a0ec0f",
+      "temporal_kind": null,
+      "description": "The second person's question concerns how much the narrator committed; the question does not confirm that commitment.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "asking me how much I committed",
+          "start_char": 259,
+          "end_char": 289,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel8",
+        "response_sha256": "05622de18cba100203af09c0aa37e9983adbf74f9511c00db20a532970ce09dc",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:1b0acbd53b2c5afa97c079a39d16cb64",
+      "source_id": "event:d10a3d7a969b526a9fbfb57a5e5f958f",
+      "target_id": "event:db35099b49a2599a8cf7b8cf94757fd9",
+      "relation_family": "temporal",
+      "predicate_raw": "is followed by the narrator hanging up",
+      "canonical_predicate_id": "can:9a06e73f1c23528f283a8ef9",
+      "temporal_kind": "precedence",
+      "description": "The narrator hung up at the point the second person asked how much they had committed.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "asking me how much I committed. At that point I hung up",
+          "start_char": 259,
+          "end_char": 314,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel9",
+        "response_sha256": "05622de18cba100203af09c0aa37e9983adbf74f9511c00db20a532970ce09dc",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:e400b774c77e55c7896f0b4b03bd33e9",
+      "source_id": "event:db35099b49a2599a8cf7b8cf94757fd9",
+      "target_id": "event:471289518c55579db1fbe33ec7ab19bb",
+      "relation_family": "temporal",
+      "predicate_raw": "immediately precedes the narrator's call to the police department",
+      "canonical_predicate_id": "can:9b13636088dfbce7d7a2d9fc",
+      "temporal_kind": "immediate_precedence",
+      "description": "The narrator hung up and then called the police department.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I hung up and called Police Department",
+          "start_char": 305,
+          "end_char": 343,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel10",
+        "response_sha256": "05622de18cba100203af09c0aa37e9983adbf74f9511c00db20a532970ce09dc",
+        "response_attempt": 1
+      }
+    }
+  ],
+  "unresolved": [
+    {
+      "stage": "pass1",
+      "record_type": "argument",
+      "reason": "ambiguous_quote",
+      "raw_record": {
+        "role": "target",
+        "entity_ref": "ent1",
+        "evidence": {
+          "quote": "me"
+        }
+      },
+      "related_ids": [
+        "ev4",
+        "ent1"
+      ]
+    },
+    {
+      "stage": "pass1",
+      "record_type": "argument",
+      "reason": "quote_not_found",
+      "raw_record": {
+        "role": "caller",
+        "entity_ref": "ent1",
+        "evidence": {
+          "quote": "I ... called"
+        }
+      },
+      "related_ids": [
+        "ev11",
+        "ent1"
+      ]
+    }
+  ]
+}

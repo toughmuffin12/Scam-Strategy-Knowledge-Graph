@@ -1,0 +1,1249 @@
+{
+  "definitions": [
+    {
+      "definition_id": "semantic_role::source::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "source",
+      "definition": "The entity from which the event's information, item, service, payment, or other relevant input originates; the excerpted examples span several kinds of sources, so the role is limited to the event's general origin rather than a specific source subtype.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "She was able to give me",
+        "they got the PIN number",
+        "off of careerbuilders.com."
+      ],
+      "near_miss_distinctions": [
+        "Unlike source_account, source_document, source_location, source_number, or source_website, this label does not specify a particular kind of origin."
+      ],
+      "evidence_context_ids": [
+        "edge:016f830815fc5c8297c729776763bdc4",
+        "edge:f97bc033f56a547393679f6d5cbe29e2",
+        "edge:3f21c4a311e25aed890e6e087f8844be"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::source::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::source_account::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "source_account",
+      "definition": "An account entity that is the origin of funds or an account-related transfer in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "another account with the same bank",
+        "out of my account",
+        "from my bank account"
+      ],
+      "near_miss_distinctions": [
+        "More specifically identifies an account than the general source role; it does not name the account holder as the source unless the account itself is the argument."
+      ],
+      "evidence_context_ids": [
+        "edge:70f25d24ff6f5ed49a1492ec5a004f3c",
+        "edge:67cd36970b9855b19b57b85e2f59f0d1",
+        "edge:d2bc2af29dd95f878503823e7b88554d"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::source_account::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::source_ad::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "source_ad",
+      "definition": "An advertisement entity that served as the origin or discovery channel for the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "from an ad"
+      ],
+      "near_miss_distinctions": [
+        "Unlike source_website, the observed argument is described as an ad, not specifically a website."
+      ],
+      "evidence_context_ids": [
+        "edge:782b264feb635007973c096dd5c4cc29"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::source_ad::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::source_document::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "source_document",
+      "definition": "A document or written record from which information relevant to the event is obtained or in which it is recorded.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "checking my credit card statement",
+        "a letter stating",
+        "a form that says"
+      ],
+      "near_miss_distinctions": [
+        "Unlike source_website or source_number, this role identifies a document as the source; it need not be the origin of funds or goods."
+      ],
+      "evidence_context_ids": [
+        "edge:f55ff1449f7d519791692d394c216cae",
+        "edge:0b56879cb4ac5811aac06f69a0854d28",
+        "edge:185db4b91ad956208ce088b1fe26130a"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::source_document::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::source_location::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "source_location",
+      "definition": "A place entity from which an item or other event participant originates or is obtained.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "from the post office"
+      ],
+      "near_miss_distinctions": [
+        "Unlike source_account or source_document, the source is a physical or organizational location."
+      ],
+      "evidence_context_ids": [
+        "edge:afadca94db37544089a1d682b0b2f9c7",
+        "edge:966dc2d891d75b8883280fc121288420"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::source_location::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::source_number::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "source_number",
+      "definition": "A phone number entity from which a call or message associated with the event came, or a number identified as its source.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "from 443-327-3764",
+        "call from number 1-800-418-0940",
+        "phone message from 210-405-8433"
+      ],
+      "near_miss_distinctions": [
+        "Unlike speaker, this identifies a number as the call or message source, not necessarily the person or organization speaking."
+      ],
+      "evidence_context_ids": [
+        "edge:36ce55e2b52d568486d99357f498c4ea",
+        "edge:62e3cc6049ac531ab7f9d96850ae9d3b",
+        "edge:6a53b1a17a8d50619d087853ee417997"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::source_number::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::source_of_claim::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "source_of_claim",
+      "definition": "The entity presented as the origin of a claim associated with the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a child or someone sounding like a child state"
+      ],
+      "near_miss_distinctions": [
+        "Unlike speaker_of_claim, the observed label emphasizes the claim's source and does not establish that the entity directly uttered it."
+      ],
+      "evidence_context_ids": [
+        "edge:0400f8582f1b542d91b29b97503e1e4d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::source_of_claim::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::source_of_deduction::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "source_of_deduction",
+      "definition": "The entity or resource from which a deduction, payout, or amount associated with the event is drawn.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "out of my winnings"
+      ],
+      "near_miss_distinctions": [
+        "This concerns the basis or pool from which something is derived, not necessarily the person who supplies it."
+      ],
+      "evidence_context_ids": [
+        "edge:f2f18f9c059d536994a3db118017da5b"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::source_of_deduction::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::source_of_directions::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "source_of_directions",
+      "definition": "The entity from which directions or instructions relevant to the event originated.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "directions of this company"
+      ],
+      "near_miss_distinctions": [
+        "Unlike source_document, the observed phrase identifies the origin of directions but does not specify that they were contained in a document."
+      ],
+      "evidence_context_ids": [
+        "edge:5d77cf831cc153459fdfb2a06a257da6"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::source_of_directions::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::source_of_funds::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "source_of_funds",
+      "definition": "The entity from which funds involved in the event are obtained.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "out of you"
+      ],
+      "near_miss_distinctions": [
+        "Unlike source_account, this label identifies the fund provider or origin without specifying an account."
+      ],
+      "evidence_context_ids": [
+        "edge:b337f3039fa75db48b8bc5f6b39eb73a"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::source_of_funds::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::source_of_items::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "source_of_items",
+      "definition": "The entity from which items involved in the event originate or are supplied.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "items from the company"
+      ],
+      "near_miss_distinctions": [
+        "Identifies the origin of items specifically, rather than information, money, or a general event source."
+      ],
+      "evidence_context_ids": [
+        "edge:8ceda2749f7355508619cacb3e449bfc"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::source_of_items::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::source_of_money::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "source_of_money",
+      "definition": "The entity from which money involved in the event is requested or obtained.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "get more money from you"
+      ],
+      "near_miss_distinctions": [
+        "More specifically concerns money than source_of_funds, and does not specify an account as source_account does."
+      ],
+      "evidence_context_ids": [
+        "edge:8639f4778cda525891ce07b1cf2ff8ac"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::source_of_money::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::source_of_profits::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "source_of_profits",
+      "definition": "The entity or activity from which profits associated with the event are derived.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "profits from a mining pool"
+      ],
+      "near_miss_distinctions": [
+        "Identifies the origin of profits specifically, not merely the recipient or payer of money."
+      ],
+      "evidence_context_ids": [
+        "edge:562d5ae7dd555dc99dfd5ae2ee47662d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::source_of_profits::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::source_of_report::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "source_of_report",
+      "definition": "The entity or information source consulted as the origin of a report or account relevant to the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I googled Berrylook.com reviews"
+      ],
+      "near_miss_distinctions": [
+        "The example suggests a consulted source of reports or reviews; it does not establish that the entity authored the event being reported."
+      ],
+      "evidence_context_ids": [
+        "edge:ba9a2a547aa3540dbac38d4ea75d7f42"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::source_of_report::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::source_page::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "source_page",
+      "definition": "A web page or page-like entity from which a link or information relevant to the event was forwarded or obtained.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "most of the links forwarded me"
+      ],
+      "near_miss_distinctions": [
+        "Unlike source_website, the observed label points to a page-level source, although the excerpt does not identify the page itself clearly."
+      ],
+      "evidence_context_ids": [
+        "edge:3c9889f121d152009a8dbeb8d8c725c5"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::source_page::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::source_wages::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "source_wages",
+      "definition": "The entity or arrangement from which wages relevant to the event are derived or specified.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a portion of the wages set in the instructions"
+      ],
+      "near_miss_distinctions": [
+        "Unlike specified_wages, this label foregrounds wages as the source or basis; the single excerpt does not make the exact distinction certain."
+      ],
+      "evidence_context_ids": [
+        "edge:277e078538e95facb683c3a73f0fb0b9"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::source_wages::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::source_website::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "source_website",
+      "definition": "A website entity from which information, a link, or an event-related contact or offer originated.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "https://thepatentdrawingscompany.com/client-reviews/",
+        "from the website (official.vin)",
+        "off of Prica Global Enterprises Inc.'s website"
+      ],
+      "near_miss_distinctions": [
+        "More specifically identifies a website than the general source role; unlike source_page, it does not necessarily identify an individual page."
+      ],
+      "evidence_context_ids": [
+        "edge:64b9a680088d5945a744bf4a0c64f665",
+        "edge:92a0a72160505ae18554228b6139cf94",
+        "edge:4a030b24a6415200a0ab67afadd3cc2f"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::source_website::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::sources_checked::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "sources_checked",
+      "definition": "One or more sources consulted or checked in connection with the event, such as news sources used for verification.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the regular news sights for that region",
+        "regular news sights for that region"
+      ],
+      "near_miss_distinctions": [
+        "Unlike source_of_report, this label marks sources that were checked, not necessarily the source from which a particular report originated."
+      ],
+      "evidence_context_ids": [
+        "edge:2ea7736ac36050efae15115b7a3039d5",
+        "edge:2cff98d08ad056019b3ae1f43b1885b7"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::sources_checked::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::speaker::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "speaker",
+      "definition": "The entity represented as speaking, communicating, or delivering the utterance or message associated with the event; the excerpts also include attributed statements and instructions.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they were running a special cerebrating their anniversary and shipping via plane was free!",
+        "He will provide all relevant documents",
+        "It says to press a number to refuse the help & be placed on the Do Not Call list."
+      ],
+      "near_miss_distinctions": [
+        "Unlike source_number, this identifies the attributed communicator rather than a phone number; unlike speaker_of_claim, it is not limited to a particular claim."
+      ],
+      "evidence_context_ids": [
+        "edge:fe009684ec825f22a62c31163e8e14c9",
+        "edge:2c6f594802145e4b8c50880d79ad1577",
+        "edge:24c622a7a17c5ea5b7235e6f16593c5e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::speaker::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::speaker_of_claim::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "speaker_of_claim",
+      "definition": "The entity presented as the speaker who made or communicated a claim associated with the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "They told me"
+      ],
+      "near_miss_distinctions": [
+        "More specifically ties the entity to a claim than speaker; unlike source_of_claim, it identifies the speaker rather than a possibly indirect source."
+      ],
+      "evidence_context_ids": [
+        "edge:a29e75c41b0b5d73a6b48d9d88c3a07d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::speaker_of_claim::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::speaker_or_source::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "speaker_or_source",
+      "definition": "An entity associated with an event as either its speaker or its source; the example does not resolve which of these roles applies.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "They represent themselves"
+      ],
+      "near_miss_distinctions": [
+        "The label explicitly leaves speaker versus source unresolved, unlike the more specific speaker and source roles."
+      ],
+      "evidence_context_ids": [
+        "edge:ae5f2769ced058928dbf590fac024ec8"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::speaker_or_source::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::speaker_organization::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "speaker_organization",
+      "definition": "An organization represented as the speaker or communicating party in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "tell me someone will call me back"
+      ],
+      "near_miss_distinctions": [
+        "Unlike speaker, this label specifies an organizational speaker; the excerpt alone does not identify the organization explicitly."
+      ],
+      "evidence_context_ids": [
+        "edge:058a37ff8d685d56933d743fa2632db4"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::speaker_organization::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::speakers::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "speakers",
+      "definition": "The person or people who said something associated with the event; plural wording may denote multiple speakers or a speaker group.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "people who said"
+      ],
+      "near_miss_distinctions": [
+        "Unlike singular speaker, the label is plural in form; the single example does not establish whether it marks a collective or multiple separate entities."
+      ],
+      "evidence_context_ids": [
+        "edge:2f3eaf7fc9455ab8a5c63edede3a8048"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::speakers::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::specific_item::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "specific_item",
+      "definition": "The particular item whose identity or distinguishing features matter to the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the elephant was different than the elephant on the website"
+      ],
+      "near_miss_distinctions": [
+        "This identifies an item involved in the event, not an item's source or a general item category."
+      ],
+      "evidence_context_ids": [
+        "edge:f8400efff9b95015b23a90915c19d9a4"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::specific_item::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::specified_number::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "specified_number",
+      "definition": "A number stated or designated in connection with the event; the available example is a phone number.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "this number (1-6263133669)"
+      ],
+      "near_miss_distinctions": [
+        "Unlike source_number, the example does not say that the number originated a call or message; it is simply specified."
+      ],
+      "evidence_context_ids": [
+        "edge:6082f519bafc5d97a10585e4ad2f5f90"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::specified_number::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::specified_wages::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "specified_wages",
+      "definition": "Wages stated or set as applicable to the event or its instructions.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the wages set in the instructions"
+      ],
+      "near_miss_distinctions": [
+        "Unlike source_wages, this label presents the wages as specified or set, not as the source from which something is drawn."
+      ],
+      "evidence_context_ids": [
+        "edge:1e47ee24ba665558a54271ac0937b7b7"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::specified_wages::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::speculator::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "speculator",
+      "definition": "An entity that speculates about the possible identity, cause, or explanation of something related to the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "The phone number could have been one of the latest in phone scammer trends as well."
+      ],
+      "near_miss_distinctions": [
+        "The example expresses a possibility rather than a confirmed source or participant; the exact entity argument is not clear."
+      ],
+      "evidence_context_ids": [
+        "edge:9d3a98ee2a8553edac18b71b2fb303c8"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::speculator::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::spender::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "spender",
+      "definition": "The entity that pays or uses money for an expenditure associated with the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they spend for registering the puppy",
+        "I spent $90",
+        "spending 1500 on cards"
+      ],
+      "near_miss_distinctions": [
+        "Unlike source_of_money, this is the entity that spends rather than the origin from which money is obtained."
+      ],
+      "evidence_context_ids": [
+        "edge:60c479a034295534aae0de265a22d365",
+        "edge:0a7d84b390925e32bd3556510c058d24",
+        "edge:c7025f0de58f5392b84504befbb73a3c"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::spender::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::sponsor_named::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "sponsor_named",
+      "definition": "An entity identified as sponsoring something associated with the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they are sponsoring"
+      ],
+      "near_miss_distinctions": [
+        "The observed example supports sponsorship but does not establish what is sponsored; do not infer a named sponsor beyond the linked entity."
+      ],
+      "evidence_context_ids": [
+        "edge:836278da902551648d9a96d52f6dab00"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::sponsor_named::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::spouse::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "spouse",
+      "definition": "An entity identified as the husband or wife of a person involved in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "her husband",
+        "His wife"
+      ],
+      "near_miss_distinctions": [
+        "This is a kinship role associated with the event, not necessarily an actor in the event itself."
+      ],
+      "evidence_context_ids": [
+        "edge:f8e4fcb8d1fa56c4888f78eaf545d398",
+        "edge:8e781fc2181a548ea063e26c18144cba"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::spouse::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::starting_reference::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "starting_reference",
+      "definition": "A date or other reference point from which a period associated with the event begins to be measured.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "from date of receipt"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a general source, this is a temporal starting point used to calculate or begin a period."
+      ],
+      "evidence_context_ids": [
+        "edge:dafb5a1e5e8a51bfa582ae4295a0898c"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::starting_reference::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::stated rationale::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "stated rationale",
+      "definition": "A reason or rationale explicitly given in connection with the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "because of my credit score"
+      ],
+      "near_miss_distinctions": [
+        "The wording marks a stated rationale; unlike stated_reason, no evidence here establishes whether the label distinguishes rationale from a more direct cause."
+      ],
+      "evidence_context_ids": [
+        "edge:5809e78b51ef5ad59590726ca5d296ae"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::stated rationale::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::stated recipient::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "stated recipient",
+      "definition": "The entity explicitly identified as the recipient of a payment or other transfer in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a payment had been made to a Mai Diep Hong"
+      ],
+      "near_miss_distinctions": [
+        "Identifies who receives the transfer, not the source or payer."
+      ],
+      "evidence_context_ids": [
+        "edge:7426cbb22049577c9f60fabd5f8656c5"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::stated recipient::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::stated_amount::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "stated_amount",
+      "definition": "An amount explicitly stated in connection with the event, such as a price or monetary figure.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "($49.95)",
+        "MSRP $5,699"
+      ],
+      "near_miss_distinctions": [
+        "The label marks the stated amount without specifying whether it is a fee, cost, payment, or price."
+      ],
+      "evidence_context_ids": [
+        "edge:83640e2db43f506eb9858a3089bd54c0",
+        "edge:62bce086c401545c93c6a8122eb63827"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::stated_amount::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::stated_authority::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "stated_authority",
+      "definition": "An authority identified as acting or having a role in the event, here law enforcement.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "by the local cops"
+      ],
+      "near_miss_distinctions": [
+        "The example identifies an authority by which an action was performed; it does not establish that the authority merely stated a claim."
+      ],
+      "evidence_context_ids": [
+        "edge:d6fa6ed13c215391b113451447e39920"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::stated_authority::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::stated_delivery_provider::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "stated_delivery_provider",
+      "definition": "The delivery service or provider explicitly identified as handling delivery in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "UPS delivery"
+      ],
+      "near_miss_distinctions": [
+        "More specific than a general source or carrier role: the observed entity is named as the delivery provider."
+      ],
+      "evidence_context_ids": [
+        "edge:b6aa0a48ba0256e1a9d47e2475ac95be"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::stated_delivery_provider::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::stated_fee::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "stated_fee",
+      "definition": "A fee or charge stated in connection with the event, including what the fee is for.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "for the application",
+        "delivery fee"
+      ],
+      "near_miss_distinctions": [
+        "Unlike stated_amount, this label identifies a charge as a fee; the first excerpt is incomplete and does not independently specify an amount."
+      ],
+      "evidence_context_ids": [
+        "edge:07134a690699570e9a762d31a4d5fc9a",
+        "edge:03a0160d100654f0b3d9635ae926873d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::stated_fee::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::stated_head_office_address::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "stated_head_office_address",
+      "definition": "The address explicitly given as an entity's head-office location.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the head office was at 1100 4th Street SW, Washington, DC 20024"
+      ],
+      "near_miss_distinctions": [
+        "More specific than stated_location: it identifies a head-office address rather than a general location."
+      ],
+      "evidence_context_ids": [
+        "edge:a46e381a59705f8b97055e99f7afbf4d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::stated_head_office_address::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::stated_location::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "stated_location",
+      "definition": "A location explicitly stated for an entity or circumstance relevant to the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the company was in Germany"
+      ],
+      "near_miss_distinctions": [
+        "Unlike stated_head_office_address, the observed location is general and not specified as an address or headquarters."
+      ],
+      "evidence_context_ids": [
+        "edge:ceeed371a06553c3aeb782ecf9e36bc3"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::stated_location::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::stated_origin::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "stated_origin",
+      "definition": "The place or entity explicitly stated as the origin from which something in the event came.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "had to come from Nicaragua"
+      ],
+      "near_miss_distinctions": [
+        "Unlike stated_location, this specifically marks where something originated, rather than where an entity was located."
+      ],
+      "evidence_context_ids": [
+        "edge:34891bbcd0565060b4844373f7c93517"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::stated_origin::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::stated_prerequisite::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "stated_prerequisite",
+      "definition": "An action or condition explicitly presented as needing to occur before another event or step.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I would have to fill out a medical assessment form first"
+      ],
+      "near_miss_distinctions": [
+        "Unlike stated_required_action, this role specifically marks a prior condition or step, not simply an action required at any point."
+      ],
+      "evidence_context_ids": [
+        "edge:3504cdb5be9d5ab6a5ae60f33e7ff804"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::stated_prerequisite::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::stated_protocol::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "stated_protocol",
+      "definition": "A procedure or security protocol explicitly identified as relevant to the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "This is part of their security protocol"
+      ],
+      "near_miss_distinctions": [
+        "Identifies a protocol or procedure, not necessarily a single required action."
+      ],
+      "evidence_context_ids": [
+        "edge:491f968d5f3554d9b0516337fb8a186e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::stated_protocol::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::stated_purpose::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "stated_purpose",
+      "definition": "An action, outcome, or intended use explicitly given as the purpose of an event or requested step, including purposes for payments or other actions.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "to transport the money and vehicle",
+        "for filling fees and delivery fees",
+        "to get a background check",
+        "for the purchase of an apple computer"
+      ],
+      "near_miss_distinctions": [
+        "Unlike stated_reason, this identifies an intended goal or use rather than an explanation of why an event occurred; it is broader than stated_purpose_by_lister, which specifies who stated the purpose."
+      ],
+      "evidence_context_ids": [
+        "edge:ac78271a7bca597c94a2fe01be7c227d",
+        "edge:5c5dcfe4171f582589ffbc7ce2b16038",
+        "edge:f988488da0235d43ad45cb5ad49fc3ed",
+        "edge:d23f1ee91f135c58ae869aab42228eb1"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::stated_purpose::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::stated_purpose_by_lister::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "stated_purpose_by_lister",
+      "definition": "A purpose explicitly attributed to the lister or listing in connection with the event; the excerpt supplies the purpose but not clear evidence about the identity of the lister.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "to get a background check"
+      ],
+      "near_miss_distinctions": [
+        "Unlike stated_purpose, this label signals attribution to a lister; the single example does not clarify how that attribution is expressed."
+      ],
+      "evidence_context_ids": [
+        "edge:8c26c15d40ea5537b14827fa854ff949"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::stated_purpose_by_lister::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::stated_purpose_property::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "stated_purpose_property",
+      "definition": "A property-related purpose explicitly stated for an event or action, such as selling a timeshare.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "to sell your timeshare"
+      ],
+      "near_miss_distinctions": [
+        "Unlike general stated_purpose, the observed purpose is specifically associated with property; the example is insufficient to establish a narrower property-related distinction."
+      ],
+      "evidence_context_ids": [
+        "edge:da6c9daf3027549a88a0f7fb47c71fa5"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::stated_purpose_property::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::stated_reason::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "stated_reason",
+      "definition": "A reason explicitly given to explain an event, action, or decision.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "he didn’t have a terminal with him",
+        "He said that I was being charged because I have a Microsoft computer"
+      ],
+      "near_miss_distinctions": [
+        "Unlike stated_purpose, this explains why something happened rather than what goal an action was intended to achieve."
+      ],
+      "evidence_context_ids": [
+        "edge:1f0fb58a2235596f81c781c0feb36775",
+        "edge:87481466bcd553899b47087a16a6f9b9"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::stated_reason::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::stated_required_action::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "stated_required_action",
+      "definition": "An action explicitly described as necessary or required in connection with the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I needed to pay another negotiated balance"
+      ],
+      "near_miss_distinctions": [
+        "Unlike stated_prerequisite, the label does not itself indicate that the action must occur before another step."
+      ],
+      "evidence_context_ids": [
+        "edge:af9bc70e6eea5960bd1f45a69caef330"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::stated_required_action::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::stated_source::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "stated_source",
+      "definition": "An entity explicitly identified as the source from which something involved in the event came.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "it was from another person"
+      ],
+      "near_miss_distinctions": [
+        "Unlike source_of_claim or source_document, the example gives a general source and does not specify a source subtype."
+      ],
+      "evidence_context_ids": [
+        "edge:30a5b34f0eb75235a1f946fa44f26145"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::stated_source::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::stated_subject::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "stated_subject",
+      "definition": "The entity or topic that a statement associated with the event is about or refers to.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "which said it would be forwarded"
+      ],
+      "near_miss_distinctions": [
+        "The fragment does not make clear whether the argument is the grammatical subject, the subject matter, or the entity referred to; keep the interpretation narrow."
+      ],
+      "evidence_context_ids": [
+        "edge:58c9aeb475fc531fb9383159fc36240b"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::stated_subject::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::states_cost_of::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "states_cost_of",
+      "definition": "The entity whose cost is stated by the fee-amount proposition; the example links a stated $10 cost to a state government fee.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a state government fee that costs only $10"
+      ],
+      "near_miss_distinctions": [
+        "Unlike stated_amount or stated_fee, this label links the cost statement to what is said to cost that amount."
+      ],
+      "evidence_context_ids": [
+        "edge:31495335d36a5ff08e7f32725d532fe5"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::states_cost_of::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::status_source::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "status_source",
+      "definition": "An entity from which a status or account-related status statement is reported.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "The account says"
+      ],
+      "near_miss_distinctions": [
+        "Unlike speaker, this role is limited by the label to a source of status information; the example alone does not clarify whether the account is a literal account or an account service."
+      ],
+      "evidence_context_ids": [
+        "edge:dccca74064135ca0bb4a8cdb0448647b"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::status_source::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::sticker::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "sticker",
+      "definition": "A sticker entity involved in the event, such as one carried, applied, or bearing a company's marking.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "carry this promotional sticker",
+        "put the sticker",
+        "with our company Sticker"
+      ],
+      "near_miss_distinctions": [
+        "The excerpts show a physical or promotional sticker but do not establish a more specific role such as source, instrument, or identifier."
+      ],
+      "evidence_context_ids": [
+        "edge:26678ae200f65b3bb121f0682d8bd3be",
+        "edge:a53dfc0e55ba5454b16eb9e6d32223d2",
+        "edge:a5c7b809ae7955809e27286ff94691b3"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::sticker::Event>Entity"
+    }
+  ]
+}

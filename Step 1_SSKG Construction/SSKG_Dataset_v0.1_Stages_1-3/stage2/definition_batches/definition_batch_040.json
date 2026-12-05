@@ -1,0 +1,1189 @@
+{
+  "definitions": [
+    {
+      "definition_id": "event_type::image_authenticity_claim::",
+      "semantic_class": "event_type",
+      "raw_label": "image_authenticity_claim",
+      "definition": "A report or assertion that an image or set of images is fake; the label captures the authenticity claim, not independent verification.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The pictures of the puppies are fake."
+      ],
+      "near_miss_distinctions": [
+        "An image-location claim says where images can be found, not whether they are authentic."
+      ],
+      "evidence_context_ids": [
+        "event:af7ae827220b5b3cbccb37aa6fce486a"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::image_authenticity_claim::"
+    },
+    {
+      "definition_id": "event_type::image_location_claim::",
+      "semantic_class": "event_type",
+      "raw_label": "image_location_claim",
+      "definition": "A claim that an image or pictures can also be found at other websites; it does not itself assert that the images are authentic or fake.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The puppy pictures can be found on other websites."
+      ],
+      "near_miss_distinctions": [
+        "An image-authenticity claim evaluates whether an image is fake, rather than where it appears."
+      ],
+      "evidence_context_ids": [
+        "event:aa5aa33eaf6b5813abd827b61e57bcb4"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::image_location_claim::"
+    },
+    {
+      "definition_id": "event_type::image_search::",
+      "semantic_class": "event_type",
+      "raw_label": "image_search",
+      "definition": "An action of searching for images, including a reverse picture search, to find matching or related pictures or sites. The observed searches have different outcomes, so success is not part of the scope.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "He searched images but could not find other pictures of the same image.",
+        "The narrator performed a reverse picture search and found another website."
+      ],
+      "near_miss_distinctions": [
+        "A claim that an image appears on other websites is not itself the search action."
+      ],
+      "evidence_context_ids": [
+        "event:37d4805e4b30544bad6a086a5897e7bd",
+        "event:16049f436fa354c4926e551ad7893542"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::image_search::"
+    },
+    {
+      "definition_id": "event_type::image_sending::",
+      "semantic_class": "event_type",
+      "raw_label": "image_sending",
+      "definition": "An actual or requested transmission of a picture or image from one person to another. The examples include a completed sending and an action requested but not confirmed as completed.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The grant contact sent the narrator a picture of a check.",
+        "The narrator was asked to send a picture of an Amazon card."
+      ],
+      "near_miss_distinctions": [
+        "A request to send an image is separately labeled image_sending_request; do not assume the requested transmission occurred."
+      ],
+      "evidence_context_ids": [
+        "event:9f7c04fed3b7570ebd723afc90e668a1",
+        "event:3d44f89195965962b3ba17547b9116e4"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::image_sending::"
+    },
+    {
+      "definition_id": "event_type::image_sending_request::",
+      "semantic_class": "event_type",
+      "raw_label": "image_sending_request",
+      "definition": "A request or instruction for a recipient to send a picture or image; the label records the request, not completion of the sending.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The contact asked the narrator to send a picture of the back of an Amazon card."
+      ],
+      "near_miss_distinctions": [
+        "image_sending denotes the transmission itself; a request alone does not establish that it happened."
+      ],
+      "evidence_context_ids": [
+        "event:59af83c5987a5076906e1ff55a2d7973"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::image_sending_request::"
+    },
+    {
+      "definition_id": "event_type::image_taking::",
+      "semantic_class": "event_type",
+      "raw_label": "image_taking",
+      "definition": "An allegation that another party took or appropriated the narrator's images from a source such as Instagram. The instance describes the allegation and does not independently establish unauthorized taking.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The narrator alleges that a company stole images from Instagram."
+      ],
+      "near_miss_distinctions": [
+        "image_use describes subsequent use of images, rather than how they were obtained."
+      ],
+      "evidence_context_ids": [
+        "event:9697603e71de597182a478164e64cbb9"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::image_taking::"
+    },
+    {
+      "definition_id": "event_type::image_use::",
+      "semantic_class": "event_type",
+      "raw_label": "image_use",
+      "definition": "An allegation or report that a party is using another person's images, here on a website; it does not specify how the images were acquired.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A company was using the narrator's images on its website."
+      ],
+      "near_miss_distinctions": [
+        "image_taking concerns taking or obtaining images; image_use concerns their use."
+      ],
+      "evidence_context_ids": [
+        "event:62657bb16a5b5249ad87b3cd0edd2991"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::image_use::"
+    },
+    {
+      "definition_id": "event_type::impersonation::",
+      "semantic_class": "event_type",
+      "raw_label": "impersonation",
+      "definition": "An allegation that an account is posing as or representing a company rather than being its genuine account.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "An Instagram account is alleged to be impersonating the narrator's company."
+      ],
+      "near_miss_distinctions": [
+        "This is specifically a claim of assumed identity, not merely use of similar branding or a general company-name spoofing classification."
+      ],
+      "evidence_context_ids": [
+        "event:4de83eb717f55b84a1a6d77d10c9d79c"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::impersonation::"
+    },
+    {
+      "definition_id": "event_type::implied_communication::",
+      "semantic_class": "event_type",
+      "raw_label": "implied_communication",
+      "definition": "Communication that gives the recipient an impression or implication about what is required, without necessarily stating that requirement directly. Here a solicitation implies that money must be sent to complete a process and receive a deed copy.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The solicitation gives the impression that money must be sent to complete the process."
+      ],
+      "near_miss_distinctions": [
+        "An explicit request or instruction directly states what the recipient should do; this instance describes an impression conveyed by the solicitation."
+      ],
+      "evidence_context_ids": [
+        "event:be6932b981e85767b8d0448d41db6459"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::implied_communication::"
+    },
+    {
+      "definition_id": "event_type::impression::",
+      "semantic_class": "event_type",
+      "raw_label": "impression",
+      "definition": "A person's reported perception or evaluation of how something appeared; the instance concerns a website seeming legitimate, not verified legitimacy.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The narrator said the website did a good job of seeming legitimate."
+      ],
+      "near_miss_distinctions": [
+        "An impression records a person's perception and should not be treated as an independently established fact about the website."
+      ],
+      "evidence_context_ids": [
+        "event:44e4447dde995ca8b529be20d0bd85c5"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::impression::"
+    },
+    {
+      "definition_id": "event_type::in_person_pickup_proposition::",
+      "semantic_class": "event_type",
+      "raw_label": "in_person_pickup_proposition",
+      "definition": "A proposed or attempted arrangement for the narrator to pick something up in person; the observed instance does not establish that the proposal was accepted or pickup occurred.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The narrator tried to arrange an in-person pickup."
+      ],
+      "near_miss_distinctions": [
+        "A completed pickup is an event of collection, whereas this label captures only the proposition or attempt to arrange one."
+      ],
+      "evidence_context_ids": [
+        "event:6c9220a71665514c94f01438c0063ae3"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::in_person_pickup_proposition::"
+    },
+    {
+      "definition_id": "event_type::in_transit_claim::",
+      "semantic_class": "event_type",
+      "raw_label": "in_transit_claim",
+      "definition": "A reported assertion that an ordered item remains in transit toward its destination; the status is attributed to the message and is not independently verified.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "An email said the item was still in route to the destination."
+      ],
+      "near_miss_distinctions": [
+        "A verified transit event would assert the item's actual status rather than report a claim about it."
+      ],
+      "evidence_context_ids": [
+        "event:f0ce366fd3e656bc907829d771848643"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::in_transit_claim::"
+    },
+    {
+      "definition_id": "event_type::inability::",
+      "semantic_class": "event_type",
+      "raw_label": "inability",
+      "definition": "A stated lack of ability, access, means, or opportunity to perform an action. Instances cover interpretation, contacting or returning merchandise, travel, payment, sending, withdrawal, and providing something; in some cases the actor is unclear.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The narrator could not interpret a voicemail.",
+        "The narrator had no means to scan and send documents.",
+        "The narrator could not withdraw coins."
+      ],
+      "near_miss_distinctions": [
+        "This broad label captures inability in general; narrower labels specify a particular action, such as inability_to_call or inability_to_contact."
+      ],
+      "evidence_context_ids": [
+        "event:0d0237daa85b5e85819f8bebf9f76d9b",
+        "event:e25b8befbf7a51679f5630d30083d87f",
+        "event:e3dbf27d2c385002888ed211ae97afcb",
+        "event:0a3f330131a55bdbab1b714613195f84",
+        "event:91918305e6925a148aa83a8b82004673",
+        "event:c3b1d06a15fc53f3a0516cdbd0484b0f",
+        "event:63827825d75352cdb5005636f67d36ce",
+        "event:87f62edc4ac75c72a313e16322e7e79b"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::inability::"
+    },
+    {
+      "definition_id": "event_type::inability_claim::",
+      "semantic_class": "event_type",
+      "raw_label": "inability_claim",
+      "definition": "A person's reported assertion that they cannot perform an action under stated circumstances; this records the claim rather than independently proving the limitation.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Christa said she could not get the puppy because it would only be released to the narrator."
+      ],
+      "near_miss_distinctions": [
+        "inability_proposition captures the content of a proposition, while this instance is explicitly framed as a person's claim of inability."
+      ],
+      "evidence_context_ids": [
+        "event:004ac0502e44533187271302d8cf4dc4"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::inability_claim::"
+    },
+    {
+      "definition_id": "event_type::inability_proposition::",
+      "semantic_class": "event_type",
+      "raw_label": "inability_proposition",
+      "definition": "The content of a statement or reported response that a person cannot do something or that there is nothing they can do; the label marks the proposition, not necessarily a verified inability.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The company reportedly said there was nothing the narrator could do for the order.",
+        "A woman said she could not have the situation going on."
+      ],
+      "near_miss_distinctions": [
+        "inability_statement marks a directly reported utterance by its speaker; this label captures the proposition as reported content."
+      ],
+      "evidence_context_ids": [
+        "event:ef078a3537905ca19c7693962a673749",
+        "event:f90f6850d6585dd48689b47f4f13c256"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::inability_proposition::"
+    },
+    {
+      "definition_id": "event_type::inability_statement::",
+      "semantic_class": "event_type",
+      "raw_label": "inability_statement",
+      "definition": "A person's statement that they cannot carry out an action, in the observed case making a discussed payment.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The narrator said they could not make the payment."
+      ],
+      "near_miss_distinctions": [
+        "inability_proposition emphasizes reported propositional content; this label is tied to the act of stating one's inability."
+      ],
+      "evidence_context_ids": [
+        "event:6d35f4bccda85c8983edf69235142ae8"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::inability_statement::"
+    },
+    {
+      "definition_id": "event_type::inability_to_assist::",
+      "semantic_class": "event_type",
+      "raw_label": "inability_to_assist",
+      "definition": "A reported inability or refusal framed as inability to provide further help to someone; here it is attributed to the business by a reviewer.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The business allegedly said it could not help any further."
+      ],
+      "near_miss_distinctions": [
+        "General inability may concern any action; this label specifically concerns providing assistance."
+      ],
+      "evidence_context_ids": [
+        "event:377f496b911255768f7ee98872d097b7"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::inability_to_assist::"
+    },
+    {
+      "definition_id": "event_type::inability_to_call::",
+      "semantic_class": "event_type",
+      "raw_label": "inability_to_call",
+      "definition": "A stated inability to place a call to a particular number, with no call attempt necessarily implied.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The narrator said they could not call the provided number."
+      ],
+      "near_miss_distinctions": [
+        "inability_to_contact is broader and may involve other communication methods or reaching a person; an actual call is not established here."
+      ],
+      "evidence_context_ids": [
+        "event:c82425c8ef3b5b23a2b1b554c64fa205"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::inability_to_call::"
+    },
+    {
+      "definition_id": "event_type::inability_to_contact::",
+      "semantic_class": "event_type",
+      "raw_label": "inability_to_contact",
+      "definition": "A reported inability or lack of available means to reach a person or organization; examples do not consistently specify whether attempts were made.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "There was no way to contact the seller.",
+        "The narrator could not get ahold of supervisors or reach anyone at a company."
+      ],
+      "near_miss_distinctions": [
+        "inability_to_call is restricted to placing a call; inability_to_find_contact_information concerns locating contact details rather than reaching someone."
+      ],
+      "evidence_context_ids": [
+        "event:5361e8efebf35bba9cf8c692aff47bb4",
+        "event:e3955ccdab3355f9948e75ae94379a27",
+        "event:89fa78512c7150d7b5677ee354eb3fff",
+        "event:1a088d43169e5a35a74825dfaf3a652d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::inability_to_contact::"
+    },
+    {
+      "definition_id": "event_type::inability_to_find_contact_information::",
+      "semantic_class": "event_type",
+      "raw_label": "inability_to_find_contact_information",
+      "definition": "A reported failure or inability to locate contact details, here a telephone number for an organization.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The narrator could not find a contact number for the organization."
+      ],
+      "near_miss_distinctions": [
+        "inability_to_contact concerns reaching someone; this label concerns finding the information needed to do so."
+      ],
+      "evidence_context_ids": [
+        "event:00e602fb44015cb2a19574bb19d7041b"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::inability_to_find_contact_information::"
+    },
+    {
+      "definition_id": "event_type::inability_to_identify::",
+      "semantic_class": "event_type",
+      "raw_label": "inability_to_identify",
+      "definition": "A stated inability to determine which entity or candidate is the one being referred to, due to ambiguity such as multiple locations or name variations.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The narrator could not tell which company was involved among several locations and name variations."
+      ],
+      "near_miss_distinctions": [
+        "inability_to_locate_person is about finding a person, not determining which entity is the correct one."
+      ],
+      "evidence_context_ids": [
+        "event:8b373e13b477519793d20ba605e45d6c"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::inability_to_identify::"
+    },
+    {
+      "definition_id": "event_type::inability_to_locate_charge::",
+      "semantic_class": "event_type",
+      "raw_label": "inability_to_locate_charge",
+      "definition": "A reported proposition that someone could not find a charge; the instance is an account of what Marybelle insisted, not independently verified inability.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Marybelle reportedly insisted she could not find the charge."
+      ],
+      "near_miss_distinctions": [
+        "inability_to_locate_person concerns finding a person; this label concerns locating a charge or transaction."
+      ],
+      "evidence_context_ids": [
+        "event:5866c814a3cc5986a7a4ad1561b75e8b"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::inability_to_locate_charge::"
+    },
+    {
+      "definition_id": "event_type::inability_to_locate_person::",
+      "semantic_class": "event_type",
+      "raw_label": "inability_to_locate_person",
+      "definition": "A report that someone could not find a person; the identity or referent of the person is unclear in the observed instance.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The narrator said they could not find him anywhere."
+      ],
+      "near_miss_distinctions": [
+        "inability_to_identify concerns deciding which entity is meant, not finding a person at a location."
+      ],
+      "evidence_context_ids": [
+        "event:3319958a71e35334a400ba280a8d781b"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::inability_to_locate_person::"
+    },
+    {
+      "definition_id": "event_type::inability_to_provide::",
+      "semantic_class": "event_type",
+      "raw_label": "inability_to_provide",
+      "definition": "A report that a person cannot supply a requested item or information; here an operator could not provide a receipt.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The operator was unable to give the narrator the receipt."
+      ],
+      "near_miss_distinctions": [
+        "General inability is broader; this label specifies failure to provide something requested."
+      ],
+      "evidence_context_ids": [
+        "event:3582be0c51d85c8cb22891d8e49b189e"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::inability_to_provide::"
+    },
+    {
+      "definition_id": "event_type::inability_to_validate::",
+      "semantic_class": "event_type",
+      "raw_label": "inability_to_validate",
+      "definition": "A reported inability to substantiate or validate a claim, here by supplying contact information for Toyota; it does not establish that the claim is false.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Callers were unable to validate their claim with Toyota contact information."
+      ],
+      "near_miss_distinctions": [
+        "A claim being false is not equivalent to an inability to validate it; the observed label concerns missing substantiation."
+      ],
+      "evidence_context_ids": [
+        "event:8ca0300818b558b29d9de92e087a7431"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::inability_to_validate::"
+    },
+    {
+      "definition_id": "event_type::inability_to_view_information::",
+      "semantic_class": "event_type",
+      "raw_label": "inability_to_view_information",
+      "definition": "A reported restriction or inability to see specified information through an account, here credit-card information.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The narrator said the account did not allow them to see credit-card information."
+      ],
+      "near_miss_distinctions": [
+        "information_access is broader and can include obtaining information; this label specifically describes inability to view it."
+      ],
+      "evidence_context_ids": [
+        "event:bdddd0111b51599ebac75ecc450b530d"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::inability_to_view_information::"
+    },
+    {
+      "definition_id": "event_type::inability_to_visit::",
+      "semantic_class": "event_type",
+      "raw_label": "inability_to_visit",
+      "definition": "A reported inability to visit someone, in the observed case attributed to distance and limited money.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The narrator could not visit a brother because they lived far away and had little money."
+      ],
+      "near_miss_distinctions": [
+        "A proposed in-person pickup is not a visit that the person is unable to make."
+      ],
+      "evidence_context_ids": [
+        "event:db97f4d2d1d6522f8f6e77a03c75a004"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::inability_to_visit::"
+    },
+    {
+      "definition_id": "event_type::inability_to_warn::",
+      "semantic_class": "event_type",
+      "raw_label": "inability_to_warn",
+      "definition": "A reported inability to warn other people, here associated with the narrator's review being taken down.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The narrator said they could not warn others."
+      ],
+      "near_miss_distinctions": [
+        "A warning actually communicated is distinct from inability to communicate one."
+      ],
+      "evidence_context_ids": [
+        "event:487a774e58df594a8f94c8d81194cf9a"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::inability_to_warn::"
+    },
+    {
+      "definition_id": "event_type::inattention::",
+      "semantic_class": "event_type",
+      "raw_label": "inattention",
+      "definition": "A person's attribution of an outcome or mistake to not paying sufficient attention to a website or other matter.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The narrator said they did not pay close enough attention to the website they clicked."
+      ],
+      "near_miss_distinctions": [
+        "This concerns insufficient attention, not a claim that the website itself was misleading or fraudulent."
+      ],
+      "evidence_context_ids": [
+        "event:930622186cb95348a91934ecd0a0377a"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::inattention::"
+    },
+    {
+      "definition_id": "event_type::incarceration::",
+      "semantic_class": "event_type",
+      "raw_label": "incarceration",
+      "definition": "A report that a person has been jailed or incarcerated; the observed narrative alleges repeated jail stays and links them to nonpayment of employees.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The narrator alleged that Roger had been to jail several times."
+      ],
+      "near_miss_distinctions": [
+        "An allegation of incarceration is not independent confirmation of a criminal conviction or the stated reason."
+      ],
+      "evidence_context_ids": [
+        "event:12342e243b19535c9cf5fcf3c3373d40"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::incarceration::"
+    },
+    {
+      "definition_id": "event_type::incident_classification::",
+      "semantic_class": "event_type",
+      "raw_label": "incident_classification",
+      "definition": "A report-metadata act of classifying an incident by scam type and related identifiers, such as business name used or company-name spoofing; it records a classification, not verification of the allegations.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Metadata classifies the report as an employment scam and lists a business name and company-name spoofing."
+      ],
+      "near_miss_distinctions": [
+        "This is an administrative/report classification rather than a narrative event proving that the classified conduct occurred."
+      ],
+      "evidence_context_ids": [
+        "event:120918b458ca54c882c23fc4e4595cf4"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::incident_classification::"
+    },
+    {
+      "definition_id": "event_type::included_refreshments_statement::",
+      "semantic_class": "event_type",
+      "raw_label": "included_refreshments_statement",
+      "definition": "A statement in a form or course information that lunch and refreshments are included.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The information says lunch and refreshments are included."
+      ],
+      "near_miss_distinctions": [
+        "This records what the information states, not whether refreshments were actually provided."
+      ],
+      "evidence_context_ids": [
+        "event:2c72dcb7e29f5853a078e7e11a81ef12"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::included_refreshments_statement::"
+    },
+    {
+      "definition_id": "event_type::income_reporting_claim::",
+      "semantic_class": "event_type",
+      "raw_label": "income_reporting_claim",
+      "definition": "A caller's assertion that the recipient failed to report income; the instance records the allegation, not an established failure.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The caller said the narrator had failed to report income."
+      ],
+      "near_miss_distinctions": [
+        "An established income-reporting failure would be a factual event, whereas this label is explicitly a claim."
+      ],
+      "evidence_context_ids": [
+        "event:23fd556dedb757248a25027c2607aa79"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::income_reporting_claim::"
+    },
+    {
+      "definition_id": "event_type::income_state::",
+      "semantic_class": "event_type",
+      "raw_label": "income_state",
+      "definition": "A reported condition relating to income or benefits; in the sole example, a month of Social Security income is described as short in connection with a death.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The narrator says this is a short month for Social Security."
+      ],
+      "near_miss_distinctions": [
+        "The example is too limited to determine whether this label covers income amounts, timing, or other income conditions."
+      ],
+      "evidence_context_ids": [
+        "event:76ffc81e50175968a6965fd6de2416ff"
+      ],
+      "uncertainty": "high",
+      "context_key": "event_type::income_state::"
+    },
+    {
+      "definition_id": "event_type::incoming call::",
+      "semantic_class": "event_type",
+      "raw_label": "incoming call",
+      "definition": "A call received by the narrator, referenced in the account as a particular call and associated with the Alberta Better Business Bureau name. The evidence does not specify further call mechanics.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The narrator refers to a call made under the Alberta Better Business Bureau name."
+      ],
+      "near_miss_distinctions": [
+        "The spelling includes a space and is retained as a separate raw label from incoming_call; the single example does not establish whether their usage differs."
+      ],
+      "evidence_context_ids": [
+        "event:2a0cf9b007e25f6f967140e95bee3725"
+      ],
+      "uncertainty": "high",
+      "context_key": "event_type::incoming call::"
+    },
+    {
+      "definition_id": "event_type::incoming_call::",
+      "semantic_class": "event_type",
+      "raw_label": "incoming_call",
+      "definition": "A call received by the narrator, in examples with caller identification or a stated date/time, and including an answered call or a minimally described received call.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A call displayed Rowe Construction on caller ID and the narrator answered.",
+        "The narrator answered a call on 19 June.",
+        "The narrator received a call from an unidentified caller."
+      ],
+      "near_miss_distinctions": [
+        "incoming_calls is used for repeated or plural calls; incoming_call_and_voicemail explicitly includes a voicemail."
+      ],
+      "evidence_context_ids": [
+        "event:d30ea44a4721566fb9ad3bd29d631434",
+        "event:c8da8ce626b7574b9888abfa7c438684",
+        "event:4bb1297d5e5650c7b929688304125198"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::incoming_call::"
+    },
+    {
+      "definition_id": "event_type::incoming_call_and_voicemail::",
+      "semantic_class": "event_type",
+      "raw_label": "incoming_call_and_voicemail",
+      "definition": "An incoming call event described together with a voicemail or message left by the caller, sometimes with a callback number.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A caller left a message and callback number; a later call from another number left the same message."
+      ],
+      "near_miss_distinctions": [
+        "incoming_call alone does not require a message to be left; this label includes both the call and voicemail content."
+      ],
+      "evidence_context_ids": [
+        "event:435d93b9a9cb526bba5968b13717ec9e",
+        "event:d7d1af5dcd0657d9aa0bd5a0a3c5cb30"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::incoming_call_and_voicemail::"
+    },
+    {
+      "definition_id": "event_type::incoming_calls::",
+      "semantic_class": "event_type",
+      "raw_label": "incoming_calls",
+      "definition": "Multiple or repeated calls received by one or more people or devices, including frequent calls from multiple or out-of-state numbers.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The narrator received several out-of-state calls daily.",
+        "The narrator and wife began receiving calls on their devices.",
+        "The narrator received about half a dozen calls a day from different numbers."
+      ],
+      "near_miss_distinctions": [
+        "incoming_call describes an individual call; the plural label captures repeated or multiple calls."
+      ],
+      "evidence_context_ids": [
+        "event:2b792d3f730d5120a7c579be2a098538",
+        "event:9b72067418df5c79a3f4d4d101dee5fd",
+        "event:c7e44b5a305358cdae2e5aa478433705"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::incoming_calls::"
+    },
+    {
+      "definition_id": "event_type::incoming_phone_call::",
+      "semantic_class": "event_type",
+      "raw_label": "incoming_phone_call",
+      "definition": "A phone call placed to and received by the narrator, sometimes with the stated location or information conveyed by the call.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A number called the narrator at work.",
+        "The narrator received a phone call that informed them of something."
+      ],
+      "near_miss_distinctions": [
+        "incoming_phone_calls is plural and may describe calls to multiple phones or repeated calls; incoming_call_and_voicemail requires a message left."
+      ],
+      "evidence_context_ids": [
+        "event:a2918e47b89952a0bd4c716e46545ba1",
+        "event:8e5769ca798e5d64806da5010a8edbf6"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::incoming_phone_call::"
+    },
+    {
+      "definition_id": "event_type::incoming_phone_calls::",
+      "semantic_class": "event_type",
+      "raw_label": "incoming_phone_calls",
+      "definition": "Multiple phone calls received by the narrator, including calls to home and cell phones and calls involving a recording.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A number called the narrator's home phone and cell phone, both with a recording."
+      ],
+      "near_miss_distinctions": [
+        "incoming_phone_call is singular; the evidence does not establish whether this plural label requires a recording."
+      ],
+      "evidence_context_ids": [
+        "event:0d2651d56861545a81ffe0ee272633cb"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::incoming_phone_calls::"
+    },
+    {
+      "definition_id": "event_type::incomplete_work::",
+      "semantic_class": "event_type",
+      "raw_label": "incomplete_work",
+      "definition": "A report that a person performs work only partially and does not finish it to the expected standard; the observed example concerns website development.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The narrator alleges that a developer gets a website about 80% done but never finishes it as expected."
+      ],
+      "near_miss_distinctions": [
+        "A completed but unsatisfactory deliverable is not necessarily incomplete; the example specifically alleges unfinished work."
+      ],
+      "evidence_context_ids": [
+        "event:8ce601358ccc5971b2e6fbaaab1cfe5e"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::incomplete_work::"
+    },
+    {
+      "definition_id": "event_type::inconvenience::",
+      "semantic_class": "event_type",
+      "raw_label": "inconvenience",
+      "definition": "A person's characterization of a situation as causing difficulty or disruption; the example gives the narrator's college-student circumstances as context.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The narrator said the situation was extremely inconvenient."
+      ],
+      "near_miss_distinctions": [
+        "This is an evaluation of burden, not necessarily a claim of inability or financial loss."
+      ],
+      "evidence_context_ids": [
+        "event:3a71a5c63c015a4db184f21db1a29501"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::inconvenience::"
+    },
+    {
+      "definition_id": "event_type::incorrect_items_claim::",
+      "semantic_class": "event_type",
+      "raw_label": "incorrect_items_claim",
+      "definition": "A reviewer's assertion that received items do not match the items ordered, with discrepancies described for particular products; it records the claim, not independent verification.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The reviewer said all received items were incorrect relative to the listed products."
+      ],
+      "near_miss_distinctions": [
+        "A general complaint about quality or damage does not entail that the wrong items were delivered."
+      ],
+      "evidence_context_ids": [
+        "event:97c79f9483a65ee8b5b1fd71f7ceab54"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::incorrect_items_claim::"
+    },
+    {
+      "definition_id": "event_type::inducement_attempt::",
+      "semantic_class": "event_type",
+      "raw_label": "inducement_attempt",
+      "definition": "A reported attempt to get or persuade a recipient to pay a fee, here an $85 fee in addition to a state-government fee; payment need not occur.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Workplace Compliance Services was said to be trying to get the recipient to pay an $85 fee."
+      ],
+      "near_miss_distinctions": [
+        "A completed payment is not implied; this label concerns an effort to induce payment."
+      ],
+      "evidence_context_ids": [
+        "event:a1d89e445b81518790e167266bba0737"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::inducement_attempt::"
+    },
+    {
+      "definition_id": "event_type::infection_count_claim::",
+      "semantic_class": "event_type",
+      "raw_label": "infection_count_claim",
+      "definition": "A sender's claim about the number of people allegedly infected with malware; the reported count is not independently verified.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The sender claimed to have infected about 6,000 people with malware."
+      ],
+      "near_miss_distinctions": [
+        "This is a claim about an infection count, not confirmation that the infections occurred."
+      ],
+      "evidence_context_ids": [
+        "event:ff3ababfc38a5c58be57630ef8f0d477"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::infection_count_claim::"
+    },
+    {
+      "definition_id": "event_type::inference::",
+      "semantic_class": "event_type",
+      "raw_label": "inference",
+      "definition": "A conclusion or tentative interpretation drawn by a narrator from information or circumstances. Examples include conclusions about creators, motives, image authenticity, a check's origin, or a possible tracking-code concealment; these remain the narrator's inferences.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The narrator concluded that three people created a system.",
+        "The narrator inferred that pictures were fake based on their date.",
+        "Numbers on a check seemed to indicate a possible bank origin."
+      ],
+      "near_miss_distinctions": [
+        "An inference is not an independently established fact; explicit reported assertions by another party may instead be claims or statements."
+      ],
+      "evidence_context_ids": [
+        "event:c4f24d808129509ea38aff17be3f6486",
+        "event:48a38acd58c75a4e9cd1fe04558e7162",
+        "event:b90a10141d0056b4a7e448837236c205",
+        "event:5471d0a3b2db5f7fba331342e71d0676",
+        "event:fabd59c2eedc57e5a315eaa16a48b408"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::inference::"
+    },
+    {
+      "definition_id": "event_type::infidelity::",
+      "semantic_class": "event_type",
+      "raw_label": "infidelity",
+      "definition": "A report that a romantic partner or former partner cheated, here with the person's best friend.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A man's ex was reported to have cheated with his best friend."
+      ],
+      "near_miss_distinctions": [
+        "The example is a reported relationship allegation; the label does not establish its truth."
+      ],
+      "evidence_context_ids": [
+        "event:2c4c3dd99a0b54b1b2d292ada4c2d259"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::infidelity::"
+    },
+    {
+      "definition_id": "event_type::inform::",
+      "semantic_class": "event_type",
+      "raw_label": "inform",
+      "definition": "An act of telling or informing another person about something, including personal status or an intended report. The examples are direct communications by the narrator to a caller.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The narrator informed the caller that they were a federal employee.",
+        "The narrator told the caller they intended to report him."
+      ],
+      "near_miss_distinctions": [
+        "information disclosure is specifically provision of personal information; inform covers a wider range of communicated content."
+      ],
+      "evidence_context_ids": [
+        "event:d7e48e4d9c2f5d15abc171be75bb8ebc",
+        "event:64a7c762ac80522697fd4e033edd4e9f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::inform::"
+    },
+    {
+      "definition_id": "event_type::information disclosure::",
+      "semantic_class": "event_type",
+      "raw_label": "information disclosure",
+      "definition": "An act of giving or revealing information to another party, in the observed instance the narrator providing their date of birth to a caller.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The narrator gave the caller their date of birth."
+      ],
+      "near_miss_distinctions": [
+        "information_collection describes another party obtaining or requesting information; disclosure emphasizes the source providing it."
+      ],
+      "evidence_context_ids": [
+        "event:63b8fc6bb90b5187aa40b6e8a4059135"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::information disclosure::"
+    },
+    {
+      "definition_id": "event_type::information lookup::",
+      "semantic_class": "event_type",
+      "raw_label": "information lookup",
+      "definition": "A requested action to consult or retrieve information, here invoice details through a provided link; the evidence does not establish that the recipient performed the lookup.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "An email asks the recipient to find invoice details at a linked page."
+      ],
+      "near_miss_distinctions": [
+        "information_check describes an actual check in the observed example; this label records a request to look up information."
+      ],
+      "evidence_context_ids": [
+        "event:d42c291221345eeb92f51afe23013f94"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::information lookup::"
+    },
+    {
+      "definition_id": "event_type::information state::",
+      "semantic_class": "event_type",
+      "raw_label": "information state",
+      "definition": "A person's reported state of having little information about a situation.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The narrator said they did not have much information."
+      ],
+      "near_miss_distinctions": [
+        "information_access concerns obtaining or accessing information; this label describes how much information the person has."
+      ],
+      "evidence_context_ids": [
+        "event:a2ae187e68ab5da3aa2dbfdbb64547e4"
+      ],
+      "uncertainty": "high",
+      "context_key": "event_type::information state::"
+    },
+    {
+      "definition_id": "event_type::information_access::",
+      "semantic_class": "event_type",
+      "raw_label": "information_access",
+      "definition": "A report concerning access to information, including inability to obtain company information and another party's access to timeshare information. The examples differ in who accesses information and whether access is blocked or obtained, so scope is broad and direction is not settled.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A customer could not get information on a company until a trial period ended.",
+        "A company had somehow accessed the narrator's timeshare information."
+      ],
+      "near_miss_distinctions": [
+        "inability_to_view_information specifically concerns viewing information; information_access here also includes obtaining information and access by another party."
+      ],
+      "evidence_context_ids": [
+        "event:1fc8de1b67a457f092a41a25d8a364fe",
+        "event:3f2ff0eff4df52c1b5ee3b3c719296cd"
+      ],
+      "uncertainty": "high",
+      "context_key": "event_type::information_access::"
+    },
+    {
+      "definition_id": "event_type::information_and_escalation_request::",
+      "semantic_class": "event_type",
+      "raw_label": "information_and_escalation_request",
+      "definition": "A request that combines seeking escalation to a supervisor with a request for information or identifying details, here a physical address.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The narrator asked to speak with a supervisor and requested a physical address."
+      ],
+      "near_miss_distinctions": [
+        "A request for information alone does not include the escalation component present in this instance."
+      ],
+      "evidence_context_ids": [
+        "event:f4bdd36e26da57f89fb8ebe7a92b9be4"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::information_and_escalation_request::"
+    },
+    {
+      "definition_id": "event_type::information_assessment::",
+      "semantic_class": "event_type",
+      "raw_label": "information_assessment",
+      "definition": "An evaluation of information as flawed or otherwise deficient; the instance records the narrator's assessment.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The narrator said the information being used was flawed."
+      ],
+      "near_miss_distinctions": [
+        "information_correction describes changing or correcting information, rather than evaluating it."
+      ],
+      "evidence_context_ids": [
+        "event:9acc477f257a5275b98490d3b0c1ecc6"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::information_assessment::"
+    },
+    {
+      "definition_id": "event_type::information_check::",
+      "semantic_class": "event_type",
+      "raw_label": "information_check",
+      "definition": "An action of checking information, here using a tablet to look up a number and see whether similar scams were occurring.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The narrator checked a number and searched for similar scams."
+      ],
+      "near_miss_distinctions": [
+        "information lookup in the observed example is requested rather than confirmed as performed."
+      ],
+      "evidence_context_ids": [
+        "event:3fd4c95e70e65f399cb9d5d9caa56968"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::information_check::"
+    },
+    {
+      "definition_id": "event_type::information_collection::",
+      "semantic_class": "event_type",
+      "raw_label": "information_collection",
+      "definition": "An act or requested act of gathering personal or other information, including financial and identity details. The examples include reported completed collection and a request to collect, so completion is not required by the label.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A company reportedly collected personal identity and bank information.",
+        "An agent asked whether they could collect the recipient's information.",
+        "A company took copies of identity and banking documents."
+      ],
+      "near_miss_distinctions": [
+        "information disclosure describes the source providing information; information_collection centers on the collector or the requested gathering, though the examples do not always specify whether collection was consensual."
+      ],
+      "evidence_context_ids": [
+        "event:a1212f4a3910519fb884642b4a9ba57d",
+        "event:bd2f7c35d4c75a9d9bdea4dad58bec33",
+        "event:54a96030815c5719ad5a185cd246aadf",
+        "event:c295b410a9d65c8b91db27c5dc2ba1b3"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::information_collection::"
+    },
+    {
+      "definition_id": "event_type::information_condition::",
+      "semantic_class": "event_type",
+      "raw_label": "information_condition",
+      "definition": "A conditional clause that makes a return-call invitation applicable if the recipient needs information or has questions.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The speaker says to call back if information is needed or there are questions."
+      ],
+      "near_miss_distinctions": [
+        "This is a condition on a communication or request, not a report that information was actually requested or provided."
+      ],
+      "evidence_context_ids": [
+        "event:248de8eae94c5810ada8a3b7fb3a5a28"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::information_condition::"
+    },
+    {
+      "definition_id": "event_type::information_confirmation::",
+      "semantic_class": "event_type",
+      "raw_label": "information_confirmation",
+      "definition": "An act of confirming information already known or presented, here the narrator's address and last four Social Security number digits.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The caller confirmed the narrator's address and the last four digits of their SSN."
+      ],
+      "near_miss_distinctions": [
+        "information_correction changes information; confirmation affirms or verifies it."
+      ],
+      "evidence_context_ids": [
+        "event:71b71902142153e49eb883834f9255a4"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::information_confirmation::"
+    },
+    {
+      "definition_id": "event_type::information_correction::",
+      "semantic_class": "event_type",
+      "raw_label": "information_correction",
+      "definition": "An act of correcting information that another person provided, here a partially correct house address.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The narrator corrected information about the house address."
+      ],
+      "near_miss_distinctions": [
+        "information_confirmation affirms information rather than correcting it."
+      ],
+      "evidence_context_ids": [
+        "event:49360318997c55bb8cee96f4eddc154d"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::information_correction::"
+    },
+    {
+      "definition_id": "event_type::information_deletion::",
+      "semantic_class": "event_type",
+      "raw_label": "information_deletion",
+      "definition": "A stated or promised removal of collected information; the observed instance makes deletion conditional on receiving money and does not say deletion occurred.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The sender said collected information would be removed after receiving money."
+      ],
+      "near_miss_distinctions": [
+        "Completed deletion is not established; this instance is a conditional promise or claim about future removal."
+      ],
+      "evidence_context_ids": [
+        "event:5a87d0fa409c5f3692865cd65f76625a"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::information_deletion::"
+    }
+  ]
+}

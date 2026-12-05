@@ -1,0 +1,1321 @@
+{
+  "definitions": [
+    {
+      "definition_id": "event_type::transfer_initiation_claim::",
+      "semantic_class": "event_type",
+      "raw_label": "transfer_initiation_claim",
+      "definition": "A reported statement that a transfer process is being initiated, without establishing that the transfer was completed or funds released.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“gets the transfer process initiated”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a transfer request or instruction, this is a claim that initiation is underway."
+      ],
+      "evidence_context_ids": [
+        "event:11a56ef9628c55efbf0888176bb90a35"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::transfer_initiation_claim::"
+    },
+    {
+      "definition_id": "event_type::transfer_instruction::",
+      "semantic_class": "event_type",
+      "raw_label": "transfer_instruction",
+      "definition": "A reported instruction or asserted need to make a funds transfer, here an international transfer; the instance does not establish that it was carried out.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“I would need to make an international funds transfer”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike transfer_initiation_claim, this states a required or directed action rather than that initiation is underway."
+      ],
+      "evidence_context_ids": [
+        "event:da443b0404235a448ab66d7cb6899955"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::transfer_instruction::"
+    },
+    {
+      "definition_id": "event_type::transfer_offer::",
+      "semantic_class": "event_type",
+      "raw_label": "transfer_offer",
+      "definition": "An offer to transfer a telephone call to another person or department, conditional here on the recipient waiting in line.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“she could transfer the call to her collections manager”"
+      ],
+      "near_miss_distinctions": [
+        "The transferred object is the call, not money or property."
+      ],
+      "evidence_context_ids": [
+        "event:c7279c08682e58908cf87f21430c838f"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::transfer_offer::"
+    },
+    {
+      "definition_id": "event_type::transfer_request::",
+      "semantic_class": "event_type",
+      "raw_label": "transfer_request",
+      "definition": "A reported direction to go to a service and send a specified sum to a named recipient, including a stated fee; performance is not established.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“go to a MoneyGram store and make a MoneyGram transfer”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike transfer_instruction's general need for an international transfer, this instance gives a specific destination, recipient, and amount."
+      ],
+      "evidence_context_ids": [
+        "event:2429b3156df151faab9c95d2f98bafbe"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::transfer_request::"
+    },
+    {
+      "definition_id": "event_type::transit_stuck::",
+      "semantic_class": "event_type",
+      "raw_label": "transit_stuck",
+      "definition": "A reported proposition that an item—in the example, a dog—is stuck while in transit at a location, attributed to a speaker rather than independently verified.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“the dog was stuck in transit in Chicago”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a shipment event, this specifically asserts a delay or inability to proceed during transit."
+      ],
+      "evidence_context_ids": [
+        "event:827eba127bb05a8c8a719aefcb08b608"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::transit_stuck::"
+    },
+    {
+      "definition_id": "event_type::translation_state::",
+      "semantic_class": "event_type",
+      "raw_label": "translation_state",
+      "definition": "A reported state in which some content in a transcribed version has not been translated.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“not everything was translated”"
+      ],
+      "near_miss_distinctions": [
+        "This concerns completeness of translation, not transcription itself."
+      ],
+      "evidence_context_ids": [
+        "event:dd6be0c697b656e289a3ed380837e03b"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::translation_state::"
+    },
+    {
+      "definition_id": "event_type::transport::",
+      "semantic_class": "event_type",
+      "raw_label": "transport",
+      "definition": "Movement or planned movement of a person, item, or package from one place to another, including taking it to a buyer, service location, or destination by vehicle. The examples include proposed tasks as well as described driving.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“pick it up and take it to them”",
+        "“take the packages to the Post Office”",
+        "“drives you 45 minutes into New Jersey”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a transport explanation, this describes the movement or its proposed performance rather than explaining a fee."
+      ],
+      "evidence_context_ids": [
+        "event:efcbb76eb2925d9892059e6a5a09c443",
+        "event:09f641290c4d53329a2fab537a2431d9",
+        "event:addd47a9b6345fa5b92ee72df97fe67d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::transport::"
+    },
+    {
+      "definition_id": "event_type::transport_explanation::",
+      "semantic_class": "event_type",
+      "raw_label": "transport_explanation",
+      "definition": "A reported explanation that a fee is for transporting a vehicle and check to the narrator's state.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“this was to transport the vehicle and check to my state”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike transport, this is an explanation of the stated purpose of a fee, not a transport action itself."
+      ],
+      "evidence_context_ids": [
+        "event:346a46a0e1415c1f8524135555b04cea"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::transport_explanation::"
+    },
+    {
+      "definition_id": "event_type::travel::",
+      "semantic_class": "event_type",
+      "raw_label": "travel",
+      "definition": "Going or being instructed or expected to go to a place. The examples include both reported completed travel and intended or directed travel, so completion must be determined from context.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“By the time I got to the store”",
+        "“told to go to a store”",
+        "“wanted me to go to a branch”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike transport, travel centers on a person going somewhere, not moving an item or passenger as a service."
+      ],
+      "evidence_context_ids": [
+        "event:860c940fb8c05649a7e7d720367f5dfe",
+        "event:109b96795515589283cdb8ea9e4067f3",
+        "event:c9982e69f135568eb9daf4dd887f46da",
+        "event:c0821fdf7e8c58a984683fb395fef167",
+        "event:de0aa3acbc915951ad3512c6eb8b3e5f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::travel::"
+    },
+    {
+      "definition_id": "event_type::travel_claim::",
+      "semantic_class": "event_type",
+      "raw_label": "travel_claim",
+      "definition": "A speaker's claim that they are traveling or on their way to a destination for a stated purpose; the instance does not independently confirm the travel.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“they were on their way to Alabama”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike travel, this explicitly marks travel as a reported claim by another party."
+      ],
+      "evidence_context_ids": [
+        "event:1b57b9190716588bb0d1644fcf1008db"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::travel_claim::"
+    },
+    {
+      "definition_id": "event_type::travel_with_payment::",
+      "semantic_class": "event_type",
+      "raw_label": "travel_with_payment",
+      "definition": "A message describing intended travel to a location with payment to be brought or delivered, without establishing either as completed.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“come over with the payment within the week”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a general travel claim, the described travel is specifically linked to bringing payment."
+      ],
+      "evidence_context_ids": [
+        "event:b67e6d9da6a95ca1aebf3327c5d91a0a"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::travel_with_payment::"
+    },
+    {
+      "definition_id": "event_type::tree_cutting::",
+      "semantic_class": "event_type",
+      "raw_label": "tree_cutting",
+      "definition": "Cutting down trees, here several mature trees behind a home, reportedly performed for neighbors.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“cutting down several mature trees”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike tree_trimming, the described action is cutting trees down rather than trimming them."
+      ],
+      "evidence_context_ids": [
+        "event:408cfe19336752a9945eeafdf397071e"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::tree_cutting::"
+    },
+    {
+      "definition_id": "event_type::tree_trimming::",
+      "semantic_class": "event_type",
+      "raw_label": "tree_trimming",
+      "definition": "Trimming trees, described by the narrator as having been done poorly.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“trimmed my trees poorly”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike tree_cutting, this refers to trimming rather than cutting down trees."
+      ],
+      "evidence_context_ids": [
+        "event:1c37e5b6d69f5be296582a46c8f0e865"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::tree_trimming::"
+    },
+    {
+      "definition_id": "event_type::trial_period::",
+      "semantic_class": "event_type",
+      "raw_label": "trial_period",
+      "definition": "A limited trial period for a service or product, here treated in the account as having ended before a charge, though the timing described is not fully clear.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“until what they called ‘the trial period’ was over”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike trial_start, this concerns the period as a whole or its ending, not its start date."
+      ],
+      "evidence_context_ids": [
+        "event:4344c33bf26c58bfb0b39d2d98a709fb"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::trial_period::"
+    },
+    {
+      "definition_id": "event_type::trial_start::",
+      "semantic_class": "event_type",
+      "raw_label": "trial_start",
+      "definition": "The reported beginning date of a free trial.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“started my free trial was on the 20th of February”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike trial_period, this identifies when the trial began."
+      ],
+      "evidence_context_ids": [
+        "event:81b38273b47352d88c94714a98883d1b"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::trial_start::"
+    },
+    {
+      "definition_id": "event_type::trial_status_claim::",
+      "semantic_class": "event_type",
+      "raw_label": "trial_status_claim",
+      "definition": "A statement by a named organization describing an item or offer as a trial of a specified duration.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“It was a 14 day trial”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike trial_start, this characterizes the trial and its duration rather than when it began."
+      ],
+      "evidence_context_ids": [
+        "event:015dd6e9d1f15592a3e437ea6baadc27"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::trial_status_claim::"
+    },
+    {
+      "definition_id": "event_type::truck_shipment::",
+      "semantic_class": "event_type",
+      "raw_label": "truck_shipment",
+      "definition": "A proposed future shipment of a truck from one location to another, here represented as free; occurrence is not established.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“they will ship the truck from North Dakota to my door”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike transport generally, this specifically concerns shipment of a truck."
+      ],
+      "evidence_context_ids": [
+        "event:0a87a52cbbe15a71bc2bb7142ce209a7"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::truck_shipment::"
+    },
+    {
+      "definition_id": "event_type::try_on::",
+      "semantic_class": "event_type",
+      "raw_label": "try_on",
+      "definition": "Trying on clothing to assess fit or appearance, here dozens of dresses at a bridal store.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“We tried on dozens of dresses”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike merely viewing or purchasing clothing, this entails putting it on."
+      ],
+      "evidence_context_ids": [
+        "event:8de6514db05d5ca2a10fbc90a7009698"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::try_on::"
+    },
+    {
+      "definition_id": "event_type::typing::",
+      "semantic_class": "event_type",
+      "raw_label": "typing",
+      "definition": "Beginning to enter text using a keyboard or similar input method; the text is described as nasty but not specified.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“he started to type … (nasty)”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike typing_commands, the example does not describe typing commands into a computer."
+      ],
+      "evidence_context_ids": [
+        "event:1bb532bfce785854a3b6aa0caa8e5fb9"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::typing::"
+    },
+    {
+      "definition_id": "event_type::typing_commands::",
+      "semantic_class": "event_type",
+      "raw_label": "typing_commands",
+      "definition": "A request that someone begin entering commands into their computer; the instance does not say the request was followed.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“start typing some commands into my computer”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike typing generally, the entered material is specifically computer commands and the example is a requested action."
+      ],
+      "evidence_context_ids": [
+        "event:3738765d2c815925a5b6dbf2796505ff"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::typing_commands::"
+    },
+    {
+      "definition_id": "event_type::unanswered_calls::",
+      "semantic_class": "event_type",
+      "raw_label": "unanswered_calls",
+      "definition": "Attempts to make telephone calls that receive no answer, here involving the narrator and spouse.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“no one is answering our calls”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike unanswered_contact, this explicitly concerns calls made by the narrators."
+      ],
+      "evidence_context_ids": [
+        "event:6c7c4934ed8f5001bb61adbe748ea036"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::unanswered_calls::"
+    },
+    {
+      "definition_id": "event_type::unanswered_contact::",
+      "semantic_class": "event_type",
+      "raw_label": "unanswered_contact",
+      "definition": "A report that phone numbers do not answer when contacted, including a number represented as belonging to a particular organization.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“All phone numbers are not answering”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike unanswered_calls, the example emphasizes the unresponsive numbers rather than identifying who placed the calls."
+      ],
+      "evidence_context_ids": [
+        "event:7f66014fb24e50ffbd54bb55c90a87bd"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::unanswered_contact::"
+    },
+    {
+      "definition_id": "event_type::unanswered_questions::",
+      "semantic_class": "event_type",
+      "raw_label": "unanswered_questions",
+      "definition": "Questions posed or desired by a person for which an answer is sought or not received. The examples include both questions the applicant wanted answered and an explicit report that none were answered.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“tons of questions That I wanted answered”",
+        "“None of my questions were ever answered”"
+      ],
+      "near_miss_distinctions": [
+        "This concerns questions and their answers, not unanswered telephone calls or contact attempts."
+      ],
+      "evidence_context_ids": [
+        "event:8b632b03bc4e5b45abf7b3fb250e47d2",
+        "event:fb409b653f7c5e24b2bcb23a89a3532f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::unanswered_questions::"
+    },
+    {
+      "definition_id": "event_type::uncertain_belief::",
+      "semantic_class": "event_type",
+      "raw_label": "uncertain_belief",
+      "definition": "An expressed tentative belief or hope about whether a situation is okay, paired with explicit uncertainty.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“I hope I am okay but who knows”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike uncertainty alone, this example includes a hopeful tentative belief."
+      ],
+      "evidence_context_ids": [
+        "event:789fbf7ee9cd59789dce6b8445604765"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::uncertain_belief::"
+    },
+    {
+      "definition_id": "event_type::uncertainty::",
+      "semantic_class": "event_type",
+      "raw_label": "uncertainty",
+      "definition": "An expressed lack of knowledge or confidence about a situation, identity, reason, intention, or next action. The examples span several objects of uncertainty and do not indicate a single narrower topic.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“who knows what they are up to”",
+        "“I don’t know what else to do”",
+        "“I’m not sure if this is the same person”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike uncertainty_and_inquiry, it need not include an explicit question or request to find out."
+      ],
+      "evidence_context_ids": [
+        "event:e2a8eb5273a65c75ab8c9d26c33212c8",
+        "event:571178e84c1d5c49b9c3a4c20da9ec17",
+        "event:b26d18a626575f04b67fed9044325e8e",
+        "event:a2b512d9de015ef199cde0f8bcd5a8ff",
+        "event:9d63b61b3b4c52888cc1ca715d56bc85",
+        "event:ee999df821845653b7f0637446a10f88",
+        "event:f4be4e49e8e258eb85a8f20ce8515a4b",
+        "event:8344d6bff5c0593f9487f8be71298fba"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::uncertainty::"
+    },
+    {
+      "definition_id": "event_type::uncertainty_and_inquiry::",
+      "semantic_class": "event_type",
+      "raw_label": "uncertainty_and_inquiry",
+      "definition": "An expressed lack of certainty about whether an opportunity is a scam, coupled with explicit questions or a desire to investigate its legitimacy and whether to participate.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“I do not know if this is a scam or not”",
+        "“I want to find out if this is actually a … business”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike uncertainty alone, this example includes an explicit inquiry and request for evaluation."
+      ],
+      "evidence_context_ids": [
+        "event:b07fba7f31315ddda17ad319ebbe583f"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::uncertainty_and_inquiry::"
+    },
+    {
+      "definition_id": "event_type::uncertainty_state::",
+      "semantic_class": "event_type",
+      "raw_label": "uncertainty_state",
+      "definition": "A reported inability to determine or confidence about a classification or process, such as whether a caller is a person or robocall or whether a deposit procedure is typical.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“not able to determine if it was a real person”",
+        "“WASNT SURE IF IT WAS THE TYPICAL BANK WAY”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike uncertainty_statement, this label is supported by examples framing uncertainty as a state of inability or lack of confidence, not simply lack of knowledge expressed in a clause."
+      ],
+      "evidence_context_ids": [
+        "event:3378ac9c92345802b9ee6f2222058b94",
+        "event:0f634190bee15ee0aca53176df0262cc"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::uncertainty_state::"
+    },
+    {
+      "definition_id": "event_type::uncertainty_statement::",
+      "semantic_class": "event_type",
+      "raw_label": "uncertainty_statement",
+      "definition": "A statement expressing that the speaker does not know how an event or information came about.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“how you got my bank information is beyond me”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike uncertainty_state, this instance is phrased as a statement of not knowing how something occurred."
+      ],
+      "evidence_context_ids": [
+        "event:7b5259a382ee5631b13de29c13f576ff"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::uncertainty_statement::"
+    },
+    {
+      "definition_id": "event_type::unclaimed_money_claim::",
+      "semantic_class": "event_type",
+      "raw_label": "unclaimed_money_claim",
+      "definition": "A caller-attributed assertion that no one in a specified place has claimed money.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“No one in Canada claim the money”"
+      ],
+      "near_miss_distinctions": [
+        "This is a claim about money not being claimed, not a verified fact that it remains unclaimed."
+      ],
+      "evidence_context_ids": [
+        "event:324adaca186b57b6a60368c0884b7112"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::unclaimed_money_claim::"
+    },
+    {
+      "definition_id": "event_type::unclear_social_security_number_proposition::",
+      "semantic_class": "event_type",
+      "raw_label": "unclear_social_security_number_proposition",
+      "definition": "A proposition concerning a Social Security number whose key action or wording is unrecoverable in the supplied evidence; no more specific meaning can be safely assigned.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“we just _?_?_?_?_?_?_ your Social Security number”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a clear claim about using or obtaining a number, the predicate here is unintelligible."
+      ],
+      "evidence_context_ids": [
+        "event:d386dee998b55c6083059930ae78ef16"
+      ],
+      "uncertainty": "high",
+      "context_key": "event_type::unclear_social_security_number_proposition::"
+    },
+    {
+      "definition_id": "event_type::understanding::",
+      "semantic_class": "event_type",
+      "raw_label": "understanding",
+      "definition": "A person's stated understanding or interpretation of a condition, here that a deposit would be refunded if a subscription were canceled within a set period.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“with my understanding that that deposit will be refunded”"
+      ],
+      "near_miss_distinctions": [
+        "This records the speaker's understanding, not confirmation that the refund condition was objectively true."
+      ],
+      "evidence_context_ids": [
+        "event:bfcb9d4893195c49b11b483e6e3e2c7a"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::understanding::"
+    },
+    {
+      "definition_id": "event_type::unease::",
+      "semantic_class": "event_type",
+      "raw_label": "unease",
+      "definition": "A reported feeling of not being at ease about a person, company, or situation, despite efforts to check it.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“still didnt feel at ease about it”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike uncertainty, this describes discomfort or lack of reassurance rather than specifically not knowing a fact."
+      ],
+      "evidence_context_ids": [
+        "event:25ac03b70ab756568d9d6ca57aecebf2"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::unease::"
+    },
+    {
+      "definition_id": "event_type::unfamiliarity::",
+      "semantic_class": "event_type",
+      "raw_label": "unfamiliarity",
+      "definition": "A speaker's report of having no prior awareness of a company or position.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“I have never heard of them and that position before”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike uncertainty, this concerns absence of prior familiarity, not doubt about a proposition."
+      ],
+      "evidence_context_ids": [
+        "event:83cfa5fda1915e7ca6244da21da18e2f"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::unfamiliarity::"
+    },
+    {
+      "definition_id": "event_type::unfriend::",
+      "semantic_class": "event_type",
+      "raw_label": "unfriend",
+      "definition": "Removing or having removed a person from a social-media friend list; the example states the narrator had done so and advised another person to do likewise.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“unfriend her as I had”"
+      ],
+      "near_miss_distinctions": [
+        "This is a social-media relationship action, not a general disagreement or blocking unless separately stated."
+      ],
+      "evidence_context_ids": [
+        "event:06623733d0095984afb049c5914e56b1"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::unfriend::"
+    },
+    {
+      "definition_id": "event_type::unresolved_status::",
+      "semantic_class": "event_type",
+      "raw_label": "unresolved_status",
+      "definition": "A characterization of an interaction or matter as lacking resolution; no specific unresolved issue or attempted remedy is given in the evidence.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“the lack of resolution”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike an explicit failed resolution attempt, this only states the unresolved status."
+      ],
+      "evidence_context_ids": [
+        "event:ddc69f06e64b5cba8392c822d4477a81"
+      ],
+      "uncertainty": "high",
+      "context_key": "event_type::unresolved_status::"
+    },
+    {
+      "definition_id": "event_type::unspecified_action::",
+      "semantic_class": "event_type",
+      "raw_label": "unspecified_action",
+      "definition": "An action left unspecified, presented as something a recipient might be able to take and as an object of the narrator's hope.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“you are able to take some action”"
+      ],
+      "near_miss_distinctions": [
+        "No particular action or completed action is established."
+      ],
+      "evidence_context_ids": [
+        "event:b4768f4fe41558bf8db6b9e9f01db4ff"
+      ],
+      "uncertainty": "high",
+      "context_key": "event_type::unspecified_action::"
+    },
+    {
+      "definition_id": "event_type::unwanted_information_disclosure::",
+      "semantic_class": "event_type",
+      "raw_label": "unwanted_information_disclosure",
+      "definition": "A stated desire to prevent other people from obtaining additional information from the speaker; actual disclosure is not asserted.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“I do not want them to get any additional information from me”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike an information-disclosure event, this expresses a wish to avoid disclosure rather than saying information was disclosed."
+      ],
+      "evidence_context_ids": [
+        "event:d4d8f3c950075ded944a457bc0527cd5"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::unwanted_information_disclosure::"
+    },
+    {
+      "definition_id": "event_type::unwillingness::",
+      "semantic_class": "event_type",
+      "raw_label": "unwillingness",
+      "definition": "A stated lack of willingness or desire to provide information, fix information, or honor a warranty or refund policy. The examples vary in subject and action, and do not establish a uniform refusal or attempted action.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“I didn't want to give any information”",
+        "“they would not want to fix it”",
+        "“didn’t want to honor warranty or refund policies”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike an explicit refusal or failure to perform, this label captures unwillingness or reported lack of desire; whether action occurred is not established."
+      ],
+      "evidence_context_ids": [
+        "event:d3a3cbac20be5fc1b90d786c920e0b4e",
+        "event:31ae07de47dc5cfc96c2f51e57a1489c",
+        "event:3f87fa924b0e5c2eb0623d42d291ce23"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::unwillingness::"
+    },
+    {
+      "definition_id": "event_type::unwillingness_to_ship::",
+      "semantic_class": "event_type",
+      "raw_label": "unwillingness_to_ship",
+      "definition": "A reported recipient's unwillingness to ship items to customers; the evidence does not say shipping was attempted.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“don’t want ship the items to customers”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike unwillingness generally, the specific action declined or undesired is shipping items to customers."
+      ],
+      "evidence_context_ids": [
+        "event:61516d17a74a571d9f60455a9347d7cc"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::unwillingness_to_ship::"
+    },
+    {
+      "definition_id": "event_type::upcoming_personal_event::",
+      "semantic_class": "event_type",
+      "raw_label": "upcoming_personal_event",
+      "definition": "A statement that a personal event is approaching in time, here a sister's birthday.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“my sisters bday is coming up”"
+      ],
+      "near_miss_distinctions": [
+        "This concerns an anticipated personal occasion, not a completed event."
+      ],
+      "evidence_context_ids": [
+        "event:d7eccccd667b5db481b1f150f0389476"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::upcoming_personal_event::"
+    },
+    {
+      "definition_id": "event_type::upfront_payment_requirement::",
+      "semantic_class": "event_type",
+      "raw_label": "upfront_payment_requirement",
+      "definition": "A stated requirement to pay an amount before proceeding with a loan, here described as three months of pay and an amount of $675.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“you first must pay 3 months of pay”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a completed payment, this describes a precondition or demand; payment is not established."
+      ],
+      "evidence_context_ids": [
+        "event:dac858b15feb54c7813924f30e8f00a3"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::upfront_payment_requirement::"
+    },
+    {
+      "definition_id": "event_type::upload::",
+      "semantic_class": "event_type",
+      "raw_label": "upload",
+      "definition": "Transferring a digital file or information, such as an invoice or tracking number, to an online dashboard; the evidence gives this as an instruction or task.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“upload the invoice or tracking number to the online dashboard”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike merely sending information, this specifically specifies uploading it to an online dashboard."
+      ],
+      "evidence_context_ids": [
+        "event:33de9e8e1ae757b2a08a69bcd059c645"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::upload::"
+    },
+    {
+      "definition_id": "event_type::urgency_claim::",
+      "semantic_class": "event_type",
+      "raw_label": "urgency_claim",
+      "definition": "A message's characterization of filling a position as needing to happen as soon as possible.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“This position needs to be filled AS SOON AS POSSIBLE”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike urgent_followup_email, this is the urgency assertion itself, not a follow-up email conveying urgency."
+      ],
+      "evidence_context_ids": [
+        "event:5abafbfbc8f1562dadf808d5b4dc5fe7"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::urgency_claim::"
+    },
+    {
+      "definition_id": "event_type::urgent_followup_email::",
+      "semantic_class": "event_type",
+      "raw_label": "urgent_followup_email",
+      "definition": "A follow-up email received after an earlier communication that conveys urgency about submitting answers.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“the next day I received a follow up email stating a sense of urgency”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike urgency_claim, this specifically identifies a later follow-up email as the medium of the urgency."
+      ],
+      "evidence_context_ids": [
+        "event:d6776e7f0c4059a5b7f7fe8a65de2e7e"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::urgent_followup_email::"
+    },
+    {
+      "definition_id": "event_type::url_collection::",
+      "semantic_class": "event_type",
+      "raw_label": "url_collection",
+      "definition": "Collecting or copying website URLs for reference; the narrator says they copied URLs of websites described as fake.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“I copied the urls”"
+      ],
+      "near_miss_distinctions": [
+        "The label concerns gathering web addresses, not creating or operating the websites."
+      ],
+      "evidence_context_ids": [
+        "event:e4fee7a4f0ae5c13876a941dcf96e1cd"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::url_collection::"
+    },
+    {
+      "definition_id": "event_type::use of inexperienced employees::",
+      "semantic_class": "event_type",
+      "raw_label": "use of inexperienced employees",
+      "definition": "An allegation that an organization or group uses employees who lack experience; the evidence does not specify what work they do.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“They also use inexperienced employees”"
+      ],
+      "near_miss_distinctions": [
+        "This is a claim about employee experience, not a claim that employees performed a particular task poorly."
+      ],
+      "evidence_context_ids": [
+        "event:a5c106d64bac5e6d9d2e3132d57d5b9f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::use of inexperienced employees::"
+    },
+    {
+      "definition_id": "event_type::use::",
+      "semantic_class": "event_type",
+      "raw_label": "use",
+      "definition": "Use or usage of an object or resource. The examples vary between a general claim about product use, a denial of having used a sample, and a reported claim that someone is using a Social Security number; the exact scope is therefore broad and context-dependent.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“used by terminally sick patients”",
+        "“I had not used the sample”",
+        "“someone is using your Social Security number”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike use_company_service and use_of_money, the examples do not consistently identify one particular kind of use; claims about use should not be treated as verified facts."
+      ],
+      "evidence_context_ids": [
+        "event:525b6ff1bd1455dbad21342499026241",
+        "event:c20f5808140c5c35aee3d11c8ef9e83c",
+        "event:2639650d240b5e689b33e835c30befd6"
+      ],
+      "uncertainty": "high",
+      "context_key": "event_type::use::"
+    },
+    {
+      "definition_id": "event_type::use_company_service::",
+      "semantic_class": "event_type",
+      "raw_label": "use_company_service",
+      "definition": "Using a company's service in an effort to obtain a particular document, here a birth certificate.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“I used this company to try to help me get my birth certificate”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike general use, this specifies a company service and an intended outcome."
+      ],
+      "evidence_context_ids": [
+        "event:dcac6bed72e65c1da28bae53a0776287"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::use_company_service::"
+    },
+    {
+      "definition_id": "event_type::use_of_money::",
+      "semantic_class": "event_type",
+      "raw_label": "use_of_money",
+      "definition": "Spending or otherwise using a portion of money made available or specified in instructions, here wages, for personal needs.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“used a portion of the wages … for stuff i needed”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a transfer, this describes use of funds by the narrator, not sending them to another recipient."
+      ],
+      "evidence_context_ids": [
+        "event:138a8368106e549cbc07df710f39d438"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::use_of_money::"
+    },
+    {
+      "definition_id": "event_type::use_of_recording::",
+      "semantic_class": "event_type",
+      "raw_label": "use_of_recording",
+      "definition": "A general claim that a recording of an affirmative response is used for purchases or fraud; the instance does not establish its use in the specific call.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“This recording of ‘yes’ is used for various types of purchases and fraud”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike use_of_recording_to_claim_order, this does not specify a particular later claim about a particular order."
+      ],
+      "evidence_context_ids": [
+        "event:6dbdc2139af851bd9015dc9bd30a7376"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::use_of_recording::"
+    },
+    {
+      "definition_id": "event_type::use_of_recording_to_claim_order::",
+      "semantic_class": "event_type",
+      "raw_label": "use_of_recording_to_claim_order",
+      "definition": "A report that a company used a recording to claim that a person had said yes to an order, without establishing that the person actually agreed.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“they used that later to say it was him saying yes to the order”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike general use_of_recording, this specifies that the recording was invoked to assert agreement to an order."
+      ],
+      "evidence_context_ids": [
+        "event:dfd7643621ed5ad396d6a0ec94f22dcd"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::use_of_recording_to_claim_order::"
+    },
+    {
+      "definition_id": "event_type::use_preferred_office::",
+      "semantic_class": "event_type",
+      "raw_label": "use_preferred_office",
+      "definition": "A stated preference to use or go through a nearby Social Security office; the evidence does not say the preference was acted on.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“I would prefer to go w/my SS office in my area”"
+      ],
+      "near_miss_distinctions": [
+        "This expresses a preferred option, not a completed visit or use of the office."
+      ],
+      "evidence_context_ids": [
+        "event:b8c5a0292d8f5e83962227fbde9e53dd"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::use_preferred_office::"
+    },
+    {
+      "definition_id": "event_type::use_vulgar_language::",
+      "semantic_class": "event_type",
+      "raw_label": "use_vulgar_language",
+      "definition": "Using vulgar or cursing language in an interaction. The examples include both another person's cursing and the narrator's own vulgar speech.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“he cussed me back”",
+        "“I spoke with some vulgar language”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike verbal_abuse, this label does not by itself require that the language be abusive or directed at another person."
+      ],
+      "evidence_context_ids": [
+        "event:cb1e52f408ea5396b7168a9039daf03b",
+        "event:0fc36654818e5ee181e5dc9453451938"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::use_vulgar_language::"
+    },
+    {
+      "definition_id": "event_type::validation_request::",
+      "semantic_class": "event_type",
+      "raw_label": "validation_request",
+      "definition": "A request made for a validation letter, here by the narrator to a caller.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“I asked for a validation letter”"
+      ],
+      "near_miss_distinctions": [
+        "This records the request, not whether the letter was provided or whether validation occurred."
+      ],
+      "evidence_context_ids": [
+        "event:e217d68aacd653d3bd1f5d30fdeb2804"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::validation_request::"
+    },
+    {
+      "definition_id": "event_type::value_assessment::",
+      "semantic_class": "event_type",
+      "raw_label": "value_assessment",
+      "definition": "A judgment that a product or item is not worth a stated price.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“Not worth $50 dollars”"
+      ],
+      "near_miss_distinctions": [
+        "This is an evaluative opinion, not an objective market valuation."
+      ],
+      "evidence_context_ids": [
+        "event:2690600db698589f9ace9581c4e3575a"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::value_assessment::"
+    },
+    {
+      "definition_id": "event_type::vehicle_handling_proposition::",
+      "semantic_class": "event_type",
+      "raw_label": "vehicle_handling_proposition",
+      "definition": "A proposition that a vehicle is being handled by an auto transport company, presented as part of a reported story rather than independently established.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“the truck is being handled by an auto transport co.”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike truck_shipment, this says a company is handling the vehicle and does not specify a completed shipment."
+      ],
+      "evidence_context_ids": [
+        "event:6f3c78f7606a599e8c5c3cdcaae11256"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::vehicle_handling_proposition::"
+    },
+    {
+      "definition_id": "event_type::vehicle_operation::",
+      "semantic_class": "event_type",
+      "raw_label": "vehicle_operation",
+      "definition": "Operating or driving a vehicle, here a van driven by people approaching the narrator.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“They were driving a van”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike vehicle_positioning, this does not specify pulling up or positioning the vehicle in a particular way."
+      ],
+      "evidence_context_ids": [
+        "event:744a31e92fb258178066eae8c504d0bf"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::vehicle_operation::"
+    },
+    {
+      "definition_id": "event_type::vehicle_positioning::",
+      "semantic_class": "event_type",
+      "raw_label": "vehicle_positioning",
+      "definition": "Bringing or positioning a vehicle at a location, here pulling up in a way that obstructed a photograph of the truck.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“pulled up so I couldn't get a picture of his truck”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike vehicle_operation generally, this emphasizes the vehicle's arrival or placement and its resulting obstruction."
+      ],
+      "evidence_context_ids": [
+        "event:2db05e65024d591f87b64f951e0711e0"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::vehicle_positioning::"
+    },
+    {
+      "definition_id": "event_type::vehicle_posting::",
+      "semantic_class": "event_type",
+      "raw_label": "vehicle_posting",
+      "definition": "Posting or offering to post a vehicle on a website as a paid service; completion of the posting is not explicitly confirmed.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“paid $500 for them to post your car on there website”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike vehicle_sale_listing, this describes a service to post a vehicle rather than a particular listing already reported as posted."
+      ],
+      "evidence_context_ids": [
+        "event:638e3cb790255d6bba739452b16acb44"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::vehicle_posting::"
+    },
+    {
+      "definition_id": "event_type::vehicle_sale_listing::",
+      "semantic_class": "event_type",
+      "raw_label": "vehicle_sale_listing",
+      "definition": "A report that a vehicle sale listing was posted on a named online classifieds site in a specified area.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“a scam truck sale posted in the Anchorage Alaska Craig’s list”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike vehicle_posting, this instance describes a specific sale listing as already posted, not merely a service offered to post one."
+      ],
+      "evidence_context_ids": [
+        "event:d735137d6fb15f26b90431e8d51dcda3"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::vehicle_sale_listing::"
+    },
+    {
+      "definition_id": "event_type::vehicle_value_estimate::",
+      "semantic_class": "event_type",
+      "raw_label": "vehicle_value_estimate",
+      "definition": "A speaker's estimate of a vehicle's value, here an approximate Blue Book range for a truck.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“Blue books for around 25-30,000”"
+      ],
+      "near_miss_distinctions": [
+        "This is an estimated value, not a sale price or confirmed appraisal."
+      ],
+      "evidence_context_ids": [
+        "event:1ed9d3f0caec5670ac26f401a5f14f81"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::vehicle_value_estimate::"
+    },
+    {
+      "definition_id": "event_type::vendor_intention::",
+      "semantic_class": "event_type",
+      "raw_label": "vendor_intention",
+      "definition": "A description of vendors' intended or characteristic aim to sell or inform people within a community; performance is not stated.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“vendors looking to sell or inform people within the Christian community”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike vendor_relationship_claim, this concerns what vendors aim to do, not an organization's relationship with vendors."
+      ],
+      "evidence_context_ids": [
+        "event:087a825ab2385725a39b0fd8800bea08"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::vendor_intention::"
+    },
+    {
+      "definition_id": "event_type::vendor_relationship_claim::",
+      "semantic_class": "event_type",
+      "raw_label": "vendor_relationship_claim",
+      "definition": "A reported organizational claim that a company works with numerous vendors to offer a service.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“they do work with numerous vendors to offer credit repair services”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike vendor_intention, this asserts a relationship between an organization and vendors rather than vendors' aims."
+      ],
+      "evidence_context_ids": [
+        "event:098d6238bc445030b05727d6efef9f37"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::vendor_relationship_claim::"
+    },
+    {
+      "definition_id": "event_type::verbal_abuse::",
+      "semantic_class": "event_type",
+      "raw_label": "verbal_abuse",
+      "definition": "Cursing or verbally abusive speech directed at another person. The examples include reports of cursing and abusive treatment, with one example's details partly unclear.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“refused and cursed at me”",
+        "“got verbally abusive and cursed me out”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike use_vulgar_language, this label is supported where the speech is directed at someone or explicitly characterized as abusive."
+      ],
+      "evidence_context_ids": [
+        "event:4f355e11760a5facbbc97a3876960b75",
+        "event:ba24b92ee1ab5032ac3352677ae6f372",
+        "event:e583cccd90e053bbb80fc58d3f93990f",
+        "event:594963512ad0593d99caa0ca030434ae"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::verbal_abuse::"
+    },
+    {
+      "definition_id": "event_type::verbal_reaction::",
+      "semantic_class": "event_type",
+      "raw_label": "verbal_reaction",
+      "definition": "An emotional verbal response, here a representative becoming upset and yelling a brief word in reaction to the narrator's statement.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“she got upset, yelled ‘Okay!’”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike verbal_abuse, the example describes an upset reaction but does not establish abusive or profane speech."
+      ],
+      "evidence_context_ids": [
+        "event:ac446c495d7c5a29ac48456b8c46a4fe"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::verbal_reaction::"
+    },
+    {
+      "definition_id": "event_type::verbal_response::",
+      "semantic_class": "event_type",
+      "raw_label": "verbal_response",
+      "definition": "A spoken answer to another person's question, here an affirmative response to an identification question.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“I said yes”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a verbal reaction, this is a direct answer to a question rather than an emotional response."
+      ],
+      "evidence_context_ids": [
+        "event:221eb33e896f5059a108b671c203a21e"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::verbal_response::"
+    },
+    {
+      "definition_id": "event_type::verification::",
+      "semantic_class": "event_type",
+      "raw_label": "verification",
+      "definition": "Checking or confirming the truth, identity, validity, or status of something, or seeking to do so. Examples vary between a reported completed check, an assertion that a result was invalid, and an intention or need to verify.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“verified it was counterfeit”",
+        "“promptly verified my name”",
+        "“for verification on my shipment”"
+      ],
+      "near_miss_distinctions": [
+        "The label does not by itself guarantee that verification succeeded or was completed; distinguish reported checking from a purpose or request to check."
+      ],
+      "evidence_context_ids": [
+        "event:a5b2184a14f15ede99d7b03c163b81e5",
+        "event:4544c9275714536fb7c760bbe9487aad",
+        "event:d1d2583268a65454b707c13c47049c35",
+        "event:0f60c709acad5bdb8fe742fbc6779cda",
+        "event:e69995188298557a87ad54fd43c2a4f7"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::verification::"
+    }
+  ]
+}

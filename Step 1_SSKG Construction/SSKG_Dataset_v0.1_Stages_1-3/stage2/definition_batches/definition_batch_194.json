@@ -1,0 +1,1274 @@
+{
+  "definitions": [
+    {
+      "definition_id": "semantic_role::items_assessed::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "items_assessed",
+      "definition": "Entity comprising the item or items that are the object of an event's assessment or evaluation. The evidence supports items being assessed, but does not specify the assessment criteria.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I received one package with 3 items",
+        "Too many red flags."
+      ],
+      "near_miss_distinctions": [
+        "Unlike items_checked, this indicates evaluation rather than an explicit check.",
+        "Do not infer that the items themselves caused the event or were received as part of it."
+      ],
+      "evidence_context_ids": [
+        "edge:ab2b144d55195e5d9874e3a82663b5fe",
+        "edge:5d5a8675ddca5d5fb7a388a9f46f3a0c"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::items_assessed::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::items_checked::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "items_checked",
+      "definition": "Entity comprising the cargo or other items that are explicitly checked in the event. The role is the object of checking, not the checker.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "someone check cargo"
+      ],
+      "near_miss_distinctions": [
+        "Unlike items_assessed, the evidence specifically indicates checking rather than a broader evaluation."
+      ],
+      "evidence_context_ids": [
+        "edge:e92819fb9e3f52c89cc2d1a961fa1745"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::items_checked::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::items_complained_about::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "items_complained_about",
+      "definition": "Entity comprising the items that are the subject of a complaint in the event; the example concerns items said not to match what was ordered.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "all items are not the correct items that were ordered"
+      ],
+      "near_miss_distinctions": [
+        "Unlike items_ordered, this role marks the complained-about items, not simply the items requested."
+      ],
+      "evidence_context_ids": [
+        "edge:662c532cd53757279bd41f141d3175e8"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::items_complained_about::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::items_concerning::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "items_concerning",
+      "definition": "Entity comprising items associated with or concerning the event. The single excerpt mentions returning them, so the precise relation intended by this broad label is unclear.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "returning them"
+      ],
+      "near_miss_distinctions": [
+        "Do not equate this label with items_not_returned: the excerpt indicates a return action but does not establish that a return failed."
+      ],
+      "evidence_context_ids": [
+        "edge:658fd08ba3245187a5b17151a181b94e"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::items_concerning::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::items_contained::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "items_contained",
+      "definition": "Entity comprising material or objects included in, or associated as contents of, the event's relevant package or grouping. The excerpt lists assignments and checks but provides limited context for the containment relation.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "with the assignments and two checks"
+      ],
+      "near_miss_distinctions": [
+        "Unlike items_received, this label suggests a contents relation and does not by itself assert that the event participant received them."
+      ],
+      "evidence_context_ids": [
+        "edge:58c7c5635d1c5bb3a4c41f7fc2bf0bd4"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::items_contained::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::items_described::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "items_described",
+      "definition": "Entity comprising items whose properties or status are described in the event. The example describes the items as free.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "items are free"
+      ],
+      "near_miss_distinctions": [
+        "Unlike items_ordered or items_received, this role marks items being described, without asserting a transaction or transfer."
+      ],
+      "evidence_context_ids": [
+        "edge:eb31a50826215c7b9681a5c0ea1b54f7"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::items_described::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::items_expected_to_be_delivered::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "items_expected_to_be_delivered",
+      "definition": "Entity comprising the items expected to be delivered in connection with the event. The role reflects an expectation, not proof that delivery occurred.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they should be delivered"
+      ],
+      "near_miss_distinctions": [
+        "Unlike items_received, this label does not assert completed receipt.",
+        "Unlike items_to_ship, it describes expected delivery rather than an instruction to ship."
+      ],
+      "evidence_context_ids": [
+        "edge:dbe5e924c3855965ab35873c84d26aaa",
+        "edge:e413aec9eead5afe8f8b87cc49d7ce6b"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::items_expected_to_be_delivered::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::items_handled::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "items_handled",
+      "definition": "Entity comprising packages or other items handled during the event, with the excerpt specifically mentioning receiving packages. The precise handling action is not fully clear.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "receiving packages"
+      ],
+      "near_miss_distinctions": [
+        "Unlike items_received, the label is broad and does not necessarily denote the recipient or successful receipt."
+      ],
+      "evidence_context_ids": [
+        "edge:016c24fe9f335138bc40da922525f917"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::items_handled::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::items_not_intended_to_be_sent_to::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "items_not_intended_to_be_sent_to",
+      "definition": "Entity comprising the items whose intended destination or recipient is negated in the event. The excerpt says to send the items to the narrator, but does not reveal the full context of the negation captured by the role.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "send the items to me"
+      ],
+      "near_miss_distinctions": [
+        "Do not infer from the excerpt alone that the items were actually sent or that a particular alternative recipient was intended."
+      ],
+      "evidence_context_ids": [
+        "edge:8b575d747559519f9a3e119fd6e1507b"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::items_not_intended_to_be_sent_to::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::items_not_ordered::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "items_not_ordered",
+      "definition": "Entity comprising items explicitly described as not having been ordered by the relevant participant.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "multiple items which I didn't order"
+      ],
+      "near_miss_distinctions": [
+        "Unlike items_ordered, these items are specifically outside the participant's order.",
+        "Do not infer that the items were not received; this label concerns ordering."
+      ],
+      "evidence_context_ids": [
+        "edge:890423f721e4590ab30ca30506348512"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::items_not_ordered::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::items_not_purchased::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "items_not_purchased",
+      "definition": "Entity comprising items that were not purchased in the event. The supplied evidence is a denial of making any purchases and does not identify specific items.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I did not make any purchases"
+      ],
+      "near_miss_distinctions": [
+        "Unlike items_not_ordered, this concerns purchase rather than order placement; the example provides no particular item as its argument."
+      ],
+      "evidence_context_ids": [
+        "edge:cb6308a9e0205e74bfa0c8b2fcbcc0d3"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::items_not_purchased::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::items_not_received::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "items_not_received",
+      "definition": "Entity comprising items that were paid for but not received, as reported in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "never recieved the items they paid for"
+      ],
+      "near_miss_distinctions": [
+        "Unlike items_received, this marks absent or undelivered items, not items successfully obtained."
+      ],
+      "evidence_context_ids": [
+        "edge:532794e413b751e8a883c54bf22ec2a3"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::items_not_received::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::items_not_returned::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "items_not_returned",
+      "definition": "Entity comprising items associated with a failure or omission to return them in the event. The excerpt mentions an intention or instruction to return, leaving the exact negation context underspecified.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "return them"
+      ],
+      "near_miss_distinctions": [
+        "Unlike items_concerning, this label specifically signals non-return, though the supplied excerpt does not independently show how that negation applies."
+      ],
+      "evidence_context_ids": [
+        "edge:abf1a727aaed5dc6a5a5cc89ac1f2f11"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::items_not_returned::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::items_ordered::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "items_ordered",
+      "definition": "Entity comprising the items specified as having been ordered in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Below is what was ordered:"
+      ],
+      "near_miss_distinctions": [
+        "Unlike items_received, this role concerns the order and does not establish that the items arrived.",
+        "Unlike items_not_ordered, it marks items included in the order."
+      ],
+      "evidence_context_ids": [
+        "edge:ee78d5b1b54850109ddba447f9d9cd53"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::items_ordered::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::items_paid_for::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "items_paid_for",
+      "definition": "Entity comprising the items for which payment is made or owed in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "paying for the items"
+      ],
+      "near_miss_distinctions": [
+        "Unlike items_ordered, this marks items in a payment relation, not merely items requested."
+      ],
+      "evidence_context_ids": [
+        "edge:b07f52f14b8057cbad4f8c543a3b40db"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::items_paid_for::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::items_received::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "items_received",
+      "definition": "Entity comprising items obtained or received by a participant in the event. Examples include checks, envelopes, a letter, and an order of sunglasses; the label can cover non-merchandise objects as well as purchased goods.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "with two checks in the amount of $1,998.00 each",
+        "two priority mail envelopes",
+        "and a poorly written xeroxed letter",
+        "my order of 4 pairs of Okley sunglasses"
+      ],
+      "near_miss_distinctions": [
+        "Unlike items_expected_to_be_delivered, this denotes receipt rather than an expectation.",
+        "Unlike items_not_received, it indicates the items were received."
+      ],
+      "evidence_context_ids": [
+        "edge:5b5d2e3a854552f1a57f24224aa58dda",
+        "edge:ee8e5e2090ce5ed7ba7181f8574cf79c",
+        "edge:8d71774141345b4b83391f0ded389df3",
+        "edge:22b207363a3b564d985103911a534186"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::items_received::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::items_taken::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "items_taken",
+      "definition": "Entity comprising items taken by an actor in the event; the example describes ladders being taken.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they took the ladders"
+      ],
+      "near_miss_distinctions": [
+        "Unlike items_received, this focuses on taking by an actor and does not specify who ultimately possesses the items."
+      ],
+      "evidence_context_ids": [
+        "edge:bef195c319c45606ae6ffb00e0622994"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::items_taken::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::items_to_collect::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "items_to_collect",
+      "definition": "Entity comprising paperwork, an envelope, or other items that are to be collected in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "come get the paperwork and envelope"
+      ],
+      "near_miss_distinctions": [
+        "Unlike items_received, this concerns intended collection and does not assert that collection occurred."
+      ],
+      "evidence_context_ids": [
+        "edge:b930feffc42753799a3e6612c219f657"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::items_to_collect::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::items_to_decline::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "items_to_decline",
+      "definition": "Entity comprising further items that a participant is to refuse or decline to receive from a company.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "not to receive any more items from the company"
+      ],
+      "near_miss_distinctions": [
+        "Unlike items_not_received, this concerns refusal or intended nonacceptance, not a failure of delivery."
+      ],
+      "evidence_context_ids": [
+        "edge:219ab72c11f6523e86ee7a4900b2943a"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::items_to_decline::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::items_to_photograph::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "items_to_photograph",
+      "definition": "Entity comprising items that are to be photographed, or for which photographs are made, in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "pictures of them"
+      ],
+      "near_miss_distinctions": [
+        "Unlike items_received, this marks the subject of photography, not a transferred or received object."
+      ],
+      "evidence_context_ids": [
+        "edge:8fd759b78d635ab59e657a3d9564d9d1"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::items_to_photograph::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::items_to_purchase::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "items_to_purchase",
+      "definition": "Entity comprising items intended for purchase in the event; the evidence identifies gift cards.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "purchase gift cards"
+      ],
+      "near_miss_distinctions": [
+        "Unlike items_received, this denotes intended purchase rather than confirmed acquisition."
+      ],
+      "evidence_context_ids": [
+        "edge:1a16e00ad6135cabad235eae2e41e67f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::items_to_purchase::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::items_to_ship::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "items_to_ship",
+      "definition": "Entity comprising items that are to be shipped in the event; the example describes required items to be sent out promptly.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "ship out required items immediately"
+      ],
+      "near_miss_distinctions": [
+        "Unlike items_received, this concerns intended shipment rather than receipt.",
+        "Unlike items_expected_to_be_delivered, it is framed as items to ship, not a recipient's delivery expectation."
+      ],
+      "evidence_context_ids": [
+        "edge:13a0922df15a5731801f4dcc5fc2b553"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::items_to_ship::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::items_tracked::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "items_tracked",
+      "definition": "Entity comprising an item whose progress or whereabouts is to be tracked in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "to track it"
+      ],
+      "near_miss_distinctions": [
+        "Unlike items_handled, this specifically indicates tracking rather than general handling."
+      ],
+      "evidence_context_ids": [
+        "edge:9c4e593f8e7c57db97068915be79212f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::items_tracked::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::items::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "items",
+      "definition": "Entity comprising the goods, objects, or other items involved in an event. Across examples these include boxes, clothing, electronic devices, and gift cards, as well as items retained or repackaged; the label alone does not specify a particular transaction or action.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "two more boxes",
+        "two clothing items",
+        "gift cards for e-bay",
+        "purchase i phones and various i pads re package them"
+      ],
+      "near_miss_distinctions": [
+        "Unlike the more specific items_ordered, items_received, and items_paid_for roles, this label does not itself identify ordering, receipt, or payment.",
+        "Do not infer a specific action from this broad role."
+      ],
+      "evidence_context_ids": [
+        "edge:f9ca3dca0044525389c5b3ed4d8c043d",
+        "edge:c1a5cb9427f65ce2886512c910adac8f",
+        "edge:4558c63f05da5eb591c77a3e6c199845",
+        "edge:8bf92975e61859469132aac2cb8ca2dc",
+        "edge:49bf32ae0ef752d18849726465c6b40a",
+        "edge:6be3d632275951bb8c9a53fa0e9ac15d",
+        "edge:9871750f36a45abc968e6bc3d7b58138",
+        "edge:4620685c43be5da2bdc5259661707638"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::items::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::job communicated::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "job communicated",
+      "definition": "Entity comprising a job that is communicated or mentioned in the event. The excerpt only says “with a job,” so the exact communication relation is uncertain.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "with a job"
+      ],
+      "near_miss_distinctions": [
+        "Unlike job_description, this label does not provide the content or duties of the job."
+      ],
+      "evidence_context_ids": [
+        "edge:abb96e71634753959de2d90af15d32c6"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::job communicated::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::job::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "job",
+      "definition": "Entity comprising a job or task associated with an event, including a position offered or accepted and work that is performed for pay. Examples also use “task,” so the label is not limited to a formal employment position.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "They would pay me $800 a week",
+        "Once you accept the job",
+        "accept the job they had lined up",
+        "your task",
+        "a customer service rep at home job"
+      ],
+      "near_miss_distinctions": [
+        "Unlike job_seeker, this marks the job rather than the person seeking it.",
+        "Unlike job_role, it does not specify the title or occupational function."
+      ],
+      "evidence_context_ids": [
+        "edge:6492dfe143d65c30b1c2e0185ee36229",
+        "edge:b3f139b2cb0b57ed906a881194a17da8",
+        "edge:f64941a0fd9c55f8ada089e6eb2d2170",
+        "edge:cd77c04a92c45381b251398791b8f623",
+        "edge:4155583242cf5770badd396ea9ebc3fc"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::job::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::job_description::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "job_description",
+      "definition": "Entity comprising descriptive information about a job, including its stated type or duties; the example names customer-service or call-center work in a work-at-home scheme.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "work at home scheme. Customer service rep or call center rep."
+      ],
+      "near_miss_distinctions": [
+        "Unlike job, this role marks descriptive content about work rather than the job opportunity itself."
+      ],
+      "evidence_context_ids": [
+        "edge:3ab58b0dc24b5192a5abd81775e39202"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::job_description::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::job_holder::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "job_holder",
+      "definition": "Entity comprising the holder or title associated with a job; the evidence gives the job title “quality control inspector,” but does not establish whether the argument is the person holding it or the title itself.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Title of the job was quality control inspector."
+      ],
+      "near_miss_distinctions": [
+        "Unlike job_role, this label may refer to the job title or holder; the single example does not resolve which."
+      ],
+      "evidence_context_ids": [
+        "edge:06e8fb589737500888aadb6b7ae70f4e"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::job_holder::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::job_opportunity::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "job_opportunity",
+      "definition": "Entity comprising a job opportunity referred to in the event; the excerpt says “another job” without further characterization.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "another job"
+      ],
+      "near_miss_distinctions": [
+        "Unlike job, this label specifically suggests an available opportunity, though the excerpt gives little detail."
+      ],
+      "evidence_context_ids": [
+        "edge:f67fb302add5571ca280156e13dcfb65"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::job_opportunity::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::job_platform::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "job_platform",
+      "definition": "Entity comprising a platform or website used to post, find, or discuss a job. The examples name Indeed and upward.net.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "on Indeed",
+        "I just received email from upward.net regarding the driving position i posted on there"
+      ],
+      "near_miss_distinctions": [
+        "Unlike job_position, this is the platform associated with the job, not the position itself."
+      ],
+      "evidence_context_ids": [
+        "edge:ee485f11ebdd597b9ff9ff1b3cd82dac",
+        "edge:5759644a28c758be8a91e12be0db987b"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::job_platform::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::job_position::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "job_position",
+      "definition": "Entity comprising the job position that a participant did not apply for, as stated in the example.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I NEVER applied for this job"
+      ],
+      "near_miss_distinctions": [
+        "Unlike job_platform, this marks the position rather than the website or service where it may be posted."
+      ],
+      "evidence_context_ids": [
+        "edge:d05b2951507956f99218acbd8f635553"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::job_position::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::job_recipient::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "job_recipient",
+      "definition": "Entity comprising the job obtained by a participant in the event; the excerpt says “I got the job,” and does not clearly indicate that the argument is the person receiving it.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I got the job"
+      ],
+      "near_miss_distinctions": [
+        "Unlike job_seeker, the evidence concerns getting a job rather than searching for one.",
+        "The label could suggest a recipient, but the quoted argument is the job; available context does not resolve this naming mismatch."
+      ],
+      "evidence_context_ids": [
+        "edge:79d892297909562e8d87cfb041b73664"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::job_recipient::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::job_role::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "job_role",
+      "definition": "Entity comprising the occupational role or position associated with a job; the example gives “supplier Chain Manager” as the role.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a job as supplier Chain Manager"
+      ],
+      "near_miss_distinctions": [
+        "Unlike job, this specifies the function or title within a job rather than the job generally."
+      ],
+      "evidence_context_ids": [
+        "edge:7116fa9ba6635b15b07c52516b16a1f7",
+        "edge:896b706308eb52e99547a396672983e9"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::job_role::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::job_seeker::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "job_seeker",
+      "definition": "Entity comprising the job being sought or searched for in the event. Although the label names a seeker, all supplied excerpts describe finding or looking for a job or say a consumer was searching for one.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a job that I found",
+        "I have been looking for a part time and job",
+        "Consumer was searching for a job"
+      ],
+      "near_miss_distinctions": [
+        "Unlike job_recipient, the evidence concerns search or seeking rather than obtaining a job.",
+        "The raw label could denote the person seeking work, but the observed arguments are jobs; keep this definition limited to the observed usage."
+      ],
+      "evidence_context_ids": [
+        "edge:64a2c84619dd5c188d774e911252b267",
+        "edge:665dacbd4a8f5ef2895e5e21f720cd65",
+        "edge:9c3e94fdb84d5c868aa5fff08dee0fad"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::job_seeker::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::judged_arrangement::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "judged_arrangement",
+      "definition": "Entity comprising an arrangement characterized or judged as fraudulent; the example calls it a scam.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "it was a scam"
+      ],
+      "near_miss_distinctions": [
+        "Unlike knower, this is the arrangement being evaluated, not the person who knows or evaluates it."
+      ],
+      "evidence_context_ids": [
+        "edge:5bcb23d44e0f50f5b68d4ad679cb801d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::judged_arrangement::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::jurisdiction::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "jurisdiction",
+      "definition": "Entity comprising a geographic or governmental jurisdiction associated with the event. Examples refer to Prospect Heights and a state; the precise legal or administrative relation is not specified.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "in Prospect Hts.",
+        "to the state"
+      ],
+      "near_miss_distinctions": [
+        "The examples support a place or governmental area but do not establish whether it is the venue, governing authority, or another jurisdictional connection."
+      ],
+      "evidence_context_ids": [
+        "edge:39b40e926f015c53b9a06b6f08e156aa",
+        "edge:7f1a6f7726465a17b6130e3bcc223672"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::jurisdiction::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::knower::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "knower",
+      "definition": "Entity comprising the person or people who know information or recognize a fact in the event. Examples include knowing that something was a scam and knowing personal details such as names, addresses, and contact information.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Knowing this was a scam",
+        "The caller knows your name, your work number, your phone number, work number, your home address.",
+        "Did actually know our names",
+        "I knew it was a scam"
+      ],
+      "near_miss_distinctions": [
+        "Unlike known_information, this marks the entity with knowledge rather than the information known.",
+        "Unlike learner, this concerns knowing rather than coming to know."
+      ],
+      "evidence_context_ids": [
+        "edge:8e428a4dbcc95337be20cad942048d25",
+        "edge:47b305b5e6f45ed1adeeb9f4b12a9cbb",
+        "edge:b599dc21d55259a5836b8615d7ccaa6f",
+        "edge:1f90e3fef16f500bb868f0c33dceefb8",
+        "edge:87292c9ff79b5ed79a9fc13350e01583",
+        "edge:0689b6176cc25186b59cd8959298cc18",
+        "edge:444f825ee99156f5b3bc496bb21c22a3",
+        "edge:5eb3fd8ba9eb573a8a0a0d4759d6ac8f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::knower::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::knowers::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "knowers",
+      "definition": "Entity comprising multiple people who know a fact or information; the example indicates people know what the speaker's dress sizes are, though the excerpt is fragmentary.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "are positive what our dress sizes are"
+      ],
+      "near_miss_distinctions": [
+        "Unlike knower, the plural label is supported by a plural group, but the exact argument and sentence relation are unclear."
+      ],
+      "evidence_context_ids": [
+        "edge:441a55b9fa335121a4748bdaf3c5cb44"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::knowers::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::known_information::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "known_information",
+      "definition": "Entity comprising information known by someone in the event; the example lists a name and the street where the speaker lives.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "my name and the street that I live on"
+      ],
+      "near_miss_distinctions": [
+        "Unlike knower, this marks the known content rather than the person possessing the knowledge."
+      ],
+      "evidence_context_ids": [
+        "edge:06c130f7f6e751f883ce0c5585d53683"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::known_information::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::known_service_provider::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "known_service_provider",
+      "definition": "Entity comprising a service provider already known or associated with the event; the excerpt concerns changing an address but does not identify a provider explicitly.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "to change my address"
+      ],
+      "near_miss_distinctions": [
+        "Do not infer the identity or even a specific provider from the excerpt; the role's intended relation is weakly evidenced."
+      ],
+      "evidence_context_ids": [
+        "edge:519723be2d94570ba9f2ce466e3b56a9"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::known_service_provider::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::label::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "label",
+      "definition": "Entity comprising a shipping or package label involved in an event, including a newly created or replacement label and one bearing a person's name and address. Examples connect it with placing a label on a package and reshipping.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a new label",
+        "the label had my name and address for the re-shipping",
+        "put on the package",
+        "The new label"
+      ],
+      "near_miss_distinctions": [
+        "Unlike label_preparer, this marks the label itself, not the person or party preparing it.",
+        "The excerpts support package/shipping labels in context, not labels in every possible sense."
+      ],
+      "evidence_context_ids": [
+        "edge:9943988f0e005a748e70da9e494c6b52",
+        "edge:a121f4c227f254239f7e1871f2982caa",
+        "edge:5a03c3528c8e50a9a5861a82a83a4768",
+        "edge:d5d8ff809539565296f276ebe41697ee",
+        "edge:3321a96220e153cf8a0b1fd542182305",
+        "edge:09af17e1bba756b4ab326f0be27e4b68"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::label::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::label_preparer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "label_preparer",
+      "definition": "Entity comprising the person or party that prepares or arranges a shipping label; the example says they would set up the label but does not identify the preparer more specifically.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they would set up the label"
+      ],
+      "near_miss_distinctions": [
+        "Unlike label, this role marks the preparer or arranger, not the label itself."
+      ],
+      "evidence_context_ids": [
+        "edge:759ce3ac731a53edab20669320a4b864"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::label_preparer::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::language::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "language",
+      "definition": "Entity comprising the language used in the event; the example specifies Spanish.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "in Spanish"
+      ],
+      "near_miss_distinctions": [
+        "The evidence establishes a language associated with the event but does not specify whether it is spoken, written, or used for a particular communication."
+      ],
+      "evidence_context_ids": [
+        "edge:c7adadd5fc43595ea4d81a06e7d8e428"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::language::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::learned_fact_source::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "learned_fact_source",
+      "definition": "Entity comprising a source from which a fact was learned; the example mentions the BBB investigating the entities being discussed, but does not explicitly state that this was the source of the learned fact.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the BBB have been investigating them"
+      ],
+      "near_miss_distinctions": [
+        "Unlike learner, this is intended as the source of information, not the person who learned it; the supplied excerpt does not make that relation explicit."
+      ],
+      "evidence_context_ids": [
+        "edge:42fa7bbe9e355ffc85631e1218b5c5cf"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::learned_fact_source::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::learner::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "learner",
+      "definition": "Entity comprising the person who comes to learn or find out something in the event. The excerpts consistently identify a first-person narrator as learning or discovering something, though the learned content is often omitted from the quote.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I found out after the fact",
+        "I learned",
+        "I also found out",
+        "Lesson learned!",
+        "Later I learned",
+        "I later found out"
+      ],
+      "near_miss_distinctions": [
+        "Unlike knower, this role concerns acquiring knowledge rather than already possessing it.",
+        "Unlike learned_fact_source, it marks the person who learns, not the source."
+      ],
+      "evidence_context_ids": [
+        "edge:db50c32314975129ba9a00090d564983",
+        "edge:59334041627558d0bcb4febc6dc95011",
+        "edge:d1b32efde5d1565c86448bf0ac3bf2e7",
+        "edge:d1b36d2cacdf5f16942782fb5688ef49",
+        "edge:2e052c8593fa5fa8badb84abaa174c91",
+        "edge:f379cae240725821b21a3aece119b4fc",
+        "edge:3626d814841851f98ba911b917692e36",
+        "edge:35462d24f3a55474bff4c392cb0478f4"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::learner::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::lender::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "lender",
+      "definition": "Entity comprising the person, company, or institution that lends money or property in a borrowing event. Examples identify individual lenders, payday-loan providers, Citi Bank, and credit companies; one example involving ladders broadens the role beyond money.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "borrowed from us",
+        "from True Payday loan",
+        "my two extension ladders",
+        "take out a loan at Citi Bank",
+        "through CLIMB Credit LLC"
+      ],
+      "near_miss_distinctions": [
+        "Unlike borrower, this is the source from which money or property is borrowed.",
+        "The examples include both financial institutions and a person lending property; do not restrict the role to banks."
+      ],
+      "evidence_context_ids": [
+        "edge:bc3e711d91515b25a83e016571ce4acf",
+        "edge:52810f257bb1508682cb48d5768c527b",
+        "edge:c7c8e526bd1358288b4bd3bcf855de97",
+        "edge:63763560cce45126aa5b8b9de261ecae",
+        "edge:9ee12abd43f25803ab59bd8f1a968d50",
+        "edge:4a78c754bbd65838aea7e3a3ba42750f",
+        "edge:3244e2adb5e354a5adba37907bee3d63"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::lender::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::lender_named_by_narrator::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "lender_named_by_narrator",
+      "definition": "Entity comprising a lender identified or referred to by the narrator; the excerpt only says “with them,” so the lender reference is not independently identifiable from the evidence shown.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "with them"
+      ],
+      "near_miss_distinctions": [
+        "Unlike lender, this label appears to specify a lender as named by the narrator, but the excerpt does not reveal who that entity is or the surrounding relation."
+      ],
+      "evidence_context_ids": [
+        "edge:a7c586c9834e5102a5bf6499ff3fdd61"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::lender_named_by_narrator::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::lender_or_loan_context::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "lender_or_loan_context",
+      "definition": "Entity comprising a bank or account context associated with a lending or loan event; the example mentions having an account with a certain bank, without establishing that the bank was a lender for the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "when I had an account with a certain bank"
+      ],
+      "near_miss_distinctions": [
+        "Unlike lender, this broad label may refer to surrounding banking context and does not establish that the entity provided a loan."
+      ],
+      "evidence_context_ids": [
+        "edge:5b9191a6351a50bfa52865757d3247aa"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::lender_or_loan_context::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::lender_or_servicing_company::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "lender_or_servicing_company",
+      "definition": "Entity comprising a company involved in a lending or loan-servicing context; the excerpt refers to “this company” but does not clarify whether it is the lender or the servicer.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "thru this company"
+      ],
+      "near_miss_distinctions": [
+        "Unlike lender, this label explicitly leaves open a servicing-company interpretation; the evidence does not disambiguate the two."
+      ],
+      "evidence_context_ids": [
+        "edge:f4ef8af80bea5093a414af03948cb654"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::lender_or_servicing_company::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::letter::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "letter",
+      "definition": "Entity comprising a letter involved in the event, including a received letter or a letter whose authenticity, stationery, or writing quality is discussed.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a letter",
+        "a letter signed by a Michael Lee",
+        "not official Kroger stationary",
+        "I received a badly written, grammatially incorrect letter"
+      ],
+      "near_miss_distinctions": [
+        "Unlike label, this marks a written communication rather than a package label.",
+        "The excerpts do not consistently specify whether the letter was sent, received, or merely discussed."
+      ],
+      "evidence_context_ids": [
+        "edge:19905196c5675ce293ef5b5e65d60b92",
+        "edge:d5f25eb1abfd59be85c098449845a1cb",
+        "edge:d89e47a71f4350cabcfd2904f18a00ff",
+        "edge:54eab4710d1d56a8a128630a10e5601d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::letter::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::link destination::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "link destination",
+      "definition": "Entity comprising the website or URL that a link points to or directs a user toward in the event. The example gives a courseinfotech product URL.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the website is https://www.courseinfotech.com/product/scrum-master-certification-premium-package/"
+      ],
+      "near_miss_distinctions": [
+        "Unlike job_platform, which is a platform associated with a job, this role specifically marks the destination of a link."
+      ],
+      "evidence_context_ids": [
+        "edge:7a437610616752838cd5df8a5de76676"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::link destination::Event>Entity"
+    }
+  ]
+}

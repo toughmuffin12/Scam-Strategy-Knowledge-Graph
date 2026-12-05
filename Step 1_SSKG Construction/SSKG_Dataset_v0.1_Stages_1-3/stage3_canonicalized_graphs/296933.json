@@ -1,0 +1,1513 @@
+{
+  "report_id": "296933",
+  "narrative_sha256": "84e2d36065e4ebc4bfc36f8e05ed729e88a6f99227d1beb88b1f00cd25152687",
+  "schema_version": "sskg_event_graph_v0.1",
+  "status": "partial",
+  "nodes": [
+    {
+      "node_id": "entity:eef64ea0ad5f58748fcc8515b33e2f80",
+      "node_class": "Entity",
+      "local_id": "ent_reporter",
+      "label": "Reporter",
+      "description": "The first-person narrator who was offered membership, asked to pay a deposit, and says the company refused to refund them.",
+      "entity_type_raw": "person",
+      "canonical_type_id": null,
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "I was offered to join this company network",
+          "start_char": 0,
+          "end_char": 42,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent_reporter",
+        "response_sha256": "3f1683f213f89070e25ab0d3c3cbb8bcb4c66f7004db81cdf963955d1c9627da",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:2ef92e1905f25c2b95f6a65a1f70fc60",
+      "node_class": "Entity",
+      "local_id": "ent_company",
+      "label": "Company",
+      "description": "The unnamed company referred to as offering membership, asking for a deposit, and refusing a refund.",
+      "entity_type_raw": "organization",
+      "canonical_type_id": "can:39b8a450f419676707627828",
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "This company has refused to refund me",
+          "start_char": 249,
+          "end_char": 286,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent_company",
+        "response_sha256": "3f1683f213f89070e25ab0d3c3cbb8bcb4c66f7004db81cdf963955d1c9627da",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:9f133fb49edb5af7aa20f2fecd45e426",
+      "node_class": "Entity",
+      "local_id": "ent_deposit",
+      "label": "$399 deposit",
+      "description": "The deposit requested for membership and described as refundable under the reporter's understanding of the terms.",
+      "entity_type_raw": "money",
+      "canonical_type_id": null,
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "a deposit of $399",
+          "start_char": 106,
+          "end_char": 123,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent_deposit",
+        "response_sha256": "3f1683f213f89070e25ab0d3c3cbb8bcb4c66f7004db81cdf963955d1c9627da",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:6fe7db1a92555a5abbce68a4e4dc5924",
+      "node_class": "Entity",
+      "local_id": "ent_subscription",
+      "label": "Subscription",
+      "description": "The subscription that the reporter understood could be canceled within 3 business days to qualify for a deposit refund.",
+      "entity_type_raw": "subscription",
+      "canonical_type_id": "can:0d63ba49c9aa7e8491758848",
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "if I cancel my subscription within 3 business days",
+          "start_char": 197,
+          "end_char": 247,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent_subscription",
+        "response_sha256": "3f1683f213f89070e25ab0d3c3cbb8bcb4c66f7004db81cdf963955d1c9627da",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:5d2bcb63504a5c528325e7ac3a0084bf",
+      "node_class": "Entity",
+      "local_id": "ent_income",
+      "label": "Lucrative internet income",
+      "description": "The prospective internet income associated with the invitation to join the company network.",
+      "entity_type_raw": "benefit",
+      "canonical_type_id": "can:aa8ebabc523ae599e6b29a94",
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "lucrative internet income",
+          "start_char": 60,
+          "end_char": 85,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent_income",
+        "response_sha256": "3f1683f213f89070e25ab0d3c3cbb8bcb4c66f7004db81cdf963955d1c9627da",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:40f2a6d9148d5bc2b864f6d949180854",
+      "node_class": "Event",
+      "local_id": "ev_offer",
+      "label": "Offer to join company network",
+      "description": "The company offered the reporter the opportunity to join its network.",
+      "event_type_raw": "offer",
+      "canonical_type_id": null,
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "ent_reporter",
+        "source_entity_id": "entity:eef64ea0ad5f58748fcc8515b33e2f80"
+      },
+      "polarity": "positive",
+      "speech_act": "offer",
+      "speaker_local_id": "ent_company",
+      "speaker_id": "entity:2ef92e1905f25c2b95f6a65a1f70fc60",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "I was offered to join this company network",
+          "start_char": 0,
+          "end_char": 42,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_offer",
+        "response_sha256": "3f1683f213f89070e25ab0d3c3cbb8bcb4c66f7004db81cdf963955d1c9627da",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:d46801bc82ee592580b66117d979c4ef",
+      "node_class": "Event",
+      "local_id": "ev_income_promise",
+      "label": "Promise of lucrative internet income",
+      "description": "A promise of lucrative internet income was associated with the offer to join the company network.",
+      "event_type_raw": "promise",
+      "canonical_type_id": null,
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "ent_reporter",
+        "source_entity_id": "entity:eef64ea0ad5f58748fcc8515b33e2f80"
+      },
+      "polarity": "positive",
+      "speech_act": "promise",
+      "speaker_local_id": "ent_company",
+      "speaker_id": "entity:2ef92e1905f25c2b95f6a65a1f70fc60",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "I was offered to join this company network for a promise to lucrative internet income.",
+          "start_char": 0,
+          "end_char": 86,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_income_promise",
+        "response_sha256": "3f1683f213f89070e25ab0d3c3cbb8bcb4c66f7004db81cdf963955d1c9627da",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:82c296c3b4e451909b5536417af30f87",
+      "node_class": "Event",
+      "local_id": "ev_request_deposit",
+      "label": "Request to pay membership deposit",
+      "description": "The company asked the reporter to pay a $399 deposit to become a member.",
+      "event_type_raw": "request",
+      "canonical_type_id": "can:fc27c6e333008b75419a4f8c",
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "ent_reporter",
+        "source_entity_id": "entity:eef64ea0ad5f58748fcc8515b33e2f80"
+      },
+      "polarity": "positive",
+      "speech_act": "request",
+      "speaker_local_id": "ent_company",
+      "speaker_id": "entity:2ef92e1905f25c2b95f6a65a1f70fc60",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "I was asked to pay a deposit of $399 to be a member",
+          "start_char": 87,
+          "end_char": 138,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_request_deposit",
+        "response_sha256": "3f1683f213f89070e25ab0d3c3cbb8bcb4c66f7004db81cdf963955d1c9627da",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:166f836386f157daa8e13697b37f46ab",
+      "node_class": "Event",
+      "local_id": "ev_pay_deposit",
+      "label": "Payment of deposit",
+      "description": "Payment of the deposit is implied by the subsequent statement that the company refused to refund the reporter; the narrative does not explicitly describe when or how payment occurred.",
+      "event_type_raw": "payment",
+      "canonical_type_id": "can:c35e84276cb222fe4664f2f7",
+      "event_kind": "occurrence",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent_reporter",
+        "source_entity_id": "entity:eef64ea0ad5f58748fcc8515b33e2f80"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "a deposit of $399",
+          "start_char": 106,
+          "end_char": 123,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "This company has refused to refund me",
+          "start_char": 249,
+          "end_char": 286,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_pay_deposit",
+        "response_sha256": "3f1683f213f89070e25ab0d3c3cbb8bcb4c66f7004db81cdf963955d1c9627da",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:bfcb9d4893195c49b11b483e6e3e2c7a",
+      "node_class": "Event",
+      "local_id": "ev_understanding",
+      "label": "Reporter understands conditional refund terms",
+      "description": "The reporter states their understanding that the deposit would be refunded if they canceled the subscription within 3 business days.",
+      "event_type_raw": "understanding",
+      "canonical_type_id": "can:0bb133534386585f7a40a2ee",
+      "event_kind": "state",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "believed",
+        "source_entity_local_id": "ent_reporter",
+        "source_entity_id": "entity:eef64ea0ad5f58748fcc8515b33e2f80"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [
+        {
+          "quote": "within 3 business days",
+          "start_char": 225,
+          "end_char": 247,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "with my understanding that that deposit will be refunded if I cancel my subscription within 3 business days",
+          "start_char": 140,
+          "end_char": 247,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_understanding",
+        "response_sha256": "3f1683f213f89070e25ab0d3c3cbb8bcb4c66f7004db81cdf963955d1c9627da",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:6b493c628af759aa9669e10aa4aca298",
+      "node_class": "Event",
+      "local_id": "ev_conditional_cancel",
+      "label": "Conditional subscription cancellation",
+      "description": "Cancellation of the subscription within 3 business days is stated as a condition for a refund, not as an action the reporter actually took.",
+      "event_type_raw": "cancellation",
+      "canonical_type_id": "can:a1172fda73e9ef48d0a99e40",
+      "event_kind": "proposition",
+      "realization_status": "unknown",
+      "modality": "conditional",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "believed",
+        "source_entity_local_id": "ent_reporter",
+        "source_entity_id": "entity:eef64ea0ad5f58748fcc8515b33e2f80"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [
+        {
+          "quote": "within 3 business days",
+          "start_char": 225,
+          "end_char": 247,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "if I cancel my subscription within 3 business days",
+          "start_char": 197,
+          "end_char": 247,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_conditional_cancel",
+        "response_sha256": "3f1683f213f89070e25ab0d3c3cbb8bcb4c66f7004db81cdf963955d1c9627da",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:5534fed7746752499033c9b0453a0b8e",
+      "node_class": "Event",
+      "local_id": "ev_conditional_refund",
+      "label": "Conditional deposit refund",
+      "description": "A refund of the deposit was understood to be due if the reporter canceled the subscription within 3 business days; the narrative does not establish that this condition occurred.",
+      "event_type_raw": "refund",
+      "canonical_type_id": "can:d180d5484989be0bbcf2bc27",
+      "event_kind": "proposition",
+      "realization_status": "unknown",
+      "modality": "conditional",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "believed",
+        "source_entity_local_id": "ent_reporter",
+        "source_entity_id": "entity:eef64ea0ad5f58748fcc8515b33e2f80"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [
+        {
+          "quote": "within 3 business days",
+          "start_char": 225,
+          "end_char": 247,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "that that deposit will be refunded if I cancel my subscription within 3 business days",
+          "start_char": 162,
+          "end_char": 247,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_conditional_refund",
+        "response_sha256": "3f1683f213f89070e25ab0d3c3cbb8bcb4c66f7004db81cdf963955d1c9627da",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:0ce07320423958ce906852280dcf831c",
+      "node_class": "Event",
+      "local_id": "ev_refusal",
+      "label": "Company refuses to refund",
+      "description": "The company refused to refund the reporter, according to the reporter's account.",
+      "event_type_raw": "refusal",
+      "canonical_type_id": "can:0c3dc6e96ac6c8a66595818a",
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent_reporter",
+        "source_entity_id": "entity:eef64ea0ad5f58748fcc8515b33e2f80"
+      },
+      "polarity": "positive",
+      "speech_act": "refusal",
+      "speaker_local_id": "ent_company",
+      "speaker_id": "entity:2ef92e1905f25c2b95f6a65a1f70fc60",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "This company has refused to refund me according to its policy.",
+          "start_char": 249,
+          "end_char": 311,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_refusal",
+        "response_sha256": "3f1683f213f89070e25ab0d3c3cbb8bcb4c66f7004db81cdf963955d1c9627da",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:0a953ff28cfd5a5a840973f5005b1ea2",
+      "node_class": "Event",
+      "local_id": "ev_refund_not_made",
+      "label": "Refund not made",
+      "description": "The deposit was not refunded, as entailed by the reported company refusal; the narrative does not state whether the conditional cancellation requirement was met.",
+      "event_type_raw": "refund",
+      "canonical_type_id": "can:d180d5484989be0bbcf2bc27",
+      "event_kind": "occurrence",
+      "realization_status": "not_performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent_reporter",
+        "source_entity_id": "entity:eef64ea0ad5f58748fcc8515b33e2f80"
+      },
+      "polarity": "negative",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "This company has refused to refund me",
+          "start_char": 249,
+          "end_char": 286,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_refund_not_made",
+        "response_sha256": "3f1683f213f89070e25ab0d3c3cbb8bcb4c66f7004db81cdf963955d1c9627da",
+        "response_attempt": 1
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "edge:55a88fc769f35f66b0b822b9b6f35002",
+      "source_id": "event:40f2a6d9148d5bc2b864f6d949180854",
+      "target_id": "entity:2ef92e1905f25c2b95f6a65a1f70fc60",
+      "relation_family": "semantic_role",
+      "predicate_raw": "offeror",
+      "canonical_predicate_id": "can:c9671b75a383614fb8c16eee",
+      "temporal_kind": null,
+      "description": "Role 'offeror' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I was offered to join this company network",
+          "start_char": 0,
+          "end_char": 42,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_offer:1",
+        "response_sha256": "3f1683f213f89070e25ab0d3c3cbb8bcb4c66f7004db81cdf963955d1c9627da",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:afbb985793f45b8b8a0a9e17a23f175b",
+      "source_id": "event:40f2a6d9148d5bc2b864f6d949180854",
+      "target_id": "entity:eef64ea0ad5f58748fcc8515b33e2f80",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": "can:766a8edd04ff79d35a8d0334",
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I was offered to join this company network",
+          "start_char": 0,
+          "end_char": 42,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_offer:2",
+        "response_sha256": "3f1683f213f89070e25ab0d3c3cbb8bcb4c66f7004db81cdf963955d1c9627da",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:34e3b8e9507454959874a2d1ca3f5b03",
+      "source_id": "event:40f2a6d9148d5bc2b864f6d949180854",
+      "target_id": "entity:2ef92e1905f25c2b95f6a65a1f70fc60",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I was offered to join this company network",
+          "start_char": 0,
+          "end_char": 42,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_offer:speaker_ref",
+        "response_sha256": "3f1683f213f89070e25ab0d3c3cbb8bcb4c66f7004db81cdf963955d1c9627da",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:a5ec0ebd386955a79c53d5f7156b0548",
+      "source_id": "event:d46801bc82ee592580b66117d979c4ef",
+      "target_id": "entity:2ef92e1905f25c2b95f6a65a1f70fc60",
+      "relation_family": "semantic_role",
+      "predicate_raw": "promisor",
+      "canonical_predicate_id": "can:1d28d7bd5f4e4861e221291b",
+      "temporal_kind": null,
+      "description": "Role 'promisor' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "for a promise to lucrative internet income",
+          "start_char": 43,
+          "end_char": 85,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_income_promise:1",
+        "response_sha256": "3f1683f213f89070e25ab0d3c3cbb8bcb4c66f7004db81cdf963955d1c9627da",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:ac0711b855055c65a7397757b2e833bb",
+      "source_id": "event:d46801bc82ee592580b66117d979c4ef",
+      "target_id": "entity:5d2bcb63504a5c528325e7ac3a0084bf",
+      "relation_family": "semantic_role",
+      "predicate_raw": "prospective_benefit",
+      "canonical_predicate_id": "can:451e1cc4f3a2615b6892c2ce",
+      "temporal_kind": null,
+      "description": "Role 'prospective_benefit' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "lucrative internet income",
+          "start_char": 60,
+          "end_char": 85,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_income_promise:2",
+        "response_sha256": "3f1683f213f89070e25ab0d3c3cbb8bcb4c66f7004db81cdf963955d1c9627da",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:4182e31d07dd599f9bab3fa3c973d6f4",
+      "source_id": "event:d46801bc82ee592580b66117d979c4ef",
+      "target_id": "entity:2ef92e1905f25c2b95f6a65a1f70fc60",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I was offered to join this company network for a promise to lucrative internet income.",
+          "start_char": 0,
+          "end_char": 86,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_income_promise:speaker_ref",
+        "response_sha256": "3f1683f213f89070e25ab0d3c3cbb8bcb4c66f7004db81cdf963955d1c9627da",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:f6c81e97d23f5eef9eed35b5073ac2f7",
+      "source_id": "event:82c296c3b4e451909b5536417af30f87",
+      "target_id": "entity:2ef92e1905f25c2b95f6a65a1f70fc60",
+      "relation_family": "semantic_role",
+      "predicate_raw": "requester",
+      "canonical_predicate_id": "can:6a8fda6888ec8013802372e0",
+      "temporal_kind": null,
+      "description": "Role 'requester' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I was asked to pay",
+          "start_char": 87,
+          "end_char": 105,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_request_deposit:1",
+        "response_sha256": "3f1683f213f89070e25ab0d3c3cbb8bcb4c66f7004db81cdf963955d1c9627da",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:1676b0bc3c885dcc8f8e6f5ae3e92d25",
+      "source_id": "event:82c296c3b4e451909b5536417af30f87",
+      "target_id": "entity:eef64ea0ad5f58748fcc8515b33e2f80",
+      "relation_family": "semantic_role",
+      "predicate_raw": "addressee",
+      "canonical_predicate_id": "can:a9decfacd57a878f47647a57",
+      "temporal_kind": null,
+      "description": "Role 'addressee' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I was asked to pay",
+          "start_char": 87,
+          "end_char": 105,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_request_deposit:2",
+        "response_sha256": "3f1683f213f89070e25ab0d3c3cbb8bcb4c66f7004db81cdf963955d1c9627da",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:adfe8b46847754cebd3b4e5613263702",
+      "source_id": "event:82c296c3b4e451909b5536417af30f87",
+      "target_id": "entity:9f133fb49edb5af7aa20f2fecd45e426",
+      "relation_family": "semantic_role",
+      "predicate_raw": "requested_payment",
+      "canonical_predicate_id": "can:a84b353b0f2cbca159ae3bca",
+      "temporal_kind": null,
+      "description": "Role 'requested_payment' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "a deposit of $399",
+          "start_char": 106,
+          "end_char": 123,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_request_deposit:3",
+        "response_sha256": "3f1683f213f89070e25ab0d3c3cbb8bcb4c66f7004db81cdf963955d1c9627da",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:0974e32a27de55a78006a3f0e2ef7e4a",
+      "source_id": "event:82c296c3b4e451909b5536417af30f87",
+      "target_id": "entity:2ef92e1905f25c2b95f6a65a1f70fc60",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I was asked to pay a deposit of $399 to be a member",
+          "start_char": 87,
+          "end_char": 138,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_request_deposit:speaker_ref",
+        "response_sha256": "3f1683f213f89070e25ab0d3c3cbb8bcb4c66f7004db81cdf963955d1c9627da",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:79e40872eb2e56f8a45a61880ca81608",
+      "source_id": "event:166f836386f157daa8e13697b37f46ab",
+      "target_id": "entity:eef64ea0ad5f58748fcc8515b33e2f80",
+      "relation_family": "semantic_role",
+      "predicate_raw": "payer",
+      "canonical_predicate_id": "can:89780cdbef24a185444bc735",
+      "temporal_kind": null,
+      "description": "Role 'payer' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "refused to refund me",
+          "start_char": 266,
+          "end_char": 286,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_pay_deposit:1",
+        "response_sha256": "3f1683f213f89070e25ab0d3c3cbb8bcb4c66f7004db81cdf963955d1c9627da",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:8b8e7ca34ccb571aae7c851ceb13c8c7",
+      "source_id": "event:166f836386f157daa8e13697b37f46ab",
+      "target_id": "entity:2ef92e1905f25c2b95f6a65a1f70fc60",
+      "relation_family": "semantic_role",
+      "predicate_raw": "payee",
+      "canonical_predicate_id": "can:509b83cc2847f0569ef6b95c",
+      "temporal_kind": null,
+      "description": "Role 'payee' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "This company has refused to refund me",
+          "start_char": 249,
+          "end_char": 286,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_pay_deposit:2",
+        "response_sha256": "3f1683f213f89070e25ab0d3c3cbb8bcb4c66f7004db81cdf963955d1c9627da",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:46e6aa8ac5fd5dd381af22f56a89271a",
+      "source_id": "event:166f836386f157daa8e13697b37f46ab",
+      "target_id": "entity:9f133fb49edb5af7aa20f2fecd45e426",
+      "relation_family": "semantic_role",
+      "predicate_raw": "amount",
+      "canonical_predicate_id": "can:7ff03d6e0bfa1c46dcd35008",
+      "temporal_kind": null,
+      "description": "Role 'amount' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "a deposit of $399",
+          "start_char": 106,
+          "end_char": 123,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_pay_deposit:3",
+        "response_sha256": "3f1683f213f89070e25ab0d3c3cbb8bcb4c66f7004db81cdf963955d1c9627da",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:8f295ec6cc3659bdbea17b545b4ddaa6",
+      "source_id": "event:bfcb9d4893195c49b11b483e6e3e2c7a",
+      "target_id": "entity:eef64ea0ad5f58748fcc8515b33e2f80",
+      "relation_family": "semantic_role",
+      "predicate_raw": "understander",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'understander' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "with my understanding",
+          "start_char": 140,
+          "end_char": 161,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_understanding:1",
+        "response_sha256": "3f1683f213f89070e25ab0d3c3cbb8bcb4c66f7004db81cdf963955d1c9627da",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:8a090724cae15e64bd82319903008b6b",
+      "source_id": "event:bfcb9d4893195c49b11b483e6e3e2c7a",
+      "target_id": "entity:9f133fb49edb5af7aa20f2fecd45e426",
+      "relation_family": "semantic_role",
+      "predicate_raw": "subject",
+      "canonical_predicate_id": "can:a3f876019cec805ee50594a0",
+      "temporal_kind": null,
+      "description": "Role 'subject' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "that that deposit will be refunded",
+          "start_char": 162,
+          "end_char": 196,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_understanding:2",
+        "response_sha256": "3f1683f213f89070e25ab0d3c3cbb8bcb4c66f7004db81cdf963955d1c9627da",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:971ae0f95d165901b299d38b585d6795",
+      "source_id": "event:bfcb9d4893195c49b11b483e6e3e2c7a",
+      "target_id": "entity:6fe7db1a92555a5abbce68a4e4dc5924",
+      "relation_family": "semantic_role",
+      "predicate_raw": "subscription",
+      "canonical_predicate_id": "can:964226210f037f5b49e750b8",
+      "temporal_kind": null,
+      "description": "Role 'subscription' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "if I cancel my subscription",
+          "start_char": 197,
+          "end_char": 224,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_understanding:3",
+        "response_sha256": "3f1683f213f89070e25ab0d3c3cbb8bcb4c66f7004db81cdf963955d1c9627da",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:8c24fbfb85de5b1aabc398e3901d838b",
+      "source_id": "event:6b493c628af759aa9669e10aa4aca298",
+      "target_id": "entity:eef64ea0ad5f58748fcc8515b33e2f80",
+      "relation_family": "semantic_role",
+      "predicate_raw": "canceler",
+      "canonical_predicate_id": "can:38435f07d84abc18e5c46042",
+      "temporal_kind": null,
+      "description": "Role 'canceler' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "if I cancel",
+          "start_char": 197,
+          "end_char": 208,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_conditional_cancel:1",
+        "response_sha256": "3f1683f213f89070e25ab0d3c3cbb8bcb4c66f7004db81cdf963955d1c9627da",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:1061fdd2989150899e845514b86d1305",
+      "source_id": "event:6b493c628af759aa9669e10aa4aca298",
+      "target_id": "entity:6fe7db1a92555a5abbce68a4e4dc5924",
+      "relation_family": "semantic_role",
+      "predicate_raw": "subscription",
+      "canonical_predicate_id": "can:964226210f037f5b49e750b8",
+      "temporal_kind": null,
+      "description": "Role 'subscription' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "my subscription",
+          "start_char": 209,
+          "end_char": 224,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_conditional_cancel:2",
+        "response_sha256": "3f1683f213f89070e25ab0d3c3cbb8bcb4c66f7004db81cdf963955d1c9627da",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:59864521802a5cb98f9f98ba71d8cdd2",
+      "source_id": "event:5534fed7746752499033c9b0453a0b8e",
+      "target_id": "entity:2ef92e1905f25c2b95f6a65a1f70fc60",
+      "relation_family": "semantic_role",
+      "predicate_raw": "refund_provider",
+      "canonical_predicate_id": "can:d2135ed6ba54e0c1c5223fda",
+      "temporal_kind": null,
+      "description": "Role 'refund_provider' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "that deposit will be refunded",
+          "start_char": 167,
+          "end_char": 196,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_conditional_refund:1",
+        "response_sha256": "3f1683f213f89070e25ab0d3c3cbb8bcb4c66f7004db81cdf963955d1c9627da",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:12f24b89ca8353fa820acdd1c6cfa23f",
+      "source_id": "event:5534fed7746752499033c9b0453a0b8e",
+      "target_id": "entity:eef64ea0ad5f58748fcc8515b33e2f80",
+      "relation_family": "semantic_role",
+      "predicate_raw": "refund_recipient",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'refund_recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "refunded if I cancel",
+          "start_char": 188,
+          "end_char": 208,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_conditional_refund:2",
+        "response_sha256": "3f1683f213f89070e25ab0d3c3cbb8bcb4c66f7004db81cdf963955d1c9627da",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:02f88d5bf18b50499a16ddc8758f3a78",
+      "source_id": "event:5534fed7746752499033c9b0453a0b8e",
+      "target_id": "entity:9f133fb49edb5af7aa20f2fecd45e426",
+      "relation_family": "semantic_role",
+      "predicate_raw": "refunded_amount",
+      "canonical_predicate_id": "can:fdcf8c99bc53ee2141a056dd",
+      "temporal_kind": null,
+      "description": "Role 'refunded_amount' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "that deposit will be refunded",
+          "start_char": 167,
+          "end_char": 196,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_conditional_refund:3",
+        "response_sha256": "3f1683f213f89070e25ab0d3c3cbb8bcb4c66f7004db81cdf963955d1c9627da",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:e6635889180d5eaf92803a80edb8b5ef",
+      "source_id": "event:0ce07320423958ce906852280dcf831c",
+      "target_id": "entity:2ef92e1905f25c2b95f6a65a1f70fc60",
+      "relation_family": "semantic_role",
+      "predicate_raw": "refusing_party",
+      "canonical_predicate_id": "can:0989f1fc68688b7ce3f1c770",
+      "temporal_kind": null,
+      "description": "Role 'refusing_party' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "This company has refused",
+          "start_char": 249,
+          "end_char": 273,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_refusal:1",
+        "response_sha256": "3f1683f213f89070e25ab0d3c3cbb8bcb4c66f7004db81cdf963955d1c9627da",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:517c23b473dd5df69a54fcbd128ec284",
+      "source_id": "event:0ce07320423958ce906852280dcf831c",
+      "target_id": "entity:eef64ea0ad5f58748fcc8515b33e2f80",
+      "relation_family": "semantic_role",
+      "predicate_raw": "affected_party",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'affected_party' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "to refund me",
+          "start_char": 274,
+          "end_char": 286,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_refusal:2",
+        "response_sha256": "3f1683f213f89070e25ab0d3c3cbb8bcb4c66f7004db81cdf963955d1c9627da",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:de10afb8b1875bbb8dc86d11da369b02",
+      "source_id": "event:0ce07320423958ce906852280dcf831c",
+      "target_id": "entity:9f133fb49edb5af7aa20f2fecd45e426",
+      "relation_family": "semantic_role",
+      "predicate_raw": "subject_of_refund",
+      "canonical_predicate_id": "can:8f481da67efea427d0daf753",
+      "temporal_kind": null,
+      "description": "Role 'subject_of_refund' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "refund me",
+          "start_char": 277,
+          "end_char": 286,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_refusal:3",
+        "response_sha256": "3f1683f213f89070e25ab0d3c3cbb8bcb4c66f7004db81cdf963955d1c9627da",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:6b19797b95b55708bdbadaec49097326",
+      "source_id": "event:0ce07320423958ce906852280dcf831c",
+      "target_id": "entity:2ef92e1905f25c2b95f6a65a1f70fc60",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "This company has refused to refund me according to its policy.",
+          "start_char": 249,
+          "end_char": 311,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_refusal:speaker_ref",
+        "response_sha256": "3f1683f213f89070e25ab0d3c3cbb8bcb4c66f7004db81cdf963955d1c9627da",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:06b81f3374d95ebaa5ae01253fbf09da",
+      "source_id": "event:0a953ff28cfd5a5a840973f5005b1ea2",
+      "target_id": "entity:2ef92e1905f25c2b95f6a65a1f70fc60",
+      "relation_family": "semantic_role",
+      "predicate_raw": "refund_provider",
+      "canonical_predicate_id": "can:d2135ed6ba54e0c1c5223fda",
+      "temporal_kind": null,
+      "description": "Role 'refund_provider' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "This company has refused to refund me",
+          "start_char": 249,
+          "end_char": 286,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_refund_not_made:1",
+        "response_sha256": "3f1683f213f89070e25ab0d3c3cbb8bcb4c66f7004db81cdf963955d1c9627da",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:dde7b67b8ba2513ab191eca092d6ea71",
+      "source_id": "event:0a953ff28cfd5a5a840973f5005b1ea2",
+      "target_id": "entity:eef64ea0ad5f58748fcc8515b33e2f80",
+      "relation_family": "semantic_role",
+      "predicate_raw": "refund_recipient",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'refund_recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "refund me",
+          "start_char": 277,
+          "end_char": 286,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_refund_not_made:2",
+        "response_sha256": "3f1683f213f89070e25ab0d3c3cbb8bcb4c66f7004db81cdf963955d1c9627da",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:54e5b01057e35f9a906aef4d23ca019b",
+      "source_id": "event:0a953ff28cfd5a5a840973f5005b1ea2",
+      "target_id": "entity:9f133fb49edb5af7aa20f2fecd45e426",
+      "relation_family": "semantic_role",
+      "predicate_raw": "refunded_amount",
+      "canonical_predicate_id": "can:fdcf8c99bc53ee2141a056dd",
+      "temporal_kind": null,
+      "description": "Role 'refunded_amount' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "that deposit will be refunded",
+          "start_char": 167,
+          "end_char": 196,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_refund_not_made:3",
+        "response_sha256": "3f1683f213f89070e25ab0d3c3cbb8bcb4c66f7004db81cdf963955d1c9627da",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:9bd231648dac5f36870c6eb6301bb158",
+      "source_id": "event:40f2a6d9148d5bc2b864f6d949180854",
+      "target_id": "event:d46801bc82ee592580b66117d979c4ef",
+      "relation_family": "interaction",
+      "predicate_raw": "offer was made for a promise of",
+      "canonical_predicate_id": "can:97f461badc5815b9bb354e10",
+      "temporal_kind": null,
+      "description": "The promise of lucrative internet income is presented as part of the terms associated with the offer to join.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I was offered to join this company network for a promise to lucrative internet income.",
+          "start_char": 0,
+          "end_char": 86,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel_offer_promise",
+        "response_sha256": "3f1683f213f89070e25ab0d3c3cbb8bcb4c66f7004db81cdf963955d1c9627da",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:29dcb3f4fcbb51e19467a2d81c4c459c",
+      "source_id": "event:40f2a6d9148d5bc2b864f6d949180854",
+      "target_id": "event:82c296c3b4e451909b5536417af30f87",
+      "relation_family": "interaction",
+      "predicate_raw": "membership offer accompanied by a request for a deposit",
+      "canonical_predicate_id": "can:953c08799ccbe2b1bd4b167e",
+      "temporal_kind": null,
+      "description": "The request for a deposit is tied to the offered opportunity to join the company network as a member.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "I was offered to join this company network",
+          "start_char": 0,
+          "end_char": 42,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "I was asked to pay a deposit of $399 to be a member",
+          "start_char": 87,
+          "end_char": 138,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel_offer_request",
+        "response_sha256": "3f1683f213f89070e25ab0d3c3cbb8bcb4c66f7004db81cdf963955d1c9627da",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:15333e63e9b057ad9a0ad070decc4af2",
+      "source_id": "event:82c296c3b4e451909b5536417af30f87",
+      "target_id": "event:166f836386f157daa8e13697b37f46ab",
+      "relation_family": "dependency",
+      "predicate_raw": "requested payment was made",
+      "canonical_predicate_id": "can:777cb4645c2e04b2dd1d07f3",
+      "temporal_kind": null,
+      "description": "The reported refund refusal strongly supports that the requested deposit was paid, although the payment itself is not explicitly narrated.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "I was asked to pay a deposit of $399",
+          "start_char": 87,
+          "end_char": 123,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "This company has refused to refund me",
+          "start_char": 249,
+          "end_char": 286,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel_request_payment",
+        "response_sha256": "3f1683f213f89070e25ab0d3c3cbb8bcb4c66f7004db81cdf963955d1c9627da",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:7125c2b6d2bd5573b50ab4ebaced69a2",
+      "source_id": "event:82c296c3b4e451909b5536417af30f87",
+      "target_id": "event:166f836386f157daa8e13697b37f46ab",
+      "relation_family": "temporal",
+      "predicate_raw": "preceded",
+      "canonical_predicate_id": "can:f48a68ff63ea2b0feebcbc13",
+      "temporal_kind": "precedence",
+      "description": "The request for payment precedes the implied payment made in response to that request.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "I was asked to pay a deposit of $399",
+          "start_char": 87,
+          "end_char": 123,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "This company has refused to refund me",
+          "start_char": 249,
+          "end_char": 286,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel_request_precedes_payment",
+        "response_sha256": "3f1683f213f89070e25ab0d3c3cbb8bcb4c66f7004db81cdf963955d1c9627da",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:84fb779fd47a53a9a456f7ab3d963991",
+      "source_id": "event:166f836386f157daa8e13697b37f46ab",
+      "target_id": "event:0ce07320423958ce906852280dcf831c",
+      "relation_family": "temporal",
+      "predicate_raw": "preceded",
+      "canonical_predicate_id": "can:f48a68ff63ea2b0feebcbc13",
+      "temporal_kind": "precedence",
+      "description": "The refund refusal concerns the deposit, implying that the payment occurred before the refusal.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "a deposit of $399",
+          "start_char": 106,
+          "end_char": 123,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "This company has refused to refund me",
+          "start_char": 249,
+          "end_char": 286,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel_payment_refusal",
+        "response_sha256": "3f1683f213f89070e25ab0d3c3cbb8bcb4c66f7004db81cdf963955d1c9627da",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:b80e8d9c123957aa837b9572b3ddcb0f",
+      "source_id": "event:6b493c628af759aa9669e10aa4aca298",
+      "target_id": "event:5534fed7746752499033c9b0453a0b8e",
+      "relation_family": "dependency",
+      "predicate_raw": "is condition for",
+      "canonical_predicate_id": "can:0bbcbf5f1c44b69bd0cf8b99",
+      "temporal_kind": null,
+      "description": "Cancellation of the subscription within the specified period is the stated condition for the understood refund.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "that deposit will be refunded if I cancel my subscription within 3 business days",
+          "start_char": 167,
+          "end_char": 247,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel_cancel_prerequisite",
+        "response_sha256": "3f1683f213f89070e25ab0d3c3cbb8bcb4c66f7004db81cdf963955d1c9627da",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:0499e6767ff958048c82ec884158933d",
+      "source_id": "event:0ce07320423958ce906852280dcf831c",
+      "target_id": "event:0a953ff28cfd5a5a840973f5005b1ea2",
+      "relation_family": "interaction",
+      "predicate_raw": "communicates nonperformance of",
+      "canonical_predicate_id": "can:1ae2aa79584853653a16d658",
+      "temporal_kind": null,
+      "description": "The company's refusal is the reported basis for representing the refund as not made.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "This company has refused to refund me",
+          "start_char": 249,
+          "end_char": 286,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel_refusal_nonrefund",
+        "response_sha256": "3f1683f213f89070e25ab0d3c3cbb8bcb4c66f7004db81cdf963955d1c9627da",
+        "response_attempt": 1
+      }
+    }
+  ],
+  "unresolved": [
+    {
+      "stage": "pass2",
+      "record_type": "event_inventory_issue",
+      "reason": "pass2_cannot_rewrite_event_inventory",
+      "raw_record": {
+        "issue": "The narrative implies that the deposit was paid, because the company refused to refund the reporter, but it does not explicitly state the payment or its timing.",
+        "evidence": {
+          "quote": "This company has refused to refund me"
+        }
+      },
+      "related_ids": []
+    },
+    {
+      "stage": "pass2",
+      "record_type": "event_inventory_issue",
+      "reason": "pass2_cannot_rewrite_event_inventory",
+      "raw_record": {
+        "issue": "The narrative does not say whether the reporter canceled the subscription within 3 business days, so the stated condition for a refund cannot be confirmed as fulfilled.",
+        "evidence": {
+          "quote": "if I cancel my subscription within 3 business days"
+        }
+      },
+      "related_ids": []
+    },
+    {
+      "stage": "pass2",
+      "record_type": "relation",
+      "reason": "relation_family_endpoint_classes",
+      "raw_record": {
+        "local_id": "rel_understanding_condition",
+        "source_ref": "ev_understanding",
+        "target_ref": "ev_conditional_refund",
+        "predicate_raw": "holds as understood proposition",
+        "relation_family": "semantic_role",
+        "description": "The conditional refund terms are the content of the reporter's stated understanding.",
+        "certainty": "explicit",
+        "evidence": [
+          {
+            "quote": "with my understanding that that deposit will be refunded if I cancel my subscription within 3 business days"
+          }
+        ]
+      },
+      "related_ids": [
+        "ev_understanding",
+        "ev_conditional_refund"
+      ]
+    }
+  ]
+}

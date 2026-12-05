@@ -1,0 +1,1716 @@
+{
+  "report_id": "227344",
+  "narrative_sha256": "498f5a37cf864b890cebd529481a20f92e981fa492ef3f657f0d49daa5d47ea3",
+  "schema_version": "sskg_event_graph_v0.1",
+  "status": "partial",
+  "nodes": [
+    {
+      "node_id": "entity:db02cc948ee05312a64085aea00f9fdd",
+      "node_class": "Entity",
+      "local_id": "p1",
+      "label": "Unidentified caller using a phone number",
+      "description": "The caller associated with the number that leaves voicemails; the narrative does not identify the person.",
+      "entity_type_raw": "person_or_caller",
+      "canonical_type_id": null,
+      "claimed_identity": "Calling from the tax filing headquarters",
+      "evidence": [
+        {
+          "quote": "This number leaves multiple voicemails daily on my cell phone",
+          "start_char": 0,
+          "end_char": 61,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "p1",
+        "response_sha256": "383b3dd08e7ca3d0d0b21f8e80f416eebd45fb752203011b1d2abbf39fab4a7a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:23b49d357746572f8c841161429ef390",
+      "node_class": "Entity",
+      "local_id": "p2",
+      "label": "Narrator",
+      "description": "The person whose cell phone receives the voicemails and whom the caller asks to call back.",
+      "entity_type_raw": "person",
+      "canonical_type_id": null,
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "my cell phone",
+          "start_char": 48,
+          "end_char": 61,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "p2",
+        "response_sha256": "383b3dd08e7ca3d0d0b21f8e80f416eebd45fb752203011b1d2abbf39fab4a7a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:3e42588691595fff9933eb5129b68b2a",
+      "node_class": "Entity",
+      "local_id": "p3",
+      "label": "Tax filing headquarters",
+      "description": "An organization the caller claims to be calling from; its identity is not independently established in the narrative.",
+      "entity_type_raw": "organization",
+      "canonical_type_id": "can:39b8a450f419676707627828",
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "they are calling from the tax filing headquarters",
+          "start_char": 70,
+          "end_char": 119,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "p3",
+        "response_sha256": "383b3dd08e7ca3d0d0b21f8e80f416eebd45fb752203011b1d2abbf39fab4a7a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:6c21bc3d535658b2916e89f742d6d9c8",
+      "node_class": "Entity",
+      "local_id": "p4",
+      "label": "Local cops",
+      "description": "The local police whom the caller says will take the narrator into custody.",
+      "entity_type_raw": "organization",
+      "canonical_type_id": "can:39b8a450f419676707627828",
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "I will be taken under custody by the local cops",
+          "start_char": 170,
+          "end_char": 217,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "p4",
+        "response_sha256": "383b3dd08e7ca3d0d0b21f8e80f416eebd45fb752203011b1d2abbf39fab4a7a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:d800cd48a82b564f90e177ebb1abce8f",
+      "node_class": "Event",
+      "local_id": "e1",
+      "label": "Caller leaves voicemails",
+      "description": "The number leaves multiple voicemails on the narrator's cell phone on a daily basis.",
+      "event_type_raw": "voicemail_delivery",
+      "canonical_type_id": "can:93282d24743a94ffdc46be26",
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "p2",
+        "source_entity_id": "entity:23b49d357746572f8c841161429ef390"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": "p1",
+      "speaker_id": "entity:db02cc948ee05312a64085aea00f9fdd",
+      "temporal_mentions": [
+        {
+          "quote": "daily",
+          "start_char": 39,
+          "end_char": 44,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "duration_text": null,
+      "frequency_text": "daily",
+      "evidence": [
+        {
+          "quote": "This number leaves multiple voicemails daily on my cell phone",
+          "start_char": 0,
+          "end_char": 61,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e1",
+        "response_sha256": "383b3dd08e7ca3d0d0b21f8e80f416eebd45fb752203011b1d2abbf39fab4a7a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:85abbce7dd385a2290e797312a371253",
+      "node_class": "Event",
+      "local_id": "e2",
+      "label": "Caller claims affiliation with headquarters",
+      "description": "The caller communicates that they are calling from the tax filing headquarters.",
+      "event_type_raw": "identity_claim",
+      "canonical_type_id": null,
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "p2",
+        "source_entity_id": "entity:23b49d357746572f8c841161429ef390"
+      },
+      "polarity": "positive",
+      "speech_act": "claim",
+      "speaker_local_id": "p1",
+      "speaker_id": "entity:db02cc948ee05312a64085aea00f9fdd",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "stating they are calling from the tax filing headquarters",
+          "start_char": 62,
+          "end_char": 119,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e2",
+        "response_sha256": "383b3dd08e7ca3d0d0b21f8e80f416eebd45fb752203011b1d2abbf39fab4a7a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:390d80234896509ea9d130d4e0ceddac",
+      "node_class": "Event",
+      "local_id": "e3",
+      "label": "Caller is calling from the tax filing headquarters",
+      "description": "The proposition communicated by the caller that they are calling from the tax filing headquarters; the narrative does not independently verify it.",
+      "event_type_raw": "affiliation_proposition",
+      "canonical_type_id": "can:f7594a106a44630b811008ca",
+      "event_kind": "proposition",
+      "realization_status": "unknown",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "alleged",
+        "source_entity_local_id": "p1",
+        "source_entity_id": "entity:db02cc948ee05312a64085aea00f9fdd"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": "p1",
+      "speaker_id": "entity:db02cc948ee05312a64085aea00f9fdd",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "they are calling from the tax filing headquarters",
+          "start_char": 70,
+          "end_char": 119,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e3",
+        "response_sha256": "383b3dd08e7ca3d0d0b21f8e80f416eebd45fb752203011b1d2abbf39fab4a7a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:e09091a30f8752019d60f5fd10ae2361",
+      "node_class": "Event",
+      "local_id": "e4",
+      "label": "Caller requests a callback within 24 working hours",
+      "description": "The caller asks the narrator to call back within the stated time frame.",
+      "event_type_raw": "callback_request",
+      "canonical_type_id": "can:5d23aa9bf00b230ac9f515be",
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "p2",
+        "source_entity_id": "entity:23b49d357746572f8c841161429ef390"
+      },
+      "polarity": "positive",
+      "speech_act": "request",
+      "speaker_local_id": "p1",
+      "speaker_id": "entity:db02cc948ee05312a64085aea00f9fdd",
+      "temporal_mentions": [
+        {
+          "quote": "in 24 working hours",
+          "start_char": 147,
+          "end_char": 166,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "duration_text": "24 working hours",
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "They request I call back in 24 working hours",
+          "start_char": 122,
+          "end_char": 166,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e4",
+        "response_sha256": "383b3dd08e7ca3d0d0b21f8e80f416eebd45fb752203011b1d2abbf39fab4a7a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:a985229d38ec5029a2b61ca53ebb0a2c",
+      "node_class": "Event",
+      "local_id": "e5",
+      "label": "Narrator's requested callback within 24 working hours",
+      "description": "The callback action requested by the caller; the narrative does not say that the narrator made this callback.",
+      "event_type_raw": "callback",
+      "canonical_type_id": "can:ac1bf0be2ca6ddb876d4cfc6",
+      "event_kind": "occurrence",
+      "realization_status": "not_performed",
+      "modality": "requested",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "p2",
+        "source_entity_id": "entity:23b49d357746572f8c841161429ef390"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [
+        {
+          "quote": "in 24 working hours",
+          "start_char": 147,
+          "end_char": 166,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "duration_text": "24 working hours",
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "They request I call back in 24 working hours",
+          "start_char": 122,
+          "end_char": 166,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e5",
+        "response_sha256": "383b3dd08e7ca3d0d0b21f8e80f416eebd45fb752203011b1d2abbf39fab4a7a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:feb6ed9af7525fc18d3873605b46075b",
+      "node_class": "Event",
+      "local_id": "e6",
+      "label": "Caller threatens custody if the narrator does not call back",
+      "description": "The caller communicates a threat that the narrator will be taken into custody, linked to the request to call back.",
+      "event_type_raw": "threat",
+      "canonical_type_id": "can:5c4fb0e1bcaa46ad7bd35ed0",
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "p2",
+        "source_entity_id": "entity:23b49d357746572f8c841161429ef390"
+      },
+      "polarity": "positive",
+      "speech_act": "threat",
+      "speaker_local_id": "p1",
+      "speaker_id": "entity:db02cc948ee05312a64085aea00f9fdd",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "or I will be taken under custody by the local cops",
+          "start_char": 167,
+          "end_char": 217,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e6",
+        "response_sha256": "383b3dd08e7ca3d0d0b21f8e80f416eebd45fb752203011b1d2abbf39fab4a7a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:ed34620887ec5a2da967f188367268d1",
+      "node_class": "Event",
+      "local_id": "e7",
+      "label": "Narrator would be taken into custody",
+      "description": "The custody action is presented by the caller as a future consequence, conditional on the callback request not being met; it is not reported as having occurred.",
+      "event_type_raw": "conditional_custody",
+      "canonical_type_id": "can:5ae022a4a0881be8f673ae49",
+      "event_kind": "proposition",
+      "realization_status": "not_performed",
+      "modality": "conditional",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "alleged",
+        "source_entity_local_id": "p1",
+        "source_entity_id": "entity:db02cc948ee05312a64085aea00f9fdd"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": "p1",
+      "speaker_id": "entity:db02cc948ee05312a64085aea00f9fdd",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "I will be taken under custody by the local cops",
+          "start_char": 170,
+          "end_char": 217,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e7",
+        "response_sha256": "383b3dd08e7ca3d0d0b21f8e80f416eebd45fb752203011b1d2abbf39fab4a7a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:f102c288827a502c8491cfbffe1a238b",
+      "node_class": "Event",
+      "local_id": "e8",
+      "label": "Caller says four serious allegations are pressed against the narrator",
+      "description": "The caller communicates that four serious allegations are pressed against the narrator at the time of the voicemails; this is not independently established.",
+      "event_type_raw": "allegation_claim",
+      "canonical_type_id": "can:407a26d7c77e71070bce89b7",
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "p2",
+        "source_entity_id": "entity:23b49d357746572f8c841161429ef390"
+      },
+      "polarity": "positive",
+      "speech_act": "claim",
+      "speaker_local_id": "p1",
+      "speaker_id": "entity:db02cc948ee05312a64085aea00f9fdd",
+      "temporal_mentions": [
+        {
+          "quote": "at this time",
+          "start_char": 275,
+          "end_char": 287,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "there are four serious allegations pressed on my name at this time",
+          "start_char": 221,
+          "end_char": 287,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e8",
+        "response_sha256": "383b3dd08e7ca3d0d0b21f8e80f416eebd45fb752203011b1d2abbf39fab4a7a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:26b71d7fb47d56f89f45d5edfaab9ebd",
+      "node_class": "Event",
+      "local_id": "e9",
+      "label": "Four serious allegations are said to be pressed against the narrator",
+      "description": "The proposition conveyed by the caller that four serious allegations are pressed against the narrator at that time.",
+      "event_type_raw": "allegation_proposition",
+      "canonical_type_id": "can:7814557681e9a0282dc1dde1",
+      "event_kind": "proposition",
+      "realization_status": "unknown",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "alleged",
+        "source_entity_local_id": "p1",
+        "source_entity_id": "entity:db02cc948ee05312a64085aea00f9fdd"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": "p1",
+      "speaker_id": "entity:db02cc948ee05312a64085aea00f9fdd",
+      "temporal_mentions": [
+        {
+          "quote": "at this time",
+          "start_char": 275,
+          "end_char": 287,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "there are four serious allegations pressed on my name at this time",
+          "start_char": 221,
+          "end_char": 287,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e9",
+        "response_sha256": "383b3dd08e7ca3d0d0b21f8e80f416eebd45fb752203011b1d2abbf39fab4a7a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:6fc826bbc4ee559299dcf8c022dae62a",
+      "node_class": "Event",
+      "local_id": "e10",
+      "label": "Caller requests a callback before legal action",
+      "description": "The caller separately asks the narrator to call back before taking legal action.",
+      "event_type_raw": "callback_request",
+      "canonical_type_id": "can:5d23aa9bf00b230ac9f515be",
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "p2",
+        "source_entity_id": "entity:23b49d357746572f8c841161429ef390"
+      },
+      "polarity": "positive",
+      "speech_act": "request",
+      "speaker_local_id": "p1",
+      "speaker_id": "entity:db02cc948ee05312a64085aea00f9fdd",
+      "temporal_mentions": [
+        {
+          "quote": "before taking legal action",
+          "start_char": 315,
+          "end_char": 341,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "They request I call back before taking legal action",
+          "start_char": 290,
+          "end_char": 341,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e10",
+        "response_sha256": "383b3dd08e7ca3d0d0b21f8e80f416eebd45fb752203011b1d2abbf39fab4a7a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:36dd5cccc6bf569a972da6982606463a",
+      "node_class": "Event",
+      "local_id": "e11",
+      "label": "Narrator's callback before legal action",
+      "description": "A second requested callback action, to occur before the caller takes legal action; the narrative does not say that it was performed.",
+      "event_type_raw": "callback",
+      "canonical_type_id": "can:ac1bf0be2ca6ddb876d4cfc6",
+      "event_kind": "occurrence",
+      "realization_status": "not_performed",
+      "modality": "requested",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "p2",
+        "source_entity_id": "entity:23b49d357746572f8c841161429ef390"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [
+        {
+          "quote": "before taking legal action",
+          "start_char": 315,
+          "end_char": 341,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "They request I call back before taking legal action",
+          "start_char": 290,
+          "end_char": 341,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e11",
+        "response_sha256": "383b3dd08e7ca3d0d0b21f8e80f416eebd45fb752203011b1d2abbf39fab4a7a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:4e5b54aa5d2e5cad83dcbc655207842c",
+      "node_class": "Event",
+      "local_id": "e12",
+      "label": "Caller refers to taking legal action",
+      "description": "Taking legal action is referred to as a future action that would follow the requested callback; no legal action is reported as having occurred.",
+      "event_type_raw": "legal_action",
+      "canonical_type_id": "can:1c3cc9d083717464ef880774",
+      "event_kind": "occurrence",
+      "realization_status": "not_performed",
+      "modality": "intended",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "alleged",
+        "source_entity_local_id": "p1",
+        "source_entity_id": "entity:db02cc948ee05312a64085aea00f9fdd"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": "p1",
+      "speaker_id": "entity:db02cc948ee05312a64085aea00f9fdd",
+      "temporal_mentions": [
+        {
+          "quote": "before taking legal action",
+          "start_char": 315,
+          "end_char": 341,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "They request I call back before taking legal action",
+          "start_char": 290,
+          "end_char": 341,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e12",
+        "response_sha256": "383b3dd08e7ca3d0d0b21f8e80f416eebd45fb752203011b1d2abbf39fab4a7a",
+        "response_attempt": 1
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "edge:e44b042583af5e6aa37de5ba22385b05",
+      "source_id": "event:d800cd48a82b564f90e177ebb1abce8f",
+      "target_id": "entity:db02cc948ee05312a64085aea00f9fdd",
+      "relation_family": "semantic_role",
+      "predicate_raw": "sender",
+      "canonical_predicate_id": "can:b3004cf81da87c8cecb1af20",
+      "temporal_kind": null,
+      "description": "Role 'sender' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "This number leaves multiple voicemails daily",
+          "start_char": 0,
+          "end_char": 44,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e1:1",
+        "response_sha256": "383b3dd08e7ca3d0d0b21f8e80f416eebd45fb752203011b1d2abbf39fab4a7a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:35aec65fb17954fe86b3fb96c9b09bb6",
+      "source_id": "event:d800cd48a82b564f90e177ebb1abce8f",
+      "target_id": "entity:23b49d357746572f8c841161429ef390",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": "can:766a8edd04ff79d35a8d0334",
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "on my cell phone",
+          "start_char": 45,
+          "end_char": 61,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e1:2",
+        "response_sha256": "383b3dd08e7ca3d0d0b21f8e80f416eebd45fb752203011b1d2abbf39fab4a7a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:5eb4b1cee6b455efbac989d8472b2647",
+      "source_id": "event:d800cd48a82b564f90e177ebb1abce8f",
+      "target_id": "entity:db02cc948ee05312a64085aea00f9fdd",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "This number leaves multiple voicemails daily on my cell phone",
+          "start_char": 0,
+          "end_char": 61,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e1:speaker_ref",
+        "response_sha256": "383b3dd08e7ca3d0d0b21f8e80f416eebd45fb752203011b1d2abbf39fab4a7a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:40b3abc0646d51ad9b6b677503b959a9",
+      "source_id": "event:85abbce7dd385a2290e797312a371253",
+      "target_id": "entity:db02cc948ee05312a64085aea00f9fdd",
+      "relation_family": "semantic_role",
+      "predicate_raw": "claimant",
+      "canonical_predicate_id": "can:38edb27c892ba039335f1aeb",
+      "temporal_kind": null,
+      "description": "Role 'claimant' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "they are calling from the tax filing headquarters",
+          "start_char": 70,
+          "end_char": 119,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e2:1",
+        "response_sha256": "383b3dd08e7ca3d0d0b21f8e80f416eebd45fb752203011b1d2abbf39fab4a7a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:3c9d68a7c59c528bbb0dcdb066346aa3",
+      "source_id": "event:85abbce7dd385a2290e797312a371253",
+      "target_id": "entity:db02cc948ee05312a64085aea00f9fdd",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "stating they are calling from the tax filing headquarters",
+          "start_char": 62,
+          "end_char": 119,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e2:speaker_ref",
+        "response_sha256": "383b3dd08e7ca3d0d0b21f8e80f416eebd45fb752203011b1d2abbf39fab4a7a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:693acfe9433658f1b19ec30ee4ed8e30",
+      "source_id": "event:390d80234896509ea9d130d4e0ceddac",
+      "target_id": "entity:db02cc948ee05312a64085aea00f9fdd",
+      "relation_family": "semantic_role",
+      "predicate_raw": "claimed_caller",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'claimed_caller' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "they are calling from the tax filing headquarters",
+          "start_char": 70,
+          "end_char": 119,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e3:1",
+        "response_sha256": "383b3dd08e7ca3d0d0b21f8e80f416eebd45fb752203011b1d2abbf39fab4a7a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:9a9bdadacc6951208a7116c9c3206b87",
+      "source_id": "event:390d80234896509ea9d130d4e0ceddac",
+      "target_id": "entity:3e42588691595fff9933eb5129b68b2a",
+      "relation_family": "semantic_role",
+      "predicate_raw": "claimed_organization",
+      "canonical_predicate_id": "can:a383f8d69caca77876f6d790",
+      "temporal_kind": null,
+      "description": "Role 'claimed_organization' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "the tax filing headquarters",
+          "start_char": 92,
+          "end_char": 119,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e3:2",
+        "response_sha256": "383b3dd08e7ca3d0d0b21f8e80f416eebd45fb752203011b1d2abbf39fab4a7a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:b4c7315c051e55e088afd7c8310ca0ed",
+      "source_id": "event:390d80234896509ea9d130d4e0ceddac",
+      "target_id": "entity:db02cc948ee05312a64085aea00f9fdd",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "they are calling from the tax filing headquarters",
+          "start_char": 70,
+          "end_char": 119,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e3:speaker_ref",
+        "response_sha256": "383b3dd08e7ca3d0d0b21f8e80f416eebd45fb752203011b1d2abbf39fab4a7a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:1e05b753884f5f09a8fe509743ff40df",
+      "source_id": "event:e09091a30f8752019d60f5fd10ae2361",
+      "target_id": "entity:db02cc948ee05312a64085aea00f9fdd",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "They request I call back in 24 working hours",
+          "start_char": 122,
+          "end_char": 166,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e4:speaker_ref",
+        "response_sha256": "383b3dd08e7ca3d0d0b21f8e80f416eebd45fb752203011b1d2abbf39fab4a7a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:7d748c689acc5ffd9d31e7faeed90763",
+      "source_id": "event:feb6ed9af7525fc18d3873605b46075b",
+      "target_id": "entity:db02cc948ee05312a64085aea00f9fdd",
+      "relation_family": "semantic_role",
+      "predicate_raw": "threatener",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'threatener' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I will be taken under custody",
+          "start_char": 170,
+          "end_char": 199,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e6:1",
+        "response_sha256": "383b3dd08e7ca3d0d0b21f8e80f416eebd45fb752203011b1d2abbf39fab4a7a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:d04d93239fa85725aaafdd0c9daa12a6",
+      "source_id": "event:feb6ed9af7525fc18d3873605b46075b",
+      "target_id": "entity:23b49d357746572f8c841161429ef390",
+      "relation_family": "semantic_role",
+      "predicate_raw": "threatened_person",
+      "canonical_predicate_id": "can:e3917713c86451e8e1c6e9b0",
+      "temporal_kind": null,
+      "description": "Role 'threatened_person' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I will be taken under custody",
+          "start_char": 170,
+          "end_char": 199,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e6:2",
+        "response_sha256": "383b3dd08e7ca3d0d0b21f8e80f416eebd45fb752203011b1d2abbf39fab4a7a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:0164b4941f525552836a10e76a6ebb74",
+      "source_id": "event:feb6ed9af7525fc18d3873605b46075b",
+      "target_id": "entity:db02cc948ee05312a64085aea00f9fdd",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "or I will be taken under custody by the local cops",
+          "start_char": 167,
+          "end_char": 217,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e6:speaker_ref",
+        "response_sha256": "383b3dd08e7ca3d0d0b21f8e80f416eebd45fb752203011b1d2abbf39fab4a7a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:246c42fdca065fe0aa574c74a826a161",
+      "source_id": "event:ed34620887ec5a2da967f188367268d1",
+      "target_id": "entity:23b49d357746572f8c841161429ef390",
+      "relation_family": "semantic_role",
+      "predicate_raw": "person_to_be_taken_into_custody",
+      "canonical_predicate_id": "can:4c9e095734c9656b4881a58e",
+      "temporal_kind": null,
+      "description": "Role 'person_to_be_taken_into_custody' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I will be taken under custody",
+          "start_char": 170,
+          "end_char": 199,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e7:1",
+        "response_sha256": "383b3dd08e7ca3d0d0b21f8e80f416eebd45fb752203011b1d2abbf39fab4a7a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:d6fa6ed13c215391b113451447e39920",
+      "source_id": "event:ed34620887ec5a2da967f188367268d1",
+      "target_id": "entity:6c21bc3d535658b2916e89f742d6d9c8",
+      "relation_family": "semantic_role",
+      "predicate_raw": "stated_authority",
+      "canonical_predicate_id": "can:cafd14c331d8a22e8f68331a",
+      "temporal_kind": null,
+      "description": "Role 'stated_authority' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "by the local cops",
+          "start_char": 200,
+          "end_char": 217,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e7:2",
+        "response_sha256": "383b3dd08e7ca3d0d0b21f8e80f416eebd45fb752203011b1d2abbf39fab4a7a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:7de9cbe95c515d9b95d2d869ff3f5cfb",
+      "source_id": "event:ed34620887ec5a2da967f188367268d1",
+      "target_id": "entity:db02cc948ee05312a64085aea00f9fdd",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I will be taken under custody by the local cops",
+          "start_char": 170,
+          "end_char": 217,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e7:speaker_ref",
+        "response_sha256": "383b3dd08e7ca3d0d0b21f8e80f416eebd45fb752203011b1d2abbf39fab4a7a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:e83bbd58ca995abf8e0333a7a247ec50",
+      "source_id": "event:f102c288827a502c8491cfbffe1a238b",
+      "target_id": "entity:db02cc948ee05312a64085aea00f9fdd",
+      "relation_family": "semantic_role",
+      "predicate_raw": "claimant",
+      "canonical_predicate_id": "can:38edb27c892ba039335f1aeb",
+      "temporal_kind": null,
+      "description": "Role 'claimant' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "there are four serious allegations pressed on my name",
+          "start_char": 221,
+          "end_char": 274,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e8:1",
+        "response_sha256": "383b3dd08e7ca3d0d0b21f8e80f416eebd45fb752203011b1d2abbf39fab4a7a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:f653fb97ee4c5ff1a0b2541fc50d7282",
+      "source_id": "event:f102c288827a502c8491cfbffe1a238b",
+      "target_id": "entity:db02cc948ee05312a64085aea00f9fdd",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "there are four serious allegations pressed on my name at this time",
+          "start_char": 221,
+          "end_char": 287,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e8:speaker_ref",
+        "response_sha256": "383b3dd08e7ca3d0d0b21f8e80f416eebd45fb752203011b1d2abbf39fab4a7a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:67cf4d0b64ab5b35a0865af60ed3885f",
+      "source_id": "event:26b71d7fb47d56f89f45d5edfaab9ebd",
+      "target_id": "entity:23b49d357746572f8c841161429ef390",
+      "relation_family": "semantic_role",
+      "predicate_raw": "person_named_in_allegations",
+      "canonical_predicate_id": "can:1bfb792382169fd794af92af",
+      "temporal_kind": null,
+      "description": "Role 'person_named_in_allegations' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "pressed on my name",
+          "start_char": 256,
+          "end_char": 274,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e9:1",
+        "response_sha256": "383b3dd08e7ca3d0d0b21f8e80f416eebd45fb752203011b1d2abbf39fab4a7a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:0cbe7ae8c78c5f229aadefa4aac10883",
+      "source_id": "event:26b71d7fb47d56f89f45d5edfaab9ebd",
+      "target_id": "entity:db02cc948ee05312a64085aea00f9fdd",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "there are four serious allegations pressed on my name at this time",
+          "start_char": 221,
+          "end_char": 287,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e9:speaker_ref",
+        "response_sha256": "383b3dd08e7ca3d0d0b21f8e80f416eebd45fb752203011b1d2abbf39fab4a7a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:6ad9dbc11c455a4f8093dbdabd1aecc4",
+      "source_id": "event:6fc826bbc4ee559299dcf8c022dae62a",
+      "target_id": "entity:db02cc948ee05312a64085aea00f9fdd",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "They request I call back before taking legal action",
+          "start_char": 290,
+          "end_char": 341,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e10:speaker_ref",
+        "response_sha256": "383b3dd08e7ca3d0d0b21f8e80f416eebd45fb752203011b1d2abbf39fab4a7a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:cd71f8b28f115291bb7d85ea25afe8fa",
+      "source_id": "event:4e5b54aa5d2e5cad83dcbc655207842c",
+      "target_id": "entity:db02cc948ee05312a64085aea00f9fdd",
+      "relation_family": "semantic_role",
+      "predicate_raw": "actor",
+      "canonical_predicate_id": "can:841ee2b8eb36f459e8160bce",
+      "temporal_kind": null,
+      "description": "Role 'actor' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "taking legal action",
+          "start_char": 322,
+          "end_char": 341,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e12:1",
+        "response_sha256": "383b3dd08e7ca3d0d0b21f8e80f416eebd45fb752203011b1d2abbf39fab4a7a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:ec14163b793d5bbaabb6f8e82eae5e58",
+      "source_id": "event:4e5b54aa5d2e5cad83dcbc655207842c",
+      "target_id": "entity:db02cc948ee05312a64085aea00f9fdd",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "They request I call back before taking legal action",
+          "start_char": 290,
+          "end_char": 341,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e12:speaker_ref",
+        "response_sha256": "383b3dd08e7ca3d0d0b21f8e80f416eebd45fb752203011b1d2abbf39fab4a7a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:ad2adeec6fa85af7ab3bcaeb347c49aa",
+      "source_id": "event:d800cd48a82b564f90e177ebb1abce8f",
+      "target_id": "event:85abbce7dd385a2290e797312a371253",
+      "relation_family": "interaction",
+      "predicate_raw": "voicemail states caller's affiliation claim",
+      "canonical_predicate_id": "can:ccf998dcb725abd031b70323",
+      "temporal_kind": null,
+      "description": "The affiliation claim is conveyed in the voicemails left by the caller.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "This number leaves multiple voicemails daily on my cell phone stating they are calling from the tax filing headquarters",
+          "start_char": 0,
+          "end_char": 119,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "r1",
+        "response_sha256": "383b3dd08e7ca3d0d0b21f8e80f416eebd45fb752203011b1d2abbf39fab4a7a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:55520421ccff5955a9c9bb654e06ba66",
+      "source_id": "event:85abbce7dd385a2290e797312a371253",
+      "target_id": "event:390d80234896509ea9d130d4e0ceddac",
+      "relation_family": "interaction",
+      "predicate_raw": "asserts proposition",
+      "canonical_predicate_id": "can:369644195af1f77e4beeb2b3",
+      "temporal_kind": null,
+      "description": "The caller's communication asserts the proposition that they are calling from the tax filing headquarters.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "stating they are calling from the tax filing headquarters",
+          "start_char": 62,
+          "end_char": 119,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "r2",
+        "response_sha256": "383b3dd08e7ca3d0d0b21f8e80f416eebd45fb752203011b1d2abbf39fab4a7a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:088eb50b182a5ae8af7f2959d78f9abf",
+      "source_id": "event:d800cd48a82b564f90e177ebb1abce8f",
+      "target_id": "event:e09091a30f8752019d60f5fd10ae2361",
+      "relation_family": "interaction",
+      "predicate_raw": "voicemail contains callback request",
+      "canonical_predicate_id": "can:bae252c242e194a215cac6b4",
+      "temporal_kind": null,
+      "description": "The callback request is part of the voicemail content.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "This number leaves multiple voicemails daily on my cell phone",
+          "start_char": 0,
+          "end_char": 61,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "They request I call back in 24 working hours",
+          "start_char": 122,
+          "end_char": 166,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "r3",
+        "response_sha256": "383b3dd08e7ca3d0d0b21f8e80f416eebd45fb752203011b1d2abbf39fab4a7a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:cd5a10c35bc05d079b00110b342c5875",
+      "source_id": "event:e09091a30f8752019d60f5fd10ae2361",
+      "target_id": "event:a985229d38ec5029a2b61ca53ebb0a2c",
+      "relation_family": "interaction",
+      "predicate_raw": "requests action",
+      "canonical_predicate_id": "can:bc3aad29492ce317b8eddf5b",
+      "temporal_kind": null,
+      "description": "The first request concerns the narrator making a callback within 24 working hours.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "They request I call back in 24 working hours",
+          "start_char": 122,
+          "end_char": 166,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "r4",
+        "response_sha256": "383b3dd08e7ca3d0d0b21f8e80f416eebd45fb752203011b1d2abbf39fab4a7a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:eae4b12e9b8957b7a33979432eb5deb4",
+      "source_id": "event:d800cd48a82b564f90e177ebb1abce8f",
+      "target_id": "event:feb6ed9af7525fc18d3873605b46075b",
+      "relation_family": "interaction",
+      "predicate_raw": "voicemail contains custody threat",
+      "canonical_predicate_id": "can:e60c2b4fa139087503d9dab7",
+      "temporal_kind": null,
+      "description": "The voicemail content includes the threat of custody by local cops.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "This number leaves multiple voicemails daily on my cell phone",
+          "start_char": 0,
+          "end_char": 61,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "or I will be taken under custody by the local cops",
+          "start_char": 167,
+          "end_char": 217,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "r5",
+        "response_sha256": "383b3dd08e7ca3d0d0b21f8e80f416eebd45fb752203011b1d2abbf39fab4a7a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:1d681159feca543497f32f492cd98d72",
+      "source_id": "event:feb6ed9af7525fc18d3873605b46075b",
+      "target_id": "event:ed34620887ec5a2da967f188367268d1",
+      "relation_family": "interaction",
+      "predicate_raw": "threatens proposition",
+      "canonical_predicate_id": "can:d48039d78792ee94730c978f",
+      "temporal_kind": null,
+      "description": "The threat communicates the conditional proposition that the narrator will be taken into custody.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "or I will be taken under custody by the local cops",
+          "start_char": 167,
+          "end_char": 217,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "r6",
+        "response_sha256": "383b3dd08e7ca3d0d0b21f8e80f416eebd45fb752203011b1d2abbf39fab4a7a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:357a3364cec554f9acb9ece8d5765d6b",
+      "source_id": "event:e09091a30f8752019d60f5fd10ae2361",
+      "target_id": "event:feb6ed9af7525fc18d3873605b46075b",
+      "relation_family": "interaction",
+      "predicate_raw": "conditions callback request with custody threat",
+      "canonical_predicate_id": "can:dfa4301765ce7f3921eb6cdd",
+      "temporal_kind": null,
+      "description": "The custody threat is presented alongside the request to call back and as its threatened consequence.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "They request I call back in 24 working hours or I will be taken under custody by the local cops",
+          "start_char": 122,
+          "end_char": 217,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "r7",
+        "response_sha256": "383b3dd08e7ca3d0d0b21f8e80f416eebd45fb752203011b1d2abbf39fab4a7a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:96f289a80d4a5eb6b489dbb9f1b8e083",
+      "source_id": "event:a985229d38ec5029a2b61ca53ebb0a2c",
+      "target_id": "event:ed34620887ec5a2da967f188367268d1",
+      "relation_family": "dependency",
+      "predicate_raw": "failure to make requested callback is stated condition for custody",
+      "canonical_predicate_id": "can:26bbe6084a4b17b97d2a2a62",
+      "temporal_kind": null,
+      "description": "The caller presents custody as a consequence if the requested callback is not made within the stated time frame.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "They request I call back in 24 working hours or I will be taken under custody by the local cops",
+          "start_char": 122,
+          "end_char": 217,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "r8",
+        "response_sha256": "383b3dd08e7ca3d0d0b21f8e80f416eebd45fb752203011b1d2abbf39fab4a7a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:4e38d8b0b28f5bfba8535817c4e7d0f0",
+      "source_id": "event:d800cd48a82b564f90e177ebb1abce8f",
+      "target_id": "event:f102c288827a502c8491cfbffe1a238b",
+      "relation_family": "interaction",
+      "predicate_raw": "voicemail contains allegation claim",
+      "canonical_predicate_id": "can:cb41576f4f1ec917a9b08b5a",
+      "temporal_kind": null,
+      "description": "The claim about allegations is conveyed in the caller's voicemails.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "This number leaves multiple voicemails daily on my cell phone",
+          "start_char": 0,
+          "end_char": 61,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "there are four serious allegations pressed on my name at this time",
+          "start_char": 221,
+          "end_char": 287,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "r9",
+        "response_sha256": "383b3dd08e7ca3d0d0b21f8e80f416eebd45fb752203011b1d2abbf39fab4a7a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:6df1e11c2845589da6d17dd328cbc8c7",
+      "source_id": "event:f102c288827a502c8491cfbffe1a238b",
+      "target_id": "event:26b71d7fb47d56f89f45d5edfaab9ebd",
+      "relation_family": "interaction",
+      "predicate_raw": "asserts proposition",
+      "canonical_predicate_id": "can:369644195af1f77e4beeb2b3",
+      "temporal_kind": null,
+      "description": "The caller's claim communicates the proposition that four allegations are pressed against the narrator.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "there are four serious allegations pressed on my name at this time",
+          "start_char": 221,
+          "end_char": 287,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "r10",
+        "response_sha256": "383b3dd08e7ca3d0d0b21f8e80f416eebd45fb752203011b1d2abbf39fab4a7a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:e57b490a2f2851538df92c553997b6af",
+      "source_id": "event:d800cd48a82b564f90e177ebb1abce8f",
+      "target_id": "event:6fc826bbc4ee559299dcf8c022dae62a",
+      "relation_family": "interaction",
+      "predicate_raw": "voicemail contains callback request",
+      "canonical_predicate_id": "can:bae252c242e194a215cac6b4",
+      "temporal_kind": null,
+      "description": "The second callback request is conveyed by the caller in the voicemails.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "This number leaves multiple voicemails daily on my cell phone",
+          "start_char": 0,
+          "end_char": 61,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "They request I call back before taking legal action",
+          "start_char": 290,
+          "end_char": 341,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "r11",
+        "response_sha256": "383b3dd08e7ca3d0d0b21f8e80f416eebd45fb752203011b1d2abbf39fab4a7a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:e09bd35517eb55629af6a4c5bc29d510",
+      "source_id": "event:6fc826bbc4ee559299dcf8c022dae62a",
+      "target_id": "event:36dd5cccc6bf569a972da6982606463a",
+      "relation_family": "interaction",
+      "predicate_raw": "requests action",
+      "canonical_predicate_id": "can:bc3aad29492ce317b8eddf5b",
+      "temporal_kind": null,
+      "description": "The second request concerns the narrator making a callback before legal action.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "They request I call back before taking legal action",
+          "start_char": 290,
+          "end_char": 341,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "r12",
+        "response_sha256": "383b3dd08e7ca3d0d0b21f8e80f416eebd45fb752203011b1d2abbf39fab4a7a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:add106e44a535c84a86243ad08f51f3f",
+      "source_id": "event:36dd5cccc6bf569a972da6982606463a",
+      "target_id": "event:4e5b54aa5d2e5cad83dcbc655207842c",
+      "relation_family": "temporal",
+      "predicate_raw": "requested callback is to precede legal action",
+      "canonical_predicate_id": "can:fac493510e7a3966b0775302",
+      "temporal_kind": "precedence",
+      "description": "The requested callback is stated to occur before the caller takes legal action; this describes the proposed chronology, not an actual callback or legal action.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "They request I call back before taking legal action",
+          "start_char": 290,
+          "end_char": 341,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "r13",
+        "response_sha256": "383b3dd08e7ca3d0d0b21f8e80f416eebd45fb752203011b1d2abbf39fab4a7a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:aa5da9a926c353d6b4fe69c0e76842f1",
+      "source_id": "entity:db02cc948ee05312a64085aea00f9fdd",
+      "target_id": "entity:3e42588691595fff9933eb5129b68b2a",
+      "relation_family": "entity_relation",
+      "predicate_raw": "claims to be calling from",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The caller claims to be calling from the tax filing headquarters; the affiliation is not independently verified.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "they are calling from the tax filing headquarters",
+          "start_char": 70,
+          "end_char": 119,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "r14",
+        "response_sha256": "383b3dd08e7ca3d0d0b21f8e80f416eebd45fb752203011b1d2abbf39fab4a7a",
+        "response_attempt": 1
+      }
+    }
+  ],
+  "unresolved": [
+    {
+      "stage": "pass1",
+      "record_type": "argument",
+      "reason": "ambiguous_quote",
+      "raw_record": {
+        "role": "requester",
+        "entity_ref": "p1",
+        "evidence": {
+          "quote": "They request I call back"
+        }
+      },
+      "related_ids": [
+        "e4",
+        "p1"
+      ]
+    },
+    {
+      "stage": "pass1",
+      "record_type": "argument",
+      "reason": "ambiguous_quote",
+      "raw_record": {
+        "role": "requested_recipient",
+        "entity_ref": "p2",
+        "evidence": {
+          "quote": "I call back"
+        }
+      },
+      "related_ids": [
+        "e4",
+        "p2"
+      ]
+    },
+    {
+      "stage": "pass1",
+      "record_type": "argument",
+      "reason": "ambiguous_quote",
+      "raw_record": {
+        "role": "requested_actor",
+        "entity_ref": "p2",
+        "evidence": {
+          "quote": "I call back"
+        }
+      },
+      "related_ids": [
+        "e5",
+        "p2"
+      ]
+    },
+    {
+      "stage": "pass1",
+      "record_type": "argument",
+      "reason": "ambiguous_quote",
+      "raw_record": {
+        "role": "requester",
+        "entity_ref": "p1",
+        "evidence": {
+          "quote": "They request I call back"
+        }
+      },
+      "related_ids": [
+        "e10",
+        "p1"
+      ]
+    },
+    {
+      "stage": "pass1",
+      "record_type": "argument",
+      "reason": "ambiguous_quote",
+      "raw_record": {
+        "role": "requested_recipient",
+        "entity_ref": "p2",
+        "evidence": {
+          "quote": "I call back"
+        }
+      },
+      "related_ids": [
+        "e10",
+        "p2"
+      ]
+    },
+    {
+      "stage": "pass1",
+      "record_type": "argument",
+      "reason": "ambiguous_quote",
+      "raw_record": {
+        "role": "requested_actor",
+        "entity_ref": "p2",
+        "evidence": {
+          "quote": "I call back"
+        }
+      },
+      "related_ids": [
+        "e11",
+        "p2"
+      ]
+    }
+  ]
+}

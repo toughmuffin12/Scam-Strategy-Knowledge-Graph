@@ -1,0 +1,1441 @@
+{
+  "definitions": [
+    {
+      "definition_id": "semantic_role::answering_person::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "answering_person",
+      "definition": "Entity that answers in the event; the evidence supports a person as the answerer, without specifying what was answered.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "he answered",
+        "The person answered"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from answering_recipient, which appears to identify someone or something answered rather than the answerer."
+      ],
+      "evidence_context_ids": [
+        "edge:0d9ef11d1c6c5c7eb3e5fd8f8c34ccba",
+        "edge:d47f55c3e97f5ec09a7548f153494ebf",
+        "edge:e240c27f50a45d2c8799c77c451a21f7",
+        "edge:f7c81c742200524a91d2c7c0b62cec8e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::answering_person::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::answering_recipient::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "answering_recipient",
+      "definition": "Entity associated with an answering event as its recipient or respondent in the observed usage. The single example does not establish whether this is the person answering or the party being answered.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "My boss answered this time."
+      ],
+      "near_miss_distinctions": [
+        "Do not assume this is the answerer: the example names the subject of “answered,” while answering_person is separately observed."
+      ],
+      "evidence_context_ids": [
+        "edge:0943846dc7e157589ac2a442dc05ebbc"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::answering_recipient::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::answering_service::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "answering_service",
+      "definition": "Entity identified as an answering service or service-related answer source. The example only mentions having a “straight answer,” so the service interpretation is not confirmed.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they never have a straight answer"
+      ],
+      "near_miss_distinctions": [
+        "Unlike answering_person, this label suggests a service, but the supplied evidence does not identify an actual service."
+      ],
+      "evidence_context_ids": [
+        "edge:6c28c6467063528eade38bce059d2247"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::answering_service::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::anticipated caller::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "anticipated caller",
+      "definition": "Entity expected or anticipated to call in relation to the event; the evidence does not clarify whether this is a person or organization.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "when he called"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from anticipated conversation partner, which is the entity expected to participate in the conversation, not necessarily the caller."
+      ],
+      "evidence_context_ids": [
+        "edge:763d7a5f30b356458f4cf67b07a31414"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::anticipated caller::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::anticipated conversation partner::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "anticipated conversation partner",
+      "definition": "Entity expected to be spoken with in the anticipated conversation; the example identifies a lawyer as the intended conversation partner.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "to talk to a \"lawyer\""
+      ],
+      "near_miss_distinctions": [
+        "May overlap with anticipated recipient, but this label specifically describes participation in conversation."
+      ],
+      "evidence_context_ids": [
+        "edge:32a209ada5c25e06bd7b322da3486c28"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::anticipated conversation partner::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::anticipated recipient::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "anticipated recipient",
+      "definition": "Entity expected to receive something in the event. The sole example names a lawyer as someone to talk to, leaving the intended object of receipt unspecified.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "to talk to a \"lawyer\""
+      ],
+      "near_miss_distinctions": [
+        "The example also supports anticipated conversation partner; it does not establish a distinct recipient-of-information or recipient-of-goods sense."
+      ],
+      "evidence_context_ids": [
+        "edge:d5ffb1bcae51536caa622c492ff2cfe2"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::anticipated recipient::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::anticipated_requester::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "anticipated_requester",
+      "definition": "Entity expected to make a request in the event; the example describes a person expected to ask for money.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "when this fake Viggo asks money"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from anticipated recipient, which concerns who is expected to receive something rather than request it."
+      ],
+      "evidence_context_ids": [
+        "edge:d4ee003bcc9d51b8a90ed0281d03865c"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::anticipated_requester::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::apparent_call_origin::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "apparent_call_origin",
+      "definition": "Entity or place displayed or represented as the origin of a call, without establishing its actual origin.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "showed up as coming from Jamaica"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from apparent_origin_number, which concerns a displayed number rather than a place or other apparent source."
+      ],
+      "evidence_context_ids": [
+        "edge:ba67f0fe59a75c12bded44f994c8cf49"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::apparent_call_origin::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::apparent_organization::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "apparent_organization",
+      "definition": "Organization or organizational identity that an event or offer appears to be associated with; the example suggests a Facebook-related grant lottery but does not clearly identify an organization entity.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Some type of Facebook grant lottery winning."
+      ],
+      "near_miss_distinctions": [
+        "Distinct from apparent_call_origin, which concerns where a call appears to originate."
+      ],
+      "evidence_context_ids": [
+        "edge:d342ca472f6e5a63b1fe9f2f279865a3"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::apparent_organization::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::apparent_origin_number::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "apparent_origin_number",
+      "definition": "Number represented as the apparent origin or source number of the event, not necessarily its verified origin.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "from my number"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from apparent_call_origin, which may be a location or other call-origin representation rather than a number."
+      ],
+      "evidence_context_ids": [
+        "edge:f4c3c4be59f35901a83193d0c07e2627"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::apparent_origin_number::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::apparent_sender_address::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "apparent_sender_address",
+      "definition": "Address presented as the sender’s address for the event, though it may be spoofed and need not identify the actual sender.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "with a spoofed email address that appeared to be coming from our company"
+      ],
+      "near_miss_distinctions": [
+        "Unlike an actual sender identity, this role captures the address as it appeared to the recipient."
+      ],
+      "evidence_context_ids": [
+        "edge:320c59dd5cfb543da54f3af73346dc5b"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::apparent_sender_address::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::appearing_interface::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "appearing_interface",
+      "definition": "Interface that appears or pops up in connection with the event; the example describes a tech-support window appearing randomly.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "this tech support window will pop up randomly"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from appearing_page, which is evidenced by a web page or URL rather than an interface window."
+      ],
+      "evidence_context_ids": [
+        "edge:e5d97a28da085664ac2fc6dc9630cbf4"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::appearing_interface::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::appearing_page::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "appearing_page",
+      "definition": "Web page or page address associated with an event in which a page appears; the evidence is a URL and does not establish further page behavior.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "https://newstime.bid/trendmswv2/?a=767&s1=10516&s2=114052794&reqid#=74873000"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from appearing_interface, which concerns an interface such as a pop-up window."
+      ],
+      "evidence_context_ids": [
+        "edge:5cfa13326c7c5850991cb0ced8a61bb6"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::appearing_page::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::applicant::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "applicant",
+      "definition": "Entity that applies or is represented as applying in the event, including a person applying for a job, loan, or other opportunity. Examples also include denials and approval-related context, so application status need not be successful.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I had been applying",
+        "I did not apply for a loan",
+        "I applied to Trinity Advancement Group"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from application, which is the submitted or referenced application rather than the applying entity."
+      ],
+      "evidence_context_ids": [
+        "edge:21567d356a4e5fbd8df20256e7f6d03a",
+        "edge:0508d52994ba564f8b1a46a071861181",
+        "edge:40c6dc1d8dde5320af843b475df90a3b",
+        "edge:fce0163ad3ee514ba75e9bd77b6246f6",
+        "edge:3857abf299eb5e5e8ca66613fd93d4be",
+        "edge:b2c711258fc25d17ba59fa8503a7a1d6",
+        "edge:6ea6be41e48b52f798c19ab37b653b78",
+        "edge:6c07dc618e505a5db513b713b2afd6d2"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::applicant::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::applicant_claimed_to_advance::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "applicant_claimed_to_advance",
+      "definition": "Applicant represented as claiming to have advanced in an application or selection process.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "saying that I advanced"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from applicant, which identifies the applying entity without specifying a claimed advancement."
+      ],
+      "evidence_context_ids": [
+        "edge:3cbfeb22058c59b295977b664a8bf36c"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::applicant_claimed_to_advance::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::applicants::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "applicants",
+      "definition": "Entities treated collectively as applicants in the event; the example refers to “us” being asked to fill something out.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "had us fill out"
+      ],
+      "near_miss_distinctions": [
+        "Distinct in number or grouping from applicant, which labels an individual applicant; the evidence does not identify what was filled out."
+      ],
+      "evidence_context_ids": [
+        "edge:66e048736ec452769c5709fb23942343"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::applicants::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::application::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "application",
+      "definition": "Application associated with an event, including a submitted or referenced employment or rental application. Some examples use “app” for a software application, so the label’s usage is ambiguous between an application document/process and software.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "send in an application",
+        "Fill-out the \"Application for Employment\" file",
+        "a rental application",
+        "the app ‘Hangouts’"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from applicant, the entity applying; application_form is narrower when a form is specifically indicated."
+      ],
+      "evidence_context_ids": [
+        "edge:c10d76f0618d5480a76d59fd5d0d563d",
+        "edge:ff195afe692359bd922612e6c46f46df",
+        "edge:1918874e3610527c9bb7ad5f94ea7758",
+        "edge:d1588afc198556cebf60fbe6e5feaef0",
+        "edge:a6ffc1baf34057c29b0bc207f9f25907",
+        "edge:cb4bf7dd97f95ebfa0e7d316ecc780fc",
+        "edge:f4764624e8955ba381d9cab42aa49023"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::application::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::application_for::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "application_for",
+      "definition": "Entity or application-related item designated as what an application is for; the lone example says “My app,” leaving whether it means software or an application for a purpose unclear.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "My app"
+      ],
+      "near_miss_distinctions": [
+        "Do not equate with application_form or application_platform; the evidence does not identify a form or submission channel."
+      ],
+      "evidence_context_ids": [
+        "edge:5b43059ea4535916ba7d8efc3bb2d73d"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::application_for::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::application_form::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "application_form",
+      "definition": "Form used or referenced for an application event; the example identifies an online application form by its label and URL.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Online Application Form: http://applypms.com"
+      ],
+      "near_miss_distinctions": [
+        "Narrower than application, which may refer to the application as a whole rather than the form used to make it."
+      ],
+      "evidence_context_ids": [
+        "edge:c7e21bafae71522c8041bfa5f4316c9e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::application_form::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::application_platform::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "application_platform",
+      "definition": "Platform through which an application event occurs; the example names ZipRecruiter as the channel used to apply.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "through ZipRecruiter"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from application_site or application_website, which specifically suggest a site or website."
+      ],
+      "evidence_context_ids": [
+        "edge:9aa8be7c7bd15d2a94e32bf2bd5de927"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::application_platform::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::application_program::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "application_program",
+      "definition": "Program identified in connection with applying or claiming; the example mentions GGF but does not establish the program’s nature.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "you want to apply and claim for GGF"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from application_platform, which is a submission channel rather than the named program."
+      ],
+      "evidence_context_ids": [
+        "edge:c8494390fdfd587d9df81564dfd31e75"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::application_program::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::application_site::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "application_site",
+      "definition": "Site associated with an application event; the evidence describes an online loan application on a site believed to be legitimate.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "for an online loan from what looked to be a legit website"
+      ],
+      "near_miss_distinctions": [
+        "Related to application_website, but this single example does not establish a reliable difference between the labels."
+      ],
+      "evidence_context_ids": [
+        "edge:1913faaf9ce15f95a61007419ef9bfeb"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::application_site::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::application_website::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "application_website",
+      "definition": "Website through which an application event is conducted; the example identifies an online website as the channel.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "through an online website"
+      ],
+      "near_miss_distinctions": [
+        "Related to application_site; the supplied example alone does not establish a distinct scope."
+      ],
+      "evidence_context_ids": [
+        "edge:4133779e5c1150f0a139702dcfe7ddd8"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::application_website::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::applied_for_position::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "applied_for_position",
+      "definition": "Position or job sought in an application event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "The position I applied for was Entry Level Marketing Assistant"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from applied_for_position_not_interviewed_for, which marks a position applied for but contrasted with the position actually interviewed for."
+      ],
+      "evidence_context_ids": [
+        "edge:9e40fdaef78b513bb92f33bc99ced3d2"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::applied_for_position::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::applied_for_position_not_interviewed_for::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "applied_for_position_not_interviewed_for",
+      "definition": "Position applied for that, in the described case, was not the position for which the applicant was interviewed.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "The position I applied for was Entry Level Marketing Assistant, but when I interviewed it was for a management training program instead."
+      ],
+      "near_miss_distinctions": [
+        "Unlike applied_for_position, this label explicitly captures the mismatch with the interview position."
+      ],
+      "evidence_context_ids": [
+        "edge:f0edce537c31541b981cbcf35d57e569"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::applied_for_position_not_interviewed_for::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::appointment_attendee::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "appointment_attendee",
+      "definition": "Entity participating in or attending an appointment; the example says the speaker has an appointment with a bank, which may identify the other participant rather than the speaker.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I have an appointment with the bank"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from appointment_location_or_company, which concerns where or with what company the appointment is associated."
+      ],
+      "evidence_context_ids": [
+        "edge:c2433f58a0cc5978a6c3176719149fb0"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::appointment_attendee::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::appointment_location_or_company::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "appointment_location_or_company",
+      "definition": "Location or company associated with an appointment; the only example mentions a different job company, so the exact appointment relation is uncertain.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "to a totally different job company"
+      ],
+      "near_miss_distinctions": [
+        "Related to appointment_attendee and appointment_with, but this label emphasizes a place or company rather than a participant."
+      ],
+      "evidence_context_ids": [
+        "edge:e5814483ffdb5cf0b6233b4f6bd29f8a"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::appointment_location_or_company::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::appointment_recipient::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "appointment_recipient",
+      "definition": "Entity that provides or gives an appointment to someone in the event; the example says “they” gave the speaker an appointment.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they gave me an appointment"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from appointment_attendee, which concerns participation, and appointment_with, which names the other party in an appointment."
+      ],
+      "evidence_context_ids": [
+        "edge:5483980093e8536d8b5bbc0a2de6f114"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::appointment_recipient::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::appointment_with::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "appointment_with",
+      "definition": "Entity with whom an appointment is scheduled or held; the example identifies a tech as the other party.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "scheduled an appointment with the tech"
+      ],
+      "near_miss_distinctions": [
+        "Related to appointment_attendee, but specifically marks the party the appointment is with."
+      ],
+      "evidence_context_ids": [
+        "edge:c53a2f0d940856eeaa6f395303f097a3"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::appointment_with::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::appraiser::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "appraiser",
+      "definition": "Entity making an appraisal or assessment in the event. The examples are generic belief or appearance statements and do not clearly identify an appraiser, so this reading is tentative.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "made me believe",
+        "It looks like"
+      ],
+      "near_miss_distinctions": [
+        "Do not assume this is the assessed entity: the label suggests an assessor, but the evidence does not clearly resolve the role."
+      ],
+      "evidence_context_ids": [
+        "edge:df2e01912808563cad9c3021906a7a86",
+        "edge:bac6431b22a253ca864eac3ca3f64657"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::appraiser::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::approver::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "approver",
+      "definition": "Entity that approves or is expected to approve something in the event; the example names a Financial Department approving a payment amount.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "our Financial Department will approve an exact amount of payment."
+      ],
+      "near_miss_distinctions": [
+        "Distinct from applicant, the entity seeking approval, and from the approved item or amount."
+      ],
+      "evidence_context_ids": [
+        "edge:1d1f846e41b25474af3ce5effb395a24"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::approver::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::area_code_holder::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "area_code_holder",
+      "definition": "Entity associated with or holding an area code that matches another number in the event; the example does not identify the holder explicitly.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "matching my area code"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from apparent_origin_number, which concerns a number represented as the event’s origin rather than specifically an area-code match."
+      ],
+      "evidence_context_ids": [
+        "edge:b70251f2279157ab9f3081b5b5a28468"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::area_code_holder::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::arranger::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "arranger",
+      "definition": "Entity that arranges, organizes, or causes an event or action to be carried out. Examples vary from making arrangements to causing others to ship, drive, lock, or inspect, so the precise degree of direct involvement is broad.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I will make arrangements",
+        "I will arrange with my clerk",
+        "had detectives drive by the property"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from arranging_party, which appears to identify a party involved in a particular arrangement, and arranging_payer, which specifies payment arrangements."
+      ],
+      "evidence_context_ids": [
+        "edge:ca37b8005b6c5ffead38128940709bfb",
+        "edge:a192b30cec545677b6a9417567ac9019",
+        "edge:d904724d33da5f329598373e1a642f95",
+        "edge:9e029176ea1850488809c17f9da0e9d2",
+        "edge:e853a5b663ed5ab1806918716429a237",
+        "edge:d5484f755deb5b06b15d985d16c6af39"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::arranger::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::arranging_party::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "arranging_party",
+      "definition": "Entity identified as a party to an arrangement related to the event; the example says “they” were to deliver puppies, without clarifying whether they arranged the delivery or were to perform it.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "They were to deliver the puppies"
+      ],
+      "near_miss_distinctions": [
+        "Related to arranger, but the evidence does not establish that this party itself made the arrangements."
+      ],
+      "evidence_context_ids": [
+        "edge:4d80eae5b45159ed88e9d496714acc1c"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::arranging_party::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::arranging_payer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "arranging_payer",
+      "definition": "Entity associated with arranging payment for an item or obligation; the example says the speaker made arrangements to pay it.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I again made arrangements to pay it"
+      ],
+      "near_miss_distinctions": [
+        "Narrower than arranger because the arrangement specifically concerns payment."
+      ],
+      "evidence_context_ids": [
+        "edge:de0c5a0e2b5555fdaa9368854d700bdd"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::arranging_payer::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::arresting_authority::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "arresting_authority",
+      "definition": "Authority or law-enforcement entity that carries out an arrest; the example names local cops as the arresting party.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "arrested by the local cops"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from asserted_agent, which is a more general agent attributed in a statement and is not limited to arresting."
+      ],
+      "evidence_context_ids": [
+        "edge:830bf9c6239a57fca174b862892c6640"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::arresting_authority::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::arrived_instrument::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "arrived_instrument",
+      "definition": "Object or instrument that arrives in the event; the example identifies a check as something that came.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "The \"check\" came"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from arriving_container, which identifies a container that arrives, and arriver, which identifies an arriving entity rather than the arriving object."
+      ],
+      "evidence_context_ids": [
+        "edge:7a3eba4e2a0e5576a41fc396e2438ce1"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::arrived_instrument::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::arriver::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "arriver",
+      "definition": "Entity that reaches a destination in the event; the example describes the speaker getting to an address.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I got to the address"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from arriving_container or arrived_instrument, which identify objects arriving rather than the entity that arrives."
+      ],
+      "evidence_context_ids": [
+        "edge:c1321d357809532796ceddc21effab2b"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::arriver::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::arriving_container::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "arriving_container",
+      "definition": "Container that arrives in the event; the example identifies an envelope as having arrived.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "An envelope arrived"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from arrived_instrument, which labels an arriving object by its instrumental role, and arriver, which labels the arriving entity."
+      ],
+      "evidence_context_ids": [
+        "edge:58e01e5d08d4549eb58e943b3a77c4b0"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::arriving_container::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::arriving_party::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "arriving_party",
+      "definition": "Entity or group that shows up or arrives in the event; the example uses “they” for those who showed up.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "They showed up"
+      ],
+      "near_miss_distinctions": [
+        "Related to arriver, but this example explicitly uses a plural party; no further distinction is established."
+      ],
+      "evidence_context_ids": [
+        "edge:1047281a84ff5a46ab7c6ac9c21aca6c"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::arriving_party::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::article::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "article",
+      "definition": "Article referenced as material to read or consult in relation to an event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Please read this article as reference for additional details"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from article_publisher, which concerns an entity associated with publishing an article."
+      ],
+      "evidence_context_ids": [
+        "edge:ebf3ea3d4c59503c8f708b078076eb4f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::article::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::article_publisher::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "article_publisher",
+      "definition": "Entity associated with publishing or presenting an article. The examples refer to article contents and a website article but do not clearly identify the publisher, so the role assignment is uncertain.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "by the time you get to the bottom of the article",
+        "On the website you read a long long article about a single mom"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from article, which is the article itself rather than its publisher."
+      ],
+      "evidence_context_ids": [
+        "edge:e3a6e76c52ed5bdcb8cb17b7d63d5a83",
+        "edge:53df5da81ee1564984c86dbaf1c3bfb2",
+        "edge:0d9fd6a86347511c839f64a048524458"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::article_publisher::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::asserted_agent::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "asserted_agent",
+      "definition": "Entity presented in a statement as the agent or doer of an event; the example attributes an action to local police.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "by the local police"
+      ],
+      "near_miss_distinctions": [
+        "More general than arresting_authority, which specifies an authority carrying out an arrest."
+      ],
+      "evidence_context_ids": [
+        "edge:1a4f83c9de975dea8c0a9436fcdaf5ea"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::asserted_agent::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::asserted_target::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "asserted_target",
+      "definition": "Entity represented as the target of an asserted action or attempt; the example describes trying to reach “you.”",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "We have been trying to reach you"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from asserted_agent, which identifies the attributed doer rather than the entity targeted."
+      ],
+      "evidence_context_ids": [
+        "edge:31e5edb1bcf051f29db048a96481a181"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::asserted_target::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::asserting_party::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "asserting_party",
+      "definition": "Entity that makes or maintains an assertion, claim, or insistence in the event; the example says “they insisted.”",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they insisted"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from assertion_source, which may indicate where a claim comes from rather than who asserts it."
+      ],
+      "evidence_context_ids": [
+        "edge:7724f37f451650acbc5b62cfdaa6c793"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::asserting_party::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::assertion_source::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "assertion_source",
+      "definition": "Entity or source from which an assertion or stated information originates; the example “There are several” does not identify a source, so the intended relation is unclear.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "There are several"
+      ],
+      "near_miss_distinctions": [
+        "Potentially distinct from asserting_party, the entity making the assertion, but the evidence is insufficient to confirm the distinction."
+      ],
+      "evidence_context_ids": [
+        "edge:3f87b315ef545ad5bac364b5feaa4816"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::assertion_source::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::assessed_action::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "assessed_action",
+      "definition": "Action evaluated or characterized in an assessment event; the example refers to sending a product back to China, without making the assessment wording explicit.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "send the product back to china"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from assessed_activity, which labels an activity more generally; this example suggests a specific action."
+      ],
+      "evidence_context_ids": [
+        "edge:4b58bddc6dcd5caeb62948162877e7cf"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::assessed_action::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::assessed_activity::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "assessed_activity",
+      "definition": "Activity or conduct evaluated in the event. Examples include a bare reference to “activity” and an assessment that something is fraud, leaving the precise assessed activity unclear.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "activity",
+        "I am sure it is a fraud"
+      ],
+      "near_miss_distinctions": [
+        "Related to assessed_action, but the label here is broader and the evidence does not identify a specific action."
+      ],
+      "evidence_context_ids": [
+        "edge:6b3b2b46283d500c8bdb1343902ef5b8",
+        "edge:9571769a575154b4bc05e619c34518b1"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::assessed_activity::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::assessed_address::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "assessed_address",
+      "definition": "Address evaluated or characterized in an assessment event; the example labels an address fraudulent.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "FRAUDULENT ADDRESS."
+      ],
+      "near_miss_distinctions": [
+        "Distinct from assessed_business, which evaluates a business rather than an address."
+      ],
+      "evidence_context_ids": [
+        "edge:816e597368de562eb596b0b5c53b61c9"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::assessed_address::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::assessed_business::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "assessed_business",
+      "definition": "Business evaluated or characterized in an assessment event, including judgments that it is not valid or may be fake.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Not a valid business",
+        "Nothing about it made me question that it could be a fake business."
+      ],
+      "near_miss_distinctions": [
+        "Distinct from assessed_entity, which applies more generally to an evaluated entity and is not restricted to a business."
+      ],
+      "evidence_context_ids": [
+        "edge:ae47da427d0a56968287067994a05889",
+        "edge:6f8c59040055599c89766bf1beff0666"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::assessed_business::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::assessed_calls::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "assessed_calls",
+      "definition": "Calls evaluated or judged in an assessment event; the example says the calls are a scam, though the wording does not explicitly identify the calls as the assessed item.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I know it’s a scam"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from assessed_communications, which is evidenced by emails; the available example does not establish a precise boundary."
+      ],
+      "evidence_context_ids": [
+        "edge:08a3e0b48dab5c02a6ad119d2db16143"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::assessed_calls::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::assessed_check::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "assessed_check",
+      "definition": "Check evaluated in an assessment event; the example describes receiving a “fishy” check.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Got a fishy check"
+      ],
+      "near_miss_distinctions": [
+        "Related to assessed_item, which is more general; this label specifically identifies a check."
+      ],
+      "evidence_context_ids": [
+        "edge:007e9fe5a4ad5f69b4cccf998c9ce2e6"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::assessed_check::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::assessed_communications::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "assessed_communications",
+      "definition": "Communications evaluated in an assessment event; the example explicitly judges emails as unprofessional.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the emails were unprofessional"
+      ],
+      "near_miss_distinctions": [
+        "Related to assessed_item, but specifically concerns communications such as emails."
+      ],
+      "evidence_context_ids": [
+        "edge:45d3c6a8e29a5ee5a466fc07388d8e83"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::assessed_communications::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::assessed_document::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "assessed_document",
+      "definition": "Document evaluated in an assessment event; the example describes a letter or flyer as suspicious.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "The letter/flyer looks suspicious"
+      ],
+      "near_miss_distinctions": [
+        "Related to assessed_item, but specifically identifies a document."
+      ],
+      "evidence_context_ids": [
+        "edge:2532490635e25ec5966334beab883443"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::assessed_document::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::assessed_entity::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "assessed_entity",
+      "definition": "Entity evaluated or judged in an assessment event, including judgments about whether it seems suspicious, legitimate, or knowledgeable. The examples differ in polarity but share the general role of being evaluated.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "They seemed fishy",
+        "The company does not appear legit.",
+        "the site looks ok",
+        "They seemed to check out and know their facts"
+      ],
+      "near_miss_distinctions": [
+        "Broader than assessed_business, which specifies a business; distinct from the evaluator or appraiser."
+      ],
+      "evidence_context_ids": [
+        "edge:6298253fbdd755fa91dc2b38bfd584f8",
+        "edge:e637d8bbd20159ed9d2b4ae6c21aa2d3",
+        "edge:c3146b3c9f5c5e87960fb6772ec93bb8",
+        "edge:8cc8ff61e89e501b80b4b8696b1a9887"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::assessed_entity::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::assessed_fees::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "assessed_fees",
+      "definition": "Fees evaluated in an assessment event; the example says the fees seemed minimal.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the fees seemed minimal"
+      ],
+      "near_miss_distinctions": [
+        "Related to assessed_item, but specifically identifies fees."
+      ],
+      "evidence_context_ids": [
+        "edge:42a169cbb8ca562a8d3eb4c901966136"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::assessed_fees::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::assessed_item::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "assessed_item",
+      "definition": "Item evaluated or inspected in an assessment event. Examples include a check, email, stationery, or another item, and judgments range from fake to legitimate or poor quality.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the check upon inspection appear to be a true check",
+        "in the email",
+        "Poor quality",
+        "Obviously a fake check."
+      ],
+      "near_miss_distinctions": [
+        "Broader than assessed_check, assessed_document, and assessed_communications, which name specific kinds of evaluated items."
+      ],
+      "evidence_context_ids": [
+        "edge:92e24517951558e1b13099e32a01511c",
+        "edge:7782803d54635dea9fb4e4ae494d65c3",
+        "edge:d4f38213b1f1508fa19636908f89c82a",
+        "edge:ef080683c52e55f8874428422c886c43",
+        "edge:675c21cb6c795e3484a52d649d95a2aa",
+        "edge:6e2b8d9af6725d16b372d976ffa60020",
+        "edge:1736032d7c63545aa5921fdef347e41b"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::assessed_item::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::assessed_job_offer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "assessed_job_offer",
+      "definition": "Job offer or job-related proposition evaluated in an assessment event; the example rejects a job as appearing to be a scam and says the speaker never applied.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I NEVER applied for this job, it has SCAM written all over it!"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from assessed_business, which evaluates a business rather than the job offer itself."
+      ],
+      "evidence_context_ids": [
+        "edge:7fb34a80879e5808afe344cb9e8da280"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::assessed_job_offer::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::assessed_material::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "assessed_material",
+      "definition": "Material or information evaluated in an assessment event; examples mention training material and emails/information judged as looking legitimate.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "their training material",
+        "They sent me emails and information it look legit."
+      ],
+      "near_miss_distinctions": [
+        "Related to assessed_document and assessed_communications, but broader in the observed usage."
+      ],
+      "evidence_context_ids": [
+        "edge:e69dd36793d357c18d037338012975e5",
+        "edge:4759d78dfda15b75b00be01d4d3b9c09"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::assessed_material::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::assessed_opportunity::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "assessed_opportunity",
+      "definition": "Opportunity evaluated in an assessment event, including an offer judged too good to be true or recognized as a scam.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "an opportunity that sounds too good to be true",
+        "realized it was a scam"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from assessed_job_offer when the evaluated proposition is described generally as an opportunity rather than specifically as a job offer."
+      ],
+      "evidence_context_ids": [
+        "edge:9345ae116c445b06815573b3b25a3008",
+        "edge:044dd9aa863b52f3b1c909aa658d7c68"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::assessed_opportunity::Event>Entity"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "decisions": [
+    {
+      "raw_id": "event_type::payment_cancellation::",
+      "decision": "related",
+      "chosen_canonical_id": null,
+      "rationale": "Both concern cancellation, but the raw item is specifically an action to cancel a payment through a bank, while the candidates describe loan/order cancellation or a general cancellation attempt. The success status and target do not match closely enough for substitutability."
+    },
+    {
+      "raw_id": "event_type::payment_card_acquisition::",
+      "decision": "related",
+      "chosen_canonical_id": null,
+      "rationale": "Obtaining access to payment cards is associated with identity theft and card fraud, but none of the candidates captures the acquisition of card access itself."
+    },
+    {
+      "raw_id": "event_type::payment_charge::",
+      "decision": "narrower",
+      "chosen_canonical_id": null,
+      "rationale": "The raw item specifies a business or seller charging a customer's card for an order or transaction. The card_charge candidate covers card charges more generally, without requiring that actor or context."
+    },
+    {
+      "raw_id": "event_type::payment_claim::",
+      "decision": "broader",
+      "chosen_canonical_id": null,
+      "rationale": "The raw item encompasses several kinds of unverified payment-related assertions, including past payment, future payment, and fee terms. The payment_statement candidate covers only a characterization of an amount as payment."
+    },
+    {
+      "raw_id": "event_type::payment_collection::",
+      "decision": "narrower",
+      "chosen_canonical_id": null,
+      "rationale": "The raw item specifies money for a product being taken immediately. The payment_receipt candidate covers obtaining or receiving money in a wider range of transaction contexts and directions."
+    },
+    {
+      "raw_id": "event_type::payment_condition::",
+      "decision": "related",
+      "chosen_canonical_id": null,
+      "rationale": "Both involve conditional payment-related statements, but the raw condition makes confirmation depend on receipt of payment. The candidates instead concern withholding or making payment conditional on a requirement."
+    },
+    {
+      "raw_id": "event_type::payment_confirmation::",
+      "decision": "broader",
+      "chosen_canonical_id": null,
+      "rationale": "The raw item describes receipt of confirmation after money was sent but does not specify the medium. The confirmation_email candidate is limited to an email confirming a transaction."
+    },
+    {
+      "raw_id": "event_type::payment_constraint::",
+      "decision": "related",
+      "chosen_canonical_id": null,
+      "rationale": "Both express restrictions on payment, but the raw item rules out using an account balance, whereas the candidate requires use of a specified method, Western Union."
+    },
+    {
+      "raw_id": "event_type::payment_date_passage::",
+      "decision": "related",
+      "chosen_canonical_id": null,
+      "rationale": "The raw item reports that a payment date has passed without asserting nonpayment. The nonreceipt candidate requires that an expected payment did not arrive, which is a distinct status."
+    },
+    {
+      "raw_id": "event_type::payment_delivery::",
+      "decision": "broader",
+      "chosen_canonical_id": null,
+      "rationale": "The raw item covers promised delivery of money by deposit or paper check. The promised_payment candidate is limited to a stated commitment to send a check."
+    },
+    {
+      "raw_id": "event_type::payment_demand::",
+      "decision": "narrower",
+      "chosen_canonical_id": null,
+      "rationale": "A demand that payment is needed is a specific kind of payment-related assertion. The payment_claim candidate also covers other facts, promises, and terms about payment."
+    },
+    {
+      "raw_id": "event_type::payment_details_provision::",
+      "decision": "related",
+      "chosen_canonical_id": null,
+      "rationale": "Both concern financial information or instruments, but the raw item describes providing a prepaid debit card for salary direct deposit, while the candidate describes a request for banking information that is not reported as fulfilled."
+    },
+    {
+      "raw_id": "event_type::payment_directive_communication::",
+      "decision": "narrower",
+      "chosen_canonical_id": null,
+      "rationale": "The raw item specifies an instruction to pay by a method to achieve an outcome. The payment_request candidate covers a wider range of requests, directions, and urgings to provide money or settle fees."
+    },
+    {
+      "raw_id": "event_type::payment_due::",
+      "decision": "narrower",
+      "chosen_canonical_id": null,
+      "rationale": "The raw item concerns compensation expected at a particular occasion, the end of training. The wage_payment candidate covers expected or promised payment for work more generally, with a due date or amount."
+    },
+    {
+      "raw_id": "event_type::payment_due_state::",
+      "decision": "broader",
+      "chosen_canonical_id": null,
+      "rationale": "The raw item covers propositions that payment is due in multiple contexts. The invoice_proposition candidate is limited to a due-amount claim represented in an invoice communication."
+    },
+    {
+      "raw_id": "event_type::payment_explanation::",
+      "decision": "related",
+      "chosen_canonical_id": null,
+      "rationale": "The raw item explains why a technician needs to call an office to take a card payment; the office_call candidate describes a call actually made. The explanation does not establish that the call occurred."
+    },
+    {
+      "raw_id": "event_type::payment_gateway_use::",
+      "decision": "related",
+      "chosen_canonical_id": null,
+      "rationale": "Both concern a payment gateway, but the raw item reports earlier use of one, while the gateway_termination candidate reports its cessation. These are related but distinct states or events."
+    }
+  ]
+}

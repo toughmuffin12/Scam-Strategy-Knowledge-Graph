@@ -1,0 +1,1267 @@
+{
+  "definitions": [
+    {
+      "definition_id": "semantic_role::seller_or_website::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "seller_or_website",
+      "definition": "The seller or website associated with the event, as identified in the account. The examples mention orders but do not clarify whether the argument denotes the seller, the website, or either.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I made 2 orders with many items"
+      ],
+      "near_miss_distinctions": [
+        "Unlike seller_page or seller_site, this label does not specify a particular online page or site; the examples do not resolve its scope further."
+      ],
+      "evidence_context_ids": [
+        "edge:6fd601c8505e588b91746ecdff8a2d94",
+        "edge:0a06f085613a5d2688f5bc80b02d1727"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::seller_or_website::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::seller_page::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "seller_page",
+      "definition": "The seller-associated page involved in the event; the example identifies a fake Instagram hair-business page as the relevant entity.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "from the fake instagram hair business page"
+      ],
+      "near_miss_distinctions": [
+        "Unlike seller_website or seller_site, the observed argument is specifically a page, not necessarily the entire website or the seller as a person or organization."
+      ],
+      "evidence_context_ids": [
+        "edge:ae7b42919e175037b4a30aed0f12de90"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::seller_page::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::seller_payee::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "seller_payee",
+      "definition": "The entity identified as the seller and intended recipient of money in the event; the example names Robert Sofiano as the person to whom money would be released.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the money was to be released to Robert Sofiano"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a general seller role, this label foregrounds the payee of the funds; it need not identify a website or payment sender."
+      ],
+      "evidence_context_ids": [
+        "edge:5966925045fa5b469305aebbf401b8c5"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::seller_payee::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::seller_site::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "seller_site",
+      "definition": "The site from which the event's purchase or order was made, treated as the seller-associated entity.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the site i ordered from"
+      ],
+      "near_miss_distinctions": [
+        "Unlike seller_page, the example refers to the site rather than a specific page; unlike seller_payee, it does not identify a recipient of money."
+      ],
+      "evidence_context_ids": [
+        "edge:bdde4c0cb3585dde8f39226128a5ca86"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::seller_site::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::seller_to_avoid::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "seller_to_avoid",
+      "definition": "The seller entity that a warning or recommendation says not to buy from, in relation to the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Do not buy from them"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a neutral seller role, this label marks the seller as one to avoid; the example does not establish whether the entity is a person, business, or website."
+      ],
+      "evidence_context_ids": [
+        "edge:00e6b69b1509509bada82b4c0f77d58f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::seller_to_avoid::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::seller_website::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "seller_website",
+      "definition": "The website associated with the seller or purchase in the event, including a site from which an order was placed.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "from this website",
+        "This is a basketball shoe website that I purchased",
+        "from their website",
+        "I placed an order on wixizi.com"
+      ],
+      "near_miss_distinctions": [
+        "Unlike seller_page, this label refers to a website rather than a particular page; unlike seller_site, it is explicitly framed as a website."
+      ],
+      "evidence_context_ids": [
+        "edge:535c2559f7325d5aac2f2d94539e1fde",
+        "edge:e3f74895d4df58a7824f5bb81bf4aeee",
+        "edge:8936144c975d5463a7ca6ea6451b7321",
+        "edge:996fc65290595924b15e44e39c59d439"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::seller_website::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::sellers::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "sellers",
+      "definition": "One or more seller entities associated with the event. The sole example refers to three people, but does not specify their exact role beyond the label.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "all 3 people"
+      ],
+      "near_miss_distinctions": [
+        "Unlike the singular seller labels, this plural label appears to permit multiple entities; the example does not establish whether all three are sellers."
+      ],
+      "evidence_context_ids": [
+        "edge:7060177e745c5260a677998f7ec312a2"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::sellers::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::sender::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "sender",
+      "definition": "The entity that originates or sends something involved in the event. The examples span communications, a collection letter, a check, images, and a tracking number, so the sent item or action varies.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the company that has sent us collection letter - Open Business Solutions LLC.",
+        "The scammer contacted me",
+        "contacted through email",
+        "I will send images",
+        "I'm calling about an online opportunity",
+        "Ruth ******, HR Manager",
+        "he sent me a check",
+        "my tracking number"
+      ],
+      "near_miss_distinctions": [
+        "Unlike sender_address or sender_number, this label identifies the sender entity rather than a contact detail; unlike sender_account, it is not specifically an account used to send."
+      ],
+      "evidence_context_ids": [
+        "edge:6427aa043ba357b8a4dc10587886d2f0",
+        "edge:531a8a7bd90b5d0fb23837b967e7fab3",
+        "edge:e789d82922485c5db38bd34e5e32600a",
+        "edge:4af6b9656a905a9e94deebe2940deb42",
+        "edge:133b82c8a903589397117d893eb6526b",
+        "edge:4422d0abeef35343a5ee0d0400c9b9a2",
+        "edge:4868a5e240015c01a4aba5727c8ca04c",
+        "edge:5a8d9378cb8f5ba2af4e12aa7ad74705"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::sender::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::sender_account::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "sender_account",
+      "definition": "The account or account-associated entity from which a communication or contact in the event originates. Examples include an aunt's purported contact and a personal email account.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "my aunt reached out",
+        "from my personal email.",
+        "from my Aunt but it wasn't her"
+      ],
+      "near_miss_distinctions": [
+        "Unlike sender, this label specifies an account or account identity, which may be impersonated; unlike sender_address, it need not be a particular address string."
+      ],
+      "evidence_context_ids": [
+        "edge:1f020a4f68605458a20a0894c9015695",
+        "edge:6abe056ebf0b59f185270b8c7dec4528",
+        "edge:662a6072fc475eb7ba6bfa72ca162974"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::sender_account::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::sender_address::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "sender_address",
+      "definition": "The address identified as belonging to or used by the sender in the event, with examples showing email addresses.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "responded with a completely different e-mail address (james02cox@gmail.com)",
+        "(lilygalvao1@gmail.com)"
+      ],
+      "near_miss_distinctions": [
+        "Unlike sender_account, this label is specifically an address; unlike sender_address_on_mailing, the examples indicate email rather than a postal address printed on mailing."
+      ],
+      "evidence_context_ids": [
+        "edge:d93046ac71d9592cb5301a28f31643bf",
+        "edge:9e2af54b6b9154fa9864a427c355fe63"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::sender_address::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::sender_address_on_mailing::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "sender_address_on_mailing",
+      "definition": "The postal address presented as the sender's address on a mailing involved in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "206 LAKEVIEW DR. MCPHERSON KS 57450-2536"
+      ],
+      "near_miss_distinctions": [
+        "Unlike sender_address, this label is tied to a mailing and the observed value is a physical street address, not an email address."
+      ],
+      "evidence_context_ids": [
+        "edge:5009a76a15075a339148246a160121d4"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::sender_address_on_mailing::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::sender_affiliation::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "sender_affiliation",
+      "definition": "The affiliation or organizational identity presented for the sender in the event; the example is the sender-line text “Support.”",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "From Support"
+      ],
+      "near_miss_distinctions": [
+        "Unlike sender_name_on_mailing or sender_named_in_signature, the example gives an affiliation or department-style designation rather than a person's name."
+      ],
+      "evidence_context_ids": [
+        "edge:d2cef71d8982529286be9e6bc7a7516f"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::sender_affiliation::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::sender_name_on_mailing::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "sender_name_on_mailing",
+      "definition": "The name presented as the sender on a mailing involved in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "with the name of MARSHALL BRD"
+      ],
+      "near_miss_distinctions": [
+        "Unlike sender_address_on_mailing, this is a name rather than a postal address; unlike sender_named_in_signature, it is specifically associated with a mailing."
+      ],
+      "evidence_context_ids": [
+        "edge:773e67c452fe56458aa7a452f6b86fff"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::sender_name_on_mailing::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::sender_named_in_signature::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "sender_named_in_signature",
+      "definition": "The entity named as the sender in a message signature, as in the observed personal name.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Mrs. Damien Gill."
+      ],
+      "near_miss_distinctions": [
+        "Unlike sender_name_on_mailing, the label specifies a name appearing in a signature rather than on a mailing."
+      ],
+      "evidence_context_ids": [
+        "edge:860c73f8209c51fa9440c7d0a0589634"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::sender_named_in_signature::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::sender_number::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "sender_number",
+      "definition": "The phone number identified as the origin of a message or contact in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a text message from a +1 (631)613-5464"
+      ],
+      "near_miss_distinctions": [
+        "Unlike sender_address, this label is a phone number; unlike sender, it identifies a contact identifier rather than the sender as a person or organization."
+      ],
+      "evidence_context_ids": [
+        "edge:9104fc8936f051f194127c1d07989a5d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::sender_number::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::sender_of_funds::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "sender_of_funds",
+      "definition": "The entity that sends or provides funds in the event. The observed excerpt supplies an amount, not an explicit sender identity, so the role's attachment is uncertain.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "another $1200"
+      ],
+      "near_miss_distinctions": [
+        "Unlike sender, which can concern communications or other items, this label is limited to funds; the excerpt does not identify who sent them."
+      ],
+      "evidence_context_ids": [
+        "edge:3638bfa971fc5c74a21e349b168f8e54"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::sender_of_funds::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::sender_of_original_message::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "sender_of_original_message",
+      "definition": "The entity that sent the original message associated with the event. The evidence excerpt names “my message” but does not clearly identify the sender entity.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "my message"
+      ],
+      "near_miss_distinctions": [
+        "Unlike sender, the label restricts the role to the original message; the provided excerpt does not establish the identity of that sender."
+      ],
+      "evidence_context_ids": [
+        "edge:c3af09b4e07256549064eaf376811409"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::sender_of_original_message::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::sender_or_origin::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "sender_or_origin",
+      "definition": "The sender or originating source associated with the event; the example is a phone number given as the origin.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "from 800-228-6713"
+      ],
+      "near_miss_distinctions": [
+        "Unlike sender_number, the wording allows an origin more generally, although the observed instance is a phone number; the example does not show whether an entity beyond that identifier is intended."
+      ],
+      "evidence_context_ids": [
+        "edge:0ed2eb0aaea05109976086a428df7675"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::sender_or_origin::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::sender_or_source::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "sender_or_source",
+      "definition": "The sender or source associated with the event. The example refers to a letter with instructions, leaving unclear whether the argument is the letter, its sender, or another source.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a letter inside with instructions"
+      ],
+      "near_miss_distinctions": [
+        "Unlike sender, this label explicitly permits a source that may not be a person or organization; unlike sent_item, the observed excerpt does not clearly show that the letter is the event's sent item."
+      ],
+      "evidence_context_ids": [
+        "edge:b7544b7c12395b1fb234c05267c040d0"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::sender_or_source::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::sender_presented_as::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "sender_presented_as",
+      "definition": "The entity presented as the sender in the event, with the example showing a name in a sign-off.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Sincerely,\nLeane Silva"
+      ],
+      "near_miss_distinctions": [
+        "Unlike sender, this label focuses on how the sender is represented; unlike sender_named_in_signature, it does not explicitly limit the role to a signature, though the example is a sign-off."
+      ],
+      "evidence_context_ids": [
+        "edge:8855a062a180555193ea23aa54973e50"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::sender_presented_as::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::senders::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "senders",
+      "definition": "One or more entities identified as senders in the event. Examples include people or sources associated with sending money or amounts, as well as multiple senders from different states.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "After we sent money",
+        "After we sent that amount",
+        "from two different senders, two different states"
+      ],
+      "near_miss_distinctions": [
+        "Unlike sender, this plural label permits multiple entities; the evidence also varies between explicit senders and text about the recipient-side act of sending, leaving exact role assignment uncertain."
+      ],
+      "evidence_context_ids": [
+        "edge:3a064d2eabbf58cba94719100cb38a16",
+        "edge:0aaf5c00274a59199c5d35021a02f89d",
+        "edge:7110755590225adda37f03659beb613e",
+        "edge:b31d4fafc38a5f1cb318cbf5ecc21f86",
+        "edge:6a7e84afbcf55d22b66e74e77a0ec381"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::senders::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::sending_address::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "sending_address",
+      "definition": "The address from which a communication involved in the event was sent or received as a reply; the example identifies an email address in that capacity.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the email address from which they received a reply"
+      ],
+      "near_miss_distinctions": [
+        "Unlike sender_address, this label emphasizes the address used for sending; the excerpt alone does not establish whether it is the sender's address or another sending endpoint."
+      ],
+      "evidence_context_ids": [
+        "edge:89cf768619865d049aa7d914b048c7eb"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::sending_address::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::sending_location::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "sending_location",
+      "definition": "The location or source entity from which something was sent in the event; the example names Walmart, without clarifying whether it is a physical location or organization.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "from Walmart"
+      ],
+      "near_miss_distinctions": [
+        "Unlike sender_location-like person or address roles, the example names a business/source; the exact physical-versus-organizational sense is not established."
+      ],
+      "evidence_context_ids": [
+        "edge:90ebebb4afe7580f96f8c021ed0a9037",
+        "edge:3a5d90d250b851f08bf0d3cb4ff51aff"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::sending_location::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::sent_item::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "sent_item",
+      "definition": "The item sent in the event. Examples include an emailed online profile and a pre-printed return envelope.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "an online profile she emailed me",
+        "a pre-printed return envelope"
+      ],
+      "near_miss_distinctions": [
+        "Unlike sender, this is the thing sent rather than the entity that sent it; unlike sent_material, the examples include an item or document without specifying material as such."
+      ],
+      "evidence_context_ids": [
+        "edge:0cfd484263a2550a900888eb984b4bd8",
+        "edge:faf32b74891b5687bfef340c5ae53ac5"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::sent_item::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::sent_material::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "sent_material",
+      "definition": "The material sent in the event; the example identifies pictures of identity documents as the content to be sent.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "send pictures of our ID"
+      ],
+      "near_miss_distinctions": [
+        "Unlike sent_item, this label emphasizes the material or content being sent, rather than a discrete envelope or profile."
+      ],
+      "evidence_context_ids": [
+        "edge:599649c0ecf35af39e85587a3539b8de"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::sent_material::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::service holder::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "service holder",
+      "definition": "The entity whose service is being disconnected or is at risk of disconnection in the event; examples refer to “my service.”",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "disconnect my service",
+        "my service would be disconnected"
+      ],
+      "near_miss_distinctions": [
+        "Unlike service_affected, which denotes the service itself, this label appears to identify the holder associated with that service; however, the excerpts name the service rather than its holder."
+      ],
+      "evidence_context_ids": [
+        "edge:5175d98a455051d8954268e147ec9298",
+        "edge:b602abc8ac8155e1950993c15aa84496"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::service holder::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::service provider making the statement::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "service provider making the statement",
+      "definition": "The service provider entity represented as making the statement in the event. The example says “they do not help” but does not identify the provider.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they do not help"
+      ],
+      "near_miss_distinctions": [
+        "Unlike service_provider generally, the label specifically ties the provider to making a statement; the evidence is insufficient to identify the entity or the statement context."
+      ],
+      "evidence_context_ids": [
+        "edge:4d649137281d5ede86182377c3c15fc5"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::service provider making the statement::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::service::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "service",
+      "definition": "A service, service-related entity, or service provider associated with the event. Examples vary across named payment services, technical support, cleaning, money transfer, and a reference to googling, so the exact role is broad and underspecified.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "with PayPal",
+        "googled",
+        "for legit hacking of my own phone",
+        "I reported it to Western Union",
+        "For the services, I agreed.",
+        "I have an online computer tech support service",
+        "a company to clean the air ducts in my dryer",
+        "make a MoneyGram transfer"
+      ],
+      "near_miss_distinctions": [
+        "Unlike service_provider, this label does not consistently specify the provider; unlike service_object or service_sought, it does not consistently specify the object or desired service."
+      ],
+      "evidence_context_ids": [
+        "edge:f72c3563cac552e9afc80b1bc419df4f",
+        "edge:575a7363b265534bb5b62225629016f6",
+        "edge:999fb6651f2859228a9bb46fc04c9f95",
+        "edge:b95e3df66c78577f93fc90110c468622",
+        "edge:cd5dcb6ca1275793b2db94909139632a",
+        "edge:98932a96d2c853668c984d3d5f1f9db6",
+        "edge:b7c8faec2f0158a1a4b739b529a1e717",
+        "edge:bdc94fafe06d5518b15324db75d20c45"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::service::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::service_affected::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "service_affected",
+      "definition": "The service that is affected by the event, with the example referring to a service that is to be disconnected.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "disconnect service"
+      ],
+      "near_miss_distinctions": [
+        "Unlike service holder, this label identifies the affected service rather than the person or entity holding it."
+      ],
+      "evidence_context_ids": [
+        "edge:18c33e7a3e3956769eebdcb49fee1cd2"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::service_affected::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::service_area::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "service_area",
+      "definition": "The area or portion of a property involved in a service event. The examples describe a small yard, side strip, or front area.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "very small back yard and side strip by the house and small area on front of the house",
+        "it is unreasonable for that small area"
+      ],
+      "near_miss_distinctions": [
+        "Unlike service_location, which can refer to where an event occurs, this label focuses on the area covered or treated by the service."
+      ],
+      "evidence_context_ids": [
+        "edge:56e11ad9b4685650bb83ed7c21968c00",
+        "edge:a3273fcf85cc584c831bac7ab90652fc",
+        "edge:aad3cdac7b2956a491bf37e4ae9c5c9e",
+        "edge:657cbcc8f8395dbbb2c829944f45f52f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::service_area::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::service_bundle::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "service_bundle",
+      "definition": "A bundle of services associated with the event; the example names a combined television, internet, and phone package.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Direct TV and internet/phone bundles"
+      ],
+      "near_miss_distinctions": [
+        "Unlike services_to_be_bundled, this label identifies a bundle as a package, not necessarily services intended to be combined."
+      ],
+      "evidence_context_ids": [
+        "edge:0447c5ca90095ae4b40039ef24fb5449"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::service_bundle::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::service_concerned::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "service_concerned",
+      "definition": "The service or service-related entity that is the subject of concern in the event; the example says Pyapla has been a nightmare, without clarifying what Pyapla denotes.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Pyapla has been a nightmare"
+      ],
+      "near_miss_distinctions": [
+        "Unlike service_in_dispute, the label does not specifically imply a formal dispute; unlike service_named, the concern may be about a service rather than merely naming one."
+      ],
+      "evidence_context_ids": [
+        "edge:246100ca21c55c868bf4477114f7790a"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::service_concerned::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::service_described::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "service_described",
+      "definition": "The service being described in the event; the example describes use of a “text me” app.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they are using a \"text me\" app"
+      ],
+      "near_miss_distinctions": [
+        "Unlike service_description, this label appears to identify the service itself rather than descriptive text about it."
+      ],
+      "evidence_context_ids": [
+        "edge:002b2dca4dce5cabba4f40004b80b8d6"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::service_described::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::service_description::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "service_description",
+      "definition": "A description or specification of a service associated with the event; the example lists investment products or options.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "for options, stocks, futures, mutual funds, and fixed income investments"
+      ],
+      "near_miss_distinctions": [
+        "Unlike service_described, this label points to descriptive content or scope rather than clearly to the service entity itself."
+      ],
+      "evidence_context_ids": [
+        "edge:1561165c2c6754f39822a70bc992e70a"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::service_description::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::service_expected_to_help::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "service_expected_to_help",
+      "definition": "The service expected to provide help in the event; the example names Squarecash and says it did not help.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Squarecash which didn't help"
+      ],
+      "near_miss_distinctions": [
+        "Unlike service_mentioned, this label adds an expectation that the service would help; unlike service_provider, it does not identify the entity supplying the service in general."
+      ],
+      "evidence_context_ids": [
+        "edge:ad5d0fc2c4bf5dd69e7f2777aa4bc62b"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::service_expected_to_help::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::service_in_dispute::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "service_in_dispute",
+      "definition": "The service whose terms or performance are at issue in a dispute; the example concerns a three-day guarantee for a service.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the service had only had a guarantee of three days"
+      ],
+      "near_miss_distinctions": [
+        "Unlike service_concerned, this label explicitly situates the service in a dispute; unlike service_sought, it is not merely a desired service."
+      ],
+      "evidence_context_ids": [
+        "edge:273c3f079863565fa41bbc53cdd5b818"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::service_in_dispute::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::service_location::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "service_location",
+      "definition": "A location associated with a service event, potentially where work is done, where a participant is, or a place mentioned in the service narrative. The examples vary and do not establish one precise location sense.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "seal our driveway",
+        "be at work tomorrow",
+        "purchase three $400 gift cards, again making notes on service",
+        "it really needed a second coat",
+        "seal our driveway professionally",
+        "a second coat"
+      ],
+      "near_miss_distinctions": [
+        "Unlike service_area, this label is not consistently limited to the area covered by the service; examples include a workplace and contextually unclear references."
+      ],
+      "evidence_context_ids": [
+        "edge:61870b4aed515c3bba5f5661753ca67d",
+        "edge:ce17b2aea1295f5a9ff4eff8d9216089",
+        "edge:0948d242fbdd570e8e1f9fd744f48224",
+        "edge:41e6564b23155daf8ea6bf16fc8676fa",
+        "edge:5d6499ddac1f5b16b6d65b58a1d13807",
+        "edge:df44417e9cc75f8faec69514e35476fe"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::service_location::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::service_mentioned::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "service_mentioned",
+      "definition": "The service entity named or referred to in the event, without a more specific role established by the example.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "contact Squarecash"
+      ],
+      "near_miss_distinctions": [
+        "Unlike service_to_contact, this label merely marks the service as mentioned; the same excerpt can be read as an instruction to contact it, so the distinction is uncertain."
+      ],
+      "evidence_context_ids": [
+        "edge:b2889d47918f5aa3835a4e1c20ac52cb"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::service_mentioned::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::service_named::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "service_named",
+      "definition": "The service identified by name in the event; the example names National Invokana help.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "from National Invokana help"
+      ],
+      "near_miss_distinctions": [
+        "Unlike service_mentioned, this label explicitly emphasizes naming; unlike service_provider, the example does not establish who provides the service."
+      ],
+      "evidence_context_ids": [
+        "edge:669d9b3ab5f85c2dbba4830c6c228c96"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::service_named::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::service_object::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "service_object",
+      "definition": "The object or property on which a service is performed; the example identifies a driveway to be paved.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "to pave our driveway"
+      ],
+      "near_miss_distinctions": [
+        "Unlike service_sought, which identifies the desired service, this label identifies what the service acts upon."
+      ],
+      "evidence_context_ids": [
+        "edge:89031930c91c53a0b2de8af3ff3e8167"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::service_object::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::service_paid_for::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "service_paid_for",
+      "definition": "The service for which payment was made in the event; the example states that the service was paid for upfront.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Paid for service up front"
+      ],
+      "near_miss_distinctions": [
+        "Unlike service_purchased, the label foregrounds payment for the service; the excerpt does not identify which particular service."
+      ],
+      "evidence_context_ids": [
+        "edge:c75dfc1a45f05eb99bd13871f2a87c47"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::service_paid_for::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::service_provider::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "service_provider",
+      "definition": "The person, organization, or other entity that provides or performs a service in the event. Examples include movers, a website, a business, and an unspecified “they,” with some excerpts not clearly identifying the provider.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they would go get things",
+        "for them to get back to me through each step",
+        "it used to be cut for $15.00",
+        "when you deposit is fast",
+        "I purchased services from hackersgrouponline.com",
+        "for withdraws? it takes weeks to confirm",
+        "I rendered services",
+        "my service"
+      ],
+      "near_miss_distinctions": [
+        "Unlike service_recipient, this is the supplying or performing entity rather than the beneficiary; unlike service, it explicitly assigns a provider role."
+      ],
+      "evidence_context_ids": [
+        "edge:d2c7739992e658838f82bb912fba1da7",
+        "edge:8fef14b973e25a5e82b17575efcd74c3",
+        "edge:9782502961c257f197b7a876db8896cd",
+        "edge:c996ea6eec9b5cbb98b955c5908bc844",
+        "edge:23df9fd19d505567a6d7f0480a7ccd2d",
+        "edge:2e65bd579fef5e80b44c8b004cdb8c7e",
+        "edge:d0976bf7823b5d5da1de88fe7192d3fd",
+        "edge:908fd3fdad2d5c2eb93628e13f234ab7"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::service_provider::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::service_providers::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "service_providers",
+      "definition": "One or more entities providing or arranging a service in the event; the example mentions scheduling movers.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "schedule the movers"
+      ],
+      "near_miss_distinctions": [
+        "Unlike service_provider, the plural label can refer to multiple providers; the example does not conclusively show whether movers are the providers or the entities being scheduled."
+      ],
+      "evidence_context_ids": [
+        "edge:64df766379ab5a83aa059a2b4eb74223"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::service_providers::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::service_purchased::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "service_purchased",
+      "definition": "The service purchased in the event; the example refers to a three-year service.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "for a 3 year service"
+      ],
+      "near_miss_distinctions": [
+        "Unlike service_paid_for, this label marks the service as purchased rather than simply paid for; the example does not specify payment details."
+      ],
+      "evidence_context_ids": [
+        "edge:7b646c4b98a25c3ab7457bd45ec9873b"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::service_purchased::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::service_recipient::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "service_recipient",
+      "definition": "The person, group, or place receiving or intended to receive a service. The examples include a payer, an office, people to whom services are rendered, and unclear references to services being provided.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I used to pay $15.00",
+        "our office",
+        "nor were they provided",
+        "services to them"
+      ],
+      "near_miss_distinctions": [
+        "Unlike service_provider, this label identifies the beneficiary or recipient rather than the supplier; some excerpts do not clearly identify the recipient."
+      ],
+      "evidence_context_ids": [
+        "edge:7f0ec75556fb56cd95f10755bb2d4791",
+        "edge:a9bfd2c73ac2551398fe41d711d94f37",
+        "edge:1604607d482f5361a56d0d14b2cd9289",
+        "edge:ab6728e9290a5987a4d9a4ac0a50caeb"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::service_recipient::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::service_sought::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "service_sought",
+      "definition": "The service being sought or desired in the event; examples concern cleaning air ducts in a dryer, including a search for a company to perform the cleaning.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "cleaned the ducts this time",
+        "searching for a company to clean the air ducts in my dryer"
+      ],
+      "near_miss_distinctions": [
+        "Unlike service_provider, this is the service wanted rather than the entity supplying it; unlike service_object, it identifies the requested work rather than the property acted upon."
+      ],
+      "evidence_context_ids": [
+        "edge:e803027a689754f2a7e4c757e8c207cf",
+        "edge:f0c71abf232d528a88b6d81d817ddcf2"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::service_sought::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::service_subject::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "service_subject",
+      "definition": "The service or service process that is the subject of the event; the example refers to a survey about Western Union money transfer.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "survey of Western Union money transfer"
+      ],
+      "near_miss_distinctions": [
+        "Unlike service_provider, this label does not identify who provides the service; unlike service_object, the example names a transfer service as the topic rather than an object acted upon."
+      ],
+      "evidence_context_ids": [
+        "edge:9e44901798f65fdba2dcd3de3d266810"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::service_subject::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::service_to_contact::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "service_to_contact",
+      "definition": "The service entity that a participant is to contact in the event; the example names Squarecash.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "contact Squarecash"
+      ],
+      "near_miss_distinctions": [
+        "Unlike service_mentioned, this label assigns the service as the target of contact, though the brief example could also simply be a mention."
+      ],
+      "evidence_context_ids": [
+        "edge:096ba9f347ae5f16a6723e6d9ffa16a2"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::service_to_contact::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::services::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "services",
+      "definition": "One or more services associated with the event, including existing services or services said not to have been requested or provided.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "bundle my exsisting services",
+        "services we never requested nor were they provided"
+      ],
+      "near_miss_distinctions": [
+        "Unlike service_provider or service_recipient, the label identifies the services rather than consistently specifying a participant role; the plural can cover multiple services."
+      ],
+      "evidence_context_ids": [
+        "edge:a074523ec5c350eda479e02324360c6a",
+        "edge:b6b24cc7686d58b882df88902e2ffa02"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::services::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::services_described::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "services_described",
+      "definition": "The services being described in the event; the example refers to branded cleaning services.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "several \"Cinderella\" cleaning services"
+      ],
+      "near_miss_distinctions": [
+        "Unlike service_description, this label refers to the services themselves, in plural, rather than clearly to descriptive text or specifications."
+      ],
+      "evidence_context_ids": [
+        "edge:a1435ec6272250878799d57c7f425d04"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::services_described::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::services_to_be_bundled::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "services_to_be_bundled",
+      "definition": "The existing or selected services intended to be combined into a bundle in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "bundle my exsisting services"
+      ],
+      "near_miss_distinctions": [
+        "Unlike service_bundle, this label identifies services to be combined rather than a bundle already described as a package."
+      ],
+      "evidence_context_ids": [
+        "edge:973ba9b9010d5824937b9f475b64cf62"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::services_to_be_bundled::Event>Entity"
+    }
+  ]
+}

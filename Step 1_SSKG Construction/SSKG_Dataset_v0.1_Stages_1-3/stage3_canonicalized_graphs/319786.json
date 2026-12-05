@@ -1,0 +1,1509 @@
+{
+  "report_id": "319786",
+  "narrative_sha256": "d6a974f67dac1fc8a517cf213e1bb34914d519614ede0fb6bb229165e8e22bac",
+  "schema_version": "sskg_event_graph_v0.1",
+  "status": "partial",
+  "nodes": [
+    {
+      "node_id": "entity:ad339333f8485807a1fa4ca344fcab28",
+      "node_class": "Entity",
+      "local_id": "ent1",
+      "label": "Narrator",
+      "description": "The first-person narrator who pressed one and spoke to the caller.",
+      "entity_type_raw": "person",
+      "canonical_type_id": null,
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "I pressed one",
+          "start_char": 204,
+          "end_char": 217,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent1",
+        "response_sha256": "2347c131225cde6c92f5422d6cc5ec1d122b75baf86fd628d6edcf19e21d325a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:55d76551ff2b5293b37287e5cfab148b",
+      "node_class": "Entity",
+      "local_id": "ent2",
+      "label": "Recorded message speaker",
+      "description": "The speaker in the recorded message, which identified itself as the Social Security Administration.",
+      "entity_type_raw": "person_or_voice",
+      "canonical_type_id": "can:2fba75308fc9a41c9e6bbaba",
+      "claimed_identity": "Social Security Administration",
+      "evidence": [
+        {
+          "quote": "Recorded message - this is the social security administration",
+          "start_char": 0,
+          "end_char": 61,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent2",
+        "response_sha256": "2347c131225cde6c92f5422d6cc5ec1d122b75baf86fd628d6edcf19e21d325a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:c2f2f224d1525e4fb10e34de9cf26341",
+      "node_class": "Entity",
+      "local_id": "ent3",
+      "label": "Caller",
+      "description": "The person who asked the narrator for personal information and later hung up; the narrator described the person as having a heavy Indian accent.",
+      "entity_type_raw": "person",
+      "canonical_type_id": null,
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "the person (who had a heavy Indian Accent)",
+          "start_char": 235,
+          "end_char": 277,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent3",
+        "response_sha256": "2347c131225cde6c92f5422d6cc5ec1d122b75baf86fd628d6edcf19e21d325a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:13af79f4216d5123bee04e4e44503cba",
+      "node_class": "Entity",
+      "local_id": "ent4",
+      "label": "Social Security Administration",
+      "description": "Organization named by the recorded message as its identity; the narrative does not establish that the message was actually from it.",
+      "entity_type_raw": "organization",
+      "canonical_type_id": "can:39b8a450f419676707627828",
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "this is the social security administration",
+          "start_char": 19,
+          "end_char": 61,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent4",
+        "response_sha256": "2347c131225cde6c92f5422d6cc5ec1d122b75baf86fd628d6edcf19e21d325a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:793470a357fd57e5827e8c4b2330e308",
+      "node_class": "Entity",
+      "local_id": "ent5",
+      "label": "Better Business Bureau",
+      "description": "Organization the narrator said they would report the caller to.",
+      "entity_type_raw": "organization",
+      "canonical_type_id": "can:39b8a450f419676707627828",
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "I told the caller I would report them to the better business bureau",
+          "start_char": 435,
+          "end_char": 502,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent5",
+        "response_sha256": "2347c131225cde6c92f5422d6cc5ec1d122b75baf86fd628d6edcf19e21d325a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:b1893cf50fa7572f8027c4e2d6cb04a5",
+      "node_class": "Event",
+      "local_id": "ev1",
+      "label": "Recorded message identifying itself and notifying of suspicious activity",
+      "description": "The recorded message said it was the Social Security Administration and notified the listener that suspicious activity had been detected on the listener's Social Security number.",
+      "event_type_raw": "notification",
+      "canonical_type_id": "can:8590ee0a43f52a444cfe23ba",
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "document_or_message",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "ent2",
+        "source_entity_id": "entity:55d76551ff2b5293b37287e5cfab148b"
+      },
+      "polarity": "positive",
+      "speech_act": "notification",
+      "speaker_local_id": "ent2",
+      "speaker_id": "entity:55d76551ff2b5293b37287e5cfab148b",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "Recorded message - this is the social security administration and you are being notified that we have detected suspicious activity on your social security number.",
+          "start_char": 0,
+          "end_char": 162,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev1",
+        "response_sha256": "2347c131225cde6c92f5422d6cc5ec1d122b75baf86fd628d6edcf19e21d325a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:c8c58f65e48c5eb38c0b965980013e00",
+      "node_class": "Event",
+      "local_id": "ev2",
+      "label": "Suspicious activity detected on the Social Security number",
+      "description": "The recorded message's claim that suspicious activity had been detected on the listener's Social Security number; the narrative does not independently establish the claim as true.",
+      "event_type_raw": "claim",
+      "canonical_type_id": "can:64b6e7297e67517b8d50e7d0",
+      "event_kind": "proposition",
+      "realization_status": "unknown",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "document_or_message",
+        "epistemic_status": "alleged",
+        "source_entity_local_id": "ent2",
+        "source_entity_id": "entity:55d76551ff2b5293b37287e5cfab148b"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": "ent2",
+      "speaker_id": "entity:55d76551ff2b5293b37287e5cfab148b",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "we have detected suspicious activity on your social security number",
+          "start_char": 94,
+          "end_char": 161,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev2",
+        "response_sha256": "2347c131225cde6c92f5422d6cc5ec1d122b75baf86fd628d6edcf19e21d325a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:29602d93ff4b5aad92e13023ff90b508",
+      "node_class": "Event",
+      "local_id": "ev3",
+      "label": "Recorded message requests that the listener press one",
+      "description": "The recorded message asked the listener to press one for more information.",
+      "event_type_raw": "request",
+      "canonical_type_id": "can:fc27c6e333008b75419a4f8c",
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "document_or_message",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "ent2",
+        "source_entity_id": "entity:55d76551ff2b5293b37287e5cfab148b"
+      },
+      "polarity": "positive",
+      "speech_act": "request",
+      "speaker_local_id": "ent2",
+      "speaker_id": "entity:55d76551ff2b5293b37287e5cfab148b",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "Please press one for more information.",
+          "start_char": 164,
+          "end_char": 202,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev3",
+        "response_sha256": "2347c131225cde6c92f5422d6cc5ec1d122b75baf86fd628d6edcf19e21d325a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:211f6ec92fd252ca8848d83aeb2e2fbf",
+      "node_class": "Event",
+      "local_id": "ev4",
+      "label": "Listener presses one",
+      "description": "The narrator pressed one after hearing the recorded message's request.",
+      "event_type_raw": "press_button",
+      "canonical_type_id": "can:8f427845519aca89fab232e2",
+      "event_kind": "occurrence",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:ad339333f8485807a1fa4ca344fcab28"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [
+        {
+          "quote": "immediately",
+          "start_char": 223,
+          "end_char": 234,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "I pressed one",
+          "start_char": 204,
+          "end_char": 217,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev4",
+        "response_sha256": "2347c131225cde6c92f5422d6cc5ec1d122b75baf86fd628d6edcf19e21d325a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:e5105bbe95b85a7fbabd96e24fb2e120",
+      "node_class": "Event",
+      "local_id": "ev5",
+      "label": "Caller asks for personal information",
+      "description": "After the narrator pressed one, the caller asked the narrator for personal information.",
+      "event_type_raw": "request",
+      "canonical_type_id": "can:fc27c6e333008b75419a4f8c",
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "third_party",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "ent3",
+        "source_entity_id": "entity:c2f2f224d1525e4fb10e34de9cf26341"
+      },
+      "polarity": "positive",
+      "speech_act": "request",
+      "speaker_local_id": "ent3",
+      "speaker_id": "entity:c2f2f224d1525e4fb10e34de9cf26341",
+      "temporal_mentions": [
+        {
+          "quote": "immediately",
+          "start_char": 223,
+          "end_char": 234,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "I pressed one, and immediately the person (who had a heavy Indian Accent) as for my personal information.",
+          "start_char": 204,
+          "end_char": 309,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev5",
+        "response_sha256": "2347c131225cde6c92f5422d6cc5ec1d122b75baf86fd628d6edcf19e21d325a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:7ea4633c05e65621a37f34f571213120",
+      "node_class": "Event",
+      "local_id": "ev6",
+      "label": "Requested disclosure of personal information",
+      "description": "The caller's requested action of the narrator providing personal information; the narrative does not say the narrator provided it.",
+      "event_type_raw": "disclosure",
+      "canonical_type_id": "can:2ab7266f52e54e581d438c14",
+      "event_kind": "proposition",
+      "realization_status": "not_performed",
+      "modality": "requested",
+      "assertion": {
+        "source_kind": "third_party",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "ent3",
+        "source_entity_id": "entity:c2f2f224d1525e4fb10e34de9cf26341"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": "ent3",
+      "speaker_id": "entity:c2f2f224d1525e4fb10e34de9cf26341",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "as for my personal information",
+          "start_char": 278,
+          "end_char": 308,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev6",
+        "response_sha256": "2347c131225cde6c92f5422d6cc5ec1d122b75baf86fd628d6edcf19e21d325a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:db845a45aa685bf3b83df8a5525a1a9b",
+      "node_class": "Event",
+      "local_id": "ev7",
+      "label": "Narrator challenges the caller's claimed identity",
+      "description": "The narrator told the caller that if the caller was the Social Security office, they would know the narrator's name, address, and Social Security number.",
+      "event_type_raw": "challenge",
+      "canonical_type_id": "can:5c84a0c035f50c904676044b",
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:ad339333f8485807a1fa4ca344fcab28"
+      },
+      "polarity": "positive",
+      "speech_act": "challenge",
+      "speaker_local_id": "ent1",
+      "speaker_id": "entity:ad339333f8485807a1fa4ca344fcab28",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "I told them if this was the social security office calling me, they would know my name address and social security number.",
+          "start_char": 311,
+          "end_char": 433,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev7",
+        "response_sha256": "2347c131225cde6c92f5422d6cc5ec1d122b75baf86fd628d6edcf19e21d325a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:99809076e80c5b508f68bca6b4fe12b2",
+      "node_class": "Event",
+      "local_id": "ev8",
+      "label": "Conditional claim about what the Social Security office would know",
+      "description": "The narrator's conditional proposition that, if the caller were the Social Security office, they would know the narrator's name, address, and Social Security number.",
+      "event_type_raw": "conditional_proposition",
+      "canonical_type_id": "can:0dceb7b768b9b3b66cd349b6",
+      "event_kind": "proposition",
+      "realization_status": "unknown",
+      "modality": "conditional",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:ad339333f8485807a1fa4ca344fcab28"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": "ent1",
+      "speaker_id": "entity:ad339333f8485807a1fa4ca344fcab28",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "if this was the social security office calling me, they would know my name address and social security number",
+          "start_char": 323,
+          "end_char": 432,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev8",
+        "response_sha256": "2347c131225cde6c92f5422d6cc5ec1d122b75baf86fd628d6edcf19e21d325a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:36dfbd7707615d32a959c036febd9d05",
+      "node_class": "Event",
+      "local_id": "ev9",
+      "label": "Narrator says they would report the caller",
+      "description": "The narrator told the caller they would report them to the Better Business Bureau; the narrative does not say that a report was actually made.",
+      "event_type_raw": "warning",
+      "canonical_type_id": "can:57b1f87d6ee91828a802c09e",
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:ad339333f8485807a1fa4ca344fcab28"
+      },
+      "polarity": "positive",
+      "speech_act": "warning",
+      "speaker_local_id": "ent1",
+      "speaker_id": "entity:ad339333f8485807a1fa4ca344fcab28",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "I told the caller I would report them to the better business bureau.",
+          "start_char": 435,
+          "end_char": 503,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev9",
+        "response_sha256": "2347c131225cde6c92f5422d6cc5ec1d122b75baf86fd628d6edcf19e21d325a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:8b8acd7568805f88881766afc6cd30e6",
+      "node_class": "Event",
+      "local_id": "ev10",
+      "label": "Intended report to the Better Business Bureau",
+      "description": "The narrator expressed an intention to report the caller to the Better Business Bureau; no completed report is described.",
+      "event_type_raw": "report",
+      "canonical_type_id": "can:6747b718dac38c88b2a21cae",
+      "event_kind": "proposition",
+      "realization_status": "not_performed",
+      "modality": "intended",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:ad339333f8485807a1fa4ca344fcab28"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": "ent1",
+      "speaker_id": "entity:ad339333f8485807a1fa4ca344fcab28",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "I would report them to the better business bureau",
+          "start_char": 453,
+          "end_char": 502,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev10",
+        "response_sha256": "2347c131225cde6c92f5422d6cc5ec1d122b75baf86fd628d6edcf19e21d325a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:68f1a7559124585cbfaf0b7be3283b0e",
+      "node_class": "Event",
+      "local_id": "ev11",
+      "label": "Caller hangs up",
+      "description": "The caller ended the call after the narrator spoke to them.",
+      "event_type_raw": "hang_up",
+      "canonical_type_id": "can:f95508e65a666fb362066ec2",
+      "event_kind": "occurrence",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:ad339333f8485807a1fa4ca344fcab28"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "The caller hung up.",
+          "start_char": 505,
+          "end_char": 524,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev11",
+        "response_sha256": "2347c131225cde6c92f5422d6cc5ec1d122b75baf86fd628d6edcf19e21d325a",
+        "response_attempt": 1
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "edge:335b1117687d5067a5b59b75847ee0c8",
+      "source_id": "event:b1893cf50fa7572f8027c4e2d6cb04a5",
+      "target_id": "entity:ad339333f8485807a1fa4ca344fcab28",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": "can:766a8edd04ff79d35a8d0334",
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "you are being notified",
+          "start_char": 66,
+          "end_char": 88,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev1:1",
+        "response_sha256": "2347c131225cde6c92f5422d6cc5ec1d122b75baf86fd628d6edcf19e21d325a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:096ad85114725b75a28005dffd7aa03a",
+      "source_id": "event:b1893cf50fa7572f8027c4e2d6cb04a5",
+      "target_id": "entity:13af79f4216d5123bee04e4e44503cba",
+      "relation_family": "semantic_role",
+      "predicate_raw": "claimed_organization",
+      "canonical_predicate_id": "can:a383f8d69caca77876f6d790",
+      "temporal_kind": null,
+      "description": "Role 'claimed_organization' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "this is the social security administration",
+          "start_char": 19,
+          "end_char": 61,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev1:2",
+        "response_sha256": "2347c131225cde6c92f5422d6cc5ec1d122b75baf86fd628d6edcf19e21d325a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:d290c950e7b15ac1b36c443371bdcd30",
+      "source_id": "event:b1893cf50fa7572f8027c4e2d6cb04a5",
+      "target_id": "entity:55d76551ff2b5293b37287e5cfab148b",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Recorded message - this is the social security administration and you are being notified that we have detected suspicious activity on your social security number.",
+          "start_char": 0,
+          "end_char": 162,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev1:speaker_ref",
+        "response_sha256": "2347c131225cde6c92f5422d6cc5ec1d122b75baf86fd628d6edcf19e21d325a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:4316eb81042e5f869dd2eaa4c7666354",
+      "source_id": "event:c8c58f65e48c5eb38c0b965980013e00",
+      "target_id": "entity:ad339333f8485807a1fa4ca344fcab28",
+      "relation_family": "semantic_role",
+      "predicate_raw": "subject",
+      "canonical_predicate_id": "can:a3f876019cec805ee50594a0",
+      "temporal_kind": null,
+      "description": "Role 'subject' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "on your social security number",
+          "start_char": 131,
+          "end_char": 161,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev2:1",
+        "response_sha256": "2347c131225cde6c92f5422d6cc5ec1d122b75baf86fd628d6edcf19e21d325a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:d17eea843ff358358f85da49c58c0cc7",
+      "source_id": "event:c8c58f65e48c5eb38c0b965980013e00",
+      "target_id": "entity:55d76551ff2b5293b37287e5cfab148b",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "we have detected suspicious activity on your social security number",
+          "start_char": 94,
+          "end_char": 161,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev2:speaker_ref",
+        "response_sha256": "2347c131225cde6c92f5422d6cc5ec1d122b75baf86fd628d6edcf19e21d325a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:6ba485bea4bf51c7877a12bcf89138b2",
+      "source_id": "event:29602d93ff4b5aad92e13023ff90b508",
+      "target_id": "entity:ad339333f8485807a1fa4ca344fcab28",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": "can:766a8edd04ff79d35a8d0334",
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Please press one for more information.",
+          "start_char": 164,
+          "end_char": 202,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev3:1",
+        "response_sha256": "2347c131225cde6c92f5422d6cc5ec1d122b75baf86fd628d6edcf19e21d325a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:5741ccea8ae55a0ebc4ab7ca59e10739",
+      "source_id": "event:29602d93ff4b5aad92e13023ff90b508",
+      "target_id": "entity:55d76551ff2b5293b37287e5cfab148b",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Please press one for more information.",
+          "start_char": 164,
+          "end_char": 202,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev3:speaker_ref",
+        "response_sha256": "2347c131225cde6c92f5422d6cc5ec1d122b75baf86fd628d6edcf19e21d325a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:296bef25799d52c7bb3170629abb7fc8",
+      "source_id": "event:211f6ec92fd252ca8848d83aeb2e2fbf",
+      "target_id": "entity:ad339333f8485807a1fa4ca344fcab28",
+      "relation_family": "semantic_role",
+      "predicate_raw": "agent",
+      "canonical_predicate_id": "can:841ee2b8eb36f459e8160bce",
+      "temporal_kind": null,
+      "description": "Role 'agent' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I pressed one",
+          "start_char": 204,
+          "end_char": 217,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev4:1",
+        "response_sha256": "2347c131225cde6c92f5422d6cc5ec1d122b75baf86fd628d6edcf19e21d325a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:94cbb1dba0f75f4dbc68850d8bd4dd42",
+      "source_id": "event:e5105bbe95b85a7fbabd96e24fb2e120",
+      "target_id": "entity:c2f2f224d1525e4fb10e34de9cf26341",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I pressed one, and immediately the person (who had a heavy Indian Accent) as for my personal information.",
+          "start_char": 204,
+          "end_char": 309,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev5:speaker_ref",
+        "response_sha256": "2347c131225cde6c92f5422d6cc5ec1d122b75baf86fd628d6edcf19e21d325a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:109fdae677345559b0c9e1378dd38bec",
+      "source_id": "event:7ea4633c05e65621a37f34f571213120",
+      "target_id": "entity:ad339333f8485807a1fa4ca344fcab28",
+      "relation_family": "semantic_role",
+      "predicate_raw": "agent",
+      "canonical_predicate_id": "can:841ee2b8eb36f459e8160bce",
+      "temporal_kind": null,
+      "description": "Role 'agent' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "as for my personal information",
+          "start_char": 278,
+          "end_char": 308,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev6:1",
+        "response_sha256": "2347c131225cde6c92f5422d6cc5ec1d122b75baf86fd628d6edcf19e21d325a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:a8a64ca127205f2dadeb1b36a0098e68",
+      "source_id": "event:7ea4633c05e65621a37f34f571213120",
+      "target_id": "entity:c2f2f224d1525e4fb10e34de9cf26341",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "as for my personal information",
+          "start_char": 278,
+          "end_char": 308,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev6:speaker_ref",
+        "response_sha256": "2347c131225cde6c92f5422d6cc5ec1d122b75baf86fd628d6edcf19e21d325a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:7d633c88e7a65c44948e469722b61d45",
+      "source_id": "event:db845a45aa685bf3b83df8a5525a1a9b",
+      "target_id": "entity:c2f2f224d1525e4fb10e34de9cf26341",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": "can:766a8edd04ff79d35a8d0334",
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I told them",
+          "start_char": 311,
+          "end_char": 322,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev7:1",
+        "response_sha256": "2347c131225cde6c92f5422d6cc5ec1d122b75baf86fd628d6edcf19e21d325a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:a4ab358dd8f8556da3b7d41d7ebe681b",
+      "source_id": "event:db845a45aa685bf3b83df8a5525a1a9b",
+      "target_id": "entity:13af79f4216d5123bee04e4e44503cba",
+      "relation_family": "semantic_role",
+      "predicate_raw": "organization_referred_to",
+      "canonical_predicate_id": "can:a461753b36133f16c464034c",
+      "temporal_kind": null,
+      "description": "Role 'organization_referred_to' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "if this was the social security office calling me",
+          "start_char": 323,
+          "end_char": 372,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev7:2",
+        "response_sha256": "2347c131225cde6c92f5422d6cc5ec1d122b75baf86fd628d6edcf19e21d325a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:02b99160fc8059338895881a0b25cf60",
+      "source_id": "event:db845a45aa685bf3b83df8a5525a1a9b",
+      "target_id": "entity:ad339333f8485807a1fa4ca344fcab28",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I told them if this was the social security office calling me, they would know my name address and social security number.",
+          "start_char": 311,
+          "end_char": 433,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev7:speaker_ref",
+        "response_sha256": "2347c131225cde6c92f5422d6cc5ec1d122b75baf86fd628d6edcf19e21d325a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:2aa093e46d085e15b5e4e209fb9672da",
+      "source_id": "event:99809076e80c5b508f68bca6b4fe12b2",
+      "target_id": "entity:13af79f4216d5123bee04e4e44503cba",
+      "relation_family": "semantic_role",
+      "predicate_raw": "agent",
+      "canonical_predicate_id": "can:841ee2b8eb36f459e8160bce",
+      "temporal_kind": null,
+      "description": "Role 'agent' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "if this was the social security office calling me",
+          "start_char": 323,
+          "end_char": 372,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev8:1",
+        "response_sha256": "2347c131225cde6c92f5422d6cc5ec1d122b75baf86fd628d6edcf19e21d325a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:5adbb55a05ae5375a7569d16538d258c",
+      "source_id": "event:99809076e80c5b508f68bca6b4fe12b2",
+      "target_id": "entity:ad339333f8485807a1fa4ca344fcab28",
+      "relation_family": "semantic_role",
+      "predicate_raw": "beneficiary",
+      "canonical_predicate_id": "can:81458180bef4177af42f7761",
+      "temporal_kind": null,
+      "description": "Role 'beneficiary' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "they would know my name address and social security number",
+          "start_char": 374,
+          "end_char": 432,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev8:2",
+        "response_sha256": "2347c131225cde6c92f5422d6cc5ec1d122b75baf86fd628d6edcf19e21d325a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:944db394e1f753ecb1cddb3ec2104e3d",
+      "source_id": "event:99809076e80c5b508f68bca6b4fe12b2",
+      "target_id": "entity:ad339333f8485807a1fa4ca344fcab28",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "if this was the social security office calling me, they would know my name address and social security number",
+          "start_char": 323,
+          "end_char": 432,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev8:speaker_ref",
+        "response_sha256": "2347c131225cde6c92f5422d6cc5ec1d122b75baf86fd628d6edcf19e21d325a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:dbc71b996e785360be37f43066409152",
+      "source_id": "event:36dfbd7707615d32a959c036febd9d05",
+      "target_id": "entity:c2f2f224d1525e4fb10e34de9cf26341",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": "can:766a8edd04ff79d35a8d0334",
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I told the caller",
+          "start_char": 435,
+          "end_char": 452,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev9:1",
+        "response_sha256": "2347c131225cde6c92f5422d6cc5ec1d122b75baf86fd628d6edcf19e21d325a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:56896840ffbf5dd1b6d01993f58cdc06",
+      "source_id": "event:36dfbd7707615d32a959c036febd9d05",
+      "target_id": "entity:793470a357fd57e5827e8c4b2330e308",
+      "relation_family": "semantic_role",
+      "predicate_raw": "reporting_target",
+      "canonical_predicate_id": "can:edf347825343ccf2e4deb3c8",
+      "temporal_kind": null,
+      "description": "Role 'reporting_target' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "to the better business bureau",
+          "start_char": 473,
+          "end_char": 502,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev9:2",
+        "response_sha256": "2347c131225cde6c92f5422d6cc5ec1d122b75baf86fd628d6edcf19e21d325a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:9098032ea9575819a88695bc54e78fda",
+      "source_id": "event:36dfbd7707615d32a959c036febd9d05",
+      "target_id": "entity:ad339333f8485807a1fa4ca344fcab28",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I told the caller I would report them to the better business bureau.",
+          "start_char": 435,
+          "end_char": 503,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev9:speaker_ref",
+        "response_sha256": "2347c131225cde6c92f5422d6cc5ec1d122b75baf86fd628d6edcf19e21d325a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:ef0deecc86f35ebbad24282d3be503d8",
+      "source_id": "event:8b8acd7568805f88881766afc6cd30e6",
+      "target_id": "entity:ad339333f8485807a1fa4ca344fcab28",
+      "relation_family": "semantic_role",
+      "predicate_raw": "agent",
+      "canonical_predicate_id": "can:841ee2b8eb36f459e8160bce",
+      "temporal_kind": null,
+      "description": "Role 'agent' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I would report them",
+          "start_char": 453,
+          "end_char": 472,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev10:1",
+        "response_sha256": "2347c131225cde6c92f5422d6cc5ec1d122b75baf86fd628d6edcf19e21d325a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:b552f269cbde5811b34f93649e0ef0b5",
+      "source_id": "event:8b8acd7568805f88881766afc6cd30e6",
+      "target_id": "entity:c2f2f224d1525e4fb10e34de9cf26341",
+      "relation_family": "semantic_role",
+      "predicate_raw": "subject_of_report",
+      "canonical_predicate_id": "can:c55198643a0ce8c239065dfa",
+      "temporal_kind": null,
+      "description": "Role 'subject_of_report' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "report them",
+          "start_char": 461,
+          "end_char": 472,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev10:2",
+        "response_sha256": "2347c131225cde6c92f5422d6cc5ec1d122b75baf86fd628d6edcf19e21d325a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:1eb61c44c3395ff0aff8c55ca0e54663",
+      "source_id": "event:8b8acd7568805f88881766afc6cd30e6",
+      "target_id": "entity:793470a357fd57e5827e8c4b2330e308",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient_organization",
+      "canonical_predicate_id": "can:9f824342ad533e601b29589c",
+      "temporal_kind": null,
+      "description": "Role 'recipient_organization' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "to the better business bureau",
+          "start_char": 473,
+          "end_char": 502,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev10:3",
+        "response_sha256": "2347c131225cde6c92f5422d6cc5ec1d122b75baf86fd628d6edcf19e21d325a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:30a0f12409c455ccb4a9e7ccfa17378f",
+      "source_id": "event:8b8acd7568805f88881766afc6cd30e6",
+      "target_id": "entity:ad339333f8485807a1fa4ca344fcab28",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I would report them to the better business bureau",
+          "start_char": 453,
+          "end_char": 502,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev10:speaker_ref",
+        "response_sha256": "2347c131225cde6c92f5422d6cc5ec1d122b75baf86fd628d6edcf19e21d325a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:29d6986404785b95b356e4dc9a57261e",
+      "source_id": "event:68f1a7559124585cbfaf0b7be3283b0e",
+      "target_id": "entity:c2f2f224d1525e4fb10e34de9cf26341",
+      "relation_family": "semantic_role",
+      "predicate_raw": "agent",
+      "canonical_predicate_id": "can:841ee2b8eb36f459e8160bce",
+      "temporal_kind": null,
+      "description": "Role 'agent' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "The caller hung up",
+          "start_char": 505,
+          "end_char": 523,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev11:1",
+        "response_sha256": "2347c131225cde6c92f5422d6cc5ec1d122b75baf86fd628d6edcf19e21d325a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:3ec5f6acf0a453f5b7de94d7e80b68d4",
+      "source_id": "event:b1893cf50fa7572f8027c4e2d6cb04a5",
+      "target_id": "event:c8c58f65e48c5eb38c0b965980013e00",
+      "relation_family": "interaction",
+      "predicate_raw": "communicates_claim",
+      "canonical_predicate_id": "can:3ce8484e04ee08f9ce4f3e17",
+      "temporal_kind": null,
+      "description": "The recorded message communicates the claim that suspicious activity was detected.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "you are being notified that we have detected suspicious activity on your social security number",
+          "start_char": 66,
+          "end_char": 161,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel1",
+        "response_sha256": "2347c131225cde6c92f5422d6cc5ec1d122b75baf86fd628d6edcf19e21d325a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:ac30581aa06256728e4a9bf741b27c40",
+      "source_id": "event:29602d93ff4b5aad92e13023ff90b508",
+      "target_id": "event:211f6ec92fd252ca8848d83aeb2e2fbf",
+      "relation_family": "interaction",
+      "predicate_raw": "request_followed_by_requested_action",
+      "canonical_predicate_id": "can:0beaa6d83c3eaf29c77e4d8b",
+      "temporal_kind": null,
+      "description": "The narrator's pressing one fulfills the recorded message's request.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Please press one for more information.",
+          "start_char": 164,
+          "end_char": 202,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "I pressed one",
+          "start_char": 204,
+          "end_char": 217,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel2",
+        "response_sha256": "2347c131225cde6c92f5422d6cc5ec1d122b75baf86fd628d6edcf19e21d325a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:110edc7233bf5c56b333eaafc7eb4504",
+      "source_id": "event:29602d93ff4b5aad92e13023ff90b508",
+      "target_id": "event:211f6ec92fd252ca8848d83aeb2e2fbf",
+      "relation_family": "temporal",
+      "predicate_raw": "precedes",
+      "canonical_predicate_id": "can:297df91b5eddc5cad38f3b6e",
+      "temporal_kind": "precedence",
+      "description": "The request to press one came before the narrator pressed one.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "Please press one for more information.",
+          "start_char": 164,
+          "end_char": 202,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "I pressed one",
+          "start_char": 204,
+          "end_char": 217,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel3",
+        "response_sha256": "2347c131225cde6c92f5422d6cc5ec1d122b75baf86fd628d6edcf19e21d325a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:05a3c6190f72516980f54cec0f82dcc0",
+      "source_id": "event:db845a45aa685bf3b83df8a5525a1a9b",
+      "target_id": "event:99809076e80c5b508f68bca6b4fe12b2",
+      "relation_family": "interaction",
+      "predicate_raw": "communicates_conditional_proposition",
+      "canonical_predicate_id": "can:806062cdfe37fae76708618e",
+      "temporal_kind": null,
+      "description": "The narrator's challenge communicates the conditional claim about what the Social Security office would know.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I told them if this was the social security office calling me, they would know my name address and social security number.",
+          "start_char": 311,
+          "end_char": 433,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel7",
+        "response_sha256": "2347c131225cde6c92f5422d6cc5ec1d122b75baf86fd628d6edcf19e21d325a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:bb01941c0eb053bca0ec5cd3c0699ae5",
+      "source_id": "event:36dfbd7707615d32a959c036febd9d05",
+      "target_id": "event:8b8acd7568805f88881766afc6cd30e6",
+      "relation_family": "interaction",
+      "predicate_raw": "communicates_intention",
+      "canonical_predicate_id": "can:a201d448a52e6877c2572355",
+      "temporal_kind": null,
+      "description": "The narrator's statement communicates the intended report to the Better Business Bureau.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I told the caller I would report them to the better business bureau.",
+          "start_char": 435,
+          "end_char": 503,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel9",
+        "response_sha256": "2347c131225cde6c92f5422d6cc5ec1d122b75baf86fd628d6edcf19e21d325a",
+        "response_attempt": 1
+      }
+    }
+  ],
+  "unresolved": [
+    {
+      "stage": "pass1",
+      "record_type": "argument",
+      "reason": "quote_not_found",
+      "raw_record": {
+        "role": "recipient",
+        "entity_ref": "ent1",
+        "evidence": {
+          "quote": "the person ... as for my personal information"
+        }
+      },
+      "related_ids": [
+        "ev5",
+        "ent1"
+      ]
+    },
+    {
+      "stage": "pass2",
+      "record_type": "relation",
+      "reason": "quote_not_found",
+      "raw_record": {
+        "local_id": "rel4",
+        "source_ref": "ev4",
+        "target_ref": "ev5",
+        "predicate_raw": "immediately_precedes",
+        "relation_family": "temporal",
+        "temporal_kind": "immediate_precedence",
+        "description": "The caller's request for personal information followed immediately after the narrator pressed one.",
+        "certainty": "explicit",
+        "evidence": [
+          {
+            "quote": "I pressed one, and immediately the person ... as for my personal information."
+          }
+        ]
+      },
+      "related_ids": []
+    },
+    {
+      "stage": "pass2",
+      "record_type": "relation",
+      "reason": "quote_not_found",
+      "raw_record": {
+        "local_id": "rel5",
+        "source_ref": "ev5",
+        "target_ref": "ev6",
+        "predicate_raw": "requests",
+        "relation_family": "interaction",
+        "description": "The caller's communication requests the narrator's disclosure of personal information.",
+        "certainty": "explicit",
+        "evidence": [
+          {
+            "quote": "the person ... as for my personal information"
+          }
+        ]
+      },
+      "related_ids": []
+    },
+    {
+      "stage": "pass2",
+      "record_type": "relation",
+      "reason": "quote_not_found",
+      "raw_record": {
+        "local_id": "rel6",
+        "source_ref": "ev5",
+        "target_ref": "ev7",
+        "predicate_raw": "elicits_response",
+        "relation_family": "interaction",
+        "description": "The narrator's challenge was a response to the caller asking for personal information.",
+        "certainty": "strongly_supported",
+        "evidence": [
+          {
+            "quote": "the person ... as for my personal information"
+          },
+          {
+            "quote": "I told them if this was the social security office calling me"
+          }
+        ]
+      },
+      "related_ids": []
+    },
+    {
+      "stage": "pass2",
+      "record_type": "relation",
+      "reason": "quote_not_found",
+      "raw_record": {
+        "local_id": "rel8",
+        "source_ref": "ev7",
+        "target_ref": "ev9",
+        "predicate_raw": "precedes",
+        "relation_family": "temporal",
+        "temporal_kind": "precedence",
+        "description": "The narrator made the challenge before telling the caller they would report them.",
+        "certainty": "strongly_supported",
+        "evidence": [
+          {
+            "quote": "I told them if this was the social security office calling me, they would know my name address and social security number. I told the caller I would report them to the better business bureau."
+          }
+        ]
+      },
+      "related_ids": []
+    },
+    {
+      "stage": "pass2",
+      "record_type": "relation",
+      "reason": "quote_not_found",
+      "raw_record": {
+        "local_id": "rel10",
+        "source_ref": "ev9",
+        "target_ref": "ev11",
+        "predicate_raw": "precedes",
+        "relation_family": "temporal",
+        "temporal_kind": "precedence",
+        "description": "The caller hung up after the narrator told them they would report them.",
+        "certainty": "explicit",
+        "evidence": [
+          {
+            "quote": "I told the caller I would report them to the better business bureau. The caller hung up."
+          }
+        ]
+      },
+      "related_ids": []
+    }
+  ]
+}

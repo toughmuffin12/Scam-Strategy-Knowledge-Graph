@@ -1,0 +1,1354 @@
+{
+  "definitions": [
+    {
+      "definition_id": "semantic_role::received_object::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "received_object",
+      "definition": "The Entity that is received in the Event, such as a check or envelope. It is the thing received, not the recipient.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a cashiers check in the sum of $2,900 US Dollars.",
+        "received the check",
+        "I received an envelope"
+      ],
+      "near_miss_distinctions": [
+        "Different from recipient, which identifies who receives something."
+      ],
+      "evidence_context_ids": [
+        "edge:0ba5459fb7525cc9bc4d57f4f3812066",
+        "edge:01e2b69a31475cd5813514e46c959679",
+        "edge:539e16260eb25ffa817d82858aa14725"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::received_object::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::received_product::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "received_product",
+      "definition": "The product received in the Event; the single example specifies an incorrect product.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the WRONG product"
+      ],
+      "near_miss_distinctions": [
+        "Narrowly denotes a received product, rather than any received object or the recipient."
+      ],
+      "evidence_context_ids": [
+        "edge:6b0dd95a0a2858aeb1911aaacd1b2166"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::received_product::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::receiving_device::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "receiving_device",
+      "definition": "The device or appliance on which the Event's incoming communication is received or recorded, such as a phone or answering machine.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "on answering machine",
+        "The pre-recorded message on my phone:",
+        "on my cell phone"
+      ],
+      "near_miss_distinctions": [
+        "Different from recipient, the person or organization receiving the communication; this label denotes the device."
+      ],
+      "evidence_context_ids": [
+        "edge:6d6dd49202e9597a897949d510bda0cb",
+        "edge:4e80971517ae58ea87e6ff7e38db5aee",
+        "edge:cab7037560a55b5b80c33f5455d16132"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::receiving_device::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::receiving_division::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "receiving_division",
+      "definition": "The division identified as the destination for an Event's handover or transfer.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "turn over to the abondoned property division"
+      ],
+      "near_miss_distinctions": [
+        "More specific than a general recipient: the example identifies a receiving organizational division."
+      ],
+      "evidence_context_ids": [
+        "edge:7b5694be3ee85d60a9203a135a198cf6"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::receiving_division::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::recipient of attention::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "recipient of attention",
+      "definition": "The Entity toward which an Event or state of attention is directed. Evidence is limited to the word “attentive,” so the exact relation is unclear.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "attentive"
+      ],
+      "near_miss_distinctions": [
+        "Do not equate with the recipient of a message or transfer; the observed wording only suggests an attention target."
+      ],
+      "evidence_context_ids": [
+        "edge:f2e5c991aef45a78aa659bf15bff427b"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::recipient of attention::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::recipient of request::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "recipient of request",
+      "definition": "The Entity to whom a request is directed; the evidence indicates that “they” agreed, but does not show the request itself.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "\"they\" agreed"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish from recipient of a transfer or communication generally; this label is specifically tied to a request."
+      ],
+      "evidence_context_ids": [
+        "edge:4b2e644beb295811a88a51c8fca1e7b0"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::recipient of request::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::recipient of transfer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "recipient of transfer",
+      "definition": "The Entity to which a transfer Event is directed. The example names a case manager as the destination or recipient, but the transferred thing is unspecified.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "to a case manager"
+      ],
+      "near_miss_distinctions": [
+        "Broader than labels specifying the transferred item, such as money or information."
+      ],
+      "evidence_context_ids": [
+        "edge:92d944ae09b250038fd2650f40d23902"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::recipient of transfer::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::recipient::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "recipient",
+      "definition": "The Entity addressed, contacted, called, told, asked, or otherwise treated as the addressee or destination of an Event. The examples include communication and a financial destination, so the role is general and context-dependent.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "into her account",
+        "call you back",
+        "I was called",
+        "told me",
+        "asked for my Name Address and what Bank I use",
+        "I reached out to them",
+        "they received a reply",
+        "she did not write or contact me"
+      ],
+      "near_miss_distinctions": [
+        "Unlike specialized recipient labels, this label does not specify a device, address, account, organization, or particular transferred content."
+      ],
+      "evidence_context_ids": [
+        "edge:4ca0f9aac3b356dfa20f7ac032a87eaf",
+        "edge:828b8f3ef4425a7199d784c83893a31d",
+        "edge:770d667937845aaeaed0d0f59e4c2103",
+        "edge:523bc14671b8546faf72876b4e4b422b",
+        "edge:8122cb5a35515f469df69daebd3e26a5",
+        "edge:d134cb0e10275bdc9024ba443ab6ca25",
+        "edge:3f7c2dc8cc895b26b5d879af3e60fde4",
+        "edge:ef63c4f522bd5c1188fea1fd2f3e7a4a"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::recipient::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::recipient_about_whom_claim_is_made::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "recipient_about_whom_claim_is_made",
+      "definition": "The Entity who is the subject of a claim made in an Event, rather than necessarily the person receiving the claim. The example concerns a claim that “you” passed an interview and qualified.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "you have passed the interview and qualified"
+      ],
+      "near_miss_distinctions": [
+        "Distinguish from recipient of a message: this is the person the claim is about, as indicated by the label and example."
+      ],
+      "evidence_context_ids": [
+        "edge:acb7b7c88c8e53058c044224417324da"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::recipient_about_whom_claim_is_made::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::recipient_account::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "recipient_account",
+      "definition": "The account that is the destination or receiving endpoint of an Event, including a bank or email account.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "into my acct",
+        "in my account",
+        "that email account was going to receive it.",
+        "in the new email i made for this website.",
+        "emailed an individual person's account apparently"
+      ],
+      "near_miss_distinctions": [
+        "Different from recipient_address, which denotes a particular address, and from a human recipient."
+      ],
+      "evidence_context_ids": [
+        "edge:25a9791e5e3a5e5c802bb455055493a2",
+        "edge:1053a1e8545f5d53a8d30088b867c0f6",
+        "edge:42d5ff48772e53a089d61156c9d2a303",
+        "edge:070ce98c8d2550fe9fcd59c0aa98f057",
+        "edge:c2b976b1fb695e72ae8f1aa2a1fde7a6",
+        "edge:1ceb69058d965c2c98a114cabb47e7ab"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::recipient_account::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::recipient_address::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "recipient_address",
+      "definition": "The address to which an Event's communication is sent or directed, including an email address.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "The person I sent the e-mail to (josh36montero@gmail.com)",
+        "emails to the email address and have had some response",
+        "to phishing@council.bbb.org",
+        "emails to the email address",
+        "I emailed the address"
+      ],
+      "near_miss_distinctions": [
+        "Different from recipient_account, which denotes the account rather than its address, and from recipient, which can denote a person."
+      ],
+      "evidence_context_ids": [
+        "edge:b8da794903ad5690b0f5ab6d13d5b733",
+        "edge:a5fec4825d6c5202a183130c7ec34faa",
+        "edge:2597e3bf3cf753d38633064592234c96",
+        "edge:2867b7c0929951319da7dbed47538694",
+        "edge:44efbee4b06f500f9b770664b918830e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::recipient_address::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::recipient_and_observer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "recipient_and_observer",
+      "definition": "An Entity characterized as both a recipient of an Event and an observer of its result; the sole example refers to a PDF book link arriving and being observed as poor quality, leaving the exact role assignment uncertain.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "The PDF book link arrived. It is very poor quality."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a plain recipient role, the label additionally indicates an observer, but the example does not clearly identify the Entity."
+      ],
+      "evidence_context_ids": [
+        "edge:6ef88cb965ac555b9ac2a08faf9ee10a"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::recipient_and_observer::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::recipient_and_preparer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "recipient_and_preparer",
+      "definition": "An Entity described as both a recipient and a preparer in the Event. The example only shows responsibility for preparing items for shipping, so the recipient aspect is not independently clear.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "You will be responsible to prepare the items for shipping."
+      ],
+      "near_miss_distinctions": [
+        "The observed evidence supports preparation; it does not establish that the same Entity also receives the items."
+      ],
+      "evidence_context_ids": [
+        "edge:66b116e9a7415d978ec2622efc5a0cc9"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::recipient_and_preparer::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::recipient_authority::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "recipient_authority",
+      "definition": "An authority identified as the destination or recipient of an Event, such as a communication or transfer to the authority concerned.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "to the Authority concerned"
+      ],
+      "near_miss_distinctions": [
+        "More specific than a general recipient because the target is an authority; the example does not specify the Event type."
+      ],
+      "evidence_context_ids": [
+        "edge:52ef3267cc9c59a99a881e1605171172"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::recipient_authority::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::recipient_business::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "recipient_business",
+      "definition": "The business that is the destination or recipient of an Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "to the business"
+      ],
+      "near_miss_distinctions": [
+        "More specific than a general recipient only in identifying the target as a business; the example does not specify the Event."
+      ],
+      "evidence_context_ids": [
+        "edge:e0a91d6ac45c5761bfae76ae99a9bf89"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::recipient_business::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::recipient_contact::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "recipient_contact",
+      "definition": "A contact point for reaching the recipient in an Event; the example appears to refer to a text-line phone contact.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Here is their text line phone"
+      ],
+      "near_miss_distinctions": [
+        "Narrowly denotes a contact point, not necessarily the recipient person or organization itself."
+      ],
+      "evidence_context_ids": [
+        "edge:973911507b225eeb87ba8ebe01859d92"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::recipient_contact::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::recipient_endpoint::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "recipient_endpoint",
+      "definition": "An endpoint to which an Event's communication or other action is directed, such as a service email or phone number.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the service email",
+        "to the number that the initial order confirmation came from"
+      ],
+      "near_miss_distinctions": [
+        "Related to recipient_address and recipient_number, but the observed label is broader and covers more than one endpoint form."
+      ],
+      "evidence_context_ids": [
+        "edge:22ff22536a1d53ab975f471e933149f0",
+        "edge:fad047efe9d052a08dcce9a6eac18513"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::recipient_endpoint::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::recipient_name::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "recipient_name",
+      "definition": "A name associated with the recipient or destination of an Event; the single example says that something went to a foreign name and does not clarify whether the argument is a name or the named recipient.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "went to a foreign name"
+      ],
+      "near_miss_distinctions": [
+        "Do not assume the argument is the recipient person itself; the evidence may denote the name recorded for that recipient."
+      ],
+      "evidence_context_ids": [
+        "edge:87ca3886e89b5e8caa8f8f4c48daf436"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::recipient_name::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::recipient_not_given_number::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "recipient_not_given_number",
+      "definition": "The number that was not provided to the recipient in an Event; the example specifically says a tracking number was never given.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I was never given a tracking number"
+      ],
+      "near_miss_distinctions": [
+        "Unlike recipient_number, this label concerns a number not supplied, rather than a number serving as the destination."
+      ],
+      "evidence_context_ids": [
+        "edge:71d11f307d3a5721bfe38372ba110772"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::recipient_not_given_number::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::recipient_number::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "recipient_number",
+      "definition": "The phone number or numeric contact endpoint to which an Event is directed.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "this number 831-274-4245",
+        "to 626 800 4507",
+        "to a number",
+        "text to 350 203 7649"
+      ],
+      "near_miss_distinctions": [
+        "Different from recipient_number_option, which is marked as an option, and recipient_not_given_number, which denotes a number not provided."
+      ],
+      "evidence_context_ids": [
+        "edge:81a930bacca55c7492a17e1382c38696",
+        "edge:fe569caa56dc5746a09508d192bc15f0",
+        "edge:a4a83b5f63a955ae8e8b1d3dd8bf8500",
+        "edge:da877ecb5bac522680a306765698b84a"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::recipient_number::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::recipient_number_option::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "recipient_number_option",
+      "definition": "A phone number presented as an option for reaching or contacting the recipient in an Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "(720) 445-9684",
+        "(469) 334-3752"
+      ],
+      "near_miss_distinctions": [
+        "Unlike recipient_number, the label marks the number as an option; the examples do not establish other conditions of use."
+      ],
+      "evidence_context_ids": [
+        "edge:c076e21c28115c2dbdb32a7f3f847e2e",
+        "edge:d74030ae14cc52eaa9a8134bc5f953e8"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::recipient_number_option::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::recipient_of_10_percent::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "recipient_of_10_percent",
+      "definition": "The Entity designated to receive a ten-percent share in a distribution Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the orther 10 percent would go to charties"
+      ],
+      "near_miss_distinctions": [
+        "More specific than recipient_of_90_percent or a general recipient: the observed share is ten percent."
+      ],
+      "evidence_context_ids": [
+        "edge:47cd485b8c455d1a86d0fed4955025ed"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::recipient_of_10_percent::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::recipient_of_500::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "recipient_of_500",
+      "definition": "The Entity associated with receiving or retaining an amount of 500 in a transfer or distribution. Examples describe keeping 500 or identifying 500 of an amount sent as “mine,” so the precise recipient relation is ambiguous.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I keep 500",
+        "500 of the 1600 sent was mine"
+      ],
+      "near_miss_distinctions": [
+        "Do not infer that the Entity is necessarily the recipient of the full transfer; evidence concerns a 500 amount or share."
+      ],
+      "evidence_context_ids": [
+        "edge:9494f8a37e2b5edb8aa1d9f6a3aaaf32",
+        "edge:9a8442f4ed545e039c47cc1f0d92ed4d"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::recipient_of_500::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::recipient_of_90_percent::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "recipient_of_90_percent",
+      "definition": "The Entity designated to receive or obtain a ninety-percent share in a distribution Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I get 90 percent"
+      ],
+      "near_miss_distinctions": [
+        "More specific than a general recipient and distinct from the ten-percent share in recipient_of_10_percent."
+      ],
+      "evidence_context_ids": [
+        "edge:a19d2edcd04b53dc824faae67a964b81"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::recipient_of_90_percent::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::recipient_of_PIN::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "recipient_of_PIN",
+      "definition": "The Entity to whom a PIN is to be given in an Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "give them the PIN number"
+      ],
+      "near_miss_distinctions": [
+        "Specifies a PIN as the content provided; it is not the PIN itself or a general recipient role."
+      ],
+      "evidence_context_ids": [
+        "edge:cb3c3f55d7c754bab3cea5764da0d003"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::recipient_of_PIN::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::recipient_of_alleged_false_claim::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "recipient_of_alleged_false_claim",
+      "definition": "The Entity to whom an alleged false claim is communicated or directed; the example reports a fraudulent statement that the speaker owed money, without clearly identifying the addressee.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "fraudulently said i did owe them those monies"
+      ],
+      "near_miss_distinctions": [
+        "More specific than recipient_of_claim: the claim is characterized as alleged false or fraudulent."
+      ],
+      "evidence_context_ids": [
+        "edge:306be8418099535abcf6a492b64f1235"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::recipient_of_alleged_false_claim::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::recipient_of_claim::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "recipient_of_claim",
+      "definition": "The Entity to whom a claim is directed or communicated; the sole evidence is the content “has 12 jobs left” and does not identify the addressee clearly.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "has 12 jobs left"
+      ],
+      "near_miss_distinctions": [
+        "Unlike recipient_of_alleged_false_claim, the label does not characterize the claim as false."
+      ],
+      "evidence_context_ids": [
+        "edge:eafcb8ea0e6d5dca9c8cdfab9fce225d"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::recipient_of_claim::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::recipient_of_expected_response::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "recipient_of_expected_response",
+      "definition": "The Entity from whom a response is expected after an Event such as an email; the example reports no response when the speaker emails “them.”",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "no response when I email them"
+      ],
+      "near_miss_distinctions": [
+        "The role concerns the expected responder, not the recipient of the initiating email."
+      ],
+      "evidence_context_ids": [
+        "edge:987e1cda3fa151cf9cd54b96442367c4"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::recipient_of_expected_response::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::recipient_of_image::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "recipient_of_image",
+      "definition": "The Entity to whom an image or picture is sent in an Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "and take a picture and send it to them"
+      ],
+      "near_miss_distinctions": [
+        "Specifies an image as the transferred content, unlike a general recipient or recipient_of_information."
+      ],
+      "evidence_context_ids": [
+        "edge:65e9aef7123a5f6ea4bda30537e2ea08"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::recipient_of_image::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::recipient_of_information::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "recipient_of_information",
+      "definition": "The Entity who receives information in an Event, including information sent, disclosed, or obtained by another party.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "give you as much information that you may need",
+        "They got your DOB, your online checking account passwords and username",
+        "Let us know today so that we send you"
+      ],
+      "near_miss_distinctions": [
+        "Broader than labels specifying an image, money, or another particular kind of content."
+      ],
+      "evidence_context_ids": [
+        "edge:80ddd92b44da5972ab10fc8d1e23eb4b",
+        "edge:73ae5730e8ae5121b1831863b6a8d797",
+        "edge:279ea427514d593e9e1fe0e0643bd0f6"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::recipient_of_information::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::recipient_of_instruction::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "recipient_of_instruction",
+      "definition": "The Entity to whom an instruction is given or directed in an Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I was told to send it"
+      ],
+      "near_miss_distinctions": [
+        "Specifies an instruction as the communication received, rather than information or a general message."
+      ],
+      "evidence_context_ids": [
+        "edge:f224e43f614256f2a84cc59c876fbb10"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::recipient_of_instruction::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::recipient_of_money::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "recipient_of_money",
+      "definition": "The Entity that receives or is described as taking money in a transfer-related Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "send you money",
+        "scammer has taken his money"
+      ],
+      "near_miss_distinctions": [
+        "More specific than a general recipient, though one example describes taking money rather than an unambiguously voluntary transfer."
+      ],
+      "evidence_context_ids": [
+        "edge:7276e5dda2e85253a4ad060028530ce4",
+        "edge:dd1e466ba03a59e1a52c566e25ba1a13"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::recipient_of_money::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::recipient_of_no_response::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "recipient_of_no_response",
+      "definition": "The Entity associated with an Event of receiving no response to communications; the examples point to the people or parties emailed, although the label's wording is ambiguous.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "my emails",
+        "I have since emailed them once more with no response"
+      ],
+      "near_miss_distinctions": [
+        "Unlike recipient_of_expected_response, this label is attached to the no-response circumstance and does not clearly specify whether the argument is the nonresponding party or the unanswered communication."
+      ],
+      "evidence_context_ids": [
+        "edge:a5ce62e3a129524cb7ba6565139185f3",
+        "edge:4d3098e7aa8b56f4bb4772fe8d80f9fd"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::recipient_of_no_response::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::recipient_of_number::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "recipient_of_number",
+      "definition": "The Entity to whom a number is given or sent in an Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "give them the number"
+      ],
+      "near_miss_distinctions": [
+        "The argument is the recipient of the number, unlike recipient_number, which denotes a phone number used as an endpoint."
+      ],
+      "evidence_context_ids": [
+        "edge:964a76bb42235de79a3a28962b81c07c"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::recipient_of_number::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::recipient_of_original_message::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "recipient_of_original_message",
+      "definition": "The Entity that received the original message in an Event; the example says that “they” received the speaker's message.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they have received my message"
+      ],
+      "near_miss_distinctions": [
+        "Specifies the original message, not a later response or a general information transfer."
+      ],
+      "evidence_context_ids": [
+        "edge:b1b0920553895b72b475caeda2de14a8"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::recipient_of_original_message::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::recipient_of_payment::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "recipient_of_payment",
+      "definition": "The Entity that receives or collects a payment in an Event; the examples describe taking a payment or charging a card.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "They took my payment",
+        "they charge your card"
+      ],
+      "near_miss_distinctions": [
+        "More specific than recipient_of_money: the observed money transfer is characterized as payment or a charge."
+      ],
+      "evidence_context_ids": [
+        "edge:c2c3ec3a512e53f39fa1f4d7b0891ef8",
+        "edge:aa29fc7952b75c82be7e0e25e63504cb"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::recipient_of_payment::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::recipient_of_pictures_and_information::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "recipient_of_pictures_and_information",
+      "definition": "The Entity to whom pictures and information are directed or sent. The sole example explicitly shows pictures being sent back, not information, so the combined scope is uncertain.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "sent the pictures back to them"
+      ],
+      "near_miss_distinctions": [
+        "More specific than a general recipient, but the observed example only supports pictures and does not independently establish information."
+      ],
+      "evidence_context_ids": [
+        "edge:be61df9074535a93a199c3ae5db6f976"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::recipient_of_pictures_and_information::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::recipient_of_remainder::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "recipient_of_remainder",
+      "definition": "The Entity designated to receive the remaining portion of an amount in a distribution Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the specialist who would wrap my car get the rest"
+      ],
+      "near_miss_distinctions": [
+        "Specifies the remainder of a distribution, rather than the full amount or a fixed percentage."
+      ],
+      "evidence_context_ids": [
+        "edge:97814168ecc55c15b8caac6d5dd315d2"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::recipient_of_remainder::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::recipient_of_report::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "recipient_of_report",
+      "definition": "The Entity to whom or to which a report is directed or submitted; the example names collection agencies as the destination.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "to collection agencies in the US"
+      ],
+      "near_miss_distinctions": [
+        "More specific than a general recipient because the Event is described as reporting."
+      ],
+      "evidence_context_ids": [
+        "edge:4178f3996a975766b45d1a683780ed2b"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::recipient_of_report::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::recipient_of_response::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "recipient_of_response",
+      "definition": "The Entity to whom a response is directed or sent; the example describes responding with interest to learn more, without clearly identifying the target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "After responding with an interest to learn more"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from recipient_of_expected_response: this label concerns a response that is made, not one that is awaited."
+      ],
+      "evidence_context_ids": [
+        "edge:ad4cf7659c7e511fbf285395c007e9c5"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::recipient_of_response::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::recipient_of_sent_image::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "recipient_of_sent_image",
+      "definition": "The Entity to whom an image is sent in an Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "send that to them"
+      ],
+      "near_miss_distinctions": [
+        "Specifies an image as the sent item; the example leaves the image itself implicit in “that.”"
+      ],
+      "evidence_context_ids": [
+        "edge:c3ace4ea295b5e7ca10f23cb0767133f"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::recipient_of_sent_image::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::recipient_of_transfer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "recipient_of_transfer",
+      "definition": "The Entity that is the destination or recipient of a transfer Event. The sole example, “I was switched,” is insufficient to establish the transferred thing or the exact role.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I was switched"
+      ],
+      "near_miss_distinctions": [
+        "Keep distinct from recipient_of_money and other content-specific transfer roles; the observed content does not identify what was transferred."
+      ],
+      "evidence_context_ids": [
+        "edge:9fa3920cd05357d3a5a56c866d363ff5"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::recipient_of_transfer::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::recipient_of_vulnerability_claim::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "recipient_of_vulnerability_claim",
+      "definition": "The Entity about whom a vulnerability claim is made or whose information is described as vulnerable; the example refers to “my financial information,” leaving the exact argument's identity uncertain.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "my financial information may be vulnerable"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a recipient of information, this label concerns the subject of a claim about vulnerability."
+      ],
+      "evidence_context_ids": [
+        "edge:bc8ef98c9dce5f69a42296cf16de961e"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::recipient_of_vulnerability_claim::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::recipient_or_channel::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "recipient_or_channel",
+      "definition": "An Entity that may be either the recipient or the communication channel for an Event; the only example mentions contact-us forms, so those alternatives cannot be resolved.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "contact us forms"
+      ],
+      "near_miss_distinctions": [
+        "The label explicitly leaves recipient versus channel ambiguous; do not force the Entity into one role."
+      ],
+      "evidence_context_ids": [
+        "edge:b3fec4dbd64c542ba99ccbfca0e6a844"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::recipient_or_channel::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::recipient_or_claiming_party::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "recipient_or_claiming_party",
+      "definition": "An Entity that may be either a recipient or the party making a claim; the sole example says money was deposited in “my account,” which does not settle the intended role.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they deposited it in my account"
+      ],
+      "near_miss_distinctions": [
+        "Preserve the ambiguity between recipient and claiming party rather than treating them as interchangeable."
+      ],
+      "evidence_context_ids": [
+        "edge:ca98b80eeed5508cb8f635bdb82b1f37"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::recipient_or_claiming_party::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::recipient_or_report_target::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "recipient_or_report_target",
+      "definition": "An Entity that is either the recipient of a communication or the target of a report; the example “report them” supports a report target but does not establish both possibilities.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "report them"
+      ],
+      "near_miss_distinctions": [
+        "Keep the label's recipient-versus-report-target ambiguity; a report target need not be the recipient of the report."
+      ],
+      "evidence_context_ids": [
+        "edge:0e8742ee34d550099da62fd7015add27"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::recipient_or_report_target::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::recipient_or_retainer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "recipient_or_retainer",
+      "definition": "An Entity that may be a recipient or a retainer in an Event; the example says someone took $400 and does not resolve which role is intended.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "took the $400"
+      ],
+      "near_miss_distinctions": [
+        "Do not collapse recipient and retainer into one definite role; the supplied evidence does not disambiguate them."
+      ],
+      "evidence_context_ids": [
+        "edge:c9221dc040325bd590ec32fefde8a087"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::recipient_or_retainer::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::recipient_or_subject::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "recipient_or_subject",
+      "definition": "An Entity that may be either a recipient or the subject of an Event; the example reports a stated work schedule and pay rate but does not identify the argument clearly.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "He had stated that it would be 40 hours a week at $14"
+      ],
+      "near_miss_distinctions": [
+        "Preserve the recipient-versus-subject ambiguity; the evidence does not establish the Entity's role."
+      ],
+      "evidence_context_ids": [
+        "edge:4129ba878bd6517b909c09703eb5b28e"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::recipient_or_subject::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::recipient_organization::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "recipient_organization",
+      "definition": "The organization that is the destination or recipient of an Event, including a business or reporting organization.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "to vanilla m/c",
+        "to the better business bureau",
+        "to the BBB",
+        "to the BBB"
+      ],
+      "near_miss_distinctions": [
+        "More specific than recipient_business or recipient_authority in that it denotes an organization generally; the examples include a business and the BBB."
+      ],
+      "evidence_context_ids": [
+        "edge:c09e7c4a228b59a496373b570cb7f7f4",
+        "edge:1eb61c44c3395ff0aff8c55ca0e54663",
+        "edge:ad03a742a33358e1bce29d719993f3c9",
+        "edge:8f25c872abaa57cf9bde8983f7fcece3"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::recipient_organization::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::recipient_site::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "recipient_site",
+      "definition": "A site or website associated with an Event as its recipient or destination. The example mentions ordering items and entering payment and address information, but does not clearly identify the site argument.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "ordered 8 items typed my credit card information and home address"
+      ],
+      "near_miss_distinctions": [
+        "Different from recipient_system only if the distinction between a site and a system is intended; the single example does not establish that boundary."
+      ],
+      "evidence_context_ids": [
+        "edge:34bc159f6aa15eeeadd9eb0f9d076187"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::recipient_site::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::recipient_system::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "recipient_system",
+      "definition": "The system or website that receives or is the destination of an Event; the examples refer to “this site.”",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "this site",
+        "this site"
+      ],
+      "near_miss_distinctions": [
+        "Related to recipient_site; the supplied evidence does not establish a clear distinction beyond the label's system wording."
+      ],
+      "evidence_context_ids": [
+        "edge:9220cba776b15bbdb5d996d6229f3179",
+        "edge:1eafe7edd1a65ae48047c5729afa59ac"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::recipient_system::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::recipients::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "recipients",
+      "definition": "The Entity or group of Entities to whom an Event's communication, item, or money is directed or delivered. Examples include people, employees, contacts, followers, and groups.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "returned the money",
+        "encouraged everyone",
+        "the parents of infants",
+        "The employees were told",
+        "multiple family members",
+        "her recipe to children",
+        "to all your contacts",
+        "messaging our followers"
+      ],
+      "near_miss_distinctions": [
+        "Plural-form label; unlike specialized recipient labels, it does not specify a particular content type or endpoint."
+      ],
+      "evidence_context_ids": [
+        "edge:b55a0fdf13ca5aaca89e63ac37b200fd",
+        "edge:da974234169e548281838bb4a5c9b5c3",
+        "edge:9297a327a19d53c4a2c2d958be2fa126",
+        "edge:8a939ab806d153d08d001b27d91ce47b",
+        "edge:ede90aba1a1a5e17a8006f39750125dc",
+        "edge:5a69f231ec36581c9a7b5bf057daa36d",
+        "edge:a12994b7077350c8a7fded44b8c44706",
+        "edge:fac22a10205b5395ab5246a434b4280a"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::recipients::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::recognized_incident::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "recognized_incident",
+      "definition": "The incident or situation recognized in an Event; the example says “When we realized this,” without specifying the incident further.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "When we realized this"
+      ],
+      "near_miss_distinctions": [
+        "Different from recognizer, which denotes the Entity performing the recognition."
+      ],
+      "evidence_context_ids": [
+        "edge:c60837b78b815c89a06660e967781776"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::recognized_incident::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::recognizer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "recognizer",
+      "definition": "The Entity that recognizes, identifies, or determines something in an Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "we determined it was same company",
+        "My friend recognized this scam"
+      ],
+      "near_miss_distinctions": [
+        "Different from recognized_incident, which denotes what is recognized, and recognizers, which is plural-form."
+      ],
+      "evidence_context_ids": [
+        "edge:a3d4d977f1b0587982ffa497cbd8c599",
+        "edge:2b0c5ad8d59b592d86dec4b335e7ce28"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::recognizer::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::recognizers::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "recognizers",
+      "definition": "The Entity or group of Entities performing recognition in an Event; the sole example uses “we recognized.”",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "we recognized"
+      ],
+      "near_miss_distinctions": [
+        "Plural-form label for the recognizing participant; distinct from recognized_incident, the thing recognized."
+      ],
+      "evidence_context_ids": [
+        "edge:92ec9a9396f4586b921afcc2009ec788"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::recognizers::Event>Entity"
+    }
+  ]
+}

@@ -1,0 +1,1708 @@
+{
+  "definitions": [
+    {
+      "definition_id": "d1",
+      "semantic_class": "relation_predicate",
+      "raw_label": "fake number supplied in response to persistence",
+      "definition": "Connects the narrator's persistence with the business's subsequent provision of a number described as fake. Source: persistence event; target: number-provision event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "“when I persisted they gave me a fake number”"
+      ],
+      "near_miss_distinctions": [
+        "Does not establish who used or verified the number."
+      ],
+      "evidence_context_ids": [
+        "edge:af8c897fabbd5848a78d34951767387c"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::fake number supplied in response to persistence::Event>Event"
+    },
+    {
+      "definition_id": "d2",
+      "semantic_class": "relation_predicate",
+      "raw_label": "fax communicates an instruction",
+      "definition": "Connects receipt of a fax with an instruction communicated in its contents. Source: fax-receipt event; target: instruction conveyed by the fax.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Fax instructs the recipient to fill out an attached form."
+      ],
+      "near_miss_distinctions": [
+        "The instruction is conveyed by the fax; this is narrower than merely noting that a fax contains any statement."
+      ],
+      "evidence_context_ids": [
+        "edge:555eaeb55d005357bf68ded860bcb6e0"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::fax communicates an instruction::Event>Event"
+    },
+    {
+      "definition_id": "d3",
+      "semantic_class": "relation_predicate",
+      "raw_label": "fax contained the statement",
+      "definition": "Connects a sent fax with the statement that the communication was not a bill. Source: fax-sending event; target: statement represented in the fax.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The fax detailed “THIS IS NOT A BILL.”"
+      ],
+      "near_miss_distinctions": [
+        "The observed content is a statement, not an instruction or request."
+      ],
+      "evidence_context_ids": [
+        "edge:4895570ca11450d0acfc6c2c7cf19b5f"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::fax contained the statement::Event>Event"
+    },
+    {
+      "definition_id": "d4",
+      "semantic_class": "relation_predicate",
+      "raw_label": "fax conveyed the request",
+      "definition": "Connects the company's fax with the request in it to update company information on a Yellow Pages website. Source: fax-sending event; target: request conveyed.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Fax details a request to update company information."
+      ],
+      "near_miss_distinctions": [
+        "Specifically links a fax to a request, rather than to any statement it contains."
+      ],
+      "evidence_context_ids": [
+        "edge:c04be94775505816ba68f4c2173cbc50"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::fax conveyed the request::Event>Event"
+    },
+    {
+      "definition_id": "d5",
+      "semantic_class": "relation_predicate",
+      "raw_label": "fax received contains the compliance claim",
+      "definition": "Connects receipt of a fax with its claim that an OSHA compliance violation occurred. Source: fax-receipt event; target: compliance-violation claim.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "“Fax received states a violation of OSHA compliance.”"
+      ],
+      "near_miss_distinctions": [
+        "The target is the reported claim, not an independently established violation."
+      ],
+      "evidence_context_ids": [
+        "edge:19ccc69792525d2cbcd2340a70944211"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::fax received contains the compliance claim::Event>Event"
+    },
+    {
+      "definition_id": "d6",
+      "semantic_class": "relation_predicate",
+      "raw_label": "fax received contains the conditional fine warning",
+      "definition": "Connects receipt of a fax with its warning that a fine of up to $7,000 could result if a specified course is not completed. Source: fax-receipt event; target: conditional fine warning.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The fax says a fine could result if the course is not completed."
+      ],
+      "near_miss_distinctions": [
+        "The warning is conditional; it does not assert that a fine was imposed."
+      ],
+      "evidence_context_ids": [
+        "edge:927ca45b759350088ef5a35d003e587f"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::fax received contains the conditional fine warning::Event>Event"
+    },
+    {
+      "definition_id": "d7",
+      "semantic_class": "relation_predicate",
+      "raw_label": "fax received contains the course price statement",
+      "definition": "Connects the received-fax information with a statement of the course price, reported as $425 per person. Source: fax-receipt event; target: price statement.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "“The course states that it is $425.00 per person.”"
+      ],
+      "near_miss_distinctions": [
+        "The evidence attributes the price information to the fax context but does not establish that the price was paid."
+      ],
+      "evidence_context_ids": [
+        "edge:0dc078d8f05b5dbc83b78cc163339e39"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::fax received contains the course price statement::Event>Event"
+    },
+    {
+      "definition_id": "d8",
+      "semantic_class": "relation_predicate",
+      "raw_label": "fax received contains the inclusion statement",
+      "definition": "Connects receipt of a fax with information that lunch and refreshments are included. Source: fax-receipt event; target: inclusion statement.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "“Lunch and Refreshments” are included."
+      ],
+      "near_miss_distinctions": [
+        "Describes a stated feature, not proof that the items were actually provided."
+      ],
+      "evidence_context_ids": [
+        "edge:7d302de78a9b5ab687121ae19ba2d817"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::fax received contains the inclusion statement::Event>Event"
+    },
+    {
+      "definition_id": "d9",
+      "semantic_class": "relation_predicate",
+      "raw_label": "fax received includes list-removal instruction",
+      "definition": "Connects receipt of a fax with its instruction to call to be removed from the sender's list. Source: fax-receipt event; target: list-removal instruction.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "“to be removed from our list please call”"
+      ],
+      "near_miss_distinctions": [
+        "The observed content is an opt-out instruction, not evidence that removal occurred."
+      ],
+      "evidence_context_ids": [
+        "edge:dfbbffceab15538297b033eca407d41a"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::fax received includes list-removal instruction::Event>Event"
+    },
+    {
+      "definition_id": "d10",
+      "semantic_class": "relation_predicate",
+      "raw_label": "fax received includes website-search instruction",
+      "definition": "Connects receipt of a fax with its instruction to visit a website and search for “forklift.” Source: fax-receipt event; target: website-search instruction.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Instructions to visit osha.gov and search “forklift.”"
+      ],
+      "near_miss_distinctions": [
+        "This is a specific instruction, not merely a website address being listed."
+      ],
+      "evidence_context_ids": [
+        "edge:061112b7a2dd56d0a56183d1b0be638f"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::fax received includes website-search instruction::Event>Event"
+    },
+    {
+      "definition_id": "d11",
+      "semantic_class": "relation_predicate",
+      "raw_label": "fax received lists course-location options",
+      "definition": "Connects receipt of a fax with its listing of three locations offered as course choices. Source: fax-receipt event; target: course-location options listing.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Houston, DFW, and San Antonio are listed as places to take the course."
+      ],
+      "near_miss_distinctions": [
+        "The relation concerns listed options, not a location selected or visited."
+      ],
+      "evidence_context_ids": [
+        "edge:86bb3182f998508d81fdc37dcecc034d"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::fax received lists course-location options::Event>Event"
+    },
+    {
+      "definition_id": "d12",
+      "semantic_class": "relation_predicate",
+      "raw_label": "fax stated the signature and price terms",
+      "definition": "Connects a fax with its stated requirement for an authorized person's signature and its monthly price terms. Source: fax event; target: signature-and-price terms stated.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The fax states an authorized person must sign and gives a monthly price for two years."
+      ],
+      "near_miss_distinctions": [
+        "Reports terms stated in the fax; it does not establish agreement to or payment of them."
+      ],
+      "evidence_context_ids": [
+        "edge:23d32b0e199c58258c8a7b5ece41b948"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::fax stated the signature and price terms::Event>Event"
+    },
+    {
+      "definition_id": "d13",
+      "semantic_class": "relation_predicate",
+      "raw_label": "fax was the reported non-phone contact",
+      "definition": "Connects the reported contact with the observation that fax, rather than phone, was the contact channel described. Source: contact-event context; target: fax contact as the reported channel.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "“No contact has been made via phone, only fax.”"
+      ],
+      "near_miss_distinctions": [
+        "The evidence describes reported contact-channel status; it does not necessarily identify a particular fax's contents."
+      ],
+      "evidence_context_ids": [
+        "edge:5c9597da09245ee1a847f19f6329c7cd"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::fax was the reported non-phone contact::Event>Event"
+    },
+    {
+      "definition_id": "d14",
+      "semantic_class": "relation_predicate",
+      "raw_label": "faxed invoice conveys the listed services",
+      "definition": "Connects faxing an invoice with the SEO-related services listed in the invoice. Source: fax-transmission event; target: services described in the invoice.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A faxed invoice references SEO, directory submission, and backlinking services."
+      ],
+      "near_miss_distinctions": [
+        "The services are listed in the invoice; the evidence does not establish that they were performed."
+      ],
+      "evidence_context_ids": [
+        "edge:337845cc4a0b5924addf0b7e966167ad"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::faxed invoice conveys the listed services::Event>Event"
+    },
+    {
+      "definition_id": "d15",
+      "semantic_class": "relation_predicate",
+      "raw_label": "fear_led_to_purchase",
+      "definition": "Connects the narrator's fear about the apparent ability to freeze the PC with the narrator's purchase of a Webroot subscription. Source: fear event; target: purchase event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The narrator says it “scared me into purchasing the webroot subscription.”"
+      ],
+      "near_miss_distinctions": [
+        "The evidence states fear motivated the purchase, not simply that fear and purchase occurred together."
+      ],
+      "evidence_context_ids": [
+        "edge:66242f3d5e965c4faf67dce5bc116241"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::fear_led_to_purchase::Event>Event"
+    },
+    {
+      "definition_id": "d16",
+      "semantic_class": "relation_predicate",
+      "raw_label": "fee statement provides the stated purpose for the card-information request",
+      "definition": "Connects the caller's stated mailing fee with the subsequent request for credit- or debit-card information to pay that fee. Source: fee-statement event; target: card-information request, with the fee given as its stated purpose.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Caller states a $1.98 mailing fee, then asks for card details to pay it."
+      ],
+      "near_miss_distinctions": [
+        "Captures the stated rationale for the request, not whether the fee was legitimate or paid."
+      ],
+      "evidence_context_ids": [
+        "edge:ac553587070b5782bcdfd85279928c4c"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::fee statement provides the stated purpose for the card-information request::Event>Event"
+    },
+    {
+      "definition_id": "d17",
+      "semantic_class": "relation_predicate",
+      "raw_label": "fee_associated_with_purchase",
+      "definition": "Connects the stated $105 fee for downloading Webroot with the narrator's reported purchase of a Webroot subscription. Source: fee event; target: associated purchase event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A fee is described for downloading Webroot, and the narrator reports purchasing its subscription."
+      ],
+      "near_miss_distinctions": [
+        "Association does not establish that the fee was paid or that it was part of the subscription purchase."
+      ],
+      "evidence_context_ids": [
+        "edge:90f3715a2c80590ba52cff4d23b1b8b2"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::fee_associated_with_purchase::Event>Event"
+    },
+    {
+      "definition_id": "d18",
+      "semantic_class": "relation_predicate",
+      "raw_label": "filed complaints are available on BBB page",
+      "definition": "Connects complaints filed with the BBB about Datamax with their reported availability on an existing BBB page. Source: complaint-filing event; target: page availability of complaints.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Other complaints filed with BBB are said to be available on the existing Datamax page."
+      ],
+      "near_miss_distinctions": [
+        "Reports availability of filed complaints, not the truth or outcome of those complaints."
+      ],
+      "evidence_context_ids": [
+        "edge:d211827de52254459f8c406514f22f81"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::filed complaints are available on BBB page::Event>Event"
+    },
+    {
+      "definition_id": "d19",
+      "semantic_class": "relation_predicate",
+      "raw_label": "filing the complaint brings up the question",
+      "definition": "Connects filing a complaint with the complaint process asking whether the narrator had told the caller not to call. Source: complaint-filing event; target: question posed during the process.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "On filing with NDNC, the form asks whether the caller was told not to call."
+      ],
+      "near_miss_distinctions": [
+        "The question is raised by the complaint process; the evidence does not say the narrator answered yes or no."
+      ],
+      "evidence_context_ids": [
+        "edge:43c00e51d4a75d38875738b45425338c"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::filing the complaint brings up the question::Event>Event"
+    },
+    {
+      "definition_id": "d20",
+      "semantic_class": "relation_predicate",
+      "raw_label": "first English request follows message playback",
+      "definition": "Connects encountering an English-language message during a call with the narrator's requests for English. Source: message-playback/encounter event; target: English request event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "An English message was present; the narrator requested English twice."
+      ],
+      "near_miss_distinctions": [
+        "The sequence is supported, but the evidence does not specify whether a request preceded or followed each playback."
+      ],
+      "evidence_context_ids": [
+        "edge:257dd9c2492d5c2bafba4d4639c8757a"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::first English request follows message playback::Event>Event"
+    },
+    {
+      "definition_id": "d21",
+      "semantic_class": "relation_predicate",
+      "raw_label": "first inquiry preceded first seller response",
+      "definition": "Orders the narrator's first inquiry before the seller's first response, as dated December 23 and December 25. Source: inquiry event; target: seller-response event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Email sent December 23; email received December 25."
+      ],
+      "near_miss_distinctions": [
+        "This is temporal precedence, not a claim that the response answered the inquiry."
+      ],
+      "evidence_context_ids": [
+        "edge:96982d4ff2d5579a968c14d459d1fcc4"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::first inquiry preceded first seller response::Event>Event"
+    },
+    {
+      "definition_id": "d22",
+      "semantic_class": "relation_predicate",
+      "raw_label": "folders are clicked",
+      "definition": "Connects the page interaction with clicking the folders displayed there. Source: clicking event; target: the folders clicked, represented as an event in this signature.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "“If I clicked on them.”"
+      ],
+      "near_miss_distinctions": [
+        "The excerpt indicates clicking but does not specify the resulting page behavior."
+      ],
+      "evidence_context_ids": [
+        "edge:11d70fd99bbf53dc892e76a420038aa9"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::folders are clicked::Event>Event"
+    },
+    {
+      "definition_id": "d23",
+      "semantic_class": "relation_predicate",
+      "raw_label": "followed by Alfred's medication inquiry",
+      "definition": "Orders Alfred's statement that he was calling from Pharmacy Services before his question about a topical joint-pain and dry-skin medication. Source: introductory statement event; target: medication inquiry event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Alfred says he is calling from Pharmacy Services to ask about a medication."
+      ],
+      "near_miss_distinctions": [
+        "The relation is sequence within the call, not evidence of medical advice or a prescription."
+      ],
+      "evidence_context_ids": [
+        "edge:83bf793701d851d999fca28bdf29990d"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::followed by Alfred's medication inquiry::Event>Event"
+    },
+    {
+      "definition_id": "d24",
+      "semantic_class": "relation_predicate",
+      "raw_label": "followed by Karl ending the call",
+      "definition": "Orders the narrator's continued questioning before Karl hangs up. Source: continued-questioning event; target: call-ending event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "“When I continued to ask questions he hung up.”"
+      ],
+      "near_miss_distinctions": [
+        "Specifies the sequence and actor reported, not the reason for ending the call."
+      ],
+      "evidence_context_ids": [
+        "edge:76ab1bac11a855a99e45e4a239db95c3"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::followed by Karl ending the call::Event>Event"
+    },
+    {
+      "definition_id": "d25",
+      "semantic_class": "relation_predicate",
+      "raw_label": "followed by Kate ending the call",
+      "definition": "Orders the narrator's persistence in asking for an address before Kate hangs up. Source: persistent address-request event; target: call-ending event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "“when I persisted for an address she hung up.”"
+      ],
+      "near_miss_distinctions": [
+        "This concerns the call ending after the request, not merely Kate's earlier response."
+      ],
+      "evidence_context_ids": [
+        "edge:530eacbfa1f45891a1627dfa68789228"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::followed by Kate ending the call::Event>Event"
+    },
+    {
+      "definition_id": "d26",
+      "semantic_class": "relation_predicate",
+      "raw_label": "followed by a higher condition-based payment requirement",
+      "definition": "Orders an initial special offer before technicians report a hazardous condition and require an $800 payment. Source: special-offer event; target: condition-based payment-requirement event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "An $86 special is followed by a claimed hazardous vent condition requiring $800."
+      ],
+      "near_miss_distinctions": [
+        "The condition and payment demand are reported claims; the relation does not establish the condition's validity."
+      ],
+      "evidence_context_ids": [
+        "edge:62f918ff5c8d5c4db12135a7f6608b80"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::followed by a higher condition-based payment requirement::Event>Event"
+    },
+    {
+      "definition_id": "d27",
+      "semantic_class": "relation_predicate",
+      "raw_label": "followed by accusation",
+      "definition": "Orders the other person's being upset before her calling the narrator a scammer. Source: upset event; target: accusation event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "“‘she’ was upset. Called me the scammer.”"
+      ],
+      "near_miss_distinctions": [
+        "The accusation is the subsequent event; the text does not establish its truth."
+      ],
+      "evidence_context_ids": [
+        "edge:8620b4b7a70c5698ae8411582a19e227"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::followed by accusation::Event>Event"
+    },
+    {
+      "definition_id": "d28",
+      "semantic_class": "relation_predicate",
+      "raw_label": "followed by additional instruction",
+      "definition": "Orders the request to purchase a $300 Google Play card before the additional request to photograph its back. Source: purchase-instruction event; target: additional photo instruction.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Asked to purchase a card and to take a picture of its back."
+      ],
+      "near_miss_distinctions": [
+        "The relation links successive instructions, not proof that either action was completed."
+      ],
+      "evidence_context_ids": [
+        "edge:83f3a0bbe20e5aa584a52e55f90af899"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::followed by additional instruction::Event>Event"
+    },
+    {
+      "definition_id": "d29",
+      "semantic_class": "relation_predicate",
+      "raw_label": "followed by address question",
+      "definition": "Orders the caller's reading back information before asking whether the narrator had lived at the address. Source: read-back event; target: address question event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "They read back information and then asked if the narrator had lived at the address."
+      ],
+      "near_miss_distinctions": [
+        "The target is a question, not confirmation that the narrator lived there."
+      ],
+      "evidence_context_ids": [
+        "edge:84752d0651395aeb8bfec6ef525c1da8"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::followed by address question::Event>Event"
+    },
+    {
+      "definition_id": "d30",
+      "semantic_class": "relation_predicate",
+      "raw_label": "followed by an explanation about gift card promotion",
+      "definition": "Orders the discussion of a catch and prepaid Amazon gift-card condition before an explanation about Amazon gift-card promotion. Source: offer-condition event; target: promotional explanation event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "After the prepayment condition, he goes into a narrative about Amazon gift-card promotion."
+      ],
+      "near_miss_distinctions": [
+        "The evidence supports narrative sequence but does not show that the promotion explanation validates the offer."
+      ],
+      "evidence_context_ids": [
+        "edge:8c363b119d3d5ef6954543e840ca17c0"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::followed by an explanation about gift card promotion::Event>Event"
+    },
+    {
+      "definition_id": "d31",
+      "semantic_class": "relation_predicate",
+      "raw_label": "followed by applicant's agreement",
+      "definition": "Orders the trial message or arrangement before the applicant's later agreement to it. Source: trial-message/arrangement event; target: applicant agreement event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The narrator waited two days and then replied agreeing to it."
+      ],
+      "near_miss_distinctions": [
+        "The agreement is a reply to the arrangement; the example does not describe its terms."
+      ],
+      "evidence_context_ids": [
+        "edge:2ba44ac0eeee5853ab6852f5f460db0e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::followed by applicant's agreement::Event>Event"
+    },
+    {
+      "definition_id": "d32",
+      "semantic_class": "relation_predicate",
+      "raw_label": "followed by attempt to convince narrator",
+      "definition": "Orders a phone call claiming a sweepstakes win before the caller's attempt to convince the narrator that it was real. Source: win-claim event; target: persuasion attempt.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "After the win claim, the woman tried to convince the narrator it was real."
+      ],
+      "near_miss_distinctions": [
+        "Captures an attempt to persuade, not whether the narrator was convinced."
+      ],
+      "evidence_context_ids": [
+        "edge:91f1d42ca52052f385b9b042424c0878"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::followed by attempt to convince narrator::Event>Event"
+    },
+    {
+      "definition_id": "d33",
+      "semantic_class": "relation_predicate",
+      "raw_label": "followed by call to number caller provided",
+      "definition": "Orders the narrator's hanging up before calling a number provided by the caller. Source: hang-up event; target: call-to-provided-number event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "“i hung up and called a number she gave me.”"
+      ],
+      "near_miss_distinctions": [
+        "The number is attributed to the caller; the evidence does not establish its destination or legitimacy."
+      ],
+      "evidence_context_ids": [
+        "edge:5052cc675879521e845d18ede38a0a31"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::followed by call to number caller provided::Event>Event"
+    },
+    {
+      "definition_id": "d34",
+      "semantic_class": "relation_predicate",
+      "raw_label": "followed by caller giving the number",
+      "definition": "Orders the caller's question about why the narrator needed the number before the caller eventually gave it. Source: caller-question event; target: number-giving event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The caller asked why the narrator needed it, but eventually gave the number."
+      ],
+      "near_miss_distinctions": [
+        "The label indicates sequence, not that the number was given immediately after the question."
+      ],
+      "evidence_context_ids": [
+        "edge:a53a7e8811ab54158a876ce48f4f1f9f"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::followed by caller giving the number::Event>Event"
+    },
+    {
+      "definition_id": "d35",
+      "semantic_class": "relation_predicate",
+      "raw_label": "followed by callers hanging up",
+      "definition": "Connects the narrator's statement of disinterest with callers hanging up in the reported call interactions. Source: refusal/disinterest event; target: callers' hang-up event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "“I had said we were not interested, but they would hang up on me.”"
+      ],
+      "near_miss_distinctions": [
+        "The account does not identify a single exact call or establish that each refusal was followed by a hang-up."
+      ],
+      "evidence_context_ids": [
+        "edge:15310ae35e855be8a0aac62bc4b0214c"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::followed by callers hanging up::Event>Event"
+    },
+    {
+      "definition_id": "d36",
+      "semantic_class": "relation_predicate",
+      "raw_label": "followed by caller’s complaint",
+      "definition": "Orders the caller's statement about a federal grant before his complaint that the narrator was wasting his time. Source: grant explanation event; target: caller's complaint.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "He described the grant and then said the narrator was wasting his time."
+      ],
+      "near_miss_distinctions": [
+        "The target is the caller's complaint, not a complaint filed by the narrator."
+      ],
+      "evidence_context_ids": [
+        "edge:b6be7144af7954528126593e594542ac"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::followed by caller’s complaint::Event>Event"
+    },
+    {
+      "definition_id": "d37",
+      "semantic_class": "relation_predicate",
+      "raw_label": "followed by caller’s explanation",
+      "definition": "Orders the caller's direction to look up bbb.org before the caller's explanation about reports and removal thresholds. Source: lookup-direction event; target: caller's explanation.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "He says to look up bbb.org, then explains why the reports have not been taken out."
+      ],
+      "near_miss_distinctions": [
+        "The explanation is attributed to the caller and is not established as accurate."
+      ],
+      "evidence_context_ids": [
+        "edge:f7505bfcedf25219ab3d216f9a612aab"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::followed by caller’s explanation::Event>Event"
+    },
+    {
+      "definition_id": "d38",
+      "semantic_class": "relation_predicate",
+      "raw_label": "followed by cancellation-fee statement",
+      "definition": "Orders the callers' refusal to explain the purchases before the statement that they would retain $300 as a cancellation fee. Source: refusal-to-explain event; target: cancellation-fee statement.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "They would not explain; the narrator was told they would keep $300 as a cancellation fee."
+      ],
+      "near_miss_distinctions": [
+        "Reports a stated fee, not that it was actually retained."
+      ],
+      "evidence_context_ids": [
+        "edge:35fdb0a414fe5a12a0375dfcec139094"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::followed by cancellation-fee statement::Event>Event"
+    },
+    {
+      "definition_id": "d39",
+      "semantic_class": "relation_predicate",
+      "raw_label": "followed by company's request during the interaction",
+      "definition": "Connects the start of a call to the company's request to speak with a supervisor during that interaction. Source: call event; target: company's supervisor request.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The company called; a request to speak to a supervisor is then described."
+      ],
+      "near_miss_distinctions": [
+        "The sparse account does not specify the exact timing or who made the request."
+      ],
+      "evidence_context_ids": [
+        "edge:da256941006c5823b00b31ec56d6a010"
+      ],
+      "uncertainty": "high",
+      "context_key": "relation_predicate::followed by company's request during the interaction::Event>Event"
+    },
+    {
+      "definition_id": "d40",
+      "semantic_class": "relation_predicate",
+      "raw_label": "followed by contacting Eric about the listing",
+      "definition": "Orders the narrator's observation that website prices looked good before the reported text exchange with Eric Scott. Source: favorable-price observation; target: contact/text exchange about the listing.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The prices looked good; the narrator texted back and forth with Eric Scott."
+      ],
+      "near_miss_distinctions": [
+        "The text does not specify whether the exchange concerned the listing, so that connection is uncertain."
+      ],
+      "evidence_context_ids": [
+        "edge:4ac78577db29518793dea82d08f17ce0"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::followed by contacting Eric about the listing::Event>Event"
+    },
+    {
+      "definition_id": "d41",
+      "semantic_class": "relation_predicate",
+      "raw_label": "followed by continued nonreturn",
+      "definition": "Orders the pair's taking the ladders when leaving before their later refusal to return them. Source: taking/retaining event; target: continued nonreturn event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "They took the ladders when they left and now refuse to return them."
+      ],
+      "near_miss_distinctions": [
+        "The target is continued nonreturn, not the initial removal of the ladders."
+      ],
+      "evidence_context_ids": [
+        "edge:95ed5d989aca522e9189b6436cff94b4"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::followed by continued nonreturn::Event>Event"
+    },
+    {
+      "definition_id": "d42",
+      "semantic_class": "relation_predicate",
+      "raw_label": "followed by deposit timing estimate",
+      "definition": "Orders the instruction to purchase and photograph another Google Play card before the estimate that the deposit would take 20–30 minutes. Source: card instruction; target: deposit timing estimate.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "After an instruction to buy and send a card photo, a 20–30-minute deposit time is stated."
+      ],
+      "near_miss_distinctions": [
+        "The estimate concerns a promised deposit and does not establish that one occurred."
+      ],
+      "evidence_context_ids": [
+        "edge:ac44475db46559bdaa812339a7c2991d"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::followed by deposit timing estimate::Event>Event"
+    },
+    {
+      "definition_id": "d43",
+      "semantic_class": "relation_predicate",
+      "raw_label": "followed by direction from the same respondent",
+      "definition": "Orders a person's answering the narrator before that same respondent directs the narrator to the respondent's website. Source: answering event; target: website-direction event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The person answered and directed the narrator to their website."
+      ],
+      "near_miss_distinctions": [
+        "The text gives little detail about timing beyond the response and direction being part of the same exchange."
+      ],
+      "evidence_context_ids": [
+        "edge:fac51e6dcbed5056a0b9e90806af18f7"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::followed by direction from the same respondent::Event>Event"
+    },
+    {
+      "definition_id": "d44",
+      "semantic_class": "relation_predicate",
+      "raw_label": "followed by email contact",
+      "definition": "Orders an unsuccessful phone contact attempt before the narrator's repeated email contact attempts. Source: phone-contact attempt; target: email-contact event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The listed phone number gives a disconnect notice; the narrator has emailed multiple times."
+      ],
+      "near_miss_distinctions": [
+        "The sequence is narrative; the evidence does not say the emails resulted from the disconnect notice."
+      ],
+      "evidence_context_ids": [
+        "edge:dd59214a12385469a78e35056a14cbef"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::followed by email contact::Event>Event"
+    },
+    {
+      "definition_id": "d45",
+      "semantic_class": "relation_predicate",
+      "raw_label": "followed by further email exchanges",
+      "definition": "Orders receipt of a forwarding email before many subsequent back-and-forth emails. Source: forwarding-email event; target: further email exchanges.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "An email says it will be forwarded; after many emails, further exchange is described."
+      ],
+      "near_miss_distinctions": [
+        "The precise participants and timing of the later emails are not specified."
+      ],
+      "evidence_context_ids": [
+        "edge:2439a0da938d54f29d77e78856e1230e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::followed by further email exchanges::Event>Event"
+    },
+    {
+      "definition_id": "d46",
+      "semantic_class": "relation_predicate",
+      "raw_label": "followed by granting remote access during the call",
+      "definition": "Orders the narrator's call to the Iowa number before the narrator allows remote access. Source: call event; target: remote-access grant event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "“Once I called the Iowa number, I allowed ‘remote access.’”"
+      ],
+      "near_miss_distinctions": [
+        "The relation records the reported action and sequence, not the consequences of access."
+      ],
+      "evidence_context_ids": [
+        "edge:c8d1a0832b4f523eb2628988f5641f7f"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::followed by granting remote access during the call::Event>Event"
+    },
+    {
+      "definition_id": "d47",
+      "semantic_class": "relation_predicate",
+      "raw_label": "followed by hanging up",
+      "definition": "Orders the reported preceding interaction—an insult in one example, a request for information in another—before a hang-up. Source: preceding interaction event; target: hang-up event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A caller insults the narrator and hangs up; another account mentions requesting information and then hanging up."
+      ],
+      "near_miss_distinctions": [
+        "The two examples differ in what precedes the hang-up; define this narrowly as sequence, not a single shared cause."
+      ],
+      "evidence_context_ids": [
+        "edge:64ae5321d1455d09a59de05c518bd486",
+        "edge:2217d86fcab553ed8d927c4c8636f60c"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::followed by hanging up::Event>Event"
+    },
+    {
+      "definition_id": "d48",
+      "semantic_class": "relation_predicate",
+      "raw_label": "followed by identity-verification request",
+      "definition": "Orders the caller's statement that the narrator owes money before asking the narrator to verify their identity. Source: money-claim event; target: identity-verification request.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The caller says money is owed, then asks the narrator to verify who they are."
+      ],
+      "near_miss_distinctions": [
+        "The request is for verification; the evidence does not describe what information was supplied."
+      ],
+      "evidence_context_ids": [
+        "edge:752ecaf57dca5002956914b3d43cfed1"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::followed by identity-verification request::Event>Event"
+    },
+    {
+      "definition_id": "d49",
+      "semantic_class": "relation_predicate",
+      "raw_label": "followed by message claiming contest win",
+      "definition": "Orders the narrator's seeing a social-media advertisement before receiving a message claiming a contest win. Source: advertisement-viewing event; target: win-claim message event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The narrator saw an ad, then received a message claiming a contest win."
+      ],
+      "near_miss_distinctions": [
+        "The message's claim is not verified by this relation."
+      ],
+      "evidence_context_ids": [
+        "edge:5923f9e31ff25a2b96aee1d246297cd8"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::followed by message claiming contest win::Event>Event"
+    },
+    {
+      "definition_id": "d50",
+      "semantic_class": "relation_predicate",
+      "raw_label": "followed by narrator persisting with the address request",
+      "definition": "Orders Kate's question about why the narrator wanted to send a letter before the narrator persists in asking for an address. Source: Kate's question; target: persistent address-request event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "She asked why a letter was wanted; the narrator persisted in asking for an address."
+      ],
+      "near_miss_distinctions": [
+        "The target is the narrator's continued request, not Kate's subsequent hang-up."
+      ],
+      "evidence_context_ids": [
+        "edge:25279855b7725420a4f1766c00c3ae10"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::followed by narrator persisting with the address request::Event>Event"
+    },
+    {
+      "definition_id": "d51",
+      "semantic_class": "relation_predicate",
+      "raw_label": "followed by narrator's address request",
+      "definition": "Orders the narrator's reaching a representative named Kate before asking for the company's address. Source: reaching/contacting Kate event; target: address-request event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The narrator got a representative's name, Kate, and asked for the company's address."
+      ],
+      "near_miss_distinctions": [
+        "This is the initial address request, distinct from later persistence with it."
+      ],
+      "evidence_context_ids": [
+        "edge:3838df04d32c594bb1677444a67b0601"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::followed by narrator's address request::Event>Event"
+    },
+    {
+      "definition_id": "d52",
+      "semantic_class": "relation_predicate",
+      "raw_label": "followed by narrator's question to Karl",
+      "definition": "Orders the narrator's reaching a representative named Karl before asking how he obtained the narrator's name and number. Source: reaching Karl event; target: narrator's question.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The narrator reached Karl and asked how he received their name and number."
+      ],
+      "near_miss_distinctions": [
+        "The question concerns the source of contact information; no answer is given in the evidence."
+      ],
+      "evidence_context_ids": [
+        "edge:59723cb5d1ec5671ba9cc982367311e2"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::followed by narrator's question to Karl::Event>Event"
+    },
+    {
+      "definition_id": "d53",
+      "semantic_class": "relation_predicate",
+      "raw_label": "followed by narrator's suspicion",
+      "definition": "Orders the narrator being placed on hold before the narrator's suspicion that something was amiss. Source: hold event; target: suspicion event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "While on hold for a grant manager, the narrator knew something was amiss."
+      ],
+      "near_miss_distinctions": [
+        "The suspicion is the narrator's reaction, not independent proof of wrongdoing."
+      ],
+      "evidence_context_ids": [
+        "edge:30b5abb710dc5d2287d0d607ba5337a1"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::followed by narrator's suspicion::Event>Event"
+    },
+    {
+      "definition_id": "d54",
+      "semantic_class": "relation_predicate",
+      "raw_label": "followed by narrator's warning",
+      "definition": "Orders the caller becoming upset before the narrator says they would report her to the FBI. Source: caller-upset event; target: narrator's warning/reporting statement.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "“she got upset so i told her i would report her to the fbi.”"
+      ],
+      "near_miss_distinctions": [
+        "The target is a stated intention or warning, not evidence that a report was filed."
+      ],
+      "evidence_context_ids": [
+        "edge:ab1792adee115ea986a47e1dc0d6bc96"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::followed by narrator's warning::Event>Event"
+    },
+    {
+      "definition_id": "d55",
+      "semantic_class": "relation_predicate",
+      "raw_label": "followed by narrator’s website request",
+      "definition": "Orders the callers' statement that a card had no balance before the narrator asks for their website. Source: no-balance statement; target: website request.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "They said the card had no balance, so the narrator asked for their website."
+      ],
+      "near_miss_distinctions": [
+        "The relation does not indicate that a website was provided."
+      ],
+      "evidence_context_ids": [
+        "edge:913cc5476a655406b9395c2ad8248637"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::followed by narrator’s website request::Event>Event"
+    },
+    {
+      "definition_id": "d56",
+      "semantic_class": "relation_predicate",
+      "raw_label": "followed by nonreceipt of case and service information",
+      "definition": "Orders the narrator's agreement to terms before the reported failure to receive a case number, service description, or process information. Source: agreement event; target: nonreceipt event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The narrator agreed to the terms but did not receive a case number or service information."
+      ],
+      "near_miss_distinctions": [
+        "Reports nonreceipt after agreement, not a refusal to provide information."
+      ],
+      "evidence_context_ids": [
+        "edge:1c28ddbedb44520c80de0622ae6af3ab"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::followed by nonreceipt of case and service information::Event>Event"
+    },
+    {
+      "definition_id": "d57",
+      "semantic_class": "relation_predicate",
+      "raw_label": "followed by payment question",
+      "definition": "Orders the narrator's denial of the alleged loan and vehicle ownership before the caller asks when payments would start. Source: denial event; target: payment question.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "After the narrator denied owing a loan or owning a Ford Focus, the caller asked when payment would start."
+      ],
+      "near_miss_distinctions": [
+        "The question is not evidence that the narrator made a payment."
+      ],
+      "evidence_context_ids": [
+        "edge:1dd19ecaf5995994b1cdf2836606146d"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::followed by payment question::Event>Event"
+    },
+    {
+      "definition_id": "d58",
+      "semantic_class": "relation_predicate",
+      "raw_label": "followed by payment-route discovery",
+      "definition": "Orders the narrator's provision of an order number before discovering that the website lacked a payment option and payment was routed through Zelle. Source: order-number event; target: payment-route discovery.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "After providing the order number, the narrator says the website had no payment option."
+      ],
+      "near_miss_distinctions": [
+        "The excerpt supports a subsequent discovery but gives limited detail about the Zelle route."
+      ],
+      "evidence_context_ids": [
+        "edge:836851b490865e3392ebe84dc9c18027"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::followed by payment-route discovery::Event>Event"
+    },
+    {
+      "definition_id": "d59",
+      "semantic_class": "relation_predicate",
+      "raw_label": "followed by photo-and-send instruction",
+      "definition": "Orders the instruction to purchase a card before the instruction to photograph and send it. Source: card-purchase instruction; target: photo-and-send instruction.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The narrator is instructed to purchase another card and take a picture and send it."
+      ],
+      "near_miss_distinctions": [
+        "The relation is between instructions, not completed purchase or transmission."
+      ],
+      "evidence_context_ids": [
+        "edge:b6f86a6efb92522abf85f98c45a57f7c"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::followed by photo-and-send instruction::Event>Event"
+    },
+    {
+      "definition_id": "d60",
+      "semantic_class": "relation_predicate",
+      "raw_label": "followed by photograph instruction",
+      "definition": "Orders the instruction to buy another Google Play card before the instruction to take a picture of it. Source: purchase instruction; target: photograph instruction.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The narrator is told to buy another card and take a picture of it."
+      ],
+      "near_miss_distinctions": [
+        "This concerns a photograph instruction; it does not establish that the photo was sent."
+      ],
+      "evidence_context_ids": [
+        "edge:d9eec9fdbf425b62ae74782b56fba0ce"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::followed by photograph instruction::Event>Event"
+    },
+    {
+      "definition_id": "d61",
+      "semantic_class": "relation_predicate",
+      "raw_label": "followed by placement on hold",
+      "definition": "Orders the caller's insistence that the contact was not a scam before the narrator is placed on hold. Source: caller-insistence event; target: hold event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The caller insisted it was not a scam, and the narrator was placed on hold."
+      ],
+      "near_miss_distinctions": [
+        "The evidence does not specify who placed the narrator on hold or why."
+      ],
+      "evidence_context_ids": [
+        "edge:a8d2e2b1455a50bb977563ac63c7d665"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::followed by placement on hold::Event>Event"
+    },
+    {
+      "definition_id": "d62",
+      "semantic_class": "relation_predicate",
+      "raw_label": "followed by placing an order",
+      "definition": "Orders following a Facebook link before the narrator places an order for eight items. Source: link-following event; target: order-placement event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "“I followed the link through Facebook, ordered 8 items.”"
+      ],
+      "near_miss_distinctions": [
+        "This records sequence, not successful delivery or payment."
+      ],
+      "evidence_context_ids": [
+        "edge:11de7472928d57ef89b3283b565e4fea"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::followed by placing an order::Event>Event"
+    },
+    {
+      "definition_id": "d63",
+      "semantic_class": "relation_predicate",
+      "raw_label": "followed by promised transfer",
+      "definition": "Orders the first Google Play card request before the statement promising to wire $5,000 into the narrator's bank account. Source: card-request event; target: promised-transfer statement.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "After the card request, the narrator was told the money would be wired."
+      ],
+      "near_miss_distinctions": [
+        "The target is a promise of transfer, not a completed transfer."
+      ],
+      "evidence_context_ids": [
+        "edge:ab5a470f2ce45221b0bd91b66e66a2a7"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::followed by promised transfer::Event>Event"
+    },
+    {
+      "definition_id": "d64",
+      "semantic_class": "relation_predicate",
+      "raw_label": "followed by reading back information",
+      "definition": "Orders the caller's identity-verification request before the caller reads back information. Source: verification request; target: read-back event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "They ask the narrator to verify who they are, then read back information."
+      ],
+      "near_miss_distinctions": [
+        "The evidence does not specify what information was read back or whether it was correct."
+      ],
+      "evidence_context_ids": [
+        "edge:5b3a2e00f1ed5c4db9150bda9029f535"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::followed by reading back information::Event>Event"
+    },
+    {
+      "definition_id": "d65",
+      "semantic_class": "relation_predicate",
+      "raw_label": "followed by reply",
+      "definition": "Connects attempted customer-service emails with a reply reportedly received at the email address. Source: attempted-email event; target: reply event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Women tried to email customer service and received a reply."
+      ],
+      "near_miss_distinctions": [
+        "The wording does not establish the exact timing or which message received the reply."
+      ],
+      "evidence_context_ids": [
+        "edge:d50240591c605824a1647516bc275d31"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::followed by reply::Event>Event"
+    },
+    {
+      "definition_id": "d66",
+      "semantic_class": "relation_predicate",
+      "raw_label": "followed by report of no refund",
+      "definition": "Orders the narrator's decision to cut losses before the report that the providers will not refund the money. Source: decision event; target: no-refund report.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The narrator decides to cut losses; the providers will not refund the money."
+      ],
+      "near_miss_distinctions": [
+        "The relation does not indicate when the refund refusal was communicated or whether a refund was requested."
+      ],
+      "evidence_context_ids": [
+        "edge:af008f00c0c454e9a305ec5811dcca8d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::followed by report of no refund::Event>Event"
+    },
+    {
+      "definition_id": "d67",
+      "semantic_class": "relation_predicate",
+      "raw_label": "followed by request to report",
+      "definition": "Orders the instruction to deposit a check within 24 hours before the instruction to text back that it was deposited. Source: deposit instruction; target: text/report-back instruction.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "“deposit the check within 24 hours and text them back deposited.”"
+      ],
+      "near_miss_distinctions": [
+        "Here “report” is narrowly evidenced as texting deposit status, not filing a complaint."
+      ],
+      "evidence_context_ids": [
+        "edge:f057d16893e55965bc166e822ae281d6"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::followed by request to report::Event>Event"
+    },
+    {
+      "definition_id": "d68",
+      "semantic_class": "relation_predicate",
+      "raw_label": "followed by request",
+      "definition": "Orders an earlier caller statement before a subsequent request. The examples cover a credit-card request after a loan-approval claim and a Google Play card purchase request after a $300 credit statement. Source: preceding statement event; target: request event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A credit-card request follows a loan approval claim; a card-purchase request follows a $300 credit statement."
+      ],
+      "near_miss_distinctions": [
+        "The examples differ in preceding event and requested action; the label supports only a broad sequence from statement to request."
+      ],
+      "evidence_context_ids": [
+        "edge:8ffc182082505868b6bf7a0fd5f6bb21",
+        "edge:4f19aadf706555a798de1f76aec91c43"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::followed by request::Event>Event"
+    },
+    {
+      "definition_id": "d69",
+      "semantic_class": "relation_predicate",
+      "raw_label": "followed by restoration offer",
+      "definition": "Orders Jennifer's claim that a hacker was responsible before her offer to restore everything. Source: hacker-claim event; target: restoration offer.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "She insisted it was a hacker and said she could restore everything."
+      ],
+      "near_miss_distinctions": [
+        "The target is an offer, not evidence that restoration occurred."
+      ],
+      "evidence_context_ids": [
+        "edge:eb48ad4af370517ca9d921e68c1ee97a"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::followed by restoration offer::Event>Event"
+    },
+    {
+      "definition_id": "d70",
+      "semantic_class": "relation_predicate",
+      "raw_label": "followed by sending refund letter",
+      "definition": "Orders a promise to refund money by mail before Lindsey sends the refund letter by email. Source: refund-promise event; target: refund-letter-sending event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "They promised a mailed refund; she sent the refund letter by email."
+      ],
+      "near_miss_distinctions": [
+        "The letter is sent by email although the stated refund was to be by mail; the relation does not establish that money was refunded."
+      ],
+      "evidence_context_ids": [
+        "edge:946b975e3b4559baaa3c9af56a645236"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::followed by sending refund letter::Event>Event"
+    },
+    {
+      "definition_id": "d71",
+      "semantic_class": "relation_predicate",
+      "raw_label": "followed by stated follow-through",
+      "definition": "Orders the reported inability to find information in the system before the narrator states they are following through. Source: unsuccessful search event; target: narrator's stated follow-through.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "They could not find the information; the narrator says, “I'm following threw!”"
+      ],
+      "near_miss_distinctions": [
+        "The evidence reports an intention or declaration, not a specific completed follow-up action."
+      ],
+      "evidence_context_ids": [
+        "edge:544ae2b320d85aed897e16877b91da60"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::followed by stated follow-through::Event>Event"
+    },
+    {
+      "definition_id": "d72",
+      "semantic_class": "relation_predicate",
+      "raw_label": "followed by statement",
+      "definition": "Orders the callers' request for a credit card before their statement that they would put $300 on it. Source: card-request event; target: $300 statement.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Asked for a credit card, then said they would put $300 on it."
+      ],
+      "near_miss_distinctions": [
+        "The target is a statement of intended credit, not confirmation that the money was credited."
+      ],
+      "evidence_context_ids": [
+        "edge:66e69687f4fb5bdf900ec40c27bdb208"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::followed by statement::Event>Event"
+    },
+    {
+      "definition_id": "d73",
+      "semantic_class": "relation_predicate",
+      "raw_label": "followed by store link",
+      "definition": "Orders a message claiming a contest win before the sender sends a link to an online store. Source: win-claim message event; target: store-link-sending event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "They sent a contest-win message, then a link to their online store."
+      ],
+      "near_miss_distinctions": [
+        "The relation does not establish that the contest was real or that the link was opened."
+      ],
+      "evidence_context_ids": [
+        "edge:163b0cacd9915ded8a78ff905684d1e9"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::followed by store link::Event>Event"
+    },
+    {
+      "definition_id": "d74",
+      "semantic_class": "relation_predicate",
+      "raw_label": "followed by the reported non-transfer",
+      "definition": "Connects a reported money requirement with the statement that money was never transferred. Source: money-requirement event; target: reported non-transfer event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "“then money to transfer to money which was never transferred.”"
+      ],
+      "near_miss_distinctions": [
+        "The excerpt is fragmentary and does not identify the exact amount, parties, or whether the requirement itself came before the transfer failure."
+      ],
+      "evidence_context_ids": [
+        "edge:f6adecf9164b5a05a7bbfa3ab35f8086"
+      ],
+      "uncertainty": "high",
+      "context_key": "relation_predicate::followed by the reported non-transfer::Event>Event"
+    }
+  ]
+}

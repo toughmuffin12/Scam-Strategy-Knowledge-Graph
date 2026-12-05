@@ -1,0 +1,1395 @@
+{
+  "definitions": [
+    {
+      "definition_id": "semantic_role::intended_printer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "intended_printer",
+      "definition": "The entity identified as the intended actor or destination in the event of printing. The evidence only establishes a connection to printing; whether the entity is a person or device is unclear.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "all you had to do was print it out"
+      ],
+      "near_miss_distinctions": [
+        "Unlike intended_product, this label concerns printing rather than an item to be ordered or purchased."
+      ],
+      "evidence_context_ids": [
+        "edge:66eb2dd8a39b55d09b2edf349b64031c"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::intended_printer::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::intended_product::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "intended_product",
+      "definition": "An entity construed as the intended product of an event, with the sparse evidence referring to ordering or not purchasing something. The examples do not establish whether the entity is the item being ordered or a product otherwise involved.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "to order one",
+        "I did not purchase"
+      ],
+      "near_miss_distinctions": [
+        "Unlike intended_purchase_item, this label's evidence does not clearly identify the entity as the purchased item."
+      ],
+      "evidence_context_ids": [
+        "edge:77cc072c5f1b5a0fbd6c3cca3747bbbd",
+        "edge:eccd8de3487c56a7a3cdfb3f48142379"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::intended_product::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::intended_prosecutor::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "intended_prosecutor",
+      "definition": "An entity associated with an intended prosecuting or investigation role in an event. The sole excerpt names a private investigation firm but does not clarify the exact event or whether prosecution itself is involved.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a private investigation firm in India"
+      ],
+      "near_miss_distinctions": [
+        "Unlike intended_report_recipient, the label suggests an entity acting in a prosecutorial or investigative capacity, not merely receiving a report."
+      ],
+      "evidence_context_ids": [
+        "edge:ec56ef8785cf517b91b4bcd29174f123"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::intended_prosecutor::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::intended_provider::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "intended_provider",
+      "definition": "The entity intended to provide, give, or furnish something in an event; the examples include a vehicle report, a refund, and Medicare. The entity is the provider, not the recipient or the thing provided.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "were going to provide her",
+        "I provide a vehicle report",
+        "they are calling me to give me a refund",
+        "This number calls wanting to give me Medicare."
+      ],
+      "near_miss_distinctions": [
+        "Unlike intended_recipient, this is the providing side of an event; unlike intended_product, it is the provider rather than the thing provided."
+      ],
+      "evidence_context_ids": [
+        "edge:5bf141d0e20c51bc9b24cd5c4315c04f",
+        "edge:19a56eaebf87565588816a26b45a6a1c",
+        "edge:76ee557dc8285fb4afd7ed26dcf369ec",
+        "edge:44d8b366908b5069b232cf170ff00927"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::intended_provider::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::intended_purchase::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "intended_purchase",
+      "definition": "An entity connected to an intended purchase event; the evidence refers to purchasing or buying but does not make clear whether the entity is the item, buyer, or another purchase participant.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "purchase me a monkey",
+        "to buy"
+      ],
+      "near_miss_distinctions": [
+        "Unlike intended_purchase_item and intended_purchase_target, the evidence does not specify the entity's precise role as the item or target of purchase."
+      ],
+      "evidence_context_ids": [
+        "edge:1782b043dca45466a86757c0ceffcd6c",
+        "edge:51c871db9f52551992125a75acab1cdd"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::intended_purchase::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::intended_purchase_item::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "intended_purchase_item",
+      "definition": "The entity intended to be bought in a purchase event, as indicated by the reference to buying a coin.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "just to buy this coin"
+      ],
+      "near_miss_distinctions": [
+        "Unlike intended_purchaser, this is the item being bought, not the entity doing the buying."
+      ],
+      "evidence_context_ids": [
+        "edge:dc83d998336a51f781a0ed8ede8a3951"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::intended_purchase_item::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::intended_purchase_target::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "intended_purchase_target",
+      "definition": "The entity toward which an intended purchase event is directed, in the example the supplies to be purchased.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "for me to purchase supplies"
+      ],
+      "near_miss_distinctions": [
+        "The example overlaps with an item being purchased; unlike intended_purchase_item, the label calls out the entity as the target of the purchase."
+      ],
+      "evidence_context_ids": [
+        "edge:a7dc340b9a5051e2994521907be5df7a"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::intended_purchase_target::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::intended_purchaser::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "intended_purchaser",
+      "definition": "The entity intended to carry out the purchasing event, as in an entity whose purpose was to purchase work equipment.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "which was to purchase work equipment"
+      ],
+      "near_miss_distinctions": [
+        "Unlike intended_purchase_item, this is the purchaser rather than the item being purchased."
+      ],
+      "evidence_context_ids": [
+        "edge:4abd5bd2bc915d1cad5bc405d7a17d6e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::intended_purchaser::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::intended_recipient::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "intended_recipient",
+      "definition": "An entity intended to receive something or be the destination of an event. The examples include a contact address, people, a refund, money, and a visit; the exact received object or event varies.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "their contact email",
+        "without notice",
+        "Both of My Supervisors Name Larry Kramer",
+        "wanted to refund us",
+        "he would send our money back",
+        "money to donate to a certain police department",
+        "come to my house personally",
+        "the rest was for me"
+      ],
+      "near_miss_distinctions": [
+        "Unlike the more specific recipient labels, this label does not restrict what is received to an account, balance, fees, funds, information, money, or refund."
+      ],
+      "evidence_context_ids": [
+        "edge:4ab72524ad655db085f538d9f5f97930",
+        "edge:3bb11482e5fa5e7ca7b7d3004ad0b258",
+        "edge:92977e1ac0cd5e60a4f97ce1406089ec",
+        "edge:365329eb959351a1b9d63ac70fd486d9",
+        "edge:a0d91b589e785530be2b708c99322d2c",
+        "edge:d9c6f8c59b7855d6b1fe13c1394fd72a",
+        "edge:01f8905b7af85cfca88dfb2f0fe53a40",
+        "edge:03fcece80d6c5d9fb7608f9f8238db76"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::intended_recipient::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::intended_recipient_account::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "intended_recipient_account",
+      "definition": "The account or account-like entity intended to receive something in an event, including an email account or an account into which funds are deposited.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "in the new email i made for this website.",
+        "in my acct",
+        "deposited in my account"
+      ],
+      "near_miss_distinctions": [
+        "Unlike intended_recipient, this label specifically identifies an account as the destination."
+      ],
+      "evidence_context_ids": [
+        "edge:84054ac4287d5a71b446825d5c9c57b2",
+        "edge:87f57d861484540c8836e67e88517d9b",
+        "edge:07a5a534ac4950efa81422a15bfe0b83"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::intended_recipient_account::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::intended_recipient_of_balance::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "intended_recipient_of_balance",
+      "definition": "The entity intended to receive or be assigned a balance, specifically a balance said to go to an agency.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "my balance would go to the Mover's Agency"
+      ],
+      "near_miss_distinctions": [
+        "Unlike intended_recipient_of_funds, this concerns a balance rather than funds generally."
+      ],
+      "evidence_context_ids": [
+        "edge:06dd981852cc52a995e805073f351cba"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::intended_recipient_of_balance::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::intended_recipient_of_fees::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "intended_recipient_of_fees",
+      "definition": "The entity intended to receive fees in an event; the excerpt describes paying fees to receive a grant but does not identify the recipient explicitly.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I have to pay fees to receive a grant"
+      ],
+      "near_miss_distinctions": [
+        "Unlike intended_recipient_of_funds, this label is specifically about fees; the excerpt leaves the recipient's identity unclear."
+      ],
+      "evidence_context_ids": [
+        "edge:d3e12519c4c75eeba1039d7dd338e71e"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::intended_recipient_of_fees::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::intended_recipient_of_funds::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "intended_recipient_of_funds",
+      "definition": "The entity intended to receive or have funds returned to it, named in the example as Synergy Law.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "reverse the funds back to Synergy Law"
+      ],
+      "near_miss_distinctions": [
+        "Unlike intended_recipient_of_money, the evidence refers specifically to funds being reversed rather than money generally."
+      ],
+      "evidence_context_ids": [
+        "edge:8d9957343e355ba1830a84d722542757"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::intended_recipient_of_funds::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::intended_recipient_of_information::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "intended_recipient_of_information",
+      "definition": "The entity intended to receive information in an event; the excerpt identifies the recipients only as “them.”",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "GIVE THEM"
+      ],
+      "near_miss_distinctions": [
+        "Unlike intended_recipient_of_money, the transferred or communicated content is information, not money."
+      ],
+      "evidence_context_ids": [
+        "edge:1d2a0475a7c95cef8f17f168caeff81a"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::intended_recipient_of_information::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::intended_recipient_of_money::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "intended_recipient_of_money",
+      "definition": "The entity intended to receive money in an event, as in a promise to get someone their money.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "get you your money"
+      ],
+      "near_miss_distinctions": [
+        "Unlike intended_recipient_of_refund, this label is not limited to money returned as a refund."
+      ],
+      "evidence_context_ids": [
+        "edge:f842603e90bf57daa2c5b5794430c1aa"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::intended_recipient_of_money::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::intended_recipient_of_refund::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "intended_recipient_of_refund",
+      "definition": "The entity intended to receive a refund. The excerpt mentions requesting a full refund but does not explicitly identify who would receive it.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I asked for a full refund."
+      ],
+      "near_miss_distinctions": [
+        "Unlike intended_refund_recipient, this evidence frames the entity as the receiver of a requested refund, not necessarily the person who was not refunded."
+      ],
+      "evidence_context_ids": [
+        "edge:6fe882454a5051a5bf373f75cd4823a0"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::intended_recipient_of_refund::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::intended_recipients::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "intended_recipients",
+      "definition": "One or more entities intended to receive, be contacted, or otherwise participate as destinations in an event. The examples include a company, two people, and people to be called; they do not establish one narrower kind of receipt.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "We've contracted this company every week",
+        "2 people",
+        "call them and let them know"
+      ],
+      "near_miss_distinctions": [
+        "Unlike intended_recipient, the plural label may denote multiple recipients; unlike intended_targets, these examples frame the entities as recipients or contact destinations."
+      ],
+      "evidence_context_ids": [
+        "edge:56bf322e92fa5b36a666d00320b77ce1",
+        "edge:021b52d3c9b85cfa859eb5ed4994f2fc",
+        "edge:86a1c9a5238a54b6bdcf4f50f84c6044",
+        "edge:c215a5d0c7f55ac59a81d13e46dbff0f"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::intended_recipients::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::intended_redeemer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "intended_redeemer",
+      "definition": "The entity intended to redeem money in an event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "so they could redeem the money"
+      ],
+      "near_miss_distinctions": [
+        "Unlike intended_recipient_of_money, this entity is to redeem the money rather than simply receive it."
+      ],
+      "evidence_context_ids": [
+        "edge:9d6c942866ae5deea615a7d16df8b742"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::intended_redeemer::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::intended_refund_recipient::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "intended_refund_recipient",
+      "definition": "The entity intended to receive a refund; the excerpt says that the entity was never refunded but does not identify it directly.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "was never refunded"
+      ],
+      "near_miss_distinctions": [
+        "Unlike intended_refunder, this is the party receiving the refund, not the party issuing it."
+      ],
+      "evidence_context_ids": [
+        "edge:96973867fc5052259251a245c9505ff4"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::intended_refund_recipient::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::intended_refunder::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "intended_refunder",
+      "definition": "The entity intended to issue a refund to another participant, as in an entity that wanted to refund “us.”",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "wanted to refund us"
+      ],
+      "near_miss_distinctions": [
+        "Unlike intended_refund_recipient, this is the entity giving the refund rather than receiving it."
+      ],
+      "evidence_context_ids": [
+        "edge:d26062ee9e6d5bc78bb55eca8be15c6e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::intended_refunder::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::intended_registrant::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "intended_registrant",
+      "definition": "An entity intended to register in an event; the sole excerpt (“having me”) does not clearly establish registration or the entity's exact role.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "having me"
+      ],
+      "near_miss_distinctions": [
+        "The evidence is too limited to distinguish this role reliably from a general participant in an event."
+      ],
+      "evidence_context_ids": [
+        "edge:5518840cdcf6545285654cb7ba1da92d"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::intended_registrant::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::intended_reimbursement_recipient::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "intended_reimbursement_recipient",
+      "definition": "The entity intended to receive reimbursement; the excerpt refers to reimbursement but does not clearly state who receives it.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "will be reimburse"
+      ],
+      "near_miss_distinctions": [
+        "Unlike intended_refund_recipient, the label specifies reimbursement rather than a refund, though the available excerpt does not clarify the distinction in the event."
+      ],
+      "evidence_context_ids": [
+        "edge:6965942494805290b44b94242379b0ce"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::intended_reimbursement_recipient::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::intended_report_recipient::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "intended_report_recipient",
+      "definition": "The entity intended to receive a report, identified in the excerpt as the FBI.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the fbi"
+      ],
+      "near_miss_distinctions": [
+        "Unlike intended_reporter, this is the destination receiving a report, not the entity making it."
+      ],
+      "evidence_context_ids": [
+        "edge:ec814618e0b15d1eb41b7d36549d6897"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::intended_report_recipient::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::intended_reporter::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "intended_reporter",
+      "definition": "The entity intended to make or send a report in an event. The examples include first-person entities saying they would send or make a report.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "i would send",
+        "I will report",
+        "I will be reporting"
+      ],
+      "near_miss_distinctions": [
+        "Unlike intended_report_recipient, this is the reporting side rather than the receiving destination."
+      ],
+      "evidence_context_ids": [
+        "edge:58b97548147f515781a2f229807fd785",
+        "edge:102bd22b97a55830b2f521068a2fbbf9",
+        "edge:e85179dcc6d55945bdf1f637cba5d418"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::intended_reporter::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::intended_requester::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "intended_requester",
+      "definition": "The entity intended to make a request in an event; the excerpt refers to someone who “would have asked” but does not provide further detail.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "he would have asked"
+      ],
+      "near_miss_distinctions": [
+        "Unlike intended_recipient, this entity is the one making the request rather than receiving its result."
+      ],
+      "evidence_context_ids": [
+        "edge:1e916e45d1635252b624d8ee9c202fb1"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::intended_requester::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::intended_return_address::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "intended_return_address",
+      "definition": "The address intended as the destination for a return-related event, given as a specific mailing address.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "to the address: Berrylook 20515 Walnut, CA 91789"
+      ],
+      "near_miss_distinctions": [
+        "Unlike intended_recipient, this label specifies a return address rather than a recipient entity in general."
+      ],
+      "evidence_context_ids": [
+        "edge:195d5e0ca6ac59d1b88fb8be245cdb45"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::intended_return_address::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::intended_seller::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "intended_seller",
+      "definition": "The entity intended to sell something in an event, with the excerpt describing an entity wanting to sell to another participant.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "wanting to sell me"
+      ],
+      "near_miss_distinctions": [
+        "Unlike intended_purchaser, this is the seller rather than the buyer."
+      ],
+      "evidence_context_ids": [
+        "edge:d03a6b836ea0529585e62630cc2c36d9"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::intended_seller::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::intended_sender::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "intended_sender",
+      "definition": "The entity intended to send or transmit something, including a letter, agreement, shipping information, money, an email, or a puppy. One excerpt instead mentions contacting an entity, so the precise scope varies across cases.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I decided to contact",
+        "they want to send her",
+        "send back your signed agreement",
+        "so I could send a letter",
+        "shipping information would be sent soon",
+        "Moneygram 2 people",
+        "I've my husband planning to email you.",
+        "don’t send the puppy"
+      ],
+      "near_miss_distinctions": [
+        "Unlike intended_recipient, this label identifies the sending side; the excerpts do not consistently specify the transmitted object or whether contact itself is included."
+      ],
+      "evidence_context_ids": [
+        "edge:feed3db4d3f15a78bba8e6db78c5f213",
+        "edge:917544648f7b57848e439fe7725d5649",
+        "edge:f570266ca93b576290e1c8c13145bb23",
+        "edge:1b591adb42de5ef3b215aa63e7209248",
+        "edge:8cdad3dfdbe75b0fad717324022def00",
+        "edge:8b83684b6ec85d0b94f122e65458e982",
+        "edge:0024a89560b35136b713c45469fc5410",
+        "edge:2a66c37f280f5d258b1633e9af66c0c2"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::intended_sender::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::intended_signer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "intended_signer",
+      "definition": "The entity intended to sign a document in an event, identified in the excerpt as “you.”",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "signed by you only"
+      ],
+      "near_miss_distinctions": [
+        "Unlike intended_sender, this role concerns signing the agreement rather than sending it."
+      ],
+      "evidence_context_ids": [
+        "edge:7abc6aa8fc8b578c856be7a5c1ce24a5"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::intended_signer::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::intended_speaker::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "intended_speaker",
+      "definition": "The entity intended to speak or ask something in an event; the evidence only says “before I could ask.”",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "before I could ask"
+      ],
+      "near_miss_distinctions": [
+        "Unlike intended_listener or intended_recipient, this is the speaking or asking participant, although the excerpt does not establish the precise speech event."
+      ],
+      "evidence_context_ids": [
+        "edge:703fdef50e585fc496a9568b0be9f6e1"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::intended_speaker::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::intended_subject::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "intended_subject",
+      "definition": "An entity associated as the subject of the event; the only excerpt concerns a number calling to offer Medicare and does not clarify whether the entity is the caller, topic, or subject matter.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "This number calls wanting to give me Medicare."
+      ],
+      "near_miss_distinctions": [
+        "The evidence is insufficient to distinguish this label from intended_provider or intended_actor in this particular context."
+      ],
+      "evidence_context_ids": [
+        "edge:e36ae1e86a115f3da12a4eaaaa0459f7"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::intended_subject::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::intended_talker::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "intended_talker",
+      "definition": "The entity intended to talk in an event, as indicated by an entity that could talk.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "so he could talk"
+      ],
+      "near_miss_distinctions": [
+        "Unlike intended_speaker, the excerpt does not specify a particular utterance or ask; it only refers to talking."
+      ],
+      "evidence_context_ids": [
+        "edge:04c042b7438e551b8e26a3ccf920a968"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::intended_talker::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::intended_target::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "intended_target",
+      "definition": "The entity an event is intended to reach or affect. The examples include a company people try to reach and a victim someone tries to reach.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "customers trying to reach a company called \"Sunnyside Bikini\"",
+        "to reach the victim"
+      ],
+      "near_miss_distinctions": [
+        "Unlike intended_recipient, this label is broader: the entity may be the target of an attempt to reach it, without evidence that it receives anything."
+      ],
+      "evidence_context_ids": [
+        "edge:30ddc37a8ee65844bc24f77a2ecc50b9",
+        "edge:7c0e76ba0eef542cb3ffc40d519566bd"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::intended_target::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::intended_target_number::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "intended_target_number",
+      "definition": "A number intended as the contact target for an event, specifically a callback telephone number.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "call back at 888-489-1748"
+      ],
+      "near_miss_distinctions": [
+        "Unlike intended_target, this label specifically identifies a number used to direct a call."
+      ],
+      "evidence_context_ids": [
+        "edge:852ea647b8075e21bf25e4b2a61f6034"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::intended_target_number::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::intended_targets::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "intended_targets",
+      "definition": "One or more entities an event is directed toward or seeks to affect. The excerpts mention businesses and people whose access is sought; the precise target relation varies.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "out of businesses everywhere",
+        "get people to give them access"
+      ],
+      "near_miss_distinctions": [
+        "Unlike intended_recipient, the entities need not be recipients; they may instead be targets of an action or attempt."
+      ],
+      "evidence_context_ids": [
+        "edge:d67cf3a845715b63acf7a5f5e5b00190",
+        "edge:fb47aa277b8a59178125a0d8debac38d"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::intended_targets::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::intended_to_help_sell_products_for::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "intended_to_help_sell_products_for",
+      "definition": "An entity for whose benefit an event is intended to help sell products, here eBay and Amazon.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "to help ebay",
+        "and amazon to sell there products faster."
+      ],
+      "near_miss_distinctions": [
+        "Unlike intended_seller, the entity is identified as the party being helped to sell, not necessarily the actor directly selling."
+      ],
+      "evidence_context_ids": [
+        "edge:0c04c7a06e2f591e8b31ea08c1b758ec",
+        "edge:52b5f1836f095171944df6dcd2aff93e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::intended_to_help_sell_products_for::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::intended_trade::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "intended_trade",
+      "definition": "An entity associated with an intended trade or exchange event; the excerpt mentions looking for subcontractors and painters but does not specify the trade transaction or the entity's role within it.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "looks for subcontractors painters"
+      ],
+      "near_miss_distinctions": [
+        "The excerpt does not establish whether the entity is a buyer, seller, or other trade participant."
+      ],
+      "evidence_context_ids": [
+        "edge:f61421ca50025acd91d1341729605e3a"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::intended_trade::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::intended_transfer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "intended_transfer",
+      "definition": "The entity intended to be involved as the transfer destination or recipient; the excerpt describes sending money to “them” but does not disambiguate the entity's exact role.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "send them money"
+      ],
+      "near_miss_distinctions": [
+        "Unlike intended_recipient_of_money, this label focuses on the transfer event and does not specifically name a recipient of money beyond the example."
+      ],
+      "evidence_context_ids": [
+        "edge:dee07a12c0845958998cc6ec5eedf4f6"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::intended_transfer::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::intended_traveler::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "intended_traveler",
+      "definition": "The entity intended to travel or go somewhere in an event; the excerpt says that someone was wanted to go.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "wanted me to go"
+      ],
+      "near_miss_distinctions": [
+        "Unlike intended_visitor, the excerpt establishes going but not specifically visiting a destination."
+      ],
+      "evidence_context_ids": [
+        "edge:1465d9d50c4c5d7da7085609198162de"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::intended_traveler::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::intended_updater::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "intended_updater",
+      "definition": "The entity intended to perform an update in an event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "will update"
+      ],
+      "near_miss_distinctions": [
+        "Unlike intended_user, this label concerns the entity performing an update, not an entity using something."
+      ],
+      "evidence_context_ids": [
+        "edge:cc0c210484b2573db2bcc192850ec664"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::intended_updater::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::intended_user::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "intended_user",
+      "definition": "The entity intended to use something in an event, as in a person who was wanted to use an unspecified object or service.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "wanted me to use"
+      ],
+      "near_miss_distinctions": [
+        "Unlike intended_users, the singular label is evidenced for one user; the example does not identify the thing used."
+      ],
+      "evidence_context_ids": [
+        "edge:53eee3e1e8735c448b1a19b0da0d5a0b"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::intended_user::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::intended_users::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "intended_users",
+      "definition": "The entities intended to use an event's product or service; the excerpt describes something for “us” to use to track hours.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "for us to keep track of our hours"
+      ],
+      "near_miss_distinctions": [
+        "Unlike intended_user, this plural label applies to multiple users; unlike intended_recipient, it identifies users rather than recipients."
+      ],
+      "evidence_context_ids": [
+        "edge:50ad38f6b6ed522b9148278106e45643"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::intended_users::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::intended_visitor::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "intended_visitor",
+      "definition": "The entity intended to visit a place or inspect something in person. The examples refer to coming to look at an item and instructions to visit a website.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I'd like to come look at it.",
+        "instructions to visit www.osha.gov"
+      ],
+      "near_miss_distinctions": [
+        "Unlike intended_traveler, this label is evidenced for going to a place or site for a visit or inspection."
+      ],
+      "evidence_context_ids": [
+        "edge:f355bc4de7485d28a55bee901f507cc7",
+        "edge:47f4496b24ff5cdabd3479f695669405"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::intended_visitor::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::intended_warned_audience::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "intended_warned_audience",
+      "definition": "The entity or audience intended to be warned in an event, described as “others.”",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "to warn others"
+      ],
+      "near_miss_distinctions": [
+        "Unlike intended_recipient_of_information, this label identifies the audience of a warning rather than a generic recipient of information."
+      ],
+      "evidence_context_ids": [
+        "edge:ef0ba690b534586fb38e001ca22a6fe7"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::intended_warned_audience::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::intended_worker::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "intended_worker",
+      "definition": "The entity intended to perform work in an event, as in someone wanted to cut grass.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "wanted me to cut grass"
+      ],
+      "near_miss_distinctions": [
+        "Unlike intended_workers, this is evidenced for one worker; unlike intended_purchaser, the role is performing work rather than purchasing."
+      ],
+      "evidence_context_ids": [
+        "edge:24dde1db4ec2530fa1d5519c4e13914f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::intended_worker::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::intended_workers::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "intended_workers",
+      "definition": "The entities intended to work in an event; the excerpts refer to “we” and to how much they were going to get paid, suggesting workers whose pay is discussed.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "how much we were going to get pay"
+      ],
+      "near_miss_distinctions": [
+        "Unlike intended_worker, this plural label concerns multiple workers; the excerpts do not identify them individually."
+      ],
+      "evidence_context_ids": [
+        "edge:d7e4f469f6215b079892fb6b81459e47",
+        "edge:522f5c9dc09853df825366f35ce7d408"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::intended_workers::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::intender::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "intender",
+      "definition": "The entity that forms or holds the intention associated with an event. The examples include a person deciding to place an order and someone seeking contact to become friends.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I decided to place an order",
+        "to see if someone would contact me back to be friends"
+      ],
+      "near_miss_distinctions": [
+        "Unlike intended-specific participant labels, this label identifies the entity intending an event generally rather than a particular role such as buyer or sender."
+      ],
+      "evidence_context_ids": [
+        "edge:8ac86f06fbe853e19859a47fe6d1949a",
+        "edge:b396927fae7253bfa43f19a81daf64f4"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::intender::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::intending person::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "intending person",
+      "definition": "The person holding an intention associated with an event; the example states that the person wanted to send flowers.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I wanted to send flowers"
+      ],
+      "near_miss_distinctions": [
+        "Unlike intended_sender, this label identifies the intending person generally, while the example also mentions a specific sending action."
+      ],
+      "evidence_context_ids": [
+        "edge:2496bd99f60d5a83aad57203fd14cb12"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::intending person::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::intending-person::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "intending-person",
+      "definition": "The person associated with an intention or plan in an event; the sole excerpt says “I plan” without identifying the planned action.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I plan"
+      ],
+      "near_miss_distinctions": [
+        "Keep distinct from the space-separated label intending person; the evidence is insufficient to establish whether the two spellings have different scopes."
+      ],
+      "evidence_context_ids": [
+        "edge:0cc8661e42495bbfbc00b6e21160c949"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::intending-person::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::intending_actor::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "intending_actor",
+      "definition": "The entity intended to carry out an action in an event; the excerpt says that an entity “will do so again” but gives little context for the action.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "will do so again"
+      ],
+      "near_miss_distinctions": [
+        "Unlike intending_agent, the evidence does not identify an action beyond a general prospective act."
+      ],
+      "evidence_context_ids": [
+        "edge:824ee40565825ca291b0849787524b29"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::intending_actor::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::intending_agent::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "intending_agent",
+      "definition": "The entity intending or seeking to carry out an action. Examples include entities looking to open something, planning a charge, a buyer wanting something, and entities wanting to ensure an outcome.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they were looking to open",
+        "they intend to charge $97 a month for 10 months",
+        "The buyer wanted",
+        "they wanted to make sure"
+      ],
+      "near_miss_distinctions": [
+        "Unlike intending_actor, this label is evidenced with explicit intention or goal-directed expressions; the examples do not specify one fixed event type."
+      ],
+      "evidence_context_ids": [
+        "edge:96c5933cc73e5aceba8e9682e4128ffc",
+        "edge:3dea21419eac52b2ae0bba68fbde471c",
+        "edge:897a3ede618a53168108562685e08275",
+        "edge:b64d3091e16f59fe8e10ae52c9f46c10"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::intending_agent::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::intending_applicant::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "intending_applicant",
+      "definition": "The entity intending to apply in an event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I want to apply"
+      ],
+      "near_miss_distinctions": [
+        "Unlike intending_agent generally, this label specifies an applicant role."
+      ],
+      "evidence_context_ids": [
+        "edge:c8186e1bc1fc5c59bc4cbbe89b668cc1"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::intending_applicant::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::intending_buyer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "intending_buyer",
+      "definition": "The entity intending to buy or purchase something in an event, here a person wanting to purchase a truck.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "wanting to purchase my truck"
+      ],
+      "near_miss_distinctions": [
+        "Unlike intended_purchase_item, this is the buyer rather than the item being purchased."
+      ],
+      "evidence_context_ids": [
+        "edge:6f177abb35815abbbbe1fdbd39ae416b"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::intending_buyer::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::intending_customer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "intending_customer",
+      "definition": "An entity identified as a customer in relation to an intended event; the excerpt only says the entity will dispute something and does not establish the customer role directly.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "will dispute"
+      ],
+      "near_miss_distinctions": [
+        "The excerpt does not distinguish this label reliably from a general intending participant."
+      ],
+      "evidence_context_ids": [
+        "edge:e69ad4260c8f54bd8fd4ec553ab53dc1"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::intending_customer::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::intending_participant::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "intending_participant",
+      "definition": "An entity intending to participate in an event; the excerpt mentions vendors looking to sell or inform but does not specify a single participation role.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "vendors looking to sell or inform"
+      ],
+      "near_miss_distinctions": [
+        "Unlike intending_buyer or intending_seller, this label does not select one particular transaction role."
+      ],
+      "evidence_context_ids": [
+        "edge:97a306493fd753e698c6337d9c4d0c39"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::intending_participant::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::intending_party::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "intending_party",
+      "definition": "An entity or party intending to take part in or bring about an event; examples say the party wanted to prevent something or use something.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "wanted to try to prevent",
+        "they wanted to use"
+      ],
+      "near_miss_distinctions": [
+        "Unlike intending_participant, this label is evidenced with a party's stated goal, not merely participation."
+      ],
+      "evidence_context_ids": [
+        "edge:c048d722c7e25b86a1691283785bfd6e",
+        "edge:70127c2b7854542b873283e7db74f8a7"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::intending_party::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::intending_person::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "intending_person",
+      "definition": "A person intending or planning an action in an event. The examples cover seeking removal, trying to recover money, avoiding a charge, making a complaint, looking something up, and reviewing records.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "to remove them",
+        "to try to get money back",
+        "I would not be charged",
+        "I wanted to turn this into the Better Business Bureau",
+        "i better look them up",
+        "I'd be going back through my old bank statements and emails"
+      ],
+      "near_miss_distinctions": [
+        "Unlike intending_agent, this label explicitly identifies the participant as a person, but the examples span several kinds of intended action."
+      ],
+      "evidence_context_ids": [
+        "edge:b0f6e380a9605d76b86eb4017659be5d",
+        "edge:383f2c6188a35a8ea4bd7592ca55a835",
+        "edge:8dce384d232b5774aee83796f35baa1a",
+        "edge:f211389d05bd54beb7aad98810150efc",
+        "edge:47a53a183de25e4daa407a5a9096a7b5",
+        "edge:031cdb7e1787592ba42bdd5176b3ef1f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::intending_person::Event>Entity"
+    }
+  ]
+}

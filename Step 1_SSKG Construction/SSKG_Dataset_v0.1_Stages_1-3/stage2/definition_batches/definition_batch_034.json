@@ -1,0 +1,1006 @@
+{
+  "definitions": [
+    {
+      "definition_id": "event_type::email_receipt::",
+      "semantic_class": "event_type",
+      "raw_label": "email_receipt",
+      "definition": "An occurrence in which a person reports receiving an email or identifies a message as one they received. The sender, content, and purpose may be specified or left unstated; the label does not imply that the message was read or acted upon.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“Below is the last email I received from Jessica Wilson”",
+        "“I received an email showing the wrong departure and return dates”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike email_sending or email_sent, this concerns the recipient’s receipt, not transmission by a sender.",
+        "Unlike email_reply, receipt alone does not indicate that the message responds to an earlier communication."
+      ],
+      "evidence_context_ids": [
+        "event:a156056c8a9a5bffada593eb0a299f77",
+        "event:b771dd96b4ae551e9256dceab9a68c46",
+        "event:7e10cfd086fe50fcb7a6296202ceb962",
+        "event:44010bedf6295030a0776380302f229b",
+        "event:b605c60ddc10523e8c58700d30e1c0bf",
+        "event:474ca11c38a954d6a872bdaea71a3da3",
+        "event:c637d4348c84504a9b3ed77bd55ce50e",
+        "event:a197f5a450c85debab9a6053999bd2ef"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::email_receipt::"
+    },
+    {
+      "definition_id": "event_type::email_received::",
+      "semantic_class": "event_type",
+      "raw_label": "email_received",
+      "definition": "An occurrence described as a person receiving an email. The email may concern a job, order, or other matter, and may include attachments or be bounced; the label itself does not establish the email’s legitimacy or that it was successfully read.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“I received an email from Ally Baker about a job”",
+        "“immediately received a bounced email”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike email_sending and email_sent, this is from the recipient’s perspective.",
+        "Unlike email_reply, it does not necessarily identify the message as a response to an earlier message."
+      ],
+      "evidence_context_ids": [
+        "event:4d3e2082a0525a79bfd5d8c3fa13e5f1",
+        "event:3335baaab3505f69bf8b9be8525c7f3a",
+        "event:84fdf6e0f9d5528c90c63a892f31762c",
+        "event:38da2f9b7bf45d7e8a341b1055e9ea8c",
+        "event:75499106adc355778fa27d4c03091973",
+        "event:654fa96b2607591f8a3ac4239d300d4c",
+        "event:a8766af16b0158508ed0fc3e610f8de6",
+        "event:ff0f457f51d254a3be0a3f4c9c6cf639"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::email_received::"
+    },
+    {
+      "definition_id": "event_type::email_reply::",
+      "semantic_class": "event_type",
+      "raw_label": "email_reply",
+      "definition": "A communication or attempted communication described as a reply to an earlier email or inquiry. Most instances concern a received response from another party; one instance only says the narrator tried to respond, without establishing that a reply was sent. Do not assume successful delivery in that case.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“Alex replied”",
+        "“Within 24 hours they replied saying a ticket was created”",
+        "“I did try to respond to the email”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike email_response, this label specifically foregrounds a reply relation to prior communication, though the instances overlap in ordinary usage.",
+        "Unlike email_received, a reply is characterized by its responding function, not merely receipt."
+      ],
+      "evidence_context_ids": [
+        "event:f670b238299854e88f97bbc62e7830aa",
+        "event:b3b28a15fb47506f952c80010d065f8e",
+        "event:3932ff494ec55347981c7ee452d7e256",
+        "event:20583b8731b6521db6e70203f3abf912",
+        "event:067bdd2d710a5b73b84f7472bb272457",
+        "event:27280b5fdb22576fb2b6e11c71abb8d7",
+        "event:e322bdedd63e5b569be0809b56975ef0",
+        "event:795eab31565254d3bb037bd7e443bcfd"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::email_reply::"
+    },
+    {
+      "definition_id": "event_type::email_request::",
+      "semantic_class": "event_type",
+      "raw_label": "email_request",
+      "definition": "An email communication, or response described as an email communication, in which a party asks for something or requests information. The observed requests include cancellation, shipping and tracking information, and bank statements; the label does not determine whether the request was granted.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“I emailed them asking … to cancel my order”",
+        "“asking for the shipping information and the tracking number”",
+        "“asking me for bank statements”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike email_sending, this foregrounds the request content rather than the act of transmission alone.",
+        "Unlike email_reply, a request need not be a reply; one example is a request made in a seller’s response."
+      ],
+      "evidence_context_ids": [
+        "event:4172279872ac5f41ac4e90772c600841",
+        "event:4d2291ab84d3550aa4bed65e7a58229c",
+        "event:21a3b729214255e3bd6d827088aa81ae"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::email_request::"
+    },
+    {
+      "definition_id": "event_type::email_response::",
+      "semantic_class": "event_type",
+      "raw_label": "email_response",
+      "definition": "A response communicated by email or described as a response to prior contact, inquiry, or email. The observed usage includes both a narrator replying and another party replying, as well as response content reported without an explicit transmission detail.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“After they contacted me via email, I responded”",
+        "“Their response was orders are still backlogged”",
+        "“A Margherita Nigi answered my email”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike email_received, this label foregrounds a response to earlier communication, although some instances only establish receipt of that response.",
+        "Unlike email_reply, the observed use is broader and includes responding without an explicit email being identified as the reply itself."
+      ],
+      "evidence_context_ids": [
+        "event:776f4e729fcf5ca28752e588f060388f",
+        "event:06bc244ed5dc5e96bb7fc02104786f62",
+        "event:95ff8a4acb4d5d9b8f0d4e599cef2595",
+        "event:7a7cd0d5ef2f52e4ad6440bc1320c145",
+        "event:b210895245f255b48227ba4051660cf1",
+        "event:90eb1bbbee97564bb671b724f8e170c3",
+        "event:7967aec54de851bebcf7f7be74c070b4",
+        "event:f43b4ef39bcc521085ed13de3d741cc2"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::email_response::"
+    },
+    {
+      "definition_id": "event_type::email_sender_identity::",
+      "semantic_class": "event_type",
+      "raw_label": "email_sender_identity",
+      "definition": "A claim identifying or disputing the identity or source of an email sender. The sole instance says a confirmation email was not from a named source; it does not establish who actually sent it.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“The email wasn’t even from dysondis”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike email_received, this concerns attribution of the sender rather than receipt.",
+        "Unlike a confirmed sender identification, the observed instance is a negative claim and leaves the actual sender unknown."
+      ],
+      "evidence_context_ids": [
+        "event:150059abb2b35b9c91b1db26b86e200d"
+      ],
+      "uncertainty": "high",
+      "context_key": "event_type::email_sender_identity::"
+    },
+    {
+      "definition_id": "event_type::email_sending::",
+      "semantic_class": "event_type",
+      "raw_label": "email_sending",
+      "definition": "An occurrence in which one or more senders transmit emails. The observed instances include a narrator sending multiple emails and other people sending emails to the narrator; the direction depends on the surrounding narrative.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“I sent multiple emails”",
+        "“They sent me emails saying that I owed a debt”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike email_received, this foregrounds transmission by the sender rather than receipt by the addressee.",
+        "Unlike email_request, it does not require any particular message purpose or content."
+      ],
+      "evidence_context_ids": [
+        "event:ad3ff4010b2559b68d3d05862bccf76d",
+        "event:c119358a1e5d509699116b5606374693"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::email_sending::"
+    },
+    {
+      "definition_id": "event_type::email_sent::",
+      "semantic_class": "event_type",
+      "raw_label": "email_sent",
+      "definition": "An occurrence described as an email being sent, either with an identified sender or in passive wording that leaves the sender unclear. The instances include emails sent to the narrator and emails sent by the narrator; the label alone does not fix direction.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“They also sent me an email about the $900”",
+        "“I emailed the address”",
+        "“That email was sent on 12/29/18”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike email_received, it describes transmission rather than receipt.",
+        "Unlike email_sending, which explicitly includes sending activity and multiple emails in one instance, this usage can refer to a single email and can leave the sender unstated."
+      ],
+      "evidence_context_ids": [
+        "event:6c3ab8105e215275961d7d43b427143f",
+        "event:33128a9420845893a51cc4e3c99d40fe",
+        "event:4b4ee494a7d15742908d3e99cdf66b21",
+        "event:fe9f9731f7445970a341d57a33ca1fd1"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::email_sent::"
+    },
+    {
+      "definition_id": "event_type::email_service::",
+      "semantic_class": "event_type",
+      "raw_label": "email_service",
+      "definition": "An occurrence in which the narrator emails an address described as the service email address. The message’s content, recipient identity beyond that address, and outcome are not specified.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“I emailed the service email a week ago”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike email_to_postal_service, the observed recipient is identified only as a service email address, not the postal service.",
+        "Unlike email_request, the message’s purpose is not given."
+      ],
+      "evidence_context_ids": [
+        "event:0b2bc9de11265e2c9c03908e7fa72257"
+      ],
+      "uncertainty": "high",
+      "context_key": "event_type::email_service::"
+    },
+    {
+      "definition_id": "event_type::email_to_postal_service::",
+      "semantic_class": "event_type",
+      "raw_label": "email_to_postal_service",
+      "definition": "An occurrence in which the narrator emails the postal service, after receiving a letter in the observed context. The message content and outcome are not specified.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“I emailed the postal service”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike email_service, the recipient is explicitly the postal service rather than an unspecified service email address.",
+        "Unlike email_request, no particular request or message content is stated."
+      ],
+      "evidence_context_ids": [
+        "event:bbc6d0eded1056fd8f2f4bbf6acd7288"
+      ],
+      "uncertainty": "high",
+      "context_key": "event_type::email_to_postal_service::"
+    },
+    {
+      "definition_id": "event_type::email_validity::",
+      "semantic_class": "event_type",
+      "raw_label": "email_validity",
+      "definition": "A report or assertion that an email address or email is invalid. The sole example does not clarify whether invalidity refers to an address, message, or another aspect of the email.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“The email was also invalid”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike email_received or email_sent, this concerns a validity judgment, not the transmission or receipt of a message.",
+        "The observed wording is too limited to distinguish an invalid address from an invalid email message."
+      ],
+      "evidence_context_ids": [
+        "event:7f30d235d0795f48a3ad8d8bc8bdb8e4"
+      ],
+      "uncertainty": "high",
+      "context_key": "event_type::email_validity::"
+    },
+    {
+      "definition_id": "event_type::emailing::",
+      "semantic_class": "event_type",
+      "raw_label": "emailing",
+      "definition": "The activity of sending emails to a shop or company. The examples mention emails sent by a customer and do not specify the content of every message.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“they won’t reply to my emails”",
+        "“every email you send them”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike email_received, this describes the sender’s activity.",
+        "Unlike email_request, it does not require the emails to make a request, even if the wider context may involve one."
+      ],
+      "evidence_context_ids": [
+        "event:6964d5e16a9c582c861d03e06f31f16d",
+        "event:b283056d85ee5be385bddd6d15c7c41e"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::emailing::"
+    },
+    {
+      "definition_id": "event_type::embarrassment::",
+      "semantic_class": "event_type",
+      "raw_label": "embarrassment",
+      "definition": "A person’s expressed feeling of embarrassment about having accepted work from people who approached them. The instance reports the emotion, not an external event or consequence.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“I’m embarrassed to say that I did”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike the broader emotional labels, this specifically identifies embarrassment.",
+        "The statement conveys embarrassment about an action; it does not itself establish that the action was harmful or improper."
+      ],
+      "evidence_context_ids": [
+        "event:19ead8e2649c51e0939041435bfe5872"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::embarrassment::"
+    },
+    {
+      "definition_id": "event_type::emotion::",
+      "semantic_class": "event_type",
+      "raw_label": "emotion",
+      "definition": "A reported feeling directed toward another person; the observed instance is feeling sorry for someone during a period of work. The label is broad, and the example does not establish a more specific emotional category beyond sympathy or pity.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“I felt sorry for him”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike emotional_state, the observed instance is phrased as a feeling toward another person rather than a general state.",
+        "Unlike embarrassment, the instance does not identify self-consciousness about one’s own action."
+      ],
+      "evidence_context_ids": [
+        "event:5a8e8e486b2d5bbe8af12f137214aa5b"
+      ],
+      "uncertainty": "high",
+      "context_key": "event_type::emotion::"
+    },
+    {
+      "definition_id": "event_type::emotional state::",
+      "semantic_class": "event_type",
+      "raw_label": "emotional state",
+      "definition": "A person’s reported state of being upset about an incident. The evidence supports upset as the state but does not specify its duration, intensity beyond “very,” or other emotions.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“I’m very upset”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike emotional_and_evaluative_state, this instance reports an emotion without explicitly evaluating the situation as invasive or frustrating.",
+        "Unlike emotional_distress, the example is a direct statement of a current emotional state."
+      ],
+      "evidence_context_ids": [
+        "event:180a8700efc650e49a7802c0203a5fff"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::emotional state::"
+    },
+    {
+      "definition_id": "event_type::emotional_and_evaluative_state::",
+      "semantic_class": "event_type",
+      "raw_label": "emotional_and_evaluative_state",
+      "definition": "A combined negative emotional and evaluative characterization of dealing with an experience: it is described as invasive and frustrating. The wording characterizes the situation as well as the speaker’s response to it.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“It’s extremely invasive and frustrating to deal with”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a purely emotional state, the observed wording also evaluates the experience as invasive.",
+        "Unlike emotional_distress, it does not simply state that the experience caused upset."
+      ],
+      "evidence_context_ids": [
+        "event:10c3e0d52c8a5e71b88438704a5cf51a"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::emotional_and_evaluative_state::"
+    },
+    {
+      "definition_id": "event_type::emotional_distress::",
+      "semantic_class": "event_type",
+      "raw_label": "emotional_distress",
+      "definition": "A report that an experience has caused or involved substantial upset. The instance does not specify the particular emotional symptoms or a diagnosis.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“The experience has been so upsetting”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike emotional state, this wording frames upset as a consequence or quality of an experience.",
+        "Unlike emotional_and_evaluative_state, it does not add an explicit judgment such as invasive or frustrating."
+      ],
+      "evidence_context_ids": [
+        "event:b603794de3a159a9b6f8f9d42f1dadd0"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::emotional_distress::"
+    },
+    {
+      "definition_id": "event_type::emotional_state::",
+      "semantic_class": "event_type",
+      "raw_label": "emotional_state",
+      "definition": "A person’s or, in one instance, another party’s reported emotion or affective condition. The examples span excitement, upset, anger, a bad feeling, fear, disappointment, and annoyance; this label therefore covers varied states and does not imply a single valence or intensity.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“I was excited”",
+        "“I was furious”",
+        "“I got a bad feeling”",
+        "“Very disappointed”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike embarrassment, the examples are not limited to self-conscious discomfort about one’s own action.",
+        "Unlike emotional_distress, the label includes positive or anticipatory feelings as well as negative ones.",
+        "One instance attributes upset to a seller, so the experiencer need not be the narrator."
+      ],
+      "evidence_context_ids": [
+        "event:54a39c648020506f8e6935102303d313",
+        "event:10df77c915e35a52b08b66a51615f191",
+        "event:04cfb0d1f6b753d9bbe676f318b28878",
+        "event:4d123466a9f85e2096423e9a1bb5e4a4",
+        "event:f81dfeca4ee35c0b8f8f8f770850f191",
+        "event:f2222ed81d465e249dd3ddc266e726ef",
+        "event:b8829a90ce40550dae4eb8c9a77e6a28",
+        "event:14d33044000454dda8d444fbeaaa2de1"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::emotional_state::"
+    },
+    {
+      "definition_id": "event_type::employee_conduct::",
+      "semantic_class": "event_type",
+      "raw_label": "employee_conduct",
+      "definition": "A negative evaluation of employees’ conduct or manner, specifically describing employees as lousy and badly mannered in the context of service. The instance is an assessment, not a detailed account of a particular employee action.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“the most lousy and bad mannered employees ever seen”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike an employment event, this concerns a judgment of employee behavior rather than hiring or work status.",
+        "The observed usage does not specify individual employees or concrete misconduct."
+      ],
+      "evidence_context_ids": [
+        "event:e02bc194acac534c8006ebd8ab3cafa3"
+      ],
+      "uncertainty": "high",
+      "context_key": "event_type::employee_conduct::"
+    },
+    {
+      "definition_id": "event_type::employer_claim_confirmation::",
+      "semantic_class": "event_type",
+      "raw_label": "employer_claim_confirmation",
+      "definition": "An affirmation by a caller of a claim that he worked for a named employer. The observed “yes” confirms the narrator’s question or statement in the conversation; it does not independently verify the caller’s employment.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The caller “said yes” when asked whether he worked for the Internal Revenue Service."
+      ],
+      "near_miss_distinctions": [
+        "Unlike employer_identification, this is an affirmation of a proposed employer identity rather than an initial statement of who employs the speaker.",
+        "Unlike a verified employment fact, it is only a reported conversational confirmation."
+      ],
+      "evidence_context_ids": [
+        "event:f7df47602d3851efb3167567d7990285"
+      ],
+      "uncertainty": "high",
+      "context_key": "event_type::employer_claim_confirmation::"
+    },
+    {
+      "definition_id": "event_type::employer_identification::",
+      "semantic_class": "event_type",
+      "raw_label": "employer_identification",
+      "definition": "A person’s reported statement of who they work for. The instance says a caller stated who his employer was but does not reproduce the specific employer name in that sentence.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“he said who he worked for”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike employer_identification_statement, this usage does not give the narrator’s own formulation of the employer identity.",
+        "Unlike employer_claim_confirmation, it describes the initial identification rather than an affirmative answer to a question."
+      ],
+      "evidence_context_ids": [
+        "event:08259bf9ddeb57b496f25f6d98850ef1"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::employer_identification::"
+    },
+    {
+      "definition_id": "event_type::employer_identification_statement::",
+      "semantic_class": "event_type",
+      "raw_label": "employer_identification_statement",
+      "definition": "A speaker tells another person which employer they believe that person works for. In the instance, the narrator says that the caller works for the US Internal Revenue Service; whether that statement is accurate is not established by this event.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“I said you work for the Internal Revenue Service of the US”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike employer_identification, the observed statement is made by the narrator about the caller, not directly by the caller identifying himself.",
+        "Unlike employer_claim_confirmation, this is not the caller’s affirmative answer."
+      ],
+      "evidence_context_ids": [
+        "event:29c76e945d065536bf7b2cad97203be2"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::employer_identification_statement::"
+    },
+    {
+      "definition_id": "event_type::employment offer",
+      "semantic_class": "event_type",
+      "raw_label": "employment offer",
+      "definition": "A reported offer or proposal of paid employment, including a stated income and probation period. The example describes an offered arrangement but does not establish acceptance or commencement.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“They offer you a monthly income … of $8,000.00 dollars after a 2 week period of being on probation”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike employment, an offer does not establish that the person began working.",
+        "Unlike employment_proposition, this instance explicitly frames the communication as an offer."
+      ],
+      "evidence_context_ids": [
+        "event:f4ac5331d7785c18880394b1b0a9f470"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::employment offer::"
+    },
+    {
+      "definition_id": "event_type::employment::",
+      "semantic_class": "event_type",
+      "raw_label": "employment",
+      "definition": "A report of having worked at a particular workplace for a stated period. The instance establishes the narrator’s reported work there, not the details of the role or conditions.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“I worked at this building for 4 months”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike employment_offer, this describes reported work rather than a proposed position.",
+        "Unlike employment_state, the wording reports a duration of work rather than explicitly situating work at a particular time relative to another event."
+      ],
+      "evidence_context_ids": [
+        "event:a8839fb48c805ad1b8ec46dca44e5fe8"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::employment::"
+    },
+    {
+      "definition_id": "event_type::employment_agreement_email_received::",
+      "semantic_class": "event_type",
+      "raw_label": "employment_agreement_email_received",
+      "definition": "Receipt of an email associated with an employment agreement or contract, with instructions to sign or return it and provide identification. The instance also says the narrator was sent the contract; it does not establish that the agreement was completed or accepted.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“I was sent an employment contract to sign and return with my driver’s license”",
+        "“Below is the lastest email I received”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike employment_offer, this specifically concerns receipt of agreement or contract material and associated instructions.",
+        "Unlike employment_terms, it foregrounds receipt of an email rather than the substantive terms alone."
+      ],
+      "evidence_context_ids": [
+        "event:542e67c3c647557f9e0d14df85cb3b8e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::employment_agreement_email_received::"
+    },
+    {
+      "definition_id": "event_type::employment_and_location_claim::",
+      "semantic_class": "event_type",
+      "raw_label": "employment_and_location_claim",
+      "definition": "A reported person’s combined claim about their place of origin and employer: the person said he was from Pakistan and worked for Microsoft. The label captures what was said, not independent confirmation of either claim.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“He … was from Pakistan and worked for Microsoft”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike employment_claim, the instance combines employment with a location or origin claim.",
+        "Unlike employment_state, it reports a claim by another person rather than establishing a work state."
+      ],
+      "evidence_context_ids": [
+        "event:d022e84fbba45cb0bb9e12c32c1df374"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::employment_and_location_claim::"
+    },
+    {
+      "definition_id": "event_type::employment_answer::",
+      "semantic_class": "event_type",
+      "raw_label": "employment_answer",
+      "definition": "An affirmative answer to a question about whether a person works for a named employer. The example records what the representative reportedly answered, not independent verification of employment.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Asked if he worked for General Electric, “he said yes”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike employment_question, this is the answer rather than the inquiry.",
+        "Unlike employer_identification, it answers a specific yes-or-no question rather than naming an employer without that question structure."
+      ],
+      "evidence_context_ids": [
+        "event:1fa36ac88a445fadb8a71fa59766b8e1"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::employment_answer::"
+    },
+    {
+      "definition_id": "event_type::employment_application::",
+      "semantic_class": "event_type",
+      "raw_label": "employment_application",
+      "definition": "A person’s act of applying for employment or jobs, either to a named organization or through a job platform. The examples do not specify the outcome of any application.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“I applied to Trinity Advancement Group for employment”",
+        "“I applied to jobs on Indeed”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike employment_offer, this is an applicant-initiated request for work, not an offer from an employer.",
+        "Unlike employment_joining, application does not indicate that a job was accepted or begun."
+      ],
+      "evidence_context_ids": [
+        "event:456a2e18e15851788d78ffc56c97aa00",
+        "event:1bc6871e5f89579baa662f2f575a6f87"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::employment_application::"
+    },
+    {
+      "definition_id": "event_type::employment_blacklisting::",
+      "semantic_class": "event_type",
+      "raw_label": "employment_blacklisting",
+      "definition": "A report that people were black-labeled or blackballed in relation to employment, allegedly affecting their employment prospects. The instance attributes this to practices by named organizations but does not independently establish the allegation.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“black labeled” by cybersecurity employers",
+        "“blackballed from employment”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike employment_denial, this describes alleged broader blacklisting or exclusion rather than a particular employer denying a candidate.",
+        "The evidence is a reported allegation, not an independently verified employment practice."
+      ],
+      "evidence_context_ids": [
+        "event:a58a45dc80b2578fb04d8545952f65c9"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::employment_blacklisting::"
+    },
+    {
+      "definition_id": "event_type::employment_claim::",
+      "semantic_class": "event_type",
+      "raw_label": "employment_claim",
+      "definition": "A reported assertion by one person that another person works for a named employer. The instance attributes the claim to Tracy; it does not establish whether the claim is true.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“TRACY LEA ARMSTRONG IS SAYING SHE WORK FOR FACEBOOK”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike employer_identification, this is explicitly reported as a claim attributed to someone else.",
+        "Unlike employment_proposition, the usage is a claim about current employment rather than a proposed job arrangement."
+      ],
+      "evidence_context_ids": [
+        "event:025b19338b7e50b28f0f1c63bd090c62"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::employment_claim::"
+    },
+    {
+      "definition_id": "event_type::employment_denial::",
+      "semantic_class": "event_type",
+      "raw_label": "employment_denial",
+      "definition": "A report that employers denied candidates on the basis of having attended specified courses. The example presents this as an alleged practice; it does not give an individual decision or independently verify the cause.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“Cybersecurity employers are denying candidates that attended EdX and 2U courses”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike employment_blacklisting, this describes denial of candidates, not broader blacklisting or blackballing.",
+        "Unlike employment_offer, this concerns refusal rather than a proposed job."
+      ],
+      "evidence_context_ids": [
+        "event:cb5994bb2e95536fa327beb0333513a9"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::employment_denial::"
+    },
+    {
+      "definition_id": "event_type::employment_history::",
+      "semantic_class": "event_type",
+      "raw_label": "employment_history",
+      "definition": "A statement about whether a named person was ever employed by a company. The instance is a company’s denial that it ever employed that person.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“Prica Global Enterprises Inc. [has] never employed an individual called ‘Gregg Pence Jackson’”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike employment_state, this concerns a retrospective employment record rather than a current work state.",
+        "Unlike employment_denial, it denies a past employment relationship, not a job application or candidacy."
+      ],
+      "evidence_context_ids": [
+        "event:ab48b5b01d1f53af977bb6e4f8a6190a"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::employment_history::"
+    },
+    {
+      "definition_id": "event_type::employment_initiative::",
+      "semantic_class": "event_type",
+      "raw_label": "employment_initiative",
+      "definition": "A stated company plan or initiative to create work opportunities, here described as work-from-home employment for less privileged and disabled people and as a way to reduce unemployment. The example reports the speaker’s stated purpose, not demonstrated implementation or results.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“The company is now going into a work from home job to create employment opportunity”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike employment_objective, this refers to the broader initiative or plan, not only its stated goals.",
+        "Unlike employment_offer, it is not an offer directed to one specific applicant."
+      ],
+      "evidence_context_ids": [
+        "event:00c24cd85c4b5d3495f3d87b8218490f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::employment_initiative::"
+    },
+    {
+      "definition_id": "event_type::employment_interest_email_received::",
+      "semantic_class": "event_type",
+      "raw_label": "employment_interest_email_received",
+      "definition": "Receipt of an email described as expressing interest in employment. The evidence does not specify the sender, exact position, or whether the interest was genuine or followed by an offer.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“Received employment interest email”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike employment_agreement_email_received, this does not mention a contract or agreement.",
+        "Unlike employment_offer_received, an expression of employment interest is not necessarily an offer."
+      ],
+      "evidence_context_ids": [
+        "event:089b672030c752719304a44f254cb882"
+      ],
+      "uncertainty": "high",
+      "context_key": "event_type::employment_interest_email_received::"
+    },
+    {
+      "definition_id": "event_type::employment_joining::",
+      "semantic_class": "event_type",
+      "raw_label": "employment_joining",
+      "definition": "A person’s reported joining or starting a named job, with a job position and date given in the instance. The evidence reports the person’s account and does not independently verify the employment.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“i join this stay at home base job called Sinoker Shipping Department”",
+        "“My job Position was Quality Control Manager On Octorber 14, 2021”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike employment_application, this describes taking up or joining a job rather than applying.",
+        "Unlike employment_offer, it reports joining rather than merely receiving a proposed position."
+      ],
+      "evidence_context_ids": [
+        "event:7c45946cdda65923b37714ee54c0ded8"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::employment_joining::"
+    },
+    {
+      "definition_id": "event_type::employment_message::",
+      "semantic_class": "event_type",
+      "raw_label": "employment_message",
+      "definition": "A message presented as employment-related mail or a contract, with the example marked as actual mail and signed by someone identified as an HR Manager. The label does not itself establish that the sender’s role or the message’s claims are genuine.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“Here is the actual mail and contract”",
+        "“Ruth … HR Manager”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike employment_agreement_email_received, the emphasis is on presenting employment-related message content, not explicitly on the recipient’s act of receipt.",
+        "Unlike employment_offer, the example identifies a message and contract but does not by itself define a particular offer event."
+      ],
+      "evidence_context_ids": [
+        "event:b4c02a196e6250c1b6ae107e8745c11e"
+      ],
+      "uncertainty": "high",
+      "context_key": "event_type::employment_message::"
+    },
+    {
+      "definition_id": "event_type::employment_objective::",
+      "semantic_class": "event_type",
+      "raw_label": "employment_objective",
+      "definition": "A stated objective of creating employment opportunities for less privileged and disabled people and reducing unemployment. The instance gives goals of an initiative, not evidence that those goals were achieved.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“to create employment opportunity … and mainly to decrease the rate of unemployment”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike employment_initiative, this isolates the initiative’s stated purpose rather than the broader plan.",
+        "Unlike employment_offer, it is a general objective and not an offer to a particular person."
+      ],
+      "evidence_context_ids": [
+        "event:b12bd457580c5d72bd3418c48348d87b"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::employment_objective::"
+    },
+    {
+      "definition_id": "event_type::employment_offer::",
+      "semantic_class": "event_type",
+      "raw_label": "employment_offer",
+      "definition": "A communication or proposal offering employment or presenting an opportunity to work. Examples range from a formal position offer to proposed seasonal, online, or administrative work. The label does not establish acceptance, actual employment, or the legitimacy of the offer.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“formally offer you a position as an ‘Office Assistant’”",
+        "“looking to employ some students over the summer”",
+        "“extend this offer of employment for the position of Assistance Manager”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike employment_offer_received, this label captures the offer itself, not specifically the recipient’s report of receiving it.",
+        "Unlike employment_proposition, the examples here include explicit offers or proposals of a position, though the boundary can be unclear for informal opportunities.",
+        "Unlike employment, an offer does not show that the recipient accepted or began working."
+      ],
+      "evidence_context_ids": [
+        "event:b5858b74da1d542e923dfa7768c31dbe",
+        "event:d5342b2b34bd5eaa849bfe7dbdda6843",
+        "event:92dce6f61b3b54b2a8c6d6cc6ae8c3b6",
+        "event:8f3e4f227b6352ed9b924138c97db2fe",
+        "event:dd4034373ec85b7d84dfd746aae50202",
+        "event:0a0627193c7f527fb36bb9826854065a"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::employment_offer::"
+    },
+    {
+      "definition_id": "event_type::employment_offer_received::",
+      "semantic_class": "event_type",
+      "raw_label": "employment_offer_received",
+      "definition": "A person’s report of receiving an employment offer for a stated position. The example does not specify whether the offer was accepted or whether the employment began.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“Received an offer as Purchasing Agent with RBC sourcing”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike employment_offer, this explicitly foregrounds receipt by the prospective worker.",
+        "Unlike employment_joining, receipt of an offer does not mean the person started the job."
+      ],
+      "evidence_context_ids": [
+        "event:77daf6b87b2258e58de1b510a7014ff0"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::employment_offer_received::"
+    },
+    {
+      "definition_id": "event_type::employment_opportunity_claim::",
+      "semantic_class": "event_type",
+      "raw_label": "employment_opportunity_claim",
+      "definition": "A claim or presentation that an employment opportunity exists, including a purported work-from-home job with stated pay and companies. The examples do not independently establish that the opportunity, employer association, or terms are genuine.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“that said employment opportunity”",
+        "“to work from home making $23/Hr working for amazon or ebay”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike employment_offer, this records a claimed opportunity and may not include a direct offer to a particular recipient.",
+        "Unlike employment_opportunity_offer, the observed examples do not clearly establish a direct offer made to the narrator."
+      ],
+      "evidence_context_ids": [
+        "event:c598b404d1925e0a90e3eed00ed33d8f",
+        "event:bc35e7326a965831a569e07a8ae48983"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::employment_opportunity_claim::"
+    },
+    {
+      "definition_id": "event_type::employment_opportunity_offer::",
+      "semantic_class": "event_type",
+      "raw_label": "employment_opportunity_offer",
+      "definition": "A caller’s presentation of an online employment opportunity described as working with Amazon. The example does not establish that Amazon made or authorized the offer, or that the recipient accepted it.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“I’m calling about an online opportunity working with Amazon”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike employment_opportunity_claim, this instance is specifically characterized as an opportunity being presented to a recipient.",
+        "Unlike employment_offer, the label’s observed instance emphasizes an online opportunity and does not establish a formal offer or verified employer."
+      ],
+      "evidence_context_ids": [
+        "event:c391ed71c3825c59ba6aa7d7cfa4d117"
+      ],
+      "uncertainty": "high",
+      "context_key": "event_type::employment_opportunity_offer::"
+    },
+    {
+      "definition_id": "event_type::employment_proposition::",
+      "semantic_class": "event_type",
+      "raw_label": "employment_proposition",
+      "definition": "A communicated claim or proposed arrangement concerning employment, including a disputed claim about someone’s employer, proposed work conditions, or a description of work to be performed. The examples vary between assertion and proposed role; none necessarily establishes that employment began.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“SHE WORK FOR FACEBOOK”",
+        "“I was told I would work at home until they opened a business near me”",
+        "“to be a personal assistant and housekeeper”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike employment_offer, some instances are claims or descriptions of proposed work rather than a clearly framed offer.",
+        "Unlike employment, the label does not establish that the proposed work was performed.",
+        "The examples combine a reported present-employment claim and prospective arrangements, so the scope should remain limited to communicated employment propositions."
+      ],
+      "evidence_context_ids": [
+        "event:bd866a93b952558cb05eedb0c61744f4",
+        "event:f9441a69478d579c8940ce21ae4f69f1",
+        "event:0ea8dff9da21588ca4aa06c01932de45",
+        "event:4b5ed4ff74cf5788943e02b0a7066f38"
+      ],
+      "uncertainty": "high",
+      "context_key": "event_type::employment_proposition::"
+    },
+    {
+      "definition_id": "event_type::employment_question::",
+      "semantic_class": "event_type",
+      "raw_label": "employment_question",
+      "definition": "A question or inquiry about whether a person works for a named employer. The instance wording is internally unclear: its evidence says the narrator did not ask, while its description characterizes it as asking.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The reported text says, “I don’t ask him if he worked for general electric”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike employment_answer, this would concern the inquiry rather than the response; whether an inquiry actually occurred is uncertain in the observed example.",
+        "Unlike employer_identification, a question asks about employment rather than stating an employer identity."
+      ],
+      "evidence_context_ids": [
+        "event:0501f6eefd325e9dbf39776f269e4d2e"
+      ],
+      "uncertainty": "high",
+      "context_key": "event_type::employment_question::"
+    },
+    {
+      "definition_id": "event_type::employment_state::",
+      "semantic_class": "event_type",
+      "raw_label": "employment_state",
+      "definition": "A report that a person was working at a particular employer at the time another event occurred. The instance places the narrator’s work at Paulson Investment when a man contacted them.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“I was working at Paulson Investment when he reached out to me”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike employment, which may report work over a duration, this usage situates a work state at the time of another event.",
+        "Unlike employment_claim, the narrator reports their own work state rather than attributing an employment claim to another person."
+      ],
+      "evidence_context_ids": [
+        "event:ef6cd7ab38f45696994c94958c0d1b3e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::employment_state::"
+    },
+    {
+      "definition_id": "event_type::employment_status_communication::",
+      "semantic_class": "event_type",
+      "raw_label": "employment_status_communication",
+      "definition": "A communication that a person no longer works at a particular location or organization. The instance reports what a representative told the narrator about an interviewer; it does not establish the status independently.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“they told me that they no longer work there”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike employment_history, this is a communication about status rather than a record or denial of past employment.",
+        "Unlike employment_denial, it reports that someone no longer works there, not that an applicant was refused employment."
+      ],
+      "evidence_context_ids": [
+        "event:ecbf1c828cf659a0a6f7cfa55daff3e1"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::employment_status_communication::"
+    },
+    {
+      "definition_id": "event_type::employment_terms::",
+      "semantic_class": "event_type",
+      "raw_label": "employment_terms",
+      "definition": "Terms communicated for a proposed employment arrangement, including the role, probation, compensation, work duration, or related arrangements. The terms are presented in messages and are not independently established facts about the employer or arrangement.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "“Please, review the regulations of our cooperation”",
+        "“making $620/wk for 3 hours of work”"
+      ],
+      "near_miss_distinctions": [
+        "Unlike employment_offer, this focuses on conditions and details of a proposed arrangement rather than the act of offering the position.",
+        "Unlike employment_message, it captures substantive terms rather than the message as a whole."
+      ],
+      "evidence_context_ids": [
+        "event:e3f8858af1475f0696bce08316c86b6a",
+        "event:2771aad6e1605254a6bd55be748645aa"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::employment_terms::"
+    }
+  ]
+}

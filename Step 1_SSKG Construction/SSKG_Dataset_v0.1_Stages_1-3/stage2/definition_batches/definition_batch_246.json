@@ -1,0 +1,1362 @@
+{
+  "definitions": [
+    {
+      "definition_id": "semantic_role::unsubmitted_answers::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "unsubmitted_answers",
+      "definition": "The Entity is the item or items that had not been submitted in the Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "had not submitted them"
+      ],
+      "near_miss_distinctions": [
+        "Unlike uploader, this identifies the unsubmitted item rather than the actor."
+      ],
+      "evidence_context_ids": [
+        "edge:d02086c3b4fe559caf7eede7c19b31ed"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::unsubmitted_answers::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::unwanted_recipient::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "unwanted_recipient",
+      "definition": "The Entity is the person or party the event participant does not want to receive information from them.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I do not want them to get any additional information from me"
+      ],
+      "near_miss_distinctions": [
+        "Identifies an unwanted recipient, not the information being withheld."
+      ],
+      "evidence_context_ids": [
+        "edge:693c30cd06435baeb3597186994932e5"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::unwanted_recipient::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::unwilling_party::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "unwilling_party",
+      "definition": "The Entity is a party described as unwilling or uncooperative in the Event; the available evidence specifically says they did not seem to care.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they just didn’t seem to care"
+      ],
+      "near_miss_distinctions": [
+        "The excerpt indicates apparent indifference, not clearly an explicit refusal."
+      ],
+      "evidence_context_ids": [
+        "edge:6d537c9155245d24b09abe42844577f0"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::unwilling_party::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::unwilling_person::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "unwilling_person",
+      "definition": "The Entity is the person who does not want to participate in or provide something in the Event; here the person does not want to give information.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I didn't want to give any information"
+      ],
+      "near_miss_distinctions": [
+        "Unlike unwilling_party, the evidence here specifically identifies a person expressing reluctance."
+      ],
+      "evidence_context_ids": [
+        "edge:6f23ca6378335ff5b337b96e775eaffa"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::unwilling_person::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::uploaded_document::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "uploaded_document",
+      "definition": "The Entity is a document submitted through an upload in the Event, such as an invoice or receipt.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the invoice",
+        "the reciept"
+      ],
+      "near_miss_distinctions": [
+        "Identifies the uploaded document, not the person performing the upload."
+      ],
+      "evidence_context_ids": [
+        "edge:2a799fcc34045820af50ce8f474183a8",
+        "edge:0ecc2f87e8755c10abc9fb132ddc3730"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::uploaded_document::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::uploader::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "uploader",
+      "definition": "The Entity is the person or party carrying out the upload in the Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the employee then uploads"
+      ],
+      "near_miss_distinctions": [
+        "Unlike uploaded_document, identifies the actor rather than the uploaded item."
+      ],
+      "evidence_context_ids": [
+        "edge:003260e88a455e2795abd9ca639acd65"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::uploader::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::used_identity::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "used_identity",
+      "definition": "The Entity is the identity or name used by a participant in the Event, here a known friend's name.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "using a known friend's name"
+      ],
+      "near_miss_distinctions": [
+        "Identifies the identity being used, not necessarily the person using it."
+      ],
+      "evidence_context_ids": [
+        "edge:17ddfb5a1f425fbd84eb282070324288"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::used_identity::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::user::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "user",
+      "definition": "The Entity is a person or group that uses, attempts to use, or is associated with use of something involved in the Event. The examples include people using services or products, trying to log in, and a person explicitly said not to have used a sample.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "someone is using",
+        "they give you on your order",
+        "wouldnt let me log in",
+        "they were using",
+        "they still use",
+        "I had not used the sample",
+        "While you were watching videos",
+        "i try to Log into my Dashboard online"
+      ],
+      "near_miss_distinctions": [
+        "The role concerns the user, unlike users_of_information, which specifies people using information; a negated use may still be represented."
+      ],
+      "evidence_context_ids": [
+        "edge:58e147e7a7f4533ab95871e201e8fad3",
+        "edge:a3559e3bd70e5480a1c87c423414b140",
+        "edge:baaf09acf0be53fdbc786df0b45f6b8b",
+        "edge:7130981ad38158e7bddee2d4466567f0",
+        "edge:a75d0c5a807d552b888b67f5a59d5441",
+        "edge:b6b6382013095fec9e60b732a4ebbb53",
+        "edge:bf7986f3aeeb5a3b8820b3f754de45a8",
+        "edge:75ff72180e6b534bb211a618db62c419"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::user::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::user_group::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "user_group",
+      "definition": "The Entity is a group characterized as users of the thing involved in the Event; the example names terminally sick patients as the group using it.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "mostly used  by terminally sick patients"
+      ],
+      "near_miss_distinctions": [
+        "Specifies a user group rather than an individual user."
+      ],
+      "evidence_context_ids": [
+        "edge:72fc42a6fdbd5bebb6c7d0d61f19df30"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::user_group::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::user_location::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "user_location",
+      "definition": "The Entity is the location associated with a user during the Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "sitting in India"
+      ],
+      "near_miss_distinctions": [
+        "Identifies the user's location, not the location being used as an event destination."
+      ],
+      "evidence_context_ids": [
+        "edge:18a5ef9ddfa256988cdeed60f2fc9cb9"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::user_location::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::user_of_name::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "user_of_name",
+      "definition": "The Entity is the name a person seeks permission to use in the Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "he wants permission to used my name"
+      ],
+      "near_miss_distinctions": [
+        "Identifies the name being used, not the person using it."
+      ],
+      "evidence_context_ids": [
+        "edge:2b035723dfad50e9a95473bd06a3ec6f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::user_of_name::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::users_of_information::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "users_of_information",
+      "definition": "The Entity comprises the people using information in the Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the information that they are using"
+      ],
+      "near_miss_distinctions": [
+        "Unlike user, this label specifically concerns users in relation to information; the excerpt does not make clear whether the Entity is the users or the information."
+      ],
+      "evidence_context_ids": [
+        "edge:d1c538af108459129dacfcc57f6ee8de"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::users_of_information::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::uses::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "uses",
+      "definition": "The Entity is a means or service used to carry out the Event; here the proposed transfer is to be made through MoneyGram.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "make a MoneyGram transfer"
+      ],
+      "near_miss_distinctions": [
+        "Identifies the means used, not the user or the transferred funds."
+      ],
+      "evidence_context_ids": [
+        "edge:670791729352548798d6856e233e7dcf"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::uses::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::vacation_destination::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "vacation_destination",
+      "definition": "The Entity is the destination associated with a vacation-related Event; the example is a Hyatt Hotel.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "to a Hyatt Hotel"
+      ],
+      "near_miss_distinctions": [
+        "Identifies the vacation destination, not a vehicle or the person traveling."
+      ],
+      "evidence_context_ids": [
+        "edge:23a68101dd0e5f9b916e1c1c7d759dc9"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::vacation_destination::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::vehicle::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "vehicle",
+      "definition": "The Entity is a vehicle involved in the Event, including a car, van, boat, bike, pickup, or truck; the examples span ownership, driving, accidents, transport, and shipment contexts.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a Ford Focus",
+        "a van",
+        "boat is nothing as described",
+        "They were driving a white Chevy pickup",
+        "there have not been any accidents with the bike",
+        "on the exterior of your car",
+        "transport the vehicle",
+        "they will ship the truck"
+      ],
+      "near_miss_distinctions": [
+        "Unlike vehicle_deliverer, this identifies the vehicle rather than the party delivering it."
+      ],
+      "evidence_context_ids": [
+        "edge:f5fcf91a37b3594f93e3b7a7349bee66",
+        "edge:bf128489d7a7515ca30e3119cfc81368",
+        "edge:86a5b23c7c0e5f4f9de9e23722b0ed0f",
+        "edge:9a26a56947885cbd8af3d56cd0b6df9c",
+        "edge:1c4cf1d68d555ae5a2527f58cec202b6",
+        "edge:6b36b343de1052b1b6ce70192ed8edac",
+        "edge:ce3ce5abd3ac589e90412aa483324616",
+        "edge:989a891c729d56e888b5796fb2faae81"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::vehicle::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::vehicle_deliverer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "vehicle_deliverer",
+      "definition": "The Entity is the vehicle or party that delivers a vehicle in the Event; the excerpt identifies a tow truck or rollback as the delivery means.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a tow truck/rollback would be delivering the vehicle"
+      ],
+      "near_miss_distinctions": [
+        "Unlike vehicle, this identifies what delivers the vehicle, not the vehicle being delivered."
+      ],
+      "evidence_context_ids": [
+        "edge:60c19a6c1eb650db8ed062a0ae648bb0"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::vehicle_deliverer::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::vehicle_denied::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "vehicle_denied",
+      "definition": "The Entity is a vehicle whose ownership or association with a participant is denied in the Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "nor did I own a Ford Focus"
+      ],
+      "near_miss_distinctions": [
+        "Unlike vehicle, the example specifically marks the vehicle as denied rather than merely involved."
+      ],
+      "evidence_context_ids": [
+        "edge:35ebb1db31525ce3a48ac9a21bf339f3"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::vehicle_denied::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::vendor::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "vendor",
+      "definition": "The Entity is the vendor, seller, or source associated with an order, delivery, or supplied item in the Event. Examples include a site, an emailed vendor, and a party that will not deliver.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "The PDF book link arrived.",
+        "from this site",
+        "from a vendor I had just emailed",
+        "The vendor will not deliver",
+        "I placed an order"
+      ],
+      "near_miss_distinctions": [
+        "Identifies the supplier or seller, not the item supplied or the purchaser."
+      ],
+      "evidence_context_ids": [
+        "edge:59fdbf3140ce5940bd72f59c9b46049d",
+        "edge:51fb73954bfe5238bdc5c8397f194c86",
+        "edge:a40eb6e9295c506bbe7e1fd468a37938",
+        "edge:b553c0a421b55d66945b5b2a14fa8b69",
+        "edge:6b2d00d714bf51629d6cd3c6542578c6"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::vendor::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::venue::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "venue",
+      "definition": "The Entity is the place or named venue associated with the Event; the example refers to a local buy, sell, or give-away group/location.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "on Fort Mill, Tega Cay Buy, Sell or Give away."
+      ],
+      "near_miss_distinctions": [
+        "Identifies an event venue or setting, not necessarily a vacation destination."
+      ],
+      "evidence_context_ids": [
+        "edge:bd6c2f4a6b5557f4a0369ab1d934522c"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::venue::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::verification_recipient::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "verification_recipient",
+      "definition": "The Entity is the recipient or subject toward whom the verification in the Event is directed; the excerpt only says “they verified,” so the role is not explicit.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they verified"
+      ],
+      "near_miss_distinctions": [
+        "Do not confuse with verifier, the party performing verification, or verified_item, the thing checked."
+      ],
+      "evidence_context_ids": [
+        "edge:9e7ef9aa7dd15f25b277a7a6eca784af"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::verification_recipient::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::verified_item::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "verified_item",
+      "definition": "The Entity is the property or item checked for validity in the verification Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "its validity"
+      ],
+      "near_miss_distinctions": [
+        "Identifies what is checked, rather than the verifier or recipient."
+      ],
+      "evidence_context_ids": [
+        "edge:de34e10d1631517fbbefb1217e3df680"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::verified_item::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::verifier::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "verifier",
+      "definition": "The Entity is the person or party performing or attempting the verification Event; examples include a speaker trying to verify and an actor who verified a name.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I have been trying",
+        "verified my name"
+      ],
+      "near_miss_distinctions": [
+        "Identifies the party doing the verification, unlike verifying_party which is represented as a bank in its example."
+      ],
+      "evidence_context_ids": [
+        "edge:249ca685d787548ab289724298506d6d",
+        "edge:4f2e3b7bc7415819b7f09aaf06252a94"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::verifier::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::verifying_party::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "verifying_party",
+      "definition": "The Entity is the institution or party that carries out verification; the example identifies a bank.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the bank"
+      ],
+      "near_miss_distinctions": [
+        "Near verifier, but the sole example specifically identifies an institutional party rather than a person."
+      ],
+      "evidence_context_ids": [
+        "edge:f7dec55e860a5165abc42229acb409a5"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::verifying_party::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::victim::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "victim",
+      "definition": "The Entity is the person affected by or falling for the harmful or fraudulent Event; examples include the narrator as the target of a scam.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "from me",
+        "I fell for this scam"
+      ],
+      "near_miss_distinctions": [
+        "Identifies the affected person, not the perpetrator or the scam itself."
+      ],
+      "evidence_context_ids": [
+        "edge:70f2b810ad615af5b3d4d0a6ff2889c9",
+        "edge:7ed0c06ba06a592ea8039b6da689879c"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::victim::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::viewed_content::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "viewed_content",
+      "definition": "The Entity is content viewed or encountered in the Event; the example is a scam posting.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "there is 1 scam posted"
+      ],
+      "near_miss_distinctions": [
+        "Identifies the content viewed, unlike viewer, which identifies the person viewing."
+      ],
+      "evidence_context_ids": [
+        "edge:8391df1cc0a95e03af25d66895709b94"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::viewed_content::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::viewed_item_owner::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "viewed_item_owner",
+      "definition": "The Entity is the owner of an item that is viewed in the Event; the example refers to “your resume.”",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "your resume"
+      ],
+      "near_miss_distinctions": [
+        "The excerpt may identify the viewed item rather than its owner, so the exact role is unclear; do not equate it with viewer."
+      ],
+      "evidence_context_ids": [
+        "edge:7b7ac958b8ba50c4a2a59fc99bc56b03"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::viewed_item_owner::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::viewer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "viewer",
+      "definition": "The Entity is the person who sees, watches, reads, or otherwise views content in the Event. The examples include seeing an ad or website, reading comments, and watching a channel.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Friend saw a Facebook ad",
+        "I had also seen",
+        "He had seen",
+        "when I went online I saw",
+        "consumer saw employment ad",
+        "I was on BBB.org website today",
+        "I went on their Instagram and read the comments",
+        "I watched American Channel 7"
+      ],
+      "near_miss_distinctions": [
+        "Identifies the person viewing, unlike viewed_content, which identifies the content."
+      ],
+      "evidence_context_ids": [
+        "edge:7c1ce910ea685cc9802e8073e8a6013a",
+        "edge:3845f23d4c155d7ab0071fafeea6a1d0",
+        "edge:7a456926f4e65254b3aa475956d63c5c",
+        "edge:f3de53c92b9f5924a6093ab4d54dbdef",
+        "edge:49d27cc3df45593caf6164449952214f",
+        "edge:89c5744ffe2654eb84727883a083d34d",
+        "edge:36dba45cdc8b5c8e8df13e14c95cdd45",
+        "edge:215070bc9d98557f98ce9ef44b464477"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::viewer::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::visited_site::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "visited_site",
+      "definition": "The Entity is the site visited in the Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "their website"
+      ],
+      "near_miss_distinctions": [
+        "Identifies the site, unlike visitor, which identifies the party going to it."
+      ],
+      "evidence_context_ids": [
+        "edge:a9119328d0605c00b214cac1f2ab8a91"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::visited_site::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::visitor::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "visitor",
+      "definition": "The Entity is the person or party who goes to, returns to, or is described as coming to a site or place in the Event. The examples mostly concern website visits, with some ambiguous references to physical arrival.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I would go on the website",
+        "I went back",
+        "I went to the website",
+        "Then it takes you to another website",
+        "I never went on the site",
+        "send their taskforce to my residence",
+        "they are coming",
+        "I went to their website"
+      ],
+      "near_miss_distinctions": [
+        "Identifies the visiting party, unlike visited_site or website visited, which identify a destination; some excerpts do not establish whether the destination is a website or physical place."
+      ],
+      "evidence_context_ids": [
+        "edge:249c2779b7f05290aecb816720a73498",
+        "edge:163adfe69a545929a6ed00cee7938ef7",
+        "edge:9c11e403119551a497265677dc5d45ff",
+        "edge:3c11f81b2ded5e76b0f2cb5262ebf9b7",
+        "edge:6d841338e7415948bce65dacec5b1bd7",
+        "edge:0d6e07b4373a55f3abaead7c1fd13cc5",
+        "edge:938ede310f125e589d277a4410f386bc",
+        "edge:ff2d6f399d5a5819ba5057a23ccf50d8"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::visitor::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::voicemail_target::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "voicemail_target",
+      "definition": "The Entity is the voicemail that is listened to or interpreted in the Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "to listen and try to interpret the voicemail"
+      ],
+      "near_miss_distinctions": [
+        "Identifies the voicemail as the target of listening or interpretation, not the person leaving it."
+      ],
+      "evidence_context_ids": [
+        "edge:cbe5bb3285465f0eb6b97ed294f0f4d8"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::voicemail_target::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::wage_earner::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "wage_earner",
+      "definition": "The Entity is described as the wage earner associated with the Event, but the evidence only supplies the phrase “my wages,” which may instead refer to wages themselves.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "my wages"
+      ],
+      "near_miss_distinctions": [
+        "The evidence does not clearly distinguish a wage-earning person from the wages received."
+      ],
+      "evidence_context_ids": [
+        "edge:a75f6e631ed65a51938bc4cab478fe85"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::wage_earner::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::waited_for::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "waited_for",
+      "definition": "The Entity is what the waiting in the Event is directed toward; the example is a bus.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "for a bus"
+      ],
+      "near_miss_distinctions": [
+        "Identifies what is awaited, unlike waiter, which identifies the person waiting."
+      ],
+      "evidence_context_ids": [
+        "edge:783f8a6b5498551aa67d3b91eb954a11"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::waited_for::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::waiter::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "waiter",
+      "definition": "The Entity is the person who waits in the Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I waited a couple of weeks",
+        "I waited"
+      ],
+      "near_miss_distinctions": [
+        "Identifies a waiting person, unlike waited_for, which identifies what is awaited; distinct in spelling from waiters but the examples alone do not establish a semantic difference."
+      ],
+      "evidence_context_ids": [
+        "edge:127648a8d51b526f98d38f9215bd9449",
+        "edge:da69975991b35520be60f38eff7fbe25"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::waiter::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::waiters::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "waiters",
+      "definition": "The Entity is the person or people waiting in the Event; the examples refer to people waiting for a period of time.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "you wait 2 hours",
+        "wait an hour or two"
+      ],
+      "near_miss_distinctions": [
+        "Near waiter; the excerpts do not establish a distinct meaning beyond number or wording."
+      ],
+      "evidence_context_ids": [
+        "edge:8d94cd90075159d283df8e0086aecc23",
+        "edge:8ee046bc0a015bb4841fa72b3eefc558"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::waiters::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::waiting_participant::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "waiting_participant",
+      "definition": "The Entity is the participant who waits during the Event; the evidence mentions waiting for a response but does not clearly identify the participant.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "then wait 72 hours for a response"
+      ],
+      "near_miss_distinctions": [
+        "Unlike waited_for, which is the awaited thing, this label appears to concern a participant; the excerpt leaves that participant implicit."
+      ],
+      "evidence_context_ids": [
+        "edge:2fadcebc4671592e8280e057fefba33d"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::waiting_participant::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::waiting_person::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "waiting_person",
+      "definition": "The Entity is the person who is waiting in the Event; the excerpt refers to a person expected to come back, leaving the precise role unclear.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "he comes back"
+      ],
+      "near_miss_distinctions": [
+        "May refer to the person awaited rather than the person waiting; the evidence is insufficient to resolve this."
+      ],
+      "evidence_context_ids": [
+        "edge:64f5ca97929854f791b788f98b1d84fe"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::waiting_person::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::warehouse_owner_or_operator::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "warehouse_owner_or_operator",
+      "definition": "The Entity is the owner or operator associated with a warehouse in the Event; the example only locates the warehouse in Turkey and does not identify an owner or operator.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the warehouse was in turkey"
+      ],
+      "near_miss_distinctions": [
+        "The evidence establishes a warehouse location, not whether the Entity owns or operates it."
+      ],
+      "evidence_context_ids": [
+        "edge:5b204aeb4d9b5332bfbe413598803109"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::warehouse_owner_or_operator::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::warned_audience::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "warned_audience",
+      "definition": "The Entity is the audience addressed by a warning in the Event; the example warns people not to fall for something.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "please don't fall for them"
+      ],
+      "near_miss_distinctions": [
+        "Identifies those being warned, unlike warning_about, which identifies the warning's subject."
+      ],
+      "evidence_context_ids": [
+        "edge:2cec66c616d3556398213350f16b2199"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::warned_audience::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::warning_about::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "warning_about",
+      "definition": "The Entity is the thing or situation the warning concerns; the example advises not to fall for it.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "please don't fall for it at all"
+      ],
+      "near_miss_distinctions": [
+        "Identifies the warning's subject, not the audience receiving it."
+      ],
+      "evidence_context_ids": [
+        "edge:df6406da9bb558eeb099cc5e72b619fd"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::warning_about::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::warning_person::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "warning_person",
+      "definition": "The Entity is a person or group the speaker is trying to warn; the example says the speaker is trying to warn others.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Also trying to warn others"
+      ],
+      "near_miss_distinctions": [
+        "Identifies the audience/person warned, rather than the source issuing the warning."
+      ],
+      "evidence_context_ids": [
+        "edge:267fd471f6a85d9b906efb975c84d1ff"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::warning_person::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::warning_source::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "warning_source",
+      "definition": "The Entity is the person or source that issues the warning; the example is an admonition to watch out for a man.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Watch out for this guy"
+      ],
+      "near_miss_distinctions": [
+        "The excerpt does not clearly show whether the Entity is the warning issuer or the person warned about; keep the role narrow and uncertain."
+      ],
+      "evidence_context_ids": [
+        "edge:d235f1eed27b5621a3b70dda4e835fce"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::warning_source::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::warning_subject::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "warning_subject",
+      "definition": "The Entity is the person or thing that a warning concerns or cautions against; examples say not to trust them or refer to a warning from him.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Don’t trust them.",
+        "from him"
+      ],
+      "near_miss_distinctions": [
+        "May refer to the target of distrust or, in the second excerpt, a warning source; the examples do not establish one consistent role."
+      ],
+      "evidence_context_ids": [
+        "edge:9576b09275105775aaf2ccc22d4b2055",
+        "edge:5aa41cec171c5873b241814324febcde"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::warning_subject::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::warning_target::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "warning_target",
+      "definition": "The Entity is the person or organization targeted by a warning; the example tells the audience not to trust a company.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Don't trust this company"
+      ],
+      "near_miss_distinctions": [
+        "Identifies what the warning is directed against, not the warned audience."
+      ],
+      "evidence_context_ids": [
+        "edge:487562545a1e5b2fb8863d58c08fe7ee"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::warning_target::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::warning_topic::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "warning_topic",
+      "definition": "The Entity is the topic or subject of a warning; the example is a website address, but the excerpt alone does not clarify its precise relation to the warning.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "WWW.INMATECAREPACKAGE.NET"
+      ],
+      "near_miss_distinctions": [
+        "Near warning_about and warning_target; the evidence does not show whether the website is the subject, target, or another element."
+      ],
+      "evidence_context_ids": [
+        "edge:16a94a64cd6f573186631f65cae8982d"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::warning_topic::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::warrant::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "warrant",
+      "definition": "The Entity is the warrant issued in connection with the Event; the example describes a warrant for arrest.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they issued a warrant for arrest"
+      ],
+      "near_miss_distinctions": [
+        "Identifies the warrant itself, not the person it concerns."
+      ],
+      "evidence_context_ids": [
+        "edge:d1d971e600e552ecaff3146126e19d3c"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::warrant::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::warrant_referred_to::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "warrant_referred_to",
+      "definition": "The Entity is a warrant mentioned in the Event, here a warrant outstanding for the speaker's arrest.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a warrant outstanding for my arrest"
+      ],
+      "near_miss_distinctions": [
+        "Identifies the warrant referred to, unlike warrant's possible role as an issued instrument; the available example does not establish a deeper distinction."
+      ],
+      "evidence_context_ids": [
+        "edge:600d14155ab45da0bb7ada9bb88e0608"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::warrant_referred_to::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::warranty_brand::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "warranty_brand",
+      "definition": "The Entity is a brand associated with an extended warranty; examples mention an extended warranty and Toyota's warranty underwriters, leaving unclear whether the Entity is the brand, warranty, or underwriter.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "an extended warranty",
+        "they are the underwriters for Toyota's extended warranty"
+      ],
+      "near_miss_distinctions": [
+        "The label suggests a brand, but the evidence also includes a warranty and its underwriters; do not force these into a single more specific role."
+      ],
+      "evidence_context_ids": [
+        "edge:0bfe32626134568fbd8f6d3c5e8c43cb",
+        "edge:6819d22ac625503ea1f516749b2022b5"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::warranty_brand::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::wary_person::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "wary_person",
+      "definition": "The Entity is the person who is wary in the Event; the excerpt identifies the speaker as wary but does not provide more detail.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I am wary"
+      ],
+      "near_miss_distinctions": [
+        "Identifies the wary person, not the object or cause of wariness."
+      ],
+      "evidence_context_ids": [
+        "edge:7d0bf0b4ac205ec787354d636aac1495"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::wary_person::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::was received by::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "was received by",
+      "definition": "The Entity is the recipient of the phone call in the Event; the description identifies the narrator as the recipient.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Phone call was received."
+      ],
+      "near_miss_distinctions": [
+        "Identifies the recipient, unlike was spoken by, which identifies the caller or speaker."
+      ],
+      "evidence_context_ids": [
+        "edge:15cf89def40c5498bb6a31ee02ba8b23"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::was received by::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::was spoken by::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "was spoken by",
+      "definition": "The Entity is the caller or speaker whose voice is represented in the recorded message associated with the Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "The recorded message said",
+        "they needed some information"
+      ],
+      "near_miss_distinctions": [
+        "Identifies the speaker/source, unlike was received by, which identifies the recipient."
+      ],
+      "evidence_context_ids": [
+        "edge:f2a67a0d3c1a5f9e820bbda73c93e3ed"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::was spoken by::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::wearer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "wearer",
+      "definition": "The Entity is the person who wears an item involved in the Event; the excerpt only says “they didn't fit,” so the wearer is inferred weakly.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they didn't fit"
+      ],
+      "near_miss_distinctions": [
+        "The evidence does not clearly identify who wore the item or even specify the item."
+      ],
+      "evidence_context_ids": [
+        "edge:b523e068b8d152eda4a86dea0c1a85cd"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::wearer::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::website to be removed::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "website to be removed",
+      "definition": "The Entity is the website that is intended to be taken down or removed in the Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "take down his website"
+      ],
+      "near_miss_distinctions": [
+        "Identifies the website slated for removal, not a website visited."
+      ],
+      "evidence_context_ids": [
+        "edge:9fa162ba3f8c52f9974bea3eb122aa0b"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::website to be removed::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::website visited::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "website visited",
+      "definition": "The Entity is the website visited in the Event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "go on the website"
+      ],
+      "near_miss_distinctions": [
+        "Identifies the website destination, unlike visitor, which identifies the party visiting."
+      ],
+      "evidence_context_ids": [
+        "edge:a8eb7ecd2a2c5576b1a977673d9abc23"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::website visited::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::website::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "website",
+      "definition": "The Entity is a website or site involved in the Event. Examples include sites visited, used, or otherwise mentioned; one excerpt says there is no customer phone to call, making its relationship to a website unclear.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I went on the website petzlovers.com",
+        "There is no customer phone to call.",
+        "on a blockchain website",
+        "at the site",
+        "Sunplay website appeared",
+        "their website",
+        "I was on the wrong website",
+        "on their website"
+      ],
+      "near_miss_distinctions": [
+        "Unlike website visited, this label does not consistently specify that the site was visited; unlike website to be removed, it does not imply intended removal."
+      ],
+      "evidence_context_ids": [
+        "edge:9b057763665e506dbcf2d87ac75326d8",
+        "edge:0ffd413ec6d05565bb94e384b6c09339",
+        "edge:26ba6ca1746f5515b1a3588835e38519",
+        "edge:f2765d4371ef5933bf2a340c9b3b62b5",
+        "edge:4499a9dd8f075ce1bb137323ad5436c7",
+        "edge:59fe7b085bf25f1c9ea8caf64a7069bb",
+        "edge:693dbfcd36af5fca98e397063bf6850e",
+        "edge:a9a78cbc6cda5ff1a2677a0762fd2a27"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::website::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::website_accused::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "website_accused",
+      "definition": "The Entity is a website identified in connection with an accusation or allegation; the excerpt says a scam came from the website but does not clarify whether the site itself is accused.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "got scam from this Website"
+      ],
+      "near_miss_distinctions": [
+        "Do not infer that the website is definitively the perpetrator; the evidence only connects it to the scam."
+      ],
+      "evidence_context_ids": [
+        "edge:9abd8f4570b35edf95b3a89e8ecfe613"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::website_accused::Event>Entity"
+    }
+  ]
+}

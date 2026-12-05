@@ -1,0 +1,112 @@
+{
+  "decisions": [
+    {
+      "raw_id": "semantic_role::beneficiary_or_price_setter::Event>Entity",
+      "decision": "uncertain",
+      "chosen_canonical_id": null,
+      "rationale": "The definition explicitly leaves unresolved whether the entity is a beneficiary or a price setter, and neither candidate alone is substitutable for that disjunction."
+    },
+    {
+      "raw_id": "semantic_role::beneficiary_or_subject::Event>Entity",
+      "decision": "uncertain",
+      "chosen_canonical_id": null,
+      "rationale": "The definition leaves unresolved whether the entity is a beneficiary or the event's subject; the beneficiary candidates cover only one of those possibilities."
+    },
+    {
+      "raw_id": "semantic_role::benefit::Event>Entity",
+      "decision": "broader",
+      "chosen_canonical_id": null,
+      "rationale": "The raw role covers advantageous outcomes and associated support, payments, or items generally, while prospective_benefit is limited to an expected favorable outcome."
+    },
+    {
+      "raw_id": "semantic_role::benefit_provider::Event>Entity",
+      "decision": "related",
+      "chosen_canonical_id": null,
+      "rationale": "A benefit provider is related to a benefit source, but the available source candidates encode a source or an asserted source rather than necessarily an entity that provides or makes the benefit available."
+    },
+    {
+      "raw_id": "semantic_role::benefit_recipient::Event>Entity",
+      "decision": "inverse",
+      "chosen_canonical_id": null,
+      "rationale": "A benefit recipient receives the benefit, whereas the candidate benefit_source is the entity or program from which it comes; these are complementary roles."
+    },
+    {
+      "raw_id": "semantic_role::benefit_source::Event>Entity",
+      "decision": "broader",
+      "chosen_canonical_id": null,
+      "rationale": "The raw role identifies the benefit source generally, while claimed_benefit_source explicitly limits the role to an asserted source."
+    },
+    {
+      "raw_id": "semantic_role::bill::Event>Entity",
+      "decision": "broader",
+      "chosen_canonical_id": null,
+      "rationale": "The raw role covers a bill or total charge regardless of payment status; bill_paid is limited to a bill that has been paid."
+    },
+    {
+      "raw_id": "semantic_role::bill_paid::Event>Entity",
+      "decision": "narrower",
+      "chosen_canonical_id": null,
+      "rationale": "A bill that has been paid is a specific case of the candidate's general bill or total charge, which does not encode paid status."
+    },
+    {
+      "raw_id": "semantic_role::bill_received::Event>Entity",
+      "decision": "related",
+      "chosen_canonical_id": null,
+      "rationale": "Receiving or issuing a bill and paying a bill are different event roles and status distinctions, though they may concern the same bill."
+    },
+    {
+      "raw_id": "semantic_role::billed_party::Event>Entity",
+      "decision": "narrower",
+      "chosen_canonical_id": null,
+      "rationale": "The raw role identifies the party billed or held responsible for a bill, which is more specific than the candidate billing_party, whose payer-versus-biller role is unspecified."
+    },
+    {
+      "raw_id": "semantic_role::billing_account_subject::Event>Entity",
+      "decision": "narrower",
+      "chosen_canonical_id": null,
+      "rationale": "The raw role is limited to an account that is the subject of a billing-related event; account_subject does not impose that billing context."
+    },
+    {
+      "raw_id": "semantic_role::billing_party::Event>Entity",
+      "decision": "broader",
+      "chosen_canonical_id": null,
+      "rationale": "The raw role allows any party involved in billing without specifying payer versus biller; billed_party is limited to the party billed or treated as responsible."
+    },
+    {
+      "raw_id": "semantic_role::billing_party_in_belief::Event>Entity",
+      "decision": "related",
+      "chosen_canonical_id": null,
+      "rationale": "The raw role marks the billing-party attribution as believed, while billing_party does not encode that epistemic status."
+    },
+    {
+      "raw_id": "semantic_role::blamed_party::Event>Entity",
+      "decision": "equivalent",
+      "chosen_canonical_id": "can:e9312373008488173d37f38a",
+      "rationale": "Both definitions identify the entity held responsible or blamed in connection with the event."
+    },
+    {
+      "raw_id": "semantic_role::blocked::Event>Entity",
+      "decision": "equivalent",
+      "chosen_canonical_id": "can:db80943ad5cccc3876620e94",
+      "rationale": "Both identify the entity that is the object of a blocking action, with a phone number as the example."
+    },
+    {
+      "raw_id": "semantic_role::blocked_caller::Event>Entity",
+      "decision": "narrower",
+      "chosen_canonical_id": null,
+      "rationale": "The raw role identifies a caller whose call is blocked, a more specific target than the candidate's general blocked person, number, or contact."
+    },
+    {
+      "raw_id": "semantic_role::blocked_contact::Event>Entity",
+      "decision": "narrower",
+      "chosen_canonical_id": null,
+      "rationale": "The raw role limits the blocked target to a person, number, or contact entity, whereas the candidate blocked covers an entity as the object of blocking generally."
+    },
+    {
+      "raw_id": "semantic_role::blocked_number::Event>Entity",
+      "decision": "narrower",
+      "chosen_canonical_id": null,
+      "rationale": "A blocked phone number is a specific kind of entity that can be the object of a blocking action, as described by the candidate blocked."
+    }
+  ]
+}

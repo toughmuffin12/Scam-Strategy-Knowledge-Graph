@@ -1,0 +1,1512 @@
+{
+  "report_id": "291193",
+  "narrative_sha256": "0ef28fd5d20169f80ec3b02ee0d380e5fe970971cdd20eb3871eefd6daa1217a",
+  "schema_version": "sskg_event_graph_v0.1",
+  "status": "partial",
+  "nodes": [
+    {
+      "node_id": "entity:83e1028373d450b6bc1e6cf72f29c42c",
+      "node_class": "Entity",
+      "local_id": "ent1",
+      "label": "Caller",
+      "description": "Person who called the reporter's workplace, identified himself as John Smith, and was later contacted by phone.",
+      "entity_type_raw": "person",
+      "canonical_type_id": null,
+      "claimed_identity": "John Smith",
+      "evidence": [
+        {
+          "quote": "Person identifying himself as John Smith called my workplace",
+          "start_char": 0,
+          "end_char": 60,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent1",
+        "response_sha256": "37b7b5dae396ebcb29908d6f2e09386bc9c79266d6d91d591a7c45fd3f56dfc2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:519691976fbb5ded9822f0ba1a6d763e",
+      "node_class": "Entity",
+      "local_id": "ent2",
+      "label": "Reporter",
+      "description": "The narrator, whom the caller asked for and spoke with after the call was transferred.",
+      "entity_type_raw": "person",
+      "canonical_type_id": null,
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "Call was transferred to me",
+          "start_char": 102,
+          "end_char": 128,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent2",
+        "response_sha256": "37b7b5dae396ebcb29908d6f2e09386bc9c79266d6d91d591a7c45fd3f56dfc2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:08e4f8020c165ade9f8fd1278f606288",
+      "node_class": "Entity",
+      "local_id": "ent3",
+      "label": "Reporter’s workplace",
+      "description": "The workplace that received the caller's initial call.",
+      "entity_type_raw": "workplace",
+      "canonical_type_id": null,
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "called my workplace",
+          "start_char": 41,
+          "end_char": 60,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent3",
+        "response_sha256": "37b7b5dae396ebcb29908d6f2e09386bc9c79266d6d91d591a7c45fd3f56dfc2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:57e392de84125ba7bcb374a35c658156",
+      "node_class": "Entity",
+      "local_id": "ent4",
+      "label": "John Smith",
+      "description": "Name the caller used to identify himself; the narrative does not establish that this is his actual identity.",
+      "entity_type_raw": "claimed_identity",
+      "canonical_type_id": null,
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "Person identifying himself as John Smith",
+          "start_char": 0,
+          "end_char": 40,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent4",
+        "response_sha256": "37b7b5dae396ebcb29908d6f2e09386bc9c79266d6d91d591a7c45fd3f56dfc2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:6e58d719622959e498f4c7f720cfaff8",
+      "node_class": "Entity",
+      "local_id": "ent5",
+      "label": "Phone number shown on ID",
+      "description": "The phone number referred to as the above phone number, used in attempts to contact the caller; its digits are not provided.",
+      "entity_type_raw": "phone_number",
+      "canonical_type_id": null,
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "by above phone #",
+          "start_char": 310,
+          "end_char": 326,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent5",
+        "response_sha256": "37b7b5dae396ebcb29908d6f2e09386bc9c79266d6d91d591a7c45fd3f56dfc2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:e718a93e4b5f54a9a89953ef0554264c",
+      "node_class": "Event",
+      "local_id": "evt1",
+      "label": "Caller calls the workplace",
+      "description": "The caller called the reporter's workplace.",
+      "event_type_raw": "phone_call",
+      "canonical_type_id": null,
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent2",
+        "source_entity_id": "entity:519691976fbb5ded9822f0ba1a6d763e"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": "ent1",
+      "speaker_id": "entity:83e1028373d450b6bc1e6cf72f29c42c",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "Person identifying himself as John Smith called my workplace",
+          "start_char": 0,
+          "end_char": 60,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt1",
+        "response_sha256": "37b7b5dae396ebcb29908d6f2e09386bc9c79266d6d91d591a7c45fd3f56dfc2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:fcba3c55bfdf537587df4d53a93342f3",
+      "node_class": "Event",
+      "local_id": "evt2",
+      "label": "Caller identifies himself as John Smith",
+      "description": "The caller identifies himself using the name John Smith; this does not establish that the name is his actual identity.",
+      "event_type_raw": "identity_claim",
+      "canonical_type_id": null,
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:83e1028373d450b6bc1e6cf72f29c42c"
+      },
+      "polarity": "positive",
+      "speech_act": "self-identification",
+      "speaker_local_id": "ent1",
+      "speaker_id": "entity:83e1028373d450b6bc1e6cf72f29c42c",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "Person identifying himself as John Smith",
+          "start_char": 0,
+          "end_char": 40,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt2",
+        "response_sha256": "37b7b5dae396ebcb29908d6f2e09386bc9c79266d6d91d591a7c45fd3f56dfc2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:e0e40cfe774a5a6ea9437d239c577e45",
+      "node_class": "Event",
+      "local_id": "evt3",
+      "label": "Caller asks for the reporter",
+      "description": "During the call to the workplace, the caller asked for the reporter by first and last name. The requested contact was not yet established by this request alone.",
+      "event_type_raw": "request",
+      "canonical_type_id": null,
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:83e1028373d450b6bc1e6cf72f29c42c"
+      },
+      "polarity": "positive",
+      "speech_act": "request",
+      "speaker_local_id": "ent1",
+      "speaker_id": "entity:83e1028373d450b6bc1e6cf72f29c42c",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "asked for me by first and last name",
+          "start_char": 65,
+          "end_char": 100,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt3",
+        "response_sha256": "37b7b5dae396ebcb29908d6f2e09386bc9c79266d6d91d591a7c45fd3f56dfc2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:e754bac297745875a2d7d2fb005596bf",
+      "node_class": "Event",
+      "local_id": "evt4",
+      "label": "Call is transferred to the reporter",
+      "description": "The call was transferred to the reporter.",
+      "event_type_raw": "call_transfer",
+      "canonical_type_id": null,
+      "event_kind": "occurrence",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent2",
+        "source_entity_id": "entity:519691976fbb5ded9822f0ba1a6d763e"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "Call was transferred to me",
+          "start_char": 102,
+          "end_char": 128,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt4",
+        "response_sha256": "37b7b5dae396ebcb29908d6f2e09386bc9c79266d6d91d591a7c45fd3f56dfc2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:674c77532bd2545c8868c0eadf7940b5",
+      "node_class": "Event",
+      "local_id": "evt5",
+      "label": "Caller asks whether he is speaking to the reporter",
+      "description": "After the transfer, the caller asked whether he was speaking to the reporter, using the reporter's first and last name.",
+      "event_type_raw": "question",
+      "canonical_type_id": null,
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:83e1028373d450b6bc1e6cf72f29c42c"
+      },
+      "polarity": "positive",
+      "speech_act": "question",
+      "speaker_local_id": "ent1",
+      "speaker_id": "entity:83e1028373d450b6bc1e6cf72f29c42c",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "this person asked if he was speaking to me, using my first and last name",
+          "start_char": 133,
+          "end_char": 205,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt5",
+        "response_sha256": "37b7b5dae396ebcb29908d6f2e09386bc9c79266d6d91d591a7c45fd3f56dfc2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:24a0c2e56d7e5e08995bfa812050340c",
+      "node_class": "Event",
+      "local_id": "evt6",
+      "label": "Reporter answers yes",
+      "description": "The reporter answered the caller's question with “yes.”",
+      "event_type_raw": "answer",
+      "canonical_type_id": null,
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent2",
+        "source_entity_id": "entity:519691976fbb5ded9822f0ba1a6d763e"
+      },
+      "polarity": "positive",
+      "speech_act": "answer",
+      "speaker_local_id": "ent2",
+      "speaker_id": "entity:519691976fbb5ded9822f0ba1a6d763e",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "I answered \"yes\"",
+          "start_char": 207,
+          "end_char": 223,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt6",
+        "response_sha256": "37b7b5dae396ebcb29908d6f2e09386bc9c79266d6d91d591a7c45fd3f56dfc2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:6ebc33ffebe75997a1b35cbd5de5af2a",
+      "node_class": "Event",
+      "local_id": "evt7",
+      "label": "Caller hangs up",
+      "description": "The caller hung up after the reporter answered.",
+      "event_type_raw": "call_termination",
+      "canonical_type_id": null,
+      "event_kind": "occurrence",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent2",
+        "source_entity_id": "entity:519691976fbb5ded9822f0ba1a6d763e"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "I answered \"yes\" and he hung up",
+          "start_char": 207,
+          "end_char": 238,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt7",
+        "response_sha256": "37b7b5dae396ebcb29908d6f2e09386bc9c79266d6d91d591a7c45fd3f56dfc2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:f00789c1a1fc5e13bc4af7242763b428",
+      "node_class": "Event",
+      "local_id": "evt9",
+      "label": "Attempts to contact the caller by phone",
+      "description": "One or more attempts were made to contact the caller using the referenced phone number.",
+      "event_type_raw": "contact_attempt",
+      "canonical_type_id": null,
+      "event_kind": "occurrence",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent2",
+        "source_entity_id": "entity:519691976fbb5ded9822f0ba1a6d763e"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": "Attempts",
+      "evidence": [
+        {
+          "quote": "Attempts to contact this person by above phone #",
+          "start_char": 278,
+          "end_char": 326,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt9",
+        "response_sha256": "37b7b5dae396ebcb29908d6f2e09386bc9c79266d6d91d591a7c45fd3f56dfc2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:664f41856cc95c95af4e67f1653d0151",
+      "node_class": "Event",
+      "local_id": "evt10",
+      "label": "Phone rings one or two times",
+      "description": "On contact attempts, the phone rings once or twice before a busy signal.",
+      "event_type_raw": "phone_ringing",
+      "canonical_type_id": null,
+      "event_kind": "occurrence",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent2",
+        "source_entity_id": "entity:519691976fbb5ded9822f0ba1a6d763e"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": "1 or 2 rings",
+      "evidence": [
+        {
+          "quote": "1 or 2 rings",
+          "start_char": 338,
+          "end_char": 350,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt10",
+        "response_sha256": "37b7b5dae396ebcb29908d6f2e09386bc9c79266d6d91d591a7c45fd3f56dfc2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:5c2b7829505f56f2aab0d3aa24f12a63",
+      "node_class": "Event",
+      "local_id": "evt11",
+      "label": "A busy signal follows the rings",
+      "description": "A busy signal is received after one or two rings during attempts to contact the caller.",
+      "event_type_raw": "busy_signal",
+      "canonical_type_id": null,
+      "event_kind": "occurrence",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent2",
+        "source_entity_id": "entity:519691976fbb5ded9822f0ba1a6d763e"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "then a busy signal",
+          "start_char": 352,
+          "end_char": 370,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt11",
+        "response_sha256": "37b7b5dae396ebcb29908d6f2e09386bc9c79266d6d91d591a7c45fd3f56dfc2",
+        "response_attempt": 1
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "edge:47b66d3bb7385edea55b87b4409fdd78",
+      "source_id": "event:e718a93e4b5f54a9a89953ef0554264c",
+      "target_id": "entity:83e1028373d450b6bc1e6cf72f29c42c",
+      "relation_family": "semantic_role",
+      "predicate_raw": "caller",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'caller' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Person identifying himself as John Smith called my workplace",
+          "start_char": 0,
+          "end_char": 60,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt1:1",
+        "response_sha256": "37b7b5dae396ebcb29908d6f2e09386bc9c79266d6d91d591a7c45fd3f56dfc2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:75f2ab4f7db4519b9e86fd17bfb52cc5",
+      "source_id": "event:e718a93e4b5f54a9a89953ef0554264c",
+      "target_id": "entity:08e4f8020c165ade9f8fd1278f606288",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "called my workplace",
+          "start_char": 41,
+          "end_char": 60,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt1:2",
+        "response_sha256": "37b7b5dae396ebcb29908d6f2e09386bc9c79266d6d91d591a7c45fd3f56dfc2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:d271ce5b590c5b9b8b3228d56c83c911",
+      "source_id": "event:e718a93e4b5f54a9a89953ef0554264c",
+      "target_id": "entity:83e1028373d450b6bc1e6cf72f29c42c",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Person identifying himself as John Smith called my workplace",
+          "start_char": 0,
+          "end_char": 60,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt1:speaker_ref",
+        "response_sha256": "37b7b5dae396ebcb29908d6f2e09386bc9c79266d6d91d591a7c45fd3f56dfc2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:750e583663a4564caa701a6907d565e1",
+      "source_id": "event:fcba3c55bfdf537587df4d53a93342f3",
+      "target_id": "entity:57e392de84125ba7bcb374a35c658156",
+      "relation_family": "semantic_role",
+      "predicate_raw": "claimed_identity",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'claimed_identity' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Person identifying himself as John Smith",
+          "start_char": 0,
+          "end_char": 40,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt2:1",
+        "response_sha256": "37b7b5dae396ebcb29908d6f2e09386bc9c79266d6d91d591a7c45fd3f56dfc2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:aec8daa9fefd570f93442addfeba2e93",
+      "source_id": "event:fcba3c55bfdf537587df4d53a93342f3",
+      "target_id": "entity:83e1028373d450b6bc1e6cf72f29c42c",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Person identifying himself as John Smith",
+          "start_char": 0,
+          "end_char": 40,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt2:speaker_ref",
+        "response_sha256": "37b7b5dae396ebcb29908d6f2e09386bc9c79266d6d91d591a7c45fd3f56dfc2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:becaedf9349c5e7e8bdc1cd7bb2a5759",
+      "source_id": "event:e0e40cfe774a5a6ea9437d239c577e45",
+      "target_id": "entity:519691976fbb5ded9822f0ba1a6d763e",
+      "relation_family": "semantic_role",
+      "predicate_raw": "requested_person",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'requested_person' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "asked for me by first and last name",
+          "start_char": 65,
+          "end_char": 100,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt3:1",
+        "response_sha256": "37b7b5dae396ebcb29908d6f2e09386bc9c79266d6d91d591a7c45fd3f56dfc2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:57ea5ae4d7a15d3e89172343a66aafc2",
+      "source_id": "event:e0e40cfe774a5a6ea9437d239c577e45",
+      "target_id": "entity:83e1028373d450b6bc1e6cf72f29c42c",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "asked for me by first and last name",
+          "start_char": 65,
+          "end_char": 100,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt3:speaker_ref",
+        "response_sha256": "37b7b5dae396ebcb29908d6f2e09386bc9c79266d6d91d591a7c45fd3f56dfc2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:0658c12b33b25580a2ba7b623bff71f2",
+      "source_id": "event:e754bac297745875a2d7d2fb005596bf",
+      "target_id": "entity:519691976fbb5ded9822f0ba1a6d763e",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Call was transferred to me",
+          "start_char": 102,
+          "end_char": 128,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt4:1",
+        "response_sha256": "37b7b5dae396ebcb29908d6f2e09386bc9c79266d6d91d591a7c45fd3f56dfc2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:8c4379c819b35d27adb8335c1113cab5",
+      "source_id": "event:e754bac297745875a2d7d2fb005596bf",
+      "target_id": "entity:08e4f8020c165ade9f8fd1278f606288",
+      "relation_family": "semantic_role",
+      "predicate_raw": "originating_workplace",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'originating_workplace' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Call was transferred to me",
+          "start_char": 102,
+          "end_char": 128,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt4:2",
+        "response_sha256": "37b7b5dae396ebcb29908d6f2e09386bc9c79266d6d91d591a7c45fd3f56dfc2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:245ab3ea15af51d8903e353cd076d283",
+      "source_id": "event:674c77532bd2545c8868c0eadf7940b5",
+      "target_id": "entity:519691976fbb5ded9822f0ba1a6d763e",
+      "relation_family": "semantic_role",
+      "predicate_raw": "addressee",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'addressee' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "this person asked if he was speaking to me",
+          "start_char": 133,
+          "end_char": 175,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt5:1",
+        "response_sha256": "37b7b5dae396ebcb29908d6f2e09386bc9c79266d6d91d591a7c45fd3f56dfc2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:b4e7937cc5f75946b8289064b1fd84ea",
+      "source_id": "event:674c77532bd2545c8868c0eadf7940b5",
+      "target_id": "entity:519691976fbb5ded9822f0ba1a6d763e",
+      "relation_family": "semantic_role",
+      "predicate_raw": "person_named_in_question",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'person_named_in_question' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "using my first and last name",
+          "start_char": 177,
+          "end_char": 205,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt5:2",
+        "response_sha256": "37b7b5dae396ebcb29908d6f2e09386bc9c79266d6d91d591a7c45fd3f56dfc2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:a762543c09bf51c1aa2f7335846f24e7",
+      "source_id": "event:674c77532bd2545c8868c0eadf7940b5",
+      "target_id": "entity:83e1028373d450b6bc1e6cf72f29c42c",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "this person asked if he was speaking to me, using my first and last name",
+          "start_char": 133,
+          "end_char": 205,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt5:speaker_ref",
+        "response_sha256": "37b7b5dae396ebcb29908d6f2e09386bc9c79266d6d91d591a7c45fd3f56dfc2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:f6775d8466dd5deaa192974bdcd113b0",
+      "source_id": "event:24a0c2e56d7e5e08995bfa812050340c",
+      "target_id": "entity:83e1028373d450b6bc1e6cf72f29c42c",
+      "relation_family": "semantic_role",
+      "predicate_raw": "addressee",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'addressee' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I answered \"yes\"",
+          "start_char": 207,
+          "end_char": 223,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt6:1",
+        "response_sha256": "37b7b5dae396ebcb29908d6f2e09386bc9c79266d6d91d591a7c45fd3f56dfc2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:e9373341ecde52fda076ba0bac3f43ac",
+      "source_id": "event:24a0c2e56d7e5e08995bfa812050340c",
+      "target_id": "entity:519691976fbb5ded9822f0ba1a6d763e",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I answered \"yes\"",
+          "start_char": 207,
+          "end_char": 223,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt6:speaker_ref",
+        "response_sha256": "37b7b5dae396ebcb29908d6f2e09386bc9c79266d6d91d591a7c45fd3f56dfc2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:0f4f347d5e94572b85f9fa31c6c83a68",
+      "source_id": "event:6ebc33ffebe75997a1b35cbd5de5af2a",
+      "target_id": "entity:83e1028373d450b6bc1e6cf72f29c42c",
+      "relation_family": "semantic_role",
+      "predicate_raw": "caller",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'caller' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "he hung up",
+          "start_char": 228,
+          "end_char": 238,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt7:1",
+        "response_sha256": "37b7b5dae396ebcb29908d6f2e09386bc9c79266d6d91d591a7c45fd3f56dfc2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:dce43a4d86e75817beb3a3750adbc897",
+      "source_id": "event:f00789c1a1fc5e13bc4af7242763b428",
+      "target_id": "entity:519691976fbb5ded9822f0ba1a6d763e",
+      "relation_family": "semantic_role",
+      "predicate_raw": "attempting_person",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'attempting_person' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Attempts to contact this person",
+          "start_char": 278,
+          "end_char": 309,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt9:1",
+        "response_sha256": "37b7b5dae396ebcb29908d6f2e09386bc9c79266d6d91d591a7c45fd3f56dfc2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:8829b0af67f95f3b8a854be0635a650d",
+      "source_id": "event:f00789c1a1fc5e13bc4af7242763b428",
+      "target_id": "entity:83e1028373d450b6bc1e6cf72f29c42c",
+      "relation_family": "semantic_role",
+      "predicate_raw": "contact_target",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'contact_target' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "contact this person",
+          "start_char": 290,
+          "end_char": 309,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt9:2",
+        "response_sha256": "37b7b5dae396ebcb29908d6f2e09386bc9c79266d6d91d591a7c45fd3f56dfc2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:5d00be0e2a48559e92dd006be71e88e6",
+      "source_id": "event:f00789c1a1fc5e13bc4af7242763b428",
+      "target_id": "entity:6e58d719622959e498f4c7f720cfaff8",
+      "relation_family": "semantic_role",
+      "predicate_raw": "phone_number_used",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'phone_number_used' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "by above phone #",
+          "start_char": 310,
+          "end_char": 326,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt9:3",
+        "response_sha256": "37b7b5dae396ebcb29908d6f2e09386bc9c79266d6d91d591a7c45fd3f56dfc2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:60374d208681582088cd3af26dcc9dc6",
+      "source_id": "event:664f41856cc95c95af4e67f1653d0151",
+      "target_id": "entity:6e58d719622959e498f4c7f720cfaff8",
+      "relation_family": "semantic_role",
+      "predicate_raw": "phone_number",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'phone_number' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "by above phone #",
+          "start_char": 310,
+          "end_char": 326,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt10:1",
+        "response_sha256": "37b7b5dae396ebcb29908d6f2e09386bc9c79266d6d91d591a7c45fd3f56dfc2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:e6e7448ff1a35211b01ba3d03ccf69d3",
+      "source_id": "event:5c2b7829505f56f2aab0d3aa24f12a63",
+      "target_id": "entity:6e58d719622959e498f4c7f720cfaff8",
+      "relation_family": "semantic_role",
+      "predicate_raw": "phone_number",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'phone_number' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "by above phone #",
+          "start_char": 310,
+          "end_char": 326,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt11:1",
+        "response_sha256": "37b7b5dae396ebcb29908d6f2e09386bc9c79266d6d91d591a7c45fd3f56dfc2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:09130492d614511d91e7de6c8afd7e22",
+      "source_id": "event:fcba3c55bfdf537587df4d53a93342f3",
+      "target_id": "event:e718a93e4b5f54a9a89953ef0554264c",
+      "relation_family": "interaction",
+      "predicate_raw": "identity claim made in the call",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The caller's self-identification is part of the reported call to the workplace.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "Person identifying himself as John Smith called my workplace",
+          "start_char": 0,
+          "end_char": 60,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel1",
+        "response_sha256": "37b7b5dae396ebcb29908d6f2e09386bc9c79266d6d91d591a7c45fd3f56dfc2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:2cbae2277c945f888d0f917aa426f506",
+      "source_id": "event:e0e40cfe774a5a6ea9437d239c577e45",
+      "target_id": "event:e718a93e4b5f54a9a89953ef0554264c",
+      "relation_family": "interaction",
+      "predicate_raw": "request made during call",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The caller's request for the reporter was made during the call to the workplace.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "called my workplace and asked for me by first and last name",
+          "start_char": 41,
+          "end_char": 100,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel2",
+        "response_sha256": "37b7b5dae396ebcb29908d6f2e09386bc9c79266d6d91d591a7c45fd3f56dfc2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:d422b0b9c23154e98eb412ff94cb7b4b",
+      "source_id": "event:e718a93e4b5f54a9a89953ef0554264c",
+      "target_id": "event:e754bac297745875a2d7d2fb005596bf",
+      "relation_family": "temporal",
+      "predicate_raw": "call transferred",
+      "canonical_predicate_id": null,
+      "temporal_kind": "precedence",
+      "description": "The call to the workplace preceded its transfer to the reporter.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "called my workplace",
+          "start_char": 41,
+          "end_char": 60,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "Call was transferred to me",
+          "start_char": 102,
+          "end_char": 128,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel3",
+        "response_sha256": "37b7b5dae396ebcb29908d6f2e09386bc9c79266d6d91d591a7c45fd3f56dfc2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:56dbdec9ab835f03a8392eec18583ff9",
+      "source_id": "event:e0e40cfe774a5a6ea9437d239c577e45",
+      "target_id": "event:e754bac297745875a2d7d2fb005596bf",
+      "relation_family": "interaction",
+      "predicate_raw": "request followed by transfer to requested person",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The caller asked for the reporter and the call was then transferred to the reporter.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "asked for me by first and last name",
+          "start_char": 65,
+          "end_char": 100,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "Call was transferred to me",
+          "start_char": 102,
+          "end_char": 128,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel4",
+        "response_sha256": "37b7b5dae396ebcb29908d6f2e09386bc9c79266d6d91d591a7c45fd3f56dfc2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:d1ebacd0ef9d54bda4e0d527acc39cab",
+      "source_id": "event:e754bac297745875a2d7d2fb005596bf",
+      "target_id": "event:674c77532bd2545c8868c0eadf7940b5",
+      "relation_family": "temporal",
+      "predicate_raw": "question asked after transfer",
+      "canonical_predicate_id": null,
+      "temporal_kind": "precedence",
+      "description": "The call was transferred to the reporter before the caller asked whether he was speaking to the reporter.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Call was transferred to me",
+          "start_char": 102,
+          "end_char": 128,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "this person asked if he was speaking to me",
+          "start_char": 133,
+          "end_char": 175,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel5",
+        "response_sha256": "37b7b5dae396ebcb29908d6f2e09386bc9c79266d6d91d591a7c45fd3f56dfc2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:98cee2dc931551919cf0df0aabda46bd",
+      "source_id": "event:674c77532bd2545c8868c0eadf7940b5",
+      "target_id": "event:24a0c2e56d7e5e08995bfa812050340c",
+      "relation_family": "interaction",
+      "predicate_raw": "answer responds to question",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The reporter's “yes” was an answer to the caller's question about whether he was speaking to the reporter.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "this person asked if he was speaking to me",
+          "start_char": 133,
+          "end_char": 175,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "I answered \"yes\"",
+          "start_char": 207,
+          "end_char": 223,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel6",
+        "response_sha256": "37b7b5dae396ebcb29908d6f2e09386bc9c79266d6d91d591a7c45fd3f56dfc2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:27d83ab581a35e1780bfc2c5d6f42195",
+      "source_id": "event:674c77532bd2545c8868c0eadf7940b5",
+      "target_id": "event:24a0c2e56d7e5e08995bfa812050340c",
+      "relation_family": "temporal",
+      "predicate_raw": "question precedes answer",
+      "canonical_predicate_id": null,
+      "temporal_kind": "precedence",
+      "description": "The caller asked the question before the reporter answered.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "this person asked if he was speaking to me",
+          "start_char": 133,
+          "end_char": 175,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "I answered \"yes\"",
+          "start_char": 207,
+          "end_char": 223,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel7",
+        "response_sha256": "37b7b5dae396ebcb29908d6f2e09386bc9c79266d6d91d591a7c45fd3f56dfc2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:4f74a99b114c540586a52bbaa744f72e",
+      "source_id": "event:24a0c2e56d7e5e08995bfa812050340c",
+      "target_id": "event:6ebc33ffebe75997a1b35cbd5de5af2a",
+      "relation_family": "temporal",
+      "predicate_raw": "caller hangs up after answer",
+      "canonical_predicate_id": null,
+      "temporal_kind": "precedence",
+      "description": "The caller hung up after the reporter answered.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I answered \"yes\" and he hung up",
+          "start_char": 207,
+          "end_char": 238,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel8",
+        "response_sha256": "37b7b5dae396ebcb29908d6f2e09386bc9c79266d6d91d591a7c45fd3f56dfc2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:56e0f1182a3d57c7ada1866dc770912b",
+      "source_id": "event:6ebc33ffebe75997a1b35cbd5de5af2a",
+      "target_id": "event:f00789c1a1fc5e13bc4af7242763b428",
+      "relation_family": "temporal",
+      "predicate_raw": "later attempts to contact caller",
+      "canonical_predicate_id": null,
+      "temporal_kind": "precedence",
+      "description": "The attempts to contact the caller by the referenced number are described after the caller hung up, as subsequent follow-up.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "he hung up",
+          "start_char": 228,
+          "end_char": 238,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "Attempts to contact this person by above phone #",
+          "start_char": 278,
+          "end_char": 326,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel10",
+        "response_sha256": "37b7b5dae396ebcb29908d6f2e09386bc9c79266d6d91d591a7c45fd3f56dfc2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:ed3b8d12da3554849da0d295d0054657",
+      "source_id": "event:f00789c1a1fc5e13bc4af7242763b428",
+      "target_id": "event:664f41856cc95c95af4e67f1653d0151",
+      "relation_family": "causal",
+      "predicate_raw": "contact attempt produces rings",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The phone rings one or two times as an outcome of the attempts to contact the caller.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Attempts to contact this person by above phone # results in 1 or 2 rings",
+          "start_char": 278,
+          "end_char": 350,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel11",
+        "response_sha256": "37b7b5dae396ebcb29908d6f2e09386bc9c79266d6d91d591a7c45fd3f56dfc2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:eac637cf0ce5554182519d1f0d26517f",
+      "source_id": "event:664f41856cc95c95af4e67f1653d0151",
+      "target_id": "event:5c2b7829505f56f2aab0d3aa24f12a63",
+      "relation_family": "temporal",
+      "predicate_raw": "rings followed by busy signal",
+      "canonical_predicate_id": null,
+      "temporal_kind": "precedence",
+      "description": "The busy signal follows one or two rings.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "1 or 2 rings, then a busy signal",
+          "start_char": 338,
+          "end_char": 370,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel12",
+        "response_sha256": "37b7b5dae396ebcb29908d6f2e09386bc9c79266d6d91d591a7c45fd3f56dfc2",
+        "response_attempt": 1
+      }
+    }
+  ],
+  "unresolved": [
+    {
+      "stage": "pass1",
+      "record_type": "Entity",
+      "reason": "quote_not_found",
+      "raw_record": {
+        "local_id": "ent6",
+        "entity_type": "location",
+        "name": "Shamong, NJ",
+        "description": "Location shown in the information on the ID.",
+        "evidence": {
+          "quote": "Information on ID was Shamong in NJ"
+        }
+      },
+      "related_ids": [
+        "ent6"
+      ]
+    },
+    {
+      "stage": "pass1",
+      "record_type": "Entity",
+      "reason": "quote_not_found",
+      "raw_record": {
+        "local_id": "ent7",
+        "entity_type": "caller_id_information",
+        "name": "ID information",
+        "description": "Information associated with the incoming call that indicated Shamong in New Jersey.",
+        "evidence": {
+          "quote": "Information on ID was Shamong in NJ"
+        }
+      },
+      "related_ids": [
+        "ent7"
+      ]
+    },
+    {
+      "stage": "pass1",
+      "record_type": "Event",
+      "reason": "quote_not_found",
+      "raw_record": {
+        "local_id": "evt8",
+        "event_type": "caller_id_state",
+        "label": "ID information indicates Shamong, New Jersey",
+        "description": "The information on the ID was Shamong in New Jersey.",
+        "event_kind": "state",
+        "realization_status": "performed",
+        "modality": "actual",
+        "assertion": {
+          "source_kind": "narrator",
+          "source_entity_ref": "ent2",
+          "epistemic_status": "asserted"
+        },
+        "polarity": "positive",
+        "arguments": [
+          {
+            "role": "information_source",
+            "entity_ref": "ent7",
+            "evidence": {
+              "quote": "Information on ID"
+            }
+          },
+          {
+            "role": "indicated_location",
+            "entity_ref": "ent6",
+            "evidence": {
+              "quote": "was Shamong in NJ"
+            }
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "Information on ID was Shamong in NJ"
+          }
+        ]
+      },
+      "related_ids": [
+        "evt8"
+      ]
+    },
+    {
+      "stage": "pass2",
+      "record_type": "relation",
+      "reason": "unknown_or_rejected_endpoint",
+      "raw_record": {
+        "local_id": "rel9",
+        "source_ref": "evt8",
+        "target_ref": "evt1",
+        "predicate_raw": "ID information associated with incoming call",
+        "relation_family": "other",
+        "description": "The ID information giving the location is presented in the narrative as information associated with the caller's call.",
+        "certainty": "strongly_supported",
+        "evidence": [
+          {
+            "quote": "called my workplace"
+          },
+          {
+            "quote": "Information on ID was Shamong in NJ"
+          }
+        ]
+      },
+      "related_ids": [
+        "evt8",
+        "evt1"
+      ]
+    },
+    {
+      "stage": "pass2",
+      "record_type": "relation",
+      "reason": "unknown_or_rejected_endpoint",
+      "raw_record": {
+        "local_id": "rel13",
+        "source_ref": "ent7",
+        "target_ref": "ent6",
+        "predicate_raw": "indicates location",
+        "relation_family": "entity_relation",
+        "description": "The ID information indicates Shamong, New Jersey.",
+        "certainty": "explicit",
+        "evidence": [
+          {
+            "quote": "Information on ID was Shamong in NJ"
+          }
+        ]
+      },
+      "related_ids": [
+        "ent7",
+        "ent6"
+      ]
+    }
+  ]
+}

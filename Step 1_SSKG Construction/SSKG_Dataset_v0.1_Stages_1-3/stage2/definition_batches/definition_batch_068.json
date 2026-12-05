@@ -1,0 +1,1204 @@
+{
+  "definitions": [
+    {
+      "definition_id": "event_type::screen_display::",
+      "semantic_class": "event_type",
+      "raw_label": "screen_display",
+      "definition": "An event in which an amount or other content appears on a screen. The observed instance reports $7,000 appearing after the customer was told to type $70; it does not establish why the displayed amount differed.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "$7000.00 showed on the screen."
+      ],
+      "near_miss_distinctions": [
+        "Different from the customer entering an amount: this label describes what appeared on the screen."
+      ],
+      "evidence_context_ids": [
+        "event:add95aeb95595aa8b897ea9fb545a733"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::screen_display::"
+    },
+    {
+      "definition_id": "event_type::screenshot::",
+      "semantic_class": "event_type",
+      "raw_label": "screenshot",
+      "definition": "An event in which a person captures a screenshot of information, here an order number. The instance does not specify where the screenshot was stored or whether it was later sent.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "I screenshot the order number."
+      ],
+      "near_miss_distinctions": [
+        "Different from attaching or sending a screenshot, neither of which is stated in this instance."
+      ],
+      "evidence_context_ids": [
+        "event:bc0a2152b04b5ff0a6150f9b0b07e032"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::screenshot::"
+    },
+    {
+      "definition_id": "event_type::screenshot_attachment_state::",
+      "semantic_class": "event_type",
+      "raw_label": "screenshot_attachment_state",
+      "definition": "A statement indicating that screenshots are attached. The observed wording does not identify who attached them or when.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Attached are screenshots."
+      ],
+      "near_miss_distinctions": [
+        "Different from taking a screenshot or explicitly sending one; this instance only asserts an attachment state."
+      ],
+      "evidence_context_ids": [
+        "event:34bf281239765601bc60e16b43a191df"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::screenshot_attachment_state::"
+    },
+    {
+      "definition_id": "event_type::screenshot_request::",
+      "semantic_class": "event_type",
+      "raw_label": "screenshot_request",
+      "definition": "A request or instruction for someone to send a screenshot after completing an action. The instance records the request, not its fulfillment.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "send screenshot when done."
+      ],
+      "near_miss_distinctions": [
+        "Different from taking or sending a screenshot as a completed event."
+      ],
+      "evidence_context_ids": [
+        "event:afd4a04c0cf3513196f96f240a6f171a"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::screenshot_request::"
+    },
+    {
+      "definition_id": "event_type::search result::",
+      "semantic_class": "event_type",
+      "raw_label": "search result",
+      "definition": "A reported outcome of a search, in this instance that an address could not be found. The wording does not specify the search service or prove the address does not exist.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "it's no were to be found"
+      ],
+      "near_miss_distinctions": [
+        "Different from the search activity itself; this label concerns the reported outcome."
+      ],
+      "evidence_context_ids": [
+        "event:5d400832f1445733b837055721840684"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::search result::"
+    },
+    {
+      "definition_id": "event_type::search::",
+      "semantic_class": "event_type",
+      "raw_label": "search",
+      "definition": "An attempt or activity of looking for information, a person, product, opportunity, website, or other target. The observed instances include general looking, internet and Yahoo searches, and looking up scam information; success is not required.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "I was looking for a beagle puppy.",
+        "I tried to do a yahoo search on the website.",
+        "I looked up Secret Shopper scams."
+      ],
+      "near_miss_distinctions": [
+        "Different from search_result, which reports an outcome, and search_finding, which states what the search revealed."
+      ],
+      "evidence_context_ids": [
+        "event:7a5aead312c05bac9962b394e93bd3d2",
+        "event:3b0d296efd085053b9f9bc92140ee029",
+        "event:933d6d18fbc155928a9bb5aee5acc9e8",
+        "event:c59f7ba861c0514fb3afb4480f05400d",
+        "event:7f2b973992315ec5a3c4aa3ff56be4ac",
+        "event:7673ed5a98495a13b35f5f85a365f10d",
+        "event:416a39c5a8225e5e8b49bdf9207f4dc7",
+        "event:6c5f7854d6f651d296ebb035c56f9748"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::search::"
+    },
+    {
+      "definition_id": "event_type::search_and_discovery::",
+      "semantic_class": "event_type",
+      "raw_label": "search_and_discovery",
+      "definition": "An event combining a search for a target with its discovery; the instance describes finding a company online while looking for a dryer-duct cleaning service.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "I found this company online when I was searching for a company to clean the air ducts in my dryer."
+      ],
+      "near_miss_distinctions": [
+        "Different from search alone, which need not result in discovery."
+      ],
+      "evidence_context_ids": [
+        "event:0a60152f4d45501fb232467f3d4ec252"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::search_and_discovery::"
+    },
+    {
+      "definition_id": "event_type::search_and_report::",
+      "semantic_class": "event_type",
+      "raw_label": "search_and_report",
+      "definition": "A person looks up a name and reports the result to another person; here the reported result is that nothing was found under that name.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "she looked up my name and said there was nothing there under my name."
+      ],
+      "near_miss_distinctions": [
+        "Different from search_result, which labels a result without specifically including reporting it to someone."
+      ],
+      "evidence_context_ids": [
+        "event:1cbd2dc5552f5f7da94c37a13e866fa6"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::search_and_report::"
+    },
+    {
+      "definition_id": "event_type::search_and_view_sale_information::",
+      "semantic_class": "event_type",
+      "raw_label": "search_and_view_sale_information",
+      "definition": "An event in which a person searches online and sees sale-related information about clothing, including free shipping.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "I googled and saw clothing sale with free shipping"
+      ],
+      "near_miss_distinctions": [
+        "Different from searching for reviews or merely seeing an advertisement; the observed content is sale information."
+      ],
+      "evidence_context_ids": [
+        "event:b8943223a6695c978ff834abdf9e694d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::search_and_view_sale_information::"
+    },
+    {
+      "definition_id": "event_type::search_failure::",
+      "semantic_class": "event_type",
+      "raw_label": "search_failure",
+      "definition": "A reported failure to locate or retrieve a particular record; here a business could no longer find a confirmation order after three weeks. The instance does not say whether a search was actually conducted or explain the cause.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "they just suddenly can’t find my confirmation order"
+      ],
+      "near_miss_distinctions": [
+        "Different from a person's unsuccessful web search; this instance concerns a business's inability to find an order record."
+      ],
+      "evidence_context_ids": [
+        "event:e5d388248f4854aea96da625c7788d59"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::search_failure::"
+    },
+    {
+      "definition_id": "event_type::search_finding::",
+      "semantic_class": "event_type",
+      "raw_label": "search_finding",
+      "definition": "A claim about information revealed by a search, including a search result about a phone number or domains associated with similar services. The event records the reported finding, not independent verification of its truth.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "DOES NOT BELONG TO THE IRS",
+        "a search on their IP revealed that they owned many domains with very similar 'services'"
+      ],
+      "near_miss_distinctions": [
+        "Different from search, which is the activity, and search_result, which is used for reported result instances including no-result outcomes."
+      ],
+      "evidence_context_ids": [
+        "event:cc807cc7afb551c096c417870125931b",
+        "event:b1c6d718a4b05235a9fff1f836b70a92"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::search_finding::"
+    },
+    {
+      "definition_id": "event_type::search_for_contact_information::",
+      "semantic_class": "event_type",
+      "raw_label": "search_for_contact_information",
+      "definition": "An attempt to find contact information for a company, whether on its website or elsewhere online. The observed instance says the information could not be found.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The company has zero contact information on their website or anywhere on the internet that i could find."
+      ],
+      "near_miss_distinctions": [
+        "Different from searching for a company or product generally; the target is specifically contact information."
+      ],
+      "evidence_context_ids": [
+        "event:2f82a6233a825589b8c4e28b91add306"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::search_for_contact_information::"
+    },
+    {
+      "definition_id": "event_type::search_for_income::",
+      "semantic_class": "event_type",
+      "raw_label": "search_for_income",
+      "definition": "An attempt to find a legitimate way to earn extra money, in the observed instance through doing surveys.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "I was trying to find a legitimate way of making extra money doing surveys"
+      ],
+      "near_miss_distinctions": [
+        "Different from searching for a product, service, or information without the stated income-seeking purpose."
+      ],
+      "evidence_context_ids": [
+        "event:f4cb388e76d859e78610d0a5b89706de"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::search_for_income::"
+    },
+    {
+      "definition_id": "event_type::search_result::",
+      "semantic_class": "event_type",
+      "raw_label": "search_result",
+      "definition": "A reported outcome or finding from a search, including no results, a sparse trace, or a specific result found. The instances cover both negative and positive outcomes and do not establish that the reported information is independently true.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A google search did not find anyone by that name here in Newport or Jacksonville, NC.",
+        "found a number of other reported scams with a nearly identical scenario",
+        "found it to be a tiny little building with a liquor store front in Staten Island"
+      ],
+      "near_miss_distinctions": [
+        "Different from search, which is the activity, and from more specific labels that describe reporting or a particular kind of search result."
+      ],
+      "evidence_context_ids": [
+        "event:803254274e5659678b2b6bdf48709e42",
+        "event:accbc35d9dc9564f963bfe7f7d1bb199",
+        "event:1ed77c75237f5e7da8f532574a9c32bc",
+        "event:cf1297af5b5454dd963dd7a7b1c24c33",
+        "event:4ce55d94e0fd5c5b95994041006908a7",
+        "event:7ab3744435a85056a3b3b34f1352f96b",
+        "event:76857c41193f5bf1b3abaea1108a435a",
+        "event:18ee2e4e94605d9899e68a4ee1d539ac"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::search_result::"
+    },
+    {
+      "definition_id": "event_type::search_result_description::",
+      "semantic_class": "event_type",
+      "raw_label": "search_result_description",
+      "definition": "A description of a characteristic of search-result sites; here the narrator says four of the sites were in Arabic.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The other 4 sites were in Arabic."
+      ],
+      "near_miss_distinctions": [
+        "Different from reporting whether a result identifies a scammer; this instance describes the language of result sites."
+      ],
+      "evidence_context_ids": [
+        "event:179e09d839e35c6b9b3face1450962eb"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::search_result_description::"
+    },
+    {
+      "definition_id": "event_type::search_result_report::",
+      "semantic_class": "event_type",
+      "raw_label": "search_result_report",
+      "definition": "A report of what search-result pages stated; here two of six hits reportedly identified a person as a scammer and described a matching charge.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "of the 6 hits the first 2 noted him as scammer charging the same amount he quoted us."
+      ],
+      "near_miss_distinctions": [
+        "Different from a search_result_description that describes a site attribute such as language."
+      ],
+      "evidence_context_ids": [
+        "event:8c3075fe8d195049828458452e891d54"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::search_result_report::"
+    },
+    {
+      "definition_id": "event_type::search_reviews::",
+      "semantic_class": "event_type",
+      "raw_label": "search_reviews",
+      "definition": "An online search specifically for reviews of a named website or business.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "I googled Berrylook.com reviews"
+      ],
+      "near_miss_distinctions": [
+        "Different from a general search for the website or its sale information; the target is reviews."
+      ],
+      "evidence_context_ids": [
+        "event:06d1e25673b45ebba654d7a8bac969ac"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::search_reviews::"
+    },
+    {
+      "definition_id": "event_type::search_state::",
+      "semantic_class": "event_type",
+      "raw_label": "search_state",
+      "definition": "A description of being in the process of looking for something; the instance specifies looking for an apartment without describing a discrete search outcome.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "I am in the process of looking for an apartment"
+      ],
+      "near_miss_distinctions": [
+        "Different from a completed search result; the wording presents an ongoing state or process."
+      ],
+      "evidence_context_ids": [
+        "event:355d096980cf5cd2bcd7a0c468199c89"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::search_state::"
+    },
+    {
+      "definition_id": "event_type::searching::",
+      "semantic_class": "event_type",
+      "raw_label": "searching",
+      "definition": "A proposition that someone was looking for a person or information. In the observed instance, this is what callers said they were doing, not an independently established fact.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "they were looking for my name"
+      ],
+      "near_miss_distinctions": [
+        "Different from an established search activity: this instance reports a claim made by callers."
+      ],
+      "evidence_context_ids": [
+        "event:5a34ebe250705e87b2c6ec2a1f045872"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::searching::"
+    },
+    {
+      "definition_id": "event_type::security_breach_found::",
+      "semantic_class": "event_type",
+      "raw_label": "security_breach_found",
+      "definition": "A communicated claim that a security breach was found on an account. The instance reports what a robocall said and does not establish that a breach existed.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "A robo call was received telling that a security breech was found. on my Apple account."
+      ],
+      "near_miss_distinctions": [
+        "Different from a verified security breach or a person's later security setup; this label captures the reported discovery claim."
+      ],
+      "evidence_context_ids": [
+        "event:714693b6533e55f791484c9947dca4ac"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::security_breach_found::"
+    },
+    {
+      "definition_id": "event_type::security_service_sale::",
+      "semantic_class": "event_type",
+      "raw_label": "security_service_sale",
+      "definition": "An allegation that operators sell security services and charge customers varying amounts, reported here as $200 to $1,000 depending on the customer.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "sell security and charge customer $200 to $1000 it depends customer to customer"
+      ],
+      "near_miss_distinctions": [
+        "Different from setting up security measures, which is an action taken to protect an account rather than selling a service."
+      ],
+      "evidence_context_ids": [
+        "event:d108bf1f682b555b8b98cd0d43ab1ee7"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::security_service_sale::"
+    },
+    {
+      "definition_id": "event_type::security_setup::",
+      "semantic_class": "event_type",
+      "raw_label": "security_setup",
+      "definition": "An action of putting additional security measures in place after recognizing a compromise. The instance does not specify which measures.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "setup extra security measures"
+      ],
+      "near_miss_distinctions": [
+        "Different from selling security services or merely being told that a breach was found."
+      ],
+      "evidence_context_ids": [
+        "event:7e5645bea93a558c8351ba9a851831a4"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::security_setup::"
+    },
+    {
+      "definition_id": "event_type::see_advertisement::",
+      "semantic_class": "event_type",
+      "raw_label": "see_advertisement",
+      "definition": "An event in which a person sees an advertising line for a named website while watching a channel.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "I saw a line of advertising BerryLook.com"
+      ],
+      "near_miss_distinctions": [
+        "Different from seeing a product advertised on a specified social-media platform; the instance describes an advertising line while watching a channel."
+      ],
+      "evidence_context_ids": [
+        "event:63f95cc81e0052c7bec0be5a7fb4897c"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::see_advertisement::"
+    },
+    {
+      "definition_id": "event_type::seeing::",
+      "semantic_class": "event_type",
+      "raw_label": "seeing",
+      "definition": "An event in which a person sees a product or its presentation on a platform; here toothpaste is seen on Facebook, with advertising implied by context but not explicit in the quoted wording.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "one day I see it on Facebook"
+      ],
+      "near_miss_distinctions": [
+        "Different from searching for the item; this label describes encountering or viewing it."
+      ],
+      "evidence_context_ids": [
+        "event:ca82c439858659d6925c392c07a5fe56"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::seeing::"
+    },
+    {
+      "definition_id": "event_type::seeing_advertisement::",
+      "semantic_class": "event_type",
+      "raw_label": "seeing_advertisement",
+      "definition": "An event in which a person sees an advertisement, here on Facebook.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "an ad I saw on Facebook"
+      ],
+      "near_miss_distinctions": [
+        "Different from seeing an item on Facebook without the wording explicitly identifying it as an ad."
+      ],
+      "evidence_context_ids": [
+        "event:ccd3487c6f37543daeb0b2148c03f9e6"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::seeing_advertisement::"
+    },
+    {
+      "definition_id": "event_type::seek_refund::",
+      "semantic_class": "event_type",
+      "raw_label": "seek_refund",
+      "definition": "An attempt to obtain money credited back to a payment card through PayPal. The instance describes an ongoing effort and does not specify its communications or outcome.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "I'm going back in fourth to get money credit back on my card through PayPal."
+      ],
+      "near_miss_distinctions": [
+        "Different from receiving a refund, which is not established here."
+      ],
+      "evidence_context_ids": [
+        "event:e4271552a5565d13aeaa972737173a04"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::seek_refund::"
+    },
+    {
+      "definition_id": "event_type::selection::",
+      "semantic_class": "event_type",
+      "raw_label": "selection",
+      "definition": "The observed uses differ: someone may be represented as selected to receive a benefit, or an agent may choose a person, item, or option. Keep the meaning to selection or choosing as stated; some instances report a claim of being selected, not a verified selection.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "I had been selected to receive 1400.00",
+        "We went with \"Johnny\"",
+        "until we chose the one we wanted.",
+        "Well I took the non tracking"
+      ],
+      "near_miss_distinctions": [
+        "Selection as being picked for a benefit differs from a person's choice among alternatives; these uses are grouped by the raw label but should not be assumed to have the same participants or direction."
+      ],
+      "evidence_context_ids": [
+        "event:3aa866f601195eab95a0f5d1803805e9",
+        "event:82d4fe485e1a5d94905a2f134882a359",
+        "event:12812572cb955943a29f1cd244fe95a5",
+        "event:73dbcb6a4b8c58b199758ab5a383d7d6"
+      ],
+      "uncertainty": "high",
+      "context_key": "event_type::selection::"
+    },
+    {
+      "definition_id": "event_type::selection_claim::",
+      "semantic_class": "event_type",
+      "raw_label": "selection_claim",
+      "definition": "A communicated claim that a person has been chosen for a role, here as a mystery shopper. The instance records what an email said, not whether the selection was genuine.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "I received an email saying that I was chosen to be a mystery shopper."
+      ],
+      "near_miss_distinctions": [
+        "Different from a verified selection or an unqualified choice among options."
+      ],
+      "evidence_context_ids": [
+        "event:bfd4370b3673596eaa6592094b02fc8a"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::selection_claim::"
+    },
+    {
+      "definition_id": "event_type::selection_for_grant::",
+      "semantic_class": "event_type",
+      "raw_label": "selection_for_grant",
+      "definition": "A caller's proposition that the recipient was selected to receive a specified federal grant, with stated eligibility grounds. The narrative does not establish that the selection or grant was real.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "I was one of 1500 people in Ohio picked to receive a federal grant in the amount of $9200."
+      ],
+      "near_miss_distinctions": [
+        "More specifically concerns an asserted selection for a grant, unlike general selection claims for a job or role."
+      ],
+      "evidence_context_ids": [
+        "event:03720992bc945caea685782781de0cdf"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::selection_for_grant::"
+    },
+    {
+      "definition_id": "event_type::selection_notification::",
+      "semantic_class": "event_type",
+      "raw_label": "selection_notification",
+      "definition": "A response communicating to someone that they have been selected for a role, here as a secret shopper. The instance identifies a notification, without independently validating the selection.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "They sent me a response to my request stating I was selected to be a secret shopper."
+      ],
+      "near_miss_distinctions": [
+        "Different from a selection claim without emphasis on the response or notification event."
+      ],
+      "evidence_context_ids": [
+        "event:a7123b7c105b5283b6338b83db2013a8"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::selection_notification::"
+    },
+    {
+      "definition_id": "event_type::self_description::",
+      "semantic_class": "event_type",
+      "raw_label": "self_description",
+      "definition": "An event in which a person describes themself; the observed instance says the sender proceeded to describe herself at length, without giving the description's content.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "and proceeded to overly describe herself."
+      ],
+      "near_miss_distinctions": [
+        "Different from self-identification, which gives or withholds a name or identity."
+      ],
+      "evidence_context_ids": [
+        "event:ddbac99bfeca50b69478be4896100bf8"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::self_description::"
+    },
+    {
+      "definition_id": "event_type::self_identification::",
+      "semantic_class": "event_type",
+      "raw_label": "self_identification",
+      "definition": "An event or reported absence of an event in which a caller gives a name or other identification of themself. Instances include a caller not identifying themself and callers giving names; the truth or authenticity of a given name is not established.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The caller did not identify themselves.",
+        "they give me a clearly fake name"
+      ],
+      "near_miss_distinctions": [
+        "Different from introducing oneself with additional affiliation or greeting, as in self_introduction."
+      ],
+      "evidence_context_ids": [
+        "event:10c7dbaa7d4f5916851db21ef5d7c759",
+        "event:877834bbd5245ef7b8e4cb1b19112a84",
+        "event:c012c3d086d65ed7921c8ede39d1f684"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::self_identification::"
+    },
+    {
+      "definition_id": "event_type::self_introduction::",
+      "semantic_class": "event_type",
+      "raw_label": "self_introduction",
+      "definition": "An event in which a speaker introduces themself to a recipient and may identify an affiliation; here Sarah says who she is calling with.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Hello this is Sarah calling with webstore jobs.org"
+      ],
+      "near_miss_distinctions": [
+        "Different from merely giving or withholding a name without an introductory utterance."
+      ],
+      "evidence_context_ids": [
+        "event:31b35352bd82568a9d891480772c2095"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::self_introduction::"
+    },
+    {
+      "definition_id": "event_type::self_representation::",
+      "semantic_class": "event_type",
+      "raw_label": "self_representation",
+      "definition": "An entity's portrayal of itself as being a particular website or business. The instance reports the actors' claimed identity, not an independently verified one.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "They portray themselves to be the website for UGG"
+      ],
+      "near_miss_distinctions": [
+        "Different from a person's spoken self-introduction; this instance concerns how website actors represent their identity."
+      ],
+      "evidence_context_ids": [
+        "event:e6e79f9dbe7c50c2b66b16bc94f6e33f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::self_representation::"
+    },
+    {
+      "definition_id": "event_type::sell_home::",
+      "semantic_class": "event_type",
+      "raw_label": "sell_home",
+      "definition": "Pressure or attempts by a caller or callers to get the complainant to sell their home to a named person. The instance says the complainant does not want to sell; no sale is reported.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "harassing me to sell my home",
+        "I don't want to sell my home to him"
+      ],
+      "near_miss_distinctions": [
+        "Different from a completed home sale; the observed use describes pressure and a contemplated sale."
+      ],
+      "evidence_context_ids": [
+        "event:dca2dcef7e5253ea86cd9778af793374"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::sell_home::"
+    },
+    {
+      "definition_id": "event_type::sell_items_on_platform::",
+      "semantic_class": "event_type",
+      "raw_label": "sell_items_on_platform",
+      "definition": "Selling items using online platforms such as Offer Up. The instance describes a seller's practice without specifying an individual completed transaction.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Uses platforms like Offer Up to sell Items"
+      ],
+      "near_miss_distinctions": [
+        "Different from selling a specific item in a particular transaction; the platform use is the focus."
+      ],
+      "evidence_context_ids": [
+        "event:eda95d06be665081ac31711f6ff775aa"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::sell_items_on_platform::"
+    },
+    {
+      "definition_id": "event_type::seller_communication::",
+      "semantic_class": "event_type",
+      "raw_label": "seller_communication",
+      "definition": "Communication from a seller about an offered animal's availability, age, price, purchase or delivery options, and location. The two instances concern seller-provided information at different times; they do not establish that the animal was available or that a purchase occurred.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Sasha was available for purchase.",
+        "She cost 600.00 and would either be shipped or pick up.",
+        "The only way to purchase her was with a Money Gram."
+      ],
+      "near_miss_distinctions": [
+        "Different from a buyer contacting the seller or from a seller's reply to a specific complaint; the emphasis is information communicated about the offering."
+      ],
+      "evidence_context_ids": [
+        "event:2c1d6c633c435576a3f66a50a94471fb",
+        "event:41a4044b5e94574987be5eaa9f436956"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::seller_communication::"
+    },
+    {
+      "definition_id": "event_type::seller_contact::",
+      "semantic_class": "event_type",
+      "raw_label": "seller_contact",
+      "definition": "A buyer's contact with a seller to ask about shipment status; the instance says the buyer contacted the seller three times over a week.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "contacted the seller 3 times for shipment status over the course of a week"
+      ],
+      "near_miss_distinctions": [
+        "Different from the seller's response or nonresponse; this label is the buyer-initiated contact."
+      ],
+      "evidence_context_ids": [
+        "event:2c73ae7030d55647bd49c505639e864d"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::seller_contact::"
+    },
+    {
+      "definition_id": "event_type::seller_email_response::",
+      "semantic_class": "event_type",
+      "raw_label": "seller_email_response",
+      "definition": "An email response attributed to a seller after a customer contact; here the customer says each of three contacts received a canned email. The label does not imply a substantive resolution.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "each time received canned email in return.",
+        "Hello ?, We are so sorry for the delayed of our processing time"
+      ],
+      "near_miss_distinctions": [
+        "Different from seller_nonresponse, because an email response was received, even if canned."
+      ],
+      "evidence_context_ids": [
+        "event:a37cd4c9276954c79f03a1e6a0cc0d68"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::seller_email_response::"
+    },
+    {
+      "definition_id": "event_type::seller_nonresponse::",
+      "semantic_class": "event_type",
+      "raw_label": "seller_nonresponse",
+      "definition": "A reported failure by a seller to respond or continue communicating after a buyer asks about merchandise or tracking. The instance does not establish the seller's reason.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "you never hear from her again as soon as you ask for the merchandise or tracking number",
+        "still won’t answer any of your messages"
+      ],
+      "near_miss_distinctions": [
+        "Different from a canned or otherwise inadequate response, which is still a response."
+      ],
+      "evidence_context_ids": [
+        "event:96d014073cc45424b2fe3a078d740d1c"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::seller_nonresponse::"
+    },
+    {
+      "definition_id": "event_type::seller_payment_acceptance::",
+      "semantic_class": "event_type",
+      "raw_label": "seller_payment_acceptance",
+      "definition": "A statement that the seller accepts credit cards as a payment method.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "They accept credit cards"
+      ],
+      "near_miss_distinctions": [
+        "Different from a specific buyer making a payment; this is a stated accepted payment method."
+      ],
+      "evidence_context_ids": [
+        "event:60f02088b2125fbba7bae276d6168043"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::seller_payment_acceptance::"
+    },
+    {
+      "definition_id": "event_type::seller_reply::",
+      "semantic_class": "event_type",
+      "raw_label": "seller_reply",
+      "definition": "A seller's response to a customer or case, with observed replies ranging from a delivery reassurance to an apology and proposed future-order discount in exchange for ending a case.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "he response was \"dont worry about delivery.\"",
+        "How about 20% discount for your next order and end this case?"
+      ],
+      "near_miss_distinctions": [
+        "Different from seller_email_response, which specifically identifies an email response described as canned; this label covers reply content more generally."
+      ],
+      "evidence_context_ids": [
+        "event:89ec7ffbe03e5a06849b6495d2a07dd0",
+        "event:66d3fb1064315a61a03f24a141b6a1f5"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::seller_reply::"
+    },
+    {
+      "definition_id": "event_type::selling::",
+      "semantic_class": "event_type",
+      "raw_label": "selling",
+      "definition": "An assertion or report that a person or business sells an item, product, or substance. The instances range from selling a specific item to general product offerings and an allegation of selling a substance; a completed transaction is not consistently stated.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Victim was selling item on Let Go for under $100",
+        "selling lethal dose pentobarbital",
+        "They sell all kinds of product"
+      ],
+      "near_miss_distinctions": [
+        "Different from selling_state, which presents a person's current selling activity, and selling_under_names, which focuses on seller identities."
+      ],
+      "evidence_context_ids": [
+        "event:024d3b5d4a405d3d837f522d6665b9dc",
+        "event:ae0ec3ab5bc7563795c7d533126a31b8",
+        "event:e4fd73bbfc8d5b2f8524957019ddc2de",
+        "event:deb2b9c882b85164926c3064379311b1"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::selling::"
+    },
+    {
+      "definition_id": "event_type::selling_state::",
+      "semantic_class": "event_type",
+      "raw_label": "selling_state",
+      "definition": "A person's stated current activity or status of selling a specified item; here the speaker says they are selling a motorcycle.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "I'm selling a motorcycle"
+      ],
+      "near_miss_distinctions": [
+        "Different from a general report that a business sells products or a report of a completed sale."
+      ],
+      "evidence_context_ids": [
+        "event:8f196817f0f6543e833b27ae11f4e385"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::selling_state::"
+    },
+    {
+      "definition_id": "event_type::selling_under_names::",
+      "semantic_class": "event_type",
+      "raw_label": "selling_under_names",
+      "definition": "A report that a seller offers goods using multiple names, with examples of names given. The instance does not establish who controls those names.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "I have seen them selling under many different names, Touchdown, Backpack United, etc."
+      ],
+      "near_miss_distinctions": [
+        "Different from selling itself; the distinguishing content is the use of multiple seller names."
+      ],
+      "evidence_context_ids": [
+        "event:99d08904b5e3515fb1e57af84e43084c"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::selling_under_names::"
+    },
+    {
+      "definition_id": "event_type::send::",
+      "semantic_class": "event_type",
+      "raw_label": "send",
+      "definition": "An act, planned act, or requested act of transferring or dispatching an item to a recipient. The instances include a request to send a picture and a stated plan to send a check; fulfillment is not established in either.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "send to me",
+        "Was going to send a check for the consumer to purchase software."
+      ],
+      "near_miss_distinctions": [
+        "More specific labels identify particular payloads or completed sending; do not infer completion from a request or future plan."
+      ],
+      "evidence_context_ids": [
+        "event:cf103e55359150cd9cd0610f2c35cf2f",
+        "event:635b975fc3985567b4a66288c1e5faeb"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::send::"
+    },
+    {
+      "definition_id": "event_type::send_card_photo::",
+      "semantic_class": "event_type",
+      "raw_label": "send_card_photo",
+      "definition": "A requested action to photograph a second card and send the resulting image to other people. The instance does not say the action was completed.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "and take a picture and send it to them"
+      ],
+      "near_miss_distinctions": [
+        "Different from sending a picture that the narrator reports already having sent."
+      ],
+      "evidence_context_ids": [
+        "event:7b6b4df4e57d5bfc9b64ca050ace2e4f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::send_card_photo::"
+    },
+    {
+      "definition_id": "event_type::send_check::",
+      "semantic_class": "event_type",
+      "raw_label": "send_check",
+      "definition": "Sending or an announced plan to send a check to someone. The instances include one check reported as sent and another promised for future delivery.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "He sent me a check",
+        "Will send me a check for $10,000 to help me pay my bills."
+      ],
+      "near_miss_distinctions": [
+        "Different from depositing or cashing a check; the label concerns dispatch or promised dispatch."
+      ],
+      "evidence_context_ids": [
+        "event:78509ee1cd625355a5dc67ae26756d76",
+        "event:c8a6e14cbe405a0199ae3a3f03d219c5"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::send_check::"
+    },
+    {
+      "definition_id": "event_type::send_document::",
+      "semantic_class": "event_type",
+      "raw_label": "send_document",
+      "definition": "A request for someone to send a copy of a deposit slip to another person. The instance does not say whether it was sent.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "requested that he send them a copy of his deposit slip"
+      ],
+      "near_miss_distinctions": [
+        "Different from sending a collection of transaction documents and a card as part of a proposed package."
+      ],
+      "evidence_context_ids": [
+        "event:f8e03edcbcc35d1b90e9c21c609a4ccd"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::send_document::"
+    },
+    {
+      "definition_id": "event_type::send_documents_and_card::",
+      "semantic_class": "event_type",
+      "raw_label": "send_documents_and_card",
+      "definition": "A proposed transfer by a bank of a recipient's Visa credit card together with transaction documents to that recipient. The quoted message is a proposal and does not establish that the items were sent.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "the bank send your Visa Credit Card along with the documents to the transaction to you?"
+      ],
+      "near_miss_distinctions": [
+        "Different from a request to send one document; this instance groups a card and transaction documents as the proposed delivery."
+      ],
+      "evidence_context_ids": [
+        "event:c3d36feda806537e901ab9422250d1f6"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::send_documents_and_card::"
+    },
+    {
+      "definition_id": "event_type::send_email::",
+      "semantic_class": "event_type",
+      "raw_label": "send_email",
+      "definition": "Composing or sending an email to an address. One instance is an instruction to send an email, while another reports multiple emails sent; the label therefore does not itself specify whether sending occurred.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "simply compose a mail and email us via: dg012629@gmail.com",
+        "I have had multiple emails to the email address"
+      ],
+      "near_miss_distinctions": [
+        "Different from receiving an email response from a seller."
+      ],
+      "evidence_context_ids": [
+        "event:3cd88164765450cda4f05ac00c250e70",
+        "event:ff1c342666e25e4a8770fbdd17d087e7"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::send_email::"
+    },
+    {
+      "definition_id": "event_type::send_form_and_request_information::",
+      "semantic_class": "event_type",
+      "raw_label": "send_form_and_request_information",
+      "definition": "Sending a form that asks the recipient for personal information. The instance establishes that the form and request were sent, not that the recipient completed the form or supplied the information.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "They sent me form to fill out. Requested my name, address, marital status, age, sex, cell number, occupation and my E mail address."
+      ],
+      "near_miss_distinctions": [
+        "Different from send_information, which concerns information or details being sent rather than a form requesting them."
+      ],
+      "evidence_context_ids": [
+        "event:11ca21257a0b5f3db5597904bb0de4f8"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::send_form_and_request_information::"
+    },
+    {
+      "definition_id": "event_type::send_information::",
+      "semantic_class": "event_type",
+      "raw_label": "send_information",
+      "definition": "Sending or an intended sending of information or details. The instances vary: card information was requested but not sent, purported office and reference details were sent, and name-and-address information was promised for later.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "send them the card info",
+        "They also gave a reference number",
+        "we send you the name and address"
+      ],
+      "near_miss_distinctions": [
+        "Different from sending a document or image as a physical or file payload; the observed focus is information itself."
+      ],
+      "evidence_context_ids": [
+        "event:00d702d3a09b503187f398e41983291c",
+        "event:1cfe69eb1c875265b9f540e0c20843a9",
+        "event:7d965aabf24b57a9914e7a51b460cc1e"
+      ],
+      "uncertainty": "high",
+      "context_key": "event_type::send_information::"
+    },
+    {
+      "definition_id": "event_type::send_money::",
+      "semantic_class": "event_type",
+      "raw_label": "send_money",
+      "definition": "A proposed or referenced transfer of money from the recipient to another party. The instances mention an unspecified amount, $1,560, and $210, but do not report that any transfer occurred.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "the name and address to use in sending the money",
+        "You will send the sum of $1,560",
+        "Are you sending the sum of $210"
+      ],
+      "near_miss_distinctions": [
+        "Different from sending a check to the recipient; here money is to be sent by the recipient."
+      ],
+      "evidence_context_ids": [
+        "event:a9670a8ff1dc534e80616afd6e3c531f",
+        "event:7d421847a25557d7b0ecd9e997810637",
+        "event:f2e4fcb1542d5a268650f6220bcd74c0"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::send_money::"
+    },
+    {
+      "definition_id": "event_type::send_order_confirmation::",
+      "semantic_class": "event_type",
+      "raw_label": "send_order_confirmation",
+      "definition": "Sending an order confirmation to a customer; the instance reports that the narrator was sent one.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "I was sent confirmation"
+      ],
+      "near_miss_distinctions": [
+        "Different from a business later being unable to find an order confirmation."
+      ],
+      "evidence_context_ids": [
+        "event:8cfe7117fb8b54a6b80365f0bd98a42e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::send_order_confirmation::"
+    },
+    {
+      "definition_id": "event_type::send_parcel::",
+      "semantic_class": "event_type",
+      "raw_label": "send_parcel",
+      "definition": "A stated or proposed dispatch of a parcel to a recipient. Instances include a parcel said to be sent tomorrow and a proposed parcel containing payment documents and a Visa card; neither establishes completed dispatch.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "tomorrow, your parcel is sent to you",
+        "one of our staffs being the parcel containing your documents of payment including the Visa Credit Card to you"
+      ],
+      "near_miss_distinctions": [
+        "Different from sending information or money without a parcel delivery."
+      ],
+      "evidence_context_ids": [
+        "event:2abd7897007d54b0ae19d4d2c78f7f8f",
+        "event:9c92343134a85fdbb3844e6ef627ca99"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::send_parcel::"
+    },
+    {
+      "definition_id": "event_type::send_photo::",
+      "semantic_class": "event_type",
+      "raw_label": "send_photo",
+      "definition": "A request to send a picture to people associated with a phone number. The instance does not say the picture was sent.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "send that to them"
+      ],
+      "near_miss_distinctions": [
+        "Different from send_picture, where the narrator explicitly reports having sent the picture."
+      ],
+      "evidence_context_ids": [
+        "event:a3172780d2a656eca6ca03e8905a6644"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::send_photo::"
+    },
+    {
+      "definition_id": "event_type::send_photo_or_video::",
+      "semantic_class": "event_type",
+      "raw_label": "send_photo_or_video",
+      "definition": "A request, posed conditionally, for another person to send a photo or video of a puppy in a crate at a shipping company. The requested sending is not reported as performed.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "why not send one more photo or video of the pup in the crate at the shipping co?"
+      ],
+      "near_miss_distinctions": [
+        "Different from a completed sending of a picture or from sending multiple pictures."
+      ],
+      "evidence_context_ids": [
+        "event:7340e91765605986bcd6505df03db943"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::send_photo_or_video::"
+    },
+    {
+      "definition_id": "event_type::send_picture::",
+      "semantic_class": "event_type",
+      "raw_label": "send_picture",
+      "definition": "An event in which the narrator reports sending a picture of a card to other people.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "I sent them the picture."
+      ],
+      "near_miss_distinctions": [
+        "Different from requests to send a photo, where completion is not stated."
+      ],
+      "evidence_context_ids": [
+        "event:8a724baf553e5e68b3722d105f735e96"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::send_picture::"
+    },
+    {
+      "definition_id": "event_type::send_pictures::",
+      "semantic_class": "event_type",
+      "raw_label": "send_pictures",
+      "definition": "Sending or an instruction to send multiple pictures. One instance is an instruction whose fulfillment is unstated; the other reports pictures sent by email until buyers chose one.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Send the pictures to 626 800 4507.",
+        "Sent pictures via email until we chose the one we wanted."
+      ],
+      "near_miss_distinctions": [
+        "Different from sending a single picture; the instances explicitly concern multiple pictures."
+      ],
+      "evidence_context_ids": [
+        "event:018b9c76a1d554d1b54e059223eaa554",
+        "event:695a923ac89c55c8b512321e608df4a4"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::send_pictures::"
+    }
+  ]
+}

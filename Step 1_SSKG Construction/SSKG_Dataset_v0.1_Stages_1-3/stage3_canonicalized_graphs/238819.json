@@ -1,0 +1,2314 @@
+{
+  "report_id": "238819",
+  "narrative_sha256": "a1a8dfdf9147f4d1f8ce9b8448abb14ca02a3713731da012a6ad3bd3435b6659",
+  "schema_version": "sskg_event_graph_v0.1",
+  "status": "partial",
+  "nodes": [
+    {
+      "node_id": "entity:cbbda506d8e35eee92ecebc00ae99149",
+      "node_class": "Entity",
+      "local_id": "ent1",
+      "label": "Narrator",
+      "description": "The person who received the call, questioned and responded to the caller.",
+      "entity_type_raw": "person",
+      "canonical_type_id": null,
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "I ask him what company he was from",
+          "start_char": 115,
+          "end_char": 149,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent1",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:30609d483785556bbc4076bdeaa0f93c",
+      "node_class": "Entity",
+      "local_id": "ent2",
+      "label": "Caller",
+      "description": "The man who called the narrator and made statements about lowering a credit-card rate and removing the narrator from a calling list.",
+      "entity_type_raw": "person",
+      "canonical_type_id": null,
+      "claimed_identity": "Said he was from Capital One and a couple others",
+      "evidence": [
+        {
+          "quote": "he said capital one and a couple others",
+          "start_char": 150,
+          "end_char": 189,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent2",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:9691f39bd0495525aab9be39e4a5424f",
+      "node_class": "Entity",
+      "local_id": "ent3",
+      "label": "Capital One",
+      "description": "Company named by the caller when asked what company he was from; the narrative does not establish that the caller represented it.",
+      "entity_type_raw": "company",
+      "canonical_type_id": "can:3dfd3c839133754a0ff8efac",
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "he said capital one and a couple others",
+          "start_char": 150,
+          "end_char": 189,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent3",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:733d3241346158198edd87ea5f54e907",
+      "node_class": "Entity",
+      "local_id": "ent4",
+      "label": "Capital One credit card",
+      "description": "A credit card whose rate the caller said he could lower; the narrator said they do not have such a card.",
+      "entity_type_raw": "financial_product",
+      "canonical_type_id": "can:9d31770eb01e69bc271bcf9e",
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "I don't have a capitol one card",
+          "start_char": 82,
+          "end_char": 113,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent4",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:6287f0c766d0579e955094d8da9a7b5f",
+      "node_class": "Entity",
+      "local_id": "ent5",
+      "label": "Caller’s calling list",
+      "description": "The calling list from which the narrator asked to be removed.",
+      "entity_type_raw": "list",
+      "canonical_type_id": "can:62392279f45f987625d9c411",
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "take me off his calling list",
+          "start_char": 232,
+          "end_char": 260,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent5",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:7922d6ecaa165c7892ef0fdd868f0990",
+      "node_class": "Event",
+      "local_id": "ev1",
+      "label": "Caller offers or claims he can lower the card rate",
+      "description": "The caller said he could lower the narrator’s Capital One credit-card rate.",
+      "event_type_raw": "offer",
+      "canonical_type_id": null,
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "ent2",
+        "source_entity_id": "entity:30609d483785556bbc4076bdeaa0f93c"
+      },
+      "polarity": "positive",
+      "speech_act": "offer",
+      "speaker_local_id": "ent2",
+      "speaker_id": "entity:30609d483785556bbc4076bdeaa0f93c",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "Man with broken foreign ascent says he can lower my capital one credit card rate",
+          "start_char": 0,
+          "end_char": 80,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev1",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:5eb4eee07cf55eacb554ae782fcf8589",
+      "node_class": "Event",
+      "local_id": "ev2",
+      "label": "Claimed ability to lower the rate",
+      "description": "The proposition conveyed by the caller’s offer: he could lower the narrator’s credit-card rate. The narrative does not establish that any rate was lowered.",
+      "event_type_raw": "rate_reduction_capability",
+      "canonical_type_id": "can:1bceba9f71180f6722b08ab8",
+      "event_kind": "proposition",
+      "realization_status": "unknown",
+      "modality": "possible",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "ent2",
+        "source_entity_id": "entity:30609d483785556bbc4076bdeaa0f93c"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": "ent2",
+      "speaker_id": "entity:30609d483785556bbc4076bdeaa0f93c",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "says he can lower my capital one credit card rate",
+          "start_char": 31,
+          "end_char": 80,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev2",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:65654e6e062d5598a887a7994b2cf697",
+      "node_class": "Event",
+      "local_id": "ev3",
+      "label": "Narrator says they do not have a Capital One card",
+      "description": "The narrator states that they do not have the card whose rate the caller offered to lower.",
+      "event_type_raw": "possession_state",
+      "canonical_type_id": "can:e8fe6d933905945acc76c5f6",
+      "event_kind": "state",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:cbbda506d8e35eee92ecebc00ae99149"
+      },
+      "polarity": "negative",
+      "speech_act": null,
+      "speaker_local_id": "ent1",
+      "speaker_id": "entity:cbbda506d8e35eee92ecebc00ae99149",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "I don't have a capitol one card",
+          "start_char": 82,
+          "end_char": 113,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev3",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:9e7ae62f92175df6acd55bf7ae8b5bb3",
+      "node_class": "Event",
+      "local_id": "ev4",
+      "label": "Narrator asks what company the caller is from",
+      "description": "The narrator asks the caller to identify the company he represents.",
+      "event_type_raw": "question",
+      "canonical_type_id": "can:0d4df43223defb7ce47f6552",
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:cbbda506d8e35eee92ecebc00ae99149"
+      },
+      "polarity": "positive",
+      "speech_act": "question",
+      "speaker_local_id": "ent1",
+      "speaker_id": "entity:cbbda506d8e35eee92ecebc00ae99149",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "I ask him what company he was from",
+          "start_char": 115,
+          "end_char": 149,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev4",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:976d3ea0709a56fea7e8607ddc91f2aa",
+      "node_class": "Event",
+      "local_id": "ev5",
+      "label": "Caller answers the company question",
+      "description": "The caller responds to the narrator’s question by naming Capital One and a couple of other companies.",
+      "event_type_raw": "answer",
+      "canonical_type_id": "can:ab30ab3f6d226dedab97c758",
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "ent2",
+        "source_entity_id": "entity:30609d483785556bbc4076bdeaa0f93c"
+      },
+      "polarity": "positive",
+      "speech_act": "answer",
+      "speaker_local_id": "ent2",
+      "speaker_id": "entity:30609d483785556bbc4076bdeaa0f93c",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "he said capital one and a couple others",
+          "start_char": 150,
+          "end_char": 189,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev5",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:255e7a2f3acf5734990e45400babe238",
+      "node_class": "Event",
+      "local_id": "ev6",
+      "label": "Caller says he is from Capital One and other companies",
+      "description": "The content of the caller’s answer; it is a reported claim, not independently established affiliation.",
+      "event_type_raw": "claimed_company_affiliation",
+      "canonical_type_id": "can:c2e0896375d2045f2bcc61a5",
+      "event_kind": "proposition",
+      "realization_status": "unknown",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "ent2",
+        "source_entity_id": "entity:30609d483785556bbc4076bdeaa0f93c"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": "ent2",
+      "speaker_id": "entity:30609d483785556bbc4076bdeaa0f93c",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "he said capital one and a couple others",
+          "start_char": 150,
+          "end_char": 189,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev6",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:58a0d65172395787ab9af8e01c9e26be",
+      "node_class": "Event",
+      "local_id": "ev7",
+      "label": "Narrator says they are not interested",
+      "description": "The narrator tells the caller they are not interested in the offer.",
+      "event_type_raw": "rejection",
+      "canonical_type_id": "can:d2320869844b504a006b623e",
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:cbbda506d8e35eee92ecebc00ae99149"
+      },
+      "polarity": "positive",
+      "speech_act": "rejection",
+      "speaker_local_id": "ent1",
+      "speaker_id": "entity:cbbda506d8e35eee92ecebc00ae99149",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "I told him that I was not interested",
+          "start_char": 191,
+          "end_char": 227,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev7",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:32be8281440c5c9c91297074e7b8fa74",
+      "node_class": "Event",
+      "local_id": "ev8",
+      "label": "Narrator asks to be taken off the calling list",
+      "description": "The narrator requests that the caller remove them from his calling list.",
+      "event_type_raw": "removal_request",
+      "canonical_type_id": "can:107a95f5ccf9aa92c81a4692",
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:cbbda506d8e35eee92ecebc00ae99149"
+      },
+      "polarity": "positive",
+      "speech_act": "request",
+      "speaker_local_id": "ent1",
+      "speaker_id": "entity:cbbda506d8e35eee92ecebc00ae99149",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "take me off his calling list",
+          "start_char": 232,
+          "end_char": 260,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev8",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:da24976e0d83598ab3caa8dcc3952fb3",
+      "node_class": "Event",
+      "local_id": "ev9",
+      "label": "Caller says removal will occur if the narrator sends $500",
+      "description": "The caller responds that if the narrator sends him $500, he will remove the narrator from the calling list.",
+      "event_type_raw": "conditional_offer",
+      "canonical_type_id": null,
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "ent2",
+        "source_entity_id": "entity:30609d483785556bbc4076bdeaa0f93c"
+      },
+      "polarity": "positive",
+      "speech_act": "conditional_offer",
+      "speaker_local_id": "ent2",
+      "speaker_id": "entity:30609d483785556bbc4076bdeaa0f93c",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "he said if I send him $500 he will do that",
+          "start_char": 262,
+          "end_char": 304,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev9",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:9d71b3146b935eba9ecfa94deb4be09f",
+      "node_class": "Event",
+      "local_id": "ev10",
+      "label": "Narrator sending $500 as a condition",
+      "description": "Sending $500 is presented by the caller as the condition for removal; the narrative does not say that the narrator sent the money.",
+      "event_type_raw": "payment",
+      "canonical_type_id": "can:c35e84276cb222fe4664f2f7",
+      "event_kind": "proposition",
+      "realization_status": "not_performed",
+      "modality": "conditional",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "ent2",
+        "source_entity_id": "entity:30609d483785556bbc4076bdeaa0f93c"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": "ent2",
+      "speaker_id": "entity:30609d483785556bbc4076bdeaa0f93c",
+      "temporal_mentions": [],
+      "duration_text": "$500",
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "if I send him $500",
+          "start_char": 270,
+          "end_char": 288,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev10",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:16c4c81aa4c65e57b483a18066cba121",
+      "node_class": "Event",
+      "local_id": "ev11",
+      "label": "Caller’s conditional commitment to remove the narrator",
+      "description": "The caller says he will take the narrator off the calling list if the stated payment condition is met; the removal is not reported as having occurred.",
+      "event_type_raw": "calling_list_removal",
+      "canonical_type_id": "can:0c13eb3d5d6ea3b62979761a",
+      "event_kind": "proposition",
+      "realization_status": "not_performed",
+      "modality": "conditional",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "ent2",
+        "source_entity_id": "entity:30609d483785556bbc4076bdeaa0f93c"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": "ent2",
+      "speaker_id": "entity:30609d483785556bbc4076bdeaa0f93c",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "he will do that",
+          "start_char": 289,
+          "end_char": 304,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev11",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:3b7e936b819e54c99c5721597794f194",
+      "node_class": "Event",
+      "local_id": "ev12",
+      "label": "Narrator says the caller’s response is funny",
+      "description": "The narrator reacts to the caller’s conditional payment statement by saying it is funny.",
+      "event_type_raw": "reaction",
+      "canonical_type_id": "can:cd6096356cd51ee7c0907963",
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:cbbda506d8e35eee92ecebc00ae99149"
+      },
+      "polarity": "positive",
+      "speech_act": "reaction",
+      "speaker_local_id": "ent1",
+      "speaker_id": "entity:cbbda506d8e35eee92ecebc00ae99149",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "I told him that is funny!",
+          "start_char": 306,
+          "end_char": 331,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev12",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:47434b0ec6ac51a7b0983e9ba9ac03a1",
+      "node_class": "Event",
+      "local_id": "ev13",
+      "label": "Narrator says they will report the caller’s number",
+      "description": "The narrator communicates an intention to report the caller’s number; no report is said to have been made.",
+      "event_type_raw": "reporting_intention_statement",
+      "canonical_type_id": "can:1a5823f35f18466c773e8ed7",
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:cbbda506d8e35eee92ecebc00ae99149"
+      },
+      "polarity": "positive",
+      "speech_act": "statement_of_intention",
+      "speaker_local_id": "ent1",
+      "speaker_id": "entity:cbbda506d8e35eee92ecebc00ae99149",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "I will report your number",
+          "start_char": 336,
+          "end_char": 361,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev13",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:d061ee7791485dc7b1241845de7ff2da",
+      "node_class": "Event",
+      "local_id": "ev14",
+      "label": "Narrator intends to report the caller’s number",
+      "description": "The intended future action expressed by the narrator; the narrative does not establish that the report occurred.",
+      "event_type_raw": "reporting",
+      "canonical_type_id": "can:2626c2a85fbdaf21bc6e06fc",
+      "event_kind": "proposition",
+      "realization_status": "not_performed",
+      "modality": "intended",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:cbbda506d8e35eee92ecebc00ae99149"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": "ent1",
+      "speaker_id": "entity:cbbda506d8e35eee92ecebc00ae99149",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "I will report your number",
+          "start_char": 336,
+          "end_char": 361,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev14",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:9676f052f7db52e082cda2190d83e257",
+      "node_class": "Event",
+      "local_id": "ev15",
+      "label": "Caller hangs up",
+      "description": "The caller ends the phone call.",
+      "event_type_raw": "phone_disconnection",
+      "canonical_type_id": "can:6a47c73a01de1be8308fbf83",
+      "event_kind": "occurrence",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:cbbda506d8e35eee92ecebc00ae99149"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "He hanged up the phone",
+          "start_char": 363,
+          "end_char": 385,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev15",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "edge:58de83f03c065e589098fbe07b712aa4",
+      "source_id": "event:7922d6ecaa165c7892ef0fdd868f0990",
+      "target_id": "entity:cbbda506d8e35eee92ecebc00ae99149",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": "can:766a8edd04ff79d35a8d0334",
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "my capital one credit card rate",
+          "start_char": 49,
+          "end_char": 80,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev1:1",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:c680e5ae173658aba101ec38d7b8d30f",
+      "source_id": "event:7922d6ecaa165c7892ef0fdd868f0990",
+      "target_id": "entity:733d3241346158198edd87ea5f54e907",
+      "relation_family": "semantic_role",
+      "predicate_raw": "subject_of_offered_service",
+      "canonical_predicate_id": "can:ebb282eef2c01b2071f39ac4",
+      "temporal_kind": null,
+      "description": "Role 'subject_of_offered_service' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "lower my capital one credit card rate",
+          "start_char": 43,
+          "end_char": 80,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev1:2",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:ee0b94258a765d49b35560f0a75b7658",
+      "source_id": "event:7922d6ecaa165c7892ef0fdd868f0990",
+      "target_id": "entity:30609d483785556bbc4076bdeaa0f93c",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Man with broken foreign ascent says he can lower my capital one credit card rate",
+          "start_char": 0,
+          "end_char": 80,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev1:speaker_ref",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:2b5978bed16a5421b50debc4d62fec20",
+      "source_id": "event:5eb4eee07cf55eacb554ae782fcf8589",
+      "target_id": "entity:30609d483785556bbc4076bdeaa0f93c",
+      "relation_family": "semantic_role",
+      "predicate_raw": "agent",
+      "canonical_predicate_id": "can:841ee2b8eb36f459e8160bce",
+      "temporal_kind": null,
+      "description": "Role 'agent' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "he can lower",
+          "start_char": 36,
+          "end_char": 48,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev2:1",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:024d404bbf7b54ca997c1b231efc995d",
+      "source_id": "event:5eb4eee07cf55eacb554ae782fcf8589",
+      "target_id": "entity:cbbda506d8e35eee92ecebc00ae99149",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": "can:766a8edd04ff79d35a8d0334",
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "my capital one credit card rate",
+          "start_char": 49,
+          "end_char": 80,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev2:2",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:be592b453f885825affea7fe18202541",
+      "source_id": "event:5eb4eee07cf55eacb554ae782fcf8589",
+      "target_id": "entity:733d3241346158198edd87ea5f54e907",
+      "relation_family": "semantic_role",
+      "predicate_raw": "subject",
+      "canonical_predicate_id": "can:a3f876019cec805ee50594a0",
+      "temporal_kind": null,
+      "description": "Role 'subject' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "my capital one credit card rate",
+          "start_char": 49,
+          "end_char": 80,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev2:3",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:78da9b1d1b1e5ecf8658bd9474cea278",
+      "source_id": "event:5eb4eee07cf55eacb554ae782fcf8589",
+      "target_id": "entity:30609d483785556bbc4076bdeaa0f93c",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "says he can lower my capital one credit card rate",
+          "start_char": 31,
+          "end_char": 80,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev2:speaker_ref",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:52a9185a143f53618ad5b5410d10c148",
+      "source_id": "event:65654e6e062d5598a887a7994b2cf697",
+      "target_id": "entity:cbbda506d8e35eee92ecebc00ae99149",
+      "relation_family": "semantic_role",
+      "predicate_raw": "holder",
+      "canonical_predicate_id": "can:ec95811b423ace34f5106756",
+      "temporal_kind": null,
+      "description": "Role 'holder' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I don't have",
+          "start_char": 82,
+          "end_char": 94,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev3:1",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:6d39ebfc35b657be9a204a28f82f2441",
+      "source_id": "event:65654e6e062d5598a887a7994b2cf697",
+      "target_id": "entity:733d3241346158198edd87ea5f54e907",
+      "relation_family": "semantic_role",
+      "predicate_raw": "item",
+      "canonical_predicate_id": "can:9f04cb711abefbf900bff09a",
+      "temporal_kind": null,
+      "description": "Role 'item' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "a capitol one card",
+          "start_char": 95,
+          "end_char": 113,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev3:2",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:ef2bfcb89e545c369be4b809dcdbc03c",
+      "source_id": "event:65654e6e062d5598a887a7994b2cf697",
+      "target_id": "entity:cbbda506d8e35eee92ecebc00ae99149",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I don't have a capitol one card",
+          "start_char": 82,
+          "end_char": 113,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev3:speaker_ref",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:a1b8a80e9cf756eb81eec99fa3bb3efc",
+      "source_id": "event:9e7ae62f92175df6acd55bf7ae8b5bb3",
+      "target_id": "entity:30609d483785556bbc4076bdeaa0f93c",
+      "relation_family": "semantic_role",
+      "predicate_raw": "addressee",
+      "canonical_predicate_id": "can:a9decfacd57a878f47647a57",
+      "temporal_kind": null,
+      "description": "Role 'addressee' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I ask him what company he was from",
+          "start_char": 115,
+          "end_char": 149,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev4:1",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:3f80d114e9305bdd9351787134c97b22",
+      "source_id": "event:9e7ae62f92175df6acd55bf7ae8b5bb3",
+      "target_id": "entity:cbbda506d8e35eee92ecebc00ae99149",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I ask him what company he was from",
+          "start_char": 115,
+          "end_char": 149,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev4:speaker_ref",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:82e194d5af7854d1a8b98e7d75e1b67e",
+      "source_id": "event:976d3ea0709a56fea7e8607ddc91f2aa",
+      "target_id": "entity:cbbda506d8e35eee92ecebc00ae99149",
+      "relation_family": "semantic_role",
+      "predicate_raw": "addressee",
+      "canonical_predicate_id": "can:a9decfacd57a878f47647a57",
+      "temporal_kind": null,
+      "description": "Role 'addressee' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "he said capital one and a couple others",
+          "start_char": 150,
+          "end_char": 189,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev5:1",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:09af28ebddc953389df0569fa89d0ae2",
+      "source_id": "event:976d3ea0709a56fea7e8607ddc91f2aa",
+      "target_id": "entity:9691f39bd0495525aab9be39e4a5424f",
+      "relation_family": "semantic_role",
+      "predicate_raw": "named_company",
+      "canonical_predicate_id": "can:3fdd23a23f0381f2a280c4d1",
+      "temporal_kind": null,
+      "description": "Role 'named_company' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "he said capital one",
+          "start_char": 150,
+          "end_char": 169,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev5:2",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:6dc19593daa75636a3f8fc9bb2e23b47",
+      "source_id": "event:976d3ea0709a56fea7e8607ddc91f2aa",
+      "target_id": "entity:30609d483785556bbc4076bdeaa0f93c",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "he said capital one and a couple others",
+          "start_char": 150,
+          "end_char": 189,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev5:speaker_ref",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:f8d325c68e6453488ac6ac6176b8567a",
+      "source_id": "event:255e7a2f3acf5734990e45400babe238",
+      "target_id": "entity:30609d483785556bbc4076bdeaa0f93c",
+      "relation_family": "semantic_role",
+      "predicate_raw": "claimant",
+      "canonical_predicate_id": "can:38edb27c892ba039335f1aeb",
+      "temporal_kind": null,
+      "description": "Role 'claimant' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "he said capital one and a couple others",
+          "start_char": 150,
+          "end_char": 189,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev6:1",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:47b442ae6c5a59e1b696c195c459856a",
+      "source_id": "event:255e7a2f3acf5734990e45400babe238",
+      "target_id": "entity:30609d483785556bbc4076bdeaa0f93c",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "he said capital one and a couple others",
+          "start_char": 150,
+          "end_char": 189,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev6:speaker_ref",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:75b4e413a96a5b56862883c66cf1ce36",
+      "source_id": "event:58a0d65172395787ab9af8e01c9e26be",
+      "target_id": "entity:30609d483785556bbc4076bdeaa0f93c",
+      "relation_family": "semantic_role",
+      "predicate_raw": "addressee",
+      "canonical_predicate_id": "can:a9decfacd57a878f47647a57",
+      "temporal_kind": null,
+      "description": "Role 'addressee' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I told him that I was not interested",
+          "start_char": 191,
+          "end_char": 227,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev7:1",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:8a5fa6be0e9b57e28511137dc2f31e94",
+      "source_id": "event:58a0d65172395787ab9af8e01c9e26be",
+      "target_id": "entity:cbbda506d8e35eee92ecebc00ae99149",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I told him that I was not interested",
+          "start_char": 191,
+          "end_char": 227,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev7:speaker_ref",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:4e3f829d421f5a29bb2e5c3c094eef66",
+      "source_id": "event:32be8281440c5c9c91297074e7b8fa74",
+      "target_id": "entity:30609d483785556bbc4076bdeaa0f93c",
+      "relation_family": "semantic_role",
+      "predicate_raw": "addressee",
+      "canonical_predicate_id": "can:a9decfacd57a878f47647a57",
+      "temporal_kind": null,
+      "description": "Role 'addressee' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "take me off his calling list",
+          "start_char": 232,
+          "end_char": 260,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev8:1",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:ba1f338bbf2653b78b4922d4fc30c1a8",
+      "source_id": "event:32be8281440c5c9c91297074e7b8fa74",
+      "target_id": "entity:6287f0c766d0579e955094d8da9a7b5f",
+      "relation_family": "semantic_role",
+      "predicate_raw": "list",
+      "canonical_predicate_id": "can:73a1e51bee5f549b0c73426c",
+      "temporal_kind": null,
+      "description": "Role 'list' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "his calling list",
+          "start_char": 244,
+          "end_char": 260,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev8:2",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:68df8207860f56dda478362a21ab38e3",
+      "source_id": "event:32be8281440c5c9c91297074e7b8fa74",
+      "target_id": "entity:cbbda506d8e35eee92ecebc00ae99149",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "take me off his calling list",
+          "start_char": 232,
+          "end_char": 260,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev8:speaker_ref",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:bd73259272375c40a646ca48642514d4",
+      "source_id": "event:da24976e0d83598ab3caa8dcc3952fb3",
+      "target_id": "entity:cbbda506d8e35eee92ecebc00ae99149",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": "can:766a8edd04ff79d35a8d0334",
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "if I send him $500",
+          "start_char": 270,
+          "end_char": 288,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev9:1",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:a45e11450c14580dbb1e65d20e7931eb",
+      "source_id": "event:da24976e0d83598ab3caa8dcc3952fb3",
+      "target_id": "entity:30609d483785556bbc4076bdeaa0f93c",
+      "relation_family": "semantic_role",
+      "predicate_raw": "promising_actor",
+      "canonical_predicate_id": "can:a16a5aa3fb627560c8b2bbab",
+      "temporal_kind": null,
+      "description": "Role 'promising_actor' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "he will do that",
+          "start_char": 289,
+          "end_char": 304,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev9:2",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:a4b761a842ce5cad9625bf52dcf9e328",
+      "source_id": "event:da24976e0d83598ab3caa8dcc3952fb3",
+      "target_id": "entity:6287f0c766d0579e955094d8da9a7b5f",
+      "relation_family": "semantic_role",
+      "predicate_raw": "object_of_promised_action",
+      "canonical_predicate_id": "can:84dfce67184c469762b470c7",
+      "temporal_kind": null,
+      "description": "Role 'object_of_promised_action' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "he will do that",
+          "start_char": 289,
+          "end_char": 304,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev9:3",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:09882fe3334051178cad5a387466db6d",
+      "source_id": "event:da24976e0d83598ab3caa8dcc3952fb3",
+      "target_id": "entity:30609d483785556bbc4076bdeaa0f93c",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "he said if I send him $500 he will do that",
+          "start_char": 262,
+          "end_char": 304,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev9:speaker_ref",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:325a132a03af5309b0adbc3ed0bc688f",
+      "source_id": "event:9d71b3146b935eba9ecfa94deb4be09f",
+      "target_id": "entity:cbbda506d8e35eee92ecebc00ae99149",
+      "relation_family": "semantic_role",
+      "predicate_raw": "payer",
+      "canonical_predicate_id": "can:89780cdbef24a185444bc735",
+      "temporal_kind": null,
+      "description": "Role 'payer' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "if I send him $500",
+          "start_char": 270,
+          "end_char": 288,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev10:1",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:9b28a0464e3b508290112a0a00663e2f",
+      "source_id": "event:9d71b3146b935eba9ecfa94deb4be09f",
+      "target_id": "entity:30609d483785556bbc4076bdeaa0f93c",
+      "relation_family": "semantic_role",
+      "predicate_raw": "payee",
+      "canonical_predicate_id": "can:509b83cc2847f0569ef6b95c",
+      "temporal_kind": null,
+      "description": "Role 'payee' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "send him $500",
+          "start_char": 275,
+          "end_char": 288,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev10:2",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:3f4b4564f2dd5624a5ac09663f05053c",
+      "source_id": "event:9d71b3146b935eba9ecfa94deb4be09f",
+      "target_id": "entity:30609d483785556bbc4076bdeaa0f93c",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "if I send him $500",
+          "start_char": 270,
+          "end_char": 288,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev10:speaker_ref",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:ecde90070caf59639b6a1795adac7101",
+      "source_id": "event:16c4c81aa4c65e57b483a18066cba121",
+      "target_id": "entity:30609d483785556bbc4076bdeaa0f93c",
+      "relation_family": "semantic_role",
+      "predicate_raw": "actor",
+      "canonical_predicate_id": "can:841ee2b8eb36f459e8160bce",
+      "temporal_kind": null,
+      "description": "Role 'actor' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "he will do that",
+          "start_char": 289,
+          "end_char": 304,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev11:1",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:aebd95723e4e528daa1dc720df8be08a",
+      "source_id": "event:16c4c81aa4c65e57b483a18066cba121",
+      "target_id": "entity:cbbda506d8e35eee92ecebc00ae99149",
+      "relation_family": "semantic_role",
+      "predicate_raw": "beneficiary",
+      "canonical_predicate_id": "can:81458180bef4177af42f7761",
+      "temporal_kind": null,
+      "description": "Role 'beneficiary' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "take me off his calling list",
+          "start_char": 232,
+          "end_char": 260,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev11:2",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:58bc77a1392d558c822ad4e00e8ad657",
+      "source_id": "event:16c4c81aa4c65e57b483a18066cba121",
+      "target_id": "entity:6287f0c766d0579e955094d8da9a7b5f",
+      "relation_family": "semantic_role",
+      "predicate_raw": "list",
+      "canonical_predicate_id": "can:73a1e51bee5f549b0c73426c",
+      "temporal_kind": null,
+      "description": "Role 'list' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "his calling list",
+          "start_char": 244,
+          "end_char": 260,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev11:3",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:7975f346c8ea5be9b4a6de73bf45b2d9",
+      "source_id": "event:16c4c81aa4c65e57b483a18066cba121",
+      "target_id": "entity:30609d483785556bbc4076bdeaa0f93c",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "he will do that",
+          "start_char": 289,
+          "end_char": 304,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev11:speaker_ref",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:ac0ffa61d4da5e2dbcf6a728e2513315",
+      "source_id": "event:3b7e936b819e54c99c5721597794f194",
+      "target_id": "entity:cbbda506d8e35eee92ecebc00ae99149",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I told him that is funny!",
+          "start_char": 306,
+          "end_char": 331,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev12:speaker_ref",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:d0d4315408d75d59a3be7980f50e09f8",
+      "source_id": "event:47434b0ec6ac51a7b0983e9ba9ac03a1",
+      "target_id": "entity:30609d483785556bbc4076bdeaa0f93c",
+      "relation_family": "semantic_role",
+      "predicate_raw": "addressee",
+      "canonical_predicate_id": "can:a9decfacd57a878f47647a57",
+      "temporal_kind": null,
+      "description": "Role 'addressee' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I will report your number",
+          "start_char": 336,
+          "end_char": 361,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev13:1",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:a8f0ff26a1335808b2a09c0a2a894a56",
+      "source_id": "event:47434b0ec6ac51a7b0983e9ba9ac03a1",
+      "target_id": "entity:cbbda506d8e35eee92ecebc00ae99149",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I will report your number",
+          "start_char": 336,
+          "end_char": 361,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev13:speaker_ref",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:0cc9475ea2065f43ba8b91b58bde93f4",
+      "source_id": "event:d061ee7791485dc7b1241845de7ff2da",
+      "target_id": "entity:cbbda506d8e35eee92ecebc00ae99149",
+      "relation_family": "semantic_role",
+      "predicate_raw": "reporter",
+      "canonical_predicate_id": "can:e83812d359164b231d636e89",
+      "temporal_kind": null,
+      "description": "Role 'reporter' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I will report",
+          "start_char": 336,
+          "end_char": 349,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev14:1",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:3b2882d9c1dd52609de63d5f5b1df8f8",
+      "source_id": "event:d061ee7791485dc7b1241845de7ff2da",
+      "target_id": "entity:30609d483785556bbc4076bdeaa0f93c",
+      "relation_family": "semantic_role",
+      "predicate_raw": "subject_of_report",
+      "canonical_predicate_id": "can:c55198643a0ce8c239065dfa",
+      "temporal_kind": null,
+      "description": "Role 'subject_of_report' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "your number",
+          "start_char": 350,
+          "end_char": 361,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev14:2",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:13e608b245115c23984a27e2c5d6abb3",
+      "source_id": "event:d061ee7791485dc7b1241845de7ff2da",
+      "target_id": "entity:cbbda506d8e35eee92ecebc00ae99149",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I will report your number",
+          "start_char": 336,
+          "end_char": 361,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev14:speaker_ref",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:37334b307fec5f85bbb247bc0b87e982",
+      "source_id": "event:9676f052f7db52e082cda2190d83e257",
+      "target_id": "entity:30609d483785556bbc4076bdeaa0f93c",
+      "relation_family": "semantic_role",
+      "predicate_raw": "person_hanging_up",
+      "canonical_predicate_id": "can:d281b8ddbcd432bd81b54056",
+      "temporal_kind": null,
+      "description": "Role 'person_hanging_up' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "He hanged up the phone",
+          "start_char": 363,
+          "end_char": 385,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev15:1",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:46711899f8f4526f916fda4556c172a5",
+      "source_id": "event:7922d6ecaa165c7892ef0fdd868f0990",
+      "target_id": "event:5eb4eee07cf55eacb554ae782fcf8589",
+      "relation_family": "interaction",
+      "predicate_raw": "communicates the proposition that",
+      "canonical_predicate_id": "can:22f1ceec5e0048bb4c3c991d",
+      "temporal_kind": null,
+      "description": "The caller’s offer communicates the proposition that he can lower the rate.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "says he can lower my capital one credit card rate",
+          "start_char": 31,
+          "end_char": 80,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel1",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:cd558b59577d513bb79f29dc74250bd0",
+      "source_id": "event:7922d6ecaa165c7892ef0fdd868f0990",
+      "target_id": "event:9e7ae62f92175df6acd55bf7ae8b5bb3",
+      "relation_family": "temporal",
+      "predicate_raw": "precedes",
+      "canonical_predicate_id": "can:297df91b5eddc5cad38f3b6e",
+      "temporal_kind": "precedence",
+      "description": "The caller’s rate-lowering statement occurs before the narrator asks what company he is from.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "says he can lower my capital one credit card rate",
+          "start_char": 31,
+          "end_char": 80,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "I ask him what company he was from",
+          "start_char": 115,
+          "end_char": 149,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel3",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:c45782eb1b335b5fb1d4e086eae3ce53",
+      "source_id": "event:9e7ae62f92175df6acd55bf7ae8b5bb3",
+      "target_id": "event:976d3ea0709a56fea7e8607ddc91f2aa",
+      "relation_family": "interaction",
+      "predicate_raw": "is answered by",
+      "canonical_predicate_id": "can:3ff545c79cc959654dfd72f9",
+      "temporal_kind": null,
+      "description": "The caller’s company-identification statement answers the narrator’s question.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I ask him what company he was from",
+          "start_char": 115,
+          "end_char": 149,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "he said capital one and a couple others",
+          "start_char": 150,
+          "end_char": 189,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel4",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:854aa5eac49f59929f4aec50eb23f58c",
+      "source_id": "event:976d3ea0709a56fea7e8607ddc91f2aa",
+      "target_id": "event:255e7a2f3acf5734990e45400babe238",
+      "relation_family": "interaction",
+      "predicate_raw": "communicates the proposition that",
+      "canonical_predicate_id": "can:22f1ceec5e0048bb4c3c991d",
+      "temporal_kind": null,
+      "description": "The caller’s answer conveys his reported claim about company affiliation.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "he said capital one and a couple others",
+          "start_char": 150,
+          "end_char": 189,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel5",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:0d70b6849a50507e96d5c4f7e7e05f80",
+      "source_id": "event:976d3ea0709a56fea7e8607ddc91f2aa",
+      "target_id": "event:58a0d65172395787ab9af8e01c9e26be",
+      "relation_family": "temporal",
+      "predicate_raw": "precedes",
+      "canonical_predicate_id": "can:297df91b5eddc5cad38f3b6e",
+      "temporal_kind": "precedence",
+      "description": "The caller answers the company question before the narrator says they are not interested.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "he said capital one and a couple others",
+          "start_char": 150,
+          "end_char": 189,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "I told him that I was not interested",
+          "start_char": 191,
+          "end_char": 227,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel6",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:66415a0e2b38503d9d37797cc7d39b68",
+      "source_id": "event:58a0d65172395787ab9af8e01c9e26be",
+      "target_id": "event:32be8281440c5c9c91297074e7b8fa74",
+      "relation_family": "temporal",
+      "predicate_raw": "is followed by",
+      "canonical_predicate_id": "can:34a8430cef25bf53774de4be",
+      "temporal_kind": "precedence",
+      "description": "The narrator’s rejection is followed in the same turn by the request to be removed from the calling list.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I told him that I was not interested and take me off his calling list",
+          "start_char": 191,
+          "end_char": 260,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel7",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:89f88e5781f65814bf629ac1408bdf0c",
+      "source_id": "event:32be8281440c5c9c91297074e7b8fa74",
+      "target_id": "event:da24976e0d83598ab3caa8dcc3952fb3",
+      "relation_family": "interaction",
+      "predicate_raw": "prompts a conditional response from",
+      "canonical_predicate_id": "can:c3e3e8105f02ebf1728275d3",
+      "temporal_kind": null,
+      "description": "The caller’s conditional payment-for-removal statement responds to the narrator’s request to be removed from the calling list.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "take me off his calling list",
+          "start_char": 232,
+          "end_char": 260,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "he said if I send him $500 he will do that",
+          "start_char": 262,
+          "end_char": 304,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel8",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:ae65b8ab27925e13b704f7d209a5a0b5",
+      "source_id": "event:32be8281440c5c9c91297074e7b8fa74",
+      "target_id": "event:da24976e0d83598ab3caa8dcc3952fb3",
+      "relation_family": "temporal",
+      "predicate_raw": "precedes",
+      "canonical_predicate_id": "can:297df91b5eddc5cad38f3b6e",
+      "temporal_kind": "precedence",
+      "description": "The caller’s conditional statement follows the narrator’s removal request.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "take me off his calling list",
+          "start_char": 232,
+          "end_char": 260,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "he said if I send him $500 he will do that",
+          "start_char": 262,
+          "end_char": 304,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel9",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:b389eae410e05d28903c7d6f2759f8d8",
+      "source_id": "event:da24976e0d83598ab3caa8dcc3952fb3",
+      "target_id": "event:9d71b3146b935eba9ecfa94deb4be09f",
+      "relation_family": "dependency",
+      "predicate_raw": "specifies as a condition",
+      "canonical_predicate_id": "can:8e0e595179f77da741ecd1ff",
+      "temporal_kind": null,
+      "description": "The caller’s conditional offer makes the narrator’s sending $500 a condition for the promised removal.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "if I send him $500 he will do that",
+          "start_char": 270,
+          "end_char": 304,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel10",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:a6b53e3f8cb65fc394f0cd8e07f91e2f",
+      "source_id": "event:9d71b3146b935eba9ecfa94deb4be09f",
+      "target_id": "event:16c4c81aa4c65e57b483a18066cba121",
+      "relation_family": "dependency",
+      "predicate_raw": "is a prerequisite for",
+      "canonical_predicate_id": "can:81ec46c540878583463f7865",
+      "temporal_kind": null,
+      "description": "The proposed payment is the condition on which the caller says he will remove the narrator from the calling list.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "if I send him $500 he will do that",
+          "start_char": 270,
+          "end_char": 304,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "take me off his calling list",
+          "start_char": 232,
+          "end_char": 260,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel11",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:75d3ce0d865550838f4c03226ab8b5d9",
+      "source_id": "event:da24976e0d83598ab3caa8dcc3952fb3",
+      "target_id": "event:16c4c81aa4c65e57b483a18066cba121",
+      "relation_family": "interaction",
+      "predicate_raw": "communicates the conditional commitment that",
+      "canonical_predicate_id": "can:56224775e9de7b6cb62b9424",
+      "temporal_kind": null,
+      "description": "The caller’s conditional offer communicates his stated commitment to remove the narrator if the payment condition is met.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "he said if I send him $500 he will do that",
+          "start_char": 262,
+          "end_char": 304,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel12",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:3a85818126565a10a6b85c9103a00ce4",
+      "source_id": "event:da24976e0d83598ab3caa8dcc3952fb3",
+      "target_id": "event:3b7e936b819e54c99c5721597794f194",
+      "relation_family": "temporal",
+      "predicate_raw": "precedes",
+      "canonical_predicate_id": "can:297df91b5eddc5cad38f3b6e",
+      "temporal_kind": "precedence",
+      "description": "The narrator’s reaction follows the caller’s conditional payment statement.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "he said if I send him $500 he will do that",
+          "start_char": 262,
+          "end_char": 304,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "I told him that is funny!",
+          "start_char": 306,
+          "end_char": 331,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel13",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:3b9571bb7806501fae61901a78ce27b8",
+      "source_id": "event:da24976e0d83598ab3caa8dcc3952fb3",
+      "target_id": "event:3b7e936b819e54c99c5721597794f194",
+      "relation_family": "interaction",
+      "predicate_raw": "is reacted to by",
+      "canonical_predicate_id": "can:3dc68a80bffc85806dbb31f5",
+      "temporal_kind": null,
+      "description": "The narrator’s remark that the situation is funny is a reaction to the caller’s conditional payment statement.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "he said if I send him $500 he will do that",
+          "start_char": 262,
+          "end_char": 304,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "I told him that is funny!",
+          "start_char": 306,
+          "end_char": 331,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel14",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:01c5ccb2dfdf536591a0f2f82e7a895d",
+      "source_id": "event:3b7e936b819e54c99c5721597794f194",
+      "target_id": "event:47434b0ec6ac51a7b0983e9ba9ac03a1",
+      "relation_family": "temporal",
+      "predicate_raw": "precedes",
+      "canonical_predicate_id": "can:297df91b5eddc5cad38f3b6e",
+      "temporal_kind": "precedence",
+      "description": "The narrator’s statement that it is funny precedes the statement that they will report the caller’s number.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I told him that is funny! And I will report your number.",
+          "start_char": 306,
+          "end_char": 362,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel15",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:d569c38dad07561e914b666d8068ff91",
+      "source_id": "event:47434b0ec6ac51a7b0983e9ba9ac03a1",
+      "target_id": "event:d061ee7791485dc7b1241845de7ff2da",
+      "relation_family": "interaction",
+      "predicate_raw": "communicates the intended action",
+      "canonical_predicate_id": "can:423511fbfd2c15afbb7ed55d",
+      "temporal_kind": null,
+      "description": "The narrator’s statement communicates the intention to report the caller’s number.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I will report your number",
+          "start_char": 336,
+          "end_char": 361,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel16",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:92487d52dbda5c5a8a913daf2858c7b4",
+      "source_id": "event:47434b0ec6ac51a7b0983e9ba9ac03a1",
+      "target_id": "event:9676f052f7db52e082cda2190d83e257",
+      "relation_family": "temporal",
+      "predicate_raw": "precedes",
+      "canonical_predicate_id": "can:297df91b5eddc5cad38f3b6e",
+      "temporal_kind": "precedence",
+      "description": "The narrator’s statement about reporting the number occurs before the caller hangs up.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I will report your number",
+          "start_char": 336,
+          "end_char": 361,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "He hanged up the phone",
+          "start_char": 363,
+          "end_char": 385,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel17",
+        "response_sha256": "1937e7c85bfbe24aa0c7890f974045d0cf4d2f0b087d3a16cc8142b11825a3c8",
+        "response_attempt": 1
+      }
+    }
+  ],
+  "unresolved": [
+    {
+      "stage": "pass1",
+      "record_type": "argument",
+      "reason": "ambiguous_quote",
+      "raw_record": {
+        "role": "named_company",
+        "entity_ref": "ent3",
+        "evidence": {
+          "quote": "capital one"
+        }
+      },
+      "related_ids": [
+        "ev6",
+        "ent3"
+      ]
+    },
+    {
+      "stage": "pass1",
+      "record_type": "argument",
+      "reason": "ambiguous_quote",
+      "raw_record": {
+        "role": "addressee",
+        "entity_ref": "ent2",
+        "evidence": {
+          "quote": "I told him"
+        }
+      },
+      "related_ids": [
+        "ev12",
+        "ent2"
+      ]
+    },
+    {
+      "stage": "pass2",
+      "record_type": "relation",
+      "reason": "relation_family_endpoint_classes",
+      "raw_record": {
+        "local_id": "rel2",
+        "source_ref": "ev3",
+        "target_ref": "ev2",
+        "predicate_raw": "makes the proposed rate reduction inapplicable to the narrator’s stated circumstances",
+        "relation_family": "semantic_role",
+        "description": "The narrator’s statement that they do not have the card makes the offered rate reduction inapplicable to their stated circumstances.",
+        "certainty": "strongly_supported",
+        "evidence": [
+          {
+            "quote": "I don't have a capitol one card"
+          },
+          {
+            "quote": "he can lower my capital one credit card rate"
+          }
+        ]
+      },
+      "related_ids": [
+        "ev3",
+        "ev2"
+      ]
+    }
+  ]
+}

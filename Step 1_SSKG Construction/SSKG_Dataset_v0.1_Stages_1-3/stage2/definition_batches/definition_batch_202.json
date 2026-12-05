@@ -1,0 +1,1335 @@
+{
+  "definitions": [
+    {
+      "definition_id": "semantic_role::ordered_product::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "ordered_product",
+      "definition": "The entity that is the product in the event of ordering or an order-related event. Examples also suggest this may mark a product involved in a reported nonreceipt, though the excerpt does not establish that usage conclusively.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a pillow with rose gold sequin that is reversible with a photo",
+        "for a Harry Potter mug",
+        "not receiving the quilt",
+        "ordered this quilt",
+        "for capsules"
+      ],
+      "near_miss_distinctions": [
+        "Distinguished from ordered_products by the singular label; do not infer a different participant role from the number alone.",
+        "Not the orderer or ordering organization; it identifies the product argument."
+      ],
+      "evidence_context_ids": [
+        "edge:a0aca82f088d5b708ad214ed1aff054c",
+        "edge:4c4b0704fe6c519da7e5efa964762489",
+        "edge:320099",
+        "edge:5092a4e2c4b558dca3d38aea9feb529d",
+        "edge:620889c3b21053a2ac3aaa609987fb85"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::ordered_product::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::ordered_products::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "ordered_products",
+      "definition": "The entity or entities identified as products in an ordering-related event; the available example explicitly refers to two products.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "two products"
+      ],
+      "near_miss_distinctions": [
+        "The plural form is retained; evidence is insufficient to establish a distinct meaning from ordered_product beyond possible plurality.",
+        "Not the person or organization placing an order."
+      ],
+      "evidence_context_ids": [
+        "edge:8f465dbd3df45b36a25e3ff478d07d15"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::ordered_products::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::orderer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "orderer",
+      "definition": "The entity that places or is described as placing an order in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "You order an item"
+      ],
+      "near_miss_distinctions": [
+        "Identifies the ordering participant, not the product ordered or an organization through which ordering occurs."
+      ],
+      "evidence_context_ids": [
+        "edge:6586532bd2cf5f429eae1e3e8b151a0e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::orderer::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::ordering_organization::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "ordering_organization",
+      "definition": "The organization through which an order is placed, as indicated by the phrase “only order through.”",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "only order through"
+      ],
+      "near_miss_distinctions": [
+        "Unlike orderer, this is specifically an organization associated with the channel or means of ordering; the excerpt does not show that it is the purchaser."
+      ],
+      "evidence_context_ids": [
+        "edge:1aeeaee7ffce55a3b232a63fcc3c4841"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::ordering_organization::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::ordering_party::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "ordering_party",
+      "definition": "The entity identified as a party from or with which supplies were ordered, or were expected to be ordered.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Supplies were never ordered from Datamax."
+      ],
+      "near_miss_distinctions": [
+        "The example names the source-side party in an order, not necessarily the person placing it or the supplies themselves."
+      ],
+      "evidence_context_ids": [
+        "edge:4b5f7cf8514756b89c5b9574ea6cbbb2"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::ordering_party::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::orders::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "orders",
+      "definition": "An entity associated with an order or orders in an event. The excerpts vary between the orders themselves, confirmation emails, and a status reference, so the precise participant subtype is unclear.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "email confirmations",
+        "I placed the orders",
+        "the status of my orders"
+      ],
+      "near_miss_distinctions": [
+        "Do not assume this always identifies the product: the evidence includes orders and related confirmation/status material.",
+        "Distinct from orderer, which identifies the party placing an order."
+      ],
+      "evidence_context_ids": [
+        "edge:32288c34c0225c20aad2e1dace6e8b37",
+        "edge:d61f3da3b68b5a0db793982147488146",
+        "edge:9194d567af35513d9046951aea269161"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::orders::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::orders_dispatched::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "orders_dispatched",
+      "definition": "The entity referred to as orders that are automatically sent out in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they are automatically sent out"
+      ],
+      "near_miss_distinctions": [
+        "The evidence suggests orders in a dispatch context, but does not establish whether the argument is the order, a recipient, or another entity."
+      ],
+      "evidence_context_ids": [
+        "edge:06f8e7b729c15945835cdaec388e04cb"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::orders_dispatched::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::organization addressed for action::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "organization addressed for action",
+      "definition": "The organization to which a claim or other action is directed, as in making a claim to an organization.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I make this claim to the BBB"
+      ],
+      "near_miss_distinctions": [
+        "More specific than an organization merely discussed: the example presents the organization as the addressee of an action."
+      ],
+      "evidence_context_ids": [
+        "edge:4fc1707ac67c532190673cc7076422e6"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::organization addressed for action::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::organization discussed::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "organization discussed",
+      "definition": "An organization mentioned or discussed in the event narrative; the evidence does not specify a more particular role.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "because the easyhomeownership.net said"
+      ],
+      "near_miss_distinctions": [
+        "Broader and less role-specific than organization_called, organization_assessed, or organization_inquired_about; do not infer those actions from mere mention."
+      ],
+      "evidence_context_ids": [
+        "edge:5c387b273af452d18d44a881e05a3457"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::organization discussed::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::organization said to be registered::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "organization said to be registered",
+      "definition": "The organization said or alleged to have registration status in the event context.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they are registered"
+      ],
+      "near_miss_distinctions": [
+        "This is an organization associated with a registration claim, not necessarily the registering authority; contrast organization_for_registration."
+      ],
+      "evidence_context_ids": [
+        "edge:73e4ddefce4c59bd9970727a0e19be0d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::organization said to be registered::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::organization unaware of program::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "organization unaware of program",
+      "definition": "The organization described as unaware of or not knowing about a program.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they are not aware and know nothing"
+      ],
+      "near_miss_distinctions": [
+        "Captures the organization as the subject of an unawareness claim, not an organization administering or participating in the program."
+      ],
+      "evidence_context_ids": [
+        "edge:6f00dc49cd9e5288b73a282d5bf3db70"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::organization unaware of program::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::organization::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "organization",
+      "definition": "An organization involved in, referenced in, or otherwise associated with the event. The examples span several contexts and do not support a narrower consistent role.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "The company is now going into a work from home job",
+        "This organization will not contact directly ( only voice mail) and uses a different phone number each time.",
+        "from the real Growmark",
+        "with Center Point Energy"
+      ],
+      "near_miss_distinctions": [
+        "This broad label does not itself specify whether the organization acts, is discussed, is contacted, or is merely identified; use the more specific observed labels only where supported."
+      ],
+      "evidence_context_ids": [
+        "edge:52dddef6a49f556f8896f60661691e82",
+        "edge:b4e350c11324555a8db1a4cb0263031d",
+        "edge:718eab6c40fe5310943479691567af04",
+        "edge:967c192164525bb88a97bbf06b30edb2"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::organization::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::organization_applied_to::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "organization_applied_to",
+      "definition": "The organization to which an application is directed or with which the application is made.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I got some money delivered to when I applied",
+        "applied with this company"
+      ],
+      "near_miss_distinctions": [
+        "Identifies the application-related organization, not necessarily the entity that approved or delivered an outcome."
+      ],
+      "evidence_context_ids": [
+        "edge:d583a8a54b665ce69d068bee30531e20",
+        "edge:20868459cfb557169f67e429a80669c0"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::organization_applied_to::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::organization_asked::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "organization_asked",
+      "definition": "The organization that is the addressee of a question or inquiry in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "IS FACE BOOK ABLE TO CHECK OUT"
+      ],
+      "near_miss_distinctions": [
+        "The evidence indicates an organization being asked; it does not identify an organization that is itself the topic of a question, as organization_asked_about may."
+      ],
+      "evidence_context_ids": [
+        "edge:4a35e7fdcbbf59128ee86667209ba890"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::organization_asked::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::organization_asked_about::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "organization_asked_about",
+      "definition": "An organization that is the subject of a question or inquiry, rather than necessarily the entity receiving it.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "provide a Toyota warranty without working with anyone from Toyota",
+        "if he worked for general electric",
+        "calling from Medicare"
+      ],
+      "near_miss_distinctions": [
+        "Distinguished from organization_asked, which suggests the organization is addressed with a question; here the organization is asked about."
+      ],
+      "evidence_context_ids": [
+        "edge:4ed95769e6535c84acb04d473bd797c9",
+        "edge:0a0d77bc8e0f596eaa7b085e05356fb7",
+        "edge:6fdfaab1df7d509b9e5834c7e482be09",
+        "edge:9a0443dbcde0513b8d411f699823ed19"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::organization_asked_about::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::organization_assessed::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "organization_assessed",
+      "definition": "The organization whose status, legitimacy, or characteristics are evaluated or described in an assessment.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "The corp. seems to be an investment advisory group",
+        "they are still up and running",
+        "hawkline express is not real"
+      ],
+      "near_miss_distinctions": [
+        "More evaluative than organization_described, although the examples may overlap; do not infer a particular assessment method."
+      ],
+      "evidence_context_ids": [
+        "edge:8127eaefe2d45be7b8d6a463bc22e20f",
+        "edge:dd1518e3892754548b204118353a42a4",
+        "edge:2f85d2048eb05b948769a5c002b5dd81",
+        "edge:33450cc1a227510da40f1e171d3a7288"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::organization_assessed::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::organization_associated_with_instruction::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "organization_associated_with_instruction",
+      "definition": "The organization associated with an instruction in the event. The excerpt supplies only an organization name and leaves the specific association unclear.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Melrose Legal Services"
+      ],
+      "near_miss_distinctions": [
+        "Do not infer that the organization issued, received, or carried out the instruction from the name alone."
+      ],
+      "evidence_context_ids": [
+        "edge:477c9daff25158b19d3a8f4929a3982d"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::organization_associated_with_instruction::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::organization_being_called::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "organization_being_called",
+      "definition": "The organization that is the intended target of a call in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I called to alert them"
+      ],
+      "near_miss_distinctions": [
+        "Distinguished from organization_called by its wording as the call target; evidence is too limited to establish whether the two labels encode different roles."
+      ],
+      "evidence_context_ids": [
+        "edge:721012bf6a365c9cb4077e2d9fea931f"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::organization_being_called::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::organization_called::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "organization_called",
+      "definition": "The organization that a person calls or attempts to call in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "call the RMA Recovery",
+        "I called National GC Board",
+        "I called Nevada gaming board",
+        "called the company"
+      ],
+      "near_miss_distinctions": [
+        "A call recipient or target, not necessarily the organization that initiates the call; organization_contacted is broader and may include other contact modes."
+      ],
+      "evidence_context_ids": [
+        "edge:849a262345005c2197457584d8285982",
+        "edge:6f7308c5419157beba9f5e29fcdcefbd",
+        "edge:dd026702290d53a9bfa52d08c58bb548",
+        "edge:4d2d3e811bdd52109f7c1363322e6806"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::organization_called::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::organization_checked::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "organization_checked",
+      "definition": "The organization whose legitimacy, status, or other details are checked in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they check out ok"
+      ],
+      "near_miss_distinctions": [
+        "The organization is the object of checking, not necessarily the checker or the organization performing a check."
+      ],
+      "evidence_context_ids": [
+        "edge:f9b7f242c9645fdab280f940ee329c21"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::organization_checked::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::organization_claimed::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "organization_claimed",
+      "definition": "The organization that a speaker claims to represent, belong to, or be associated with.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "claiming to be with Microsoft",
+        "Again he said “Microsoft”",
+        "he said he was with Microsoft."
+      ],
+      "near_miss_distinctions": [
+        "The label marks an organization asserted by a speaker, not necessarily a verified affiliation; distinct from organization_claimed_membership_of, whose evidence specifically concerns membership."
+      ],
+      "evidence_context_ids": [
+        "edge:44508341279851bebac5d13a36e7caa7",
+        "edge:5abf6528136252b8b7b1d9d0a20eb8d2",
+        "edge:25edda81361b5350b8eea55067231009"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::organization_claimed::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::organization_claimed_membership_of::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "organization_claimed_membership_of",
+      "definition": "The organization in which membership is claimed or asserted in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a BBB member"
+      ],
+      "near_miss_distinctions": [
+        "More specifically about claimed membership than organization_claimed, which may describe broader affiliation or representation."
+      ],
+      "evidence_context_ids": [
+        "edge:85c0827c7b475fc7a239b913c7b95e50"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::organization_claimed_membership_of::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::organization_claimed_to_be_able_to_help::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "organization_claimed_to_be_able_to_help",
+      "definition": "The organization said or represented that it could help in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Synergy Law could help me"
+      ],
+      "near_miss_distinctions": [
+        "This is a claim about ability to help, not evidence that help was actually provided or expected from the organization."
+      ],
+      "evidence_context_ids": [
+        "edge:504db2fea0075d65bcdebebb54545c19"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::organization_claimed_to_be_able_to_help::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::organization_claimed_to_be_closing::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "organization_claimed_to_be_closing",
+      "definition": "The organization said or reported to be going out of business or closing.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they are going out of business"
+      ],
+      "near_miss_distinctions": [
+        "Marks a claim or report about closure, not necessarily a confirmed closure event."
+      ],
+      "evidence_context_ids": [
+        "edge:37793f006b1650d5a46fd561cbcabcbc"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::organization_claimed_to_be_closing::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::organization_claimed_to_have_money::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "organization_claimed_to_have_money",
+      "definition": "The organization alleged or represented to have money in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the International Monetary Fund had money"
+      ],
+      "near_miss_distinctions": [
+        "The role concerns an assertion about the organization's resources; it does not indicate that money was transferred or possessed as a verified fact."
+      ],
+      "evidence_context_ids": [
+        "edge:b016503766ac5cc7ab2d3bf795cf9108"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::organization_claimed_to_have_money::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::organization_closing_account::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "organization_closing_account",
+      "definition": "The organization that closes or is reported to close an account in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "C2CX closed my account"
+      ],
+      "near_miss_distinctions": [
+        "Identifies the organization associated with account closure, not the account itself."
+      ],
+      "evidence_context_ids": [
+        "edge:111ef46273605460b722cbef60a5e8d7"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::organization_closing_account::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::organization_closing_ticket::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "organization_closing_ticket",
+      "definition": "The organization associated with closing a ticket in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they closed the ticked"
+      ],
+      "near_miss_distinctions": [
+        "The evidence indicates ticket closure, not account closure or closure of the organization itself."
+      ],
+      "evidence_context_ids": [
+        "edge:adc6e973f3ca552e8aff5177b24622b0"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::organization_closing_ticket::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::organization_confirmed::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "organization_confirmed",
+      "definition": "The organization associated with confirming a statement or affiliation in the event; the excerpt may instead identify the organization whose affiliation is being confirmed.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I said you work for the Internal Revenue Service of the US and he said yes"
+      ],
+      "near_miss_distinctions": [
+        "The single example does not clearly resolve whether the organization is the confirmer or the subject of confirmation; distinguish from organization_making_statement only cautiously."
+      ],
+      "evidence_context_ids": [
+        "edge:6544137be82f51c9964082e9f2cfbc83"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::organization_confirmed::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::organization_contacted::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "organization_contacted",
+      "definition": "The organization with which contact is made or attempted in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "called Justfly back"
+      ],
+      "near_miss_distinctions": [
+        "Broader than organization_called in that the label does not specify a call, although the observed example is a call."
+      ],
+      "evidence_context_ids": [
+        "edge:abae76696c03511d89a064ed0f940069"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::organization_contacted::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::organization_described::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "organization_described",
+      "definition": "The organization that is characterized, identified, or described in the event narrative.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "this company stating they were general electric",
+        "It is a Global Green-Grant Fund that gives out money",
+        "they were not general electric",
+        "A non-profit recruitment firm."
+      ],
+      "near_miss_distinctions": [
+        "Unlike organization_assessed, this label can cover descriptive or identifying statements without an explicit evaluation; evidence includes both neutral description and disputed identity."
+      ],
+      "evidence_context_ids": [
+        "edge:3a4b693442bf5bd19704deba8408aa31",
+        "edge:b8465723a39659629a1dfbe21e271c96",
+        "edge:b86d87d4f19e5b2289ffeeca0fd96aa6",
+        "edge:09da2cfa88ce5bdbb4657027c4122e33",
+        "edge:564d8ebd016558d69f4308597910e35b"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::organization_described::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::organization_discussed::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "organization_discussed",
+      "definition": "An organization mentioned as a topic or subject of discussion in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "company called skyline pet couriers",
+        "“The Autocare Center” is not associated with Toyota in any way"
+      ],
+      "near_miss_distinctions": [
+        "The label does not specify a particular action toward the organization, unlike organization_called or organization_assessed."
+      ],
+      "evidence_context_ids": [
+        "edge:8410025e483759e5ab57d0d89d5e9725",
+        "edge:1644ee5282845ade94d08a5ebf4fb985",
+        "edge:0239d8516215504c8b29a9c23a3f267d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::organization_discussed::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::organization_expected_to_help::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "organization_expected_to_help",
+      "definition": "The organization from which help was expected in the event, whether or not it provided help.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "They failed to help me"
+      ],
+      "near_miss_distinctions": [
+        "Expectation of help is distinct from a claim that the organization could help or an assertion that it did help."
+      ],
+      "evidence_context_ids": [
+        "edge:8f198e41a7325ccf99ad0078dfe7a54b"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::organization_expected_to_help::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::organization_for_registration::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "organization_for_registration",
+      "definition": "The organization with which registration is carried out or associated.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "registered with the IRS"
+      ],
+      "near_miss_distinctions": [
+        "Identifies the registration-related organization, not an organization merely said to be registered."
+      ],
+      "evidence_context_ids": [
+        "edge:eaaab93c460e57eeba3920bd6535499d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::organization_for_registration::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::organization_for_tracking::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "organization_for_tracking",
+      "definition": "The organization used or designated for tracking in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "track by NGCB"
+      ],
+      "near_miss_distinctions": [
+        "The example suggests an organization serving as the tracking channel or authority; it does not establish that the organization itself is the item being tracked."
+      ],
+      "evidence_context_ids": [
+        "edge:f3e6c5a222f151c8be473ac8a69241c1"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::organization_for_tracking::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::organization_found::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "organization_found",
+      "definition": "The organization that is discovered or found during the event, including by searching online.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Found Denver Smoke Buds located in Colorado online"
+      ],
+      "near_miss_distinctions": [
+        "Refers to finding or discovering the organization, not founding or establishing it."
+      ],
+      "evidence_context_ids": [
+        "edge:d110e2ebdf2054cdb43106b2640fdf6f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::organization_found::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::organization_founded::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "organization_founded",
+      "definition": "The organization established or founded in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "founded AGU in 1999."
+      ],
+      "near_miss_distinctions": [
+        "Founding an organization is distinct from finding or discovering one, as in organization_found."
+      ],
+      "evidence_context_ids": [
+        "edge:8c99db21d406558fb3b3d8afdec076f9"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::organization_founded::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::organization_identified::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "organization_identified",
+      "definition": "The organization identified or named as the source or origin of something in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a courtesy call from ComEd"
+      ],
+      "near_miss_distinctions": [
+        "The evidence indicates identification of an organization as a source; it does not establish that the organization was contacted or performed another action."
+      ],
+      "evidence_context_ids": [
+        "edge:2ab1a858635e5c21a6d6efd6942917f3"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::organization_identified::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::organization_identified_by_address::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "organization_identified_by_address",
+      "definition": "The organization identified through an address associated with it.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "was Duquesne Light Company address in Pittsburgh"
+      ],
+      "near_miss_distinctions": [
+        "The label specifies address as the identification basis, unlike a general organization_identified role."
+      ],
+      "evidence_context_ids": [
+        "edge:b87105d23a315fa8bd9e7d922950d6eb"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::organization_identified_by_address::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::organization_in_belief::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "organization_in_belief",
+      "definition": "An organization represented as part of a belief or belief-related claim in the event; the excerpt does not make the exact relation clear.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "my add with YP"
+      ],
+      "near_miss_distinctions": [
+        "Keep distinct from organization_in_claim: the provided fragment is too limited to establish whether this is a belief, an association, or another relation."
+      ],
+      "evidence_context_ids": [
+        "edge:60ea698e3a8f5d7cb3a8631f890480de"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::organization_in_belief::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::organization_in_claim::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "organization_in_claim",
+      "definition": "The organization implicated or mentioned as a participant in the content of a claim.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "SDG&E changing prices and shipping out energy"
+      ],
+      "near_miss_distinctions": [
+        "The label links the organization to the claim's content; it does not by itself identify the claimant or establish the claim as true."
+      ],
+      "evidence_context_ids": [
+        "edge:b50afecda8905752a8831191e2b0769a"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::organization_in_claim::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::organization_in_question::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "organization_in_question",
+      "definition": "The organization that is the subject of the event's question or issue.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "what they did with my ID"
+      ],
+      "near_miss_distinctions": [
+        "The excerpt does not name the organization or clarify the exact questioned conduct; do not equate this automatically with organization_asked_about."
+      ],
+      "evidence_context_ids": [
+        "edge:94855a6ffd4a5e66bc56fe5dde5fca26"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::organization_in_question::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::organization_inquired_about::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "organization_inquired_about",
+      "definition": "The organization that is looked up or inquired about during the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "googled the number for Ramo Law"
+      ],
+      "near_miss_distinctions": [
+        "The evidence suggests information-seeking about the organization, rather than addressing a question to it as in organization_asked."
+      ],
+      "evidence_context_ids": [
+        "edge:9d8de912eab95d7eba23fa1fcec1d2a2"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::organization_inquired_about::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::organization_involved::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "organization_involved",
+      "definition": "An organization participating in or associated with the event, without a more specific role established by the excerpts.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "working with Amazon"
+      ],
+      "near_miss_distinctions": [
+        "Broader than a specified organization_called or organization_applied_to role; the repeated evidence does not clarify the exact nature of involvement."
+      ],
+      "evidence_context_ids": [
+        "edge:a5f9fb4701a3558da9d9f0864bdfc7c5",
+        "edge:21bb6b75afe950d1accfc4aff7c2bccd"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::organization_involved::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::organization_located::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "organization_located",
+      "definition": "The organization whose location is stated or discussed in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "online it is in Paupau, New Guinia"
+      ],
+      "near_miss_distinctions": [
+        "The organization is the entity being located; the place itself is not the organization argument."
+      ],
+      "evidence_context_ids": [
+        "edge:469612c6cf5e5bf4b1559147357858e8"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::organization_located::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::organization_making_statement::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "organization_making_statement",
+      "definition": "The organization that makes a statement or confirmation in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Citibank said",
+        "they confirmed"
+      ],
+      "near_miss_distinctions": [
+        "Identifies the statement-making source, rather than an organization that is merely the subject of someone else's statement."
+      ],
+      "evidence_context_ids": [
+        "edge:4db84e4a251e56198f5c401d49cd1a74",
+        "edge:4454e4e2cb145e41b43fc38bce476b73"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::organization_making_statement::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::organization_named::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "organization_named",
+      "definition": "The organization named or mentioned in the event, with no single more specific relation consistently indicated by the examples.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the County was preparing to file",
+        "using the company’s name",
+        "Thank you for calling theinternal revenue service",
+        "for Walmart"
+      ],
+      "near_miss_distinctions": [
+        "Broader than organization_named_for_number or organization_named_in_claim, which specify the context in which an organization is named."
+      ],
+      "evidence_context_ids": [
+        "edge:3f4d9881cb0b5140953173368b429d06",
+        "edge:f24341feb60851f09da9a873629d2f56",
+        "edge:3ad1e5370b3750a4a9f05695b7b5449e",
+        "edge:f73bf320cdf65adeb46d1bc15d87fe3a"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::organization_named::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::organization_named_for_number::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "organization_named_for_number",
+      "definition": "The organization named in association with a phone number or number lookup in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "866-656-8457 Elmview Management Services."
+      ],
+      "near_miss_distinctions": [
+        "More specifically tied to a number than the general organization_named label."
+      ],
+      "evidence_context_ids": [
+        "edge:622e074509f95a8e80e806a7e95ea02f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::organization_named_for_number::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::organization_named_in_claim::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "organization_named_in_claim",
+      "definition": "The organization named as part of the content of a claim.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "his company is contracted by Microsoft"
+      ],
+      "near_miss_distinctions": [
+        "The organization is named within a claim; the label does not establish the claim's truth or that the organization made it."
+      ],
+      "evidence_context_ids": [
+        "edge:7f68589d004e5ce6aa8cd3ff0aada280"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::organization_named_in_claim::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::organization_named_in_offer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "organization_named_in_offer",
+      "definition": "The organization named in an offer or opportunity, as the entity associated with the offered work or role.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "to work for Lay’s as a Brand Ambassador"
+      ],
+      "near_miss_distinctions": [
+        "The organization is associated with an offer context, not necessarily the party making the offer."
+      ],
+      "evidence_context_ids": [
+        "edge:2f00b9cbf79e511991141915bb488f4b"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::organization_named_in_offer::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::organization_named_in_opportunity::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "organization_named_in_opportunity",
+      "definition": "The organization named in the context of a work or other opportunity.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "working with Amazon"
+      ],
+      "near_miss_distinctions": [
+        "The opportunity context is indicated by the label, but the excerpt does not show whether the organization offers or provides it."
+      ],
+      "evidence_context_ids": [
+        "edge:40e134a8b76759e19fa3ee75299dfb6a"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::organization_named_in_opportunity::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::organization_not_answering::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "organization_not_answering",
+      "definition": "The organization that does not answer attempted phone calls or other contact in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they would not answer my phone calls"
+      ],
+      "near_miss_distinctions": [
+        "Specifically concerns failure to answer; it is narrower than organization_not_helping or organization_not_contacted."
+      ],
+      "evidence_context_ids": [
+        "edge:84190a596f56558383039dbaa47fb1b3"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::organization_not_answering::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::organization_not_associated::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "organization_not_associated",
+      "definition": "An organization said not to be associated with another entity or matter in the event; the example is fragmentary and does not establish the exact relation.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "my add with YP"
+      ],
+      "near_miss_distinctions": [
+        "Keep distinct from organization_not_associated_with_number, which specifically concerns whether an organization is linked to a number."
+      ],
+      "evidence_context_ids": [
+        "edge:c61d43fce95051b286e11f12eeb161d9"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::organization_not_associated::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::organization_not_associated_with_number::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "organization_not_associated_with_number",
+      "definition": "The organization asserted not to be associated with a particular phone number.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "DOES NOT BELONG TO THE IRS"
+      ],
+      "near_miss_distinctions": [
+        "The evidence indicates denial of a number-to-organization link; do not broaden this to general nonassociation."
+      ],
+      "evidence_context_ids": [
+        "edge:05cd7846852758a0bd12c3d1802f0df7"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::organization_not_associated_with_number::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::organization_not_found::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "organization_not_found",
+      "definition": "An organization that the speaker reports not finding or being unable to locate, including an entity whose existence is questioned.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I have not found a company AMS litigations either",
+        "nor a Mungo Financial Group LLC",
+        "no company named Allied Mediation Services"
+      ],
+      "near_miss_distinctions": [
+        "Concerns failure to find or identify an organization, not the act of founding one or affirmatively establishing that none exists."
+      ],
+      "evidence_context_ids": [
+        "edge:6f88db0a517b51d5973bb9d6f274b161",
+        "edge:8809369afe0651db82eb59beb4601b24",
+        "edge:89dea7838d20595b80070d78fe74ad94"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::organization_not_found::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::organization_not_helping::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "organization_not_helping",
+      "definition": "The organization described as failing to provide help in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "have as well been no help"
+      ],
+      "near_miss_distinctions": [
+        "Describes lack of assistance, not necessarily failure to answer or failure to meet an expectation explicitly."
+      ],
+      "evidence_context_ids": [
+        "edge:0abd0b0fc58657cabee527a1e3f34ab0"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::organization_not_helping::Event>Entity"
+    }
+  ]
+}

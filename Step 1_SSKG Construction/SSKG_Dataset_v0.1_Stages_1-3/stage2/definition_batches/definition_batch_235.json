@@ -1,0 +1,1374 @@
+{
+  "definitions": [
+    {
+      "definition_id": "semantic_role::responder::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "responder",
+      "definition": "The entity participating as the person or organization that responds in the event. The excerpts support responding or replying, but do not establish a narrower response type.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "A guy by the name Bruce responded",
+        "they always responded",
+        "they responded to me at 3am every hour till 6",
+        "reply with \"Yes!\"",
+        "lady immediately responded",
+        "someone to chat-reply to you",
+        "please respond us"
+      ],
+      "near_miss_distinctions": [
+        "Unlike response_destination, identifies the responder rather than the addressee; unlike response_message, does not identify what was said."
+      ],
+      "evidence_context_ids": [
+        "edge:62a81c36d709507fb41a623c2f49cf68",
+        "edge:06721bde35d355b8ae94bd92c8483c52",
+        "edge:7089c1babbae5b15a71816c0ada49cb6",
+        "edge:1644e68f50e751fca4037f05be7ea5e6",
+        "edge:a18817b92f9c5a0c90f2b9a69f119dab",
+        "edge:3a88373c401d5eb1b078d6179c344fc2",
+        "edge:d8bb1bc59fa859cebff7812989861edd",
+        "edge:b8b41e3475af5385acf922ded23812d1"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::responder::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::responding party::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "responding party",
+      "definition": "The entity identified as the party responding in the event. The single excerpt does not reveal whether this is a person, business, or other party, or what response is involved.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Our records show"
+      ],
+      "near_miss_distinctions": [
+        "The label suggests a responding participant, but the supplied excerpt alone does not distinguish this role from a generic responder."
+      ],
+      "evidence_context_ids": [
+        "edge:15e5d59977f2548a828acd99383cb207"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::responding party::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::responding_organization::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "responding_organization",
+      "definition": "An organization identified as carrying out the response in the event. The excerpt is insufficient to establish more specific organizational or response characteristics.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they couldn't figure out"
+      ],
+      "near_miss_distinctions": [
+        "Narrower than responder in naming an organization, but the evidence excerpt does not independently confirm the entity or response."
+      ],
+      "evidence_context_ids": [
+        "edge:c457beda154e5b8aae2e5da722d6b564"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::responding_organization::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::responding_source::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "responding_source",
+      "definition": "The entity functioning as the source that responds in the event; the evidence describes a recording answering, so the source need not be a human or organization.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "A recording answered"
+      ],
+      "near_miss_distinctions": [
+        "Unlike responder in its broader usage, this label specifically identifies the responding source; it is not the destination receiving the response."
+      ],
+      "evidence_context_ids": [
+        "edge:e544d656619e5732bf5b35806bb8b0ee"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::responding_source::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::response_destination::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "response_destination",
+      "definition": "The entity or address to which a response is directed in the event. The excerpt gives a phone number as the destination.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "respond to 443-327-3764"
+      ],
+      "near_miss_distinctions": [
+        "Unlike responder, this is the addressee or destination, not the entity producing the response."
+      ],
+      "evidence_context_ids": [
+        "edge:0a0ebc083df8587da6a7ae9c76f949f8"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::response_destination::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::response_message::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "response_message",
+      "definition": "The entity representing the content or message supplied in a response event. The excerpt indicates identifying details, but does not show the complete message.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "with my name and address"
+      ],
+      "near_miss_distinctions": [
+        "Unlike response_destination, identifies response content rather than its addressee; unlike responder, it is not the participant producing it."
+      ],
+      "evidence_context_ids": [
+        "edge:53e17d175d1f561ea2fa9afed339b8e1"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::response_message::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::response_subject_detail::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "response_subject_detail",
+      "definition": "The entity or detail to be placed in the subject line of a response, as indicated by the instruction to keep a code in the subject.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "please keep code in the subject"
+      ],
+      "near_miss_distinctions": [
+        "Narrower than response_message: this usage concerns a subject-line detail, not the entire response content."
+      ],
+      "evidence_context_ids": [
+        "edge:db5e292359895546a817abe688f7ff4e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::response_subject_detail::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::response_to::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "response_to",
+      "definition": "The entity, communication, or matter that a response event answers or addresses. The snippets do not consistently reveal the exact kind of target.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I responded",
+        "opened 4 tickets already and they always say the same"
+      ],
+      "near_miss_distinctions": [
+        "Unlike response_destination, which is where a response is sent, this label concerns what or whom the response is to; the evidence is too sparse to specify further."
+      ],
+      "evidence_context_ids": [
+        "edge:c38e0f5923f158fc9af53fe4e080d94e",
+        "edge:c1fb8d5753dd5633ad7e4802a6e79145"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::response_to::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::responses_inquired_about::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "responses_inquired_about",
+      "definition": "The responses that are the subject of an inquiry event, as in asking where responses were.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "asking where my responses were"
+      ],
+      "near_miss_distinctions": [
+        "Identifies responses being asked about, not the person or organization asked, nor the inquirer."
+      ],
+      "evidence_context_ids": [
+        "edge:970e692b64b85902a2e030aa9d423a24"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::responses_inquired_about::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::responsible agent::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "responsible agent",
+      "definition": "The entity described as responsible for carrying out, or failing to carry out, the event. Here the organization is said to have neglected to send paperwork.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "They then neglected to send",
+        "Clarity Solutions Center"
+      ],
+      "near_miss_distinctions": [
+        "Similar to responsible_agent; this exact label is observed for an entity associated with an omission, but the evidence does not establish a special distinction."
+      ],
+      "evidence_context_ids": [
+        "edge:ad260dd664f95ed8b7783cb8508e84d9"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::responsible agent::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::responsible delivery service::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "responsible delivery service",
+      "definition": "The delivery service identified as responsible for a delivery event or its failure. The excerpt states that delivery did not occur.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "They never delivered"
+      ],
+      "near_miss_distinctions": [
+        "More specifically identifies a delivery service than responsible_party, which is broader."
+      ],
+      "evidence_context_ids": [
+        "edge:47c3c8d88c375473a3f40d812c1c76a0"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::responsible delivery service::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::responsible-company::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "responsible-company",
+      "definition": "The company associated with responsibility for the event. The fragment refers to a company or business receiving a return package, so the precise event responsibility is not clear.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they received the return package"
+      ],
+      "near_miss_distinctions": [
+        "The excerpt does not establish whether this is a seller, shipper, or other responsible company."
+      ],
+      "evidence_context_ids": [
+        "edge:5f9e9b233cd65ce8a8704bf8d1e701c5"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::responsible-company::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::responsible_agent::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "responsible_agent",
+      "definition": "The entity identified as the agent responsible for the event, including an omission or failure to act. In the example, an organization is associated with neglecting to send paperwork.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "They then neglected to send"
+      ],
+      "near_miss_distinctions": [
+        "Broader than responsible delivery service or responsible_seller; the excerpt does not specify a particular business function."
+      ],
+      "evidence_context_ids": [
+        "edge:3cb37295fcce5d1780d02ebc8109f928"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::responsible_agent::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::responsible_business::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "responsible_business",
+      "definition": "The business entity associated with responsibility for the event. The excerpt mentions a policy change but does not make the exact event-business connection clear.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Their policy changed"
+      ],
+      "near_miss_distinctions": [
+        "The single excerpt does not show whether this is a seller, service provider, or another business."
+      ],
+      "evidence_context_ids": [
+        "edge:de34f4e4b13b5251bddc578f05ec8050"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::responsible_business::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::responsible_group::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "responsible_group",
+      "definition": "The group held responsible for or associated with the event. The excerpt mentions phone lines, leaving the identity and responsibility unclear.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "there phone lines"
+      ],
+      "near_miss_distinctions": [
+        "Unlike labels specifying an organization or person, this label only indicates a group; the evidence does not clarify its nature."
+      ],
+      "evidence_context_ids": [
+        "edge:61bd32923d995b88bafcff06248195a8"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::responsible_group::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::responsible_organization::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "responsible_organization",
+      "definition": "The organization associated with responsibility for the event. The examples mention an organization-related address confirmation and terms of a case, but do not specify the responsibility in either instance.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they asked me to confirm my address",
+        "terms of case"
+      ],
+      "near_miss_distinctions": [
+        "More specific as to entity type than responsible_party; the snippets do not identify a particular organizational function."
+      ],
+      "evidence_context_ids": [
+        "edge:ef2835540eb25e1cba6cfbb900c952e4",
+        "edge:adaa31eb30a65c4786a99efe2443af87"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::responsible_organization::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::responsible_party::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "responsible_party",
+      "definition": "The entity held responsible for an event, action, or failure. The examples span inaction, unfinished work, unkept promises, nonpayment, and failure to ship, so the label is broad.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they haven't take a quick action",
+        "he never quite finishes a website",
+        "don't actually mean their word",
+        "he never paid his employees",
+        "the business never shipped"
+      ],
+      "near_miss_distinctions": [
+        "Broader than responsible_agent, responsible_seller, or responsible_shipper; no particular entity type or kind of responsibility is required by these examples."
+      ],
+      "evidence_context_ids": [
+        "edge:9834c66064725490b2577118a882e806",
+        "edge:63c09a8bca245cfda90da7064efde110",
+        "edge:f1942abe41e0577fa326c7bae8fa7ac0",
+        "edge:199af7ff3f1b537896527ac4f387575b",
+        "edge:78618fc7cb065507863d7c97177054dd"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::responsible_party::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::responsible_party_contacted_or_approached::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "responsible_party_contacted_or_approached",
+      "definition": "The entity identified as the responsible party whom someone contacted or approached about the event. The excerpt says this party ignored the speaker.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they have ignored me"
+      ],
+      "near_miss_distinctions": [
+        "Unlike responsible_party alone, the label specifically suggests the responsible entity was contacted or approached; the excerpt does not give contact details."
+      ],
+      "evidence_context_ids": [
+        "edge:87e0046292cc58249ab7cc26dab90c22"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::responsible_party_contacted_or_approached::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::responsible_person::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "responsible_person",
+      "definition": "The person associated with responsibility in the event. The excerpt only indicates what the speaker does for them and does not establish the specific responsibility.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "what i do for them"
+      ],
+      "near_miss_distinctions": [
+        "Specifies a person rather than the broader party or organization, but the example does not establish whether the person is an actor, employer, or other participant."
+      ],
+      "evidence_context_ids": [
+        "edge:164c367391dc5712bd14cbd9aeaba8e9"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::responsible_person::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::responsible_seller::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "responsible_seller",
+      "definition": "The seller associated with responsibility for an event concerning a purchase or sale. The excerpts mention a missing refund and a company, but do not clearly identify the seller's action.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "no refund",
+        "this company"
+      ],
+      "near_miss_distinctions": [
+        "Narrower than responsible_party by specifying a seller; distinct from responsible_shipper, which concerns shipping."
+      ],
+      "evidence_context_ids": [
+        "edge:e0351bdd68ed5ea887fbc272e86d5c1b",
+        "edge:88872ae653c75b63a9a15b302486d78f"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::responsible_seller::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::responsible_shipper::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "responsible_shipper",
+      "definition": "The shipper entity associated with responsibility for the event. The excerpt identifies a shipper but does not show the specific action or failure.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "The shipper"
+      ],
+      "near_miss_distinctions": [
+        "Specifies a shipping role, unlike the broader responsible_party; not necessarily the delivery service."
+      ],
+      "evidence_context_ids": [
+        "edge:fe78b9f515d25a56aa48fd8c152736e7"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::responsible_shipper::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::responsible_work_group::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "responsible_work_group",
+      "definition": "The work group associated with responsibility for the event. The excerpt says 'they would send me' but does not independently identify the group or the relevant responsibility.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they would send me"
+      ],
+      "near_miss_distinctions": [
+        "Suggests a work group rather than an individual, but the evidence does not distinguish it from a broader organization."
+      ],
+      "evidence_context_ids": [
+        "edge:7a6c34e7fc8c5f939ea98636ce10d3a9"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::responsible_work_group::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::restricted_item::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "restricted_item",
+      "definition": "The item subject to a restriction or relevant restriction in the event. The excerpt refers to returning an item but does not reveal what restriction applies.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "return the item"
+      ],
+      "near_miss_distinctions": [
+        "Identifies an item, not the party imposing or subject to a restriction; the specific restriction is unavailable."
+      ],
+      "evidence_context_ids": [
+        "edge:776487d1641657fa8d0df2e96f3f530c"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::restricted_item::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::result::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "result",
+      "definition": "An entity that appears, is identified, or is obtained as a result of the event. Examples include a website appearing in search and locations identified as UPS stores.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "This website was one of the first to pop up",
+        "came up as a UPS store",
+        "were usps locations"
+      ],
+      "near_miss_distinctions": [
+        "Broader than result_company, since the resulting entity need not be a company."
+      ],
+      "evidence_context_ids": [
+        "edge:954e51e2a5ae59a59d93b6df0e991ef7",
+        "edge:991e7b28c61b5b5d95ad9ed86df96301",
+        "edge:a1896b2ac68b5fc9be67149ebc05b8ab"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::result::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::result_company::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "result_company",
+      "definition": "The company that appears or is identified as the result of the event. The excerpt says it is the only thing that comes up, without further detail about the search or process.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I am the only thing that comes up"
+      ],
+      "near_miss_distinctions": [
+        "Narrower than result by specifying a company; the excerpt itself gives limited confirmation of that entity type."
+      ],
+      "evidence_context_ids": [
+        "edge:3562b265a2025c1bb7dff6063e4fc62a"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::result_company::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::resulting_pictures::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "resulting_pictures",
+      "definition": "The pictures associated with or produced in the event. The example mentions taking a picture of people and a store receipt, but does not establish whether the pictures are outputs or objects involved.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "take a picture of them and the store receipt"
+      ],
+      "near_miss_distinctions": [
+        "Identifies pictures rather than the pictured people or receipt; the direction of involvement is uncertain from the excerpt."
+      ],
+      "evidence_context_ids": [
+        "edge:5eb19c398c3e5e1782a8bee6aecff2cf"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::resulting_pictures::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::resume::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "resume",
+      "definition": "A resume involved in the event, including one found, sent, or otherwise referred to. The examples do not establish one consistent direction of transfer or action.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I found your resume on the INDEED.COM web site.",
+        "send it along with your resume on my corporate email.",
+        "my resume",
+        "your resume"
+      ],
+      "near_miss_distinctions": [
+        "Unlike resume_owner, this label identifies the resume itself, not its owner; unlike resume_source_platform, it does not identify its source platform."
+      ],
+      "evidence_context_ids": [
+        "edge:4d48bf97424459d789d700f5c716b59c",
+        "edge:09281410f6f25e2082e75853c6d83520",
+        "edge:1af5ff0312645aa1b156598ce3111982",
+        "edge:0e2805d8d1915ef1bbd6f8a34420b703"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::resume::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::resume_owner::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "resume_owner",
+      "definition": "The person whose resume is involved in the event, as indicated by possessive references to a resume or a resume being posted.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "your resume",
+        "My resume is posted",
+        "your resume",
+        "your resume online"
+      ],
+      "near_miss_distinctions": [
+        "Unlike resume, identifies the resume's owner rather than the document; ownership is inferred from the possessive wording."
+      ],
+      "evidence_context_ids": [
+        "edge:8cec08425f8157f18f1a8a8a692fe3d5",
+        "edge:d3a5b6967e6d555b8e7f2b9c9b6f5614",
+        "edge:796492634caa5249bd1ff6cb21a7c6d1",
+        "edge:854cee2df41a5adab1da0faaaa9efad8"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::resume_owner::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::resume_source_platform::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "resume_source_platform",
+      "definition": "The platform from which a resume is obtained in the event. The excerpt describes receiving a resume from a job platform.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "received my resume from a job platform"
+      ],
+      "near_miss_distinctions": [
+        "Unlike resume, identifies the source platform rather than the resume; unlike resume_owner, it is not the resume's owner."
+      ],
+      "evidence_context_ids": [
+        "edge:b673276487c058a0949a30745b9d30c5"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::resume_source_platform::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::retailer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "retailer",
+      "definition": "The retail business or store involved in the event. Examples name Walmart and Lowe's in contexts involving gift cards or limits on amounts; the exact commercial role varies or is unclear.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Walmart gift cards",
+        "They would only do $2k",
+        "Walmart Gift cards",
+        "Lowes wouldn't do the full amount of $3950",
+        "a Walmart gift card",
+        "at Walmart"
+      ],
+      "near_miss_distinctions": [
+        "A retailer is a specific business/store role; the examples do not establish whether it is also the seller, issuer, or location for every event."
+      ],
+      "evidence_context_ids": [
+        "edge:fe829999604957ec8573dad98f533899",
+        "edge:9661c3a39d0e5a3b9ad5f936fd43d375",
+        "edge:7280b3d2da0a5586b015f752b8354cfc",
+        "edge:2327dd2de7675e62bedbc7a53385b0e9",
+        "edge:aeef178591e8593291d9d246178eee90",
+        "edge:329b53f49aaf5f3b8fbd3b53325166e5",
+        "edge:7560a4a4dbc2503f9b7019460dab5d4d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::retailer::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::retrieval_location::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "retrieval_location",
+      "definition": "The location from which something is retrieved or collected in the event. The example refers to a shipping place.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "from the shipping place"
+      ],
+      "near_miss_distinctions": [
+        "Identifies a source or pickup location, not necessarily the return destination or the item's final location."
+      ],
+      "evidence_context_ids": [
+        "edge:3f58697c189e516096914644bc82a04b"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::retrieval_location::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::return_address::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "return_address",
+      "definition": "The postal address associated with a return event. The excerpt provides a post-office box and locality as the address.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "po box 1887 Stuart fl 34995 1887"
+      ],
+      "near_miss_distinctions": [
+        "Identifies an address, not necessarily the entity receiving the return or its broader destination."
+      ],
+      "evidence_context_ids": [
+        "edge:f35adfd75d8353f79ba79a88c8c24473"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::return_address::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::return_destination::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "return_destination",
+      "definition": "The place or entity to which something is returned. The example identifies China as the destination.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "back to china"
+      ],
+      "near_miss_distinctions": [
+        "Unlike return_address, this can be a broader destination rather than a postal address; unlike return_recipient, it need not name a recipient."
+      ],
+      "evidence_context_ids": [
+        "edge:08c391d97a2352698b3b8d9b598aefb6"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::return_destination::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::return_recipient::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "return_recipient",
+      "definition": "The entity receiving a returned item in the return event. The excerpt 'I returned' does not make the recipient explicit, so the role's specific participant is uncertain.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I returned"
+      ],
+      "near_miss_distinctions": [
+        "A recipient is the receiving participant, whereas return_destination is the place or endpoint; the supplied excerpt does not resolve which entity fills this role."
+      ],
+      "evidence_context_ids": [
+        "edge:0b2c8822ec385804b7391bc28120f530"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::return_recipient::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::returned-items::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "returned-items",
+      "definition": "The items or package involved as the returned goods in the event. The excerpt explicitly mentions a return package.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the return package"
+      ],
+      "near_miss_distinctions": [
+        "Identifies returned goods or their package, unlike returner (the actor) or return_destination (the endpoint)."
+      ],
+      "evidence_context_ids": [
+        "edge:7f27d426e73c55aabe58be56075178f9"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::returned-items::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::returned_item::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "returned_item",
+      "definition": "The item or return subject involved in the event. The excerpt refers to 'my return' without identifying the specific item, leaving the precise referent unclear.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "my return"
+      ],
+      "near_miss_distinctions": [
+        "May refer to a returned item or the return itself in the observed wording; the evidence does not clearly distinguish it from returned_product."
+      ],
+      "evidence_context_ids": [
+        "edge:8cf90e93b45554a183d9054b5e1f9ac6",
+        "edge:985fc0e4cf32545bae68f209a4da531e"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::returned_item::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::returned_product::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "returned_product",
+      "definition": "The product that is returned in the event. The example describes additional items being sent, which the speaker returned.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "sent more which I returned"
+      ],
+      "near_miss_distinctions": [
+        "More specifically denotes a product than returned_item; the excerpts do not show whether the two labels are used interchangeably."
+      ],
+      "evidence_context_ids": [
+        "edge:d34e17d9a66d5f85b135ad8473c5d90c",
+        "edge:3bc60c60c40256098f2dd829ea2dbada"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::returned_product::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::returner::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "returner",
+      "definition": "The entity that performs the return action. The example identifies the speaker ('I') as the person who returned something.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "which I returned"
+      ],
+      "near_miss_distinctions": [
+        "Identifies the actor, unlike returned_item or returned_product, which identify what is returned."
+      ],
+      "evidence_context_ids": [
+        "edge:0453fb2572ea583a8e2eefbce367acd9"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::returner::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::returning_participants::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "returning_participants",
+      "definition": "Entities participating in an event of returning or coming back. The excerpt says 'you'll be back' but does not clarify whether the participant is returning an item or returning to a place.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "you'll be back"
+      ],
+      "near_miss_distinctions": [
+        "Unlike returner, which denotes an actor returning an item, this plural-form label may concern people coming back; the example is insufficient to settle the sense."
+      ],
+      "evidence_context_ids": [
+        "edge:c6caaef50f1a5855a86e934306aa9e51"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::returning_participants::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::returning_party::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "returning_party",
+      "definition": "The party associated with carrying out or being involved in a return. The excerpt instructs someone to return an item but does not identify the party explicitly.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "return the item"
+      ],
+      "near_miss_distinctions": [
+        "The wording suggests a party in the return event, but does not establish whether it is the returner, item owner, or another participant."
+      ],
+      "evidence_context_ids": [
+        "edge:576545f403f754e185281dc1ec3ff01e"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::returning_party::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::returning_person::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "returning_person",
+      "definition": "The person who returns to a place or otherwise comes back in the event. Examples mention returning to an office or stopping back later.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "when I returned to the office",
+        "would stop back later"
+      ],
+      "near_miss_distinctions": [
+        "Unlike returner, this usage concerns a person coming back, not necessarily returning an item."
+      ],
+      "evidence_context_ids": [
+        "edge:8ceacd7ccea555fd91e89288a6f75379",
+        "edge:c356c21b491a5bcbb3a0c8826beace92"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::returning_person::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::reversing_organization::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "reversing_organization",
+      "definition": "The organization that reverses or voids something in the event. The excerpt says a 'm/c' voided it, but the identity and exact transaction are unclear.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "which m/c voided"
+      ],
+      "near_miss_distinctions": [
+        "Specifies an organization as the reversing actor, unlike a general responsible party; the abbreviation and action context are uncertain."
+      ],
+      "evidence_context_ids": [
+        "edge:ba7b9f6b878f50819b1c43608f7d5b20"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::reversing_organization::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::review::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "review",
+      "definition": "A review entity involved in the event. The excerpt names a review but does not indicate whether it is written, read, or otherwise acted upon.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a review"
+      ],
+      "near_miss_distinctions": [
+        "Unlike reviewer, this identifies the review itself rather than its author or reader."
+      ],
+      "evidence_context_ids": [
+        "edge:517ce629326351d1b7534cec575c6139"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::review::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::review_authors::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "review_authors",
+      "definition": "The entities that author or write reviews involved in the event. The excerpt mentions reading reviews but does not explicitly identify their authors, so this role is weakly evidenced.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Every single review was 1 star, so I began to read them."
+      ],
+      "near_miss_distinctions": [
+        "Unlike reviewer, which in examples can be the person reading or evaluating, this label specifically suggests review authors; the excerpt does not confirm that distinction."
+      ],
+      "evidence_context_ids": [
+        "edge:3781c732101251da8b0e779edf8ed011"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::review_authors::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::review_checker::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "review_checker",
+      "definition": "The entity that checks reviews in the event. The excerpt states that the speaker checked reviews, identifying the checker as the speaker.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I have also checked reviews"
+      ],
+      "near_miss_distinctions": [
+        "More specifically denotes checking reviews than reviewer, which is used for a wider range of review-related activities."
+      ],
+      "evidence_context_ids": [
+        "edge:973c6bcc8c8153dca6682dd503e29bb8"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::review_checker::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::review_in_context::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "review_in_context",
+      "definition": "The review entity or review-related matter associated with the surrounding event or context. The excerpt says the speaker cannot warn others, but does not reveal the review's exact role.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I cannot warn others"
+      ],
+      "near_miss_distinctions": [
+        "The label is too underspecified in the supplied evidence to distinguish a review's subject, content, or setting."
+      ],
+      "evidence_context_ids": [
+        "edge:f17690a07d455d3c9f9860a55d2ea8bd"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::review_in_context::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::review_observed::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "review_observed",
+      "definition": "The review that is seen or encountered in the event. The excerpt refers to another negative review.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "another negative review"
+      ],
+      "near_miss_distinctions": [
+        "Identifies the observed review, not the person observing it or the platform hosting it."
+      ],
+      "evidence_context_ids": [
+        "edge:771bf369e460526e8d8c7a7909c51a9f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::review_observed::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::review_platform::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "review_platform",
+      "definition": "The platform on which a review is found or conducted. The example identifies Glassdoor in connection with reviews.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "only a Glassdoor review and Glassdoor interview review"
+      ],
+      "near_miss_distinctions": [
+        "Unlike review_source in its broader wording, this label specifically identifies a platform; the example does not show whether platform and source are interchangeable."
+      ],
+      "evidence_context_ids": [
+        "edge:f18725d3154556f686d43a02a191f788"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::review_platform::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::review_source::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "review_source",
+      "definition": "The source from which reviews are obtained or consulted. The example describes searching for Berrylook.com reviews using Google.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I googled Berrylook.com reviews"
+      ],
+      "near_miss_distinctions": [
+        "May be a search source or a review platform; unlike review_platform, the observed wording does not establish that the source hosts the reviews."
+      ],
+      "evidence_context_ids": [
+        "edge:c4850eb41eb051c29744b492056464fc"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::review_source::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::review_subject::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "review_subject",
+      "definition": "The entity or matter that reviews concern. The examples mention reviews and their ratings but do not consistently identify the object being reviewed.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Every single review was 1 star",
+        "reviews"
+      ],
+      "near_miss_distinctions": [
+        "Unlike review, identifies what the review is about rather than the review document; the supplied excerpts provide little detail about the subject."
+      ],
+      "evidence_context_ids": [
+        "edge:4277f42cac7558c09ebc97caa5f06e2a",
+        "edge:758a2b63598d5bb0ad440fd332c81c7f"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::review_subject::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::reviewed_company::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "reviewed_company",
+      "definition": "The company that is the subject of a review-related event. The excerpt refers to 'my company' in a context where the entity's role is otherwise not shown.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "my company"
+      ],
+      "near_miss_distinctions": [
+        "Narrower than review_subject by specifying a company; the excerpt does not establish the particular review action."
+      ],
+      "evidence_context_ids": [
+        "edge:2a0a02c4beec56e0bbd463232466e94b"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::reviewed_company::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::reviewer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "reviewer",
+      "definition": "The entity performing a review-related activity. Examples variously describe reviewing an application, reviewing an account or computer, reading, checking, and looking more thoroughly; the role is not limited to one reviewing action.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I'll review your Application as soon as possible",
+        "I was reviewing my account",
+        "i read it",
+        "a knowledgeable friend who reviewed my pc",
+        "according to a knowledgeable friend",
+        "After looking more thoroughly",
+        "I checked",
+        "I the employment agreement did not state"
+      ],
+      "near_miss_distinctions": [
+        "Unlike review_subject, identifies the participant doing the review-related activity; this usage includes reading or checking as well as evaluating."
+      ],
+      "evidence_context_ids": [
+        "edge:e3f7bc76c420515eb9af5dbdd26ca6d7",
+        "edge:62faff7a472d59e9baa8596797376289",
+        "edge:9e149b7a3ef85ab2bf6f639c057a36f2",
+        "edge:40e3913cdb9d5ce58c1e2440acc2e7b9",
+        "edge:4434ffe2ba1e50c79f8f91850960aa21",
+        "edge:d0ed51ca713a57c08964bc7dc087cf48",
+        "edge:93dedee4f74852e2a4e17ea8e5b59e5d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::reviewer::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::reviewers::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "reviewers",
+      "definition": "The people or entities who review or evaluate the relevant subject or service. The examples refer to people and to people who reviewed SPOCASE, but do not clarify any further role.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "many people",
+        "Not one person who reviewed SPOCASE",
+        "Some were on week 2-3",
+        "some had said it had been over 3 months"
+      ],
+      "near_miss_distinctions": [
+        "Plural counterpart in observed usage to a review-performing participant; unlike reviews, denotes people rather than review content."
+      ],
+      "evidence_context_ids": [
+        "edge:4df46dac5402544a9a1f261c1751d4c5",
+        "edge:23ded6e497295da8bde693ff13278d5d",
+        "edge:d458fc5b4cbf56b9a59ac7061b528f1d",
+        "edge:03aae004618c513c89f4ce2b02adb2e9"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::reviewers::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::reviews::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "reviews",
+      "definition": "The reviews involved in the event, whether read or posted. The examples cover reading positive reviews and reviews being posted, so the exact direction of involvement varies.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "read positive reviews",
+        "many reviews were posted"
+      ],
+      "near_miss_distinctions": [
+        "Identifies the review items, unlike reviewer or reviewers, which identify people; examples do not settle whether the event is reading or posting."
+      ],
+      "evidence_context_ids": [
+        "edge:782fb847b9325d2b90850639111ad963",
+        "edge:1b1fa5858a0755d1941c421de6c1f670"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::reviews::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::reward_instrument::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "reward_instrument",
+      "definition": "The reward or instrument offered in connection with the event. The example identifies a $100 reward but does not state its form or how it is delivered.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a $100 reward"
+      ],
+      "near_miss_distinctions": [
+        "The excerpt supports a reward-related item or amount, but does not distinguish a payment method from the reward itself."
+      ],
+      "evidence_context_ids": [
+        "edge:af98bf211eb15c88b4f4dc4887e923b2"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::reward_instrument::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::rights_recipient::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "rights_recipient",
+      "definition": "The entity that would receive or hold rights in the event. The example says that 'them' were given no rights, indicating the intended recipients, though the rights are unspecified.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "gave them no rights"
+      ],
+      "near_miss_distinctions": [
+        "Identifies the intended rights holder, not the person or organization granting the rights; the excerpt does not specify the kind of rights."
+      ],
+      "evidence_context_ids": [
+        "edge:aabbbc983f3359f6a338751d3588cbee"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::rights_recipient::Event>Entity"
+    }
+  ]
+}

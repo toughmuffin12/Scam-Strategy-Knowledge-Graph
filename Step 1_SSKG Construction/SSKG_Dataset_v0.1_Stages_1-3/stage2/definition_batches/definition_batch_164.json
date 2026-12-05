@@ -1,0 +1,1425 @@
+{
+  "definitions": [
+    {
+      "definition_id": "semantic_role::alleged_recipient::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_recipient",
+      "definition": "The entity alleged to receive something in the event, such as money or another benefit. The label marks the recipient role, not whether the alleged transfer actually occurred.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "she paid a small fee to receive $50k",
+        "I had been selected to receive"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged_sender, this is the receiving rather than originating participant.",
+        "The examples do not establish what was received in the second instance."
+      ],
+      "evidence_context_ids": [
+        "edge:504ff07558715ec595b19f55850913da",
+        "edge:74e727db8b4450208c1f75c60f0549a8"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::alleged_recipient::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged_referring_provider::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_referring_provider",
+      "definition": "An entity identified as a health care provider associated with a referral in the event. The single excerpt identifies a provider but does not show the precise referral action.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "one of my health care providers"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged_sender, the label suggests a provider in a referral context, not necessarily the sender of an item or message."
+      ],
+      "evidence_context_ids": [
+        "edge:1d41000737865123b19b7adc80cee648"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::alleged_referring_provider::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged_responsible_company::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_responsible_company",
+      "definition": "A company alleged to be responsible for the event or harm being described. The excerpt is incomplete and does not establish the exact responsibility attributed.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a victim if this company"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged_responsible_organization, this label specifically describes the entity as a company.",
+        "Unlike alleged_scam, it assigns responsibility without necessarily characterizing the company itself as a scam."
+      ],
+      "evidence_context_ids": [
+        "edge:2a4f4d03e876529b9cedc7135c697622"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::alleged_responsible_company::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged_responsible_organization::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_responsible_organization",
+      "definition": "An organization alleged to be responsible for an event or its consequences. The excerpt identifies a fake company in a context that appears to attribute responsibility, but the exact action is not shown.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "by this fake company"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged_responsible_company, this label is not restricted to companies.",
+        "Unlike alleged_sender, responsibility need not mean the organization originated or sent something."
+      ],
+      "evidence_context_ids": [
+        "edge:b12f80de29215f09acc2bbe53084ea4d"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::alleged_responsible_organization::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged_scam::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_scam",
+      "definition": "An entity characterized as a scam or associated with an alleged scam in the event. The examples include a company described as a scam and a company associated with a collection letter; they do not establish that the entity is objectively fraudulent.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "This company is a scam",
+        "as well as the company that has sent us collection letter - Open Business Solutions LLC."
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged_thief or alleged_violator, the label is a broad scam characterization rather than a specific alleged act.",
+        "The collection-letter example gives less direct support for the scam characterization than the explicit statement."
+      ],
+      "evidence_context_ids": [
+        "edge:9d9bb9b6c7b35a7faa9f547bfa805afe",
+        "edge:1f48bfd6f60152f691379d1f75185f41"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::alleged_scam::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged_sender::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_sender",
+      "definition": "The entity alleged to have sent the message or item associated with the event. The excerpts include a denial of sending and an account that a company sent emails and postal mail.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "it wasn’t sent from them",
+        "the suing company had sent me emails and postal mail"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged_recipient, this is the alleged originator of a sent item or communication.",
+        "The first example is a denial, so the label reflects an attributed or disputed sender rather than confirmed sending."
+      ],
+      "evidence_context_ids": [
+        "edge:b8257d273d6f52b29e5e0c1a0da1fc25",
+        "edge:136429b9d8885315a49b26b5bd760245"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::alleged_sender::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged_signatory::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_signatory",
+      "definition": "The entity alleged to have signed an agreement associated with the event. The excerpt says the speaker signed but does not independently verify the signature.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I had signed an agreement"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged_sender, this role concerns signing an agreement, not sending it."
+      ],
+      "evidence_context_ids": [
+        "edge:1a2ad931c2755f5197c9c3f59be0badf"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::alleged_signatory::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged_source_organization::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_source_organization",
+      "definition": "An organization identified as the source or origin of something involved in the event. The excerpt names Publishers Clearing House after “from,” but does not specify the sourced item.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "from Publishers Clearing House"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged_sender, the source need not specifically be a sender of a message or physical item.",
+        "Unlike alleged_source_website, this label is for an organization rather than a website."
+      ],
+      "evidence_context_ids": [
+        "edge:f77868b4877a59aebca39d4b0f4d4db7"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::alleged_source_organization::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged_source_website::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_source_website",
+      "definition": "A website alleged to be the source or origin associated with the event. The excerpt mentions a website but does not make the precise source relationship clear.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "when you called on hard-core web site"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged_source_organization, this label specifically concerns a website.",
+        "The excerpt alone does not show what content, communication, or action originated from the website."
+      ],
+      "evidence_context_ids": [
+        "edge:59599b2a64735d1c8e590bc0682141b8"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::alleged_source_website::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged_subject::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_subject",
+      "definition": "The entity that an event, accusation, legal action, or report is directed at or concerns. Examples include a person wanted or sued and a company reported as a scam.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I am wanted",
+        "against me",
+        "the victim was being sued",
+        "Greatbuysmarket has been reported as a scam"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged_victim, the subject is whoever the event or allegation concerns and need not be harmed by it.",
+        "Unlike alleged_target, the excerpts emphasize being the focus of a proceeding, report, or allegation."
+      ],
+      "evidence_context_ids": [
+        "edge:ec386522190952eabd555841ecd72720",
+        "edge:be81c32fedf3572196f0d6b55f775318",
+        "edge:fd19f36441e354c9b0d0720922f1ab23",
+        "edge:07763a21aa7e50f598557966c1cdf8ae"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::alleged_subject::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged_submitter::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_submitter",
+      "definition": "The entity alleged to have submitted information involved in the event. The excerpt refers to information they submitted but does not identify the entity in the quote itself.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the information they submitted"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged_sender, this role is specifically about submitting information, not sending any kind of item or communication."
+      ],
+      "evidence_context_ids": [
+        "edge:c05d020af641576bafd5fd428dba5d5f"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::alleged_submitter::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged_target::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_target",
+      "definition": "The entity toward which the event's action, conduct, or intent is directed. The excerpts range from a company as the source of something to taking personal information and lying to a person, so the precise target relation varies by event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "from this company",
+        "take my $/personal information",
+        "lying to me"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged_target_group, this label does not specifically indicate a class or group of targets.",
+        "Unlike alleged_victim, being a target does not itself establish that the entity suffered harm."
+      ],
+      "evidence_context_ids": [
+        "edge:6b4ac56235875039ace8c0d150eed809",
+        "edge:137ec94f4f3150fe83ab597349ed1f7e",
+        "edge:0221b1012da35968b8e799b33b96add2"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::alleged_target::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged_target_group::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_target_group",
+      "definition": "A group described as the intended or affected target of an event. The excerpt refers to people in difficult circumstances but does not show the full event or establish whether this is a specific group category.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "people low on their luck"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged_target, this label explicitly denotes a group rather than a single target.",
+        "Unlike alleged_victims, target status does not necessarily assert that the group was harmed."
+      ],
+      "evidence_context_ids": [
+        "edge:643ae3d6d83d5917bc00d127c4fd60c5"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::alleged_target_group::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged_target_of_defrauding::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_target_of_defrauding",
+      "definition": "The entity alleged to have been targeted by a defrauding action. The single excerpt names an online loan company as the object of defrauding.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "defraud an online loan company"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged_target_of_scamming, the excerpt specifically indicates defrauding rather than scamming in general.",
+        "Unlike alleged_victim, the label expresses the target role in the alleged act and does not independently establish resulting harm."
+      ],
+      "evidence_context_ids": [
+        "edge:c2aec10c577c5e6fa77e1efa6eca1bab"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::alleged_target_of_defrauding::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged_target_of_scamming::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_target_of_scamming",
+      "definition": "An entity alleged to have been targeted by someone's scamming. The example refers to other people whom “he scammed,” identifying them as targets of the alleged scam.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "there were other people he scammed as well"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged_target_of_defrauding, this label is tied to scamming rather than the more specific term defrauding.",
+        "Unlike alleged_scam, this identifies those targeted, not the alleged scammer or scam-associated entity."
+      ],
+      "evidence_context_ids": [
+        "edge:faf3f444b1145b07955574b0954411a4"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::alleged_target_of_scamming::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged_targets::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_targets",
+      "definition": "One or more entities identified as targets of the event. The excerpt “many individuals” indicates a plural target set, but does not specify the action or whether they were harmed.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "many individuals"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged_target, the plural label suggests multiple targets.",
+        "Unlike alleged_victims, the excerpt does not establish that the targets experienced harm."
+      ],
+      "evidence_context_ids": [
+        "edge:c36df24c89ab5b04b2834694b05d88ed"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::alleged_targets::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged_thief::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_thief",
+      "definition": "The entity alleged to have stolen something in the event. The excerpt attributes stealing to a company without identifying what was stolen.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "this company steals"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged_violator, this is specifically an allegation of stealing rather than a general legal or rule violation.",
+        "Unlike alleged_victim, this is the alleged actor, not the party harmed."
+      ],
+      "evidence_context_ids": [
+        "edge:888103b2b2ea54be899e3ac7ad88ca7d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::alleged_thief::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged_threatener::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_threatener",
+      "definition": "The entity alleged to have made threats in the event. Both instances use the same excerpt and provide little information about the threatening entity or circumstances.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "of them making threats"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged_violator, this role specifically concerns making threats.",
+        "The duplicate evidence does not clarify whether the entity is an individual or group."
+      ],
+      "evidence_context_ids": [
+        "edge:45bebf27ea6f564e981de80f3acf8131",
+        "edge:2b94533bfb825ca9baaab31fdeb810fb"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::alleged_threatener::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged_transferee::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_transferee",
+      "definition": "The entity alleged to receive an item or asset through a transfer in the event. The excerpt says an item was transferred to them.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "then it was transferred to them"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged_recipient, this label is specifically associated with transfer of an item or asset.",
+        "Unlike alleged_sender, this is the receiving party rather than the source."
+      ],
+      "evidence_context_ids": [
+        "edge:3be3cd64777f5d2c8e52fd9e2c1e1e37"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::alleged_transferee::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged_user::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_user",
+      "definition": "The entity alleged to have used something in the event; the excerpt specifically describes the use as illegal. It does not identify the object in the excerpt.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "because I had illegally used it"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged_violator, this role identifies the user of something, though the use may be characterized as a violation.",
+        "The excerpt does not establish whether the entity is accused by another party or self-reporting."
+      ],
+      "evidence_context_ids": [
+        "edge:dbded19ecd685be58e7cb57b0ca6852c"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::alleged_user::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged_victim::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_victim",
+      "definition": "An entity alleged or described as suffering harm, loss, or adverse treatment in the event. Examples mention investors, homeowners, the speaker, and a person whose coins were stolen.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "and investors",
+        "ripping off homeowners",
+        "like they did me",
+        "stole me those coins"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged_target, this label implies an affected or harmed party rather than merely an intended target.",
+        "Unlike alleged_victims, the singular form can refer to an individual or entity; number is not consistently clear from every excerpt."
+      ],
+      "evidence_context_ids": [
+        "edge:0fef7c417c705e7cae038c1702acd277",
+        "edge:c4dc803fb1e1590fbc42fdb706e85534",
+        "edge:74fe62e1828851ea9f2f109536003c40",
+        "edge:bd1327d3d83d5f4196faf992d38e66b8"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::alleged_victim::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged_victims::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_victims",
+      "definition": "Multiple entities described as victims of the event. The examples refer to other people and a line of victims, without specifying the precise harm in each case.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "so many other people",
+        "a long line of victims"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged_targets, this label characterizes the entities as victims rather than only as targets.",
+        "The plural form distinguishes it from alleged_victim, although the excerpts do not establish a strict cardinality rule."
+      ],
+      "evidence_context_ids": [
+        "edge:28f96db4812557d79fa7b6a9a9559998",
+        "edge:e295b11e077a5de396c055df26fa07cd"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::alleged_victims::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged_violator::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_violator",
+      "definition": "The entity alleged to have violated laws or other rules in the event. The single example explicitly mentions violating all the laws.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "he has violated all the laws"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged_thief, this label is not limited to stealing.",
+        "Unlike alleged_threatener, it is not limited to making threats."
+      ],
+      "evidence_context_ids": [
+        "edge:93d7f9629d28509d812919333388b61c"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::alleged_violator::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alleged_winner::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_winner",
+      "definition": "The entity alleged or told to have won a prize, contest, grant, sweepstakes, or other reward associated with the event. Examples include claims of winning money, a car, a prize, or a contest.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I had wongh the second prize",
+        "I won 500,000.00",
+        "i won grant",
+        "said I was second place winner",
+        "I had won the contest",
+        "I WON $ 500,000.00 US",
+        "you won 2.5 millon dollars and a car",
+        "I have won a consumer sweepstakes"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged_recipient, the role is specifically tied to a claim of winning rather than receipt alone.",
+        "The examples record reported winning claims and do not verify that the entity actually won."
+      ],
+      "evidence_context_ids": [
+        "edge:0a1e472816f659659d07c035e37947f0",
+        "edge:f22e7ba54e81537fa3547f54b9d67150",
+        "edge:82c8eaffe2725a428d8ada412d3880ba",
+        "edge:71d70a1ef8cb5f8db0682d6923628c53",
+        "edge:d2d8b20136bc51d4a0d0a39a3bb5d538",
+        "edge:4cb059c42d115a3389ebe9b6d085bb60",
+        "edge:68bb5008a6755dffbb829361333dacb6",
+        "edge:912cabda9e3f5ddf8c88f550dacf2f24"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::alleged_winner::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::allegedly_affected_account::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "allegedly_affected_account",
+      "definition": "An account alleged to have been affected by the event, here a Facebook account reported as hacked. The label refers to the account rather than necessarily to its owner.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "my Facebook account had been hacked"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged_victim, the argument is an account that was affected, not necessarily the person who owns it."
+      ],
+      "evidence_context_ids": [
+        "edge:0243aca2c0a95f2694993f92853a2507"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::allegedly_affected_account::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::also_contacted::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "also_contacted",
+      "definition": "An entity additionally contacted or affected by the contact event. The excerpt says the speaker's family had the same experience, but does not explicitly state that they were contacted.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "and so has my family"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged_targets, this label indicates additional contact, not necessarily intentional targeting.",
+        "The single excerpt is indirect and may refer to sharing an experience rather than being contacted."
+      ],
+      "evidence_context_ids": [
+        "edge:889d9ec95c255b438eef994acb3169cb"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::also_contacted::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alternative_collection_location::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alternative_collection_location",
+      "definition": "A location presented as an alternative place to collect or receive something in the event. The excerpt names a Western Union location.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "go to a Western Union location"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alternative_payment_option, this is a physical collection location rather than a payment method or amount."
+      ],
+      "evidence_context_ids": [
+        "edge:fa0f0a40fe895127bffa5f13d104929d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::alternative_collection_location::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alternative_contact_time::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alternative_contact_time",
+      "definition": "A proposed alternative time or period for contacting an entity. The excerpt describes a comfortable time period but does not specify a particular time.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the most comfortable time period to contact"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alternative_phone_option, this is about when contact occurs rather than the contact channel or number."
+      ],
+      "evidence_context_ids": [
+        "edge:47ce9bd3548450fabb3b1ec289ecf66f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::alternative_contact_time::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alternative_numbers::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alternative_numbers",
+      "definition": "Other numbers used as alternatives in the event, apparently contact or phone numbers. The excerpt says they use another number but does not specify the type of number.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they just use another number!"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alternative_phone_option, the excerpt indicates numbers in general and does not explicitly identify a phone number or option offered."
+      ],
+      "evidence_context_ids": [
+        "edge:744a3c75843150c18518530a7d0bda95"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::alternative_numbers::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alternative_payment_option::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alternative_payment_option",
+      "definition": "An alternative payment choice or amount associated with the event. The example mentions paying about $4,200 together with court fees.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "or pay about $4200 with court fees"
+      ],
+      "near_miss_distinctions": [
+        "Unlike amount_to_deduct, this is framed as an alternative payment choice rather than a deduction from an amount."
+      ],
+      "evidence_context_ids": [
+        "edge:b805c3134ca35294bb9be7f101eb469a"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::alternative_payment_option::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::alternative_phone_option::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "alternative_phone_option",
+      "definition": "A phone number or phone-related choice offered as an alternative in the event. The excerpt only mentions a cell phone number, so the exact alternative is unclear.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a cell phone number"
+      ],
+      "near_miss_distinctions": [
+        "Unlike alternative_contact_time, this concerns a phone-related option rather than when contact takes place.",
+        "Unlike alternative_numbers, this label specifically indicates a phone option, though the excerpt is incomplete."
+      ],
+      "evidence_context_ids": [
+        "edge:a98c8664589157e7907e149bb10e11ed"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::alternative_phone_option::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::amount::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "amount",
+      "definition": "A monetary quantity associated with the event, including a price, payment, loss, or other sum. The examples vary in context and do not support a narrower consistent interpretation.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "$4.95",
+        "both 89.99",
+        "(675.00)",
+        "over $3,000",
+        "$100000",
+        "I paid them $219 to fix my computer.",
+        "$14",
+        "500.00"
+      ],
+      "near_miss_distinctions": [
+        "Unlike amount_per_item, this label does not specify a per-item rate.",
+        "Unlike amount_claimed_lost or amount_requested, it does not specify the amount's particular role."
+      ],
+      "evidence_context_ids": [
+        "edge:135d7f8de4595db68a6f8730f3145867",
+        "edge:b27603094f44527f8e4be8230c9e053d",
+        "edge:ec2a45231b405cd4ac8512ef7b24585c",
+        "edge:2b2dad9fc05952ffa22bd6174b6fc60f",
+        "edge:536977ffba4454449e4ee83d1e7bebf9",
+        "edge:65b899f295225ef3b9149b222df23b1a",
+        "edge:387ca37c70fd522aa1106f6304483f5c",
+        "edge:6ef671cdb29e536aad738058f36b565a"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::amount::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::amount_at_issue::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "amount_at_issue",
+      "definition": "The amount at issue in the event, apparently an amount demanded or due. The excerpt refers to paying the full amount but gives no numeric value.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "if I do not pay full amount"
+      ],
+      "near_miss_distinctions": [
+        "Unlike amount_requested, this suggests an amount already at issue rather than a newly requested additional sum.",
+        "The excerpt does not establish whether the amount is owed, disputed, or merely referenced."
+      ],
+      "evidence_context_ids": [
+        "edge:80f407a713575b5b8a1a4f21efe95ac0"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::amount_at_issue::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::amount_claimed_lost::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "amount_claimed_lost",
+      "definition": "The monetary amount alleged to have been lost in the event. The example describes $1,500 lost through a money transfer.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "$1500.00 from me through the money transfer"
+      ],
+      "near_miss_distinctions": [
+        "Unlike amount_described_as_lost, this wording emphasizes the amount claimed as lost, though the evidence is too limited to establish a reliable distinction."
+      ],
+      "evidence_context_ids": [
+        "edge:a8b65f5b91a15078a6ce4ab40e7cd52f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::amount_claimed_lost::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::amount_described_as_lost::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "amount_described_as_lost",
+      "definition": "An amount described by the speaker as lost in the event. The excerpt refers to a $500 loss.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "that I've lost the $500"
+      ],
+      "near_miss_distinctions": [
+        "Related to amount_claimed_lost; the available examples do not show a firm semantic distinction beyond the phrasing of the loss claim."
+      ],
+      "evidence_context_ids": [
+        "edge:67e931db6f3d587bb8dcd8842d9f4c70"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::amount_described_as_lost::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::amount_for::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "amount_for",
+      "definition": "An entity or item for which an amount is specified. The excerpt identifies decals as the thing the amount is for but does not include the amount.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "for the decals"
+      ],
+      "near_miss_distinctions": [
+        "Unlike amount, this label points to what the amount is for, rather than to the numeric quantity itself."
+      ],
+      "evidence_context_ids": [
+        "edge:cc12c5d5dd05531c94175d650c97ad91"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::amount_for::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::amount_instructed::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "amount_instructed",
+      "definition": "The amount an entity is instructed to enter, pay, or otherwise use in the event. The excerpt says the speaker was told to type in $70.00.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I was told to type in $70.00"
+      ],
+      "near_miss_distinctions": [
+        "Unlike amount_requested, this is an amount given through an instruction, not necessarily a request made to the speaker."
+      ],
+      "evidence_context_ids": [
+        "edge:bdf0e7ebfc395e9d9bf033d2b9a3ada0"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::amount_instructed::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::amount_per_item::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "amount_per_item",
+      "definition": "A monetary amount specified for each individual item. The example gives a unit amount of 89.99 each.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "89.99 each"
+      ],
+      "near_miss_distinctions": [
+        "Unlike amount, this label explicitly expresses a per-item rate rather than an unspecified total."
+      ],
+      "evidence_context_ids": [
+        "edge:575e7999de3f55fdadd02d501576fb79"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::amount_per_item::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::amount_referred_to::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "amount_referred_to",
+      "definition": "A monetary amount mentioned in the event without a more specific role being evident. The excerpt gives 300.00 but no surrounding context.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "300.00"
+      ],
+      "near_miss_distinctions": [
+        "Unlike amount_claimed_lost or amount_requested, the example does not specify what the amount represents."
+      ],
+      "evidence_context_ids": [
+        "edge:80f66cc70bf45da8bce0eedb9490bb7d"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::amount_referred_to::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::amount_requested::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "amount_requested",
+      "definition": "A monetary amount requested in the event. The example mentions another $100, suggesting an additional sum, but does not make the requester explicit.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "for another $100"
+      ],
+      "near_miss_distinctions": [
+        "Unlike amount_instructed, this is presented as a requested amount rather than an instruction to enter or use it."
+      ],
+      "evidence_context_ids": [
+        "edge:a079ef0e729a50baa9fe0e5d0aa6826f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::amount_requested::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::amount_to_deduct::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "amount_to_deduct",
+      "definition": "An amount intended to be subtracted from another amount in the event. The example says to take 650 out of winnings.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "take the 650 out of my winnings"
+      ],
+      "near_miss_distinctions": [
+        "Unlike amount_to_return, this amount is removed from a total rather than returned to someone."
+      ],
+      "evidence_context_ids": [
+        "edge:575cb2d42e765a1a8767aff311e77139"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::amount_to_deduct::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::amount_to_return::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "amount_to_return",
+      "definition": "An amount that is to be returned in the event. The excerpt says to return part of an amount but provides no numeric value.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "return part of it"
+      ],
+      "near_miss_distinctions": [
+        "Unlike amount_to_deduct, this indicates returning an amount rather than subtracting it from a total."
+      ],
+      "evidence_context_ids": [
+        "edge:4fab64375fae590ba4245c4e3d8b995d"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::amount_to_return::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::amounts::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "amounts",
+      "definition": "Multiple monetary amounts associated with the event. The excerpt refers to “both 89.99,” but does not clarify whether the label denotes two amounts, their combined value, or the values individually.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "both 89.99"
+      ],
+      "near_miss_distinctions": [
+        "Unlike amount_per_item, the plural label does not explicitly state a per-item rate, even though the excerpt may describe two equal prices.",
+        "The evidence is insufficient to distinguish this from amount."
+      ],
+      "evidence_context_ids": [
+        "edge:607debf7835e5fe1be17eacc2f985bd9"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::amounts::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::animal::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "animal",
+      "definition": "The animal involved in the event. The excerpt says “She is still available” in an adoption-related context, but does not explicitly name the animal in the quoted phrase.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "She is still available"
+      ],
+      "near_miss_distinctions": [
+        "Unlike animal_in_question, this is a general animal participant and does not specify that the animal is the particular subject of a question."
+      ],
+      "evidence_context_ids": [
+        "edge:86f112d9988458519a24fb0a2de91e7d"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::animal::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::animal_in_adoption_process::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "animal_in_adoption_process",
+      "definition": "The animal involved in an adoption process. The excerpt mentions concluding on the adoption process but does not identify the animal within that phrase.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "conclude on the adoption process"
+      ],
+      "near_miss_distinctions": [
+        "Unlike animal_offered, this denotes involvement in adoption generally, not specifically an animal offered to another party."
+      ],
+      "evidence_context_ids": [
+        "edge:d166043f294e5dacab767270115dc920"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::animal_in_adoption_process::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::animal_in_question::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "animal_in_question",
+      "definition": "The animal being asked about or considered in the event. The excerpt refers to getting a tortoise.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "get the tortoise"
+      ],
+      "near_miss_distinctions": [
+        "Unlike animal_of_interest, this label marks the animal under discussion or inquiry, not necessarily one someone is interested in."
+      ],
+      "evidence_context_ids": [
+        "edge:46e18f006cac5575b55b0dffa35d6f62"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::animal_in_question::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::animal_needing_care::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "animal_needing_care",
+      "definition": "An animal described as needing care or being inadequately cared for in the event. The excerpt says there is insufficient time to care properly for “jenny.”",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "lack time to properly care for jenny"
+      ],
+      "near_miss_distinctions": [
+        "Unlike animal_offered, this label concerns the animal's care needs rather than an offer to transfer or give the animal."
+      ],
+      "evidence_context_ids": [
+        "edge:a3ab557477a459c384a64dc62015d48f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::animal_needing_care::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::animal_of_interest::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "animal_of_interest",
+      "definition": "An animal that an entity is interested in during the event. The example describes finding a monkey the speaker was interested in.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "found a monkey I was interested in"
+      ],
+      "near_miss_distinctions": [
+        "Unlike animal_in_question, this label emphasizes an entity's interest in the animal rather than simply the animal being discussed."
+      ],
+      "evidence_context_ids": [
+        "edge:32c9caa864b552f899024fc8aae3c0fc"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::animal_of_interest::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::animal_offered::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "animal_offered",
+      "definition": "An animal offered to another party in the event. The excerpt says “let you have her now,” suggesting an offer to give or transfer the animal.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "let you have her now"
+      ],
+      "near_miss_distinctions": [
+        "Unlike animal_purchased, this identifies an offered animal and does not establish that a purchase occurred."
+      ],
+      "evidence_context_ids": [
+        "edge:719e0b6e9c8456b094ce5eef5fdb37e6"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::animal_offered::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::animal_purchased::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "animal_purchased",
+      "definition": "The animal involved in an alleged or described purchase. The excerpt says the speaker bought “her,” but does not specify the transaction terms.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I bought her as a female."
+      ],
+      "near_miss_distinctions": [
+        "Unlike animal_offered, this explicitly describes a purchase rather than merely an offer."
+      ],
+      "evidence_context_ids": [
+        "edge:543e9cea733a5fc4be58bd06303ac487"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::animal_purchased::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::animal_shipped::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "animal_shipped",
+      "definition": "An animal that was shipped in the event. The excerpt mentions a crate in which a puppy was shipped.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the crate the puppy was shipped in"
+      ],
+      "near_miss_distinctions": [
+        "Unlike animal_to_be_shipped, this refers to an animal described as already shipped rather than one whose shipment is preferred or planned."
+      ],
+      "evidence_context_ids": [
+        "edge:7a68f804d87e58cf931a308c0d7d8631"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::animal_shipped::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::animal_to_be_shipped::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "animal_to_be_shipped",
+      "definition": "The animal intended or expected to be shipped in the event. The example states a preference for overnight shipping but does not name the animal in the excerpt.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I prefer overnight shipping"
+      ],
+      "near_miss_distinctions": [
+        "Unlike animal_shipped, this suggests planned or prospective shipping rather than a completed shipment."
+      ],
+      "evidence_context_ids": [
+        "edge:7a1f9896371154439545ab4a65fd0764"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::animal_to_be_shipped::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::animals_to_be_delivered::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "animals_to_be_delivered",
+      "definition": "The animals intended to be delivered in the event. The example refers to delivering puppies and uses the plural.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "deliver the puppies"
+      ],
+      "near_miss_distinctions": [
+        "Unlike animal_shipped, this specifically concerns delivery to a destination or recipient rather than shipment as a transport action."
+      ],
+      "evidence_context_ids": [
+        "edge:f1f8ee0b936959d9a2e1a286bf68dc46"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::animals_to_be_delivered::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::answer_content::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "answer_content",
+      "definition": "The content or response given as an answer in the event. The example identifies the answer as “YES.”",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "say YES"
+      ],
+      "near_miss_distinctions": [
+        "Unlike answerer, this is what is said rather than the entity who says it."
+      ],
+      "evidence_context_ids": [
+        "edge:705b32b84ac95b1d88c39ac6fbfbf439"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::answer_content::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::answer_content_subject::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "answer_content_subject",
+      "definition": "The subject matter or proposition described in an answer. The excerpt mentions not being able to speak English very well, but the surrounding question-and-answer context is absent.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "not able to speak English very well"
+      ],
+      "near_miss_distinctions": [
+        "Unlike answer_content, this appears to identify what the answer is about rather than the answer's exact wording.",
+        "Unlike answerer, it is not the entity producing the answer."
+      ],
+      "evidence_context_ids": [
+        "edge:d05c457eef515b4884db7317a9442417"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::answer_content_subject::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::answerer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "answerer",
+      "definition": "The entity that answers a question, call, or other prompt in the event. Examples include people answering a phone and a person responding with a location or yes.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "A male voice answered",
+        "I answered",
+        "so I answered",
+        "A woman answered",
+        "he said California",
+        "my answers",
+        "a person with foreign accent answered",
+        "most unsuspecting people will say YES"
+      ],
+      "near_miss_distinctions": [
+        "Unlike answer_content, this is the entity giving the answer rather than the response itself.",
+        "The examples include both answering a call and responding to a question; they do not establish a narrower single setting."
+      ],
+      "evidence_context_ids": [
+        "edge:65ae0590310b589b85c10353f037eda8",
+        "edge:7e1f0030a5155c50a6123e73591d9f95",
+        "edge:5472fc3195c051c3ae5805f7685ca9e4",
+        "edge:e9fa35b060785fa7abc5870390056d31",
+        "edge:6c1a96c83b4f5e90b39acf7450778c14",
+        "edge:eaa1ff7c0f485fcebef984ed8f345a49",
+        "edge:b91bb4857c3557c8a07141fe5b3348ff",
+        "edge:d7822016b84751239e6d032ba0c1e9f7"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::answerer::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::answering_party::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "answering_party",
+      "definition": "The party that answers or is identified as having answered in the event, often a call or phone contact. Examples include a woman, man, group, or the speaker; one excerpt only gives a name spoken after a call was answered.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the woman answered the phone",
+        "they answered",
+        "a guy with a heavy accent answered",
+        "the man that answered",
+        "I answered",
+        "then a lady said, “Marilyn Jenkins”",
+        "it was a woman",
+        "A man with an accent answered."
+      ],
+      "near_miss_distinctions": [
+        "Related to answerer; the examples mostly involve answering a phone, whereas answerer also includes responses to questions.",
+        "The excerpt naming Marilyn Jenkins does not clearly establish whether that named person answered or was introduced by someone else."
+      ],
+      "evidence_context_ids": [
+        "edge:b82dd12ca6935856b65b47cd29bfea17",
+        "edge:89a114e758b25a8e8dd0e3fcbb77899b",
+        "edge:eeb23fcc874e5cd6838eec95f66abeba",
+        "edge:7d8ad4bce8ed56338da0420f487eb126",
+        "edge:dccb5d3a9a9156d9b63da393e7d23923",
+        "edge:380a20fc528e5581a5e01e336ff7c9ae",
+        "edge:1b9a34f2b81c5e0ba36d4218abfd01cb",
+        "edge:6bdf2e78a611579a9eccddcd2392aca2"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::answering_party::Event>Entity"
+    }
+  ]
+}

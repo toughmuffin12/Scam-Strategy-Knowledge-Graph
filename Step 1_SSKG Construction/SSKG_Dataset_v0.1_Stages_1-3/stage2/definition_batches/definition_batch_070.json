@@ -1,0 +1,1381 @@
+{
+  "definitions": [
+    {
+      "definition_id": "shipping",
+      "semantic_class": "event_type",
+      "raw_label": "shipping",
+      "definition": "Sending or arranging to send goods through a delivery service; the observed cases include completed shipment, proposed shipment, and a future shipment, so occurrence is not implied by the label alone.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "I received free shipping",
+        "re package them and send them to new york",
+        "ship them out, using the prepaid shipping labels provided."
+      ],
+      "near_miss_distinctions": [
+        "Unlike shipping promises or instructions, this label can describe the shipment activity itself; some instances are only proposed or future."
+      ],
+      "evidence_context_ids": [
+        "event:f69efac417b85b8eb7e03d72f9a22f11",
+        "event:74dbe8d167485412b8f64b65a77a6e64",
+        "event:5e749bfd00c3551e819aeb5289d54efc",
+        "event:b6b58b13cf705bc5a405c843b88902cc",
+        "event:fd8b224d64965d53afdb6928f3931079"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::shipping::"
+    },
+    {
+      "definition_id": "shipping_arrangement",
+      "semantic_class": "event_type",
+      "raw_label": "shipping_arrangement",
+      "definition": "A communicated arrangement or proposition that another party will handle shipping for someone; the evidence does not establish that shipping occurred.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "they would handle shipping for us"
+      ],
+      "near_miss_distinctions": [
+        "Unlike shipping itself, this is specifically about the stated allocation or handling of shipping."
+      ],
+      "evidence_context_ids": [
+        "event:e0d59876fde45112ad39c627fd648f99"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::shipping_arrangement::"
+    },
+    {
+      "definition_id": "shipping_claim",
+      "semantic_class": "event_type",
+      "raw_label": "shipping_claim",
+      "definition": "A communicated assertion about shipping, including a claim that a vehicle will be delivered to a specified destination for free; fulfillment is not established.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "claim that they will ship the truck from North Dakota to my door (Valdez AK) for free!",
+        "shipping was also free"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a shipping promise, the evidence is framed as a reported claim or proposition, not necessarily a commitment by the narrator's counterparty."
+      ],
+      "evidence_context_ids": [
+        "event:c67fdf1861115bf68bb3e599e8615b5c",
+        "event:6970956bf1df57f58122c46ac1e2aad6"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::shipping_claim::"
+    },
+    {
+      "definition_id": "shipping_information_promise",
+      "semantic_class": "event_type",
+      "raw_label": "shipping_information_promise",
+      "definition": "A reported commitment or assurance that shipping information will be provided later; actual provision is not reported.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "shipping information would be sent soon"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a promise to ship goods, the promised action is sending information about shipping."
+      ],
+      "evidence_context_ids": [
+        "event:8020665bda0b54c892dba0c09d7fce7c"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::shipping_information_promise::"
+    },
+    {
+      "definition_id": "shipping_information_proposition",
+      "semantic_class": "event_type",
+      "raw_label": "shipping_information_proposition",
+      "definition": "The content of a proposition that shipping information would be sent soon; it represents the promised content rather than an established sending event.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "shipping information would be sent soon"
+      ],
+      "near_miss_distinctions": [
+        "Unlike shipping_information_promise, this label captures the proposition's content rather than the act of advising or promising it."
+      ],
+      "evidence_context_ids": [
+        "event:218ae47e94ba55058a912d3ab20921b9"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::shipping_information_proposition::"
+    },
+    {
+      "definition_id": "shipping_instruction",
+      "semantic_class": "event_type",
+      "raw_label": "shipping_instruction",
+      "definition": "A directive to ship specified items promptly, in this example within one working day, based on a claim that payment has already been received; compliance is not reported.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "we ask you to ship out required items immediately within one working day"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a shipping promise, this is an instruction to the recipient, not a commitment by the speaker to ship."
+      ],
+      "evidence_context_ids": [
+        "event:6ceb2f998a935797aaed9012d77694f3"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::shipping_instruction::"
+    },
+    {
+      "definition_id": "shipping_label_preparation",
+      "semantic_class": "event_type",
+      "raw_label": "shipping_label_preparation",
+      "definition": "Preparing or setting up a shipping label for another person to print; printing or use is not established.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "they would set up the label for you"
+      ],
+      "near_miss_distinctions": [
+        "Unlike shipping itself, this concerns preparation of the shipping document or label."
+      ],
+      "evidence_context_ids": [
+        "event:b2c07eb61d7d581fb2319b0fe6e76a60"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::shipping_label_preparation::"
+    },
+    {
+      "definition_id": "shipping_offer_content",
+      "semantic_class": "event_type",
+      "raw_label": "shipping_offer_content",
+      "definition": "The content of a representative's offer or statement that plane shipping is free as part of a promotion; the label captures the stated offer, not completed shipping.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "shipping via plane was free"
+      ],
+      "near_miss_distinctions": [
+        "Unlike shipping_claim, this instance specifically records the content of a promotional offer."
+      ],
+      "evidence_context_ids": [
+        "event:0a26197154af564e9fbccbb638af167f"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::shipping_offer_content::"
+    },
+    {
+      "definition_id": "shipping_origin",
+      "semantic_class": "event_type",
+      "raw_label": "shipping_origin",
+      "definition": "A report of the place a package came from, stated as China; this instance identifies origin rather than the act or terms of shipping.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Package came from China"
+      ],
+      "near_miss_distinctions": [
+        "Unlike shipping, this concerns the package's reported provenance."
+      ],
+      "evidence_context_ids": [
+        "event:98ec67c1234b59a39a3f2b92816399d0"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::shipping_origin::"
+    },
+    {
+      "definition_id": "shipping_payment",
+      "semantic_class": "event_type",
+      "raw_label": "shipping_payment",
+      "definition": "A reference to paying for shipping, either as a conditional premise or as a stated requirement; whether payment occurred is not established.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "If you already paid for shipping",
+        "pay for shipping"
+      ],
+      "near_miss_distinctions": [
+        "Unlike shipping_payment_requirement, the instances do not solely encode a stated obligation; one is conditional and the other states a return-shipping payment."
+      ],
+      "evidence_context_ids": [
+        "event:4fb81afcb9c256a89537f7aee0061b46",
+        "event:b9ba91cc23785f6aaabd77b50e0e3f5c"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::shipping_payment::"
+    },
+    {
+      "definition_id": "shipping_payment_requirement",
+      "semantic_class": "event_type",
+      "raw_label": "shipping_payment_requirement",
+      "definition": "A stated requirement or burden that the customer pay shipping; the example does not establish that payment was made.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "I just had to pay for shipping"
+      ],
+      "near_miss_distinctions": [
+        "Unlike shipping_payment, this instance specifically presents payment as something the person had to do."
+      ],
+      "evidence_context_ids": [
+        "event:89529461a63550acbc48148567dbfe0b"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::shipping_payment_requirement::"
+    },
+    {
+      "definition_id": "shipping_preference",
+      "semantic_class": "event_type",
+      "raw_label": "shipping_preference",
+      "definition": "A seller's stated preference for overnight shipping, limited in the example to shipments within the USA; no shipment is established.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "I prefer overnight shipping only within USA."
+      ],
+      "near_miss_distinctions": [
+        "Unlike shipping_instruction, this expresses a preference rather than a directive to a recipient."
+      ],
+      "evidence_context_ids": [
+        "event:1327a0a9ae3c54eea5c96431f3215991"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::shipping_preference::"
+    },
+    {
+      "definition_id": "shipping_promise",
+      "semantic_class": "event_type",
+      "raw_label": "shipping_promise",
+      "definition": "A seller's reported assurance that orders will be shipped shortly; fulfillment is not established.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "would be shipped shortly",
+        "would be shipping shortly"
+      ],
+      "near_miss_distinctions": [
+        "Unlike shipping_instruction, this is a reported future commitment rather than a direction to someone else."
+      ],
+      "evidence_context_ids": [
+        "event:dfe2e764fd185134ac0cec2fe9217604",
+        "event:938091de45e254198c9caf05f0c399f1"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::shipping_promise::"
+    },
+    {
+      "definition_id": "shipping_requirement",
+      "semantic_class": "event_type",
+      "raw_label": "shipping_requirement",
+      "definition": "A statement that shipping is necessary because the item is too large; it does not specify that shipment occurred or who arranged it.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The item was big so required shipping."
+      ],
+      "near_miss_distinctions": [
+        "Unlike shipping_payment_requirement, the requirement concerns shipping itself, not payment for it."
+      ],
+      "evidence_context_ids": [
+        "event:6de3ea0fce325c369a0c3c9fbabadde7"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::shipping_requirement::"
+    },
+    {
+      "definition_id": "shipping_time_statement",
+      "semantic_class": "event_type",
+      "raw_label": "shipping_time_statement",
+      "definition": "A statement of the expected shipping timeframe, given here as five to ten days.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "5-10 days for shipping"
+      ],
+      "near_miss_distinctions": [
+        "Unlike shipping_promise, this gives a timeframe rather than simply promising that orders will be shipped shortly."
+      ],
+      "evidence_context_ids": [
+        "event:c2fc9fcbd9bb5f05ba3c6494d1f78a36"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::shipping_time_statement::"
+    },
+    {
+      "definition_id": "shop_availability",
+      "semantic_class": "event_type",
+      "raw_label": "shop_availability",
+      "definition": "A reported status that a shop is unavailable, based on a tracking message; the status is not independently verified.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "This Shop is Unavailable"
+      ],
+      "near_miss_distinctions": [
+        "Unlike site_availability, the evidence describes the shop as unavailable rather than a website as gone."
+      ],
+      "evidence_context_ids": [
+        "event:3ec18bdb4a225449857ed8c315c7b461"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::shop_availability::"
+    },
+    {
+      "definition_id": "shopping",
+      "semantic_class": "event_type",
+      "raw_label": "shopping",
+      "definition": "Engaging in, or being directed to engage in, shopping; examples include online shopping and an unpursued direction to shop using specified funds.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Was shopping online for pool filters",
+        "using $50 to shop"
+      ],
+      "near_miss_distinctions": [
+        "Unlike shopping_habit, this refers to a particular shopping activity or instruction rather than a general pattern."
+      ],
+      "evidence_context_ids": [
+        "event:c67cc20eee225172b836d9f09e98675c",
+        "event:7aca393b43645bbab4791922c3ad9d2a"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::shopping::"
+    },
+    {
+      "definition_id": "shopping_habit",
+      "semantic_class": "event_type",
+      "raw_label": "shopping_habit",
+      "definition": "A general habit or policy concerning shopping, specifically the narrator's statement that they never shop overseas.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "I never shop overseas for this reason."
+      ],
+      "near_miss_distinctions": [
+        "Unlike shopping, this is a general repeated or habitual stance, not a single activity."
+      ],
+      "evidence_context_ids": [
+        "event:438d090eb3e950f483b61e2bae55d33a"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::shopping_habit::"
+    },
+    {
+      "definition_id": "shopping_instruction",
+      "semantic_class": "event_type",
+      "raw_label": "shopping_instruction",
+      "definition": "An indication that instructions concerning shopping accompanied a check; the actual directions are not specified.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "with instructions on shopping"
+      ],
+      "near_miss_distinctions": [
+        "Unlike shopping, this denotes the presence of directions rather than the shopping activity itself."
+      ],
+      "evidence_context_ids": [
+        "event:4ab0621e7f9354998e4c35d247293500"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::shopping_instruction::"
+    },
+    {
+      "definition_id": "shutdown",
+      "semantic_class": "event_type",
+      "raw_label": "shutdown",
+      "definition": "A shutdown action or desired shutdown, with instances referring to turning off a computer or expressing a need for scammers to be shut down; no single narrower sense is supported across all examples.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "do not shut down",
+        "They need to be shut down",
+        "so i shut down computer"
+      ],
+      "near_miss_distinctions": [
+        "The examples differ between a prohibition, a desired action against people, and a completed computer shutdown; this broad label should not be read as one uniform shutdown event."
+      ],
+      "evidence_context_ids": [
+        "event:70b532d7507b504dab23d872ff6a9e8a",
+        "event:218cf45ecc645acca0d0ff4b833b89ac",
+        "event:53c24576cf915465ae5deda0a4e2553d"
+      ],
+      "uncertainty": "high",
+      "context_key": "event_type::shutdown::"
+    },
+    {
+      "definition_id": "shutdown_action",
+      "semantic_class": "event_type",
+      "raw_label": "shutdown_action",
+      "definition": "A requested action to shut down a business; the request does not establish that the business was shut down.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Please shut down this business"
+      ],
+      "near_miss_distinctions": [
+        "Unlike shutdown_status, this is an action requested rather than a reported state."
+      ],
+      "evidence_context_ids": [
+        "event:6a20af8671725fceb936ceda4771fc61"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::shutdown_action::"
+    },
+    {
+      "definition_id": "shutdown_request",
+      "semantic_class": "event_type",
+      "raw_label": "shutdown_request",
+      "definition": "A reviewer communicates a request that a business be shut down; completion is not reported.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Please shut down this business"
+      ],
+      "near_miss_distinctions": [
+        "Overlaps with shutdown_action in the same wording; this label emphasizes the communicative request."
+      ],
+      "evidence_context_ids": [
+        "event:77a06658174b5d57acb5393ac01aa0ec"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::shutdown_request::"
+    },
+    {
+      "definition_id": "shutdown_status",
+      "semantic_class": "event_type",
+      "raw_label": "shutdown_status",
+      "definition": "A reported website message states that a company is shut down; the status is not independently verified.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "their website says they are shut down"
+      ],
+      "near_miss_distinctions": [
+        "Unlike shutdown_action, this is a reported condition, not a request or action."
+      ],
+      "evidence_context_ids": [
+        "event:fc630db3406d5b36a17201203db21f8d"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::shutdown_status::"
+    },
+    {
+      "definition_id": "sign_documents",
+      "semantic_class": "event_type",
+      "raw_label": "sign_documents",
+      "definition": "A reported need for the narrator to sign legal documents; the example does not say that signing occurred.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "some legal documents I need to sign for"
+      ],
+      "near_miss_distinctions": [
+        "Unlike signing_instruction, this records a stated need involving legal documents, not detailed signing directions."
+      ],
+      "evidence_context_ids": [
+        "event:59437ecb473451c897d1353b01331cbb"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::sign_documents::"
+    },
+    {
+      "definition_id": "sign_up",
+      "semantic_class": "event_type",
+      "raw_label": "sign_up",
+      "definition": "Signing up for a company website or service, either requested or reported as completed; the instances include both outcomes.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "She wants you to sign up on the company website",
+        "so I signed up"
+      ],
+      "near_miss_distinctions": [
+        "Unlike sign_up_request_or_offer, this label also covers an actual signup, as well as a request to perform one."
+      ],
+      "evidence_context_ids": [
+        "event:0b67387d06145ae38da2fd9415f0f7f5",
+        "event:83bae1f7c281548ca2002b0aefabcf56"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::sign_up::"
+    },
+    {
+      "definition_id": "sign_up_request_or_offer",
+      "semantic_class": "event_type",
+      "raw_label": "sign_up_request_or_offer",
+      "definition": "A representative's effort or proposal to enroll the caller for a $100 card; actual enrollment is not stated.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "again they wanted to sign me up for a $100 card"
+      ],
+      "near_miss_distinctions": [
+        "Unlike sign_up, this specifically denotes the offer or pursuit of enrollment, not completed registration."
+      ],
+      "evidence_context_ids": [
+        "event:5e9fa0911c645caabf7a88fb8478132b"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::sign_up_request_or_offer::"
+    },
+    {
+      "definition_id": "signed_model_state",
+      "semantic_class": "event_type",
+      "raw_label": "signed_model_state",
+      "definition": "A denial of being a model signed with a particular agency; the instance asserts the narrator does not have that status.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "definitely am not a signed model in this agency"
+      ],
+      "near_miss_distinctions": [
+        "This describes a stated status or denial, not the act of signing a document."
+      ],
+      "evidence_context_ids": [
+        "event:02a8f15d68b259138422ea95f5faa70f"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::signed_model_state::"
+    },
+    {
+      "definition_id": "signing",
+      "semantic_class": "event_type",
+      "raw_label": "signing",
+      "definition": "Signing a document is presented as intended or wanted, but the examples do not establish whether signing occurred.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "so I can sign it",
+        "Wanted me to sign and return by fax"
+      ],
+      "near_miss_distinctions": [
+        "Unlike signing_instruction, these examples describe the signing as a purpose or requested act without specifying detailed signing rules."
+      ],
+      "evidence_context_ids": [
+        "event:04d8c59edc9f5c3fa2cb6397bb1cf9e0",
+        "event:889885ab883b5a0aa1aae720e948abb9"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::signing::"
+    },
+    {
+      "definition_id": "signing_instruction",
+      "semantic_class": "event_type",
+      "raw_label": "signing_instruction",
+      "definition": "An instruction that the recipient alone must sign an agreement, with digital signatures disallowed; no signing is reported.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Employment agreement should be signed by you only (digital signatures are not accepted)."
+      ],
+      "near_miss_distinctions": [
+        "Unlike the broader signing label, this specifies who must sign and the accepted form of signature."
+      ],
+      "evidence_context_ids": [
+        "event:3c87b0e692df5b2fbcf0bd4324b39d03"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::signing_instruction::"
+    },
+    {
+      "definition_id": "signup",
+      "semantic_class": "event_type",
+      "raw_label": "signup",
+      "definition": "Signing up for a program or service, represented in the evidence as an alleged, completed, or hypothetical act; occurrence varies by context.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "They told me I had signed up for their \"program\"",
+        "asking me to sign up as a secret shopper, I did so",
+        "I would never had signed up for this"
+      ],
+      "near_miss_distinctions": [
+        "Unlike signup_requirement, this label concerns the signup act or its proposition, not whether signup is required."
+      ],
+      "evidence_context_ids": [
+        "event:84b33911e95a50448b1de8ce0a70db16",
+        "event:f724723f8a90558282d62d4d92245096",
+        "event:908dcb4cafbc52f086c5b5e233342e70"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::signup::"
+    },
+    {
+      "definition_id": "signup_requirement",
+      "semantic_class": "event_type",
+      "raw_label": "signup_requirement",
+      "definition": "A proposition communicated by callers that signup is needed to obtain an interest reduction; actual necessity or signup is not established.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "I needed to sign up for the interest reduction"
+      ],
+      "near_miss_distinctions": [
+        "Unlike signup, this specifically presents registration as a requirement or prerequisite."
+      ],
+      "evidence_context_ids": [
+        "event:7b2643b755805f54a3065126af5fba4e"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::signup_requirement::"
+    },
+    {
+      "definition_id": "silence",
+      "semantic_class": "event_type",
+      "raw_label": "silence",
+      "definition": "A period of no communication or response, described here as the narrator hearing nothing for a week.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Never heard for a week"
+      ],
+      "near_miss_distinctions": [
+        "The evidence supports lack of communication over a period, not necessarily literal silence during a conversation."
+      ],
+      "evidence_context_ids": [
+        "event:7929e5b8159e5d76865d496815759eb8"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::silence::"
+    },
+    {
+      "definition_id": "similar_scams_found",
+      "semantic_class": "event_type",
+      "raw_label": "similar_scams_found",
+      "definition": "The narrator reports finding other scams resembling the one under discussion, in this instance posted on Scamwarners.com.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "I also found very similar scams posted on Scamwarners.com"
+      ],
+      "near_miss_distinctions": [
+        "Unlike spam_report_existence, the evidence emphasizes similarity to the current scam, not merely the existence of another report."
+      ],
+      "evidence_context_ids": [
+        "event:be83319884dc5f1583cbaeb83c5085f0"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::similar_scams_found::"
+    },
+    {
+      "definition_id": "site_assessment",
+      "semantic_class": "event_type",
+      "raw_label": "site_assessment",
+      "definition": "The narrator evaluates a website's appearance, describing it as professional and noting its FAQ section.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "the site looked very professional with a FAQ section"
+      ],
+      "near_miss_distinctions": [
+        "Unlike site_availability, this is an assessment of the site's presentation, not whether it can be accessed."
+      ],
+      "evidence_context_ids": [
+        "event:3ecaf4b1224e51749e1c4625e5b1ccdd"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::site_assessment::"
+    },
+    {
+      "definition_id": "site_availability",
+      "semantic_class": "event_type",
+      "raw_label": "site_availability",
+      "definition": "A report that a website was gone or unavailable when the narrator tried to find information; the evidence does not explain why.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "their site is gone"
+      ],
+      "near_miss_distinctions": [
+        "Unlike site_shutdown_proposition, this reports access or availability, not specifically a displayed shutdown message."
+      ],
+      "evidence_context_ids": [
+        "event:382b6bda2c9451799bfcc71c7261d96a"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::site_availability::"
+    },
+    {
+      "definition_id": "site_shutdown_proposition",
+      "semantic_class": "event_type",
+      "raw_label": "site_shutdown_proposition",
+      "definition": "A displayed message stated that a site was shut down; this is a report of what the message said, not independent confirmation.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "it said site shut down"
+      ],
+      "near_miss_distinctions": [
+        "Unlike site_availability, the example specifically reports a shutdown message."
+      ],
+      "evidence_context_ids": [
+        "event:2736631f6cc758849b3cd151ac0f54e0"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::site_shutdown_proposition::"
+    },
+    {
+      "definition_id": "site_visit",
+      "semantic_class": "event_type",
+      "raw_label": "site_visit",
+      "definition": "A report that the narrator did not visit or access a website.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "I never went on the site"
+      ],
+      "near_miss_distinctions": [
+        "Unlike site_availability, this concerns the narrator's non-visit, not the site's accessible status."
+      ],
+      "evidence_context_ids": [
+        "event:50748eee59d452a082db9cefa700837c"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::site_visit::"
+    },
+    {
+      "definition_id": "size_knowledge",
+      "semantic_class": "event_type",
+      "raw_label": "size_knowledge",
+      "definition": "A statement of being certain or informed about what the group's dress sizes are.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "are positive what our dress sizes are"
+      ],
+      "near_miss_distinctions": [
+        "The example is limited to knowledge or confidence about sizes; no measurement action is described."
+      ],
+      "evidence_context_ids": [
+        "event:9c48869b48e651b0833ececab0bbc197"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::size_knowledge::"
+    },
+    {
+      "definition_id": "social_media_comment",
+      "semantic_class": "event_type",
+      "raw_label": "social_media_comment",
+      "definition": "A user's comment on social media, including questions about undelivered items, wait time, or lack of response.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "where are my items",
+        "I've been waiting three months.",
+        "why isn't anyone responding to me"
+      ],
+      "near_miss_distinctions": [
+        "Unlike social_media_observation, this records a comment made by another user rather than information the narrator saw or reported."
+      ],
+      "evidence_context_ids": [
+        "event:bd378259adb45e67a7d5d14578df31f6",
+        "event:1aacd20d73fe53d49dd8cb33f6a630d5",
+        "event:8d6d5f85faea5253ad057a6ec851ba92"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::social_media_comment::"
+    },
+    {
+      "definition_id": "social_media_observation",
+      "semantic_class": "event_type",
+      "raw_label": "social_media_observation",
+      "definition": "The narrator reports seeing information on a social media page that several people ordered items and did not receive them.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "I saw that quite a few people had ordered stuff and never received their order."
+      ],
+      "near_miss_distinctions": [
+        "Unlike social_media_comment, this is the narrator's observation of posted information, not a quoted commenter speaking."
+      ],
+      "evidence_context_ids": [
+        "event:b1dfcc36013d53ab9d151c3bcb6f90d7"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::social_media_observation::"
+    },
+    {
+      "definition_id": "social_media_page_discovery",
+      "semantic_class": "event_type",
+      "raw_label": "social_media_page_discovery",
+      "definition": "The narrator finds a company's Facebook page after describing lack of response.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "So I find their Facebook page."
+      ],
+      "near_miss_distinctions": [
+        "Unlike social_media_observation, this is discovering the page, not observing its content."
+      ],
+      "evidence_context_ids": [
+        "event:c96e824ddb0550758357ea193badf43e"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::social_media_page_discovery::"
+    },
+    {
+      "definition_id": "social_media_tagging",
+      "semantic_class": "event_type",
+      "raw_label": "social_media_tagging",
+      "definition": "The narrator reports that people tagged a named business on social media while sharing similar stories.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "People all over social media were tagging myhalloweenfactory with the same story."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a social media comment, this describes tagging an account or business, not the comment's wording."
+      ],
+      "evidence_context_ids": [
+        "event:e192c1b2f58c5bd5b8a1763bbddfa9f7"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::social_media_tagging::"
+    },
+    {
+      "definition_id": "social_security_verification",
+      "semantic_class": "event_type",
+      "raw_label": "social_security_verification",
+      "definition": "A request to verify the narrator's social security information, which the narrator refused; verification did not occur in the example.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "she asked me to verify my social",
+        "I wasn't verifying anything over the phone"
+      ],
+      "near_miss_distinctions": [
+        "The label describes the verification request and refusal, not a successful verification."
+      ],
+      "evidence_context_ids": [
+        "event:797ed183f8f9504b905303336f80a65d"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::social_security_verification::"
+    },
+    {
+      "definition_id": "software_download",
+      "semantic_class": "event_type",
+      "raw_label": "software_download",
+      "definition": "Downloading a software program, reported here as completed on a particular Saturday.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "I downloaded a flash drive program"
+      ],
+      "near_miss_distinctions": [
+        "Unlike software_installation, this concerns obtaining a program by download, not installing or adding it to a computer."
+      ],
+      "evidence_context_ids": [
+        "event:ec79461589e15b779b0999c0fe758449"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::software_download::"
+    },
+    {
+      "definition_id": "software_installation",
+      "semantic_class": "event_type",
+      "raw_label": "software_installation",
+      "definition": "Installing or adding software to a customer's computer; examples include an allegation about routine antivirus installation and a specific program added to a computer.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "install it to every customer",
+        "he added a program called SOPHOS SECURITY"
+      ],
+      "near_miss_distinctions": [
+        "Unlike software_download, this concerns placing or setting up software on a device; it does not imply who initiated the action in all cases."
+      ],
+      "evidence_context_ids": [
+        "event:7bc2da78393f5a28bda0aab34f16a277",
+        "event:913178e1285e50c8957eca746dbd79cc"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::software_installation::"
+    },
+    {
+      "definition_id": "software_maintenance",
+      "semantic_class": "event_type",
+      "raw_label": "software_maintenance",
+      "definition": "Keeping antivirus software up to date, described as the narrator's practice for a family member's computer.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "with mcAfee i make sure that it is up to date"
+      ],
+      "near_miss_distinctions": [
+        "Unlike software_installation, this concerns maintaining or updating existing software."
+      ],
+      "evidence_context_ids": [
+        "event:63acaf343b00546491eaa685ff6a322d"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::software_maintenance::"
+    },
+    {
+      "definition_id": "software_purchase",
+      "semantic_class": "event_type",
+      "raw_label": "software_purchase",
+      "definition": "A report that operators sometimes purchase legitimate antivirus software, such as McAfee.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "sometime they purchase real antivirus for brand company like Mcafee"
+      ],
+      "near_miss_distinctions": [
+        "Unlike software_installation, this concerns acquiring software, not placing it on a device."
+      ],
+      "evidence_context_ids": [
+        "event:6b8edd1330395b7d8856d54c1f68eb14"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::software_purchase::"
+    },
+    {
+      "definition_id": "software_setup_commitment",
+      "semantic_class": "event_type",
+      "raw_label": "software_setup_commitment",
+      "definition": "Representatives communicated a future commitment to set the applicant up with software; actual setup is not established.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "They said they would set me up with certain software"
+      ],
+      "near_miss_distinctions": [
+        "Unlike software_installation, this is a stated future commitment rather than a completed installation."
+      ],
+      "evidence_context_ids": [
+        "event:a5f692fe2fde50608040cefa8495213d"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::software_setup_commitment::"
+    },
+    {
+      "definition_id": "software_uninstallation",
+      "semantic_class": "event_type",
+      "raw_label": "software_uninstallation",
+      "definition": "Removing a software program from a computer; the narrator reports immediately uninstalling the newly found TeamViewer program.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "the newly installed Team Viewer program which I immediately uninstalled"
+      ],
+      "near_miss_distinctions": [
+        "Unlike software_installation, this is removal of software."
+      ],
+      "evidence_context_ids": [
+        "event:b68e8ee3776556e9ad94d3677c396aa2"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::software_uninstallation::"
+    },
+    {
+      "definition_id": "software_use_or_remote_access",
+      "semantic_class": "event_type",
+      "raw_label": "software_use_or_remote_access",
+      "definition": "Use of TeamViewer in connection with remote access to the narrator's computer; the evidence does not separate software use from the remote-access activity.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "He used a free Download of Team Viewer",
+        "I allowed \"remote access\" to my computer"
+      ],
+      "near_miss_distinctions": [
+        "Unlike software_installation, the evidence concerns use and remote access, not merely adding the program."
+      ],
+      "evidence_context_ids": [
+        "event:82d57b1dd59050d1b14a80f2daee7d91"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::software_use_or_remote_access::"
+    },
+    {
+      "definition_id": "solicitation",
+      "semantic_class": "event_type",
+      "raw_label": "solicitation",
+      "definition": "A request or expressed desire for the recipient to pay or purchase goods; examples include a request for a startup fee and recruiters' desire that products be purchased and forwarded.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "It asks for $99 to start up and get started today",
+        "want you to purchase i phones and various i pads"
+      ],
+      "near_miss_distinctions": [
+        "Unlike solicitation_encounter, this records the content of a request to pay or act, not merely encountering a solicitation-like document."
+      ],
+      "evidence_context_ids": [
+        "event:93c10cbc104d5092b6a21afee8fec444",
+        "event:d458351cd6855b15b631c4058c5aee39"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::solicitation::"
+    },
+    {
+      "definition_id": "solicitation_encounter",
+      "semantic_class": "event_type",
+      "raw_label": "solicitation_encounter",
+      "definition": "The narrators describe encountering a solicitation that appeared to them like a county bill; the label does not establish payment or completion of any process.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "This solicitation gives the impression that in order to complete the process",
+        "It looks very much like a bill from the county."
+      ],
+      "near_miss_distinctions": [
+        "Unlike solicitation, this emphasizes encountering and assessing the solicitation document rather than the request's specific contents."
+      ],
+      "evidence_context_ids": [
+        "event:711fed72b78050a9b7721fa8f696ec3b"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::solicitation_encounter::"
+    },
+    {
+      "definition_id": "source_attribution",
+      "semantic_class": "event_type",
+      "raw_label": "source_attribution",
+      "definition": "A tentative inference by the narrator about the source of money taken from an account, attributed to an unnamed company in Beijing, China.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Best I could tell is that the money taken from my account was from a company in Beijing China."
+      ],
+      "near_miss_distinctions": [
+        "The attribution is explicitly uncertain and does not independently establish the source."
+      ],
+      "evidence_context_ids": [
+        "event:d9787e0eea425b33b8158ba6e467ef2c"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::source_attribution::"
+    },
+    {
+      "definition_id": "space_sale",
+      "semantic_class": "event_type",
+      "raw_label": "space_sale",
+      "definition": "An allegation that an organization sells spaces at a trade show described as fake; the evidence does not give further details about the transaction.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "selling spaces"
+      ],
+      "near_miss_distinctions": [
+        "This concerns sale of event spaces, not a sale of goods or software."
+      ],
+      "evidence_context_ids": [
+        "event:417765e035895517ab53d137f35851fa"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::space_sale::"
+    },
+    {
+      "definition_id": "spam_report_existence",
+      "semantic_class": "event_type",
+      "raw_label": "spam_report_existence",
+      "definition": "A statement that one other similar spam report existed in the Better Business Bureau; no further report contents are given.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "There was one other spam report like this one in BBB."
+      ],
+      "near_miss_distinctions": [
+        "Unlike similar_scams_found, this specifically reports the existence of another spam report."
+      ],
+      "evidence_context_ids": [
+        "event:5b4a824b576257c7b6871d72dd245bc8"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::spam_report_existence::"
+    },
+    {
+      "definition_id": "speaking",
+      "semantic_class": "event_type",
+      "raw_label": "speaking",
+      "definition": "Speaking with a person, either as a proposed interaction in an instruction or as an interaction the narrator has not managed to achieve; the examples do not consistently establish speech as completed.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "and speak to Mr. Gary Anderson",
+        "I have not been able to speak with a person"
+      ],
+      "near_miss_distinctions": [
+        "Unlike speech, which concerns utterances or manner of speaking, this label concerns speaking with or to someone."
+      ],
+      "evidence_context_ids": [
+        "event:e71797bc6e5b55439318044ba8c816e8",
+        "event:f831c70023c85f95aced84fc303ea127"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::speaking::"
+    },
+    {
+      "definition_id": "specific_employment_answer",
+      "semantic_class": "event_type",
+      "raw_label": "specific_employment_answer",
+      "definition": "An affirmative answer to the narrator's question about whether a representative worked for the specific General Electric the narrator recognized.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "the general electric that we know is G he said yes"
+      ],
+      "near_miss_distinctions": [
+        "Unlike specific_employment_question, this is the answer rather than the follow-up question."
+      ],
+      "evidence_context_ids": [
+        "event:2f6d82bbe8425d5eaba73d93d66bf0bc"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::specific_employment_answer::"
+    },
+    {
+      "definition_id": "specific_employment_question",
+      "semantic_class": "event_type",
+      "raw_label": "specific_employment_question",
+      "definition": "The narrator asks whether a representative works for the particular General Electric they recognize.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "I then asked him if he worked for the general electric that we know is G"
+      ],
+      "near_miss_distinctions": [
+        "Unlike specific_employment_answer, this is the question, not the representative's response."
+      ],
+      "evidence_context_ids": [
+        "event:3e7c09965cce57f3bf01e5065619a356"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::specific_employment_question::"
+    },
+    {
+      "definition_id": "speech",
+      "semantic_class": "event_type",
+      "raw_label": "speech",
+      "definition": "A reference to a person's spoken words or speech, with examples ranging from partly understood content to garbled or missed speech; precise content is sometimes uncertain.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "something about lowering my payments",
+        "The man sounded very garbled",
+        "I think he said something else, but I missed it"
+      ],
+      "near_miss_distinctions": [
+        "Unlike spoken_statement, the examples do not consistently specify a complete, identifiable proposition; unlike speech_characteristic, this is not limited to accent or language proficiency."
+      ],
+      "evidence_context_ids": [
+        "event:ad234b5a16e15039a279dbb9283d0ceb",
+        "event:9533fa4c9f9e5c2badc21498b5a73660",
+        "event:45eadcf7bf415fabbdfe53c17b7affe2"
+      ],
+      "uncertainty": "high",
+      "context_key": "event_type::speech::"
+    },
+    {
+      "definition_id": "speech_characteristic",
+      "semantic_class": "event_type",
+      "raw_label": "speech_characteristic",
+      "definition": "A description of the speakers' manner of speech, specifically thick accents and limited English, as perceived by the narrator.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "a extremely thick accent with very little English"
+      ],
+      "near_miss_distinctions": [
+        "Unlike speech, this describes a characteristic of speech rather than a particular utterance."
+      ],
+      "evidence_context_ids": [
+        "event:372b7cc0b34c51919f7e08b38e8467fc"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::speech_characteristic::"
+    },
+    {
+      "definition_id": "spending",
+      "semantic_class": "event_type",
+      "raw_label": "spending",
+      "definition": "Using money from a card, described as occurring very quickly after the card number was obtained.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "they spend the money VERY VERY FAST"
+      ],
+      "near_miss_distinctions": [
+        "The example concerns expenditure, not merely obtaining or possessing the card information."
+      ],
+      "evidence_context_ids": [
+        "event:ddb88c10a3c153bf97d08cb38426a187"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::spending::"
+    },
+    {
+      "definition_id": "spoken_communication",
+      "semantic_class": "event_type",
+      "raw_label": "spoken_communication",
+      "definition": "A caller communicates words or information aloud, including a question, a future plan, or a short phrase; instances vary in communicative function.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Can you hear me.",
+        "they would be “in the area” tomorrow giving “free roofing inspections”",
+        "For Your Protection."
+      ],
+      "near_miss_distinctions": [
+        "Unlike spoken_greeting, these examples are not greetings; unlike spoken_statement, the label is not limited to a declarative proposition."
+      ],
+      "evidence_context_ids": [
+        "event:8631810fb6f653f585006e4573e50f60",
+        "event:682ab5c40aba527da781f21ab22afc2a",
+        "event:97c33a0821265a3b85d29aa4ea3663d8"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::spoken_communication::"
+    },
+    {
+      "definition_id": "spoken_greeting",
+      "semantic_class": "event_type",
+      "raw_label": "spoken_greeting",
+      "definition": "A spoken greeting or opening phrase in which the speaker thanks the caller for contacting an organization, thereby presenting the call as associated with that organization.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Thank you for calling theinternal revenue service"
+      ],
+      "near_miss_distinctions": [
+        "Unlike spoken_communication generally, this is specifically a greeting or call-opening formula."
+      ],
+      "evidence_context_ids": [
+        "event:f62ed0ec0f25522c865a1d5c5a38fb30"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::spoken_greeting::"
+    },
+    {
+      "definition_id": "spoken_statement",
+      "semantic_class": "event_type",
+      "raw_label": "spoken_statement",
+      "definition": "A reported declarative statement made by a person during a call, here that they obtained a list containing the narrator's address.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "they said they got a list that had my address on it"
+      ],
+      "near_miss_distinctions": [
+        "Unlike spoken_communication, this specifically captures a proposition asserted by the speaker."
+      ],
+      "evidence_context_ids": [
+        "event:9c23db342f7d5abab4659da9ccc6e40f"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::spoken_statement::"
+    },
+    {
+      "definition_id": "sponsorship_claim",
+      "semantic_class": "event_type",
+      "raw_label": "sponsorship_claim",
+      "definition": "A person's explanation or assertion that Amazon is sponsoring; the claim is not independently established.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "because they are sponsoring"
+      ],
+      "near_miss_distinctions": [
+        "The example records sponsorship as claimed content, not verified sponsorship."
+      ],
+      "evidence_context_ids": [
+        "event:9e65e871b6b85d9bb4f2dacc4e84574b"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::sponsorship_claim::"
+    },
+    {
+      "definition_id": "spouse_statement",
+      "semantic_class": "event_type",
+      "raw_label": "spouse_statement",
+      "definition": "A statement by the narrator's spouse that no payment arrangements had existed and the alleged debt was incorrect.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "spouse stated that no payment arrangements were ever in place and the alleged debt was not correct"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a generic spoken statement, the label identifies the speaker as the spouse and the reported content as their account."
+      ],
+      "evidence_context_ids": [
+        "event:6dcd1eee9438539094106b347f39aa0c"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::spouse_statement::"
+    },
+    {
+      "definition_id": "staffing_claim",
+      "semantic_class": "event_type",
+      "raw_label": "staffing_claim",
+      "definition": "An email's claim that an employee is needed for specified positions within two to three business days.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "We need an employee for this positions in 2-3 business days"
+      ],
+      "near_miss_distinctions": [
+        "This records a staffing need asserted in a message, not evidence that an employee was hired."
+      ],
+      "evidence_context_ids": [
+        "event:0d7758815ad352ba9482c42c7a44a2c8"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::staffing_claim::"
+    },
+    {
+      "definition_id": "stalling_statement",
+      "semantic_class": "event_type",
+      "raw_label": "stalling_statement",
+      "definition": "A statement made by the narrator to buy time during a call, saying they needed to get a headset to hear better.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "telling her I had to grab a headset so I could hear her better"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a generic spoken statement, the example is identified by its stated purpose of delaying or buying time."
+      ],
+      "evidence_context_ids": [
+        "event:ddcd678666085e70b141e23203236ab3"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::stalling_statement::"
+    },
+    {
+      "definition_id": "start",
+      "semantic_class": "event_type",
+      "raw_label": "start",
+      "definition": "The beginning or commencement of an event; the example says a tour failed to begin at the promised time.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "the tour doesn't start at the time promised"
+      ],
+      "near_miss_distinctions": [
+        "The observed instance describes failure or delay in commencement, not a successful start."
+      ],
+      "evidence_context_ids": [
+        "event:e5aa6be9e1f351aea3005f6c010ffc86"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::start::"
+    },
+    {
+      "definition_id": "start_work",
+      "semantic_class": "event_type",
+      "raw_label": "start_work",
+      "definition": "Beginning work, represented as the anticipated outcome of paying a fee; the evidence does not say the narrator paid or started.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "pay the fee to get started"
+      ],
+      "near_miss_distinctions": [
+        "Unlike start, this concerns beginning work or an activity after a stated prerequisite, not a generic event commencement."
+      ],
+      "evidence_context_ids": [
+        "event:e251450a1f9a56b08b919418d8560103"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::start_work::"
+    }
+  ]
+}

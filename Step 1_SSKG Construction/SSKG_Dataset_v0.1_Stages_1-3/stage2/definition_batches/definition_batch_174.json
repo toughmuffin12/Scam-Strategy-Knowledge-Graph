@@ -1,0 +1,1347 @@
+{
+  "definitions": [
+    {
+      "definition_id": "semantic_role::claimed_organization::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "claimed_organization",
+      "definition": "Entity presented in the event evidence as the organization a person or caller claims affiliation with or identifies as the source organization. The label captures the attributed claim, not whether it is true.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "from El Paso Electric",
+        "he said he was with Lending Club"
+      ],
+      "near_miss_distinctions": [
+        "Unlike claimed_representative, this does not specifically assert that a person represents the organization."
+      ],
+      "evidence_context_ids": [
+        "edge:48281d0d5cc852e596aa0a41732d62db",
+        "edge:78f10b97f8e15d0a936576b94bdbb223",
+        "edge:0ab45b60d96f55e9a71e9a5c25a09995",
+        "edge:ef68b7a43c0e5d5680ae715de8ee7702",
+        "edge:9a9bdadacc6951208a7116c9c3206b87",
+        "edge:e16e1a0569a85d96922974f1270d6be6",
+        "edge:b2456135f3f65d92b95a5eb1fb5faa1e",
+        "edge:c59e71857fc25ff7b7bfcb5e92a2b052"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::claimed_organization::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::claimed_origin::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "claimed_origin",
+      "definition": "Entity or place said to be the origin of the event, caller, or communication in the event evidence. The direction is from the event to the claimed-from entity; the examples include a country, region, and agency.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "he was from Pakistan",
+        "from the UK"
+      ],
+      "near_miss_distinctions": [
+        "Unlike claimed_source, the evidence may describe where a person is from rather than the source of a specific communication or item."
+      ],
+      "evidence_context_ids": [
+        "edge:f5f31b0df1185e4e9d653e5a0f639c99",
+        "edge:0b8c5b13f08957849826692c02b22fc1",
+        "edge:01fb7531b8005b94bbfaaf74114b0a4f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::claimed_origin::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::claimed_owner::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "claimed_owner",
+      "definition": "Entity identified in the event evidence as owning something involved in the event. The evidence can refer to a person or a business; it records the ownership assertion, not verified ownership.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "saying he was the owner",
+        "he owned a generator company"
+      ],
+      "near_miss_distinctions": [
+        "Unlike claimed_possession, this specifically asserts ownership rather than merely having or holding something."
+      ],
+      "evidence_context_ids": [
+        "edge:d8863589fc3f54c88b0015bb6f70e3dc",
+        "edge:a6411f90bc7c52c0945e53281c822b52",
+        "edge:78263654e1d753e99d747260d267dc69",
+        "edge:8ece881995425bd4a9485dfcb0aebdda"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::claimed_owner::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::claimed_participant::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "claimed_participant",
+      "definition": "Entity said in the event evidence to participate in the activity described, here a person addressed as a participant in a survey project. The claim is attributed rather than independently confirmed.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "You recently signed up to participate in our survey project at Kroger store as a secret shopper."
+      ],
+      "near_miss_distinctions": [
+        "Unlike claimed_person, this role is specifically participation in an activity, not simply identification of a person."
+      ],
+      "evidence_context_ids": [
+        "edge:69908965038758869697d4312e086876"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::claimed_participant::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::claimed_payee::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "claimed_payee",
+      "definition": "Entity represented in the event evidence as the intended recipient of a payment, funds, or account credit. The instances vary in clarity and include a management team, an account, a person, and the speaker's own share.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "and the management team",
+        "the other 1120 was supposed the go to him"
+      ],
+      "near_miss_distinctions": [
+        "Unlike claimed_recipient, the label is specifically associated with payment or allocation of money; some provided examples are too fragmentary to establish the precise recipient relation."
+      ],
+      "evidence_context_ids": [
+        "edge:7c69ce46a3fe59fbb3d7cd93385d92cc",
+        "edge:e287ddfb512359c8873b6ad57e0b9366",
+        "edge:223dac609ffa5b74b6b45c700b37b784",
+        "edge:6bfc36180cae5cd48850a25fae3d6c94"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::claimed_payee::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::claimed_payment_program::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "claimed_payment_program",
+      "definition": "Entity identified as the program through which a claimed payment or benefit is provided; the evidence names Medicare. The role links the event to the asserted program, without confirming eligibility or payment.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "thru Medicare"
+      ],
+      "near_miss_distinctions": [
+        "Unlike claimed_payee, this is a program or channel, not the recipient of funds."
+      ],
+      "evidence_context_ids": [
+        "edge:c21ebdf7ce77502e92d2862a617b8d99"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::claimed_payment_program::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::claimed_payroll_processor::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "claimed_payroll_processor",
+      "definition": "Entity asserted to have processed payroll for the event. The sole evidence says payroll was processed but does not identify the processor clearly, so the role's specific participant is uncertain.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "payroll was in fact processed"
+      ],
+      "near_miss_distinctions": [
+        "Unlike claimed_payee, this concerns processing payroll, not receiving payment."
+      ],
+      "evidence_context_ids": [
+        "edge:be3ff9d51758507b9ff636dcaca1306c"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::claimed_payroll_processor::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::claimed_person::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "claimed_person",
+      "definition": "Entity identified in the event evidence as a person associated with the claim, including a person described by a job title or a stated name. The examples do not specify one more precise role.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "he was the travel manager",
+        "said his name was Mr W. Smith"
+      ],
+      "near_miss_distinctions": [
+        "Unlike claimed_role, this label does not specify a particular status or function beyond identifying a person."
+      ],
+      "evidence_context_ids": [
+        "edge:96d87170123b59f8aa08984e07175ab3",
+        "edge:f192ab118fac5137bfb6c5ca0d6b175b"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::claimed_person::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::claimed_person_in_pain::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "claimed_person_in_pain",
+      "definition": "Entity described in the event evidence as the person experiencing pain. The quote gives a first-person report of being “in pain”; it does not establish a medical condition.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "because I was \"in pain\""
+      ],
+      "near_miss_distinctions": [
+        "Unlike claimed_possession, this concerns an asserted condition of a person, not something possessed."
+      ],
+      "evidence_context_ids": [
+        "edge:e02c41970cee5891804271999a272f6e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::claimed_person_in_pain::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::claimed_possession::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "claimed_possession",
+      "definition": "Entity or thing said to be in the possession or control of a person involved in the event. The evidence includes documents, money, and personal information; possession is asserted, not verified.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they had \"documents\"",
+        "they had my social security number"
+      ],
+      "near_miss_distinctions": [
+        "Unlike claimed_owner, this indicates having or holding something without necessarily claiming legal ownership."
+      ],
+      "evidence_context_ids": [
+        "edge:07ae24a88f6f50a5a514316cf5dfae0d",
+        "edge:1f40d4153c4355cca31259b7842d3d94",
+        "edge:ec36ffe5fca853aebf261062f5a08162"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::claimed_possession::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::claimed_prize::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "claimed_prize",
+      "definition": "Thing or award represented as a prize in the event evidence, including money, a car, or a lottery sum. It is the asserted prize rather than the person said to have won it.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "claim your money",
+        "and a car"
+      ],
+      "near_miss_distinctions": [
+        "Unlike claimed_winner, this identifies the purported award; claimed_winner identifies the person said to have won."
+      ],
+      "evidence_context_ids": [
+        "edge:82f9f79ff92156658c672cb3718dd07a",
+        "edge:44b2f11623d851c7b9f08abad819ec22",
+        "edge:a2f7127cd1c456c4996d74e0e7e7b49f",
+        "edge:b6812e0955005ce4ae0a1629b124898f"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::claimed_prize::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::claimed_professor_of::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "claimed_professor_of",
+      "definition": "Institution or entity at which someone is claimed to be a professor. The evidence names a university, and does not verify the claimed employment or title.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "he was a professor at my university"
+      ],
+      "near_miss_distinctions": [
+        "Unlike claimed_person, this identifies the institution associated with a claimed professorship."
+      ],
+      "evidence_context_ids": [
+        "edge:32ae6e38a7a853e09264cbe7df80d0e8"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::claimed_professor_of::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::claimed_profits::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "claimed_profits",
+      "definition": "Amount or entity representing profits asserted in the event evidence; the only example is a stated profit amount above 100K. The evidence does not clarify whether the entity denotes the amount itself or the profits as a whole.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "profits over 100K"
+      ],
+      "near_miss_distinctions": [
+        "Unlike claimed_prize, this is described as profits rather than an award or winnings."
+      ],
+      "evidence_context_ids": [
+        "edge:770173ab339057b7b650126a26cb7935"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::claimed_profits::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::claimed_program::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "claimed_program",
+      "definition": "Program an entity is said to work for or be associated with in the event evidence. The example refers generally to government programs and does not specify a particular program.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they work for \"government programs\""
+      ],
+      "near_miss_distinctions": [
+        "Unlike claimed_payment_program, the evidence does not limit the program to one that provides payments or benefits."
+      ],
+      "evidence_context_ids": [
+        "edge:d81db6167efd54afaec516cf00e924e1"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::claimed_program::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::claimed_purpose::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "claimed_purpose",
+      "definition": "Purpose or intended use associated with an entity in the event evidence; the instance describes protecting software devices. The evidence does not establish that the purpose was genuine or achieved.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "used to protect your software devices"
+      ],
+      "near_miss_distinctions": [
+        "Unlike claimed_program, this identifies an intended aim or use rather than an organized program."
+      ],
+      "evidence_context_ids": [
+        "edge:8340f5a597675c06bab97cc5fd5dd29d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::claimed_purpose::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::claimed_recipient::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "claimed_recipient",
+      "definition": "Entity described as receiving or being assigned something in the event evidence; the example mentions a person having $25,000. The fragment does not make the transfer or recipient relation fully clear.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "The text stated that I have $25,000."
+      ],
+      "near_miss_distinctions": [
+        "Unlike claimed_payee, the instance does not clearly establish a payment transaction or payee."
+      ],
+      "evidence_context_ids": [
+        "edge:cb4530843b0b59fd95e61f7dc495fa2a"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::claimed_recipient::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::claimed_recipients::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "claimed_recipients",
+      "definition": "Entities said to receive or be subject to a collection-related action; the example identifies five collection agencies but does not clarify exactly what they receive.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "5 different collections agencies"
+      ],
+      "near_miss_distinctions": [
+        "Unlike claimed_recipient, the plural label and evidence refer to multiple entities; the specific recipient relation remains unclear."
+      ],
+      "evidence_context_ids": [
+        "edge:a2ea56ae9a0a5f05942ff1bd0137e3a0"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::claimed_recipients::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::claimed_recommender::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "claimed_recommender",
+      "definition": "Entity presented as recommending or urging the item or action discussed in the event; the example says a doctor wants the brace to be obtained. The precise strength of the recommendation is not explicit.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the doctor wants us to have the brace"
+      ],
+      "near_miss_distinctions": [
+        "Unlike claimed_representative, this concerns recommendation rather than representation of an organization."
+      ],
+      "evidence_context_ids": [
+        "edge:0aec62120cb45e598d76428daa31b9c6"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::claimed_recommender::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::claimed_registration_location::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "claimed_registration_location",
+      "definition": "Place identified in the event evidence as the location where something or someone is registered. The sole example names California but does not provide the registration details.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "he said California"
+      ],
+      "near_miss_distinctions": [
+        "Unlike claimed_vehicle_location, the evidence concerns registration location, not where a vehicle is situated."
+      ],
+      "evidence_context_ids": [
+        "edge:4bcf748766c8597ab9aeff81368170e7"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::claimed_registration_location::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::claimed_repair_target::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "claimed_repair_target",
+      "definition": "Entity or item said to be the target of a repair or fixing action. The example says “it” could only be fixed by a particular party, without identifying the item in the excerpt.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "only they could fix it"
+      ],
+      "near_miss_distinctions": [
+        "Unlike claimed_repairer, this is the thing to be fixed, not the entity doing the fixing."
+      ],
+      "evidence_context_ids": [
+        "edge:5206acad3c445072adf8e396b53c249a"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::claimed_repair_target::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::claimed_repairer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "claimed_repairer",
+      "definition": "Entity claimed to be able or responsible to fix the repair target. The example says only “they” could fix it, leaving the repairer's identity underspecified in the excerpt.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "only they could fix it"
+      ],
+      "near_miss_distinctions": [
+        "Unlike claimed_repair_target, this is the entity doing or able to do the repair."
+      ],
+      "evidence_context_ids": [
+        "edge:de9d333557f05b25b4d26e7aa4651112"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::claimed_repairer::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::claimed_representative::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "claimed_representative",
+      "definition": "Entity presented as a representative, or as speaking on behalf of an organization or group, in the event evidence. Examples include someone claiming to be from a social security office and someone saying they represent an HR team.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they were from Social security office",
+        "I represent HR team"
+      ],
+      "near_miss_distinctions": [
+        "Unlike claimed_organization, this emphasizes a representative relationship between a person and an organization or group."
+      ],
+      "evidence_context_ids": [
+        "edge:0feb067046205818b7505b3d24a10cff",
+        "edge:95ec2a7bd6d952a0bc7fd8b997fd350f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::claimed_representative::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::claimed_representative_of::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "claimed_representative_of",
+      "definition": "Organization or entity claimed to be represented by a person in the event evidence. The example explicitly says the speaker claims to be a representative of a logistics company.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "claiming to be a representative of Wise Key logistics company"
+      ],
+      "near_miss_distinctions": [
+        "Unlike claimed_representative, this label points to the organization represented, rather than the representative."
+      ],
+      "evidence_context_ids": [
+        "edge:adba0602e74f56cd8889b4685dddc4eb"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::claimed_representative_of::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::claimed_represented_company::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "claimed_represented_company",
+      "definition": "Company said to be represented in the event evidence. The example says the person represents a company from which money was borrowed; it does not verify that representation.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "represent a company I borrowed money from"
+      ],
+      "near_miss_distinctions": [
+        "Unlike claimed_representative, this is the represented company rather than the person claiming to represent it."
+      ],
+      "evidence_context_ids": [
+        "edge:627d976fa8ee5c3193388cd8ab54ee01"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::claimed_represented_company::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::claimed_represented_organization::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "claimed_represented_organization",
+      "definition": "Organization said to be represented in the event evidence; the excerpt refers to “our department.” The exact relationship and identity are not further specified.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "from our department"
+      ],
+      "near_miss_distinctions": [
+        "Unlike claimed_organization, this specifically suggests an organization represented by a speaker, though the excerpt alone is ambiguous."
+      ],
+      "evidence_context_ids": [
+        "edge:5a0bbcd0e64f544c87df4f820b87188e"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::claimed_represented_organization::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::claimed_reviewer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "claimed_reviewer",
+      "definition": "Entity said to have reviewed the material involved in the event; the evidence identifies an HR department that reviewed a resume. The role is based on the account and is not independently confirmed.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "my resume was reviewed by their HR department"
+      ],
+      "near_miss_distinctions": [
+        "Unlike claimed_representative, this entity performs a review rather than representing another party."
+      ],
+      "evidence_context_ids": [
+        "edge:a4796c2a4c1b5fcea83cd4361e5d9e0c"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::claimed_reviewer::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::claimed_role::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "claimed_role",
+      "definition": "Role or status attributed to an entity in the event evidence; the example specifically says someone claims to be an owner. The label is generic and does not itself specify a role beyond what the evidence states.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "claiming to be the owner(******* ** ******)"
+      ],
+      "near_miss_distinctions": [
+        "Unlike claimed_person, this emphasizes the person's asserted status or function rather than merely identifying them."
+      ],
+      "evidence_context_ids": [
+        "edge:dde39bd14d4d5c4fba8db08863216b2e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::claimed_role::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::claimed_sender::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "claimed_sender",
+      "definition": "Entity represented as the sender of a communication or item in the event evidence. Examples include an entity the communication claimed to be from and an unspecified sender of an item.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "it claimed to be the Social Security Admin",
+        "they said item was sent"
+      ],
+      "near_miss_distinctions": [
+        "Unlike claimed_source, this specifically frames the entity as the sender; the source label can refer more broadly to an origin or source."
+      ],
+      "evidence_context_ids": [
+        "edge:346c394e2a4a5435b3ad793f3e4cb859",
+        "edge:eb5a9c4d8c3a5dcb8d631459d593e300"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::claimed_sender::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::claimed_source::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "claimed_source",
+      "definition": "Entity or location represented as the source from which a communication, item, or benefit originates in the event evidence. The examples range from a government agency to a website and a benefit provider, so the specific source relation varies.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "this call is from the Department of social security administration",
+        "off of careerbuilders.com."
+      ],
+      "near_miss_distinctions": [
+        "Unlike claimed_sender, this can denote a broader source, including a website or benefit source, not only a sender of a communication."
+      ],
+      "evidence_context_ids": [
+        "edge:702b51ebcd265351b376ef36b3d815dc",
+        "edge:ba074641a3b65878be94b4a20d7d03b5",
+        "edge:42ac11f5daaf563793c5a5f92f55c662",
+        "edge:03aa48ba5fc355dd8928f5105e7f0eba"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::claimed_source::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::claimed_sponsor::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "claimed_sponsor",
+      "definition": "Entity said to sponsor the activity or matter in the event evidence. The excerpt states that “they” are sponsoring but does not identify the entity or the sponsored object.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they are sponsoring"
+      ],
+      "near_miss_distinctions": [
+        "Unlike claimed_organization, this specifies a sponsorship relation rather than general organizational affiliation."
+      ],
+      "evidence_context_ids": [
+        "edge:865a88e9beed5676a420758c621bbcd9"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::claimed_sponsor::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::claimed_subject::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "claimed_subject",
+      "definition": "Entity described or presented as the subject of a claim or portrayal in the event evidence. The examples span people and groups, and do not establish one narrower participant function.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "They portray themselves",
+        "claims to be surgeon in German military"
+      ],
+      "near_miss_distinctions": [
+        "Unlike claimed_person, this can refer to any entity that is the subject of a claim, not only an identified person."
+      ],
+      "evidence_context_ids": [
+        "edge:71ec321f3b5852c69406cda10497c9fb",
+        "edge:a9dd61e4a4495f398b4f1263bed0e6d6",
+        "edge:ec70a5b216665f09894e9c2d80f0c688",
+        "edge:1be480d45a8a5f58a4febeb0a426b6e0"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::claimed_subject::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::claimed_vehicle_location::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "claimed_vehicle_location",
+      "definition": "Place said to be the location of a vehicle in the event evidence. The example locates a van in Fermont, Quebec; the location is reported rather than verified.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the van was in Fermont, Quebec"
+      ],
+      "near_miss_distinctions": [
+        "Unlike claimed_registration_location, this concerns where the vehicle is located, not where it is registered."
+      ],
+      "evidence_context_ids": [
+        "edge:76af77ed4d635baea51bf8d6fc8376d7"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::claimed_vehicle_location::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::claimed_winner::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "claimed_winner",
+      "definition": "Entity represented in the event evidence as having won a lottery, draw, award, or money. The examples mostly address the recipient as a winner; one uses “we,” so the entity may be an individual or group.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "you won $5,000",
+        "I had won the lottery"
+      ],
+      "near_miss_distinctions": [
+        "Unlike claimed_prize, this identifies the entity said to have won rather than the award won."
+      ],
+      "evidence_context_ids": [
+        "edge:6ecf14fec0c55579a8f5a79e4b3dac4c",
+        "edge:e768ab929d36550c8162708629d83ddf",
+        "edge:4c882c0caf155c2d8aa388686b9d4428",
+        "edge:d7a683099f865f0da12d1007e46fbcc7",
+        "edge:d76abde3f99d5df3bfe65dc187837ea6",
+        "edge:4ad5936e017655fb83aa1cd1348b83fe",
+        "edge:04d7f07f2eda5155b2433fc43632dfb3",
+        "edge:1925d1272e345fbc8de0109433179695"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::claimed_winner::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::claimed_work::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "claimed_work",
+      "definition": "Entity or work-related destination associated with the activity described; the sole example mentions going to KFC locations. It is unclear whether the argument denotes a workplace, task, or work site.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "go do some KFCs down there"
+      ],
+      "near_miss_distinctions": [
+        "Unlike claimed_role, this label concerns work or a work-related entity, but the example does not specify the exact relation."
+      ],
+      "evidence_context_ids": [
+        "edge:7e09018f2cf55b22921e5bfbcf257dcd"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::claimed_work::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::claimer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "claimer",
+      "definition": "Entity that makes or attempts to make a claim in the event. The example refers to trying to claim an amount of money, but does not clearly identify the claimant in the excerpt.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "try to claim the other 100k"
+      ],
+      "near_miss_distinctions": [
+        "Unlike claimed_prize, this is the claimant rather than the purported prize."
+      ],
+      "evidence_context_ids": [
+        "edge:f8372e9a0b7054afae6291cd3ba462ce"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::claimer::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::claiming_entity::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "claiming_entity",
+      "definition": "Entity making a claim or assertion within the event; the example identifies a company that says it is located in New York. The label identifies the claimant, not the content claimed.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "This company says it is located in NY"
+      ],
+      "near_miss_distinctions": [
+        "Unlike claiming_party, this example specifically identifies the asserting entity as a company."
+      ],
+      "evidence_context_ids": [
+        "edge:59d4ac3a9cae5ee88146f5b9d8b03371"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::claiming_entity::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::claiming_organization::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "claiming_organization",
+      "definition": "Organization identified as the source or sender of a communication associated with a claim; the example says a letter was from Platinum Lottery Inc. The role is based on the asserted attribution.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "The letter was from Platinum Lottery Inc."
+      ],
+      "near_miss_distinctions": [
+        "Unlike claimed_organization, this label marks the organization as the entity making or issuing the claim or communication."
+      ],
+      "evidence_context_ids": [
+        "edge:7db12f2bba6f50238be6adfc56f7fac4"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::claiming_organization::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::claiming_party::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "claiming_party",
+      "definition": "Party or entity involved in making, denying, or responding to a claim in the event. The examples include an unspecified party said to have claimed something and a party denying that a website is theirs, so the exact party role is broad.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they claimed",
+        "they say that isn't their website"
+      ],
+      "near_miss_distinctions": [
+        "Unlike claiming_entity, the examples do not consistently specify that the party is a company or organization."
+      ],
+      "evidence_context_ids": [
+        "edge:52f34e14e7f25f929ea140b0f6371eb6",
+        "edge:945589c8a5f8585d8c791da96072efb8"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::claiming_party::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::class concerned::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "class concerned",
+      "definition": "Class involved in or relevant to the event; the sole example is an online class someone was to do. The evidence does not specify whether the class is a course, session, or other class entity.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "to do the online class"
+      ],
+      "near_miss_distinctions": [
+        "Unlike claimed_program, this refers to a particular class rather than a broader program."
+      ],
+      "evidence_context_ids": [
+        "edge:81eef82c729258fcbfeeba5995abbbff"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::class concerned::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::classified_number::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "classified_number",
+      "definition": "Number characterized or classified in relation to the event; the only evidence says an 888 number comes up as a scam. The role may refer to a phone number, but the excerpt does not provide more detail.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "The 888 number comes up as scam."
+      ],
+      "near_miss_distinctions": [
+        "Unlike claimed_source, this identifies a number being characterized, not an origin or source."
+      ],
+      "evidence_context_ids": [
+        "edge:7ff60e249c575e0ea507a4b47e2f35b6"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::classified_number::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::cleaned_object::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "cleaned_object",
+      "definition": "Entity or item acted on by a cleaning event; the example identifies ducts as having been cleaned. The label denotes the target of cleaning, not the cleaner.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "actually cleaned the ducts this time"
+      ],
+      "near_miss_distinctions": [
+        "Unlike cleaner, this is what was cleaned rather than who performed the cleaning."
+      ],
+      "evidence_context_ids": [
+        "edge:4a4c73eecba857caa2dc81ceb5565598"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::cleaned_object::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::cleaner::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "cleaner",
+      "definition": "Entity described as performing the cleaning action. The example refers to an internet provider and says “he has cleaned it out,” leaving the identity and exact object somewhat ambiguous.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "our local internet provider and he has cleaned it out"
+      ],
+      "near_miss_distinctions": [
+        "Unlike cleaned_object, this is the entity carrying out the cleaning rather than the item cleaned."
+      ],
+      "evidence_context_ids": [
+        "edge:335252c75ac15773b86a3c8b32c0ec6a"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::cleaner::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::clerk::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "clerk",
+      "definition": "Entity described as a clerk associated with the event; the only example says “with my clerk.” The clerk's actions and exact relationship are not specified.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "with my clerk"
+      ],
+      "near_miss_distinctions": [
+        "Unlike client, this identifies a clerical role rather than a service recipient."
+      ],
+      "evidence_context_ids": [
+        "edge:991a9f197c5d551eb75f246831b1f501"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::clerk::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::clicked_content::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "clicked_content",
+      "definition": "Content or item that was clicked during the event. The evidence refers to clicking “them” without identifying what the content was.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "clicked on them"
+      ],
+      "near_miss_distinctions": [
+        "Unlike clicker, this is the clicked item or content rather than the entity performing the click."
+      ],
+      "evidence_context_ids": [
+        "edge:2b6d784c8d8a5ec9b47398ac8a6cdfbb"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::clicked_content::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::clicked_order::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "clicked_order",
+      "definition": "Order associated with a click event; the evidence says the click was “on my order” but does not clarify whether the order itself was clicked or the click concerned it.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "on my order"
+      ],
+      "near_miss_distinctions": [
+        "Unlike clicked_content, the evidence identifies an order-related entity, though the exact click relation is unclear."
+      ],
+      "evidence_context_ids": [
+        "edge:754fad611bd151db8aae2623a707ac78"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::clicked_order::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::clicker::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "clicker",
+      "definition": "Entity performing the click action. All examples use first-person wording, but the identity of that person is not provided in the excerpts.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I clicked on the link",
+        "I clicked"
+      ],
+      "near_miss_distinctions": [
+        "Unlike clicked_content, this is the actor clicking rather than the link or item clicked."
+      ],
+      "evidence_context_ids": [
+        "edge:42b7b32a98bc5b4c82043a4b50087e90",
+        "edge:8edc75e7c4025f1a81611c7c6a63e63a",
+        "edge:68547be5776d57bbbc4df50359fa8f94",
+        "edge:41470adb6d975e94bdcde245fb6e1809"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::clicker::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::clicking_person::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "clicking_person",
+      "definition": "Person who performs or is described as performing the click in the event. The example is conditional (“If I clicked”), so it does not establish that the click actually occurred.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "If I clicked on them"
+      ],
+      "near_miss_distinctions": [
+        "Unlike clicker, the label explicitly specifies a person; the evidence is conditional rather than an unqualified report of clicking."
+      ],
+      "evidence_context_ids": [
+        "edge:27005bd619d05fed918d0357cf22c6a9"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::clicking_person::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::client::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "client",
+      "definition": "Entity described as a client in relation to the event. The only example says the speaker was once a client, without specifying the service provider.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I was once a client"
+      ],
+      "near_miss_distinctions": [
+        "Unlike client_group, this example refers to an individual client rather than a group of clients."
+      ],
+      "evidence_context_ids": [
+        "edge:a3d7f3b5892e517aaa2e98253934c856"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::client::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::client_group::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "client_group",
+      "definition": "Group of clients associated with the event; the example refers to “their clients” but does not identify the group or what happened to them.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "for their clients"
+      ],
+      "near_miss_distinctions": [
+        "Unlike client, this denotes clients collectively rather than one client."
+      ],
+      "evidence_context_ids": [
+        "edge:e51f31a1bba659918e2fee4796e281d7"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::client_group::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::closed_ticket::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "closed_ticket",
+      "definition": "Ticket that an entity is said to have closed in the event. The excerpt reports that “they closed the ticked” (apparently ticket), with no further details about the ticket.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they closed the ticked"
+      ],
+      "near_miss_distinctions": [
+        "Unlike clicked_order, this concerns a ticket said to be closed, not an order associated with a click."
+      ],
+      "evidence_context_ids": [
+        "edge:6a6e149500c4521288da97c51685392a"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::closed_ticket::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::co-notifier::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "co-notifier",
+      "definition": "Entity described as another person involved in notifying or informing someone in the event. The example identifies a trustee but does not itself show the notification action, so the role is tentative.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "my trustee"
+      ],
+      "near_miss_distinctions": [
+        "Unlike co-speaker, this label suggests a notifying role, though the supplied excerpt does not make that role explicit."
+      ],
+      "evidence_context_ids": [
+        "edge:aa04901beaa354fe970bf6ee174d66e7"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::co-notifier::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::co-speaker::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "co-speaker",
+      "definition": "Entity participating alongside another speaker in conveying information in the event. The example says a husband and police officer came home and told something, without clarifying whether both spoke.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "husband and police officer came home and told"
+      ],
+      "near_miss_distinctions": [
+        "Unlike co-notifier, this points to a speaking participant, although the excerpt leaves the exact speaker(s) uncertain."
+      ],
+      "evidence_context_ids": [
+        "edge:9deae264999f5bc9b76c7fc8fe8903fa"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::co-speaker::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::co_founder::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "co_founder",
+      "definition": "Entity identified as one of multiple founders associated with the event. The evidence gives two personal names but no further account of what they founded.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Tangi Williams and Shari Ponder"
+      ],
+      "near_miss_distinctions": [
+        "Unlike co_requester, this denotes a shared founding role rather than making a request."
+      ],
+      "evidence_context_ids": [
+        "edge:1e3459f64cb45ec4b71e8bd6bcf5d907",
+        "edge:0524a9e5f2bb5365b59d781b4692f3a7"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::co_founder::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::co_requester::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "co_requester",
+      "definition": "Entity making a request together with another participant in the event. The example names “my doctor and I,” though it does not state what was requested.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "my doctor and I"
+      ],
+      "near_miss_distinctions": [
+        "Unlike co-speaker, this describes joint requesting rather than joint speaking."
+      ],
+      "evidence_context_ids": [
+        "edge:1b356881ba375051a62450ef2717e834"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::co_requester::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::code::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "code",
+      "definition": "Code associated with the event; the example describes a verification code supplied by an entity. It does not specify whether the code was entered, used, or merely provided.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a verification code that they supply"
+      ],
+      "near_miss_distinctions": [
+        "Unlike code_on, this is a code supplied in the event, not specifically a code removed from something."
+      ],
+      "evidence_context_ids": [
+        "edge:302565b67e0a5413b3487c11dc4d53cc"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::code::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::code_on::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "code_on",
+      "definition": "Code associated with an item from which it is to be removed; the example instructs someone to scratch the code off. The exact item bearing the code is unspecified.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "scratch the code off"
+      ],
+      "near_miss_distinctions": [
+        "Unlike code, the evidence specifically describes a code being on an item and removed from it."
+      ],
+      "evidence_context_ids": [
+        "edge:9e4d9e29010f5a74b7999223b0b19b21"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::code_on::Event>Entity"
+    }
+  ]
+}

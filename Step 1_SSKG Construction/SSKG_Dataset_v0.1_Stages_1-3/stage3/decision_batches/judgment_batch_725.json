@@ -1,0 +1,112 @@
+{
+  "decisions": [
+    {
+      "raw_id": "semantic_role::email::Event>Entity",
+      "decision": "equivalent",
+      "chosen_canonical_id": "can:25bace3f97760432e04b1bba",
+      "rationale": "Both denote an email communication connected with the Event, without fixing its precise relation."
+    },
+    {
+      "raw_id": "semantic_role::email_account::Event>Entity",
+      "decision": "equivalent",
+      "chosen_canonical_id": "can:70e9b316762c6eeff51d4bb3",
+      "rationale": "Both identify the account from which the Event's email came, as in the Gmail example."
+    },
+    {
+      "raw_id": "semantic_role::email_address::Event>Entity",
+      "decision": "broader",
+      "chosen_canonical_id": null,
+      "rationale": "The raw role is an email address associated with the Event without a fixed function. A recipient, sender, or sending address candidate would specify a narrower role, so none is substitutable."
+    },
+    {
+      "raw_id": "semantic_role::email_destination::Event>Entity",
+      "decision": "narrower",
+      "chosen_canonical_id": null,
+      "rationale": "The raw role specifically identifies an email destination; the recipient_address candidate also covers destinations for non-email communications."
+    },
+    {
+      "raw_id": "semantic_role::email_recipient_option::Event>Entity",
+      "decision": "related",
+      "chosen_canonical_id": null,
+      "rationale": "A recipient_address may be an actual destination, while the raw role marks an offered or possible recipient. The possibility distinction is not preserved by the candidate."
+    },
+    {
+      "raw_id": "semantic_role::email_sender::Event>Entity",
+      "decision": "broader",
+      "chosen_canonical_id": null,
+      "rationale": "The raw role concerns the sender of an email, with the precise sender reference unclear. The sender_of_original_message candidate is more specific to the original message; sender_address instead denotes an address, not the sending entity."
+    },
+    {
+      "raw_id": "semantic_role::email_source::Event>Entity",
+      "decision": "related",
+      "chosen_canonical_id": null,
+      "rationale": "The raw role can denote the account or origin from which an email came. The origin_email_address candidate specifies an address, not an account, and the account candidate does not unambiguously encode the source relation."
+    },
+    {
+      "raw_id": "semantic_role::email_to_delete::Event>Entity",
+      "decision": "related",
+      "chosen_canonical_id": null,
+      "rationale": "The raw role identifies an email intended for deletion. The deleted_messages candidate overlaps but is restricted to messages and encodes deleted-or-to-be-deleted status."
+    },
+    {
+      "raw_id": "semantic_role::emails::Event>Entity",
+      "decision": "equivalent",
+      "chosen_canonical_id": "can:0ef9105c7eebacb47120284a",
+      "rationale": "The candidate definition matches the raw role: emails associated with the Event, with two received emails as an example and no direction or status encoded by the label."
+    },
+    {
+      "raw_id": "semantic_role::emails_held::Event>Entity",
+      "decision": "narrower",
+      "chosen_canonical_id": null,
+      "rationale": "The raw role adds the status of being possessed or received by a participant. Associated-email candidates do not encode that distinction."
+    },
+    {
+      "raw_id": "semantic_role::emails_without_response::Event>Entity",
+      "decision": "narrower",
+      "chosen_canonical_id": null,
+      "rationale": "The raw role specifies emails sent without a response. The communication_not_responded_to candidate is broader because it can include non-email communications."
+    },
+    {
+      "raw_id": "semantic_role::employee::Event>Entity",
+      "decision": "related",
+      "chosen_canonical_id": null,
+      "rationale": "The raw role spans current employees and prospective employees. Worker and prospective_employee candidates each cover only part of that range and do not preserve its status variation."
+    },
+    {
+      "raw_id": "semantic_role::employees::Event>Entity",
+      "decision": "related",
+      "chosen_canonical_id": null,
+      "rationale": "The raw role identifies employees associated with the Event without specifying their action. Workers suggests performing work, while actors is broader and does not preserve employee status."
+    },
+    {
+      "raw_id": "semantic_role::employer::Event>Entity",
+      "decision": "related",
+      "chosen_canonical_id": null,
+      "rationale": "The raw role identifies an employer, while the closest candidates add uncertainty about whether the entity is an employer or company, or suggest a purported or prospective employer."
+    },
+    {
+      "raw_id": "semantic_role::employer_applied_to::Event>Entity",
+      "decision": "related",
+      "chosen_canonical_id": null,
+      "rationale": "The raw role is the destination entity of an employment application. The employer candidate identifies an employer but does not encode that the application was directed to it."
+    },
+    {
+      "raw_id": "semantic_role::employer_or_company::Event>Entity",
+      "decision": "broader",
+      "chosen_canonical_id": null,
+      "rationale": "The raw role allows either a company or a possible employer, whereas the employer candidate asserts an employer relation and covers only part of that ambiguity."
+    },
+    {
+      "raw_id": "semantic_role::employers::Event>Entity",
+      "decision": "related",
+      "chosen_canonical_id": null,
+      "rationale": "The raw role refers to employers, though its example leaves the precise relation unclear. The employer_or_company candidate similarly allows uncertainty but can include a company that is not an employer."
+    },
+    {
+      "raw_id": "semantic_role::employment::Event>Entity",
+      "decision": "equivalent",
+      "chosen_canonical_id": "can:779583362b1b3c654f9c367b",
+      "rationale": "Both identify a job or work position associated with the Event; the candidate's examples of applied-for, offered, or held positions are compatible with the raw role."
+    }
+  ]
+}

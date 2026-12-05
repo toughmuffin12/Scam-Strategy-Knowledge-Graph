@@ -1,0 +1,1714 @@
+{
+  "definitions": [
+    {
+      "definition_id": "d1",
+      "semantic_class": "relation_predicate",
+      "raw_label": "elicited the answer First Premier Health",
+      "definition": "An initiating request for a company name prompted an operator to state “First Premier Health.” The source is the request event and the target is the answer event; this label is specific to this company-name answer.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "I asked him for the name of the company; he said, “First Premier Health.”"
+      ],
+      "near_miss_distinctions": [
+        "Narrower than a general answer relation: it identifies a company-name answer."
+      ],
+      "evidence_context_ids": [
+        "edge:8ee792f714db502f996903a79f94e0a1"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::elicited the answer First Premier Health::Event>Event"
+    },
+    {
+      "definition_id": "d2",
+      "semantic_class": "relation_predicate",
+      "raw_label": "elicited the answer",
+      "definition": "A question or request event prompts a response event that supplies an answer. Direction runs from the eliciting question/request to the answer; this instance concerns a response about where a company was registered.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "I asked James where the company was registered and he said California."
+      ],
+      "near_miss_distinctions": [
+        "Unlike a generic response, the target is specifically an answer to a question."
+      ],
+      "evidence_context_ids": [
+        "edge:4556a74fd5ce569984500a361d55b3f1"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::elicited the answer::Event>Event"
+    },
+    {
+      "definition_id": "d3",
+      "semantic_class": "relation_predicate",
+      "raw_label": "elicited the caller's provision of a supervisor's name",
+      "definition": "A request event prompts the caller to provide a supervisor's name. The source is the request for a supervisor and the target is the name-providing response event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "I asked for his supervisor. The man gave me the name of John Rogers."
+      ],
+      "near_miss_distinctions": [
+        "Distinct from a response that refuses or says no supervisor is available; this instance provides a name."
+      ],
+      "evidence_context_ids": [
+        "edge:d8884b044f3059ad9ec3ae62d5e16fd8"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::elicited the caller's provision of a supervisor's name::Event>Event"
+    },
+    {
+      "definition_id": "d4",
+      "semantic_class": "relation_predicate",
+      "raw_label": "elicited the caller's statement",
+      "definition": "A callback event is associated with the caller making a statement about whom they were trying to reach. Direction is from the callback to the caller's statement; the evidence supports a contextual response, not a more specific question-and-answer relation.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "I called them back to be told they were attempting to reach “D___”."
+      ],
+      "near_miss_distinctions": [
+        "Less specific than labels naming an answer, instruction, or other particular response content."
+      ],
+      "evidence_context_ids": [
+        "edge:90bfb3d69dda55d1a328327318b8ba9a"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::elicited the caller's statement::Event>Event"
+    },
+    {
+      "definition_id": "d5",
+      "semantic_class": "relation_predicate",
+      "raw_label": "elicited the company's cancellation-rule statement",
+      "definition": "An attempt involving a company is met with the company's statement of a cancellation rule. The source is the attempt event and the target is the company's statement event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "when I attempted the company stated only the sender could cancel"
+      ],
+      "near_miss_distinctions": [
+        "More specific than a generic response: the response states a cancellation rule."
+      ],
+      "evidence_context_ids": [
+        "edge:2a4a6ca403f9580c8e90a8512683fbac"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::elicited the company's cancellation-rule statement::Event>Event"
+    },
+    {
+      "definition_id": "d6",
+      "semantic_class": "relation_predicate",
+      "raw_label": "elicited the displayed tracking status",
+      "definition": "Tracking a package on a website leads to encountering a displayed delivery status. Direction runs from the tracking event to the status-display event; the status is reported as delivered.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "tracked the package on line through there website; it says it was delivered"
+      ],
+      "near_miss_distinctions": [
+        "The target is a displayed status, not necessarily the actual delivery event."
+      ],
+      "evidence_context_ids": [
+        "edge:7624c21ce3b658bf9ff338b858dab7bc"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::elicited the displayed tracking status::Event>Event"
+    },
+    {
+      "definition_id": "d7",
+      "semantic_class": "relation_predicate",
+      "raw_label": "elicited the narrator's answer",
+      "definition": "A settlement question prompts the narrator's answer about choosing court. The source is the question event and the target is the narrator's answer event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "ask me if I wanted to settle in or out of court. I told her I would go to court."
+      ],
+      "near_miss_distinctions": [
+        "Specific to the narrator's answer to a question; not a general claim that one event merely followed another."
+      ],
+      "evidence_context_ids": [
+        "edge:76fac4ab8fdd57669673a87434f6b05c"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::elicited the narrator's answer::Event>Event"
+    },
+    {
+      "definition_id": "d8",
+      "semantic_class": "relation_predicate",
+      "raw_label": "elicited the operator's statement that he had no supervisor",
+      "definition": "The narrator's request to speak to a supervisor prompts the operator to say that he has no supervisor. Direction is from the request event to this specific reply event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "I asked to speak to his supervisor; he said he had no supervisor."
+      ],
+      "near_miss_distinctions": [
+        "Distinct from a request that elicits provision of a supervisor's name."
+      ],
+      "evidence_context_ids": [
+        "edge:fce0348c3fbf5fc88b74c3b52c76dc07"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::elicited the operator's statement that he had no supervisor::Event>Event"
+    },
+    {
+      "definition_id": "d9",
+      "semantic_class": "relation_predicate",
+      "raw_label": "elicited the person's defensive reaction",
+      "definition": "Calling a person out is followed by that person's defensive reaction. The source is the calling-out event and the target is the reaction event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "As soon as I called the person out, they got very defensive"
+      ],
+      "near_miss_distinctions": [
+        "Describes an emotional reaction, not a verbal answer or information-providing response."
+      ],
+      "evidence_context_ids": [
+        "edge:29be72c18df75bbb864180f677e3ac20"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::elicited the person's defensive reaction::Event>Event"
+    },
+    {
+      "definition_id": "d10",
+      "semantic_class": "relation_predicate",
+      "raw_label": "elicited the phone respondent's account",
+      "definition": "Calling a number on a card is followed by the phone respondent giving an account, here concerning travel to Alabama and KFC work. Direction is from the call event to the account event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "I called the number from the card ... and they told me"
+      ],
+      "near_miss_distinctions": [
+        "More specific than a generic response relation; it concerns an account given by a phone respondent."
+      ],
+      "evidence_context_ids": [
+        "edge:fd9465625e7854ecb0997eaab45c1c7e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::elicited the phone respondent's account::Event>Event"
+    },
+    {
+      "definition_id": "d11",
+      "semantic_class": "relation_predicate",
+      "raw_label": "elicited the police assessment",
+      "definition": "Reporting a matter to police prompts their assessment that it is a common scam. The source is the report event and the target is the police assessment event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "When I report this to Police, they told me it a common scam"
+      ],
+      "near_miss_distinctions": [
+        "The target is an assessment, rather than an instruction or simple acknowledgment."
+      ],
+      "evidence_context_ids": [
+        "edge:d7fe15bfa0025d879a9fef7e22084b5c"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::elicited the police assessment::Event>Event"
+    },
+    {
+      "definition_id": "d12",
+      "semantic_class": "relation_predicate",
+      "raw_label": "elicited the postal service's instruction",
+      "definition": "An email to the postal service is followed by an instruction from that service. Direction runs from the email event to the instruction event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "I emailed the postal service and they told me"
+      ],
+      "near_miss_distinctions": [
+        "The evidence establishes an instruction-like reply but does not specify its content; do not infer a particular procedure."
+      ],
+      "evidence_context_ids": [
+        "edge:36349fe4d6b85ae8bf14f83dbb8358a7"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::elicited the postal service's instruction::Event>Event"
+    },
+    {
+      "definition_id": "d13",
+      "semantic_class": "relation_predicate",
+      "raw_label": "elicited the reported statement",
+      "definition": "A conversation with Citibank is associated with Citibank making a statement about collections and the narrator's Social Security number. Direction is from the conversation event to the reported-statement event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "I spoke with Citibank; Citibank said they did not have my social security number associated with any collections."
+      ],
+      "near_miss_distinctions": [
+        "A general reported statement, without a narrower speech-act type asserted by the label."
+      ],
+      "evidence_context_ids": [
+        "edge:34a1f511e9475d62915d47bde45eef3c"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::elicited the reported statement::Event>Event"
+    },
+    {
+      "definition_id": "d14",
+      "semantic_class": "relation_predicate",
+      "raw_label": "elicited the son's confirmation",
+      "definition": "Calling the narrator's son prompts a confirmation that the grandson is fine. Direction is from the call event to the son's confirmation event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "I called my son and confirmed nothing was wrong with my grandson."
+      ],
+      "near_miss_distinctions": [
+        "The target confirms a state of affairs; it is more specific than a generic response."
+      ],
+      "evidence_context_ids": [
+        "edge:17f566bb14205b32a4bcbf095c49b6c7"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::elicited the son's confirmation::Event>Event"
+    },
+    {
+      "definition_id": "d15",
+      "semantic_class": "relation_predicate",
+      "raw_label": "elicited verification",
+      "definition": "A call to a number is followed by verification from the contacted party. Direction is from the call event to the verification event; the verified matter is unspecified in the evidence.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "I called the number, and they verified."
+      ],
+      "near_miss_distinctions": [
+        "Do not infer what was verified or equate verification with a particular answer."
+      ],
+      "evidence_context_ids": [
+        "edge:d23a7d669c2e5755bd1d68057fd063bf"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::elicited verification::Event>Event"
+    },
+    {
+      "definition_id": "d16",
+      "semantic_class": "relation_predicate",
+      "raw_label": "elicited_bot_answer",
+      "definition": "A question to an online bot prompts its answer about when a tracking confirmation email will arrive. Direction is from the question event to the bot-answer event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "I asked her when I am going to receive a confirmation email with a tracking number, and she said 3-8 weeks."
+      ],
+      "near_miss_distinctions": [
+        "Specific to an answer from a bot; distinct from the bot directing the user elsewhere."
+      ],
+      "evidence_context_ids": [
+        "edge:dad819df1a6b5b83a0e0ecfee59e252a"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::elicited_bot_answer::Event>Event"
+    },
+    {
+      "definition_id": "d17",
+      "semantic_class": "relation_predicate",
+      "raw_label": "elicited_bot_direction",
+      "definition": "Messaging an online bot is followed by the bot directing the user to a support email. Direction is from the message event to the bot's direction event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "I messaged their online bot and she directed to their support email."
+      ],
+      "near_miss_distinctions": [
+        "The target redirects the user rather than answering the underlying inquiry."
+      ],
+      "evidence_context_ids": [
+        "edge:264c68d39f545efab8e6c309e30f3eeb"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::elicited_bot_direction::Event>Event"
+    },
+    {
+      "definition_id": "d18",
+      "semantic_class": "relation_predicate",
+      "raw_label": "elicited_email_response",
+      "definition": "A company contacting the narrator by email is followed by the narrator's response. Direction is from the incoming-contact event to the response event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "After they contacted me via email, I responded."
+      ],
+      "near_miss_distinctions": [
+        "The response is made by the narrator, unlike labels where the contacted party responds."
+      ],
+      "evidence_context_ids": [
+        "edge:7130766600e652f6aa7d3dfa419b1905"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::elicited_email_response::Event>Event"
+    },
+    {
+      "definition_id": "d19",
+      "semantic_class": "relation_predicate",
+      "raw_label": "elicited_no_response",
+      "definition": "The narrator's emails to a seller are reported to receive no response. Direction is from the email event to the absence-of-response outcome; this describes nonresponse rather than a reply event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "when I email them, there is no response"
+      ],
+      "near_miss_distinctions": [
+        "Unlike response relations, the target is an explicitly reported lack of response."
+      ],
+      "evidence_context_ids": [
+        "edge:0448198900d757cb862769957efb58fd"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::elicited_no_response::Event>Event"
+    },
+    {
+      "definition_id": "d20",
+      "semantic_class": "relation_predicate",
+      "raw_label": "elicited_response",
+      "definition": "An event prompts or is answered by a response event. The instances include a narrator saying they could not afford a quoted repair and a company replying after being told stores were closed; the label does not specify a single responder or response type.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "after I said I couldn't afford it",
+        "I told them that all the stores were closed so they said that's fine"
+      ],
+      "near_miss_distinctions": [
+        "Broader than labels naming a specific speaker, medium, or response content; does not necessarily mean the target is a verbal reply."
+      ],
+      "evidence_context_ids": [
+        "edge:ca17143f174c50e68f9e4b17d0980f35",
+        "edge:3946edda3349550c95ee48bdba6900db"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::elicited_response::Event>Event"
+    },
+    {
+      "definition_id": "d21",
+      "semantic_class": "relation_predicate",
+      "raw_label": "elicited_support_insistence",
+      "definition": "The narrator reaching out to support is followed by the support team's insistence that an order was delivered. Direction is from the outreach event to the insistence event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "When I reached out to them, they insisted it had been delivered"
+      ],
+      "near_miss_distinctions": [
+        "The target is specifically an insistence, not a neutral response or confirmation."
+      ],
+      "evidence_context_ids": [
+        "edge:ddc5451b10155c29aeccc146058677ab"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::elicited_support_insistence::Event>Event"
+    },
+    {
+      "definition_id": "d22",
+      "semantic_class": "relation_predicate",
+      "raw_label": "elicited_unwillingness",
+      "definition": "A request for personal information is followed by the narrator expressing unwillingness to provide it. Direction is from the request event to the unwillingness event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "He asked me for my name & birth date but I didn't want to give any information."
+      ],
+      "near_miss_distinctions": [
+        "The target is unwillingness, not necessarily a spoken refusal or an action of withholding."
+      ],
+      "evidence_context_ids": [
+        "edge:1c9712b452f850628cffc3470ba39798"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::elicited_unwillingness::Event>Event"
+    },
+    {
+      "definition_id": "d23",
+      "semantic_class": "relation_predicate",
+      "raw_label": "elicits a hang-up response",
+      "definition": "A request to be removed from a mailing list elicits the senders' quickly hanging up. Direction runs from the removal request to the hang-up event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "they hang up real fast when I tell them to take me off the mailing list"
+      ],
+      "near_miss_distinctions": [
+        "The response is termination of the call, not a spoken answer."
+      ],
+      "evidence_context_ids": [
+        "edge:d4a98d811fba5ccab1eb1dc0fadf8b0a"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::elicits a hang-up response::Event>Event"
+    },
+    {
+      "definition_id": "d24",
+      "semantic_class": "relation_predicate",
+      "raw_label": "elicits a question about FDDG",
+      "definition": "An event asking whether someone has heard of FDDG is followed by that person asking what FDDG is. Direction is from the first question to the subsequent question it prompts.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "did you also heard about the FDDG? / No what is that ?"
+      ],
+      "near_miss_distinctions": [
+        "The target is a follow-up question, not an answer or simple acknowledgment."
+      ],
+      "evidence_context_ids": [
+        "edge:45053231a52250a4ba8e7104fa37d752"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::elicits a question about FDDG::Event>Event"
+    },
+    {
+      "definition_id": "d25",
+      "semantic_class": "relation_predicate",
+      "raw_label": "elicits a response from",
+      "definition": "An attempt by a customer group to contact ITResources and report problems is followed by a response from ITResources. Direction is from the contact/report event to the responding event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "When we tried to contact the ItResources back, they just didn’t seem to care and said"
+      ],
+      "near_miss_distinctions": [
+        "Identifies the responding party through the label, but does not specify the response content."
+      ],
+      "evidence_context_ids": [
+        "edge:eecd42bda3a95c6d8a4a73618b4b4c11"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::elicits a response from::Event>Event"
+    },
+    {
+      "definition_id": "d26",
+      "semantic_class": "relation_predicate",
+      "raw_label": "elicits a response to the refund request",
+      "definition": "A request for a refund prompts a statement from the sellers. Direction is from the refund-request event to the seller response event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "When you ask for a refund of the money they say"
+      ],
+      "near_miss_distinctions": [
+        "Narrower than a general response relation because the initiating event is specifically a refund request."
+      ],
+      "evidence_context_ids": [
+        "edge:ddfb826b51e15bdeb00a3ff42b09ec69"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::elicits a response to the refund request::Event>Event"
+    },
+    {
+      "definition_id": "d27",
+      "semantic_class": "relation_predicate",
+      "raw_label": "elicits admission",
+      "definition": "Pointed questioning prompts a second representative to admit something. Direction is from the questioning event to the admission event; the admitted matter is not specified here.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "finally admitted under pointed questioning"
+      ],
+      "near_miss_distinctions": [
+        "The target is an admission, not merely a response; the evidence does not establish the admission's content."
+      ],
+      "evidence_context_ids": [
+        "edge:abad679ca78e5a2aadf35d1a4ce3e86e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::elicits admission::Event>Event"
+    },
+    {
+      "definition_id": "d28",
+      "semantic_class": "relation_predicate",
+      "raw_label": "elicits automated reply",
+      "definition": "Each email sent by a customer is followed by an automated email reply. Direction runs from the sent email event to the automated-reply event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "every email you send them you get an automated email back"
+      ],
+      "near_miss_distinctions": [
+        "Specifies an automated reply, not a substantive human response."
+      ],
+      "evidence_context_ids": [
+        "edge:3c8f2df3380753b58359cf6ca414d04b"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::elicits automated reply::Event>Event"
+    },
+    {
+      "definition_id": "d29",
+      "semantic_class": "relation_predicate",
+      "raw_label": "elicits denial response",
+      "definition": "A caller's question or assertions prompt the narrator to deny them. Direction is from the caller's question/assertion event to the narrator's denial event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "asked if I ever lived at the address they gave me! When I said no"
+      ],
+      "near_miss_distinctions": [
+        "The response is specifically a denial, not a general answer."
+      ],
+      "evidence_context_ids": [
+        "edge:c0c58d2bfb4c5cecb7451bc03dc371d8"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::elicits denial response::Event>Event"
+    },
+    {
+      "definition_id": "d30",
+      "semantic_class": "relation_predicate",
+      "raw_label": "elicits disconnect notice",
+      "definition": "An attempt to contact a seller by phone is associated with receiving a disconnect notice. Direction runs from the phone-contact attempt to the notice outcome.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Tried contacting them with the phone number listed on their website and got a disconnect notice."
+      ],
+      "near_miss_distinctions": [
+        "The target is a notice about a disconnected number, not a response from the seller."
+      ],
+      "evidence_context_ids": [
+        "edge:8d0f724dc3755f2ead6b629962a9c615"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::elicits disconnect notice::Event>Event"
+    },
+    {
+      "definition_id": "d31",
+      "semantic_class": "relation_predicate",
+      "raw_label": "elicits further payment request",
+      "definition": "A complaint is followed by providers requesting an additional payment for encryption. Direction is from the complaint event to the further-payment-request event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "When I complained they needed another $250 to encrypt some kind of information"
+      ],
+      "near_miss_distinctions": [
+        "Specifically concerns a further payment request after a complaint; it does not assert that payment occurred."
+      ],
+      "evidence_context_ids": [
+        "edge:8c8b5179f05b500a9354e522ca6746af"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::elicits further payment request::Event>Event"
+    },
+    {
+      "definition_id": "d32",
+      "semantic_class": "relation_predicate",
+      "raw_label": "elicits narrator's stated intention to attend",
+      "definition": "A demand prompts the narrator to state an intention to attend at a specified time. Direction is from the demand event to the stated-intention event; it does not assert that attendance later occurred.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "I need to be at work tomorrow between 1-5; ok fine I'll be there"
+      ],
+      "near_miss_distinctions": [
+        "A stated intention is not evidence of completed attendance."
+      ],
+      "evidence_context_ids": [
+        "edge:ba313a5fcc03561db52735aec0d1ee45"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::elicits narrator's stated intention to attend::Event>Event"
+    },
+    {
+      "definition_id": "d33",
+      "semantic_class": "relation_predicate",
+      "raw_label": "elicits no response",
+      "definition": "Emails about a policy-related matter are reported to receive no response. Direction is from the email event to the explicitly absent response outcome.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "when you email them in regards to it they don't respond"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a response relation, this label denotes nonresponse; it is distinct in wording and context from elicited_no_response."
+      ],
+      "evidence_context_ids": [
+        "edge:3ff39adf60f45c76a60dabbb7a62e6ad"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::elicits no response::Event>Event"
+    },
+    {
+      "definition_id": "d34",
+      "semantic_class": "relation_predicate",
+      "raw_label": "elicits phone company response",
+      "definition": "A callback attempt is associated with a response from the narrator's phone company. Direction is from the attempt to the phone-company response; the response content is unspecified.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "I tried to call the number back and the response from my phone company was"
+      ],
+      "near_miss_distinctions": [
+        "The responder is specifically the phone company, not the party originally called."
+      ],
+      "evidence_context_ids": [
+        "edge:64536942b7665f9bb5229867cbfa3fe8"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::elicits phone company response::Event>Event"
+    },
+    {
+      "definition_id": "d35",
+      "semantic_class": "relation_predicate",
+      "raw_label": "elicits receptionist's company identification",
+      "definition": "Calling back prompts a receptionist to identify the company. Direction is from the callback event to the receptionist's identification event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "I called back and receptionist said the company is Offices of Regional."
+      ],
+      "near_miss_distinctions": [
+        "Specifically an identification supplied by a receptionist, rather than any company-name answer."
+      ],
+      "evidence_context_ids": [
+        "edge:a952b079c7b95827aaaa11efd9ca2b51"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::elicits receptionist's company identification::Event>Event"
+    },
+    {
+      "definition_id": "d36",
+      "semantic_class": "relation_predicate",
+      "raw_label": "elicits response",
+      "definition": "An event prompts or is associated with a response event. The examples vary: a call is followed by an aunt informing the narrator, and a request for a $200 card purchase is followed by the narrator saying they could provide $100. The label does not fix who responds or whether the response is verbal, informational, or transactional.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "I called my Aunt and she informed me",
+        "I did not have the $200.00 so I told them I could come up with a $100.00."
+      ],
+      "near_miss_distinctions": [
+        "Broader and less specified than labels identifying a particular responder or response type."
+      ],
+      "evidence_context_ids": [
+        "edge:82b9cefb55695a28a124d9f26c1fbd0f",
+        "edge:0f2ca4660c0f50ebb60ba0ef184118d6"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::elicits response::Event>Event"
+    },
+    {
+      "definition_id": "d37",
+      "semantic_class": "relation_predicate",
+      "raw_label": "elicits subsequent question about",
+      "definition": "A company's communication that a down payment is required is followed by the customer asking whether a credit card can be run for a larger amount. Direction is from the requirement communication to the subsequent question.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "We did inform the customer that we required a 30% down; He then asked us if we could run a credit card for a larger amount."
+      ],
+      "near_miss_distinctions": [
+        "The target is a subsequent question, not a response that directly answers the initiating communication."
+      ],
+      "evidence_context_ids": [
+        "edge:f976a38e4ecc5a2fa212ee7bf5230e53"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::elicits subsequent question about::Event>Event"
+    },
+    {
+      "definition_id": "d38",
+      "semantic_class": "relation_predicate",
+      "raw_label": "elicits the call termination",
+      "definition": "An inquiry about the purpose of a call is followed by the other party hanging up. Direction is from the inquiry event to the call-termination event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "When I started to inquire the purpose, she hung up on me"
+      ],
+      "near_miss_distinctions": [
+        "The target is termination by hanging up, not a spoken reply."
+      ],
+      "evidence_context_ids": [
+        "edge:95465c5fbb6e58d9b1b20645f4fa98d9"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::elicits the call termination::Event>Event"
+    },
+    {
+      "definition_id": "d39",
+      "semantic_class": "relation_predicate",
+      "raw_label": "elicits the caller's callback claim",
+      "definition": "A recipient's callback is associated with the caller conveying a claim that a bench warrant has been cancelled while fees remain. Direction is from the callback event to the claim event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "when you call back (574)200-0135 that the bench warrant has been cancelled but the fees remains"
+      ],
+      "near_miss_distinctions": [
+        "The target is a claim conveyed during a callback; the label does not establish the claim's truth."
+      ],
+      "evidence_context_ids": [
+        "edge:d09f48d7eb8d57728e9142fa4a3b14e6"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::elicits the caller's callback claim::Event>Event"
+    },
+    {
+      "definition_id": "d40",
+      "semantic_class": "relation_predicate",
+      "raw_label": "elicits the narrator's payment-method response",
+      "definition": "A caller's question about payment method prompts the narrator to reject the offered card methods and state a preference for PayPal. Direction is from the payment-method question to the narrator's response.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Then asked how I would like to pay. With a credit card or bank card. I said neither but would pay by PayPal"
+      ],
+      "near_miss_distinctions": [
+        "Specifies the narrator's payment-method response, rather than a generic answer."
+      ],
+      "evidence_context_ids": [
+        "edge:8ce69f35228f53d99eeb9dc1a7d2e8b2"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::elicits the narrator's payment-method response::Event>Event"
+    },
+    {
+      "definition_id": "d41",
+      "semantic_class": "relation_predicate",
+      "raw_label": "email address linked to merchant",
+      "definition": "A relation between an email-address entity and a merchant entity indicating that the address is linked to the merchant. Direction is from the email address (source) to the merchant (target); the evidence does not specify the nature of the linkage.",
+      "domain": [
+        "Entity"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "an email address linked to the merchant, sales@thecardthatneverends.com"
+      ],
+      "near_miss_distinctions": [
+        "This is an Entity-to-Entity linkage, not an email communication event or proof of ownership."
+      ],
+      "evidence_context_ids": [
+        "edge:c1f99275c976522dab843ea2d89a331b"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::email address linked to merchant::Entity>Entity"
+    },
+    {
+      "definition_id": "d42",
+      "semantic_class": "relation_predicate",
+      "raw_label": "email also concerned the $900 request",
+      "definition": "An email event is reported as concerning the same $900 request mentioned in speech. Direction is from the email event to the payment-request event it concerns; the exact email content is unspecified.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "I have to pay $900 by July 6th for PPI; They also sent me an email about the $900."
+      ],
+      "near_miss_distinctions": [
+        "Says the email concerns the request, not that it necessarily repeats or endorses the spoken request."
+      ],
+      "evidence_context_ids": [
+        "edge:0363354b18705b05b488c48ad18b1bd4"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::email also concerned the $900 request::Event>Event"
+    },
+    {
+      "definition_id": "d43",
+      "semantic_class": "relation_predicate",
+      "raw_label": "email body conveys claim",
+      "definition": "The body of an email conveys a claim. The instances concern a recently filed complaint and an investigation opened regarding the matter; direction is from the email-body communication event to the claim event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The body of the email says that a complaint was recently filed",
+        "It further says an investigation has been opened regarding this matter"
+      ],
+      "near_miss_distinctions": [
+        "Specifically attributes the claim to the email body; does not assert that the claim is true."
+      ],
+      "evidence_context_ids": [
+        "edge:99bdbe23fb0053139eed42b3a401cb13",
+        "edge:6d81059a51515ba4b0d4f7a12c78b311"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::email body conveys claim::Event>Event"
+    },
+    {
+      "definition_id": "d44",
+      "semantic_class": "relation_predicate",
+      "raw_label": "email communicated backlog claim",
+      "definition": "An email communicates the claim that all orders were backlogged. Direction is from the email event to the claim conveyed; the claim's truth is not established.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "I received an email stating that all orders were backlog"
+      ],
+      "near_miss_distinctions": [
+        "More specific than a general email-claim relation: the conveyed claim is about a backlog."
+      ],
+      "evidence_context_ids": [
+        "edge:f06ddf79a6d454bc93b1d7c40b8b4707"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::email communicated backlog claim::Event>Event"
+    },
+    {
+      "definition_id": "d45",
+      "semantic_class": "relation_predicate",
+      "raw_label": "email communicated claim that",
+      "definition": "One or more emails convey a claim, here that a tapestry was on the way. Direction is from the email communication event to the conveyed claim event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "I got emails from them; the tapestry was on the way"
+      ],
+      "near_miss_distinctions": [
+        "The label leaves the claim content open, unlike more specific labels naming a promise or other claim."
+      ],
+      "evidence_context_ids": [
+        "edge:8811a3ed290c53eab3fecf88b8dfccfa"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::email communicated claim that::Event>Event"
+    },
+    {
+      "definition_id": "d46",
+      "semantic_class": "relation_predicate",
+      "raw_label": "email communicated conditional legal-action threat",
+      "definition": "An email communicates a conditional statement that the recipient would be forced to take legal action if the described condition applied. Direction is from the email event to the threat/conditional legal-action statement; it does not assert legal action occurred.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "or I would be forced to take legal action"
+      ],
+      "near_miss_distinctions": [
+        "The target is a conditional threat or stated consequence, not a completed legal action."
+      ],
+      "evidence_context_ids": [
+        "edge:dbfd2879e9355df8bf0523cee5143938"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::email communicated conditional legal-action threat::Event>Event"
+    },
+    {
+      "definition_id": "d47",
+      "semantic_class": "relation_predicate",
+      "raw_label": "email communicated promise of",
+      "definition": "Emails convey a promise, in the observed instance a promise that the seller will deliver the product. Direction is from the email event to the promise event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "emails from them confirming that they will deliver"
+      ],
+      "near_miss_distinctions": [
+        "Specifies a promise communicated by email; it does not establish that the promised delivery occurred."
+      ],
+      "evidence_context_ids": [
+        "edge:5c16838d0ee35112a02417d8b3c908e6"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::email communicated promise of::Event>Event"
+    },
+    {
+      "definition_id": "d48",
+      "semantic_class": "relation_predicate",
+      "raw_label": "email communicated promise",
+      "definition": "An email communicates a promise. The instance concerns a promise of a large payment for a simple task; direction is from the email event to the promise event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "I received the first email promising a large payment for a simple task"
+      ],
+      "near_miss_distinctions": [
+        "The promised outcome is not established as fulfilled."
+      ],
+      "evidence_context_ids": [
+        "edge:bda49c982b7050c9bcfd7c2af5d2f4c2"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::email communicated promise::Event>Event"
+    },
+    {
+      "definition_id": "d49",
+      "semantic_class": "relation_predicate",
+      "raw_label": "email communicated shipping promise",
+      "definition": "An email states that orders that are backlogged will be shipped shortly. Direction is from the email event to the shipping-promise event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "I received an email stating that all orders were backlog and would be shipped shortly"
+      ],
+      "near_miss_distinctions": [
+        "The target is a promise about future shipping, not evidence that shipment occurred."
+      ],
+      "evidence_context_ids": [
+        "edge:03270985aa98541a8bdcdce00b3d88c5"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::email communicated shipping promise::Event>Event"
+    },
+    {
+      "definition_id": "d50",
+      "semantic_class": "relation_predicate",
+      "raw_label": "email communicates equipment-purchasing explanation",
+      "definition": "An email conveys an explanation or claim about buying office equipment at a discount through an online store. Direction is from the email event to the explanation event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Starting from 2015 we buy office equipment with a 30% discount in our customer's online store only."
+      ],
+      "near_miss_distinctions": [
+        "The email's stated explanation is not independently verified by the relation."
+      ],
+      "evidence_context_ids": [
+        "edge:29dd4e0b77ac5642bce0ece542c7262e"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::email communicates equipment-purchasing explanation::Event>Event"
+    },
+    {
+      "definition_id": "d51",
+      "semantic_class": "relation_predicate",
+      "raw_label": "email communicates instruction",
+      "definition": "An email communicates an instruction to contact a web address for full details. Direction is from the email event to the instruction event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "For full details its says to contact the web address which I wrote above."
+      ],
+      "near_miss_distinctions": [
+        "The target is an instruction conveyed by email, not the act of contacting the address."
+      ],
+      "evidence_context_ids": [
+        "edge:94d811152e0b548d818e21c0adf2846d"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::email communicates instruction::Event>Event"
+    },
+    {
+      "definition_id": "d52",
+      "semantic_class": "relation_predicate",
+      "raw_label": "email communicates the claim that Jessica found the resume",
+      "definition": "An initial email conveys Jessica's claim that she found the recipient's resume on Indeed. Direction is from the email event to that claim event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "I received an email from Jessica Wilson: I found your resume on the INDEED.COM web site."
+      ],
+      "near_miss_distinctions": [
+        "Attributes the claim to the email; it does not establish that Jessica actually found the resume."
+      ],
+      "evidence_context_ids": [
+        "edge:2e5d8a98d68e510a9032dd113ce4092f"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::email communicates the claim that Jessica found the resume::Event>Event"
+    },
+    {
+      "definition_id": "d53",
+      "semantic_class": "relation_predicate",
+      "raw_label": "email communicates the claim that the recipient had signed up and welcomes them aboard",
+      "definition": "An email conveys the sender's claim that the recipient signed up for a survey project, along with a welcome. Direction is from the email event to the signup-claim/welcome content event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The email below gave the instructions. You recently signed up to participate in our survey project at Kroger store as a secret shopper."
+      ],
+      "near_miss_distinctions": [
+        "The relation describes email content, not whether the recipient actually signed up."
+      ],
+      "evidence_context_ids": [
+        "edge:2119df91fdae5ccd90d14b2bc338b0c1"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::email communicates the claim that the recipient had signed up and welcomes them aboard::Event>Event"
+    },
+    {
+      "definition_id": "d54",
+      "semantic_class": "relation_predicate",
+      "raw_label": "email communicates the job-opening claim",
+      "definition": "An initial email communicates a claim that positions are available. Direction is from the email event to the job-opening claim event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "I received an email from Jessica Wilson: At the moment we have two available positions for your choice:"
+      ],
+      "near_miss_distinctions": [
+        "The email states the availability; the relation does not verify that the positions exist."
+      ],
+      "evidence_context_ids": [
+        "edge:cbca75ca68965c5d999030e4199903d7"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::email communicates the job-opening claim::Event>Event"
+    },
+    {
+      "definition_id": "d55",
+      "semantic_class": "relation_predicate",
+      "raw_label": "email contact includes a deposit request",
+      "definition": "An email used to contact a client includes a request that the recipient take care of a deposit. Direction is from the email-contact event to the included deposit-request event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A client of ours was contacted via email; are asking the recipient to take care of the deposit"
+      ],
+      "near_miss_distinctions": [
+        "Describes content included in email contact, not the deposit being paid."
+      ],
+      "evidence_context_ids": [
+        "edge:8d7208bc9af3527aa165dc838fa292ff"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::email contact includes a deposit request::Event>Event"
+    },
+    {
+      "definition_id": "d56",
+      "semantic_class": "relation_predicate",
+      "raw_label": "email contact includes the email's invoice statement",
+      "definition": "An email used to contact a client includes a statement that an invoice is being sent for a deposit. Direction is from the email-contact event to the invoice statement event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A client of ours was contacted via email; The email states that they are sending an invoice for a deposit"
+      ],
+      "near_miss_distinctions": [
+        "The relation concerns an included statement, not issuance or payment of the invoice."
+      ],
+      "evidence_context_ids": [
+        "edge:e9e813dbcb3c523ab393e5293f4b1dbf"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::email contact includes the email's invoice statement::Event>Event"
+    },
+    {
+      "definition_id": "d57",
+      "semantic_class": "relation_predicate",
+      "raw_label": "email contains Brandy's question about interest",
+      "definition": "An email contains Brandy's question about whether the recipient is interested in working as an online services manager. Direction is from the email event to the question event contained in it.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "I got an email for a lady named Brandy. She asked if I was interested in working full rim or part time as an online services manager."
+      ],
+      "near_miss_distinctions": [
+        "Specifies a question embedded in email content; it does not assert acceptance of work."
+      ],
+      "evidence_context_ids": [
+        "edge:2cffff28fa74575e98ac511078551b8b"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::email contains Brandy's question about interest::Event>Event"
+    },
+    {
+      "definition_id": "d58",
+      "semantic_class": "relation_predicate",
+      "raw_label": "email contains complaint report",
+      "definition": "A received email contains a report that the company has had many complaints. Direction is from the email event to the complaint-report content event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "I received an E mail; E mail stated we have had many complaints regarding this company"
+      ],
+      "near_miss_distinctions": [
+        "The relation records the email's report, not the independent truth or number of complaints."
+      ],
+      "evidence_context_ids": [
+        "edge:b5a6ba0978fe5afe836c4da0ec15c5a8"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::email contains complaint report::Event>Event"
+    },
+    {
+      "definition_id": "d59",
+      "semantic_class": "relation_predicate",
+      "raw_label": "email contains conditional call instruction",
+      "definition": "A received email contains an instruction to call a number if money has not been returned. Direction is from the email event to the conditional instruction event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "I received an E mail; If you have not gotten money back please call this number. 518-417-2709."
+      ],
+      "near_miss_distinctions": [
+        "The target is a conditional instruction, not evidence that the recipient called."
+      ],
+      "evidence_context_ids": [
+        "edge:a8a7de3d88f65810b31ec6565010c34a"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::email contains conditional call instruction::Event>Event"
+    },
+    {
+      "definition_id": "d60",
+      "semantic_class": "relation_predicate",
+      "raw_label": "email contains instruction to apply",
+      "definition": "An email contains an instruction to choose a position on a website and click Apply. Direction is from the email event to the application instruction event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "I received an email from Jessica Wilson: Choose a position on our web site and click “Apply.”"
+      ],
+      "near_miss_distinctions": [
+        "The relation captures the instruction, not a completed application."
+      ],
+      "evidence_context_ids": [
+        "edge:dfa1ca5058fe5ab5b23eb510a6e9474e"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::email contains instruction to apply::Event>Event"
+    },
+    {
+      "definition_id": "d61",
+      "semantic_class": "relation_predicate",
+      "raw_label": "email contains payment notice",
+      "definition": "A received email contains a notice stating that a payment was made for the recipient's computer. Direction is from the email event to the payment-notice event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "I received an E mail; This is to inform you that you have made a payment for your computer."
+      ],
+      "near_miss_distinctions": [
+        "The relation records a notice's content, not whether a payment actually occurred."
+      ],
+      "evidence_context_ids": [
+        "edge:9d221022b150541193553eb41704aac5"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::email contains payment notice::Event>Event"
+    },
+    {
+      "definition_id": "d62",
+      "semantic_class": "relation_predicate",
+      "raw_label": "email contains repayment promise",
+      "definition": "An email from an acquaintance contains a promise to pay back after returning. Direction is from the email event to the repayment-promise event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Scam came as an email from an acquaintance. I'll pay back as soon as i am back."
+      ],
+      "near_miss_distinctions": [
+        "The relation does not assert that repayment occurred."
+      ],
+      "evidence_context_ids": [
+        "edge:a6667529ba6652788da72587004fdb4e"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::email contains repayment promise::Event>Event"
+    },
+    {
+      "definition_id": "d63",
+      "semantic_class": "relation_predicate",
+      "raw_label": "email contains request for a response",
+      "definition": "An email contains a request that the recipient say whether they can handle a favor. Direction is from the email event to the response-request event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Scam came as an email from an acquaintance. Kindly let me know if you can handle this."
+      ],
+      "near_miss_distinctions": [
+        "The target requests a reply; it is not itself the recipient's response."
+      ],
+      "evidence_context_ids": [
+        "edge:6c8a5a51ac8058abbb0d70b0acdce69d"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::email contains request for a response::Event>Event"
+    },
+    {
+      "definition_id": "d64",
+      "semantic_class": "relation_predicate",
+      "raw_label": "email contains the claim",
+      "definition": "A received email contains a claim. The instances include claims about hacking an ATM and specially programmed ATM cards; direction is from the email event to the contained claim event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Received email: Do you know you can hack into any ATM machine with a hacked ATM card??",
+        "We have specially programmed ATM cards for you."
+      ],
+      "near_miss_distinctions": [
+        "The label is broad as to claim content and does not endorse the claims as true."
+      ],
+      "evidence_context_ids": [
+        "edge:9e428db47bba5d92adab8c64ddbb5442",
+        "edge:05bf15cf1e0155c4949186d95420233e"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::email contains the claim::Event>Event"
+    },
+    {
+      "definition_id": "d65",
+      "semantic_class": "relation_predicate",
+      "raw_label": "email contains the gift-card request",
+      "definition": "An email contains a request for an iTunes gift card. Direction is from the email event to the gift-card-request event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Scam came as an email from an acquaintance. I need a favor from you. I need to get an iTunes gift card"
+      ],
+      "near_miss_distinctions": [
+        "The relation records a request in the email, not that a card was obtained or sent."
+      ],
+      "evidence_context_ids": [
+        "edge:e8dd8f696ac55f35becbdcdaaf3a4b86"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::email contains the gift-card request::Event>Event"
+    },
+    {
+      "definition_id": "d66",
+      "semantic_class": "relation_predicate",
+      "raw_label": "email contains the instruction",
+      "definition": "A received email contains an instruction not to click reply and instead to compose and send an email to a supplied address. Direction is from the email event to the instruction event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Received email: Do not clink reply, simply compose a mail and email us via: dg012629@gmail.com"
+      ],
+      "near_miss_distinctions": [
+        "The target is an instruction contained in the message; it is distinct from a separate request to contact the sender."
+      ],
+      "evidence_context_ids": [
+        "edge:1155b696ef5c5f60a6a0de4a950e2080"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::email contains the instruction::Event>Event"
+    },
+    {
+      "definition_id": "d67",
+      "semantic_class": "relation_predicate",
+      "raw_label": "email contains the request",
+      "definition": "A received email contains a request for the recipient to contact the sender at a supplied address. Direction is from the email event to the contact-request event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Received email: Email me now via: dg012629@gmail.com"
+      ],
+      "near_miss_distinctions": [
+        "The target is a request to contact the sender, not the distinct instruction about how to compose the message."
+      ],
+      "evidence_context_ids": [
+        "edge:29136d006ea35f4f9b3055be885dac20"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::email contains the request::Event>Event"
+    },
+    {
+      "definition_id": "d68",
+      "semantic_class": "relation_predicate",
+      "raw_label": "email conveyed invitation and offer",
+      "definition": "A received email conveys an invitation to participate in an Amazon survey and an offer of free skin-care products. Direction is from the email event to the invitation-and-offer content event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Received email to participate in Amazon survey for free skin care products"
+      ],
+      "near_miss_distinctions": [
+        "Records what the email conveyed, not whether participation or receipt of products occurred."
+      ],
+      "evidence_context_ids": [
+        "edge:6bd27b5eb2c05f598923c50244262c15"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::email conveyed invitation and offer::Event>Event"
+    },
+    {
+      "definition_id": "d69",
+      "semantic_class": "relation_predicate",
+      "raw_label": "email conveyed safety assertion",
+      "definition": "An email from a bank conveys an assertion that transactions were backed by PNC Bank and would be safe. Direction is from the email event to the safety assertion event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "I got an email from my bank. It stated that all transaction were backed by PNC Bank and every transaction would be safe."
+      ],
+      "near_miss_distinctions": [
+        "The relation captures an assertion, not a guarantee or verification that transactions were safe."
+      ],
+      "evidence_context_ids": [
+        "edge:672e9e16a4a859f29d5c1e82fc07053b"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::email conveyed safety assertion::Event>Event"
+    },
+    {
+      "definition_id": "d70",
+      "semantic_class": "relation_predicate",
+      "raw_label": "email conveyed the debt-zero statement",
+      "definition": "An email provided by another party contains a statement that the debt is at zero. Direction is from the email event to the debt-zero statement event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "they provided an email saying debt is at $0"
+      ],
+      "near_miss_distinctions": [
+        "The relation records the statement, not the independently established debt balance."
+      ],
+      "evidence_context_ids": [
+        "edge:2699b0ddaba25e0e88de2188837c291b"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::email conveyed the debt-zero statement::Event>Event"
+    },
+    {
+      "definition_id": "d71",
+      "semantic_class": "relation_predicate",
+      "raw_label": "email conveyed the offer",
+      "definition": "A received email conveys an offer of a free gift for completing a survey. Direction is from the email event to the offer event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "I received email from Amazon for a free gift for completing the survey"
+      ],
+      "near_miss_distinctions": [
+        "The target is an offer conveyed by email; it does not assert the gift was received."
+      ],
+      "evidence_context_ids": [
+        "edge:cf8dc130620c5efdac254830e845609c"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::email conveyed the offer::Event>Event"
+    },
+    {
+      "definition_id": "d72",
+      "semantic_class": "relation_predicate",
+      "raw_label": "email conveys claim",
+      "definition": "An email conveys a claim, here that Lily was from the UK and on work leave. Direction is from the email event to the claim event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "emailed me ... stating she was from the UK on a work leave"
+      ],
+      "near_miss_distinctions": [
+        "The relation attributes a claim to email content and does not validate it."
+      ],
+      "evidence_context_ids": [
+        "edge:be0f275a3ef65f43ae182b24ce4d8538"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::email conveys claim::Event>Event"
+    },
+    {
+      "definition_id": "d73",
+      "semantic_class": "relation_predicate",
+      "raw_label": "email conveys offer",
+      "definition": "An email conveys an offer to sublease the narrator's place. Direction is from the email event to the sublease-offer event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "emailed me ... and offered to sublease my place"
+      ],
+      "near_miss_distinctions": [
+        "Specific to the offer content; it does not assert that a sublease was made."
+      ],
+      "evidence_context_ids": [
+        "edge:1987d61d7d9f54cd8d5b8058c282f4af"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::email conveys offer::Event>Event"
+    },
+    {
+      "definition_id": "d74",
+      "semantic_class": "relation_predicate",
+      "raw_label": "email elicited immediate bounce",
+      "definition": "Sending an email to an address is followed immediately by receipt of a bounced-email notice. Direction is from the outgoing-email event to the bounce event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "I emailed the address; immediately received a bounced email"
+      ],
+      "near_miss_distinctions": [
+        "The target is an email-delivery failure notice, not a reply from the intended recipient."
+      ],
+      "evidence_context_ids": [
+        "edge:08f3775211af5af283fda82ed85e4fd8"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::email elicited immediate bounce::Event>Event"
+    }
+  ]
+}

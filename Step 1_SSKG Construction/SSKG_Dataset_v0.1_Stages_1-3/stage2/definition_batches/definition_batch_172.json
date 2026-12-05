@@ -1,0 +1,1271 @@
+{
+  "definitions": [
+    {
+      "definition_id": "semantic_role::charging_party::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "charging_party",
+      "definition": "Entity charged or billed in the event; the evidence includes a card being charged and a person being billed. The excerpts do not consistently identify whether the entity is the biller or the party charged, so this role is kept narrow to the charging transaction participant.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "credit card was charges",
+        "they charge them twice",
+        "they charged me",
+        "I was billed again"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from charging_system, which is associated with the mechanism or system used to charge."
+      ],
+      "evidence_context_ids": [
+        "edge:10ef0aa6acfc59f492500d06d23d1e5c",
+        "edge:b1154959ab985053b5d72d339690031b",
+        "edge:8648cbf5cdd6538f837864039b7ab9bb",
+        "edge:baedbebd9a8255edba404e2bcac2c0c2",
+        "edge:b837708e9fb55208895808b83909a9c5",
+        "edge:136ab59dfff958529f84de013eae3911",
+        "edge:cf9b466e6aa952ac9ba8d5a56609f5ca",
+        "edge:730a9850e750505b99f387d092c5ed13"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::charging_party::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::charging_system::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "charging_system",
+      "definition": "Entity associated with the mechanism or system through which the event charges someone, as in banners that instantly charge a user. The single excerpt does not establish a more specific system role.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "banners that instantly charge you"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from charging_party, which refers to a participant in the charging or billing transaction rather than its system."
+      ],
+      "evidence_context_ids": [
+        "edge:2e2ccbe4324354d3b30dca10d0fea64f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::charging_system::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::check discussed::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "check discussed",
+      "definition": "Check that is mentioned in connection with an event, here in the context of cashing it. The excerpt supports a general check-related participant, not a more specific transaction role.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "after I cash the check"
+      ],
+      "near_miss_distinctions": [
+        "Keep distinct from check_discussed; the supplied labels differ and their contexts should not be merged."
+      ],
+      "evidence_context_ids": [
+        "edge:6ef4af5c960b553fadc2d6a481b8c85f"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::check discussed::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::check::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "check",
+      "definition": "A check involved in or referred to during the event, including one being deposited, cashed, delivered, cleared, or described as stolen, fake, or likely to bounce. This broad label does not specify which check-related action or status applies.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "check for $3,720",
+        "deposit it into my own account",
+        "cash the check",
+        "deposit the check",
+        "UPS would deliver the check",
+        "its cleared",
+        "it was going to bounce",
+        "the check was stolen/fake"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from check_amount, check_bank, check_deliverer, and other labels that specify a particular check attribute, participant, or purpose."
+      ],
+      "evidence_context_ids": [
+        "edge:c11700d066f05dd8a5c46c9d8a77bcae",
+        "edge:fbe46566fa2454bc8883bf825d108484",
+        "edge:b74b0228111c57cc8c1e39e7de9bf5c9",
+        "edge:027472eaa48457b79b6ddafaa77f0cf0",
+        "edge:13a7552c1ef15fcbb3b3f46b91d978d2",
+        "edge:a74a3afac887570180f1d700b8287a3c",
+        "edge:fb3cf561fa955e99bbc8e70e716b70d3",
+        "edge:6c373630e01b570688a7c036f40748a1"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::check::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::check_amount::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "check_amount",
+      "definition": "Monetary amount associated with the check in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "in the amount of 2485.59"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from check, which identifies the check itself rather than its amount."
+      ],
+      "evidence_context_ids": [
+        "edge:dcc3b36fc3e35fcf8eed2675257c496e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::check_amount::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::check_bank::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "check_bank",
+      "definition": "Bank associated with the check in the event; the excerpt names Bank of America as the source.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "from Bank of America"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from check_deliverer, which is the entity delivering the check."
+      ],
+      "evidence_context_ids": [
+        "edge:140312ce08fd5599b97d7f0a7a3ac347"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::check_bank::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::check_deliverer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "check_deliverer",
+      "definition": "Entity that delivers the check in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "UPS would deliver the check"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from check_bank, which identifies a bank associated with the check rather than the delivery party."
+      ],
+      "evidence_context_ids": [
+        "edge:5442bcb6918e5db1ac339295891ec085"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::check_deliverer::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::check_described::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "check_described",
+      "definition": "The check being described or identified in the event; the excerpt gives a check number and names a bank.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Check 04358292 from JP Morgan Chase Bank."
+      ],
+      "near_miss_distinctions": [
+        "Broader descriptive association; unlike check_amount or check_bank, it does not isolate one attribute."
+      ],
+      "evidence_context_ids": [
+        "edge:0bdfeacd5cd95aed97b65645242c5c60"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::check_described::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::check_discussed::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "check_discussed",
+      "definition": "Check that is the subject of discussion in the event, including discussion of its value or whether it came from a valid account.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the check was going to be for more than the item",
+        "this check isn't even from a valid chase account"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from check, which is used broadly for a check involved in an action or status."
+      ],
+      "evidence_context_ids": [
+        "edge:0a36fcda2e6951ec98eebc39c6ef9d08",
+        "edge:dd5a0e7a692751d4af72fb047f277813"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::check_discussed::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::check_expected_to_bounce::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "check_expected_to_bounce",
+      "definition": "Check expected or predicted to be returned unpaid, expressed as bouncing.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the check would bounce"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from check, which can refer to any check-related action or status without specifically predicting a bounce."
+      ],
+      "evidence_context_ids": [
+        "edge:0faa637aa4a85475bd4e9a06cc2ae096"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::check_expected_to_bounce::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::check_recipient::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "check_recipient",
+      "definition": "Entity to whom the check is sent in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "They sent the check to me"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from check_deliverer, the entity that delivers the check."
+      ],
+      "evidence_context_ids": [
+        "edge:5a3468645b4755a2b88f660d7507e3c3"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::check_recipient::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::check_referred_to::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "check_referred_to",
+      "definition": "Check or check-related referent mentioned in the event, including a check number or a question about the check's placement. The examples do not establish a narrower shared role.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the check number on the check",
+        "why is the check put in USNA Class of 1974"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from check_discussed only insofar as this label is used for a check referred to in the supplied excerpts; the exact distinction is not clear."
+      ],
+      "evidence_context_ids": [
+        "edge:b24c5172184a57018145b39122318cf4",
+        "edge:625f50f273b25081824fdcb8b46b16cd"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::check_referred_to::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::check_routing_number::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "check_routing_number",
+      "definition": "Check-related routing-number information associated with the event. The evidence only says what is on the check and does not explicitly identify a routing number.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "what is on the check"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from check, which refers to the check itself; the specific routing-number interpretation is only weakly supported here."
+      ],
+      "evidence_context_ids": [
+        "edge:7731cee0bb1f5896a2b36366bf9779c7"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::check_routing_number::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::check_to_be_cashed::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "check_to_be_cashed",
+      "definition": "Check intended or involved in a cashing action in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "after cashing the check",
+        "so I could cash the check at my bank"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from check_to_be_used, which concerns a check intended for use more generally, including deposit or payment."
+      ],
+      "evidence_context_ids": [
+        "edge:c03c855b92995dd2be024044eed5779d",
+        "edge:ad0e6da6c4445ebeb3ae5b5eed91f393"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::check_to_be_cashed::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::check_to_be_used::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "check_to_be_used",
+      "definition": "Check intended to be used for a stated transaction or purpose, including deposit or payment of expenses.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "deposit the check",
+        "The purpose of this check is to enable you to pay for the taxes, insurance, shipping and handling on your winnings."
+      ],
+      "near_miss_distinctions": [
+        "Distinct from check_to_be_cashed, which specifically concerns cashing the check."
+      ],
+      "evidence_context_ids": [
+        "edge:7beb9f7982605cd68c71e2809bae38d3",
+        "edge:5662975c41a45e1b846c6948ffc3b5c0"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::check_to_be_used::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::check_under_inquiry::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "check_under_inquiry",
+      "definition": "Check being investigated or queried in the event; the excerpt identifies it as a cashier's check but does not show the inquiry itself.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the cashiers check"
+      ],
+      "near_miss_distinctions": [
+        "Broader than a specific check action or attribute; the evidence does not establish what aspect is under inquiry."
+      ],
+      "evidence_context_ids": [
+        "edge:38c66c834c745ac6a991ec0627640443"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::check_under_inquiry::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::checked_review::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "checked_review",
+      "definition": "Review associated with the checking event; evidence connects it to a review the speaker posted, but does not clarify whether the review was checked or otherwise involved.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "to the review I posted"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from checker, which identifies the entity performing a check."
+      ],
+      "evidence_context_ids": [
+        "edge:9248b6e0de6b535faa1f9c9f9041d9e9"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::checked_review::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::checker::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "checker",
+      "definition": "Entity performing the checking activity. Examples mention checking without clearly naming the actor, so the role is interpreted as the checker participant only tentatively.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I checked",
+        "i checked online",
+        "after checking online I realize"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from checked_review, which concerns a review associated with checking rather than the checker."
+      ],
+      "evidence_context_ids": [
+        "edge:01b1a6d916555bdcbd53bfeab22a40e0",
+        "edge:825b5e0df90253c5a64c35d8c0a92557",
+        "edge:88da335c18de5603947cad85052cc6ab"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::checker::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::checkout_system::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "checkout_system",
+      "definition": "Checkout system or checkout process associated with the event. The excerpts mention proceeding to checkout and trying again but do not identify a specific system entity.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I proceeded to the check out",
+        "I tried once more."
+      ],
+      "near_miss_distinctions": [
+        "The label suggests a system, but the supplied evidence could refer to a checkout process or interface; no narrower interpretation is supported."
+      ],
+      "evidence_context_ids": [
+        "edge:ee104ec348e55c6da73eaa2017c77e54",
+        "edge:951df5ed1eb253958a4d297ab6090602"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::checkout_system::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::checks::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "checks",
+      "definition": "Checks associated with the event; the excerpt refers to a post date and five checks, without specifying a more detailed role.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "post date 5 checks"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from check, which is singular and is used for a particular check involved in an action or description."
+      ],
+      "evidence_context_ids": [
+        "edge:9f038bae710e5ee7a867829851e77673"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::checks::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::child::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "child",
+      "definition": "Child of a person involved in the event; the excerpt states that the person has a daughter of a given age.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "has 1 daughter age 12"
+      ],
+      "near_miss_distinctions": [
+        "This is a family relationship participant, not necessarily an actor in the event."
+      ],
+      "evidence_context_ids": [
+        "edge:7c7073f2d659548f9ca0e9d997d0dc90"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::child::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::choice_option::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "choice_option",
+      "definition": "Option available or selected among alternatives in the event; the examples name Visa and MasterCard as options.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "my Visa",
+        "or MasterCard"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from chooser, the entity making the choice."
+      ],
+      "evidence_context_ids": [
+        "edge:6168fc767b31558c9b3c3f0f7476d20e",
+        "edge:2c095fc395375b13b2d240e2b46bbf7a"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::choice_option::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::chooser::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "chooser",
+      "definition": "Entity that makes a choice in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "we chose the one we wanted"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from choice_option and chosen puppy, which refer to an option or selected item rather than the selecting participant."
+      ],
+      "evidence_context_ids": [
+        "edge:8cac3ded826c56968e546d2b2bf2dcd1"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::chooser::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::chosen puppy::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "chosen puppy",
+      "definition": "Puppy selected in the choice event, represented in the excerpt as the one the chooser wanted. The excerpt does not explicitly name the selected entity as a puppy, so that specificity comes from the raw label.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the one we wanted"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from chooser, which is the entity making the choice."
+      ],
+      "evidence_context_ids": [
+        "edge:8bff3d7bd6f056b3955cf06b6d620890"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::chosen puppy::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::circumstance::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "circumstance",
+      "definition": "Circumstance or situational condition associated with the event; the excerpt gives a divorce as a reason or context.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "due to a divorce"
+      ],
+      "near_miss_distinctions": [
+        "The evidence does not establish whether the circumstance is a cause, background condition, or other context."
+      ],
+      "evidence_context_ids": [
+        "edge:e0f5649b317f5f93af5f6f698eb4a0e3"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::circumstance::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::cited_authority::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "cited_authority",
+      "definition": "Authority invoked or cited in the event, including a law or government source presented as the basis for a requirement.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "it was anew law from USA",
+        "Section 326 of the USA Patriot Act requires"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from cited_law when the evidence merely identifies a general authority or source rather than specifically a law; the examples overlap in legal reference."
+      ],
+      "evidence_context_ids": [
+        "edge:1b3c38b70ca758f4b888b2c7d8c61aa6",
+        "edge:c4fb40d6a5b652b0a9e7f07cc09b0bcb"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::cited_authority::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::cited_demand_source::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "cited_demand_source",
+      "definition": "Source of a demand cited in connection with the event; the excerpt identifies the public as the source.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "demand from the public"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from cited_authority, which is an authority invoked as a basis, rather than the source of a demand."
+      ],
+      "evidence_context_ids": [
+        "edge:e111279304615d0bb52f7454142a30f7"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::cited_demand_source::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::cited_law::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "cited_law",
+      "definition": "Law cited in connection with the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Business Practices and Consumer Protection Act",
+        "Bankruptcy and insolvency Act"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from cited_rules, which refers to rules and regulations, and from cited_authority, which may be broader than a law."
+      ],
+      "evidence_context_ids": [
+        "edge:89dac03c35c4505a8522e5d17e978c58",
+        "edge:6e9d8a31009957658888ce31b4b2612e"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::cited_law::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::cited_lender::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "cited_lender",
+      "definition": "Lender cited or mentioned in connection with the event; the excerpt describes a loan as involving a third-party lender.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "because the loan was a 3rd party lender"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from cited_authority or cited_law, which are cited bases or rules rather than a lender."
+      ],
+      "evidence_context_ids": [
+        "edge:4bd176ea60655e35a01e5a96dc5af52d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::cited_lender::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::cited_rules::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "cited_rules",
+      "definition": "Rules or regulations cited as relevant to the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "because of new SPCA rules and regulations"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from cited_law, which specifically identifies a law or act."
+      ],
+      "evidence_context_ids": [
+        "edge:5a0fd01dcd785ef89f630a533e70db81"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::cited_rules::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::cited_stores::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "cited_stores",
+      "definition": "Stores mentioned as the setting or reference point in the event; the excerpt refers to shopping at department stores.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "when she shopped at certain department stores"
+      ],
+      "near_miss_distinctions": [
+        "The excerpt does not establish whether the stores are specifically cited as evidence, locations, or transaction parties."
+      ],
+      "evidence_context_ids": [
+        "edge:457a33217d035b7892abcc54a9156d46"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::cited_stores::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::claim_about::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "claim_about",
+      "definition": "Subject matter or proposition addressed by a claim in the event. Examples include assertions about duct cleaning, a fire condition, website information, and billing; the label is broad and does not indicate whether a statement is true.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "They confirmed the ducts had not been cleaned",
+        "the outside portion of the duct was a real ”mess”",
+        "it would be here by then on their website",
+        "I had a very “difficult” vent acces and therefore a hazardous fire condition",
+        "the inside and outside of the ducts were cleaned",
+        "THIS IS NOT A BILL",
+        "they were not clean"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from claim_content insofar as claim_about identifies the subject matter, while claim_content captures what is asserted; the supplied examples may overlap."
+      ],
+      "evidence_context_ids": [
+        "edge:bc41f18c141b50c2a77f0ec63bff29ad",
+        "edge:33d3a2d933b45e979590a5cc003becbe",
+        "edge:5ef1d8bac20d5dbf89459c0224820e80",
+        "edge:dbab2a5fd52156fb87557178d502e889",
+        "edge:9d3f723040c252339c87e97f247a6f3b",
+        "edge:93954b19992d54849567d0c4347376f4",
+        "edge:4a1ddd1a9aca52179a7f1a4515417411"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::claim_about::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::claim_believed_legitimate::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "claim_believed_legitimate",
+      "definition": "Claim regarded or described as legitimate in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "it was a legitmate claim"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from claim_about, which identifies subject matter without indicating the claim's perceived legitimacy."
+      ],
+      "evidence_context_ids": [
+        "edge:2e594ac64ed05f309628182fe1afbc9a"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::claim_believed_legitimate::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::claim_concerning::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "claim_concerning",
+      "definition": "Entity or subject matter that a claim concerns; the excerpt points to contact information for Toyota but does not make the relation explicit.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "with any contact information for Toyota"
+      ],
+      "near_miss_distinctions": [
+        "Overlaps with claim_about; the supplied evidence is too fragmentary to distinguish the exact scope."
+      ],
+      "evidence_context_ids": [
+        "edge:9b998fbc76b05aa59f4bc8e5a22da0c1"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::claim_concerning::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::claim_concerns_debt::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "claim_concerns_debt",
+      "definition": "Debt that is the subject of a claim, as in a statement about the debt balance being zero.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "saying debt is at $0"
+      ],
+      "near_miss_distinctions": [
+        "More specific than claim_about: the subject is specifically a debt."
+      ],
+      "evidence_context_ids": [
+        "edge:e437948d1a0a5cbe83ff33904bd1d5f5"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::claim_concerns_debt::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::claim_content::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "claim_content",
+      "definition": "Content asserted or conveyed as part of a claim, including claims that products were hacked, a buyer was preapproved, or enforcement action was filed.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "saying her Apple products had been hacked",
+        "They had a preapproved customer to buy my truck.",
+        "a legal enforcement action filed on your  social security number"
+      ],
+      "near_miss_distinctions": [
+        "Distinct in emphasis from claim_about, which identifies what the claim concerns; the examples show possible overlap."
+      ],
+      "evidence_context_ids": [
+        "edge:fe6dbf701f4e59c197012918928ef63a",
+        "edge:2789f8f8ff2f51c795a91166995f2511",
+        "edge:d8fa9879139e55dd81021b0a1ec30ffe"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::claim_content::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::claim_context::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "claim_context",
+      "definition": "Contextual circumstance associated with a claim being decided, here its decision in the speaker's favor and the time of that decision.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the last day of the claim being decided in my favor",
+        "the claim being decided in my favor"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from claim_content, which is what the claim asserts, rather than circumstances surrounding its decision."
+      ],
+      "evidence_context_ids": [
+        "edge:99f4be8575025880a4e0283690196366",
+        "edge:db4d770a4e365f65bd7dbbb494daaf5b"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::claim_context::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::claim_handler::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "claim_handler",
+      "definition": "Entity handling or administering the claim; the excerpt identifies the speaker's bank, Chase, but does not explicitly state its handling function.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "my bank (Chase)"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from claim_recipient, which is the entity receiving a claim or communication; the evidence here only weakly supports the handler interpretation."
+      ],
+      "evidence_context_ids": [
+        "edge:5c5297553d275e6099bfd7a381861f45"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::claim_handler::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::claim_made_by::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "claim_made_by",
+      "definition": "Entity that makes or communicates the claim. The excerpt only mentions that the speaker received a call, leaving the claimant identity unclear.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I got a call"
+      ],
+      "near_miss_distinctions": [
+        "Related to claimant, but the supplied phrase does not identify who made the claim."
+      ],
+      "evidence_context_ids": [
+        "edge:7c8a82b9e0b1538c893e430abc649058"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::claim_made_by::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::claim_maker::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "claim_maker",
+      "definition": "Entity that makes a claim. The excerpt is an isolated statement about a position needing to be filled and does not clearly evidence a claim-making participant.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "This position needs to be filled AS SOON AS POSSIBLE"
+      ],
+      "near_miss_distinctions": [
+        "Do not conflate with claimant without clearer evidence that the entity is making a claim."
+      ],
+      "evidence_context_ids": [
+        "edge:a491467e6a415189bccab9ad8374a924"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::claim_maker::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::claim_number::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "claim_number",
+      "definition": "Identifier assigned to or associated with a claim.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a claim number \"0015559999858770USA\""
+      ],
+      "near_miss_distinctions": [
+        "Distinct from claim_number_context, which indicates the surrounding mention or context of a claim number rather than the identifier itself."
+      ],
+      "evidence_context_ids": [
+        "edge:226d30dd15e1544295117d54138c108d"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::claim_number::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::claim_number_context::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "claim_number_context",
+      "definition": "Context in which a claim number is mentioned; the excerpt only says that there is a claim number and provides no further detail.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "with a claim number"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from claim_number, which denotes the number itself."
+      ],
+      "evidence_context_ids": [
+        "edge:c81a773dce395bad93066ffc8f58a9ba"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::claim_number_context::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::claim_recipient::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "claim_recipient",
+      "definition": "Entity to whom a claim or claim-related communication is directed or delivered. The examples include telling or emailing an entity and a stated recipient, but some excerpts are fragmentary.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "said it was",
+        "I tried to tell them",
+        "I got emails from them",
+        "my ssn was being taken from me",
+        "they stated that"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from claimant or claim_made_by, which concern the entity making a claim; direction may be ambiguous in the truncated examples."
+      ],
+      "evidence_context_ids": [
+        "edge:11f729da223953c085af8ee153967789",
+        "edge:a4b4a005ff7b53509296acb326d7e9da",
+        "edge:ca3a339f15f652b8b5955c76c542bd3d",
+        "edge:edb35f5a209353438617867e9486073b",
+        "edge:c26e9438af34562a9a4a37c146414e89"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::claim_recipient::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::claim_subject::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "claim_subject",
+      "definition": "Subject, identity, or proposition presented as the content of a claim. Examples include allegations of a scam or hacking and claims of affiliation with an organization.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they stated this is a scam",
+        "telling me I have been hacked again",
+        "they were the IRS",
+        "They claim to be from Green Bay (or Milwaukee)",
+        "they we're a BBB member"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from claimant, which is the entity making a claim; this label concerns what the claim is about or asserts."
+      ],
+      "evidence_context_ids": [
+        "edge:201fe666d03a50bea75166522ee591ab",
+        "edge:9685a3601deb53f9a261027315682293",
+        "edge:1b6d1f105e8455499c0e11d09cbb6eb8",
+        "edge:9729dabe89cd501ba178cac3f8b4546f",
+        "edge:9aaac017e8d7520eb16dfa83a4cdf555"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::claim_subject::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::claim_target::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "claim_target",
+      "definition": "Entity or matter a claim is directed at or concerns; the excerpts mention being ignored and an assertion that something was a scam, leaving the precise target relation unclear.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "they ignored me",
+        "it was a scam"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from claim_subject only tentatively; the snippets do not clearly distinguish target from subject or content."
+      ],
+      "evidence_context_ids": [
+        "edge:9683be905ab752abbf87dd21cbb062bf",
+        "edge:52b6a9c9857253b5b9aaab012678756f"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::claim_target::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::claimant::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "claimant",
+      "definition": "Entity presented as making or asserting a claim, including entities said to represent government, a county, a police department, or a business, as well as entities described as claiming or asserting something.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Man said he was with the Government",
+        "Said Douglas County",
+        "they introduced that they are a police department",
+        "they had a problem",
+        "We don't have profit in the order",
+        "they than claimed",
+        "they claimed",
+        "said they were a contractor for Windows"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from claim_recipient, the entity a claim is directed to; some evidence here concerns asserted identity rather than a formal claimant."
+      ],
+      "evidence_context_ids": [
+        "edge:c0d7e805ff915d91a238d156a045b8d2",
+        "edge:c09700cfa1ee518f92ebb68ebcb32f3e",
+        "edge:70b97649a90457e68f8905d4a45efcd4",
+        "edge:4cd743264c4450beafef0b3df7eba772",
+        "edge:aa9cfef4f31454bcbfd53956f11b6616",
+        "edge:4d9bcb1b1b1a5428960a1ae622f6512b",
+        "edge:0e85251bef9453ab943600c9e20826f1",
+        "edge:efae9f7c9c9351a78631c719aab5fea8"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::claimant::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::claimant_and_beneficiary::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "claimant_and_beneficiary",
+      "definition": "Entity that is both the claimant and the beneficiary of a claim; the excerpt indicates a claim decided in the speaker's favor but does not explicitly identify the entity in this role.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "in my favor"
+      ],
+      "near_miss_distinctions": [
+        "More specific than claimant or beneficiary alone; the single excerpt does not independently establish both roles."
+      ],
+      "evidence_context_ids": [
+        "edge:d09f73958bc95c2aac457327bb7a063a"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::claimant_and_beneficiary::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::claimant_or_claim_source::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "claimant_or_claim_source",
+      "definition": "Entity identified ambiguously as either the claimant or the source of a claim; the excerpt says that an entity claims BBB accreditation but does not clarify which interpretation is intended.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "They claim BBB accreditation"
+      ],
+      "near_miss_distinctions": [
+        "The raw label explicitly leaves claimant versus source unresolved; do not force a distinction from claimant based on this example alone."
+      ],
+      "evidence_context_ids": [
+        "edge:6c5d7e9a17025d43998ff4715b852b2d"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::claimant_or_claim_source::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::claimed associate::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "claimed associate",
+      "definition": "Entity said to be associated with another party in the event; the association is reported as a claim rather than established fact.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "one of the third parties who she claimed to be associated with"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from claimant, which is the entity making the claim rather than the alleged associate."
+      ],
+      "evidence_context_ids": [
+        "edge:43f62a0dd709557b9df98fad5a6ac9bd"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::claimed associate::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::claimed beneficiary::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "claimed beneficiary",
+      "definition": "Entity represented as a beneficiary in a claim or offer; the excerpt refers to help obtaining a grant but does not explicitly identify the beneficiary.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "help me get the Grant"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from claimed helper, the entity represented as helping obtain the grant."
+      ],
+      "evidence_context_ids": [
+        "edge:bdbf3755354d514a86d9c27270333b47"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::claimed beneficiary::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::claimed helper::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "claimed helper",
+      "definition": "Entity represented as helping another entity in the event; the excerpt says he helped the speaker obtain a grant.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "He was the one that help me get the Grant"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from claimed beneficiary, the entity for whose benefit assistance is claimed."
+      ],
+      "evidence_context_ids": [
+        "edge:0492ec16592f56e6b919b8707cc233eb"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::claimed helper::Event>Entity"
+    }
+  ]
+}

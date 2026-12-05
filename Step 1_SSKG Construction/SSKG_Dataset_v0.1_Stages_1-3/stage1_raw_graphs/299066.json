@@ -1,0 +1,1112 @@
+{
+  "report_id": "299066",
+  "narrative_sha256": "a9b58e817be6618d4ca6818f86935e4b66632e27dd391a9761df68771ccade46",
+  "schema_version": "sskg_event_graph_v0.1",
+  "status": "partial",
+  "nodes": [
+    {
+      "node_id": "entity:a063cea834a85dd4ba50f67a8a3cb40f",
+      "node_class": "Entity",
+      "local_id": "ent1",
+      "label": "consumer credit center",
+      "description": "The entity described as sending the letter and claiming the consumer has debt with it.",
+      "entity_type_raw": "organization",
+      "canonical_type_id": null,
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "The consumer credit center sends out a letter",
+          "start_char": 0,
+          "end_char": 45,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent1",
+        "response_sha256": "8a31db9c954be05b369476bdf108406e9f87e701fecfe6558fab4ee90db40593",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:dfe41b5fb5b252a2bcb55da05498fd00",
+      "node_class": "Entity",
+      "local_id": "ent2",
+      "label": "consumer",
+      "description": "The narrator's group, referred to as “we.”",
+      "entity_type_raw": "person_or_group",
+      "canonical_type_id": null,
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "we have no debt",
+          "start_char": 188,
+          "end_char": 203,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent2",
+        "response_sha256": "8a31db9c954be05b369476bdf108406e9f87e701fecfe6558fab4ee90db40593",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:0fe87d9f4c6c51afb48f3641f6672ced",
+      "node_class": "Entity",
+      "local_id": "ent3",
+      "label": "letter",
+      "description": "The letter sent by the consumer credit center, described as stating a debt claim and threatening placement in collections.",
+      "entity_type_raw": "document",
+      "canonical_type_id": null,
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "sends out a letter stating we have debt with them",
+          "start_char": 27,
+          "end_char": 76,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent3",
+        "response_sha256": "8a31db9c954be05b369476bdf108406e9f87e701fecfe6558fab4ee90db40593",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:3625c63e761853bf90a1572b320ab6f9",
+      "node_class": "Entity",
+      "local_id": "ent4",
+      "label": "collections",
+      "description": "The collections process the letter threatens the consumer will be placed in.",
+      "entity_type_raw": "process",
+      "canonical_type_id": null,
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "we will be placed in collections",
+          "start_char": 96,
+          "end_char": 128,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent4",
+        "response_sha256": "8a31db9c954be05b369476bdf108406e9f87e701fecfe6558fab4ee90db40593",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:f99dfc57aae3527a81766f7aa9a9cc82",
+      "node_class": "Event",
+      "local_id": "ev1",
+      "label": "Consumer credit center sends a letter",
+      "description": "The consumer credit center sends out a letter to the consumer.",
+      "event_type_raw": "sending",
+      "canonical_type_id": null,
+      "event_kind": "occurrence",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": null,
+        "source_entity_id": null
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "The consumer credit center sends out a letter",
+          "start_char": 0,
+          "end_char": 45,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev1",
+        "response_sha256": "8a31db9c954be05b369476bdf108406e9f87e701fecfe6558fab4ee90db40593",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:389557ea291e5a228ae8842af004a0b1",
+      "node_class": "Event",
+      "local_id": "ev2",
+      "label": "Letter states that the consumer has debt",
+      "description": "The letter communicates the claim that the consumer has debt with the consumer credit center.",
+      "event_type_raw": "claim",
+      "canonical_type_id": null,
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "document_or_message",
+        "epistemic_status": "alleged",
+        "source_entity_local_id": "ent3",
+        "source_entity_id": "entity:0fe87d9f4c6c51afb48f3641f6672ced"
+      },
+      "polarity": "positive",
+      "speech_act": "claim",
+      "speaker_local_id": "ent1",
+      "speaker_id": "entity:a063cea834a85dd4ba50f67a8a3cb40f",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "a letter stating we have debt with them",
+          "start_char": 37,
+          "end_char": 76,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev2",
+        "response_sha256": "8a31db9c954be05b369476bdf108406e9f87e701fecfe6558fab4ee90db40593",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:c5db62fb29455495896015a02f0b0d73",
+      "node_class": "Event",
+      "local_id": "ev3",
+      "label": "Consumer owes debt to the center",
+      "description": "The debt proposition asserted by the letter; the narrator separately denies that the consumer has debt.",
+      "event_type_raw": "debt",
+      "canonical_type_id": null,
+      "event_kind": "proposition",
+      "realization_status": "unknown",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "document_or_message",
+        "epistemic_status": "alleged",
+        "source_entity_local_id": "ent3",
+        "source_entity_id": "entity:0fe87d9f4c6c51afb48f3641f6672ced"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "we have debt with them",
+          "start_char": 54,
+          "end_char": 76,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev3",
+        "response_sha256": "8a31db9c954be05b369476bdf108406e9f87e701fecfe6558fab4ee90db40593",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:c2dc412956285f7f8f6143122dac171b",
+      "node_class": "Event",
+      "local_id": "ev4",
+      "label": "Letter threatens placement in collections",
+      "description": "The letter threatens that the consumer will be placed in collections if the consumer does not contact the center to set up a payment plan.",
+      "event_type_raw": "threat",
+      "canonical_type_id": null,
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "document_or_message",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent3",
+        "source_entity_id": "entity:0fe87d9f4c6c51afb48f3641f6672ced"
+      },
+      "polarity": "positive",
+      "speech_act": "threat",
+      "speaker_local_id": "ent1",
+      "speaker_id": "entity:a063cea834a85dd4ba50f67a8a3cb40f",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "threatins that we will be placed in collections if we don’t contact them to set up a payment plan.",
+          "start_char": 81,
+          "end_char": 179,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev4",
+        "response_sha256": "8a31db9c954be05b369476bdf108406e9f87e701fecfe6558fab4ee90db40593",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:b18375494cdb53ebb6e221b6d7deec39",
+      "node_class": "Event",
+      "local_id": "ev5",
+      "label": "Consumer does not contact the center to set up a payment plan",
+      "description": "The noncontact condition stated in the letter's threat; the narrative does not establish that this condition actually occurred.",
+      "event_type_raw": "noncontact",
+      "canonical_type_id": null,
+      "event_kind": "occurrence",
+      "realization_status": "unknown",
+      "modality": "conditional",
+      "assertion": {
+        "source_kind": "document_or_message",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent3",
+        "source_entity_id": "entity:0fe87d9f4c6c51afb48f3641f6672ced"
+      },
+      "polarity": "negative",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "if we don’t contact them to set up a payment plan",
+          "start_char": 129,
+          "end_char": 178,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev5",
+        "response_sha256": "8a31db9c954be05b369476bdf108406e9f87e701fecfe6558fab4ee90db40593",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:3c632497c18559f287f19d281c334049",
+      "node_class": "Event",
+      "local_id": "ev6",
+      "label": "Consumer is placed in collections",
+      "description": "A conditional future consequence threatened in the letter, not an event established as having occurred.",
+      "event_type_raw": "placement",
+      "canonical_type_id": null,
+      "event_kind": "occurrence",
+      "realization_status": "not_performed",
+      "modality": "conditional",
+      "assertion": {
+        "source_kind": "document_or_message",
+        "epistemic_status": "alleged",
+        "source_entity_local_id": "ent3",
+        "source_entity_id": "entity:0fe87d9f4c6c51afb48f3641f6672ced"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "we will be placed in collections if we don’t contact them",
+          "start_char": 96,
+          "end_char": 153,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev6",
+        "response_sha256": "8a31db9c954be05b369476bdf108406e9f87e701fecfe6558fab4ee90db40593",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:1bef3480d6fa549bbdef3e752569ff6e",
+      "node_class": "Event",
+      "local_id": "ev7",
+      "label": "Consumer has no debt with the center",
+      "description": "The narrator asserts that the consumer has no debt.",
+      "event_type_raw": "debt",
+      "canonical_type_id": null,
+      "event_kind": "state",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": null,
+        "source_entity_id": null
+      },
+      "polarity": "negative",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "Fact is we have no debt",
+          "start_char": 180,
+          "end_char": 203,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev7",
+        "response_sha256": "8a31db9c954be05b369476bdf108406e9f87e701fecfe6558fab4ee90db40593",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:84338e42cd0a5871a76c1a3da197b034",
+      "node_class": "Event",
+      "local_id": "ev8",
+      "label": "Consumer should not be receiving notices by mail or phone",
+      "description": "The narrator states that the consumer should not be receiving any type of notice by mail or phone.",
+      "event_type_raw": "notice_receipt",
+      "canonical_type_id": null,
+      "event_kind": "proposition",
+      "realization_status": "unknown",
+      "modality": "unknown",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": null,
+        "source_entity_id": null
+      },
+      "polarity": "negative",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "should not be receiving any type of notice via mail or phone.",
+          "start_char": 208,
+          "end_char": 269,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev8",
+        "response_sha256": "8a31db9c954be05b369476bdf108406e9f87e701fecfe6558fab4ee90db40593",
+        "response_attempt": 1
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "edge:ddbecc0363045ef2bbb4659935c71d4f",
+      "source_id": "event:f99dfc57aae3527a81766f7aa9a9cc82",
+      "target_id": "entity:a063cea834a85dd4ba50f67a8a3cb40f",
+      "relation_family": "semantic_role",
+      "predicate_raw": "sender",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'sender' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "The consumer credit center sends out a letter",
+          "start_char": 0,
+          "end_char": 45,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev1:1",
+        "response_sha256": "8a31db9c954be05b369476bdf108406e9f87e701fecfe6558fab4ee90db40593",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:1d817ae250765409b2b68e1109fc49d3",
+      "source_id": "event:f99dfc57aae3527a81766f7aa9a9cc82",
+      "target_id": "entity:dfe41b5fb5b252a2bcb55da05498fd00",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "we have debt with them",
+          "start_char": 54,
+          "end_char": 76,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev1:2",
+        "response_sha256": "8a31db9c954be05b369476bdf108406e9f87e701fecfe6558fab4ee90db40593",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:51f0175277185221853521d4d7153781",
+      "source_id": "event:f99dfc57aae3527a81766f7aa9a9cc82",
+      "target_id": "entity:0fe87d9f4c6c51afb48f3641f6672ced",
+      "relation_family": "semantic_role",
+      "predicate_raw": "document",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'document' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "sends out a letter",
+          "start_char": 27,
+          "end_char": 45,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev1:3",
+        "response_sha256": "8a31db9c954be05b369476bdf108406e9f87e701fecfe6558fab4ee90db40593",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:a91e0f8cdec1575580ccb55de691f8f3",
+      "source_id": "event:389557ea291e5a228ae8842af004a0b1",
+      "target_id": "entity:a063cea834a85dd4ba50f67a8a3cb40f",
+      "relation_family": "semantic_role",
+      "predicate_raw": "claimant",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'claimant' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "The consumer credit center sends out a letter stating",
+          "start_char": 0,
+          "end_char": 53,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev2:1",
+        "response_sha256": "8a31db9c954be05b369476bdf108406e9f87e701fecfe6558fab4ee90db40593",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:08f2884bf9ec53d3b1c408e7ca631726",
+      "source_id": "event:389557ea291e5a228ae8842af004a0b1",
+      "target_id": "entity:dfe41b5fb5b252a2bcb55da05498fd00",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "we have debt with them",
+          "start_char": 54,
+          "end_char": 76,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev2:2",
+        "response_sha256": "8a31db9c954be05b369476bdf108406e9f87e701fecfe6558fab4ee90db40593",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:0b56879cb4ac5811aac06f69a0854d28",
+      "source_id": "event:389557ea291e5a228ae8842af004a0b1",
+      "target_id": "entity:0fe87d9f4c6c51afb48f3641f6672ced",
+      "relation_family": "semantic_role",
+      "predicate_raw": "source_document",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'source_document' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "a letter stating",
+          "start_char": 37,
+          "end_char": 53,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev2:3",
+        "response_sha256": "8a31db9c954be05b369476bdf108406e9f87e701fecfe6558fab4ee90db40593",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:64d40fd80b0d53329f1f08b5e8d052dd",
+      "source_id": "event:389557ea291e5a228ae8842af004a0b1",
+      "target_id": "entity:a063cea834a85dd4ba50f67a8a3cb40f",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "a letter stating we have debt with them",
+          "start_char": 37,
+          "end_char": 76,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev2:speaker_ref",
+        "response_sha256": "8a31db9c954be05b369476bdf108406e9f87e701fecfe6558fab4ee90db40593",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:f60dca55d478548f9eebdc429d06a8f1",
+      "source_id": "event:c5db62fb29455495896015a02f0b0d73",
+      "target_id": "entity:dfe41b5fb5b252a2bcb55da05498fd00",
+      "relation_family": "semantic_role",
+      "predicate_raw": "debtor",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'debtor' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "we have debt",
+          "start_char": 54,
+          "end_char": 66,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev3:1",
+        "response_sha256": "8a31db9c954be05b369476bdf108406e9f87e701fecfe6558fab4ee90db40593",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:b4dac81ebc815e48858e5af9097f3c7f",
+      "source_id": "event:c5db62fb29455495896015a02f0b0d73",
+      "target_id": "entity:a063cea834a85dd4ba50f67a8a3cb40f",
+      "relation_family": "semantic_role",
+      "predicate_raw": "creditor",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'creditor' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "debt with them",
+          "start_char": 62,
+          "end_char": 76,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev3:2",
+        "response_sha256": "8a31db9c954be05b369476bdf108406e9f87e701fecfe6558fab4ee90db40593",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:6738f34549245c57aa5df79144065290",
+      "source_id": "event:c2dc412956285f7f8f6143122dac171b",
+      "target_id": "entity:a063cea834a85dd4ba50f67a8a3cb40f",
+      "relation_family": "semantic_role",
+      "predicate_raw": "threatener",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'threatener' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "The consumer credit center",
+          "start_char": 0,
+          "end_char": 26,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev4:1",
+        "response_sha256": "8a31db9c954be05b369476bdf108406e9f87e701fecfe6558fab4ee90db40593",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:1ffd04951d945c7bbfbfa271950604f9",
+      "source_id": "event:c2dc412956285f7f8f6143122dac171b",
+      "target_id": "entity:dfe41b5fb5b252a2bcb55da05498fd00",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "we will be placed in collections",
+          "start_char": 96,
+          "end_char": 128,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev4:2",
+        "response_sha256": "8a31db9c954be05b369476bdf108406e9f87e701fecfe6558fab4ee90db40593",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:31a2a06a526d5dbc9f45d10f2d90fda9",
+      "source_id": "event:c2dc412956285f7f8f6143122dac171b",
+      "target_id": "entity:0fe87d9f4c6c51afb48f3641f6672ced",
+      "relation_family": "semantic_role",
+      "predicate_raw": "source_document",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'source_document' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "a letter",
+          "start_char": 37,
+          "end_char": 45,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev4:3",
+        "response_sha256": "8a31db9c954be05b369476bdf108406e9f87e701fecfe6558fab4ee90db40593",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:a8858ca123bb5a64b5de0882cd1b77a9",
+      "source_id": "event:c2dc412956285f7f8f6143122dac171b",
+      "target_id": "entity:a063cea834a85dd4ba50f67a8a3cb40f",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "threatins that we will be placed in collections if we don’t contact them to set up a payment plan.",
+          "start_char": 81,
+          "end_char": 179,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev4:speaker_ref",
+        "response_sha256": "8a31db9c954be05b369476bdf108406e9f87e701fecfe6558fab4ee90db40593",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:ca4632c3aa2c59e7b9ea1a21a0e4b5bc",
+      "source_id": "event:b18375494cdb53ebb6e221b6d7deec39",
+      "target_id": "entity:dfe41b5fb5b252a2bcb55da05498fd00",
+      "relation_family": "semantic_role",
+      "predicate_raw": "actor",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'actor' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "we don’t contact them",
+          "start_char": 132,
+          "end_char": 153,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev5:1",
+        "response_sha256": "8a31db9c954be05b369476bdf108406e9f87e701fecfe6558fab4ee90db40593",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:45861136914d59d1b325899079fde481",
+      "source_id": "event:b18375494cdb53ebb6e221b6d7deec39",
+      "target_id": "entity:a063cea834a85dd4ba50f67a8a3cb40f",
+      "relation_family": "semantic_role",
+      "predicate_raw": "contact_target",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'contact_target' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "contact them",
+          "start_char": 141,
+          "end_char": 153,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev5:2",
+        "response_sha256": "8a31db9c954be05b369476bdf108406e9f87e701fecfe6558fab4ee90db40593",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:34ed9ae724fe5df1a35023f799b3c9fe",
+      "source_id": "event:3c632497c18559f287f19d281c334049",
+      "target_id": "entity:dfe41b5fb5b252a2bcb55da05498fd00",
+      "relation_family": "semantic_role",
+      "predicate_raw": "affected_party",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'affected_party' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "we will be placed",
+          "start_char": 96,
+          "end_char": 113,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev6:1",
+        "response_sha256": "8a31db9c954be05b369476bdf108406e9f87e701fecfe6558fab4ee90db40593",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:e10065cd1e32526f9a14138229999f96",
+      "source_id": "event:3c632497c18559f287f19d281c334049",
+      "target_id": "entity:3625c63e761853bf90a1572b320ab6f9",
+      "relation_family": "semantic_role",
+      "predicate_raw": "destination",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'destination' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "placed in collections",
+          "start_char": 107,
+          "end_char": 128,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev6:2",
+        "response_sha256": "8a31db9c954be05b369476bdf108406e9f87e701fecfe6558fab4ee90db40593",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:4c42e1aa33be55a782cd245a00088d7c",
+      "source_id": "event:1bef3480d6fa549bbdef3e752569ff6e",
+      "target_id": "entity:dfe41b5fb5b252a2bcb55da05498fd00",
+      "relation_family": "semantic_role",
+      "predicate_raw": "debtor",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'debtor' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "we have no debt",
+          "start_char": 188,
+          "end_char": 203,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev7:1",
+        "response_sha256": "8a31db9c954be05b369476bdf108406e9f87e701fecfe6558fab4ee90db40593",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:2a29dd2ffbec5ce7b82144f3c87feb5f",
+      "source_id": "event:1bef3480d6fa549bbdef3e752569ff6e",
+      "target_id": "entity:a063cea834a85dd4ba50f67a8a3cb40f",
+      "relation_family": "semantic_role",
+      "predicate_raw": "creditor",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'creditor' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "no debt",
+          "start_char": 196,
+          "end_char": 203,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev7:2",
+        "response_sha256": "8a31db9c954be05b369476bdf108406e9f87e701fecfe6558fab4ee90db40593",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:c4191e69d14e55669de90bfbd3c3aa86",
+      "source_id": "event:f99dfc57aae3527a81766f7aa9a9cc82",
+      "target_id": "event:389557ea291e5a228ae8842af004a0b1",
+      "relation_family": "interaction",
+      "predicate_raw": "sends a letter that states",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The sent letter communicates the claim that the consumer has debt.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "sends out a letter stating we have debt with them",
+          "start_char": 27,
+          "end_char": 76,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel1",
+        "response_sha256": "8a31db9c954be05b369476bdf108406e9f87e701fecfe6558fab4ee90db40593",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:70604f492e9f57789fd0bf984bc64862",
+      "source_id": "event:389557ea291e5a228ae8842af004a0b1",
+      "target_id": "event:c5db62fb29455495896015a02f0b0d73",
+      "relation_family": "interaction",
+      "predicate_raw": "asserts",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The letter's claim communicates the proposition that the consumer owes debt to the center.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "a letter stating we have debt with them",
+          "start_char": 37,
+          "end_char": 76,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel2",
+        "response_sha256": "8a31db9c954be05b369476bdf108406e9f87e701fecfe6558fab4ee90db40593",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:f7eb27d887c4544d896b215868680f2b",
+      "source_id": "event:f99dfc57aae3527a81766f7aa9a9cc82",
+      "target_id": "event:c2dc412956285f7f8f6143122dac171b",
+      "relation_family": "interaction",
+      "predicate_raw": "letter also communicates a threat",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The sent letter communicates the threat about placement in collections.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "sends out a letter",
+          "start_char": 27,
+          "end_char": 45,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "and threatins that we will be placed in collections",
+          "start_char": 77,
+          "end_char": 128,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel3",
+        "response_sha256": "8a31db9c954be05b369476bdf108406e9f87e701fecfe6558fab4ee90db40593",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:5308dd04cea650da98695386a3a75bba",
+      "source_id": "event:c2dc412956285f7f8f6143122dac171b",
+      "target_id": "event:3c632497c18559f287f19d281c334049",
+      "relation_family": "interaction",
+      "predicate_raw": "threatens conditional placement",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The threat's communicated consequence is that the consumer will be placed in collections, conditionally.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "threatins that we will be placed in collections if we don’t contact them",
+          "start_char": 81,
+          "end_char": 153,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel4",
+        "response_sha256": "8a31db9c954be05b369476bdf108406e9f87e701fecfe6558fab4ee90db40593",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:27fe2dac8b865b18827fbb33c8967c4c",
+      "source_id": "event:b18375494cdb53ebb6e221b6d7deec39",
+      "target_id": "event:3c632497c18559f287f19d281c334049",
+      "relation_family": "dependency",
+      "predicate_raw": "if the consumer does not contact the center, placement follows as the threatened condition",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The threatened collections placement is conditional on the consumer not contacting the center to set up a payment plan.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "we will be placed in collections if we don’t contact them to set up a payment plan",
+          "start_char": 96,
+          "end_char": 178,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel5",
+        "response_sha256": "8a31db9c954be05b369476bdf108406e9f87e701fecfe6558fab4ee90db40593",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:67799444f0ee51109270208d1e454e54",
+      "source_id": "event:c5db62fb29455495896015a02f0b0d73",
+      "target_id": "event:1bef3480d6fa549bbdef3e752569ff6e",
+      "relation_family": "interaction",
+      "predicate_raw": "is contradicted by",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The narrator's assertion that the consumer has no debt directly contradicts the debt proposition stated in the letter.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "a letter stating we have debt with them",
+          "start_char": 37,
+          "end_char": 76,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "Fact is we have no debt",
+          "start_char": 180,
+          "end_char": 203,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel6",
+        "response_sha256": "8a31db9c954be05b369476bdf108406e9f87e701fecfe6558fab4ee90db40593",
+        "response_attempt": 1
+      }
+    }
+  ],
+  "unresolved": [
+    {
+      "stage": "pass1",
+      "record_type": "argument",
+      "reason": "quote_not_found",
+      "raw_record": {
+        "role": "recipient",
+        "entity_ref": "ent2",
+        "evidence": {
+          "quote": "we should not be receiving"
+        }
+      },
+      "related_ids": [
+        "ev8",
+        "ent2"
+      ]
+    }
+  ]
+}

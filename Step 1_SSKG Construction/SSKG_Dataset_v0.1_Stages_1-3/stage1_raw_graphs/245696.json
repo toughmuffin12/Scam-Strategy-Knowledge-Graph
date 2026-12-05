@@ -1,0 +1,1627 @@
+{
+  "report_id": "245696",
+  "narrative_sha256": "843915113c8d98632908c1b953e8f0f8b8795ba96822e536bf76744bd98190d9",
+  "schema_version": "sskg_event_graph_v0.1",
+  "status": "complete",
+  "nodes": [
+    {
+      "node_id": "entity:0b674d6888b55e279d9ae747b9feb309",
+      "node_class": "Entity",
+      "local_id": "ent1",
+      "label": "Narrator",
+      "description": "The person who received the call and described the exchange.",
+      "entity_type_raw": "person",
+      "canonical_type_id": null,
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "I received a phone call",
+          "start_char": 0,
+          "end_char": 23,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent1",
+        "response_sha256": "07f26d1b9c900f1dede3118cb055353e56dd4a1bedc29d73edd2c7e10398276d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:70587ea46831538f9e67300c629eed79",
+      "node_class": "Entity",
+      "local_id": "ent2",
+      "label": "Caller claiming to be the IRS",
+      "description": "The caller described by the narrator as the fake IRS; the narrative does not establish the caller's actual identity.",
+      "entity_type_raw": "person",
+      "canonical_type_id": null,
+      "claimed_identity": "IRS",
+      "evidence": [
+        {
+          "quote": "the fake IRS",
+          "start_char": 30,
+          "end_char": 42,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent2",
+        "response_sha256": "07f26d1b9c900f1dede3118cb055353e56dd4a1bedc29d73edd2c7e10398276d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:2175b60132315ac581eed3b5d7959756",
+      "node_class": "Entity",
+      "local_id": "ent3",
+      "label": "Walmart",
+      "description": "The place the narrator said they could not get to in order to obtain a gift card.",
+      "entity_type_raw": "organization_or_place",
+      "canonical_type_id": null,
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "i could not get to Walmart",
+          "start_char": 203,
+          "end_char": 229,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent3",
+        "response_sha256": "07f26d1b9c900f1dede3118cb055353e56dd4a1bedc29d73edd2c7e10398276d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:44760b15f32b5279b416f353a17bd4ce",
+      "node_class": "Event",
+      "local_id": "ev1",
+      "label": "Phone call between caller and narrator",
+      "description": "The narrator received a phone call from the person claiming to be the IRS.",
+      "event_type_raw": "phone_call",
+      "canonical_type_id": null,
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:0b674d6888b55e279d9ae747b9feb309"
+      },
+      "polarity": "positive",
+      "speech_act": "phone call",
+      "speaker_local_id": "ent2",
+      "speaker_id": "entity:70587ea46831538f9e67300c629eed79",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "I received a phone call  from the fake IRS",
+          "start_char": 0,
+          "end_char": 42,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev1",
+        "response_sha256": "07f26d1b9c900f1dede3118cb055353e56dd4a1bedc29d73edd2c7e10398276d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:a18ee7490bc65ebd997c7dbaad1b1551",
+      "node_class": "Event",
+      "local_id": "ev2",
+      "label": "Caller said the narrator owed a balance",
+      "description": "The caller communicated that the narrator owed a balance; the debt itself is presented only as the caller's claim.",
+      "event_type_raw": "debt_claim",
+      "canonical_type_id": null,
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "alleged",
+        "source_entity_local_id": "ent2",
+        "source_entity_id": "entity:70587ea46831538f9e67300c629eed79"
+      },
+      "polarity": "positive",
+      "speech_act": "claim",
+      "speaker_local_id": "ent2",
+      "speaker_id": "entity:70587ea46831538f9e67300c629eed79",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "the balance of what he said i owed",
+          "start_char": 256,
+          "end_char": 290,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev2",
+        "response_sha256": "07f26d1b9c900f1dede3118cb055353e56dd4a1bedc29d73edd2c7e10398276d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:e3dbf27d2c385002888ed211ae97afcb",
+      "node_class": "Event",
+      "local_id": "ev3",
+      "label": "Narrator could not get to Walmart",
+      "description": "The narrator reported being unable to get to Walmart to obtain a gift card for paying the claimed balance.",
+      "event_type_raw": "inability",
+      "canonical_type_id": null,
+      "event_kind": "state",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:0b674d6888b55e279d9ae747b9feb309"
+      },
+      "polarity": "negative",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "i could not get to Walmart",
+          "start_char": 203,
+          "end_char": 229,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev3",
+        "response_sha256": "07f26d1b9c900f1dede3118cb055353e56dd4a1bedc29d73edd2c7e10398276d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:f515a8c7181152e9a89e00df2f2e8692",
+      "node_class": "Event",
+      "local_id": "ev4",
+      "label": "Intended gift-card acquisition for payment",
+      "description": "The narrator described getting a gift card as the intended means of paying the balance claimed by the caller; the narrative says the narrator could not get to Walmart and does not say a card was obtained.",
+      "event_type_raw": "gift_card_obtaining",
+      "canonical_type_id": null,
+      "event_kind": "occurrence",
+      "realization_status": "not_performed",
+      "modality": "intended",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:0b674d6888b55e279d9ae747b9feb309"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "i could not get to Walmart to get a gift card",
+          "start_char": 203,
+          "end_char": 248,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev4",
+        "response_sha256": "07f26d1b9c900f1dede3118cb055353e56dd4a1bedc29d73edd2c7e10398276d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:9fb3291b3cdd5cb091e52ac02821f468",
+      "node_class": "Event",
+      "local_id": "ev5",
+      "label": "Intended payment of the claimed balance",
+      "description": "The gift card was described as being for payment of the balance the caller said the narrator owed; payment is not reported as having occurred.",
+      "event_type_raw": "payment",
+      "canonical_type_id": null,
+      "event_kind": "occurrence",
+      "realization_status": "not_performed",
+      "modality": "intended",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:0b674d6888b55e279d9ae747b9feb309"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "to pay the balance of what he said i owed",
+          "start_char": 249,
+          "end_char": 290,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev5",
+        "response_sha256": "07f26d1b9c900f1dede3118cb055353e56dd4a1bedc29d73edd2c7e10398276d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:82be6c66470a57229898bf9d500fa91b",
+      "node_class": "Event",
+      "local_id": "ev6",
+      "label": "Narrator told caller they could not get to Walmart",
+      "description": "The narrator communicated the inability to get to Walmart for the gift card.",
+      "event_type_raw": "response_statement",
+      "canonical_type_id": null,
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:0b674d6888b55e279d9ae747b9feb309"
+      },
+      "polarity": "positive",
+      "speech_act": "statement",
+      "speaker_local_id": "ent1",
+      "speaker_id": "entity:0b674d6888b55e279d9ae747b9feb309",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "after i told him i could not get to Walmart to get a gift card",
+          "start_char": 186,
+          "end_char": 248,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev6",
+        "response_sha256": "07f26d1b9c900f1dede3118cb055353e56dd4a1bedc29d73edd2c7e10398276d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:fd554b726f6456629a2e2a7355268d37",
+      "node_class": "Event",
+      "local_id": "ev7",
+      "label": "Caller threatened arrest if banking information was not provided",
+      "description": "The caller told the narrator they would be arrested if they did not provide banking information that day.",
+      "event_type_raw": "threat_statement",
+      "canonical_type_id": null,
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "alleged",
+        "source_entity_local_id": "ent2",
+        "source_entity_id": "entity:70587ea46831538f9e67300c629eed79"
+      },
+      "polarity": "positive",
+      "speech_act": "threat",
+      "speaker_local_id": "ent2",
+      "speaker_id": "entity:70587ea46831538f9e67300c629eed79",
+      "temporal_mentions": [
+        {
+          "quote": "today",
+          "start_char": 113,
+          "end_char": 118,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "telling me i would be arrested if i did not give them my banking info today",
+          "start_char": 43,
+          "end_char": 118,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev7",
+        "response_sha256": "07f26d1b9c900f1dede3118cb055353e56dd4a1bedc29d73edd2c7e10398276d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:effe3ff611a352398c5b28422d5b6f55",
+      "node_class": "Event",
+      "local_id": "ev8",
+      "label": "Conditional threatened arrest",
+      "description": "Arrest was presented by the caller as a consequence if the narrator did not provide banking information; no arrest is reported as occurring.",
+      "event_type_raw": "arrest",
+      "canonical_type_id": null,
+      "event_kind": "proposition",
+      "realization_status": "not_performed",
+      "modality": "conditional",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "alleged",
+        "source_entity_local_id": "ent2",
+        "source_entity_id": "entity:70587ea46831538f9e67300c629eed79"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "i would be arrested if i did not give them my banking info today",
+          "start_char": 54,
+          "end_char": 118,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev8",
+        "response_sha256": "07f26d1b9c900f1dede3118cb055353e56dd4a1bedc29d73edd2c7e10398276d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:913e24d3721251b0be8d11c13118970d",
+      "node_class": "Event",
+      "local_id": "ev9",
+      "label": "Caller told narrator to provide banking information",
+      "description": "The caller instructed the narrator to provide banking information that day; the narrative does not say the narrator provided it.",
+      "event_type_raw": "request",
+      "canonical_type_id": null,
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent2",
+        "source_entity_id": "entity:70587ea46831538f9e67300c629eed79"
+      },
+      "polarity": "positive",
+      "speech_act": "instruction",
+      "speaker_local_id": "ent2",
+      "speaker_id": "entity:70587ea46831538f9e67300c629eed79",
+      "temporal_mentions": [
+        {
+          "quote": "today",
+          "start_char": 113,
+          "end_char": 118,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "They told me to do this",
+          "start_char": 162,
+          "end_char": 185,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev9",
+        "response_sha256": "07f26d1b9c900f1dede3118cb055353e56dd4a1bedc29d73edd2c7e10398276d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:bf846280cdd75d25ae9750aec000d997",
+      "node_class": "Event",
+      "local_id": "ev10",
+      "label": "Requested provision of banking information",
+      "description": "The caller's instruction concerned the narrator providing banking information; this requested action is not reported as performed.",
+      "event_type_raw": "banking_information_provision",
+      "canonical_type_id": null,
+      "event_kind": "occurrence",
+      "realization_status": "not_performed",
+      "modality": "requested",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent2",
+        "source_entity_id": "entity:70587ea46831538f9e67300c629eed79"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [
+        {
+          "quote": "today",
+          "start_char": 113,
+          "end_char": 118,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "give them my banking info today",
+          "start_char": 87,
+          "end_char": 118,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev10",
+        "response_sha256": "07f26d1b9c900f1dede3118cb055353e56dd4a1bedc29d73edd2c7e10398276d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:d38f1879c9025181998056a1c1d5688e",
+      "node_class": "Event",
+      "local_id": "ev11",
+      "label": "Caller said banking information would let them withdraw the narrator's money directly",
+      "description": "The caller described direct withdrawal of the narrator's money as the purpose of obtaining the banking information; no withdrawal is reported as occurring.",
+      "event_type_raw": "money_withdrawal",
+      "canonical_type_id": null,
+      "event_kind": "occurrence",
+      "realization_status": "not_performed",
+      "modality": "intended",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "alleged",
+        "source_entity_local_id": "ent2",
+        "source_entity_id": "entity:70587ea46831538f9e67300c629eed79"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "so they could take my money out directly",
+          "start_char": 119,
+          "end_char": 159,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev11",
+        "response_sha256": "07f26d1b9c900f1dede3118cb055353e56dd4a1bedc29d73edd2c7e10398276d",
+        "response_attempt": 1
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "edge:0062065d01465243b384dcf1af84fda2",
+      "source_id": "event:44760b15f32b5279b416f353a17bd4ce",
+      "target_id": "entity:70587ea46831538f9e67300c629eed79",
+      "relation_family": "semantic_role",
+      "predicate_raw": "caller",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'caller' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "from the fake IRS",
+          "start_char": 25,
+          "end_char": 42,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev1:1",
+        "response_sha256": "07f26d1b9c900f1dede3118cb055353e56dd4a1bedc29d73edd2c7e10398276d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:cb01fb18608a557bbf19af6515ab0f71",
+      "source_id": "event:44760b15f32b5279b416f353a17bd4ce",
+      "target_id": "entity:0b674d6888b55e279d9ae747b9feb309",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I received a phone call",
+          "start_char": 0,
+          "end_char": 23,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev1:2",
+        "response_sha256": "07f26d1b9c900f1dede3118cb055353e56dd4a1bedc29d73edd2c7e10398276d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:a802a7623c63527399067364cbf7b821",
+      "source_id": "event:44760b15f32b5279b416f353a17bd4ce",
+      "target_id": "entity:70587ea46831538f9e67300c629eed79",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I received a phone call  from the fake IRS",
+          "start_char": 0,
+          "end_char": 42,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev1:speaker_ref",
+        "response_sha256": "07f26d1b9c900f1dede3118cb055353e56dd4a1bedc29d73edd2c7e10398276d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:72d933add2775f6bb8b76fc3de350be3",
+      "source_id": "event:a18ee7490bc65ebd997c7dbaad1b1551",
+      "target_id": "entity:70587ea46831538f9e67300c629eed79",
+      "relation_family": "semantic_role",
+      "predicate_raw": "claimant",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'claimant' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "what he said i owed",
+          "start_char": 271,
+          "end_char": 290,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev2:1",
+        "response_sha256": "07f26d1b9c900f1dede3118cb055353e56dd4a1bedc29d73edd2c7e10398276d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:1ded9cb4d8ff5e019fec34358a73dff9",
+      "source_id": "event:a18ee7490bc65ebd997c7dbaad1b1551",
+      "target_id": "entity:0b674d6888b55e279d9ae747b9feb309",
+      "relation_family": "semantic_role",
+      "predicate_raw": "person said to owe a balance",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'person said to owe a balance' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "i owed",
+          "start_char": 284,
+          "end_char": 290,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev2:2",
+        "response_sha256": "07f26d1b9c900f1dede3118cb055353e56dd4a1bedc29d73edd2c7e10398276d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:ef744b4c55895752ba87e69d27fd6bcc",
+      "source_id": "event:a18ee7490bc65ebd997c7dbaad1b1551",
+      "target_id": "entity:70587ea46831538f9e67300c629eed79",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "the balance of what he said i owed",
+          "start_char": 256,
+          "end_char": 290,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev2:speaker_ref",
+        "response_sha256": "07f26d1b9c900f1dede3118cb055353e56dd4a1bedc29d73edd2c7e10398276d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:a6cb742e7a2956d6b34021e470ec42d2",
+      "source_id": "event:e3dbf27d2c385002888ed211ae97afcb",
+      "target_id": "entity:0b674d6888b55e279d9ae747b9feb309",
+      "relation_family": "semantic_role",
+      "predicate_raw": "person_unable",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'person_unable' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "i could not get to Walmart",
+          "start_char": 203,
+          "end_char": 229,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev3:1",
+        "response_sha256": "07f26d1b9c900f1dede3118cb055353e56dd4a1bedc29d73edd2c7e10398276d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:73c50ace65c057d3b289863a0e459a6a",
+      "source_id": "event:f515a8c7181152e9a89e00df2f2e8692",
+      "target_id": "entity:0b674d6888b55e279d9ae747b9feb309",
+      "relation_family": "semantic_role",
+      "predicate_raw": "intended_actor",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'intended_actor' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "to get a gift card",
+          "start_char": 230,
+          "end_char": 248,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev4:1",
+        "response_sha256": "07f26d1b9c900f1dede3118cb055353e56dd4a1bedc29d73edd2c7e10398276d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:15916109d1665597a9902ea82941c096",
+      "source_id": "event:f515a8c7181152e9a89e00df2f2e8692",
+      "target_id": "entity:2175b60132315ac581eed3b5d7959756",
+      "relation_family": "semantic_role",
+      "predicate_raw": "place_to_reach",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'place_to_reach' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "get to Walmart",
+          "start_char": 215,
+          "end_char": 229,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev4:2",
+        "response_sha256": "07f26d1b9c900f1dede3118cb055353e56dd4a1bedc29d73edd2c7e10398276d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:f5835569b97d5ba3b3e8ea2776019ed4",
+      "source_id": "event:9fb3291b3cdd5cb091e52ac02821f468",
+      "target_id": "entity:0b674d6888b55e279d9ae747b9feb309",
+      "relation_family": "semantic_role",
+      "predicate_raw": "intended_payer",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'intended_payer' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "to pay the balance",
+          "start_char": 249,
+          "end_char": 267,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev5:1",
+        "response_sha256": "07f26d1b9c900f1dede3118cb055353e56dd4a1bedc29d73edd2c7e10398276d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:05a1f695c5db5942b1db7aa3492f4c4c",
+      "source_id": "event:82be6c66470a57229898bf9d500fa91b",
+      "target_id": "entity:0b674d6888b55e279d9ae747b9feb309",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'speaker' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "i told him i could not get to Walmart",
+          "start_char": 192,
+          "end_char": 229,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev6:1",
+        "response_sha256": "07f26d1b9c900f1dede3118cb055353e56dd4a1bedc29d73edd2c7e10398276d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:b7eec9270021594eae401142e5a02fd4",
+      "source_id": "event:82be6c66470a57229898bf9d500fa91b",
+      "target_id": "entity:70587ea46831538f9e67300c629eed79",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "i told him",
+          "start_char": 192,
+          "end_char": 202,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev6:2",
+        "response_sha256": "07f26d1b9c900f1dede3118cb055353e56dd4a1bedc29d73edd2c7e10398276d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:f298c0547fd4588a9a69c033844b9eea",
+      "source_id": "event:82be6c66470a57229898bf9d500fa91b",
+      "target_id": "entity:0b674d6888b55e279d9ae747b9feb309",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "after i told him i could not get to Walmart to get a gift card",
+          "start_char": 186,
+          "end_char": 248,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev6:speaker_ref",
+        "response_sha256": "07f26d1b9c900f1dede3118cb055353e56dd4a1bedc29d73edd2c7e10398276d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:0dadc482b3c656358c52386eb269ad13",
+      "source_id": "event:fd554b726f6456629a2e2a7355268d37",
+      "target_id": "entity:70587ea46831538f9e67300c629eed79",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'speaker' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "They told me",
+          "start_char": 162,
+          "end_char": 174,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev7:1",
+        "response_sha256": "07f26d1b9c900f1dede3118cb055353e56dd4a1bedc29d73edd2c7e10398276d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:e80a983112cc5199b1e7313fd0e98eb6",
+      "source_id": "event:fd554b726f6456629a2e2a7355268d37",
+      "target_id": "entity:0b674d6888b55e279d9ae747b9feb309",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "telling me i would be arrested",
+          "start_char": 43,
+          "end_char": 73,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev7:2",
+        "response_sha256": "07f26d1b9c900f1dede3118cb055353e56dd4a1bedc29d73edd2c7e10398276d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:ecd37f120734578a9240cda09ae320cc",
+      "source_id": "event:fd554b726f6456629a2e2a7355268d37",
+      "target_id": "entity:70587ea46831538f9e67300c629eed79",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "telling me i would be arrested if i did not give them my banking info today",
+          "start_char": 43,
+          "end_char": 118,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev7:speaker_ref",
+        "response_sha256": "07f26d1b9c900f1dede3118cb055353e56dd4a1bedc29d73edd2c7e10398276d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:2095aff609825234bd745a36cb6e5b36",
+      "source_id": "event:effe3ff611a352398c5b28422d5b6f55",
+      "target_id": "entity:0b674d6888b55e279d9ae747b9feb309",
+      "relation_family": "semantic_role",
+      "predicate_raw": "person_threatened_with_arrest",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'person_threatened_with_arrest' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "i would be arrested",
+          "start_char": 54,
+          "end_char": 73,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev8:1",
+        "response_sha256": "07f26d1b9c900f1dede3118cb055353e56dd4a1bedc29d73edd2c7e10398276d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:9f97789f7c10506db50722a1ca540727",
+      "source_id": "event:913e24d3721251b0be8d11c13118970d",
+      "target_id": "entity:70587ea46831538f9e67300c629eed79",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'speaker' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "They told me",
+          "start_char": 162,
+          "end_char": 174,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev9:1",
+        "response_sha256": "07f26d1b9c900f1dede3118cb055353e56dd4a1bedc29d73edd2c7e10398276d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:b8040a8d641d5d29878e1270b39a87c8",
+      "source_id": "event:913e24d3721251b0be8d11c13118970d",
+      "target_id": "entity:0b674d6888b55e279d9ae747b9feb309",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "They told me to do this",
+          "start_char": 162,
+          "end_char": 185,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev9:2",
+        "response_sha256": "07f26d1b9c900f1dede3118cb055353e56dd4a1bedc29d73edd2c7e10398276d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:68174245f8fe5057bc7cd342e2a7063e",
+      "source_id": "event:913e24d3721251b0be8d11c13118970d",
+      "target_id": "entity:70587ea46831538f9e67300c629eed79",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "They told me to do this",
+          "start_char": 162,
+          "end_char": 185,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev9:speaker_ref",
+        "response_sha256": "07f26d1b9c900f1dede3118cb055353e56dd4a1bedc29d73edd2c7e10398276d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:d297c62c38985d7a98dd67daec267c73",
+      "source_id": "event:bf846280cdd75d25ae9750aec000d997",
+      "target_id": "entity:0b674d6888b55e279d9ae747b9feb309",
+      "relation_family": "semantic_role",
+      "predicate_raw": "requested_actor",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'requested_actor' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "if i did not give them my banking info today",
+          "start_char": 74,
+          "end_char": 118,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev10:1",
+        "response_sha256": "07f26d1b9c900f1dede3118cb055353e56dd4a1bedc29d73edd2c7e10398276d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:dd76dafce5ec5590b1cd8daa33164df1",
+      "source_id": "event:bf846280cdd75d25ae9750aec000d997",
+      "target_id": "entity:70587ea46831538f9e67300c629eed79",
+      "relation_family": "semantic_role",
+      "predicate_raw": "intended_recipient",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'intended_recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "give them my banking info",
+          "start_char": 87,
+          "end_char": 112,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev10:2",
+        "response_sha256": "07f26d1b9c900f1dede3118cb055353e56dd4a1bedc29d73edd2c7e10398276d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:a034de5b659554efa990a7d36c7d93c1",
+      "source_id": "event:d38f1879c9025181998056a1c1d5688e",
+      "target_id": "entity:70587ea46831538f9e67300c629eed79",
+      "relation_family": "semantic_role",
+      "predicate_raw": "intended_actor",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'intended_actor' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "so they could take my money out directly",
+          "start_char": 119,
+          "end_char": 159,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev11:1",
+        "response_sha256": "07f26d1b9c900f1dede3118cb055353e56dd4a1bedc29d73edd2c7e10398276d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:3d102f79e01953349b306297551ba5a5",
+      "source_id": "event:d38f1879c9025181998056a1c1d5688e",
+      "target_id": "entity:0b674d6888b55e279d9ae747b9feb309",
+      "relation_family": "semantic_role",
+      "predicate_raw": "person_whose_money_would_be_taken",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'person_whose_money_would_be_taken' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "my money",
+          "start_char": 138,
+          "end_char": 146,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev11:2",
+        "response_sha256": "07f26d1b9c900f1dede3118cb055353e56dd4a1bedc29d73edd2c7e10398276d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:9460b43da1e75b18a64542a53d6f9280",
+      "source_id": "event:a18ee7490bc65ebd997c7dbaad1b1551",
+      "target_id": "event:82be6c66470a57229898bf9d500fa91b",
+      "relation_family": "interaction",
+      "predicate_raw": "prompted the narrator's response about the gift-card payment",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The caller's claimed balance is the balance the narrator said they could not get a gift card to pay.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "the balance of what he said i owed",
+          "start_char": 256,
+          "end_char": 290,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "i told him i could not get to Walmart to get a gift card to pay the balance",
+          "start_char": 192,
+          "end_char": 267,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel1",
+        "response_sha256": "07f26d1b9c900f1dede3118cb055353e56dd4a1bedc29d73edd2c7e10398276d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:60b207af6bfb57ed97dfbb67eec76cc9",
+      "source_id": "event:a18ee7490bc65ebd997c7dbaad1b1551",
+      "target_id": "event:82be6c66470a57229898bf9d500fa91b",
+      "relation_family": "temporal",
+      "predicate_raw": "preceded the narrator's response",
+      "canonical_predicate_id": null,
+      "temporal_kind": "precedence",
+      "description": "The narrator's statement about not reaching Walmart came after the caller had said the narrator owed a balance.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "what he said i owed",
+          "start_char": 271,
+          "end_char": 290,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "after i told him i could not get to Walmart",
+          "start_char": 186,
+          "end_char": 229,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel2",
+        "response_sha256": "07f26d1b9c900f1dede3118cb055353e56dd4a1bedc29d73edd2c7e10398276d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:b1aaa0a4fb845327847f341c2720eecc",
+      "source_id": "event:82be6c66470a57229898bf9d500fa91b",
+      "target_id": "event:fd554b726f6456629a2e2a7355268d37",
+      "relation_family": "temporal",
+      "predicate_raw": "was followed by the caller's threat",
+      "canonical_predicate_id": null,
+      "temporal_kind": "precedence",
+      "description": "The caller's threat and instruction came after the narrator told him they could not get to Walmart for a gift card.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "They told me to do this after i told him i could not get to Walmart",
+          "start_char": 162,
+          "end_char": 229,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel3",
+        "response_sha256": "07f26d1b9c900f1dede3118cb055353e56dd4a1bedc29d73edd2c7e10398276d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:63feeffa607355ec98e49470459356a4",
+      "source_id": "event:82be6c66470a57229898bf9d500fa91b",
+      "target_id": "event:fd554b726f6456629a2e2a7355268d37",
+      "relation_family": "interaction",
+      "predicate_raw": "was responded to with a threat",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The caller's threat followed the narrator's statement that they could not get to Walmart for the gift card.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "They told me to do this after i told him i could not get to Walmart",
+          "start_char": 162,
+          "end_char": 229,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "telling me i would be arrested if i did not give them my banking info today",
+          "start_char": 43,
+          "end_char": 118,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel4",
+        "response_sha256": "07f26d1b9c900f1dede3118cb055353e56dd4a1bedc29d73edd2c7e10398276d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:947594b54d5a51a39dd3fcb6213df1fe",
+      "source_id": "event:fd554b726f6456629a2e2a7355268d37",
+      "target_id": "event:effe3ff611a352398c5b28422d5b6f55",
+      "relation_family": "interaction",
+      "predicate_raw": "communicated the conditional arrest proposition",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The arrest proposition was the content of the caller's threat.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "telling me i would be arrested if i did not give them my banking info today",
+          "start_char": 43,
+          "end_char": 118,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel5",
+        "response_sha256": "07f26d1b9c900f1dede3118cb055353e56dd4a1bedc29d73edd2c7e10398276d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:88662a75c5e8575bb2859850d4356d56",
+      "source_id": "event:fd554b726f6456629a2e2a7355268d37",
+      "target_id": "event:913e24d3721251b0be8d11c13118970d",
+      "relation_family": "interaction",
+      "predicate_raw": "accompanied the instruction to provide banking information",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The caller's threat and instruction to provide banking information were part of the caller's response in the call.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "telling me i would be arrested if i did not give them my banking info today",
+          "start_char": 43,
+          "end_char": 118,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "They told me to do this",
+          "start_char": 162,
+          "end_char": 185,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel6",
+        "response_sha256": "07f26d1b9c900f1dede3118cb055353e56dd4a1bedc29d73edd2c7e10398276d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:62b2152d1a7b50369b897cc522767a03",
+      "source_id": "event:913e24d3721251b0be8d11c13118970d",
+      "target_id": "event:bf846280cdd75d25ae9750aec000d997",
+      "relation_family": "interaction",
+      "predicate_raw": "requested the provision of",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The caller's instruction was for the narrator to provide banking information.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "They told me to do this",
+          "start_char": 162,
+          "end_char": 185,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "give them my banking info today",
+          "start_char": 87,
+          "end_char": 118,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel7",
+        "response_sha256": "07f26d1b9c900f1dede3118cb055353e56dd4a1bedc29d73edd2c7e10398276d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:b806186da5d55c198a6ea9c2eecfb7ce",
+      "source_id": "event:bf846280cdd75d25ae9750aec000d997",
+      "target_id": "event:effe3ff611a352398c5b28422d5b6f55",
+      "relation_family": "dependency",
+      "predicate_raw": "nonprovision was stated as the condition for arrest",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The threatened arrest was conditional on the narrator not providing banking information.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "i would be arrested if i did not give them my banking info today",
+          "start_char": 54,
+          "end_char": 118,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel8",
+        "response_sha256": "07f26d1b9c900f1dede3118cb055353e56dd4a1bedc29d73edd2c7e10398276d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:211cc87a6ea95629ac97af8d8a99f2bf",
+      "source_id": "event:bf846280cdd75d25ae9750aec000d997",
+      "target_id": "event:d38f1879c9025181998056a1c1d5688e",
+      "relation_family": "dependency",
+      "predicate_raw": "would enable the intended direct withdrawal",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The caller said the banking information was sought so they could take the narrator's money out directly.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "give them my banking info today so they could take my money out directly",
+          "start_char": 87,
+          "end_char": 159,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel9",
+        "response_sha256": "07f26d1b9c900f1dede3118cb055353e56dd4a1bedc29d73edd2c7e10398276d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:f2d59ff28f415f95a93ea0d656e175c4",
+      "source_id": "event:f515a8c7181152e9a89e00df2f2e8692",
+      "target_id": "event:9fb3291b3cdd5cb091e52ac02821f468",
+      "relation_family": "dependency",
+      "predicate_raw": "was intended as a means to pay",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Obtaining the gift card was described as being for payment of the balance claimed by the caller.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "to get a gift card to pay the balance of what he said i owed",
+          "start_char": 230,
+          "end_char": 290,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel10",
+        "response_sha256": "07f26d1b9c900f1dede3118cb055353e56dd4a1bedc29d73edd2c7e10398276d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:efcd72c56294597c8597a23a9d0f237b",
+      "source_id": "event:e3dbf27d2c385002888ed211ae97afcb",
+      "target_id": "event:f515a8c7181152e9a89e00df2f2e8692",
+      "relation_family": "causal",
+      "predicate_raw": "prevented reaching Walmart to obtain the gift card",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The narrator's stated inability explains why getting to Walmart for a gift card did not occur.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "i could not get to Walmart to get a gift card",
+          "start_char": 203,
+          "end_char": 248,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel11",
+        "response_sha256": "07f26d1b9c900f1dede3118cb055353e56dd4a1bedc29d73edd2c7e10398276d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:116a3227a7945f9a9e27b62e45297d67",
+      "source_id": "event:44760b15f32b5279b416f353a17bd4ce",
+      "target_id": "event:a18ee7490bc65ebd997c7dbaad1b1551",
+      "relation_family": "other",
+      "predicate_raw": "occurred within the phone call",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The caller's debt claim was part of the phone-call exchange described by the narrator.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "I received a phone call  from the fake IRS",
+          "start_char": 0,
+          "end_char": 42,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "what he said i owed",
+          "start_char": 271,
+          "end_char": 290,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel12",
+        "response_sha256": "07f26d1b9c900f1dede3118cb055353e56dd4a1bedc29d73edd2c7e10398276d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:dd107badfc7454cab34d3695c47153da",
+      "source_id": "event:44760b15f32b5279b416f353a17bd4ce",
+      "target_id": "event:82be6c66470a57229898bf9d500fa91b",
+      "relation_family": "other",
+      "predicate_raw": "occurred within the phone call",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The narrator's statement to the caller was part of the phone-call exchange.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I received a phone call",
+          "start_char": 0,
+          "end_char": 23,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "i told him",
+          "start_char": 192,
+          "end_char": 202,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel13",
+        "response_sha256": "07f26d1b9c900f1dede3118cb055353e56dd4a1bedc29d73edd2c7e10398276d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:fb6346d01e305a7d86cad66b94a44d99",
+      "source_id": "event:44760b15f32b5279b416f353a17bd4ce",
+      "target_id": "event:fd554b726f6456629a2e2a7355268d37",
+      "relation_family": "other",
+      "predicate_raw": "occurred within the phone call",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The caller's threat was communicated during the phone-call exchange.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "I received a phone call",
+          "start_char": 0,
+          "end_char": 23,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "telling me i would be arrested",
+          "start_char": 43,
+          "end_char": 73,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel14",
+        "response_sha256": "07f26d1b9c900f1dede3118cb055353e56dd4a1bedc29d73edd2c7e10398276d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:ee4a0d68a833591c8da00300fc9fa594",
+      "source_id": "event:44760b15f32b5279b416f353a17bd4ce",
+      "target_id": "event:913e24d3721251b0be8d11c13118970d",
+      "relation_family": "other",
+      "predicate_raw": "occurred within the phone call",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The caller's instruction was communicated during the phone-call exchange.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "I received a phone call",
+          "start_char": 0,
+          "end_char": 23,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "They told me to do this",
+          "start_char": 162,
+          "end_char": 185,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel15",
+        "response_sha256": "07f26d1b9c900f1dede3118cb055353e56dd4a1bedc29d73edd2c7e10398276d",
+        "response_attempt": 1
+      }
+    }
+  ],
+  "unresolved": []
+}

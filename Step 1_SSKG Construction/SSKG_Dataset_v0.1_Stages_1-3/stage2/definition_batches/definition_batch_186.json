@@ -1,0 +1,1382 @@
+{
+  "definitions": [
+    {
+      "definition_id": "semantic_role::funds_frozen::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "funds_frozen",
+      "definition": "The funds that are frozen in the event; the Entity argument is the money affected by the freezing.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "freeze all the money"
+      ],
+      "near_miss_distinctions": [
+        "Unlike funds_taken, this identifies money made unavailable, not necessarily removed or taken."
+      ],
+      "evidence_context_ids": [
+        "edge:806af784746455a5bf21615eeff324af"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::funds_frozen::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::funds_holder::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "funds_holder",
+      "definition": "The account or other place in which funds are supposed to be held in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Money was supposed to be sitting in the escrow account"
+      ],
+      "near_miss_distinctions": [
+        "Identifies the location or account holding funds, not the owner of the funds."
+      ],
+      "evidence_context_ids": [
+        "edge:eb1c151e91bf527fb4eff2268f8b22fc"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::funds_holder::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::funds_needed_back::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "funds_needed_back",
+      "definition": "The money that the event's participant seeks to have returned.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "my money back"
+      ],
+      "near_miss_distinctions": [
+        "Unlike funds_sought generally, this specifically concerns funds wanted back or returned."
+      ],
+      "evidence_context_ids": [
+        "edge:341e39c0b2a05b1bb318a2f46ac4ba53"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::funds_needed_back::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::funds_purpose::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "funds_purpose",
+      "definition": "The item or service for which the funds in the event are intended.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the funds for shipping",
+        "my funds for the item plus the money to ship the item"
+      ],
+      "near_miss_distinctions": [
+        "Identifies the intended use of money, rather than the money itself or its holder."
+      ],
+      "evidence_context_ids": [
+        "edge:b5c87f0fbebb57b5aa078c5370a96ffd",
+        "edge:8eeb0512d907523eb7cb10e987e6cbb3"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::funds_purpose::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::funds_sought::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "funds_sought",
+      "definition": "The money an event participant seeks or attempts to obtain.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "draw more money"
+      ],
+      "near_miss_distinctions": [
+        "The evidence does not specify whether the money is a return, withdrawal, or other kind of acquisition."
+      ],
+      "evidence_context_ids": [
+        "edge:0caf97b0467f5ac59fa25f266caa68e3"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::funds_sought::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::funds_taken::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "funds_taken",
+      "definition": "The money or payment removed or taken in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "it took my whole check"
+      ],
+      "near_miss_distinctions": [
+        "Unlike funds_frozen, the money is described as taken rather than merely made unavailable."
+      ],
+      "evidence_context_ids": [
+        "edge:ee6c9312435e57d98b6c0590f605842c"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::funds_taken::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::funds_to_be_deposited::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "funds_to_be_deposited",
+      "definition": "The money or winnings that are to be deposited as part of the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "get my winnings deposited safely"
+      ],
+      "near_miss_distinctions": [
+        "Identifies funds destined for deposit, not funds already held in an account."
+      ],
+      "evidence_context_ids": [
+        "edge:f0b7e4ca4e085b6b8ce1f5eeca73f99b"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::funds_to_be_deposited::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::funds_to_be_reversed::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "funds_to_be_reversed",
+      "definition": "The funds that are to be reversed or undone in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the temporary funds would be reversed"
+      ],
+      "near_miss_distinctions": [
+        "The evidence supports reversal of a temporary funds movement, not necessarily a refund or deposit."
+      ],
+      "evidence_context_ids": [
+        "edge:035fe95ef6a157e4911c189e1f851ec0"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::funds_to_be_reversed::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::future_caller::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "future_caller",
+      "definition": "The entity expected to make a call in the future in relation to the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "his court appointed attorney would call me"
+      ],
+      "near_miss_distinctions": [
+        "Specifies an anticipated caller, rather than the person receiving the call."
+      ],
+      "evidence_context_ids": [
+        "edge:30ab43d0f6eb5ff9ad23aaf9064cbd65"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::future_caller::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::game::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "game",
+      "definition": "The game or game-like activity that is played in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I play words with friends"
+      ],
+      "near_miss_distinctions": [
+        "Unlike game_or_organization, the observed argument is presented as a game title or activity, not an organization."
+      ],
+      "evidence_context_ids": [
+        "edge:10f48d37d97a57b0a80d694444ee252d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::game::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::game_or_organization::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "game_or_organization",
+      "definition": "The game or organization named as the thing played or engaged with in the event; the observed example does not resolve which kind it is.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "My husband plays Publishers Clearing House."
+      ],
+      "near_miss_distinctions": [
+        "Unlike game, this label explicitly leaves open whether the named entity is a game or an organization."
+      ],
+      "evidence_context_ids": [
+        "edge:2ef8c1ea35ce564e917f76cc071c9035"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::game_or_organization::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::gateway::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "gateway",
+      "definition": "A gateway associated with the event, either an entity whose use is ceased or a named gateway service.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "ceased the gateway",
+        "an AMAZON gateway"
+      ],
+      "near_miss_distinctions": [
+        "The examples do not establish whether gateway is a service, account access point, or another technical intermediary."
+      ],
+      "evidence_context_ids": [
+        "edge:24d78e841dc957b8a5083916b132c476",
+        "edge:b7562b2a2bd05b3785d62599084dbfab"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::gateway::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::gave contact number::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "gave contact number",
+      "definition": "The contact number specified for reaching an entity in the event, here an advice specifying a phone number to contact IMF.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "contact imf at 414-306-8937"
+      ],
+      "near_miss_distinctions": [
+        "The observed role concerns a number for contacting someone, not the contact recipient or the person who supplied the number."
+      ],
+      "evidence_context_ids": [
+        "edge:f1f55654556755ecbff151589b5744d8"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::gave contact number::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::gift::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "gift",
+      "definition": "The gift associated with the event, described in the example as suitable for a recipient.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a great gift for my son"
+      ],
+      "near_miss_distinctions": [
+        "Identifies a gift as an item or offering, not the recipient or the act of purchasing it."
+      ],
+      "evidence_context_ids": [
+        "edge:c09b3b4cc7f05265889eab5328473ebc"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::gift::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::gift_cards_to_purchase::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "gift_cards_to_purchase",
+      "definition": "The gift cards to be purchased in the event, with the named entity indicating their intended destination or association.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "purchase gift cards for e-bay"
+      ],
+      "near_miss_distinctions": [
+        "Unlike gift, this is specifically about gift cards as the planned purchase."
+      ],
+      "evidence_context_ids": [
+        "edge:2a263d95e2835b96b27bfe0a6311e55b"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::gift_cards_to_purchase::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::giveaway::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "giveaway",
+      "definition": "The giveaway associated with an application or participation event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Applied for the Ellen DeGeneres Facebook page give away"
+      ],
+      "near_miss_distinctions": [
+        "Identifies the giveaway opportunity or promotion, not necessarily the item awarded."
+      ],
+      "evidence_context_ids": [
+        "edge:e4990f24c4a150d3af7215b73da6bea3"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::giveaway::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::giver::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "giver",
+      "definition": "The person or organization that gives or supplies something in the event; the supplied item may be information or another thing.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "He gave us",
+        "She gave me his email",
+        "if General Electric were to give you",
+        "by a friend",
+        "He gave me a card",
+        "All you gave was name, address, email, and phone.",
+        "she gave me the number"
+      ],
+      "near_miss_distinctions": [
+        "Identifies the source or donor, unlike the recipient or the thing given."
+      ],
+      "evidence_context_ids": [
+        "edge:2670c80806c051338d42dbe556a4260d",
+        "edge:8d2667d7b07e589f91caed8c68902c09",
+        "edge:1cf5b451920557cfb5a15a6d314e3d30",
+        "edge:f45c6c0db4175c71bd70c79b2bec9feb",
+        "edge:9a63eebd8a4b59ac82046e3b3f403383",
+        "edge:8eeeec1521a358eab69080ed5bd88bcc",
+        "edge:edca57012fd1577bb06e075713346766"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::giver::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::go_to::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "go_to",
+      "definition": "The destination entity that a participant goes to in the event; the example is a retail destination.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "go to Walmart"
+      ],
+      "near_miss_distinctions": [
+        "Identifies a destination, not an origin or an entity merely involved in the event."
+      ],
+      "evidence_context_ids": [
+        "edge:40f86b8adc4e56089253f605bdfa4490"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::go_to::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::goal_document::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "goal_document",
+      "definition": "The document sought as the goal of an assistance or acquisition event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "help me get my birth certificate"
+      ],
+      "near_miss_distinctions": [
+        "Identifies the document sought, rather than the person providing help."
+      ],
+      "evidence_context_ids": [
+        "edge:8ac1ecfb1edc56029b0288f4d3f63784"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::goal_document::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::goods::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "goods",
+      "definition": "Goods or merchandise bought, shipped, or otherwise involved as the objects of the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "bought clothes through account, then had shipped",
+        "supplies he needs to buy up front",
+        "shipping the puppy",
+        "two quilts",
+        "shipping the puppy to me",
+        "bought clothes",
+        "we buy office equipment with a 30% discount",
+        "buy I-Tune cards in the amount of $2,500.00"
+      ],
+      "near_miss_distinctions": [
+        "Unlike goods_to_be_delivered, this label identifies the goods involved without specifically marking them as pending delivery."
+      ],
+      "evidence_context_ids": [
+        "edge:a47a32cb9e6659cb85bf23115d19aa97",
+        "edge:22991c6920e353a9ab6a27e02d375869",
+        "edge:800af55c8afa5036a113876737f8f071",
+        "edge:761fa08b205158be8cd13c8fab908b45",
+        "edge:dd1130f049f25e7489c0e22ecfdb76bc",
+        "edge:35153fab6a4a559a80b41c12e50d7525",
+        "edge:dd7161ce83705086bad105963e137367",
+        "edge:c10e7262f7df570e8c2a38faa6c9e7fc"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::goods::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::goods_to_be_delivered::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "goods_to_be_delivered",
+      "definition": "The goods whose expected delivery or arrival is at issue in the event; the excerpts emphasize delivery timing, though do not clearly name the goods.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "then 10 more days",
+        "it will arrive in 10 days",
+        "then 20 days"
+      ],
+      "near_miss_distinctions": [
+        "Unlike goods, this role is specifically framed around goods expected to be delivered; the provided excerpts are incomplete and include time expressions."
+      ],
+      "evidence_context_ids": [
+        "edge:b301ea7455805740afd41055cabbcdf0",
+        "edge:5e9cb19d4bc45a558b0e9679398bf8fb",
+        "edge:710bd8edcc0957d5ab27731445c350e6"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::goods_to_be_delivered::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::government::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "government",
+      "definition": "The state or federal government entity associated with the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the state (Colorado)",
+        "or federal government"
+      ],
+      "near_miss_distinctions": [
+        "Identifies a government body or level, not a particular grant or grant program."
+      ],
+      "evidence_context_ids": [
+        "edge:26a7fded32c65703b9f30ee853c95a52",
+        "edge:b8e952867ae05bacadb0ae14d451533e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::government::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::grant::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "grant",
+      "definition": "The grant or grant award being sought, received, secured, or claimed in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a $9000 grant",
+        "saying unclaimed grant of 25000",
+        "$20000 government grant",
+        "keep the grant secured",
+        "to receive a grant",
+        "government grant",
+        "on the list for a grant",
+        "stating she won a grant"
+      ],
+      "near_miss_distinctions": [
+        "Identifies the grant itself, unlike grant_program, which identifies a program associated with a grant."
+      ],
+      "evidence_context_ids": [
+        "edge:30206596a2185618b16f78cc6326abad",
+        "edge:42145f79bc42535d9847b93db407cfc8",
+        "edge:7737ca7066125c1fb2c7cad14bbe9049",
+        "edge:a4cda54eddf65c07b8783722720a4f0a",
+        "edge:9272931159945d259590a1ddf3c6449c",
+        "edge:465538aeaa3a5f719a23bee3d7116d15",
+        "edge:d4e8c89e056450caa62aab0ef2e79afc",
+        "edge:2be27e9fa65450dea7e53beda65e7226"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::grant::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::grant_program::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "grant_program",
+      "definition": "The grant program from which a grant or related event is said to originate.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "from a Federal Government Grant Program (FGGP)",
+        "from a Federal Government Grant Program (FGGP)",
+        "from Grant Community Program."
+      ],
+      "near_miss_distinctions": [
+        "Identifies a named program, not the grant award itself."
+      ],
+      "evidence_context_ids": [
+        "edge:fe79c6db55d65215a90af8509e6b378a",
+        "edge:072453253fb4560eb4af0ce7eb4da38d",
+        "edge:a79ecc989ef05eb19236621ad5e28a43"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::grant_program::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::grantor::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "grantor",
+      "definition": "The entity that grants permission or allows something in the event; the sole example uses an act of allowing.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "i allowed him"
+      ],
+      "near_miss_distinctions": [
+        "The example supports an allowing party, but does not establish that the role is limited to formal grant or funding contexts."
+      ],
+      "evidence_context_ids": [
+        "edge:a7ad5c8f51e25fd0b36deb9ded7e30eb"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::grantor::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::greeting::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "greeting",
+      "definition": "A greeting contained in or associated with the message involved in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the message greeting"
+      ],
+      "near_miss_distinctions": [
+        "The evidence does not indicate whether this is the greeting text itself or a greeting type."
+      ],
+      "evidence_context_ids": [
+        "edge:7fcb34b81de8567d8e6c434dfe5ec514"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::greeting::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::group_described::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "group_described",
+      "definition": "The group characterized or described in the event, here a group for people who had been scammed.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a group for people who had been scammed"
+      ],
+      "near_miss_distinctions": [
+        "Identifies the group being described, not necessarily the act or person that founded it."
+      ],
+      "evidence_context_ids": [
+        "edge:61befd7d1c7d57749d572cbb009ddebc"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::group_described::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::group_found::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "group_found",
+      "definition": "The group established or founded in the event; the example identifies a group for people who had been scammed.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "a group for people who had been scammed"
+      ],
+      "near_miss_distinctions": [
+        "Unlike group_described, this role concerns the group as the result of a founding event; the excerpt itself does not clearly state the act of founding."
+      ],
+      "evidence_context_ids": [
+        "edge:b748933884b250f49daeaf0893598703"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::group_found::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::handler_type::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "handler_type",
+      "definition": "The type of entity handling the matter in the event; the example identifies an auto transport company.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "by an auto transport co."
+      ],
+      "near_miss_distinctions": [
+        "The evidence identifies a kind of handler, but does not establish its exact responsibilities."
+      ],
+      "evidence_context_ids": [
+        "edge:c7d04c257d685b15b1be5990d88fb438"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::handler_type::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::heard_content::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "heard_content",
+      "definition": "The content or source being heard in the event; the example is an advertisement heard on the radio.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I heard an advertisement on the radio"
+      ],
+      "near_miss_distinctions": [
+        "Distinguishes what is heard from the hearer; the excerpt does not clearly separate the advertisement from its broadcast source."
+      ],
+      "evidence_context_ids": [
+        "edge:3dd92a11a0c654cf9ac2fd58afe0efce"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::heard_content::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::hearer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "hearer",
+      "definition": "The person or entity that hears or is expected to hear something in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "of hearing rumors",
+        "I heard an advertisement on the radio",
+        "I missed it",
+        "Can you hear me?"
+      ],
+      "near_miss_distinctions": [
+        "Identifies the perceiver, not the content heard; some examples are elliptical and leave the participant role implicit."
+      ],
+      "evidence_context_ids": [
+        "edge:6b40a4825b295dbdbe767d02a4fc0c1d",
+        "edge:c92d845e88d156a880238b239f9ab562",
+        "edge:c044588b806956d0aec819dd1ea2092a",
+        "edge:c3c964aabca656b69dc264ddde9467df"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::hearer::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::held property::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "held property",
+      "definition": "The property or money held in the event; the provided excerpt identifies it only as 'this money.'",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "this money"
+      ],
+      "near_miss_distinctions": [
+        "The label and excerpt do not establish whether the entity is property held by someone or funds held in a particular arrangement."
+      ],
+      "evidence_context_ids": [
+        "edge:c8d1ff29c9db5ab1b251f872d78b4101"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::held property::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::helper::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "helper",
+      "definition": "The person who helps a participant in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "her supervisor would help me"
+      ],
+      "near_miss_distinctions": [
+        "Identifies the helper, not the person receiving help or the kind of help."
+      ],
+      "evidence_context_ids": [
+        "edge:dbea749589b5577d89e06bb5ea9631ab"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::helper::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::higher_rate_provider::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "higher_rate_provider",
+      "definition": "The provider associated with a higher rate in the event; the excerpt only states that the electric rate was much higher and does not name the provider.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the electric rate was much higher"
+      ],
+      "near_miss_distinctions": [
+        "The provider cannot be identified from the quoted evidence, so the role is limited to a provider implicated in the higher rate."
+      ],
+      "evidence_context_ids": [
+        "edge:33c22fba25f454f1a50c7dfa6cb790be"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::higher_rate_provider::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::hired_person::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "hired_person",
+      "definition": "The person who has been hired in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the person that has been hired"
+      ],
+      "near_miss_distinctions": [
+        "Identifies the person hired, rather than the hiring organization or hiring party."
+      ],
+      "evidence_context_ids": [
+        "edge:bbd5e21b39975d3c9da229c21e5080a9"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::hired_person::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::hired_provider::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "hired_provider",
+      "definition": "The company or provider hired to perform a service in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the company we hired"
+      ],
+      "near_miss_distinctions": [
+        "Identifies the hired service provider, rather than a person hired as an employee."
+      ],
+      "evidence_context_ids": [
+        "edge:1467dee62639568685ac626981b2b99e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::hired_provider::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::hiree::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "hiree",
+      "definition": "The person or entity hired in the event; the examples refer to completion of a hiring process or being hired without naming the hiree.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the hiring process was completed",
+        "Upon being “hired”"
+      ],
+      "near_miss_distinctions": [
+        "The intended role is the one hired, not the hirer; the excerpts do not provide a clear hiree referent."
+      ],
+      "evidence_context_ids": [
+        "edge:b44c1ef6bef25f05ae881529d8ab0917",
+        "edge:58ee61df7b0254f0a9da1159a8a8cb19"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::hiree::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::hirer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "hirer",
+      "definition": "The person or organization that hires another entity in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "we hired"
+      ],
+      "near_miss_distinctions": [
+        "Identifies the hiring party, rather than the person or provider hired."
+      ],
+      "evidence_context_ids": [
+        "edge:3f9abf440c865d1d8d6f6b4bcdb54d9f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::hirer::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::hiring_organization::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "hiring_organization",
+      "definition": "The organization represented as hiring or currently seeking hires in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "we are currently hiring",
+        "we are currently hiring",
+        "we are currently hiring",
+        "we are currently hiring",
+        "working with Amazon"
+      ],
+      "near_miss_distinctions": [
+        "Identifies an organization associated with hiring; the excerpts do not always establish whether it is the actual employer or a claimed affiliation."
+      ],
+      "evidence_context_ids": [
+        "edge:c878faa0af4758c2b87ca2bca2d7016d",
+        "edge:fe30fa79115a5c848f16ccf9480f197e",
+        "edge:59f06c60a6d157dda0cb8f2b18deb010",
+        "edge:136ee0bdcc795bfba2d54ec92e5b33f5",
+        "edge:4cd928146fab51d68a63979fd19a275e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::hiring_organization::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::hiring_organization_as_claimed::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "hiring_organization_as_claimed",
+      "definition": "The organization represented as doing the hiring in the event, specifically treated as a claim rather than established fact.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "we are currently hiring"
+      ],
+      "near_miss_distinctions": [
+        "Unlike hiring_organization, this label explicitly marks the hiring affiliation as claimed."
+      ],
+      "evidence_context_ids": [
+        "edge:a55bdae1793451069a9f4532b9901933"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::hiring_organization_as_claimed::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::hiring_party::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "hiring_party",
+      "definition": "The party responsible for hiring in the event; the excerpt refers to being hired but does not clearly identify that party.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Upon being “hired”"
+      ],
+      "near_miss_distinctions": [
+        "The intended role is the party that hires, not the entity hired; the provided evidence is too elliptical to identify it."
+      ],
+      "evidence_context_ids": [
+        "edge:c182859b5e4655e3ad4d2d12beaa9b27"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::hiring_party::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::holder::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "holder",
+      "definition": "The person or entity that possesses, has, carries, keeps, or is associated with the entity in the event. The examples include accounts, balances, checks, a mortgage, a number, and a company.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I have 2 emails so far",
+        "I am carrying a balance of over $3000",
+        "The check is at home",
+        "I have a mortgage",
+        "I have a Wisconsin number",
+        "with this company",
+        "kept my money",
+        "I don't have either"
+      ],
+      "near_miss_distinctions": [
+        "The broad examples support possession or association but do not specify a single narrower kind of holding; funds_holder specifically concerns where funds sit."
+      ],
+      "evidence_context_ids": [
+        "edge:46649f479a8a5b3a8173f478a5b7da35",
+        "edge:fe3cec307f7b5454816e43ceb2f6db3f",
+        "edge:21e599be8bd05fe9ac6d447df0ba9f8d",
+        "edge:1f0bc7c9db5d5e18a9c463e44d64bc93",
+        "edge:8fbf8aa084f95735b26f0343a77ffda0",
+        "edge:1728450b132a59ec8657ae043350e349",
+        "edge:e42398c931e55137803a969e2cc7e3a5",
+        "edge:23176ee10b675845a19ba7ad0c778898"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::holder::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::holder_of_hope::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "holder_of_hope",
+      "definition": "The entity that holds or expresses hope associated with the event; the excerpt only indicates hope and does not identify its holder clearly.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "in hopes"
+      ],
+      "near_miss_distinctions": [
+        "Do not confuse the holder of hope with the hoped-for actor, which is the entity expected to act."
+      ],
+      "evidence_context_ids": [
+        "edge:971dc21cc5e955c4b07bca9624619231"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::holder_of_hope::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::holder_of_state::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "holder_of_state",
+      "definition": "The entity that is in or maintains a state in the event; the example concerns an entity not having opened something.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "haven't opened it"
+      ],
+      "near_miss_distinctions": [
+        "Identifies the entity in a state, not the object whose state is described; the excerpt leaves the holder implicit."
+      ],
+      "evidence_context_ids": [
+        "edge:966cd4b9f7de59f5b09ee17d52a90ad1"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::holder_of_state::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::home::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "home",
+      "definition": "A person's home involved in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "my home"
+      ],
+      "near_miss_distinctions": [
+        "Identifies a residence, not a home phone number."
+      ],
+      "evidence_context_ids": [
+        "edge:09a4aa403e135e4d93fe663c861dee43"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::home::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::home_phone::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "home_phone",
+      "definition": "The home telephone number or phone associated with the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "my home phone"
+      ],
+      "near_miss_distinctions": [
+        "More specific than home: this identifies a phone or phone number, not the residence itself."
+      ],
+      "evidence_context_ids": [
+        "edge:65631d71c32157ca9d916c50f6f5f1bc"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::home_phone::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::homes-to-be-sold::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "homes-to-be-sold",
+      "definition": "The homes being considered for sale in the event; the example only mentions homes with the most issues.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "The homes with the most issues"
+      ],
+      "near_miss_distinctions": [
+        "The sale status is encoded by the label but is not confirmed by the quoted excerpt."
+      ],
+      "evidence_context_ids": [
+        "edge:c4b85688c7ce5e99bc0dfaebf0a728fa"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::homes-to-be-sold::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::homes::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "homes",
+      "definition": "Homes counted or otherwise involved in the event; the example gives a quantity of homes.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "600 + homes"
+      ],
+      "near_miss_distinctions": [
+        "Unlike homes-to-be-sold, this evidence does not specify that the homes are for sale."
+      ],
+      "evidence_context_ids": [
+        "edge:9e933498453f560ea235a0951411cefb"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::homes::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::hoped_for_actor::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "hoped_for_actor",
+      "definition": "The person or entity hoped to step in or act in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "in hopes that one will step in"
+      ],
+      "near_miss_distinctions": [
+        "Identifies the hoped-for actor, not the person holding the hope."
+      ],
+      "evidence_context_ids": [
+        "edge:6fa78b6413b45b09a94d8cdd5bd59521"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::hoped_for_actor::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::host::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "host",
+      "definition": "The person or organization that hosts an event, service, or activity.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Scott Freeman hosted a pool",
+        "C2CX was hosting",
+        "hosted by a third party"
+      ],
+      "near_miss_distinctions": [
+        "Identifies the host, not necessarily the event hosted; hosted_pool is more specifically associated with hosting a pool."
+      ],
+      "evidence_context_ids": [
+        "edge:2e9d3a5c9af2544698ad178251b02973",
+        "edge:24da5d20de3150ccb320ba209ac66718",
+        "edge:b185d8b4d755568cb6e12f65dc39d4ca"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::host::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::hosted_pool::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "hosted_pool",
+      "definition": "The pool activity or arrangement being hosted in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "hosting a pool"
+      ],
+      "near_miss_distinctions": [
+        "Identifies what is hosted, not the host who organizes or provides it."
+      ],
+      "evidence_context_ids": [
+        "edge:98c370e6b7675425bc68f6b6ebb20945"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::hosted_pool::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::hotel::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "hotel",
+      "definition": "The hotel associated with a reservation or stay-related event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "there was no reservation",
+        "at this hotel"
+      ],
+      "near_miss_distinctions": [
+        "The first excerpt does not name a hotel; the role is clearest in the second, which explicitly refers to one."
+      ],
+      "evidence_context_ids": [
+        "edge:6d268fa85c0e5e0ca9a36d52c325d322",
+        "edge:efb1ca89ef065036abc0e66ff68ecfb0"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::hotel::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::hypothesized_caller::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "hypothesized_caller",
+      "definition": "The caller posited in a hypothetical account of the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the caller needs the recipient to say \"yes\""
+      ],
+      "near_miss_distinctions": [
+        "Identifies the hypothetical caller, not the recipient expected to respond."
+      ],
+      "evidence_context_ids": [
+        "edge:f710542df26d5cde91edfb29f9839c2b"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::hypothesized_caller::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::hypothesized_recipient::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "hypothesized_recipient",
+      "definition": "The recipient posited in a hypothetical event or exchange.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "the recipient to say \"yes\""
+      ],
+      "near_miss_distinctions": [
+        "Identifies the hypothetical recipient, rather than the caller initiating the exchange."
+      ],
+      "evidence_context_ids": [
+        "edge:d571c2048bd259948ed18c94b740bab0"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::hypothesized_recipient::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::hypothetical_actor::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "hypothetical_actor",
+      "definition": "The entity that would perform an action in a hypothetical event; the excerpt says 'if I did' without specifying the action.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "even if i did"
+      ],
+      "near_miss_distinctions": [
+        "The role is hypothetical rather than asserted as an actual actor; the excerpt does not establish the action."
+      ],
+      "evidence_context_ids": [
+        "edge:02ed8151a5a052259efe337bcd02ca13"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::hypothetical_actor::Event>Entity"
+    },
+    {
+      "definition_id": "semantic_role::hypothetical_believer::Event>Entity",
+      "semantic_class": "semantic_role",
+      "raw_label": "hypothetical_believer",
+      "definition": "The person imagined as believing something in a hypothetical event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "I could see how someone would believe that email"
+      ],
+      "near_miss_distinctions": [
+        "Identifies the hypothetical believer, not the email or proposition believed."
+      ],
+      "evidence_context_ids": [
+        "edge:21a7c2b9c10d5bc98f67b1799f7a0957"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::hypothetical_believer::Event>Entity"
+    }
+  ]
+}

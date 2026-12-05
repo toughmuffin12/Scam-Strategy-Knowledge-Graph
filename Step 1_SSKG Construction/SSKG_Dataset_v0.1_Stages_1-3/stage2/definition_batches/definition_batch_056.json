@@ -1,0 +1,1380 @@
+{
+  "definitions": [
+    {
+      "definition_id": "event_type::press_button::",
+      "semantic_class": "event_type",
+      "raw_label": "press_button",
+      "definition": "An actual or requested act of pressing a numbered button in response to an automated prompt, typically to choose an option or reach a representative. The examples include both an instruction whose completion is unknown and completed presses.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "press one to speak to a representative",
+        "I pressed one",
+        "When prompted to press “9” to speak to a representative, I did so."
+      ],
+      "near_miss_distinctions": [
+        "The instruction/request to press a button is distinct from performing the press; these examples use this label for both requested and completed action, so the distinction is not consistent."
+      ],
+      "evidence_context_ids": [
+        "event:c9b50625bfb753949b08a4cff24c0496",
+        "event:211f6ec92fd252ca8848d83aeb2e2fbf",
+        "event:93248b24c8d0572fba6c3f65bdcecc59"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::press_button::"
+    },
+    {
+      "definition_id": "event_type::press_button_action::",
+      "semantic_class": "event_type",
+      "raw_label": "press_button_action",
+      "definition": "A completed action in which the narrator presses a numbered button to obtain further information.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "I immediately knew that this was fraud so I pressed two to get more information."
+      ],
+      "near_miss_distinctions": [
+        "Unlike press_button_request, this is the press itself, not an instruction to press."
+      ],
+      "evidence_context_ids": [
+        "event:d1ff258eb49152299ffbecd1f0d3695c"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::press_button_action::"
+    },
+    {
+      "definition_id": "event_type::press_button_request::",
+      "semantic_class": "event_type",
+      "raw_label": "press_button_request",
+      "definition": "A recorded speaker's directive for the listener to press a specified numbered button; the request is the event, whether or not the listener complies.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Press 2 now"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from press_button_action, which is the listener's actual press."
+      ],
+      "evidence_context_ids": [
+        "event:f22a161433ae5ec0b6e4071a323f6894"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::press_button_request::"
+    },
+    {
+      "definition_id": "event_type::press_key::",
+      "semantic_class": "event_type",
+      "raw_label": "press_key",
+      "definition": "An instruction to press a specified key, here #1, to obtain information; compliance is not reported.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "for information about the case press #1"
+      ],
+      "near_miss_distinctions": [
+        "The evidence is an instruction rather than a reported completed key press; it does not establish whether a key or button distinction is intended."
+      ],
+      "evidence_context_ids": [
+        "event:e83a91048545516b9dd3e6506949c75c"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::press_key::"
+    },
+    {
+      "definition_id": "event_type::prevention::",
+      "semantic_class": "event_type",
+      "raw_label": "prevention",
+      "definition": "Preventing, or seeking to prevent, a person or organization from causing further harm such as scamming or taking advantage of others. The examples express a request, hope, or purpose, not established success.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "see that he doesn't get to scam anyone",
+        "I hope this stops him from scamming anyone else",
+        "pull them offline so I they can't take advantage of anyone else?",
+        "to avoid double claiming"
+      ],
+      "near_miss_distinctions": [
+        "prevention_intention explicitly represents a desire or intention to try to prevent harm; prevention here also includes hoped-for or purpose-framed outcomes, without claiming they occurred."
+      ],
+      "evidence_context_ids": [
+        "event:f07548d1fd4c56bdb5532cf231da223d",
+        "event:36fb804763105909be8e007398668c70",
+        "event:cca58355b5c05ccc90be7bcf5bdcf80a",
+        "event:9501aa3090575c4fb788ed36e0bb8b8d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::prevention::"
+    },
+    {
+      "definition_id": "event_type::prevention_intention::",
+      "semantic_class": "event_type",
+      "raw_label": "prevention_intention",
+      "definition": "A person's expressed desire or intention to try to prevent another person from being deceived or harmed; actual preventive action or success is not entailed.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "We really worry about some other girl falling for this and wanted to try to prevent that from happening.",
+        "I don't want anybody else to fall for these people's fake business."
+      ],
+      "near_miss_distinctions": [
+        "Unlike prevention, this label specifically captures an expressed intention or desire, not prevention as a hoped-for or purpose-framed outcome."
+      ],
+      "evidence_context_ids": [
+        "event:2a6b16cdc1895a6ea44e9e4605de335e",
+        "event:1a56ec687a1a5db9b9aaf34e622ec4fc"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::prevention_intention::"
+    },
+    {
+      "definition_id": "event_type::price::",
+      "semantic_class": "event_type",
+      "raw_label": "price",
+      "definition": "A stated monetary amount identified as the price of an item; the currency is not specified in the example.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The price if the quilt is 59.90."
+      ],
+      "near_miss_distinctions": [
+        "Unlike price_claim or price_communication, the example does not identify a speaker or a communicative act."
+      ],
+      "evidence_context_ids": [
+        "event:be453d13a02456399f745150809699e0"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::price::"
+    },
+    {
+      "definition_id": "event_type::price_and_discount_presentation::",
+      "semantic_class": "event_type",
+      "raw_label": "price_and_discount_presentation",
+      "definition": "A presentation of a product's ordinary price range together with a discount being offered for a holiday.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "the cost was within what the breed goes for but for the Holiday they were giving a discount"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a simple price statement, this combines a price assessment with a discount offer."
+      ],
+      "evidence_context_ids": [
+        "event:bf589761cfdd50e6afa8f17b221836b7"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::price_and_discount_presentation::"
+    },
+    {
+      "definition_id": "event_type::price_and_offer_communication::",
+      "semantic_class": "event_type",
+      "raw_label": "price_and_offer_communication",
+      "definition": "A representative communicates a service price while also expressing a desire to sell a related product or plan.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "said it would cost $175.99 plus tax and he wanted to sell me Apple care."
+      ],
+      "near_miss_distinctions": [
+        "Unlike price_communication, which reports the communicated amount, this example also includes a sales offer."
+      ],
+      "evidence_context_ids": [
+        "event:7bc26337f4625d0185e45589254e2d94"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::price_and_offer_communication::"
+    },
+    {
+      "definition_id": "event_type::price_and_sale_claim::",
+      "semantic_class": "event_type",
+      "raw_label": "price_and_sale_claim",
+      "definition": "A seller's reported claim that an item is on sale for a stated price and limited period.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "They stated it was on sale for $39.99 for a limited time."
+      ],
+      "near_miss_distinctions": [
+        "Unlike price_claim, this includes a sale/limited-time status in addition to an amount."
+      ],
+      "evidence_context_ids": [
+        "event:f7a0ca27d87652fd83c5be1343a82940"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::price_and_sale_claim::"
+    },
+    {
+      "definition_id": "event_type::price_assessment::",
+      "semantic_class": "event_type",
+      "raw_label": "price_assessment",
+      "definition": "A person's evaluation or impression that a product's price seems normal.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "price seemed to be normal"
+      ],
+      "near_miss_distinctions": [
+        "This is an assessment of a price, rather than communication of a quoted price or a factual price statement."
+      ],
+      "evidence_context_ids": [
+        "event:7f40a424ef845ded9a4406d62d0fb220"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::price_assessment::"
+    },
+    {
+      "definition_id": "event_type::price_claim::",
+      "semantic_class": "event_type",
+      "raw_label": "price_claim",
+      "definition": "A price proposition attributed to a speaker, including a price for an item and, in one example, shipping included.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "She cost 600.00",
+        "He said the puppy was for 570.00 dollars which included shipping."
+      ],
+      "near_miss_distinctions": [
+        "Unlike price, these examples attribute the stated amount to a seller or other speaker; price_communication more explicitly frames the event as telling someone."
+      ],
+      "evidence_context_ids": [
+        "event:f39f6ffb4ac35b85bf7bdeada2231fa5",
+        "event:bec030a094085b6b86207e21f5d6bfd4"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::price_claim::"
+    },
+    {
+      "definition_id": "event_type::price_communication::",
+      "semantic_class": "event_type",
+      "raw_label": "price_communication",
+      "definition": "A person or organization tells the narrator the amount it will cost to repair or purchase something.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "They told me that in order to fix it it'll take $390",
+        "was told it would be 109.00"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a bare price_claim, the examples foreground the act of telling the price to the narrator."
+      ],
+      "evidence_context_ids": [
+        "event:b2d5756d5b6d5d6a9566b7774c4cb064",
+        "event:6bcd5c9a714c5c998eb726ffd15862a9"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::price_communication::"
+    },
+    {
+      "definition_id": "event_type::price_comparison::",
+      "semantic_class": "event_type",
+      "raw_label": "price_comparison",
+      "definition": "A tentative comparison asserting that the price paid matches the price of most products on a site.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Apparently, the price i paid for product, same price for almost all their \"products\"."
+      ],
+      "near_miss_distinctions": [
+        "Unlike price_assessment, this compares a price with prices for other products."
+      ],
+      "evidence_context_ids": [
+        "event:69158bba1dbc53fd8c135c2a1737c8ad"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::price_comparison::"
+    },
+    {
+      "definition_id": "event_type::price_confirmation::",
+      "semantic_class": "event_type",
+      "raw_label": "price_confirmation",
+      "definition": "A representative confirms stated prices for support and a related program in response to a price inquiry or discussion.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "confirmed how much it was going to cost me which was $179.99 for the support and $199.99 for the Apple care program."
+      ],
+      "near_miss_distinctions": [
+        "Unlike an initial price_communication, this specifically reports confirmation of amounts."
+      ],
+      "evidence_context_ids": [
+        "event:f01df7155dc35ace8ca10f5480c52058"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::price_confirmation::"
+    },
+    {
+      "definition_id": "event_type::price_display::",
+      "semantic_class": "event_type",
+      "raw_label": "price_display",
+      "definition": "A site or other presentation features items at low prices; the example does not specify a particular amount.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "It featured items at very low prices"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a price_claim, the evidence describes displayed pricing generally rather than an attributed, specific price proposition."
+      ],
+      "evidence_context_ids": [
+        "event:11ffcbd5ba2759efb36d11130e81b2b6"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::price_display::"
+    },
+    {
+      "definition_id": "event_type::price_finding::",
+      "semantic_class": "event_type",
+      "raw_label": "price_finding",
+      "definition": "Successfully locating products or assets at prices evaluated as reasonable.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "reasonable prices for the tractors and warehouses which I successfully found"
+      ],
+      "near_miss_distinctions": [
+        "Unlike price_assessment, this concerns finding items at such prices, not merely judging a price."
+      ],
+      "evidence_context_ids": [
+        "event:1ff5cc6ea85e5c43b7c5155d561453f7"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::price_finding::"
+    },
+    {
+      "definition_id": "event_type::price_motive_assessment::",
+      "semantic_class": "event_type",
+      "raw_label": "price_motive_assessment",
+      "definition": "A speaker's speculation about the purpose of an advertised price, here that it is intended to attract potential buyers.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "This price is advertised probably to attract potential buyers."
+      ],
+      "near_miss_distinctions": [
+        "Unlike price_assessment, this evaluates the likely motive for advertising a price rather than the price's level or fairness."
+      ],
+      "evidence_context_ids": [
+        "event:163ba2d6e52957a2bbbeabd26cf7ebb1"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::price_motive_assessment::"
+    },
+    {
+      "definition_id": "event_type::price_negotiation::",
+      "semantic_class": "event_type",
+      "raw_label": "price_negotiation",
+      "definition": "A reported negotiation in which the narrator succeeds in lowering a demanded cost to a specified amount.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "I was able to lower the cost to $500.00."
+      ],
+      "near_miss_distinctions": [
+        "Unlike price_reduction, this example attributes the lower amount to a negotiation involving the narrator."
+      ],
+      "evidence_context_ids": [
+        "event:234d9662c8e15708bbd429bbd6b56417"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::price_negotiation::"
+    },
+    {
+      "definition_id": "event_type::price_objection::",
+      "semantic_class": "event_type",
+      "raw_label": "price_objection",
+      "definition": "A person objects to a price as unfair or unreasonable for the area or item involved.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "I told him that price is not fair because it is unreasonable for that small area"
+      ],
+      "near_miss_distinctions": [
+        "Unlike price_assessment, this is an expressed objection directed to another person, not merely an internal evaluation."
+      ],
+      "evidence_context_ids": [
+        "event:5d59dc37f2c55efcb757e20794a06c71"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::price_objection::"
+    },
+    {
+      "definition_id": "event_type::price_offer::",
+      "semantic_class": "event_type",
+      "raw_label": "price_offer",
+      "definition": "A representative offers or gives a price for proposed work, characterized by the narrator as exceptionally good.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "then gives an unbeatable price"
+      ],
+      "near_miss_distinctions": [
+        "Unlike price_communication, the framing is an offered price rather than merely information about cost."
+      ],
+      "evidence_context_ids": [
+        "event:d2d8acf34c8b5c77b9ce0614bc90ef65"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::price_offer::"
+    },
+    {
+      "definition_id": "event_type::price_outcome::",
+      "semantic_class": "event_type",
+      "raw_label": "price_outcome",
+      "definition": "A reported eventual cost for something; the amount is redacted and its relation to an earlier promised amount is unclear.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "which turned out to be $**"
+      ],
+      "near_miss_distinctions": [
+        "Unlike price_promise, this concerns an eventual cost rather than a promised one; no numerical comparison can be recovered here."
+      ],
+      "evidence_context_ids": [
+        "event:8222e0c994735144ae69cfb4d599b788"
+      ],
+      "uncertainty": "high",
+      "context_key": "event_type::price_outcome::"
+    },
+    {
+      "definition_id": "event_type::price_promise::",
+      "semantic_class": "event_type",
+      "raw_label": "price_promise",
+      "definition": "A document is reported to promise a cost, with a stated discount; the redacted amount cannot be determined.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "a legit document that promised a cost of $** plus 10% discount"
+      ],
+      "near_miss_distinctions": [
+        "Unlike price_outcome, this is a promised rather than an eventual cost."
+      ],
+      "evidence_context_ids": [
+        "event:94efa98869995d7d8cbf6b00b3e05420"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::price_promise::"
+    },
+    {
+      "definition_id": "event_type::price_proposition::",
+      "semantic_class": "event_type",
+      "raw_label": "price_proposition",
+      "definition": "The content of an advertisement asserting a specific price for an order.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "an ad advertising a price of $3.95USD for my order"
+      ],
+      "near_miss_distinctions": [
+        "Unlike price_statement, this example identifies the price assertion as the content of an ad."
+      ],
+      "evidence_context_ids": [
+        "event:47c596fee8155aec8b24747eab39f266"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::price_proposition::"
+    },
+    {
+      "definition_id": "event_type::price_question::",
+      "semantic_class": "event_type",
+      "raw_label": "price_question",
+      "definition": "A caller asks for the price of a car, although that price was already posted in a listing.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "They asked the price of the car (which was posted on the craigslist ad)"
+      ],
+      "near_miss_distinctions": [
+        "Unlike price_communication, this is a request for price information, not an answer or quote."
+      ],
+      "evidence_context_ids": [
+        "event:8e204a92e39c5e808e270c7903033963"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::price_question::"
+    },
+    {
+      "definition_id": "event_type::price_quote::",
+      "semantic_class": "event_type",
+      "raw_label": "price_quote",
+      "definition": "A person states the amount charged or required for a service, package, or item, sometimes including payment method, shipping, or bundled components.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "They said it would cost $500 payable by Bitcoin",
+        "He charged $820. for puppy to be delivered to our doorstep which included: 11 week old puppy (beagle), shots, wormed, plane trip from Texas, delivered to our door.",
+        "The price of 600 plus 200 for shipping."
+      ],
+      "near_miss_distinctions": [
+        "Unlike price_claim, these examples frame the amount as a quote or charge; the precise distinction is not fully established by the limited examples."
+      ],
+      "evidence_context_ids": [
+        "event:8c94dda42091512ba2b70af403b2c748",
+        "event:479a5b29b1415ccb894c90d55331d593",
+        "event:eca84843aba4514699c2490080a662de"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::price_quote::"
+    },
+    {
+      "definition_id": "event_type::price_reduction::",
+      "semantic_class": "event_type",
+      "raw_label": "price_reduction",
+      "definition": "A seller or service provider lowers a quoted price after the narrator says they cannot afford it.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "they lowered it to $249"
+      ],
+      "near_miss_distinctions": [
+        "Unlike price_negotiation, the example emphasizes the provider lowering the price in response to inability to pay, without describing the process as a negotiation."
+      ],
+      "evidence_context_ids": [
+        "event:8ce07cbb1d9d53a1a4b217d93cf2a330"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::price_reduction::"
+    },
+    {
+      "definition_id": "event_type::price_statement::",
+      "semantic_class": "event_type",
+      "raw_label": "price_statement",
+      "definition": "A person, email, or other message states a cost or price amount, including a range or a stated fee.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Instead, they directly mention a very low price ($350)",
+        "it will cost about $125.00 up to $150.00",
+        "the lady ( I thought she was Sophey) told me it was $30"
+      ],
+      "near_miss_distinctions": [
+        "Unlike price_assessment, this reports an amount rather than a judgment; the examples do not consistently distinguish it from price_communication."
+      ],
+      "evidence_context_ids": [
+        "event:f4443370d04a53d88fc0536a3c1c9d24",
+        "event:a8ed704bfaf559d2ae77ca8315b2075e",
+        "event:3b43303096eb5d1ba7263439bfffd3e2"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::price_statement::"
+    },
+    {
+      "definition_id": "event_type::price_status_proposition::",
+      "semantic_class": "event_type",
+      "raw_label": "price_status_proposition",
+      "definition": "A proposition about whether items are full-priced, used here to qualify the scope of a refund commitment.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "but technically nothing is full priced"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a price statement naming an amount, this asserts a pricing status."
+      ],
+      "evidence_context_ids": [
+        "event:68be7c22252f571eb3b392bd48d90bc7"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::price_status_proposition::"
+    },
+    {
+      "definition_id": "event_type::printing::",
+      "semantic_class": "event_type",
+      "raw_label": "printing",
+      "definition": "Printing shipping labels, either as a proposed work task or as an action the narrator performs.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "print new shipping labels",
+        "which i print out"
+      ],
+      "near_miss_distinctions": [
+        "The examples conflict in whether printing is proposed or completed; the label covers the printing activity without specifying status."
+      ],
+      "evidence_context_ids": [
+        "event:68292874d5dc504b8073dc12aed9bbfb",
+        "event:99eaae405f34535b9294261436569996"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::printing::"
+    },
+    {
+      "definition_id": "event_type::prior_activity::",
+      "semantic_class": "event_type",
+      "raw_label": "prior_activity",
+      "definition": "An activity reported as having occurred before the current contact or event; here, applying for work.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "I had been applying"
+      ],
+      "near_miss_distinctions": [
+        "Unlike prior_work_experience, the example does not specify completed employment or professional experience."
+      ],
+      "evidence_context_ids": [
+        "event:395445ecccc35d0e90ce29df7e805b16"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::prior_activity::"
+    },
+    {
+      "definition_id": "event_type::prior_awareness::",
+      "semantic_class": "event_type",
+      "raw_label": "prior_awareness",
+      "definition": "The narrator reports having heard about the matter characterized as a scam before a later event, here hanging up.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "I had heard about this scam before"
+      ],
+      "near_miss_distinctions": [
+        "Unlike prior_contact_claim, this is the narrator's reported knowledge, not a speaker's claim about earlier contact."
+      ],
+      "evidence_context_ids": [
+        "event:511d48fe79be5458a689cbe520561a49"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::prior_awareness::"
+    },
+    {
+      "definition_id": "event_type::prior_contact_claim::",
+      "semantic_class": "event_type",
+      "raw_label": "prior_contact_claim",
+      "definition": "A recorded speaker claims to have tried to contact the listener previously, including a claim that the current attempt is the final one; the history is not independently established.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "We have been trying to contact you and this is our final attempt."
+      ],
+      "near_miss_distinctions": [
+        "Unlike prior_similar_calls, this is a claim made within a message rather than the narrator's report of multiple calls."
+      ],
+      "evidence_context_ids": [
+        "event:f499651ca188522bacccc290b1e9f432"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::prior_contact_claim::"
+    },
+    {
+      "definition_id": "event_type::prior_delivery_experience::",
+      "semantic_class": "event_type",
+      "raw_label": "prior_delivery_experience",
+      "definition": "The narrator recounts earlier delivery times for parcels ordered from stores, including that they sometimes took up to a month.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "sometimes parcels that i have order from stores in London,England take up to a month to get it"
+      ],
+      "near_miss_distinctions": [
+        "Unlike product receipt, this is a recollection of prior delivery experience, not receipt of the item in the current transaction."
+      ],
+      "evidence_context_ids": [
+        "event:95a94c3706825a9dbfbdb2d9fd6ee92d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::prior_delivery_experience::"
+    },
+    {
+      "definition_id": "event_type::prior_inspection_and_advice::",
+      "semantic_class": "event_type",
+      "raw_label": "prior_inspection_and_advice",
+      "definition": "A report of an earlier inspection followed by advice or instructions to obtain third-party duct cleaning.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "they had done so previously and had instructed I have a third party come clean the ducts"
+      ],
+      "near_miss_distinctions": [
+        "Unlike prior_activity generally, this specifies both a past inspection and related advice."
+      ],
+      "evidence_context_ids": [
+        "event:153836f0646f5062b5d3415ec5b3bb4f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::prior_inspection_and_advice::"
+    },
+    {
+      "definition_id": "event_type::prior_papers_question::",
+      "semantic_class": "event_type",
+      "raw_label": "prior_papers_question",
+      "definition": "A person asks whether the reporting person remembers having previously filled out papers or related materials.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "He said don't you remember you had filled out papers and stuff"
+      ],
+      "near_miss_distinctions": [
+        "This is a question invoking a claimed prior activity, not independent evidence that the papers were completed."
+      ],
+      "evidence_context_ids": [
+        "event:9c1a3cd22ff553299ed56ae247e34c8a"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::prior_papers_question::"
+    },
+    {
+      "definition_id": "event_type::prior_payment::",
+      "semantic_class": "event_type",
+      "raw_label": "prior_payment",
+      "definition": "The narrator reports having made an earlier payment in connection with the same loan company and characterizes that earlier matter as a scam that had been taken care of.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "the last time I did pay it for this same loan company it was a scam and I had already taken care of it"
+      ],
+      "near_miss_distinctions": [
+        "Unlike prior_payment_claim, this is the narrator's account of an earlier payment rather than a claim directed to another person that a bill was paid."
+      ],
+      "evidence_context_ids": [
+        "event:e0ac9435585c5cf384b5969679b1ede5"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::prior_payment::"
+    },
+    {
+      "definition_id": "event_type::prior_payment_claim::",
+      "semantic_class": "event_type",
+      "raw_label": "prior_payment_claim",
+      "definition": "The narrator asserts that a bill had been paid off long before the current event.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "I paid that bill off long ago."
+      ],
+      "near_miss_distinctions": [
+        "Unlike prior_payment, this example is a concise assertion concerning a bill, with no additional account of a prior transaction."
+      ],
+      "evidence_context_ids": [
+        "event:04b8da3706d75ef4a9a2baeca3220a07"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::prior_payment_claim::"
+    },
+    {
+      "definition_id": "event_type::prior_reply::",
+      "semantic_class": "event_type",
+      "raw_label": "prior_reply",
+      "definition": "A message thanks its recipient for responding, thereby indicating a preceding reply from the narrator.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Thanks for getting back to me."
+      ],
+      "near_miss_distinctions": [
+        "The evidence indicates a prior response but does not provide its content or establish its form."
+      ],
+      "evidence_context_ids": [
+        "event:80d63db2baa6564b8f8b61c500d9df2a"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::prior_reply::"
+    },
+    {
+      "definition_id": "event_type::prior_reporting::",
+      "semantic_class": "event_type",
+      "raw_label": "prior_reporting",
+      "definition": "A report that a phone number had already been reported before the current account.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "it's been reported before"
+      ],
+      "near_miss_distinctions": [
+        "Unlike prior_awareness, this concerns earlier reporting of a number, not merely knowing about a scam."
+      ],
+      "evidence_context_ids": [
+        "event:f9e3c43b900d532d9b5418b9660ae217"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::prior_reporting::"
+    },
+    {
+      "definition_id": "event_type::prior_similar_calls::",
+      "semantic_class": "event_type",
+      "raw_label": "prior_similar_calls",
+      "definition": "A narrator says the current call is the third call with the same message, implying two earlier similar calls from different numbers.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "This is the third call all from different numbers that have the same message."
+      ],
+      "near_miss_distinctions": [
+        "Unlike prior_contact_claim, this is the narrator's count of similar calls rather than a recorded caller's claim of previous contact."
+      ],
+      "evidence_context_ids": [
+        "event:3943e05342e855a4af73cd93cd8298a4"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::prior_similar_calls::"
+    },
+    {
+      "definition_id": "event_type::prior_similar_incident::",
+      "semantic_class": "event_type",
+      "raw_label": "prior_similar_incident",
+      "definition": "The narrator reports that a similar incident happened to them years before the current account; its actor and details are unspecified.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "This happened to me about 8 years ago when I lived in the State of Florida as well"
+      ],
+      "near_miss_distinctions": [
+        "Unlike prior_similar_calls, this refers to a prior incident rather than repeated calls."
+      ],
+      "evidence_context_ids": [
+        "event:fbcba0e774de5c5fad78e02a7d5028f9"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::prior_similar_incident::"
+    },
+    {
+      "definition_id": "event_type::prior_work_experience::",
+      "semantic_class": "event_type",
+      "raw_label": "prior_work_experience",
+      "definition": "The narrator reports having previously performed secret shopper work for a marketing company, characterized as legitimate.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "having done secret shopper work before (LEGITIMATELY) and for a marketing company"
+      ],
+      "near_miss_distinctions": [
+        "Unlike prior_activity, this specifically identifies prior work experience."
+      ],
+      "evidence_context_ids": [
+        "event:c12b8fbd73b55fd19232650928d8aeec"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::prior_work_experience::"
+    },
+    {
+      "definition_id": "event_type::prize_balance_and_tax_claim::",
+      "semantic_class": "event_type",
+      "raw_label": "prize_balance_and_tax_claim",
+      "definition": "A letter states a balance associated with prize winnings and a separate tax amount; the amounts are presented as claims in the letter.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The balance of your prize winning $492.044.25. Tax amount $7,500."
+      ],
+      "near_miss_distinctions": [
+        "Unlike prize_claim, this gives a stated balance and tax obligation rather than simply saying someone won a prize."
+      ],
+      "evidence_context_ids": [
+        "event:1e28435cd73057f9b1b8629810bec194"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::prize_balance_and_tax_claim::"
+    },
+    {
+      "definition_id": "event_type::prize_claim::",
+      "semantic_class": "event_type",
+      "raw_label": "prize_claim",
+      "definition": "A caller communicates that someone has won a prize, which may consist of money, a car, or additional benefits; the reported win is not independently established.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "She said I won 2nd place for a grand prize of $2.9 million, as well as, a 2018 Mercedes Benz coupe.",
+        "They told her she won a car and 2.5 million dollars.",
+        "Along with this came a free Geico insurance for a year, a gas card for several months, and a Wal-Mart gift card."
+      ],
+      "near_miss_distinctions": [
+        "Unlike prize_delivery, this concerns the claimed winning or its benefits, not sending or receiving a prize."
+      ],
+      "evidence_context_ids": [
+        "event:64db4f9bce8b5114a919070473dbf59b",
+        "event:3fe772f82f495692aedaab1a97f9e49a",
+        "event:74673eb1670851e0b5ebb52a9c2765ec"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::prize_claim::"
+    },
+    {
+      "definition_id": "event_type::prize_claim_communication::",
+      "semantic_class": "event_type",
+      "raw_label": "prize_claim_communication",
+      "definition": "A caller communicates during a call that the narrator has won a specified monetary prize from a named organization.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Phone call from “James Fisher” (who has an accent) that I have won $1,000,000 from Publishers Clearing House."
+      ],
+      "near_miss_distinctions": [
+        "Closely related to prize_claim; this example specifically foregrounds communication during a call and names the asserted source of the prize."
+      ],
+      "evidence_context_ids": [
+        "event:b2f1aa0846f55059b60d4d8f7c5ccc80"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::prize_claim_communication::"
+    },
+    {
+      "definition_id": "event_type::prize_delivery::",
+      "semantic_class": "event_type",
+      "raw_label": "prize_delivery",
+      "definition": "A claim or stated plan that a prize will be delivered or sent to the recipient; the examples do not establish completed delivery.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "to receive the prize Tomorrow",
+        "SHE WANTS $ 1200 DOLLARS US FUND TO SEND ***** ********* $ 500,000.00 DOLLARS"
+      ],
+      "near_miss_distinctions": [
+        "Unlike prize_claim, this focuses on future receipt or sending; neither example establishes that the prize arrived."
+      ],
+      "evidence_context_ids": [
+        "event:aa16819199d75098ae4aa0734d317b58",
+        "event:45f3c4b19073549e8c92d8d5c45a8213"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::prize_delivery::"
+    },
+    {
+      "definition_id": "event_type::prize_entitlement_claim::",
+      "semantic_class": "event_type",
+      "raw_label": "prize_entitlement_claim",
+      "definition": "A letter asserts that its recipient is entitled to a stated prize sum and describes a payment and delivery method.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Therefore, you are entitled to the sum of $500,000 payable to you by certified check and will be delivered to you by our special courier company."
+      ],
+      "near_miss_distinctions": [
+        "Unlike prize_claim, this asserts entitlement and specifies payment/delivery terms rather than simply communicating a win."
+      ],
+      "evidence_context_ids": [
+        "event:2c1c5de0c8515f72a1955f5bea217444"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::prize_entitlement_claim::"
+    },
+    {
+      "definition_id": "event_type::prize_proposition::",
+      "semantic_class": "event_type",
+      "raw_label": "prize_proposition",
+      "definition": "The content of a caller's assertion that a person won a car and monetary prize; the account does not establish that the win occurred.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "she won a car and 2.5 million dollars"
+      ],
+      "near_miss_distinctions": [
+        "Closely related to prize_win; this label frames the assertion as proposition content rather than an independently established event."
+      ],
+      "evidence_context_ids": [
+        "event:48d6b64805e05173ba92af780e2f5eeb"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::prize_proposition::"
+    },
+    {
+      "definition_id": "event_type::prize_win::",
+      "semantic_class": "event_type",
+      "raw_label": "prize_win",
+      "definition": "A caller's proposition that the narrator won a monetary prize, sometimes with a car; the narrative does not independently establish an actual win.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "you won 2.5 millon dollars and a car",
+        "you have won 2.5 millon dollars",
+        "claiming I had won a 3.5 Million US Dollar secondary prize and an additional Consolidation Mercedes Benz Car"
+      ],
+      "near_miss_distinctions": [
+        "The label names a win, but the evidence is reported as a caller's claim, not confirmation that the narrator received or was entitled to a prize."
+      ],
+      "evidence_context_ids": [
+        "event:d0e24b4fbfcc50b09fb02cbb0255661f",
+        "event:e3ce26780e835454b9c1a4c0d098e3c9",
+        "event:330ffe00d7b25049a768199a95673ae4"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::prize_win::"
+    },
+    {
+      "definition_id": "event_type::prize_winner_proposition::",
+      "semantic_class": "event_type",
+      "raw_label": "prize_winner_proposition",
+      "definition": "A proposition that an unidentified winner of a supermarket customer sweepstakes raffle will win a stated total amount.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "Winner of Supermarket customer sweepstakes raffle draw winning a total of $980,000."
+      ],
+      "near_miss_distinctions": [
+        "Unlike prize_win, this does not identify the narrator as the winner and is phrased as a general winner proposition."
+      ],
+      "evidence_context_ids": [
+        "event:92ec3c99a1c3536285b985792ef160e9"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::prize_winner_proposition::"
+    },
+    {
+      "definition_id": "event_type::probation::",
+      "semantic_class": "event_type",
+      "raw_label": "probation",
+      "definition": "A proposed two-week probation period that is to precede an offered monthly income; entry into the period is not reported.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "after a 2 week period of being on probation"
+      ],
+      "near_miss_distinctions": [
+        "Unlike probation_and_purchase_orders, this evidence does not specify required tasks during probation."
+      ],
+      "evidence_context_ids": [
+        "event:afef961298ed55c8a8e11c1bf9399104"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::probation::"
+    },
+    {
+      "definition_id": "event_type::probation_and_purchase_orders::",
+      "semantic_class": "event_type",
+      "raw_label": "probation_and_purchase_orders",
+      "definition": "A described offer requires a prospective employee to complete eight purchase orders during a two-week probation, with the orders said to be prepaid and require no out-of-pocket spending.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "There is a two week probation period where you complete 8 purchase orders which they pay for in advance, nothing out of pocket."
+      ],
+      "near_miss_distinctions": [
+        "Unlike probation alone, this combines the probation period with specified purchase-order requirements and payment terms."
+      ],
+      "evidence_context_ids": [
+        "event:88ae534b43245f0f91579d1425aedb3c"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::probation_and_purchase_orders::"
+    },
+    {
+      "definition_id": "event_type::problem_description::",
+      "semantic_class": "event_type",
+      "raw_label": "problem_description",
+      "definition": "The narrator describes what happened during an attempt to update Garmin; the particular problem is not specified in the excerpt.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "I described what happened while I was trying to update my Garmin"
+      ],
+      "near_miss_distinctions": [
+        "This records describing a problem, not necessarily the underlying technical issue or its resolution."
+      ],
+      "evidence_context_ids": [
+        "event:1dcf7e63a3c65f548db9d5d873dbfa2f"
+      ],
+      "uncertainty": "high",
+      "context_key": "event_type::problem_description::"
+    },
+    {
+      "definition_id": "event_type::procedure_repetition::",
+      "semantic_class": "event_type",
+      "raw_label": "procedure_repetition",
+      "definition": "The narrator repeats a previously performed procedure on a related website, using a different name and the narrator's daughter's email.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "I repeated the same procedure on the sister website (using a diff name & my daughters email)"
+      ],
+      "near_miss_distinctions": [
+        "Unlike a first-time procedure, this explicitly reports repeating an earlier procedure."
+      ],
+      "evidence_context_ids": [
+        "event:8e61b022580e513b8c7311e2eec3a02c"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::procedure_repetition::"
+    },
+    {
+      "definition_id": "event_type::proceed_by_chat::",
+      "semantic_class": "event_type",
+      "raw_label": "proceed_by_chat",
+      "definition": "An instruction or request for the narrator to continue a process through online chat; the narrator's compliance is not stated.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "asking me to proceed with the process through \"chatting online\""
+      ],
+      "near_miss_distinctions": [
+        "Unlike proceed_request_messages, this identifies the requested means of proceeding rather than the ongoing receipt of messages."
+      ],
+      "evidence_context_ids": [
+        "event:fcf6af09b47d5a539406f90148528248"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::proceed_by_chat::"
+    },
+    {
+      "definition_id": "event_type::proceed_request_messages::",
+      "semantic_class": "event_type",
+      "raw_label": "proceed_request_messages",
+      "definition": "The narrator reports continuing to receive messages asking them to proceed with a process through online chat, specifically FB Messenger.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "I am continuing to be sent messages asking me to proceed with the process through \"chatting online\" with FB Messenger"
+      ],
+      "near_miss_distinctions": [
+        "Unlike proceed_by_chat, this captures the continuing messages and their request, not only the requested action."
+      ],
+      "evidence_context_ids": [
+        "event:0862cc33a494553691768485f4c9e25d"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::proceed_request_messages::"
+    },
+    {
+      "definition_id": "event_type::process_money::",
+      "semantic_class": "event_type",
+      "raw_label": "process_money",
+      "definition": "A reported purpose of sending a code: enabling unidentified people to process money they say they will send to the narrator.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "so they can process the money they will send me."
+      ],
+      "near_miss_distinctions": [
+        "The evidence describes a claimed future money-processing purpose, not a completed transfer or confirmed processing."
+      ],
+      "evidence_context_ids": [
+        "event:dad790c7323651eaa8237abec8caac65"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::process_money::"
+    },
+    {
+      "definition_id": "event_type::process_nonprogression::",
+      "semantic_class": "event_type",
+      "raw_label": "process_nonprogression",
+      "definition": "The narrator reports not proceeding beyond the second step concerning check deposit; whether that step itself was completed is unclear.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "I didn’t go past the second step of depositing the check."
+      ],
+      "near_miss_distinctions": [
+        "This describes limited progression through a process, not a claim about the final processing status of the check."
+      ],
+      "evidence_context_ids": [
+        "event:5d266158be385685a5327ebb198394c2"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::process_nonprogression::"
+    },
+    {
+      "definition_id": "event_type::process_timeline_claim::",
+      "semantic_class": "event_type",
+      "raw_label": "process_timeline_claim",
+      "definition": "A reported claim that a process will take 30 business days from receipt of the narrator's consent; neither receipt of consent nor completion is established.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "It will take 30 business days from the date of receipt of my consent."
+      ],
+      "near_miss_distinctions": [
+        "Unlike processing_delay_claim, this gives a duration and starting condition rather than reporting a current delay."
+      ],
+      "evidence_context_ids": [
+        "event:e15fb99f5f435cf6a13b996df09055ea"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::process_timeline_claim::"
+    },
+    {
+      "definition_id": "event_type::processing_delay_claim::",
+      "semantic_class": "event_type",
+      "raw_label": "processing_delay_claim",
+      "definition": "A seller's email claims that processing is delayed and attributes the delay to high product demand.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "We are so sorry for the delayed of our processing time but due to high demand of those products"
+      ],
+      "near_miss_distinctions": [
+        "Unlike processing_time_possibility, this reports a delay as existing rather than a possibility of taking longer."
+      ],
+      "evidence_context_ids": [
+        "event:713112576ad05da0aa1d7c238e31975f"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::processing_delay_claim::"
+    },
+    {
+      "definition_id": "event_type::processing_status::",
+      "semantic_class": "event_type",
+      "raw_label": "processing_status",
+      "definition": "A reply states that an order is being processed; the reported status is not independently verified.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "stating that it was being processed"
+      ],
+      "near_miss_distinctions": [
+        "Unlike processing_delay_claim, this gives an in-progress status without mentioning delay."
+      ],
+      "evidence_context_ids": [
+        "event:cf8b8cb3969f506c80b0bd398959838e"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::processing_status::"
+    },
+    {
+      "definition_id": "event_type::processing_time_possibility::",
+      "semantic_class": "event_type",
+      "raw_label": "processing_time_possibility",
+      "definition": "A seller states that processing might take a few days longer than expected.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "the processing time may take a few days longer than expected"
+      ],
+      "near_miss_distinctions": [
+        "Unlike processing_delay_claim, the delay is presented as a possibility rather than a confirmed current delay."
+      ],
+      "evidence_context_ids": [
+        "event:7d7ee36aca9a55868db370c69a20433b"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::processing_time_possibility::"
+    },
+    {
+      "definition_id": "event_type::product receipt::",
+      "semantic_class": "event_type",
+      "raw_label": "product receipt",
+      "definition": "The narrator receives a product after completing a survey; the account does not clarify further details about the item or delivery.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "I completed the survey received the product."
+      ],
+      "near_miss_distinctions": [
+        "Unlike prior_delivery_experience, this is receipt associated with the current survey rather than a recollection of earlier deliveries."
+      ],
+      "evidence_context_ids": [
+        "event:5de9c543592e5bf98f8080872a2aec21"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::product receipt::"
+    },
+    {
+      "definition_id": "event_type::product_appearance::",
+      "semantic_class": "event_type",
+      "raw_label": "product_appearance",
+      "definition": "A report that customers said a product's appearance differed substantially from its advertisement.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "looked nothing like the add"
+      ],
+      "near_miss_distinctions": [
+        "Unlike product_condition, this concerns resemblance to advertising rather than a physical defect or state."
+      ],
+      "evidence_context_ids": [
+        "event:18a99714525d57bb838935a78ba288f7"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::product_appearance::"
+    },
+    {
+      "definition_id": "event_type::product_browsing::",
+      "semantic_class": "event_type",
+      "raw_label": "product_browsing",
+      "definition": "The narrator looks through other products on a website.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "where I looked through other products"
+      ],
+      "near_miss_distinctions": [
+        "This is viewing or browsing offerings, not comparing, buying, or receiving products."
+      ],
+      "evidence_context_ids": [
+        "event:d9efc233f2fc53b9ab7ee24e05d4a8bb"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::product_browsing::"
+    },
+    {
+      "definition_id": "event_type::product_comparison::",
+      "semantic_class": "event_type",
+      "raw_label": "product_comparison",
+      "definition": "A comparison between products received or bought and their online depictions or offerings, with a reported mismatch.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "some of the charms weren't the same as displayed on site such as the elephant was different than the elephant on the website",
+        "their products they offer online are definitely not what I bought"
+      ],
+      "near_miss_distinctions": [
+        "Unlike product_appearance, which reports what a product looked like, this explicitly compares it with a website depiction or offering."
+      ],
+      "evidence_context_ids": [
+        "event:bcf6e8e5af105853b47b86e8fae6a3df",
+        "event:d72f5659ec975d9fbbc8f83611b09de0"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::product_comparison::"
+    },
+    {
+      "definition_id": "event_type::product_condition::",
+      "semantic_class": "event_type",
+      "raw_label": "product_condition",
+      "definition": "A reported physical state or attribute of a product, including damage, construction flaw, fit, or marked size; examples include first-hand and second-hand reports.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "There was also a rip or unsewn part in the back of the dress.",
+        "looks like the bracelet was cracked and would not fit an adults wrist too small",
+        "stated it was broken",
+        "although it was marked with the size I ordered"
+      ],
+      "near_miss_distinctions": [
+        "Unlike product_comparison, this describes condition or attributes rather than resemblance to an online representation; one example is only a size marking, not a defect."
+      ],
+      "evidence_context_ids": [
+        "event:7e571cd1acde528d8ee0443fa920ae29",
+        "event:09abb1ee29ef589281f5ebd82ff780d9",
+        "event:e069da5821385682ae9c45afc82a2534",
+        "event:819ba29494c75cd0bf8d1e7e019aa45f"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::product_condition::"
+    },
+    {
+      "definition_id": "event_type::product_description::",
+      "semantic_class": "event_type",
+      "raw_label": "product_description",
+      "definition": "A description of what a program consists of, specifically that it consists of links rather than an actual video.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "his program consist of links not an actual video",
+        "his program consist of links"
+      ],
+      "near_miss_distinctions": [
+        "The evidence concerns the program's composition, not a physical product's appearance or condition."
+      ],
+      "evidence_context_ids": [
+        "event:0affee07c67a53a38cda24e05848e4d9",
+        "event:c74baa311141516fa112fc5e36b34204"
+      ],
+      "uncertainty": "medium",
+      "context_key": "event_type::product_description::"
+    },
+    {
+      "definition_id": "event_type::product_expectation::",
+      "semantic_class": "event_type",
+      "raw_label": "product_expectation",
+      "definition": "A description of the expected appearance of a product, here a wig's color and root style.",
+      "domain": [],
+      "range": [],
+      "positive_examples": [
+        "The wig was supposed to be a light blonde with darker roots like ombre style."
+      ],
+      "near_miss_distinctions": [
+        "Unlike product_condition, this states what the product was supposed to be like, not its observed received condition."
+      ],
+      "evidence_context_ids": [
+        "event:5fe96a4c9f1a593db0666c238a422d89"
+      ],
+      "uncertainty": "low",
+      "context_key": "event_type::product_expectation::"
+    }
+  ]
+}
