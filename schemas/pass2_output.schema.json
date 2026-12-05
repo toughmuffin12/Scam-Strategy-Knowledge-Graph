@@ -1,0 +1,114 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://sskg.local/schemas/pass2_output.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "report_id",
+    "narrative_sha256",
+    "relations",
+    "event_inventory_issues"
+  ],
+  "properties": {
+    "report_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "narrative_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "relations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "local_id",
+          "source_ref",
+          "target_ref",
+          "predicate_raw",
+          "relation_family",
+          "description",
+          "certainty",
+          "evidence"
+        ],
+        "properties": {
+          "local_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source_ref": {
+            "type": "string",
+            "minLength": 1
+          },
+          "target_ref": {
+            "type": "string",
+            "minLength": 1
+          },
+          "predicate_raw": {
+            "type": "string",
+            "minLength": 1
+          },
+          "relation_family": {
+            "enum": [
+              "temporal",
+              "interaction",
+              "dependency",
+              "causal",
+              "semantic_role",
+              "entity_relation",
+              "other"
+            ]
+          },
+          "temporal_kind": {
+            "enum": [
+              "precedence",
+              "immediate_precedence",
+              "overlap",
+              "unknown",
+              null
+            ]
+          },
+          "description": {
+            "type": "string"
+          },
+          "certainty": {
+            "enum": [
+              "explicit",
+              "strongly_supported",
+              "ambiguous"
+            ]
+          },
+          "evidence": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "$ref": "event_frame.schema.json#/$defs/evidence"
+            }
+          }
+        }
+      }
+    },
+    "event_inventory_issues": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "issue",
+          "evidence"
+        ],
+        "properties": {
+          "issue": {
+            "type": "string",
+            "minLength": 1
+          },
+          "evidence": {
+            "$ref": "event_frame.schema.json#/$defs/evidence"
+          }
+        }
+      }
+    }
+  }
+}

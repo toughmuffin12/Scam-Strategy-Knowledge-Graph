@@ -1,0 +1,308 @@
+[
+  {
+    "operation": "DELETE",
+    "target_id": "edge:8dee731854a250a0af277c0c19b8ad44",
+    "reason": "The narrative says Patrice was supposed to be paid but does not identify who made the promise; attributing the promise to the employer is unsupported.",
+    "evidence": [
+      {
+        "quote": "I was Supposed to get paid 11/29/2021",
+        "start_char": 269,
+        "end_char": 306,
+        "offset_unit": "unicode_codepoint",
+        "end_inclusive": false
+      }
+    ],
+    "application": "applied"
+  },
+  {
+    "operation": "DELETE",
+    "target_id": "edge:40ddcb68b4845e69ba111dd9d7db2c41",
+    "reason": "The expected-payment statement does not identify the payer, so the employer/payer role is unsupported.",
+    "evidence": [
+      {
+        "quote": "I was Supposed to get paid 11/29/2021",
+        "start_char": 269,
+        "end_char": 306,
+        "offset_unit": "unicode_codepoint",
+        "end_inclusive": false
+      }
+    ],
+    "application": "applied"
+  },
+  {
+    "operation": "DELETE",
+    "target_id": "edge:5c712b1bb4d45fa7ba576fee2f652a48",
+    "reason": "The quote identifies a paycheck but does not identify the employer as payer; remove this unsupported attribution.",
+    "evidence": [
+      {
+        "quote": "my paycheck that i work and was promise to be paid",
+        "start_char": 944,
+        "end_char": 994,
+        "offset_unit": "unicode_codepoint",
+        "end_inclusive": false
+      }
+    ],
+    "application": "applied"
+  },
+  {
+    "operation": "DELETE",
+    "target_id": "edge:087943d3d39755c6866b76ab43264f53",
+    "reason": "The clock-in purpose is stated, but no employer is named as an argument of the clock-in event; the edge infers the employer from context.",
+    "evidence": [
+      {
+        "quote": "to clock into work",
+        "start_char": 641,
+        "end_char": 659,
+        "offset_unit": "unicode_codepoint",
+        "end_inclusive": false
+      }
+    ],
+    "application": "applied"
+  },
+  {
+    "operation": "DELETE",
+    "target_id": "edge:3712068040185883b092248c38a0fd55",
+    "reason": "The quote identifies Patrice's phone calls but does not establish Patrice as a speaker in a conversation.",
+    "evidence": [
+      {
+        "quote": "was NOT picking up my phone calls",
+        "start_char": 529,
+        "end_char": 562,
+        "offset_unit": "unicode_codepoint",
+        "end_inclusive": false
+      }
+    ],
+    "application": "applied"
+  },
+  {
+    "operation": "DELETE",
+    "target_id": "edge:a5746a65fd015f2e951471d784ba15f3",
+    "reason": "The quote says emails were not answered but does not establish Patrice as a speaker; sender is already represented separately.",
+    "evidence": [
+      {
+        "quote": "was NOT picking up my phone calls or Emails",
+        "start_char": 529,
+        "end_char": 572,
+        "offset_unit": "unicode_codepoint",
+        "end_inclusive": false
+      }
+    ],
+    "application": "applied"
+  },
+  {
+    "operation": "DELETE",
+    "target_id": "edge:5164822fceba5a9d986f3ee3f35cba5b",
+    "reason": "The narrative juxtaposes the erased-account report and inability to log in but does not explicitly assert that the erasure caused the login failure.",
+    "evidence": [
+      {
+        "quote": "my account was earse and wouldnt let me log in online",
+        "start_char": 664,
+        "end_char": 717,
+        "offset_unit": "unicode_codepoint",
+        "end_inclusive": false
+      }
+    ],
+    "application": "applied"
+  },
+  {
+    "operation": "ADD",
+    "target_id": null,
+    "assigned_id": "edge:e0e3e1e047015732ae0413bb47fd5073",
+    "model_id_ignored": true,
+    "reason": "The narrative says Patrice was promised payment; add the omitted recipient role without identifying the promisor.",
+    "evidence": [
+      {
+        "quote": "my paycheck that i work and was promise to be paid",
+        "start_char": 944,
+        "end_char": 994,
+        "offset_unit": "unicode_codepoint",
+        "end_inclusive": false
+      }
+    ],
+    "application": "applied"
+  },
+  {
+    "operation": "ADD",
+    "target_id": null,
+    "assigned_id": "edge:abc86d2579065d1f9fe929c9fe717977",
+    "model_id_ignored": true,
+    "reason": "The graph omits the explicitly identified reporter of the reporting attempt.",
+    "evidence": [
+      {
+        "quote": "Im Trying to report them",
+        "start_char": 911,
+        "end_char": 935,
+        "offset_unit": "unicode_codepoint",
+        "end_inclusive": false
+      }
+    ],
+    "application": "applied"
+  },
+  {
+    "operation": "MODIFY",
+    "target_id": "event:7c45946cdda65923b37714ee54c0ded8",
+    "assigned_id": "event:7c45946cdda65923b37714ee54c0ded8",
+    "model_id_ignored": true,
+    "reason": "The date explicitly modifies the stated job position, not unambiguously the joining event; remove the unsupported joining date.",
+    "evidence": [
+      {
+        "quote": "i join this stay at home base job called Sinoker Shipping Department",
+        "start_char": 87,
+        "end_char": 155,
+        "offset_unit": "unicode_codepoint",
+        "end_inclusive": false
+      },
+      {
+        "quote": "My job Position was Quality Control Manager On Octorber 14, 2021.",
+        "start_char": 157,
+        "end_char": 222,
+        "offset_unit": "unicode_codepoint",
+        "end_inclusive": false
+      }
+    ],
+    "application": "applied"
+  },
+  {
+    "operation": "MODIFY",
+    "target_id": "event:3ccecf76f9b05a8fb63310221b036913",
+    "assigned_id": "event:3ccecf76f9b05a8fb63310221b036913",
+    "model_id_ignored": true,
+    "reason": "The date marks Patrice noticing the erased-account state, not when the account was erased.",
+    "evidence": [
+      {
+        "quote": "On December 1, 2021 i notice i try to Log into my Dashboard online to clock into work and my account was earse",
+        "start_char": 574,
+        "end_char": 684,
+        "offset_unit": "unicode_codepoint",
+        "end_inclusive": false
+      }
+    ],
+    "application": "applied"
+  },
+  {
+    "operation": "MODIFY",
+    "target_id": "event:e4133e7222d55443a21ac3d66db7270a",
+    "assigned_id": "event:e4133e7222d55443a21ac3d66db7270a",
+    "model_id_ignored": true,
+    "reason": "The narrative describes emails as part of the contact attempts that received no answer, supporting email contact as performed rather than merely attempted; it does not identify an email speaker.",
+    "evidence": [
+      {
+        "quote": "was NOT picking up my phone calls or Emails",
+        "start_char": 529,
+        "end_char": 572,
+        "offset_unit": "unicode_codepoint",
+        "end_inclusive": false
+      }
+    ],
+    "application": "applied"
+  },
+  {
+    "operation": "MODIFY",
+    "target_id": "event:b79c19c4e0fa58e8b1a64b4dcbf6f368",
+    "assigned_id": "event:b79c19c4e0fa58e8b1a64b4dcbf6f368",
+    "model_id_ignored": true,
+    "reason": "The text supports Patrice as caller but does not establish Patrice as a speaker in a conversation; clear the speaker fields.",
+    "evidence": [
+      {
+        "quote": "was NOT picking up my phone calls",
+        "start_char": 529,
+        "end_char": 562,
+        "offset_unit": "unicode_codepoint",
+        "end_inclusive": false
+      }
+    ],
+    "application": "applied"
+  },
+  {
+    "operation": "MODIFY",
+    "target_id": "event:f8f9497fa4a55ce78e94c9041755eb25",
+    "assigned_id": "event:f8f9497fa4a55ce78e94c9041755eb25",
+    "model_id_ignored": true,
+    "reason": "Nonresponse is the asserted state that occurred, not a negated occurrence; encode the state positively with performed realization.",
+    "evidence": [
+      {
+        "quote": "was NOT picking up my phone calls or Emails",
+        "start_char": 529,
+        "end_char": 572,
+        "offset_unit": "unicode_codepoint",
+        "end_inclusive": false
+      }
+    ],
+    "application": "applied"
+  },
+  {
+    "operation": "MODIFY",
+    "target_id": "event:eef2b2ea3d4f5843a59ee2a5627ac016",
+    "assigned_id": "event:eef2b2ea3d4f5843a59ee2a5627ac016",
+    "model_id_ignored": true,
+    "reason": "Nonresponse is the asserted state that occurred, not a negated occurrence; encode the state positively with performed realization.",
+    "evidence": [
+      {
+        "quote": "Ive been trying to get contact with them and no answer",
+        "start_char": 736,
+        "end_char": 790,
+        "offset_unit": "unicode_codepoint",
+        "end_inclusive": false
+      }
+    ],
+    "application": "applied"
+  },
+  {
+    "operation": "MODIFY",
+    "target_id": "event:c64ffe1e8aa659b386391264be6dcb5a",
+    "assigned_id": "event:c64ffe1e8aa659b386391264be6dcb5a",
+    "model_id_ignored": true,
+    "reason": "The narrative establishes an intended clock-in, not its realization or non-realization; do not leak the login failure into this event's outcome fields.",
+    "evidence": [
+      {
+        "quote": "i try to Log into my Dashboard online to clock into work",
+        "start_char": 603,
+        "end_char": 659,
+        "offset_unit": "unicode_codepoint",
+        "end_inclusive": false
+      },
+      {
+        "quote": "wouldnt let me log in online",
+        "start_char": 689,
+        "end_char": 717,
+        "offset_unit": "unicode_codepoint",
+        "end_inclusive": false
+      }
+    ],
+    "application": "applied"
+  },
+  {
+    "operation": "MODIFY",
+    "target_id": "event:d0681b383a345a53a5524e18fd1effd8",
+    "assigned_id": "event:d0681b383a345a53a5524e18fd1effd8",
+    "model_id_ignored": true,
+    "reason": "The wording says Patrice is trying to get the paycheck, which supports an ongoing attempted action rather than a merely intended one; preserve the stated amount.",
+    "evidence": [
+      {
+        "quote": "Im Trying to report them and get my paycheck that i work and was promise to be paid that is $3,250",
+        "start_char": 911,
+        "end_char": 1009,
+        "offset_unit": "unicode_codepoint",
+        "end_inclusive": false
+      }
+    ],
+    "application": "applied"
+  },
+  {
+    "operation": "MODIFY",
+    "target_id": "event:78e9c9585bbb5c2aaee9f31ec7cf0226",
+    "assigned_id": "event:78e9c9585bbb5c2aaee9f31ec7cf0226",
+    "model_id_ignored": true,
+    "reason": "This is Patrice's direct request, not a statement from a quoted actor.",
+    "evidence": [
+      {
+        "quote": "Hope someone please call me back at 413 378 8400 or Email me at Patricejobs88@gmail.com",
+        "start_char": 1118,
+        "end_char": 1205,
+        "offset_unit": "unicode_codepoint",
+        "end_inclusive": false
+      }
+    ],
+    "application": "applied"
+  }
+]
