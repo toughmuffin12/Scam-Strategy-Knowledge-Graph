@@ -1,0 +1,931 @@
+{
+  "report_id": "240723",
+  "narrative_sha256": "ff83122d2bbdc6be5e3d1a3ce29affac31c1fa407f8a8108d320b69e46e4ce28",
+  "schema_version": "sskg_event_graph_v0.1",
+  "status": "partial",
+  "nodes": [
+    {
+      "node_id": "entity:a00d025d4c645f41aa46ab2a6bce3f20",
+      "node_class": "Entity",
+      "local_id": "ent1",
+      "label": "Narrator",
+      "description": "The person who ordered the item, attempted cancellation, and reports being charged.",
+      "entity_type_raw": "person",
+      "canonical_type_id": "can:17607268da7cce488bb52adc",
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "I immediately cancelled",
+          "start_char": 202,
+          "end_char": 225,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent1",
+        "response_sha256": "78739f3030cd0676477e7696a07e871519fbc8ba890e907e7d34247d557df40a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:90d80ce208a45c02821aa63e8ddcae3d",
+      "node_class": "Entity",
+      "local_id": "ent2",
+      "label": "Unspecified signup party",
+      "description": "The party described as signing the narrator up for the membership; its identity is not specified.",
+      "entity_type_raw": "organization_or_provider",
+      "canonical_type_id": "can:3abfdaebc3113fd0c221da72",
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "They sign you up for a membership",
+          "start_char": 41,
+          "end_char": 74,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent2",
+        "response_sha256": "78739f3030cd0676477e7696a07e871519fbc8ba890e907e7d34247d557df40a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:e9505ae9a44c58f59a3b5edc8ae35ee9",
+      "node_class": "Entity",
+      "local_id": "ent3",
+      "label": "Discounted item",
+      "description": "The item ordered at a discounted rate; the item is not identified.",
+      "entity_type_raw": "item",
+      "canonical_type_id": "can:7c0f3111e02fd675f4dfacce",
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "You order an item at a discounted rate.",
+          "start_char": 0,
+          "end_char": 39,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent3",
+        "response_sha256": "78739f3030cd0676477e7696a07e871519fbc8ba890e907e7d34247d557df40a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:a01adc50668057a1ba3cf5a57e9bf256",
+      "node_class": "Entity",
+      "local_id": "ent4",
+      "label": "National Association of Dads membership",
+      "description": "Membership for National Association of Dads, described as having no benefits and costing $19.95.",
+      "entity_type_raw": "membership",
+      "canonical_type_id": "can:c7a786066b16b200196727e8",
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "a membership that you can cancel anytime for $19.95 for National Association of Dads (which has no benefits)",
+          "start_char": 62,
+          "end_char": 170,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent4",
+        "response_sha256": "78739f3030cd0676477e7696a07e871519fbc8ba890e907e7d34247d557df40a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:faba998d4e42587aa87e02ae104d25fd",
+      "node_class": "Entity",
+      "local_id": "ent5",
+      "label": "National Association of Dads",
+      "description": "The organization for which the membership is described as being provided.",
+      "entity_type_raw": "organization",
+      "canonical_type_id": "can:39b8a450f419676707627828",
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "for National Association of Dads",
+          "start_char": 114,
+          "end_char": 146,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent5",
+        "response_sha256": "78739f3030cd0676477e7696a07e871519fbc8ba890e907e7d34247d557df40a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:95f24c64f45f553bbcc71c4949e884ce",
+      "node_class": "Event",
+      "local_id": "evt1",
+      "label": "Order discounted item",
+      "description": "The narrator orders an item at a discounted rate.",
+      "event_type_raw": "order",
+      "canonical_type_id": "can:3e42294c17521a6cc9bbfe85",
+      "event_kind": "occurrence",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:a00d025d4c645f41aa46ab2a6bce3f20"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "You order an item at a discounted rate.",
+          "start_char": 0,
+          "end_char": 39,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt1",
+        "response_sha256": "78739f3030cd0676477e7696a07e871519fbc8ba890e907e7d34247d557df40a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:fff91710e5ca5da4ab0c936271693f6d",
+      "node_class": "Event",
+      "local_id": "evt2",
+      "label": "Signed up for membership",
+      "description": "The unspecified party signs the narrator up for a National Association of Dads membership.",
+      "event_type_raw": "membership_signup",
+      "canonical_type_id": "can:75302ca87240bcff8d7c8b8c",
+      "event_kind": "occurrence",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:a00d025d4c645f41aa46ab2a6bce3f20"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "They sign you up for a membership that you can cancel anytime for $19.95 for National Association of Dads",
+          "start_char": 41,
+          "end_char": 146,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt2",
+        "response_sha256": "78739f3030cd0676477e7696a07e871519fbc8ba890e907e7d34247d557df40a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:9cff68c2b12d5d50af111a00db0e2635",
+      "node_class": "Event",
+      "local_id": "evt4",
+      "label": "Attempted to cancel membership",
+      "description": "The narrator immediately cancelled or tried to cancel the membership, with several attempts reported; the narrative does not establish that cancellation succeeded.",
+      "event_type_raw": "cancellation_attempt",
+      "canonical_type_id": "can:0d02c3ab714de1ef12a1291e",
+      "event_kind": "occurrence",
+      "realization_status": "attempted",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:a00d025d4c645f41aa46ab2a6bce3f20"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [
+        {
+          "quote": "immediately",
+          "start_char": 204,
+          "end_char": 215,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "After several attempts to cancel",
+          "start_char": 264,
+          "end_char": 296,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "duration_text": null,
+      "frequency_text": "several attempts",
+      "evidence": [
+        {
+          "quote": "I immediately cancelled",
+          "start_char": 202,
+          "end_char": 225,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "After several attempts to cancel",
+          "start_char": 264,
+          "end_char": 296,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt4",
+        "response_sha256": "78739f3030cd0676477e7696a07e871519fbc8ba890e907e7d34247d557df40a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:5c7c223c8cab56259130b3072bfdc23c",
+      "node_class": "Event",
+      "local_id": "evt5",
+      "label": "Intended to avoid the $19.95 charge",
+      "description": "The narrator reports cancelling with the intention of not being charged $19.95; this intention does not establish that the charge was avoided.",
+      "event_type_raw": "intention_to_avoid_charge",
+      "canonical_type_id": "can:adabc9d82e9f345e12ee0f3f",
+      "event_kind": "state",
+      "realization_status": "unknown",
+      "modality": "intended",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:a00d025d4c645f41aa46ab2a6bce3f20"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "so I would not be charged the $19.95.",
+          "start_char": 226,
+          "end_char": 263,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt5",
+        "response_sha256": "78739f3030cd0676477e7696a07e871519fbc8ba890e907e7d34247d557df40a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:96e43e88de4f5468b07763567041d12d",
+      "node_class": "Event",
+      "local_id": "evt6",
+      "label": "Charged repeatedly",
+      "description": "The narrator reports being charged monthly, beginning eight months later. The narrative does not identify the party that applied the charges.",
+      "event_type_raw": "recurring_charge",
+      "canonical_type_id": "can:0986bd5a9dd5ddead3905ac0",
+      "event_kind": "occurrence",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:a00d025d4c645f41aa46ab2a6bce3f20"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [
+        {
+          "quote": "8 months later",
+          "start_char": 317,
+          "end_char": 331,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "duration_text": null,
+      "frequency_text": "every single month",
+      "evidence": [
+        {
+          "quote": "After several attempts to cancel, I am being charged 8 months later, every single month.",
+          "start_char": 264,
+          "end_char": 352,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt6",
+        "response_sha256": "78739f3030cd0676477e7696a07e871519fbc8ba890e907e7d34247d557df40a",
+        "response_attempt": 1
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "edge:6586532bd2cf5f429eae1e3e8b151a0e",
+      "source_id": "event:95f24c64f45f553bbcc71c4949e884ce",
+      "target_id": "entity:a00d025d4c645f41aa46ab2a6bce3f20",
+      "relation_family": "semantic_role",
+      "predicate_raw": "orderer",
+      "canonical_predicate_id": "can:b52e21cd32878e5fd581aa4c",
+      "temporal_kind": null,
+      "description": "Role 'orderer' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "You order an item",
+          "start_char": 0,
+          "end_char": 17,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt1:1",
+        "response_sha256": "78739f3030cd0676477e7696a07e871519fbc8ba890e907e7d34247d557df40a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:faf28ac9d31f531b82dd99e800d92cbc",
+      "source_id": "event:95f24c64f45f553bbcc71c4949e884ce",
+      "target_id": "entity:e9505ae9a44c58f59a3b5edc8ae35ee9",
+      "relation_family": "semantic_role",
+      "predicate_raw": "item",
+      "canonical_predicate_id": "can:9f04cb711abefbf900bff09a",
+      "temporal_kind": null,
+      "description": "Role 'item' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "an item at a discounted rate",
+          "start_char": 10,
+          "end_char": 38,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt1:2",
+        "response_sha256": "78739f3030cd0676477e7696a07e871519fbc8ba890e907e7d34247d557df40a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:9c347a6f581f5794bcfc4709ad49204b",
+      "source_id": "event:fff91710e5ca5da4ab0c936271693f6d",
+      "target_id": "entity:90d80ce208a45c02821aa63e8ddcae3d",
+      "relation_family": "semantic_role",
+      "predicate_raw": "signup_actor",
+      "canonical_predicate_id": "can:ee62f4df86bd0d983d418960",
+      "temporal_kind": null,
+      "description": "Role 'signup_actor' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "They sign you up",
+          "start_char": 41,
+          "end_char": 57,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt2:1",
+        "response_sha256": "78739f3030cd0676477e7696a07e871519fbc8ba890e907e7d34247d557df40a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:856ac5e5397751a5b9d867ed7097f542",
+      "source_id": "event:fff91710e5ca5da4ab0c936271693f6d",
+      "target_id": "entity:a00d025d4c645f41aa46ab2a6bce3f20",
+      "relation_family": "semantic_role",
+      "predicate_raw": "member",
+      "canonical_predicate_id": "can:8ed9644bc43ed1480bee2d70",
+      "temporal_kind": null,
+      "description": "Role 'member' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "sign you up for a membership",
+          "start_char": 46,
+          "end_char": 74,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt2:2",
+        "response_sha256": "78739f3030cd0676477e7696a07e871519fbc8ba890e907e7d34247d557df40a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:143ca9854d785726b018a57b00b2fe8a",
+      "source_id": "event:fff91710e5ca5da4ab0c936271693f6d",
+      "target_id": "entity:a01adc50668057a1ba3cf5a57e9bf256",
+      "relation_family": "semantic_role",
+      "predicate_raw": "membership",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'membership' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "for a membership",
+          "start_char": 58,
+          "end_char": 74,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt2:3",
+        "response_sha256": "78739f3030cd0676477e7696a07e871519fbc8ba890e907e7d34247d557df40a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:41cf5cd58ff45cb8a9b0b0dc2374a426",
+      "source_id": "event:fff91710e5ca5da4ab0c936271693f6d",
+      "target_id": "entity:faba998d4e42587aa87e02ae104d25fd",
+      "relation_family": "semantic_role",
+      "predicate_raw": "organization",
+      "canonical_predicate_id": "can:d50f06ad566a5223a717bf50",
+      "temporal_kind": null,
+      "description": "Role 'organization' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "for National Association of Dads",
+          "start_char": 114,
+          "end_char": 146,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt2:4",
+        "response_sha256": "78739f3030cd0676477e7696a07e871519fbc8ba890e907e7d34247d557df40a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:9ce1b4424d1a5c3681e94a0fe833e329",
+      "source_id": "event:9cff68c2b12d5d50af111a00db0e2635",
+      "target_id": "entity:a00d025d4c645f41aa46ab2a6bce3f20",
+      "relation_family": "semantic_role",
+      "predicate_raw": "person_attempting_cancellation",
+      "canonical_predicate_id": "can:2c4ce44dfb65fadb9f0f5d32",
+      "temporal_kind": null,
+      "description": "Role 'person_attempting_cancellation' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I immediately cancelled",
+          "start_char": 202,
+          "end_char": 225,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt4:1",
+        "response_sha256": "78739f3030cd0676477e7696a07e871519fbc8ba890e907e7d34247d557df40a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:1aff3fcaf37e554b9eea6a838929eab3",
+      "source_id": "event:9cff68c2b12d5d50af111a00db0e2635",
+      "target_id": "entity:a01adc50668057a1ba3cf5a57e9bf256",
+      "relation_family": "semantic_role",
+      "predicate_raw": "membership_to_cancel",
+      "canonical_predicate_id": "can:b38eb0a74c75a4013cedf1ef",
+      "temporal_kind": null,
+      "description": "Role 'membership_to_cancel' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "attempts to cancel",
+          "start_char": 278,
+          "end_char": 296,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt4:2",
+        "response_sha256": "78739f3030cd0676477e7696a07e871519fbc8ba890e907e7d34247d557df40a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:8dce384d232b5774aee83796f35baa1a",
+      "source_id": "event:5c7c223c8cab56259130b3072bfdc23c",
+      "target_id": "entity:a00d025d4c645f41aa46ab2a6bce3f20",
+      "relation_family": "semantic_role",
+      "predicate_raw": "intending_person",
+      "canonical_predicate_id": "can:08f4eadca9554c381fc8456f",
+      "temporal_kind": null,
+      "description": "Role 'intending_person' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I would not be charged",
+          "start_char": 229,
+          "end_char": 251,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt5:1",
+        "response_sha256": "78739f3030cd0676477e7696a07e871519fbc8ba890e907e7d34247d557df40a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:71b9746160eb5180bb2c6e2d42148b04",
+      "source_id": "event:96e43e88de4f5468b07763567041d12d",
+      "target_id": "entity:a00d025d4c645f41aa46ab2a6bce3f20",
+      "relation_family": "semantic_role",
+      "predicate_raw": "person_charged",
+      "canonical_predicate_id": "can:f01a3b29e11e76b74b419091",
+      "temporal_kind": null,
+      "description": "Role 'person_charged' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I am being charged",
+          "start_char": 298,
+          "end_char": 316,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt6:1",
+        "response_sha256": "78739f3030cd0676477e7696a07e871519fbc8ba890e907e7d34247d557df40a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:e15f86c7bd4854029ceff8936af5d336",
+      "source_id": "event:96e43e88de4f5468b07763567041d12d",
+      "target_id": "entity:a01adc50668057a1ba3cf5a57e9bf256",
+      "relation_family": "semantic_role",
+      "predicate_raw": "related_membership",
+      "canonical_predicate_id": "can:db20257ad163741aedd50f51",
+      "temporal_kind": null,
+      "description": "Role 'related_membership' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "After several attempts to cancel, I am being charged",
+          "start_char": 264,
+          "end_char": 316,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt6:3",
+        "response_sha256": "78739f3030cd0676477e7696a07e871519fbc8ba890e907e7d34247d557df40a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:67e0d48628d45f338c9fce4d78e19e41",
+      "source_id": "event:fff91710e5ca5da4ab0c936271693f6d",
+      "target_id": "event:9cff68c2b12d5d50af111a00db0e2635",
+      "relation_family": "temporal",
+      "predicate_raw": "preceded",
+      "canonical_predicate_id": "can:04466e951c149f1a0b8b1224",
+      "temporal_kind": "precedence",
+      "description": "The membership signup occurred before the narrator's reported cancellation attempts.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "They sign you up for a membership",
+          "start_char": 41,
+          "end_char": 74,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "I immediately cancelled",
+          "start_char": 202,
+          "end_char": 225,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel2",
+        "response_sha256": "78739f3030cd0676477e7696a07e871519fbc8ba890e907e7d34247d557df40a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:d4cbb9b1375e5cd3b7bc4e360597066d",
+      "source_id": "event:9cff68c2b12d5d50af111a00db0e2635",
+      "target_id": "event:5c7c223c8cab56259130b3072bfdc23c",
+      "relation_family": "dependency",
+      "predicate_raw": "performed with the intention of avoiding",
+      "canonical_predicate_id": "can:2073d84ef5bbba6d1e4775a7",
+      "temporal_kind": null,
+      "description": "The narrator reports cancellation as an action intended to avoid the stated charge.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I immediately cancelled so I would not be charged the $19.95.",
+          "start_char": 202,
+          "end_char": 263,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel3",
+        "response_sha256": "78739f3030cd0676477e7696a07e871519fbc8ba890e907e7d34247d557df40a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:33f5da05f5695e7083abb6aa78d6e262",
+      "source_id": "event:9cff68c2b12d5d50af111a00db0e2635",
+      "target_id": "event:96e43e88de4f5468b07763567041d12d",
+      "relation_family": "temporal",
+      "predicate_raw": "preceded",
+      "canonical_predicate_id": "can:04466e951c149f1a0b8b1224",
+      "temporal_kind": "precedence",
+      "description": "The recurring charges are reported after the cancellation attempts.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "After several attempts to cancel, I am being charged 8 months later",
+          "start_char": 264,
+          "end_char": 331,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel4",
+        "response_sha256": "78739f3030cd0676477e7696a07e871519fbc8ba890e907e7d34247d557df40a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:51a435cc6c82584b9018686d8954f24d",
+      "source_id": "event:9cff68c2b12d5d50af111a00db0e2635",
+      "target_id": "event:96e43e88de4f5468b07763567041d12d",
+      "relation_family": "dependency",
+      "predicate_raw": "did not prevent",
+      "canonical_predicate_id": "can:d0b2180237895ba9f2a43312",
+      "temporal_kind": null,
+      "description": "Despite the cancellation action's stated purpose of avoiding the charge, recurring charges were reported later.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "I immediately cancelled so I would not be charged the $19.95.",
+          "start_char": 202,
+          "end_char": 263,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "After several attempts to cancel, I am being charged 8 months later, every single month.",
+          "start_char": 264,
+          "end_char": 352,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel5",
+        "response_sha256": "78739f3030cd0676477e7696a07e871519fbc8ba890e907e7d34247d557df40a",
+        "response_attempt": 1
+      }
+    }
+  ],
+  "unresolved": [
+    {
+      "stage": "pass1",
+      "record_type": "Entity",
+      "reason": "ambiguous_quote",
+      "raw_record": {
+        "local_id": "ent6",
+        "entity_type": "monetary_amount",
+        "name": "$19.95",
+        "description": "The stated membership amount and the amount the narrator sought to avoid being charged.",
+        "evidence": {
+          "quote": "$19.95"
+        }
+      },
+      "related_ids": [
+        "ent6"
+      ]
+    },
+    {
+      "stage": "pass1",
+      "record_type": "Event",
+      "reason": "quote_not_found",
+      "raw_record": {
+        "local_id": "evt3",
+        "event_type": "cancelability_proposition",
+        "label": "Membership described as cancellable anytime",
+        "description": "The narrative presents the membership as something the member can cancel anytime; it does not explicitly identify who communicated this description.",
+        "event_kind": "proposition",
+        "realization_status": "unknown",
+        "modality": "possible",
+        "assertion": {
+          "source_kind": "narrator",
+          "source_entity_ref": "ent1",
+          "epistemic_status": "asserted"
+        },
+        "polarity": "positive",
+        "arguments": [
+          {
+            "role": "membership",
+            "entity_ref": "ent4",
+            "evidence": {
+              "quote": "a membership that you can cancel anytime"
+            }
+          },
+          {
+            "role": "person_with_cancellation_capability",
+            "entity_ref": "ent1",
+            "evidence": {
+              "quote": "that you can cancel anytime"
+            }
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "a membership that you can \"cancel anytime\""
+          }
+        ]
+      },
+      "related_ids": [
+        "evt3"
+      ]
+    },
+    {
+      "stage": "pass1",
+      "record_type": "argument",
+      "reason": "unresolved_entity_reference",
+      "raw_record": {
+        "role": "stated_amount",
+        "entity_ref": "ent6",
+        "evidence": {
+          "quote": "for $19.95"
+        }
+      },
+      "related_ids": [
+        "evt2",
+        "ent6"
+      ]
+    },
+    {
+      "stage": "pass1",
+      "record_type": "argument",
+      "reason": "unresolved_entity_reference",
+      "raw_record": {
+        "role": "amount_to_avoid",
+        "entity_ref": "ent6",
+        "evidence": {
+          "quote": "the $19.95"
+        }
+      },
+      "related_ids": [
+        "evt5",
+        "ent6"
+      ]
+    },
+    {
+      "stage": "pass1",
+      "record_type": "argument",
+      "reason": "unresolved_entity_reference",
+      "raw_record": {
+        "role": "amount",
+        "entity_ref": "ent6",
+        "evidence": {
+          "quote": "the $19.95"
+        }
+      },
+      "related_ids": [
+        "evt6",
+        "ent6"
+      ]
+    },
+    {
+      "stage": "pass2",
+      "record_type": "relation",
+      "reason": "quote_not_found",
+      "raw_record": {
+        "local_id": "rel1",
+        "source_ref": "evt1",
+        "target_ref": "evt2",
+        "predicate_raw": "preceded",
+        "relation_family": "temporal",
+        "temporal_kind": "precedence",
+        "description": "The item order is presented before the signup in the account of the process.",
+        "certainty": "strongly_supported",
+        "evidence": [
+          {
+            "quote": "You order an item at a discounted rate. They sign you up for a membership"
+          }
+        ]
+      },
+      "related_ids": []
+    },
+    {
+      "stage": "pass2",
+      "record_type": "relation",
+      "reason": "quote_not_found",
+      "raw_record": {
+        "local_id": "rel6",
+        "source_ref": "ent4",
+        "target_ref": "ent5",
+        "predicate_raw": "membership for organization",
+        "relation_family": "entity_relation",
+        "description": "The membership is described as being for National Association of Dads.",
+        "certainty": "explicit",
+        "evidence": [
+          {
+            "quote": "a membership ... for National Association of Dads"
+          }
+        ]
+      },
+      "related_ids": []
+    },
+    {
+      "stage": "refinement",
+      "record_type": "stage",
+      "reason": "refinement_transaction_rejected",
+      "raw_record": {
+        "failure_type": "EvidenceError",
+        "detail": "ambiguous_quote: '$19.95'"
+      },
+      "related_ids": []
+    }
+  ]
+}

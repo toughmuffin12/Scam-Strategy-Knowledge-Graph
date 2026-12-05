@@ -1,0 +1,1259 @@
+{
+  "report_id": "224510",
+  "narrative_sha256": "b2b722a2d4acefe6dd28c4a49daa49004fb965cae80c4eb8a040b9096ba45d25",
+  "schema_version": "sskg_event_graph_v0.1",
+  "status": "partial",
+  "nodes": [
+    {
+      "node_id": "entity:912d7e062632535caa3cf7cc0e1780a5",
+      "node_class": "Entity",
+      "local_id": "ent1",
+      "label": "Narrator / prospective borrower",
+      "description": "The person addressed as “you,” who reports the company’s terms and says the three months of money were given to the company.",
+      "entity_type_raw": "person",
+      "canonical_type_id": "can:17607268da7cce488bb52adc",
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "your 3 months of money you gave them",
+          "start_char": 249,
+          "end_char": 285,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent1",
+        "response_sha256": "57fd0a04a748eac81c9d1ec9ac6d65ffa39304c077708f47ada14e1542e263ae",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:37de121c06ca556fb82e2c7b95ebd5e6",
+      "node_class": "Entity",
+      "local_id": "ent2",
+      "label": "Unspecified company",
+      "description": "The company reported to have communicated loan approval and payment terms.",
+      "entity_type_raw": "organization",
+      "canonical_type_id": "can:39b8a450f419676707627828",
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "This company quotes you have been approved",
+          "start_char": 0,
+          "end_char": 42,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent2",
+        "response_sha256": "57fd0a04a748eac81c9d1ec9ac6d65ffa39304c077708f47ada14e1542e263ae",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:8ca88843a0de5a11878e0eb1d6f24609",
+      "node_class": "Entity",
+      "local_id": "ent3",
+      "label": "Loan",
+      "description": "The loan the narrator says the company approved and describes repayment terms for.",
+      "entity_type_raw": "financial_product",
+      "canonical_type_id": "can:9d31770eb01e69bc271bcf9e",
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "the loan is always as stated",
+          "start_char": 165,
+          "end_char": 193,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent3",
+        "response_sha256": "57fd0a04a748eac81c9d1ec9ac6d65ffa39304c077708f47ada14e1542e263ae",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:8c8a6f1f47b551c49d813c737523be84",
+      "node_class": "Entity",
+      "local_id": "ent4",
+      "label": "Borrower’s account",
+      "description": "The account to which the upfront payment is said to be applied.",
+      "entity_type_raw": "account",
+      "canonical_type_id": "can:4909b6155474d57a3fda0255",
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "applied on your account",
+          "start_char": 130,
+          "end_char": 153,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent4",
+        "response_sha256": "57fd0a04a748eac81c9d1ec9ac6d65ffa39304c077708f47ada14e1542e263ae",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:73bdc65365375d0387ae9a36a4f9ff39",
+      "node_class": "Entity",
+      "local_id": "ent5",
+      "label": "675.00",
+      "description": "The amount shown in parentheses after the stated three months of pay; no currency is specified.",
+      "entity_type_raw": "monetary_amount",
+      "canonical_type_id": "can:69049b774617a2c739027b04",
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "(675.00)",
+          "start_char": 155,
+          "end_char": 163,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "refinement",
+        "source_local_id": "0",
+        "response_sha256": null,
+        "response_attempt": null
+      }
+    },
+    {
+      "node_id": "event:2493ad0f0d4d57ebbca8e364b9f5acbd",
+      "node_class": "Event",
+      "local_id": "ev1",
+      "label": "Company communicates loan approval",
+      "description": "The company is reported to have told the prospective borrower that they had been approved for the amount requested.",
+      "event_type_raw": "communication",
+      "canonical_type_id": "can:2204263750a7e42df06403da",
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:912d7e062632535caa3cf7cc0e1780a5"
+      },
+      "polarity": "positive",
+      "speech_act": "claim",
+      "speaker_local_id": "ent2",
+      "speaker_id": "entity:37de121c06ca556fb82e2c7b95ebd5e6",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "This company quotes you have been approved for amount you requested",
+          "start_char": 0,
+          "end_char": 67,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev1",
+        "response_sha256": "57fd0a04a748eac81c9d1ec9ac6d65ffa39304c077708f47ada14e1542e263ae",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:e276196328a95124a1a6924895c797c5",
+      "node_class": "Event",
+      "local_id": "ev2",
+      "label": "Borrower approved for requested amount",
+      "description": "The communicated proposition that the borrower has been approved for the amount they requested; this is represented as a reported claim, not as independently verified approval.",
+      "event_type_raw": "loan_approval",
+      "canonical_type_id": null,
+      "event_kind": "proposition",
+      "realization_status": "unknown",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:912d7e062632535caa3cf7cc0e1780a5"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "you have been approved for amount you requested",
+          "start_char": 20,
+          "end_char": 67,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev2",
+        "response_sha256": "57fd0a04a748eac81c9d1ec9ac6d65ffa39304c077708f47ada14e1542e263ae",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:47938b7fd4f65e808290bd286b1997f3",
+      "node_class": "Event",
+      "local_id": "ev3",
+      "label": "Company communicates upfront payment requirement",
+      "description": "The company is reported to have said that the borrower must first pay three months of pay.",
+      "event_type_raw": "communication",
+      "canonical_type_id": "can:2204263750a7e42df06403da",
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:912d7e062632535caa3cf7cc0e1780a5"
+      },
+      "polarity": "positive",
+      "speech_act": "requirement",
+      "speaker_local_id": "ent2",
+      "speaker_id": "entity:37de121c06ca556fb82e2c7b95ebd5e6",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "but you first must pay 3 months of pay",
+          "start_char": 69,
+          "end_char": 107,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "refinement",
+        "source_local_id": "1",
+        "response_sha256": null,
+        "response_attempt": null
+      }
+    },
+    {
+      "node_id": "event:dac858b15feb54c7813924f30e8f00a3",
+      "node_class": "Event",
+      "local_id": "ev4",
+      "label": "Borrower required to pay three months of pay",
+      "description": "The reported requirement is to pay three months of pay; the amount is shown as 675.00.",
+      "event_type_raw": "upfront_payment_requirement",
+      "canonical_type_id": "can:68256f9f385670883482e57a",
+      "event_kind": "proposition",
+      "realization_status": "unknown",
+      "modality": "requested",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:912d7e062632535caa3cf7cc0e1780a5"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [
+        {
+          "quote": "first",
+          "start_char": 77,
+          "end_char": 82,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "you first must pay 3 months of pay",
+          "start_char": 73,
+          "end_char": 107,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "(675.00)",
+          "start_char": 155,
+          "end_char": 163,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "refinement",
+        "source_local_id": "2",
+        "response_sha256": null,
+        "response_attempt": null
+      }
+    },
+    {
+      "node_id": "event:a66293ab026f58dd97658ff84c4263a2",
+      "node_class": "Event",
+      "local_id": "ev5",
+      "label": "Borrower gives three months of money to company",
+      "description": "The narrator states that the borrower gave the company the three months of money. The narrative does not separately establish that the loan was disbursed.",
+      "event_type_raw": "payment",
+      "canonical_type_id": null,
+      "event_kind": "occurrence",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:912d7e062632535caa3cf7cc0e1780a5"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "your 3 months of money you gave them",
+          "start_char": 249,
+          "end_char": 285,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "refinement",
+        "source_local_id": "3",
+        "response_sha256": null,
+        "response_attempt": null
+      }
+    },
+    {
+      "node_id": "event:a7f2485dc04d586ba20f69a3533f2c3c",
+      "node_class": "Event",
+      "local_id": "ev6",
+      "label": "Payment to be applied to account",
+      "description": "The reported terms say the three months of pay will be applied to the borrower’s account; the narrative does not establish that this application occurred.",
+      "event_type_raw": "account_application",
+      "canonical_type_id": "can:2ecff50c9e354ae47bdd9b58",
+      "event_kind": "proposition",
+      "realization_status": "not_performed",
+      "modality": "promised",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:912d7e062632535caa3cf7cc0e1780a5"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "which in turn will be applied on your account",
+          "start_char": 108,
+          "end_char": 153,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev6",
+        "response_sha256": "57fd0a04a748eac81c9d1ec9ac6d65ffa39304c077708f47ada14e1542e263ae",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:727e367ccd4f58ae83d8afadd8e2feb4",
+      "node_class": "Event",
+      "local_id": "ev7",
+      "label": "Loan repayment stated as due on the first",
+      "description": "A reported loan term says repayment is due on the first of each month.",
+      "event_type_raw": "repayment_term",
+      "canonical_type_id": "can:f6849c287cb471098f68a73a",
+      "event_kind": "proposition",
+      "realization_status": "unknown",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:912d7e062632535caa3cf7cc0e1780a5"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [
+        {
+          "quote": "on the 1st",
+          "start_char": 194,
+          "end_char": 204,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "duration_text": null,
+      "frequency_text": "each month",
+      "evidence": [
+        {
+          "quote": "the loan is always as stated on the 1st to be paid back each month",
+          "start_char": 165,
+          "end_char": 231,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev7",
+        "response_sha256": "57fd0a04a748eac81c9d1ec9ac6d65ffa39304c077708f47ada14e1542e263ae",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:ae4a07af8edc5a929c94b8ef4c794d90",
+      "node_class": "Event",
+      "local_id": "ev8",
+      "label": "Repayment schedule said to start on the tenth after funds are given",
+      "description": "The narrator reports that when the three months of money are given to the company, the monthly repayment schedule starts on the tenth.",
+      "event_type_raw": "repayment_term",
+      "canonical_type_id": "can:f6849c287cb471098f68a73a",
+      "event_kind": "proposition",
+      "realization_status": "unknown",
+      "modality": "conditional",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:912d7e062632535caa3cf7cc0e1780a5"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [
+        {
+          "quote": "on the 10th of each month",
+          "start_char": 296,
+          "end_char": 321,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "duration_text": null,
+      "frequency_text": "each month",
+      "evidence": [
+        {
+          "quote": "when the put your 3 months of money you gave them it starts on the 10th of each month",
+          "start_char": 236,
+          "end_char": 321,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev8",
+        "response_sha256": "57fd0a04a748eac81c9d1ec9ac6d65ffa39304c077708f47ada14e1542e263ae",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:2228f17062a45a81b61a66e7bc7ad95e",
+      "node_class": "Event",
+      "local_id": "ev9",
+      "label": "Narrator asks whether the arrangement makes sense",
+      "description": "The narrator asks the reader whether the described payment and loan terms make sense.",
+      "event_type_raw": "communication",
+      "canonical_type_id": "can:2204263750a7e42df06403da",
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:912d7e062632535caa3cf7cc0e1780a5"
+      },
+      "polarity": "positive",
+      "speech_act": "question",
+      "speaker_local_id": "ent1",
+      "speaker_id": "entity:912d7e062632535caa3cf7cc0e1780a5",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "Does that make sense.",
+          "start_char": 324,
+          "end_char": 345,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev9",
+        "response_sha256": "57fd0a04a748eac81c9d1ec9ac6d65ffa39304c077708f47ada14e1542e263ae",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:3d3259e670f55be9bfb1f94286767a89",
+      "node_class": "Event",
+      "local_id": "ev10",
+      "label": "Narrator characterizes the arrangement as paying money to get money",
+      "description": "The narrator summarizes the arrangement as requiring money to be paid in order to get money.",
+      "event_type_raw": "characterization",
+      "canonical_type_id": "can:71c95b94dfd952135a50494b",
+      "event_kind": "proposition",
+      "realization_status": "unknown",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:912d7e062632535caa3cf7cc0e1780a5"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "You pay money to get money.",
+          "start_char": 346,
+          "end_char": 373,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev10",
+        "response_sha256": "57fd0a04a748eac81c9d1ec9ac6d65ffa39304c077708f47ada14e1542e263ae",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:ba9e5e6a8ec0555aba6c0655882e3306",
+      "node_class": "Event",
+      "local_id": "ev11",
+      "label": "Narrator labels the arrangement a scam",
+      "description": "The narrator asserts the judgment “SCAM”; this is the narrator’s characterization rather than an independently established finding.",
+      "event_type_raw": "judgment",
+      "canonical_type_id": "can:8d32f93b364a1d3894a79b41",
+      "event_kind": "proposition",
+      "realization_status": "unknown",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:912d7e062632535caa3cf7cc0e1780a5"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "SCAM",
+          "start_char": 375,
+          "end_char": 379,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev11",
+        "response_sha256": "57fd0a04a748eac81c9d1ec9ac6d65ffa39304c077708f47ada14e1542e263ae",
+        "response_attempt": 1
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "edge:49763bf8768b57daa5b911bf0ad1ec03",
+      "source_id": "event:2493ad0f0d4d57ebbca8e364b9f5acbd",
+      "target_id": "entity:912d7e062632535caa3cf7cc0e1780a5",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": "can:766a8edd04ff79d35a8d0334",
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "you have been approved",
+          "start_char": 20,
+          "end_char": 42,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev1:1",
+        "response_sha256": "57fd0a04a748eac81c9d1ec9ac6d65ffa39304c077708f47ada14e1542e263ae",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:d22930c0f92b5634a2deeeae1186a4d9",
+      "source_id": "event:2493ad0f0d4d57ebbca8e364b9f5acbd",
+      "target_id": "entity:8ca88843a0de5a11878e0eb1d6f24609",
+      "relation_family": "semantic_role",
+      "predicate_raw": "subject",
+      "canonical_predicate_id": "can:ab4edbd6e39fcbebb7c9361c",
+      "temporal_kind": null,
+      "description": "Role 'subject' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "approved for amount you requested",
+          "start_char": 34,
+          "end_char": 67,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev1:2",
+        "response_sha256": "57fd0a04a748eac81c9d1ec9ac6d65ffa39304c077708f47ada14e1542e263ae",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:84ff0af5a22053219bc104c6a1c3db38",
+      "source_id": "event:2493ad0f0d4d57ebbca8e364b9f5acbd",
+      "target_id": "entity:37de121c06ca556fb82e2c7b95ebd5e6",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "This company quotes you have been approved for amount you requested",
+          "start_char": 0,
+          "end_char": 67,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev1:speaker_ref",
+        "response_sha256": "57fd0a04a748eac81c9d1ec9ac6d65ffa39304c077708f47ada14e1542e263ae",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:b2db849dd79255ff9da45795c87263c2",
+      "source_id": "event:e276196328a95124a1a6924895c797c5",
+      "target_id": "entity:912d7e062632535caa3cf7cc0e1780a5",
+      "relation_family": "semantic_role",
+      "predicate_raw": "borrower",
+      "canonical_predicate_id": "can:4f8283f2bf1ca8119b1b0a8e",
+      "temporal_kind": null,
+      "description": "Role 'borrower' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "you have been approved",
+          "start_char": 20,
+          "end_char": 42,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev2:1",
+        "response_sha256": "57fd0a04a748eac81c9d1ec9ac6d65ffa39304c077708f47ada14e1542e263ae",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:26af1ab15cdc571ea14a6bf477a76c32",
+      "source_id": "event:e276196328a95124a1a6924895c797c5",
+      "target_id": "entity:8ca88843a0de5a11878e0eb1d6f24609",
+      "relation_family": "semantic_role",
+      "predicate_raw": "loan",
+      "canonical_predicate_id": "can:f03d34027bd93dbe1958f1d7",
+      "temporal_kind": null,
+      "description": "Role 'loan' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "approved for amount you requested",
+          "start_char": 34,
+          "end_char": 67,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev2:2",
+        "response_sha256": "57fd0a04a748eac81c9d1ec9ac6d65ffa39304c077708f47ada14e1542e263ae",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:ee382c3a3dd75d2abf463132e0b2da29",
+      "source_id": "event:47938b7fd4f65e808290bd286b1997f3",
+      "target_id": "entity:912d7e062632535caa3cf7cc0e1780a5",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": "can:766a8edd04ff79d35a8d0334",
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "you first must pay",
+          "start_char": 73,
+          "end_char": 91,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev3:1",
+        "response_sha256": "57fd0a04a748eac81c9d1ec9ac6d65ffa39304c077708f47ada14e1542e263ae",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:9ca58ba6a7415c41ac2732c2c26cbeaf",
+      "source_id": "event:47938b7fd4f65e808290bd286b1997f3",
+      "target_id": "entity:37de121c06ca556fb82e2c7b95ebd5e6",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "but you first must pay 3 months of pay",
+          "start_char": 69,
+          "end_char": 107,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev3:speaker_ref",
+        "response_sha256": "57fd0a04a748eac81c9d1ec9ac6d65ffa39304c077708f47ada14e1542e263ae",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:499a1d3a97eb55aab92d14aa1f5f6bb2",
+      "source_id": "event:dac858b15feb54c7813924f30e8f00a3",
+      "target_id": "entity:912d7e062632535caa3cf7cc0e1780a5",
+      "relation_family": "semantic_role",
+      "predicate_raw": "payer",
+      "canonical_predicate_id": "can:89780cdbef24a185444bc735",
+      "temporal_kind": null,
+      "description": "Role 'payer' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "you first must pay 3 months of pay",
+          "start_char": 73,
+          "end_char": 107,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev4:1",
+        "response_sha256": "57fd0a04a748eac81c9d1ec9ac6d65ffa39304c077708f47ada14e1542e263ae",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:6ed067d2ad09555185fa1855d47122f3",
+      "source_id": "event:dac858b15feb54c7813924f30e8f00a3",
+      "target_id": "entity:73bdc65365375d0387ae9a36a4f9ff39",
+      "relation_family": "semantic_role",
+      "predicate_raw": "amount",
+      "canonical_predicate_id": "can:7ff03d6e0bfa1c46dcd35008",
+      "temporal_kind": null,
+      "description": "Role 'amount' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "(675.00)",
+          "start_char": 155,
+          "end_char": 163,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev4:2",
+        "response_sha256": "57fd0a04a748eac81c9d1ec9ac6d65ffa39304c077708f47ada14e1542e263ae",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:deee0fedf9fb5925bdd245304d09f062",
+      "source_id": "event:a66293ab026f58dd97658ff84c4263a2",
+      "target_id": "entity:912d7e062632535caa3cf7cc0e1780a5",
+      "relation_family": "semantic_role",
+      "predicate_raw": "payer",
+      "canonical_predicate_id": "can:89780cdbef24a185444bc735",
+      "temporal_kind": null,
+      "description": "Role 'payer' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "your 3 months of money you gave them",
+          "start_char": 249,
+          "end_char": 285,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev5:1",
+        "response_sha256": "57fd0a04a748eac81c9d1ec9ac6d65ffa39304c077708f47ada14e1542e263ae",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:3321aa76402a5d6391aac77119e84de1",
+      "source_id": "event:a66293ab026f58dd97658ff84c4263a2",
+      "target_id": "entity:37de121c06ca556fb82e2c7b95ebd5e6",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": "can:766a8edd04ff79d35a8d0334",
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "you gave them",
+          "start_char": 272,
+          "end_char": 285,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev5:2",
+        "response_sha256": "57fd0a04a748eac81c9d1ec9ac6d65ffa39304c077708f47ada14e1542e263ae",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:ec2a45231b405cd4ac8512ef7b24585c",
+      "source_id": "event:a66293ab026f58dd97658ff84c4263a2",
+      "target_id": "entity:73bdc65365375d0387ae9a36a4f9ff39",
+      "relation_family": "semantic_role",
+      "predicate_raw": "amount",
+      "canonical_predicate_id": "can:7ff03d6e0bfa1c46dcd35008",
+      "temporal_kind": null,
+      "description": "Role 'amount' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "(675.00)",
+          "start_char": 155,
+          "end_char": 163,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev5:3",
+        "response_sha256": "57fd0a04a748eac81c9d1ec9ac6d65ffa39304c077708f47ada14e1542e263ae",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:d9113153e35359febb23edf866ec74ec",
+      "source_id": "event:a7f2485dc04d586ba20f69a3533f2c3c",
+      "target_id": "entity:73bdc65365375d0387ae9a36a4f9ff39",
+      "relation_family": "semantic_role",
+      "predicate_raw": "funds",
+      "canonical_predicate_id": "can:0c262e2c4e29a63b5aefb5cf",
+      "temporal_kind": null,
+      "description": "Role 'funds' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "3 months of pay",
+          "start_char": 92,
+          "end_char": 107,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev6:1",
+        "response_sha256": "57fd0a04a748eac81c9d1ec9ac6d65ffa39304c077708f47ada14e1542e263ae",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:ea8834aaa26f5082b4cc7dae19134837",
+      "source_id": "event:a7f2485dc04d586ba20f69a3533f2c3c",
+      "target_id": "entity:8c8a6f1f47b551c49d813c737523be84",
+      "relation_family": "semantic_role",
+      "predicate_raw": "account",
+      "canonical_predicate_id": "can:26fa512fc863e2f5e7a3f88c",
+      "temporal_kind": null,
+      "description": "Role 'account' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "applied on your account",
+          "start_char": 130,
+          "end_char": 153,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev6:2",
+        "response_sha256": "57fd0a04a748eac81c9d1ec9ac6d65ffa39304c077708f47ada14e1542e263ae",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:874f8a04ba3a54f899ce9578b0598460",
+      "source_id": "event:727e367ccd4f58ae83d8afadd8e2feb4",
+      "target_id": "entity:8ca88843a0de5a11878e0eb1d6f24609",
+      "relation_family": "semantic_role",
+      "predicate_raw": "loan",
+      "canonical_predicate_id": "can:f03d34027bd93dbe1958f1d7",
+      "temporal_kind": null,
+      "description": "Role 'loan' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "the loan is always as stated",
+          "start_char": 165,
+          "end_char": 193,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev7:1",
+        "response_sha256": "57fd0a04a748eac81c9d1ec9ac6d65ffa39304c077708f47ada14e1542e263ae",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:a4eb5ed4961755b09dbc4b363c231efb",
+      "source_id": "event:2228f17062a45a81b61a66e7bc7ad95e",
+      "target_id": "entity:912d7e062632535caa3cf7cc0e1780a5",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Does that make sense.",
+          "start_char": 324,
+          "end_char": 345,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev9:speaker_ref",
+        "response_sha256": "57fd0a04a748eac81c9d1ec9ac6d65ffa39304c077708f47ada14e1542e263ae",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:8ff5c730e35c5f64b2b0706ae798af5e",
+      "source_id": "event:3d3259e670f55be9bfb1f94286767a89",
+      "target_id": "entity:912d7e062632535caa3cf7cc0e1780a5",
+      "relation_family": "semantic_role",
+      "predicate_raw": "payer",
+      "canonical_predicate_id": "can:89780cdbef24a185444bc735",
+      "temporal_kind": null,
+      "description": "Role 'payer' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "You pay money",
+          "start_char": 346,
+          "end_char": 359,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev10:1",
+        "response_sha256": "57fd0a04a748eac81c9d1ec9ac6d65ffa39304c077708f47ada14e1542e263ae",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:fd59543ab51b54d395fdcde2c82eeb78",
+      "source_id": "event:2493ad0f0d4d57ebbca8e364b9f5acbd",
+      "target_id": "event:e276196328a95124a1a6924895c797c5",
+      "relation_family": "interaction",
+      "predicate_raw": "communicates the proposition that",
+      "canonical_predicate_id": "can:22f1ceec5e0048bb4c3c991d",
+      "temporal_kind": null,
+      "description": "The company’s reported communication conveys the proposition that the borrower was approved for the requested amount.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "This company quotes you have been approved for amount you requested",
+          "start_char": 0,
+          "end_char": 67,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel1",
+        "response_sha256": "57fd0a04a748eac81c9d1ec9ac6d65ffa39304c077708f47ada14e1542e263ae",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:eec59a2fcfd15d00910b70a685f5510c",
+      "source_id": "event:47938b7fd4f65e808290bd286b1997f3",
+      "target_id": "event:dac858b15feb54c7813924f30e8f00a3",
+      "relation_family": "interaction",
+      "predicate_raw": "communicates the requirement that",
+      "canonical_predicate_id": "can:d2553591d2cf061e98591abe",
+      "temporal_kind": null,
+      "description": "The company’s reported requirement communication conveys the proposition that the borrower must pay three months of pay first.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "but you first must pay 3 months of pay",
+          "start_char": 69,
+          "end_char": 107,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel2",
+        "response_sha256": "57fd0a04a748eac81c9d1ec9ac6d65ffa39304c077708f47ada14e1542e263ae",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:c309b4dfb54e5a2daa521b57b2dc6fc3",
+      "source_id": "event:47938b7fd4f65e808290bd286b1997f3",
+      "target_id": "event:a66293ab026f58dd97658ff84c4263a2",
+      "relation_family": "interaction",
+      "predicate_raw": "requires payment fulfilled by",
+      "canonical_predicate_id": "can:39a26b4efff7647f4633aab8",
+      "temporal_kind": null,
+      "description": "The reported payment requirement is followed by the narrator’s statement that the three months of money were given to the company.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "you first must pay 3 months of pay",
+          "start_char": 73,
+          "end_char": 107,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "your 3 months of money you gave them",
+          "start_char": 249,
+          "end_char": 285,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel3",
+        "response_sha256": "57fd0a04a748eac81c9d1ec9ac6d65ffa39304c077708f47ada14e1542e263ae",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:db32f4a8b9035a0795a86dc57772eb96",
+      "source_id": "event:47938b7fd4f65e808290bd286b1997f3",
+      "target_id": "event:a66293ab026f58dd97658ff84c4263a2",
+      "relation_family": "temporal",
+      "predicate_raw": "must occur before payment",
+      "canonical_predicate_id": "can:b513b910b6bc370de902fd4b",
+      "temporal_kind": "precedence",
+      "description": "The requirement is described as applying first, and the narrator later refers to having given the money.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "you first must pay 3 months of pay",
+          "start_char": 73,
+          "end_char": 107,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "your 3 months of money you gave them",
+          "start_char": 249,
+          "end_char": 285,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel4",
+        "response_sha256": "57fd0a04a748eac81c9d1ec9ac6d65ffa39304c077708f47ada14e1542e263ae",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:d780c84fbf5a5ca591ad1b70adac3940",
+      "source_id": "event:a66293ab026f58dd97658ff84c4263a2",
+      "target_id": "event:a7f2485dc04d586ba20f69a3533f2c3c",
+      "relation_family": "dependency",
+      "predicate_raw": "funds said to be applied to",
+      "canonical_predicate_id": "can:0aff4690c2a0ec8ef849917f",
+      "temporal_kind": null,
+      "description": "The payment is the funds that the reported terms say will be applied to the borrower’s account; actual application is not established.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "3 months of pay",
+          "start_char": 92,
+          "end_char": 107,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "which in turn will be applied on your account",
+          "start_char": 108,
+          "end_char": 153,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel5",
+        "response_sha256": "57fd0a04a748eac81c9d1ec9ac6d65ffa39304c077708f47ada14e1542e263ae",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:1d6c9a71a9955d9f877dc96b9ac7b7ef",
+      "source_id": "event:a66293ab026f58dd97658ff84c4263a2",
+      "target_id": "event:ae4a07af8edc5a929c94b8ef4c794d90",
+      "relation_family": "dependency",
+      "predicate_raw": "is the condition for the schedule to start",
+      "canonical_predicate_id": "can:fba941b25db76fdb342d495e",
+      "temporal_kind": null,
+      "description": "The reported start of the repayment schedule on the tenth is conditional on the three months of money being given to the company.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "when the put your 3 months of money you gave them it starts on the 10th of each month",
+          "start_char": 236,
+          "end_char": 321,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel6",
+        "response_sha256": "57fd0a04a748eac81c9d1ec9ac6d65ffa39304c077708f47ada14e1542e263ae",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:6496be6bcb78527d8d58b4237f920df4",
+      "source_id": "event:727e367ccd4f58ae83d8afadd8e2feb4",
+      "target_id": "event:ae4a07af8edc5a929c94b8ef4c794d90",
+      "relation_family": "other",
+      "predicate_raw": "contrasts with the schedule said to start on",
+      "canonical_predicate_id": "can:c9a8cf8675e267b2fabf640f",
+      "temporal_kind": null,
+      "description": "The narrative presents the first-of-month repayment statement in contrast with the statement that the schedule starts on the tenth after the funds are given.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "on the 1st to be paid back each month",
+          "start_char": 194,
+          "end_char": 231,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "but when the put your 3 months of money you gave them it starts on the 10th of each month",
+          "start_char": 232,
+          "end_char": 321,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel7",
+        "response_sha256": "57fd0a04a748eac81c9d1ec9ac6d65ffa39304c077708f47ada14e1542e263ae",
+        "response_attempt": 1
+      }
+    }
+  ],
+  "unresolved": []
+}

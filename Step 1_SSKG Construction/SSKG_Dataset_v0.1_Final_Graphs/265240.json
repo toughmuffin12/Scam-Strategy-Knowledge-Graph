@@ -1,0 +1,1305 @@
+{
+  "report_id": "265240",
+  "narrative_sha256": "f35f53bea05033e268d5d886d67e50bd1f5e00e004b98f0c816856ec2c8a35fc",
+  "schema_version": "sskg_event_graph_v0.1",
+  "status": "partial",
+  "nodes": [
+    {
+      "node_id": "entity:dbb111cef1cd5632a1e30f787e84d6d9",
+      "node_class": "Entity",
+      "local_id": "ent_narrator",
+      "label": "Narrator",
+      "description": "The first-person recipient of the voicemail and the resume referred to in it.",
+      "entity_type_raw": "person",
+      "canonical_type_id": "can:17607268da7cce488bb52adc",
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "Received voice mail",
+          "start_char": 0,
+          "end_char": 19,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent_narrator",
+        "response_sha256": "006e8aa50411fbb2f3e623863409e65721045ae016359cf6934c191a14447c11",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:5ea6c43cdda350818668d93f90f1e6de",
+      "node_class": "Entity",
+      "local_id": "ent_sarah",
+      "label": "Sarah",
+      "description": "The person identified as calling in the voicemail transcript.",
+      "entity_type_raw": "person",
+      "canonical_type_id": "can:17607268da7cce488bb52adc",
+      "claimed_identity": "Sarah",
+      "evidence": [
+        {
+          "quote": "Hello this is Sarah calling",
+          "start_char": 135,
+          "end_char": 162,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent_sarah",
+        "response_sha256": "006e8aa50411fbb2f3e623863409e65721045ae016359cf6934c191a14447c11",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:eaa070bab6b952d9bc4c29da29323616",
+      "node_class": "Entity",
+      "local_id": "ent_firm",
+      "label": "Unidentified nonprofit recruitment firm",
+      "description": "A nonprofit recruitment firm Sarah says she is calling with; its name is obscured in the transcript.",
+      "entity_type_raw": "organization",
+      "canonical_type_id": "can:39b8a450f419676707627828",
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "with _?_?_?_?_?_?_?_?_?_?_?_ a nonprofit recruitment firm",
+          "start_char": 163,
+          "end_char": 220,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent_firm",
+        "response_sha256": "006e8aa50411fbb2f3e623863409e65721045ae016359cf6934c191a14447c11",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:9f32a642d7b15902ac93604fc3111667",
+      "node_class": "Entity",
+      "local_id": "ent_amazon",
+      "label": "Amazon",
+      "description": "Organization named in the described online work opportunity and registration instruction.",
+      "entity_type_raw": "organization",
+      "canonical_type_id": "can:39b8a450f419676707627828",
+      "claimed_identity": "Amazon",
+      "evidence": [
+        {
+          "quote": "working with Amazon",
+          "start_char": 297,
+          "end_char": 316,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent_amazon",
+        "response_sha256": "006e8aa50411fbb2f3e623863409e65721045ae016359cf6934c191a14447c11",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:8d3a92793f735a8dafef8604ac212888",
+      "node_class": "Event",
+      "local_id": "evt_received",
+      "label": "Narrator receives voicemail",
+      "description": "The narrator reports receiving a voicemail whose transcript is reproduced in the narrative.",
+      "event_type_raw": "voicemail_receipt",
+      "canonical_type_id": "can:402b222f4347853e9afd26d5",
+      "event_kind": "occurrence",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent_narrator",
+        "source_entity_id": "entity:dbb111cef1cd5632a1e30f787e84d6d9"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "Received voice mail saying she had seen my resume on line and offering $17.00 an hour",
+          "start_char": 0,
+          "end_char": 85,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_received",
+        "response_sha256": "006e8aa50411fbb2f3e623863409e65721045ae016359cf6934c191a14447c11",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:3d92fc0c81de51918feb9fc1ea261b16",
+      "node_class": "Event",
+      "local_id": "evt_call",
+      "label": "Sarah calls and leaves the voicemail",
+      "description": "Sarah's recorded communication to the narrator, represented by the transcript.",
+      "event_type_raw": "voicemail_communication",
+      "canonical_type_id": "can:362d9492edf49d3f22d055e5",
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "ent_sarah",
+        "source_entity_id": "entity:5ea6c43cdda350818668d93f90f1e6de"
+      },
+      "polarity": "positive",
+      "speech_act": "call",
+      "speaker_local_id": "ent_sarah",
+      "speaker_id": "entity:5ea6c43cdda350818668d93f90f1e6de",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "below is a copy of the voice mail transcript;",
+          "start_char": 88,
+          "end_char": 133,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "Hello this is Sarah calling",
+          "start_char": 135,
+          "end_char": 162,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_call",
+        "response_sha256": "006e8aa50411fbb2f3e623863409e65721045ae016359cf6934c191a14447c11",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:92dce6f61b3b54b2a8c6d6cc6ae8c3b6",
+      "node_class": "Event",
+      "local_id": "evt_job_offer",
+      "label": "Sarah offers an online work opportunity",
+      "description": "Sarah presents an online opportunity involving work with Amazon and describes it as an opportunity for the narrator.",
+      "event_type_raw": "employment_offer",
+      "canonical_type_id": "can:5c9f30944930fd0601dfdfc9",
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "ent_sarah",
+        "source_entity_id": "entity:5ea6c43cdda350818668d93f90f1e6de"
+      },
+      "polarity": "positive",
+      "speech_act": "offer",
+      "speaker_local_id": "ent_sarah",
+      "speaker_id": "entity:5ea6c43cdda350818668d93f90f1e6de",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "offering $17.00 an hour",
+          "start_char": 62,
+          "end_char": 85,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "I'm calling about an online opportunity working with Amazon",
+          "start_char": 257,
+          "end_char": 316,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_job_offer",
+        "response_sha256": "006e8aa50411fbb2f3e623863409e65721045ae016359cf6934c191a14447c11",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:1cbdc83f9a895d7eb889564c55b3753f",
+      "node_class": "Event",
+      "local_id": "evt_job_duties",
+      "label": "Online listing and interview-posting duties are described",
+      "description": "The voicemail describes future work involving listing obscured material and posting interviews online in spare time; the transcript contains unclear words.",
+      "event_type_raw": "proposed_job_duties",
+      "canonical_type_id": "can:f96b9cec3f082998218271d6",
+      "event_kind": "proposition",
+      "realization_status": "not_performed",
+      "modality": "intended",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "ent_sarah",
+        "source_entity_id": "entity:5ea6c43cdda350818668d93f90f1e6de"
+      },
+      "polarity": "positive",
+      "speech_act": "job_description",
+      "speaker_local_id": "ent_sarah",
+      "speaker_id": "entity:5ea6c43cdda350818668d93f90f1e6de",
+      "temporal_mentions": [],
+      "duration_text": "in your spare time",
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "you'll be listing _?_?_?_?_?_?_?_?_?_?_?_ post interviews online in your spare time",
+          "start_char": 317,
+          "end_char": 400,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_job_duties",
+        "response_sha256": "006e8aa50411fbb2f3e623863409e65721045ae016359cf6934c191a14447c11",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:bff93353b6955b49b39beac1eb8427db",
+      "node_class": "Event",
+      "local_id": "evt_pay",
+      "label": "Hourly pay range is stated",
+      "description": "The voicemail states that hourly pay ranges from $17 to $32; this is stated as an offered opportunity's pay information, not as payment already made.",
+      "event_type_raw": "pay_terms_claim",
+      "canonical_type_id": "can:e1985bbeab4032659daebc75",
+      "event_kind": "proposition",
+      "realization_status": "unknown",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "ent_sarah",
+        "source_entity_id": "entity:5ea6c43cdda350818668d93f90f1e6de"
+      },
+      "polarity": "positive",
+      "speech_act": "claim",
+      "speaker_local_id": "ent_sarah",
+      "speaker_id": "entity:5ea6c43cdda350818668d93f90f1e6de",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "hourly pay ranges from $17-$32 an hour",
+          "start_char": 401,
+          "end_char": 439,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "offering $17.00 an hour",
+          "start_char": 62,
+          "end_char": 85,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_pay",
+        "response_sha256": "006e8aa50411fbb2f3e623863409e65721045ae016359cf6934c191a14447c11",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:c42bed8dfd3a5143a3b4148f50571f19",
+      "node_class": "Event",
+      "local_id": "evt_hiring",
+      "label": "Sarah says 23 people are being hired this month",
+      "description": "The voicemail asserts that 23 people are currently being hired during the referenced month.",
+      "event_type_raw": "hiring_claim",
+      "canonical_type_id": "can:1327c973829bbca7e350e59b",
+      "event_kind": "proposition",
+      "realization_status": "unknown",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "ent_sarah",
+        "source_entity_id": "entity:5ea6c43cdda350818668d93f90f1e6de"
+      },
+      "polarity": "positive",
+      "speech_act": "claim",
+      "speaker_local_id": "ent_sarah",
+      "speaker_id": "entity:5ea6c43cdda350818668d93f90f1e6de",
+      "temporal_mentions": [
+        {
+          "quote": "this month",
+          "start_char": 474,
+          "end_char": 484,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "we are currently hiring 23 people this month",
+          "start_char": 440,
+          "end_char": 484,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_hiring",
+        "response_sha256": "006e8aa50411fbb2f3e623863409e65721045ae016359cf6934c191a14447c11",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:1171d536a6e85e3b8c2e4be6c8278f91",
+      "node_class": "Event",
+      "local_id": "evt_register_request",
+      "label": "Sarah asks the listener to register today",
+      "description": "Sarah requests that the listener register at the named Amazon destination; the narrative does not say that the narrator registered.",
+      "event_type_raw": "registration_request",
+      "canonical_type_id": "can:9d8f72be55c128c701e662ad",
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "ent_sarah",
+        "source_entity_id": "entity:5ea6c43cdda350818668d93f90f1e6de"
+      },
+      "polarity": "positive",
+      "speech_act": "request",
+      "speaker_local_id": "ent_sarah",
+      "speaker_id": "entity:5ea6c43cdda350818668d93f90f1e6de",
+      "temporal_mentions": [
+        {
+          "quote": "today",
+          "start_char": 504,
+          "end_char": 509,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "so please register today at Amazon _?_?_?_?_?_?_?_?_?_",
+          "start_char": 485,
+          "end_char": 539,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_register_request",
+        "response_sha256": "006e8aa50411fbb2f3e623863409e65721045ae016359cf6934c191a14447c11",
+        "response_attempt": 1
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "edge:dfa90a436b0e5567b1b4a3a1c4625792",
+      "source_id": "event:8d3a92793f735a8dafef8604ac212888",
+      "target_id": "entity:dbb111cef1cd5632a1e30f787e84d6d9",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": "can:766a8edd04ff79d35a8d0334",
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Received voice mail",
+          "start_char": 0,
+          "end_char": 19,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_received:1",
+        "response_sha256": "006e8aa50411fbb2f3e623863409e65721045ae016359cf6934c191a14447c11",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:773cac7179325fc28229dd91d04f9574",
+      "source_id": "event:3d92fc0c81de51918feb9fc1ea261b16",
+      "target_id": "entity:5ea6c43cdda350818668d93f90f1e6de",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Role 'speaker' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Hello this is Sarah calling",
+          "start_char": 135,
+          "end_char": 162,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_call:1",
+        "response_sha256": "006e8aa50411fbb2f3e623863409e65721045ae016359cf6934c191a14447c11",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:82823d75d14755e5bf76d8895d804257",
+      "source_id": "event:3d92fc0c81de51918feb9fc1ea261b16",
+      "target_id": "entity:dbb111cef1cd5632a1e30f787e84d6d9",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": "can:766a8edd04ff79d35a8d0334",
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Received voice mail",
+          "start_char": 0,
+          "end_char": 19,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_call:2",
+        "response_sha256": "006e8aa50411fbb2f3e623863409e65721045ae016359cf6934c191a14447c11",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:f2e7572c2ee5517b9c191d895c2e22f9",
+      "source_id": "event:3d92fc0c81de51918feb9fc1ea261b16",
+      "target_id": "entity:5ea6c43cdda350818668d93f90f1e6de",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "below is a copy of the voice mail transcript;",
+          "start_char": 88,
+          "end_char": 133,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_call:speaker_ref",
+        "response_sha256": "006e8aa50411fbb2f3e623863409e65721045ae016359cf6934c191a14447c11",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:be486602da1e5be0a21dbe33cfa9ad72",
+      "source_id": "event:92dce6f61b3b54b2a8c6d6cc6ae8c3b6",
+      "target_id": "entity:5ea6c43cdda350818668d93f90f1e6de",
+      "relation_family": "semantic_role",
+      "predicate_raw": "offeror",
+      "canonical_predicate_id": "can:c9671b75a383614fb8c16eee",
+      "temporal_kind": null,
+      "description": "Role 'offeror' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Hello this is Sarah calling",
+          "start_char": 135,
+          "end_char": 162,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_job_offer:1",
+        "response_sha256": "006e8aa50411fbb2f3e623863409e65721045ae016359cf6934c191a14447c11",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:4c343b9373a05a0aa85bd04dff47eaf9",
+      "source_id": "event:92dce6f61b3b54b2a8c6d6cc6ae8c3b6",
+      "target_id": "entity:dbb111cef1cd5632a1e30f787e84d6d9",
+      "relation_family": "semantic_role",
+      "predicate_raw": "offeree",
+      "canonical_predicate_id": "can:dd99367b5545c8886b0720b5",
+      "temporal_kind": null,
+      "description": "Role 'offeree' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "offering $17.00 an hour",
+          "start_char": 62,
+          "end_char": 85,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_job_offer:2",
+        "response_sha256": "006e8aa50411fbb2f3e623863409e65721045ae016359cf6934c191a14447c11",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:c4c3a7c0807b5156b61f452c58aab05a",
+      "source_id": "event:92dce6f61b3b54b2a8c6d6cc6ae8c3b6",
+      "target_id": "entity:9f32a642d7b15902ac93604fc3111667",
+      "relation_family": "semantic_role",
+      "predicate_raw": "named_organization",
+      "canonical_predicate_id": "can:1ebe23b958e94cd0bed4b329",
+      "temporal_kind": null,
+      "description": "Role 'named_organization' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "working with Amazon",
+          "start_char": 297,
+          "end_char": 316,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_job_offer:3",
+        "response_sha256": "006e8aa50411fbb2f3e623863409e65721045ae016359cf6934c191a14447c11",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:323660639ea0506bbf3d8ddeb040e183",
+      "source_id": "event:92dce6f61b3b54b2a8c6d6cc6ae8c3b6",
+      "target_id": "entity:5ea6c43cdda350818668d93f90f1e6de",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "offering $17.00 an hour",
+          "start_char": 62,
+          "end_char": 85,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_job_offer:speaker_ref",
+        "response_sha256": "006e8aa50411fbb2f3e623863409e65721045ae016359cf6934c191a14447c11",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:37e65b634f6d5bb3ab8dcdf0e6cae89f",
+      "source_id": "event:1cbdc83f9a895d7eb889564c55b3753f",
+      "target_id": "entity:dbb111cef1cd5632a1e30f787e84d6d9",
+      "relation_family": "semantic_role",
+      "predicate_raw": "prospective_worker",
+      "canonical_predicate_id": "can:1e184c1fb24c228717262c7e",
+      "temporal_kind": null,
+      "description": "Role 'prospective_worker' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "you'll be listing",
+          "start_char": 317,
+          "end_char": 334,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_job_duties:1",
+        "response_sha256": "006e8aa50411fbb2f3e623863409e65721045ae016359cf6934c191a14447c11",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:36fcad9d036f5608891b354012d7bc24",
+      "source_id": "event:1cbdc83f9a895d7eb889564c55b3753f",
+      "target_id": "entity:5ea6c43cdda350818668d93f90f1e6de",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "you'll be listing _?_?_?_?_?_?_?_?_?_?_?_ post interviews online in your spare time",
+          "start_char": 317,
+          "end_char": 400,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_job_duties:speaker_ref",
+        "response_sha256": "006e8aa50411fbb2f3e623863409e65721045ae016359cf6934c191a14447c11",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:17e6144d477157e895b2240089d7a970",
+      "source_id": "event:bff93353b6955b49b39beac1eb8427db",
+      "target_id": "entity:dbb111cef1cd5632a1e30f787e84d6d9",
+      "relation_family": "semantic_role",
+      "predicate_raw": "prospective_worker",
+      "canonical_predicate_id": "can:1e184c1fb24c228717262c7e",
+      "temporal_kind": null,
+      "description": "Role 'prospective_worker' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "you'll be listing",
+          "start_char": 317,
+          "end_char": 334,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_pay:1",
+        "response_sha256": "006e8aa50411fbb2f3e623863409e65721045ae016359cf6934c191a14447c11",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:2fb20a6c89b8567982d65e37c7de1086",
+      "source_id": "event:bff93353b6955b49b39beac1eb8427db",
+      "target_id": "entity:5ea6c43cdda350818668d93f90f1e6de",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "hourly pay ranges from $17-$32 an hour",
+          "start_char": 401,
+          "end_char": 439,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_pay:speaker_ref",
+        "response_sha256": "006e8aa50411fbb2f3e623863409e65721045ae016359cf6934c191a14447c11",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:4cd928146fab51d68a63979fd19a275e",
+      "source_id": "event:c42bed8dfd3a5143a3b4148f50571f19",
+      "target_id": "entity:9f32a642d7b15902ac93604fc3111667",
+      "relation_family": "semantic_role",
+      "predicate_raw": "hiring_organization",
+      "canonical_predicate_id": "can:c4d875957bd38b8f51c1299e",
+      "temporal_kind": null,
+      "description": "Role 'hiring_organization' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "working with Amazon",
+          "start_char": 297,
+          "end_char": 316,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_hiring:1",
+        "response_sha256": "006e8aa50411fbb2f3e623863409e65721045ae016359cf6934c191a14447c11",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:9cb173b2587659d0bd5b84691bbd5735",
+      "source_id": "event:c42bed8dfd3a5143a3b4148f50571f19",
+      "target_id": "entity:5ea6c43cdda350818668d93f90f1e6de",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "we are currently hiring 23 people this month",
+          "start_char": 440,
+          "end_char": 484,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_hiring:speaker_ref",
+        "response_sha256": "006e8aa50411fbb2f3e623863409e65721045ae016359cf6934c191a14447c11",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:1c2d1b7bfa715b0893deac7acadcc049",
+      "source_id": "event:1171d536a6e85e3b8c2e4be6c8278f91",
+      "target_id": "entity:5ea6c43cdda350818668d93f90f1e6de",
+      "relation_family": "semantic_role",
+      "predicate_raw": "requester",
+      "canonical_predicate_id": "can:6a8fda6888ec8013802372e0",
+      "temporal_kind": null,
+      "description": "Role 'requester' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "so please register today",
+          "start_char": 485,
+          "end_char": 509,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_register_request:1",
+        "response_sha256": "006e8aa50411fbb2f3e623863409e65721045ae016359cf6934c191a14447c11",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:1b8ea31722a653e1b308c0e0a420334e",
+      "source_id": "event:1171d536a6e85e3b8c2e4be6c8278f91",
+      "target_id": "entity:dbb111cef1cd5632a1e30f787e84d6d9",
+      "relation_family": "semantic_role",
+      "predicate_raw": "requested_actor",
+      "canonical_predicate_id": "can:3e27921fdef5db8948a7d413",
+      "temporal_kind": null,
+      "description": "Role 'requested_actor' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "you'll be listing",
+          "start_char": 317,
+          "end_char": 334,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_register_request:2",
+        "response_sha256": "006e8aa50411fbb2f3e623863409e65721045ae016359cf6934c191a14447c11",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:121944491fae580985cd7f5c9567865b",
+      "source_id": "event:1171d536a6e85e3b8c2e4be6c8278f91",
+      "target_id": "entity:9f32a642d7b15902ac93604fc3111667",
+      "relation_family": "semantic_role",
+      "predicate_raw": "registration_destination",
+      "canonical_predicate_id": "can:b7ea7b6ebb56e0a0ba39afc7",
+      "temporal_kind": null,
+      "description": "Role 'registration_destination' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "at Amazon",
+          "start_char": 510,
+          "end_char": 519,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_register_request:3",
+        "response_sha256": "006e8aa50411fbb2f3e623863409e65721045ae016359cf6934c191a14447c11",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:07d883966ac658f0b7cc7dcef04db90d",
+      "source_id": "event:1171d536a6e85e3b8c2e4be6c8278f91",
+      "target_id": "entity:5ea6c43cdda350818668d93f90f1e6de",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "so please register today at Amazon _?_?_?_?_?_?_?_?_?_",
+          "start_char": 485,
+          "end_char": 539,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_register_request:speaker_ref",
+        "response_sha256": "006e8aa50411fbb2f3e623863409e65721045ae016359cf6934c191a14447c11",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:a57eb0c806d359049b93cc1e1a2c132f",
+      "source_id": "event:3d92fc0c81de51918feb9fc1ea261b16",
+      "target_id": "event:8d3a92793f735a8dafef8604ac212888",
+      "relation_family": "interaction",
+      "predicate_raw": "was received by the narrator as a voicemail",
+      "canonical_predicate_id": "can:30582d8b1381ed2712ff9423",
+      "temporal_kind": null,
+      "description": "Sarah's call is the communication the narrator reports receiving as a voicemail.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Received voice mail",
+          "start_char": 0,
+          "end_char": 19,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "Hello this is Sarah calling",
+          "start_char": 135,
+          "end_char": 162,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "below is a copy of the voice mail transcript;",
+          "start_char": 88,
+          "end_char": 133,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel_received_call",
+        "response_sha256": "006e8aa50411fbb2f3e623863409e65721045ae016359cf6934c191a14447c11",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:d0145dfcce5656ef95f89266b219c8cc",
+      "source_id": "event:3d92fc0c81de51918feb9fc1ea261b16",
+      "target_id": "event:92dce6f61b3b54b2a8c6d6cc6ae8c3b6",
+      "relation_family": "interaction",
+      "predicate_raw": "communicates",
+      "canonical_predicate_id": "can:4044dda9db2c6b595c7d89d3",
+      "temporal_kind": null,
+      "description": "The voicemail contains Sarah's offer of an online work opportunity.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "below is a copy of the voice mail transcript;",
+          "start_char": 88,
+          "end_char": 133,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "I'm calling about an online opportunity working with Amazon",
+          "start_char": 257,
+          "end_char": 316,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel_call_offer",
+        "response_sha256": "006e8aa50411fbb2f3e623863409e65721045ae016359cf6934c191a14447c11",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:ba2460d4e45553dc893ab539acec259b",
+      "source_id": "event:92dce6f61b3b54b2a8c6d6cc6ae8c3b6",
+      "target_id": "event:1cbdc83f9a895d7eb889564c55b3753f",
+      "relation_family": "dependency",
+      "predicate_raw": "is described through the proposed duties",
+      "canonical_predicate_id": "can:ce243986e5fafbe2a7130d3c",
+      "temporal_kind": null,
+      "description": "The listing and interview-posting description specifies the work associated with the offered opportunity.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "I'm calling about an online opportunity working with Amazon",
+          "start_char": 257,
+          "end_char": 316,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "you'll be listing _?_?_?_?_?_?_?_?_?_?_?_ post interviews online in your spare time",
+          "start_char": 317,
+          "end_char": 400,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel_offer_duties",
+        "response_sha256": "006e8aa50411fbb2f3e623863409e65721045ae016359cf6934c191a14447c11",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:4344116e511357ac82c82f43360bb5c8",
+      "source_id": "event:3d92fc0c81de51918feb9fc1ea261b16",
+      "target_id": "event:bff93353b6955b49b39beac1eb8427db",
+      "relation_family": "interaction",
+      "predicate_raw": "states the pay terms",
+      "canonical_predicate_id": "can:d57de42d38136345fbfb2e97",
+      "temporal_kind": null,
+      "description": "The voicemail includes the stated hourly pay range for the opportunity.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "hourly pay ranges from $17-$32 an hour",
+          "start_char": 401,
+          "end_char": 439,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "offering $17.00 an hour",
+          "start_char": 62,
+          "end_char": 85,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel_call_pay",
+        "response_sha256": "006e8aa50411fbb2f3e623863409e65721045ae016359cf6934c191a14447c11",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:b669f916c36d552eb2f1d0226b7fad69",
+      "source_id": "event:3d92fc0c81de51918feb9fc1ea261b16",
+      "target_id": "event:c42bed8dfd3a5143a3b4148f50571f19",
+      "relation_family": "interaction",
+      "predicate_raw": "states",
+      "canonical_predicate_id": "can:95479164ff56ea4eeaed53ed",
+      "temporal_kind": null,
+      "description": "The voicemail includes Sarah's claim about the current month's hiring.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "we are currently hiring 23 people this month",
+          "start_char": 440,
+          "end_char": 484,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel_call_hiring",
+        "response_sha256": "006e8aa50411fbb2f3e623863409e65721045ae016359cf6934c191a14447c11",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:2e86ada1f8345c298612560964455c0b",
+      "source_id": "event:3d92fc0c81de51918feb9fc1ea261b16",
+      "target_id": "event:1171d536a6e85e3b8c2e4be6c8278f91",
+      "relation_family": "interaction",
+      "predicate_raw": "communicates",
+      "canonical_predicate_id": "can:4044dda9db2c6b595c7d89d3",
+      "temporal_kind": null,
+      "description": "The voicemail includes Sarah's request that the listener register.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "so please register today at Amazon",
+          "start_char": 485,
+          "end_char": 519,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel_call_request",
+        "response_sha256": "006e8aa50411fbb2f3e623863409e65721045ae016359cf6934c191a14447c11",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:1bf868e54a085880a055bd2aaaf27a21",
+      "source_id": "event:92dce6f61b3b54b2a8c6d6cc6ae8c3b6",
+      "target_id": "event:1171d536a6e85e3b8c2e4be6c8278f91",
+      "relation_family": "dependency",
+      "predicate_raw": "presents registration as a requested next step for the opportunity",
+      "canonical_predicate_id": "can:4752affd9abe322e167e5eb1",
+      "temporal_kind": null,
+      "description": "Sarah's registration request is presented in the same message as the online opportunity and as a next step for the listener.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "I'm calling about an online opportunity working with Amazon",
+          "start_char": 257,
+          "end_char": 316,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "so please register today at Amazon",
+          "start_char": 485,
+          "end_char": 519,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel_offer_register",
+        "response_sha256": "006e8aa50411fbb2f3e623863409e65721045ae016359cf6934c191a14447c11",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:9c93b062d95b506ab54b9ca94146867c",
+      "source_id": "entity:5ea6c43cdda350818668d93f90f1e6de",
+      "target_id": "entity:eaa070bab6b952d9bc4c29da29323616",
+      "relation_family": "entity_relation",
+      "predicate_raw": "says she is calling with",
+      "canonical_predicate_id": "can:978b9f1b27e77a5bb1fe3968",
+      "temporal_kind": null,
+      "description": "Sarah identifies herself as calling with a nonprofit recruitment firm, whose name is obscured.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Hello this is Sarah calling with _?_?_?_?_?_?_?_?_?_?_?_ a nonprofit recruitment firm",
+          "start_char": 135,
+          "end_char": 220,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel_sarah_firm",
+        "response_sha256": "006e8aa50411fbb2f3e623863409e65721045ae016359cf6934c191a14447c11",
+        "response_attempt": 1
+      }
+    }
+  ],
+  "unresolved": [
+    {
+      "stage": "pass1",
+      "record_type": "Event",
+      "reason": "quote_not_found",
+      "raw_record": {
+        "local_id": "evt_resume_seen",
+        "event_type": "resume_viewing",
+        "label": "Sarah says she saw the resume online",
+        "description": "Sarah's statement that she had seen the narrator's resume online; the viewing is reported by Sarah and is not independently established.",
+        "event_kind": "occurrence",
+        "realization_status": "performed",
+        "modality": "actual",
+        "assertion": {
+          "source_kind": "quoted_actor",
+          "source_entity_ref": "ent_sarah",
+          "epistemic_status": "reported"
+        },
+        "polarity": "positive",
+        "speech_act": "claim",
+        "speaker_ref": "ent_sarah",
+        "arguments": [
+          {
+            "role": "viewer",
+            "entity_ref": "ent_sarah",
+            "evidence": {
+              "quote": "I _?_?_?_?_?_?_ resume online"
+            }
+          },
+          {
+            "role": "resume_owner",
+            "entity_ref": "ent_narrator",
+            "evidence": {
+              "quote": "my resume"
+            }
+          }
+        ],
+        "temporal_mentions": [
+          {
+            "quote": "had seen"
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "saying she had seen my resume on line"
+          },
+          {
+            "quote": "I _?_?_?_?_?_?_ resume online"
+          }
+        ]
+      },
+      "related_ids": [
+        "evt_resume_seen"
+      ]
+    },
+    {
+      "stage": "pass2",
+      "record_type": "event_inventory_issue",
+      "reason": "pass2_cannot_rewrite_event_inventory",
+      "raw_record": {
+        "issue": "The recruitment firm's name and parts of the described listing work and Amazon registration destination are obscured in the transcript, so their exact wording cannot be recovered.",
+        "evidence": {
+          "quote": "with _?_?_?_?_?_?_?_?_?_?_?_ a nonprofit recruitment firm"
+        }
+      },
+      "related_ids": []
+    },
+    {
+      "stage": "pass2",
+      "record_type": "relation",
+      "reason": "unknown_or_rejected_endpoint",
+      "raw_record": {
+        "local_id": "rel_resume_before_call",
+        "source_ref": "evt_resume_seen",
+        "target_ref": "evt_call",
+        "predicate_raw": "preceded",
+        "relation_family": "temporal",
+        "temporal_kind": "precedence",
+        "description": "Sarah's stated resume viewing occurred before the call, as indicated by her saying she had seen the resume and was calling.",
+        "certainty": "explicit",
+        "evidence": [
+          {
+            "quote": "she had seen my resume on line"
+          },
+          {
+            "quote": "I'm calling about an online opportunity"
+          }
+        ]
+      },
+      "related_ids": [
+        "evt_resume_seen",
+        "evt_call"
+      ]
+    },
+    {
+      "stage": "pass2",
+      "record_type": "relation",
+      "reason": "unknown_or_rejected_endpoint",
+      "raw_record": {
+        "local_id": "rel_call_resume_claim",
+        "source_ref": "evt_call",
+        "target_ref": "evt_resume_seen",
+        "predicate_raw": "communicates the claim that Sarah had seen the resume",
+        "relation_family": "interaction",
+        "description": "The voicemail communicates Sarah's claim about having seen the narrator's resume.",
+        "certainty": "explicit",
+        "evidence": [
+          {
+            "quote": "Received voice mail saying she had seen my resume on line"
+          },
+          {
+            "quote": "I _?_?_?_?_?_?_ resume online"
+          }
+        ]
+      },
+      "related_ids": [
+        "evt_call",
+        "evt_resume_seen"
+      ]
+    },
+    {
+      "stage": "pass2",
+      "record_type": "relation",
+      "reason": "relation_family_endpoint_classes",
+      "raw_record": {
+        "local_id": "rel_offer_pay",
+        "source_ref": "evt_job_offer",
+        "target_ref": "evt_pay",
+        "predicate_raw": "includes as a stated term",
+        "relation_family": "semantic_role",
+        "description": "The hourly pay information is presented as part of the work opportunity being offered.",
+        "certainty": "strongly_supported",
+        "evidence": [
+          {
+            "quote": "offering $17.00 an hour"
+          },
+          {
+            "quote": "I'm calling about an online opportunity"
+          },
+          {
+            "quote": "hourly pay ranges from $17-$32 an hour"
+          }
+        ]
+      },
+      "related_ids": [
+        "evt_job_offer",
+        "evt_pay"
+      ]
+    },
+    {
+      "stage": "refinement",
+      "record_type": "stage",
+      "reason": "refinement_transaction_rejected",
+      "raw_record": {
+        "failure_type": "EvidenceError",
+        "detail": "quote_not_found: 'I _?_?_?_?_?_?_ resume online'"
+      },
+      "related_ids": []
+    }
+  ]
+}

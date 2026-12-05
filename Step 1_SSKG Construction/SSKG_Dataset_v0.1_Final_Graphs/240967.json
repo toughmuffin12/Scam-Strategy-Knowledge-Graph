@@ -1,0 +1,1443 @@
+{
+  "report_id": "240967",
+  "narrative_sha256": "cb2d1245e4437557de7eb223136946577e7601ab730bdd214e38c369af524a57",
+  "schema_version": "sskg_event_graph_v0.1",
+  "status": "partial",
+  "nodes": [
+    {
+      "node_id": "entity:6eb700111bd7549bbd62c0a9e470c4fd",
+      "node_class": "Entity",
+      "local_id": "ent1",
+      "label": "Consumer",
+      "description": "The consumer who received the phone contact and spoke to the caller.",
+      "entity_type_raw": "person",
+      "canonical_type_id": "can:17607268da7cce488bb52adc",
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "Consumer was contacted by phone",
+          "start_char": 0,
+          "end_char": 31,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent1",
+        "response_sha256": "30cca078af9f6ee67c637ceebea415059c4c5a3d39e8f8ef6adccff3e2f799a3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:09c999a647225f71bb5851a482b14f68",
+      "node_class": "Entity",
+      "local_id": "ent2",
+      "label": "Unidentified caller",
+      "description": "The person who contacted the consumer by phone, said he was with Publisher's Clearing House, and was described as foreign sounding.",
+      "entity_type_raw": "person",
+      "canonical_type_id": "can:17607268da7cce488bb52adc",
+      "claimed_identity": "Said he was with Publisher's Clearing House",
+      "evidence": [
+        {
+          "quote": "someone who said he was with Publisher's Clearing House",
+          "start_char": 37,
+          "end_char": 92,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent2",
+        "response_sha256": "30cca078af9f6ee67c637ceebea415059c4c5a3d39e8f8ef6adccff3e2f799a3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:f60205ee746a5ab1829db980e0eb7b33",
+      "node_class": "Entity",
+      "local_id": "ent3",
+      "label": "Publisher's Clearing House",
+      "description": "Organization the caller said he was with.",
+      "entity_type_raw": "organization",
+      "canonical_type_id": "can:39b8a450f419676707627828",
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "Publisher's Clearing House",
+          "start_char": 66,
+          "end_char": 92,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent3",
+        "response_sha256": "30cca078af9f6ee67c637ceebea415059c4c5a3d39e8f8ef6adccff3e2f799a3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:be758a910e2856b9aa0ba886e7960326",
+      "node_class": "Entity",
+      "local_id": "ent4",
+      "label": "BBB",
+      "description": "Organization the consumer said she was contacting.",
+      "entity_type_raw": "organization",
+      "canonical_type_id": "can:39b8a450f419676707627828",
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "the BBB",
+          "start_char": 274,
+          "end_char": 281,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent4",
+        "response_sha256": "30cca078af9f6ee67c637ceebea415059c4c5a3d39e8f8ef6adccff3e2f799a3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:52b91ba5c3905025b564a3b6e32f9e85",
+      "node_class": "Event",
+      "local_id": "evt1",
+      "label": "Caller contacted consumer by phone",
+      "description": "The unidentified caller contacted the consumer by phone.",
+      "event_type_raw": "phone_contact",
+      "canonical_type_id": "can:de3fada467c64435026e9695",
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": null,
+        "source_entity_id": null
+      },
+      "polarity": "positive",
+      "speech_act": "contact",
+      "speaker_local_id": "ent2",
+      "speaker_id": "entity:09c999a647225f71bb5851a482b14f68",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "Consumer was contacted by phone from someone",
+          "start_char": 0,
+          "end_char": 44,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt1",
+        "response_sha256": "30cca078af9f6ee67c637ceebea415059c4c5a3d39e8f8ef6adccff3e2f799a3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:fd0e0f3f6dbc50909f8edf1757673b96",
+      "node_class": "Event",
+      "local_id": "evt2",
+      "label": "Caller said he was with Publisher's Clearing House",
+      "description": "The caller communicated an affiliation claim; the narrative does not independently establish the affiliation.",
+      "event_type_raw": "identity_claim",
+      "canonical_type_id": null,
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "reported",
+        "source_entity_local_id": null,
+        "source_entity_id": null
+      },
+      "polarity": "positive",
+      "speech_act": "claim",
+      "speaker_local_id": "ent2",
+      "speaker_id": "entity:09c999a647225f71bb5851a482b14f68",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "someone who said he was with Publisher's Clearing House",
+          "start_char": 37,
+          "end_char": 92,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt2",
+        "response_sha256": "30cca078af9f6ee67c637ceebea415059c4c5a3d39e8f8ef6adccff3e2f799a3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:9c1d31d9780e57a287acfb76e0745319",
+      "node_class": "Event",
+      "local_id": "evt3",
+      "label": "Caller was with Publisher's Clearing House",
+      "description": "The proposition conveyed by the caller's affiliation claim; it is not independently verified in the narrative.",
+      "event_type_raw": "affiliation_proposition",
+      "canonical_type_id": "can:f7594a106a44630b811008ca",
+      "event_kind": "proposition",
+      "realization_status": "unknown",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "alleged",
+        "source_entity_local_id": "ent2",
+        "source_entity_id": "entity:09c999a647225f71bb5851a482b14f68"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "said he was with Publisher's Clearing House",
+          "start_char": 49,
+          "end_char": 92,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt3",
+        "response_sha256": "30cca078af9f6ee67c637ceebea415059c4c5a3d39e8f8ef6adccff3e2f799a3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:3fe772f82f495692aedaab1a97f9e49a",
+      "node_class": "Event",
+      "local_id": "evt4",
+      "label": "Caller told consumer she won a car and 2.5 million dollars",
+      "description": "The caller communicated that the consumer had won a car and 2.5 million dollars.",
+      "event_type_raw": "prize_claim",
+      "canonical_type_id": null,
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "reported",
+        "source_entity_local_id": null,
+        "source_entity_id": null
+      },
+      "polarity": "positive",
+      "speech_act": "claim",
+      "speaker_local_id": "ent2",
+      "speaker_id": "entity:09c999a647225f71bb5851a482b14f68",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "They told her she won a car and 2.5 million dollars.",
+          "start_char": 94,
+          "end_char": 146,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt4",
+        "response_sha256": "30cca078af9f6ee67c637ceebea415059c4c5a3d39e8f8ef6adccff3e2f799a3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:48d6b64805e05173ba92af780e2f5eeb",
+      "node_class": "Event",
+      "local_id": "evt5",
+      "label": "Consumer had won a car and 2.5 million dollars",
+      "description": "The prize-winning proposition conveyed by the caller; the narrative does not establish that the consumer actually won the prize.",
+      "event_type_raw": "prize_proposition",
+      "canonical_type_id": "can:8d77cf09c08806ff2b6a6811",
+      "event_kind": "proposition",
+      "realization_status": "unknown",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "alleged",
+        "source_entity_local_id": "ent2",
+        "source_entity_id": "entity:09c999a647225f71bb5851a482b14f68"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "she won a car and 2.5 million dollars",
+          "start_char": 108,
+          "end_char": 145,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt5",
+        "response_sha256": "30cca078af9f6ee67c637ceebea415059c4c5a3d39e8f8ef6adccff3e2f799a3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:e9e0614a866857d8987da6a81dfb76d9",
+      "node_class": "Event",
+      "local_id": "evt6",
+      "label": "Caller asked whether consumer owned her house",
+      "description": "The caller asked the consumer about home ownership.",
+      "event_type_raw": "question",
+      "canonical_type_id": "can:0d4df43223defb7ce47f6552",
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "reported",
+        "source_entity_local_id": null,
+        "source_entity_id": null
+      },
+      "polarity": "positive",
+      "speech_act": "question",
+      "speaker_local_id": "ent2",
+      "speaker_id": "entity:09c999a647225f71bb5851a482b14f68",
+      "temporal_mentions": [
+        {
+          "quote": "And then",
+          "start_char": 147,
+          "end_char": 155,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "personal questions about if she owned her house",
+          "start_char": 156,
+          "end_char": 203,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt6",
+        "response_sha256": "30cca078af9f6ee67c637ceebea415059c4c5a3d39e8f8ef6adccff3e2f799a3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:688c80db74ed526e91b65ffbab391821",
+      "node_class": "Event",
+      "local_id": "evt7",
+      "label": "Whether consumer owned her house",
+      "description": "The proposition whose truth the caller asked about; the narrative does not say whether the consumer owned her house.",
+      "event_type_raw": "queried_proposition",
+      "canonical_type_id": "can:aab9e303922182fc69490b82",
+      "event_kind": "proposition",
+      "realization_status": "unknown",
+      "modality": "possible",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "uncertain",
+        "source_entity_local_id": "ent2",
+        "source_entity_id": "entity:09c999a647225f71bb5851a482b14f68"
+      },
+      "polarity": "uncertain",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "if she owned her house",
+          "start_char": 181,
+          "end_char": 203,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt7",
+        "response_sha256": "30cca078af9f6ee67c637ceebea415059c4c5a3d39e8f8ef6adccff3e2f799a3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:0a1dc26fdeb158bca89a060a67026379",
+      "node_class": "Event",
+      "local_id": "evt8",
+      "label": "Caller asked whether consumer was a senior citizen",
+      "description": "The caller asked the consumer whether she was a senior citizen.",
+      "event_type_raw": "question",
+      "canonical_type_id": "can:0d4df43223defb7ce47f6552",
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "reported",
+        "source_entity_local_id": null,
+        "source_entity_id": null
+      },
+      "polarity": "positive",
+      "speech_act": "question",
+      "speaker_local_id": "ent2",
+      "speaker_id": "entity:09c999a647225f71bb5851a482b14f68",
+      "temporal_mentions": [
+        {
+          "quote": "And then",
+          "start_char": 147,
+          "end_char": 155,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "if she was a senior citizen",
+          "start_char": 208,
+          "end_char": 235,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt8",
+        "response_sha256": "30cca078af9f6ee67c637ceebea415059c4c5a3d39e8f8ef6adccff3e2f799a3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:5f72dfbc44f550a08614dabdb62b7950",
+      "node_class": "Event",
+      "local_id": "evt9",
+      "label": "Whether consumer was a senior citizen",
+      "description": "The proposition whose truth the caller asked about; the narrative does not state whether it was true.",
+      "event_type_raw": "queried_proposition",
+      "canonical_type_id": "can:aab9e303922182fc69490b82",
+      "event_kind": "proposition",
+      "realization_status": "unknown",
+      "modality": "possible",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "uncertain",
+        "source_entity_local_id": "ent2",
+        "source_entity_id": "entity:09c999a647225f71bb5851a482b14f68"
+      },
+      "polarity": "uncertain",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "if she was a senior citizen",
+          "start_char": 208,
+          "end_char": 235,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt9",
+        "response_sha256": "30cca078af9f6ee67c637ceebea415059c4c5a3d39e8f8ef6adccff3e2f799a3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:8aab5bfc6d80596598925c9eeb24ebe7",
+      "node_class": "Event",
+      "local_id": "evt10",
+      "label": "Consumer told caller she was contacting the BBB",
+      "description": "The consumer told the caller she was contacting the BBB; this communication does not establish that contact with the BBB occurred.",
+      "event_type_raw": "statement_of_intention",
+      "canonical_type_id": null,
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "reported",
+        "source_entity_local_id": null,
+        "source_entity_id": null
+      },
+      "polarity": "positive",
+      "speech_act": "statement",
+      "speaker_local_id": "ent1",
+      "speaker_id": "entity:6eb700111bd7549bbd62c0a9e470c4fd",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "Consumer told him she was contacting the BBB.",
+          "start_char": 237,
+          "end_char": 282,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt10",
+        "response_sha256": "30cca078af9f6ee67c637ceebea415059c4c5a3d39e8f8ef6adccff3e2f799a3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:7507068005b65c10aca9f9a990c9bbda",
+      "node_class": "Event",
+      "local_id": "evt11",
+      "label": "Consumer was contacting the BBB",
+      "description": "The content of the consumer's statement indicates intended or ongoing contact with the BBB, but the narrative does not report that the contact was completed.",
+      "event_type_raw": "intended_contact",
+      "canonical_type_id": "can:457019fb74ce7b8eb2a1a049",
+      "event_kind": "proposition",
+      "realization_status": "unknown",
+      "modality": "intended",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:6eb700111bd7549bbd62c0a9e470c4fd"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "she was contacting the BBB",
+          "start_char": 255,
+          "end_char": 281,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt11",
+        "response_sha256": "30cca078af9f6ee67c637ceebea415059c4c5a3d39e8f8ef6adccff3e2f799a3",
+        "response_attempt": 1
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "edge:c6841e2e92375373b4f9e6046b4201ca",
+      "source_id": "event:52b91ba5c3905025b564a3b6e32f9e85",
+      "target_id": "entity:6eb700111bd7549bbd62c0a9e470c4fd",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": "can:766a8edd04ff79d35a8d0334",
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Consumer was contacted by phone",
+          "start_char": 0,
+          "end_char": 31,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt1:1",
+        "response_sha256": "30cca078af9f6ee67c637ceebea415059c4c5a3d39e8f8ef6adccff3e2f799a3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:45f67fe67f905b6699a280fc01ad56a8",
+      "source_id": "event:52b91ba5c3905025b564a3b6e32f9e85",
+      "target_id": "entity:09c999a647225f71bb5851a482b14f68",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Consumer was contacted by phone from someone",
+          "start_char": 0,
+          "end_char": 44,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt1:speaker_ref",
+        "response_sha256": "30cca078af9f6ee67c637ceebea415059c4c5a3d39e8f8ef6adccff3e2f799a3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:808b2975aa3b587989df2e340ad97b2f",
+      "source_id": "event:fd0e0f3f6dbc50909f8edf1757673b96",
+      "target_id": "entity:6eb700111bd7549bbd62c0a9e470c4fd",
+      "relation_family": "semantic_role",
+      "predicate_raw": "addressee",
+      "canonical_predicate_id": "can:a9decfacd57a878f47647a57",
+      "temporal_kind": null,
+      "description": "Role 'addressee' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "They told her",
+          "start_char": 94,
+          "end_char": 107,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt2:1",
+        "response_sha256": "30cca078af9f6ee67c637ceebea415059c4c5a3d39e8f8ef6adccff3e2f799a3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:29d77539d8585c7197cbf8c08b4c7056",
+      "source_id": "event:fd0e0f3f6dbc50909f8edf1757673b96",
+      "target_id": "entity:f60205ee746a5ab1829db980e0eb7b33",
+      "relation_family": "semantic_role",
+      "predicate_raw": "claimed_affiliation",
+      "canonical_predicate_id": "can:45ad41b26bb80e429933e013",
+      "temporal_kind": null,
+      "description": "Role 'claimed_affiliation' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "said he was with Publisher's Clearing House",
+          "start_char": 49,
+          "end_char": 92,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt2:2",
+        "response_sha256": "30cca078af9f6ee67c637ceebea415059c4c5a3d39e8f8ef6adccff3e2f799a3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:981360a155d9532d8addefc13fb2c291",
+      "source_id": "event:fd0e0f3f6dbc50909f8edf1757673b96",
+      "target_id": "entity:09c999a647225f71bb5851a482b14f68",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "someone who said he was with Publisher's Clearing House",
+          "start_char": 37,
+          "end_char": 92,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt2:speaker_ref",
+        "response_sha256": "30cca078af9f6ee67c637ceebea415059c4c5a3d39e8f8ef6adccff3e2f799a3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:1555436c583351929f0f9b68ae85ee2c",
+      "source_id": "event:9c1d31d9780e57a287acfb76e0745319",
+      "target_id": "entity:09c999a647225f71bb5851a482b14f68",
+      "relation_family": "semantic_role",
+      "predicate_raw": "claimed_affiliate",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'claimed_affiliate' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "he was with Publisher's Clearing House",
+          "start_char": 54,
+          "end_char": 92,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt3:1",
+        "response_sha256": "30cca078af9f6ee67c637ceebea415059c4c5a3d39e8f8ef6adccff3e2f799a3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:2099f5f40b8652d6a7914f90b39af6d3",
+      "source_id": "event:9c1d31d9780e57a287acfb76e0745319",
+      "target_id": "entity:f60205ee746a5ab1829db980e0eb7b33",
+      "relation_family": "semantic_role",
+      "predicate_raw": "organization",
+      "canonical_predicate_id": "can:d50f06ad566a5223a717bf50",
+      "temporal_kind": null,
+      "description": "Role 'organization' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Publisher's Clearing House",
+          "start_char": 66,
+          "end_char": 92,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt3:2",
+        "response_sha256": "30cca078af9f6ee67c637ceebea415059c4c5a3d39e8f8ef6adccff3e2f799a3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:9fd7a8ab77465d3685515c84cfbcaeb1",
+      "source_id": "event:3fe772f82f495692aedaab1a97f9e49a",
+      "target_id": "entity:6eb700111bd7549bbd62c0a9e470c4fd",
+      "relation_family": "semantic_role",
+      "predicate_raw": "addressee",
+      "canonical_predicate_id": "can:a9decfacd57a878f47647a57",
+      "temporal_kind": null,
+      "description": "Role 'addressee' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "They told her",
+          "start_char": 94,
+          "end_char": 107,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt4:1",
+        "response_sha256": "30cca078af9f6ee67c637ceebea415059c4c5a3d39e8f8ef6adccff3e2f799a3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:dee23f533d7e50359e3b1ef9ed2724ae",
+      "source_id": "event:3fe772f82f495692aedaab1a97f9e49a",
+      "target_id": "entity:09c999a647225f71bb5851a482b14f68",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "They told her she won a car and 2.5 million dollars.",
+          "start_char": 94,
+          "end_char": 146,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt4:speaker_ref",
+        "response_sha256": "30cca078af9f6ee67c637ceebea415059c4c5a3d39e8f8ef6adccff3e2f799a3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:0b6130a97eea57fda3d4f7a0f9b30efc",
+      "source_id": "event:48d6b64805e05173ba92af780e2f5eeb",
+      "target_id": "entity:6eb700111bd7549bbd62c0a9e470c4fd",
+      "relation_family": "semantic_role",
+      "predicate_raw": "alleged_winner",
+      "canonical_predicate_id": "can:82643917d0ed9ffcde1ca280",
+      "temporal_kind": null,
+      "description": "Role 'alleged_winner' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "she won",
+          "start_char": 108,
+          "end_char": 115,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt5:1",
+        "response_sha256": "30cca078af9f6ee67c637ceebea415059c4c5a3d39e8f8ef6adccff3e2f799a3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:551f48b0e483501f9afd5bb5a6d5a1cc",
+      "source_id": "event:e9e0614a866857d8987da6a81dfb76d9",
+      "target_id": "entity:6eb700111bd7549bbd62c0a9e470c4fd",
+      "relation_family": "semantic_role",
+      "predicate_raw": "addressee",
+      "canonical_predicate_id": "can:a9decfacd57a878f47647a57",
+      "temporal_kind": null,
+      "description": "Role 'addressee' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "personal questions about if she owned her house",
+          "start_char": 156,
+          "end_char": 203,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt6:1",
+        "response_sha256": "30cca078af9f6ee67c637ceebea415059c4c5a3d39e8f8ef6adccff3e2f799a3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:c0e0be5f22bb5229896f5e07d9fb0b79",
+      "source_id": "event:e9e0614a866857d8987da6a81dfb76d9",
+      "target_id": "entity:09c999a647225f71bb5851a482b14f68",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "personal questions about if she owned her house",
+          "start_char": 156,
+          "end_char": 203,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt6:speaker_ref",
+        "response_sha256": "30cca078af9f6ee67c637ceebea415059c4c5a3d39e8f8ef6adccff3e2f799a3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:3110a0e4da2e588f8cf5984779999017",
+      "source_id": "event:688c80db74ed526e91b65ffbab391821",
+      "target_id": "entity:6eb700111bd7549bbd62c0a9e470c4fd",
+      "relation_family": "semantic_role",
+      "predicate_raw": "person_asked_about",
+      "canonical_predicate_id": "can:2d333c7374bde1ace4f44575",
+      "temporal_kind": null,
+      "description": "Role 'person_asked_about' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "if she owned her house",
+          "start_char": 181,
+          "end_char": 203,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt7:1",
+        "response_sha256": "30cca078af9f6ee67c637ceebea415059c4c5a3d39e8f8ef6adccff3e2f799a3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:39f6d994868e58b28cd971f51fb6c57c",
+      "source_id": "event:0a1dc26fdeb158bca89a060a67026379",
+      "target_id": "entity:6eb700111bd7549bbd62c0a9e470c4fd",
+      "relation_family": "semantic_role",
+      "predicate_raw": "addressee",
+      "canonical_predicate_id": "can:a9decfacd57a878f47647a57",
+      "temporal_kind": null,
+      "description": "Role 'addressee' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "personal questions about if she owned her house and if she was a senior citizen",
+          "start_char": 156,
+          "end_char": 235,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt8:1",
+        "response_sha256": "30cca078af9f6ee67c637ceebea415059c4c5a3d39e8f8ef6adccff3e2f799a3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:0d01078a48ea57a6851d8a87b6ae41ab",
+      "source_id": "event:0a1dc26fdeb158bca89a060a67026379",
+      "target_id": "entity:09c999a647225f71bb5851a482b14f68",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "if she was a senior citizen",
+          "start_char": 208,
+          "end_char": 235,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt8:speaker_ref",
+        "response_sha256": "30cca078af9f6ee67c637ceebea415059c4c5a3d39e8f8ef6adccff3e2f799a3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:9adf064300d55436ab69f1c66ca7f6ad",
+      "source_id": "event:5f72dfbc44f550a08614dabdb62b7950",
+      "target_id": "entity:6eb700111bd7549bbd62c0a9e470c4fd",
+      "relation_family": "semantic_role",
+      "predicate_raw": "person_asked_about",
+      "canonical_predicate_id": "can:2d333c7374bde1ace4f44575",
+      "temporal_kind": null,
+      "description": "Role 'person_asked_about' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "she was a senior citizen",
+          "start_char": 211,
+          "end_char": 235,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt9:1",
+        "response_sha256": "30cca078af9f6ee67c637ceebea415059c4c5a3d39e8f8ef6adccff3e2f799a3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:2a65696f541d55ac87d36e0a50356a54",
+      "source_id": "event:8aab5bfc6d80596598925c9eeb24ebe7",
+      "target_id": "entity:09c999a647225f71bb5851a482b14f68",
+      "relation_family": "semantic_role",
+      "predicate_raw": "addressee",
+      "canonical_predicate_id": "can:a9decfacd57a878f47647a57",
+      "temporal_kind": null,
+      "description": "Role 'addressee' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Consumer told him",
+          "start_char": 237,
+          "end_char": 254,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt10:1",
+        "response_sha256": "30cca078af9f6ee67c637ceebea415059c4c5a3d39e8f8ef6adccff3e2f799a3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:ce9391297d9e5f9bb97f8024ddba1ec7",
+      "source_id": "event:8aab5bfc6d80596598925c9eeb24ebe7",
+      "target_id": "entity:be758a910e2856b9aa0ba886e7960326",
+      "relation_family": "semantic_role",
+      "predicate_raw": "organization_to_be_contacted",
+      "canonical_predicate_id": "can:abef2fd3423ee6c652b9a332",
+      "temporal_kind": null,
+      "description": "Role 'organization_to_be_contacted' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "the BBB",
+          "start_char": 274,
+          "end_char": 281,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt10:2",
+        "response_sha256": "30cca078af9f6ee67c637ceebea415059c4c5a3d39e8f8ef6adccff3e2f799a3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:c8e4884c93c6581d9185fda7ebaf160a",
+      "source_id": "event:8aab5bfc6d80596598925c9eeb24ebe7",
+      "target_id": "entity:6eb700111bd7549bbd62c0a9e470c4fd",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Consumer told him she was contacting the BBB.",
+          "start_char": 237,
+          "end_char": 282,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt10:speaker_ref",
+        "response_sha256": "30cca078af9f6ee67c637ceebea415059c4c5a3d39e8f8ef6adccff3e2f799a3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:e381924b72805f51a8c3c71fe96f81b3",
+      "source_id": "event:7507068005b65c10aca9f9a990c9bbda",
+      "target_id": "entity:6eb700111bd7549bbd62c0a9e470c4fd",
+      "relation_family": "semantic_role",
+      "predicate_raw": "intended_actor",
+      "canonical_predicate_id": "can:52edd042b9482b89ff21d11e",
+      "temporal_kind": null,
+      "description": "Role 'intended_actor' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "she was contacting",
+          "start_char": 255,
+          "end_char": 273,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt11:1",
+        "response_sha256": "30cca078af9f6ee67c637ceebea415059c4c5a3d39e8f8ef6adccff3e2f799a3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:adc257cafdd65618981930387455809c",
+      "source_id": "event:7507068005b65c10aca9f9a990c9bbda",
+      "target_id": "entity:be758a910e2856b9aa0ba886e7960326",
+      "relation_family": "semantic_role",
+      "predicate_raw": "intended_recipient",
+      "canonical_predicate_id": "can:5c16f0196b5fa00bac0ef51c",
+      "temporal_kind": null,
+      "description": "Role 'intended_recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "the BBB",
+          "start_char": 274,
+          "end_char": 281,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt11:2",
+        "response_sha256": "30cca078af9f6ee67c637ceebea415059c4c5a3d39e8f8ef6adccff3e2f799a3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:ecc746bf97f353c587fed52791b8402d",
+      "source_id": "event:fd0e0f3f6dbc50909f8edf1757673b96",
+      "target_id": "event:9c1d31d9780e57a287acfb76e0745319",
+      "relation_family": "interaction",
+      "predicate_raw": "communicated the content of",
+      "canonical_predicate_id": "can:4044dda9db2c6b595c7d89d3",
+      "temporal_kind": null,
+      "description": "The caller's affiliation statement expressed the proposition that he was with Publisher's Clearing House.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "someone who said he was with Publisher's Clearing House",
+          "start_char": 37,
+          "end_char": 92,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel1",
+        "response_sha256": "30cca078af9f6ee67c637ceebea415059c4c5a3d39e8f8ef6adccff3e2f799a3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:61c0c9b4374c5615964ecaaa4e2ce460",
+      "source_id": "event:3fe772f82f495692aedaab1a97f9e49a",
+      "target_id": "event:48d6b64805e05173ba92af780e2f5eeb",
+      "relation_family": "interaction",
+      "predicate_raw": "communicated the content of",
+      "canonical_predicate_id": "can:4044dda9db2c6b595c7d89d3",
+      "temporal_kind": null,
+      "description": "The caller's statement to the consumer conveyed the proposition that she had won a car and 2.5 million dollars.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "They told her she won a car and 2.5 million dollars.",
+          "start_char": 94,
+          "end_char": 146,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel2",
+        "response_sha256": "30cca078af9f6ee67c637ceebea415059c4c5a3d39e8f8ef6adccff3e2f799a3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:9fecec9a0c7b54a98c3b4f039702cbce",
+      "source_id": "event:fd0e0f3f6dbc50909f8edf1757673b96",
+      "target_id": "event:3fe772f82f495692aedaab1a97f9e49a",
+      "relation_family": "temporal",
+      "predicate_raw": "preceded",
+      "canonical_predicate_id": "can:04466e951c149f1a0b8b1224",
+      "temporal_kind": "precedence",
+      "description": "The caller's affiliation statement is narrated before the prize statement.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "someone who said he was with Publisher's Clearing House. They told her she won a car and 2.5 million dollars.",
+          "start_char": 37,
+          "end_char": 146,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel3",
+        "response_sha256": "30cca078af9f6ee67c637ceebea415059c4c5a3d39e8f8ef6adccff3e2f799a3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:1cf4eb5b2a065e1d883f74418fe34a05",
+      "source_id": "event:3fe772f82f495692aedaab1a97f9e49a",
+      "target_id": "event:e9e0614a866857d8987da6a81dfb76d9",
+      "relation_family": "temporal",
+      "predicate_raw": "preceded",
+      "canonical_predicate_id": "can:04466e951c149f1a0b8b1224",
+      "temporal_kind": "precedence",
+      "description": "The prize statement preceded the caller's questions about the consumer's personal circumstances.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "They told her she won a car and 2.5 million dollars. And then personal questions",
+          "start_char": 94,
+          "end_char": 174,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel4",
+        "response_sha256": "30cca078af9f6ee67c637ceebea415059c4c5a3d39e8f8ef6adccff3e2f799a3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:20791cf0708d5a74abea00c9d83083b7",
+      "source_id": "event:3fe772f82f495692aedaab1a97f9e49a",
+      "target_id": "event:0a1dc26fdeb158bca89a060a67026379",
+      "relation_family": "temporal",
+      "predicate_raw": "preceded",
+      "canonical_predicate_id": "can:04466e951c149f1a0b8b1224",
+      "temporal_kind": "precedence",
+      "description": "The prize statement preceded the caller's questions about the consumer's personal circumstances.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "They told her she won a car and 2.5 million dollars. And then personal questions",
+          "start_char": 94,
+          "end_char": 174,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel5",
+        "response_sha256": "30cca078af9f6ee67c637ceebea415059c4c5a3d39e8f8ef6adccff3e2f799a3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:b920a1283ba2537d8b766fcc3a8bccb0",
+      "source_id": "event:e9e0614a866857d8987da6a81dfb76d9",
+      "target_id": "event:0a1dc26fdeb158bca89a060a67026379",
+      "relation_family": "temporal",
+      "predicate_raw": "preceded",
+      "canonical_predicate_id": "can:04466e951c149f1a0b8b1224",
+      "temporal_kind": "precedence",
+      "description": "The question about home ownership is listed before the question about senior-citizen status.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "if she owned her house and if she was a senior citizen",
+          "start_char": 181,
+          "end_char": 235,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel6",
+        "response_sha256": "30cca078af9f6ee67c637ceebea415059c4c5a3d39e8f8ef6adccff3e2f799a3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:26f315a6053e5a0f84d53d8fface05cc",
+      "source_id": "event:e9e0614a866857d8987da6a81dfb76d9",
+      "target_id": "event:8aab5bfc6d80596598925c9eeb24ebe7",
+      "relation_family": "temporal",
+      "predicate_raw": "preceded",
+      "canonical_predicate_id": "can:04466e951c149f1a0b8b1224",
+      "temporal_kind": "precedence",
+      "description": "The consumer's statement to the caller is narrated after the caller's personal questions.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "personal questions about if she owned her house and if she was a senior citizen. Consumer told him",
+          "start_char": 156,
+          "end_char": 254,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel7",
+        "response_sha256": "30cca078af9f6ee67c637ceebea415059c4c5a3d39e8f8ef6adccff3e2f799a3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:e90dd8bbaccf50e6a0305f54bb4ac9ad",
+      "source_id": "event:0a1dc26fdeb158bca89a060a67026379",
+      "target_id": "event:8aab5bfc6d80596598925c9eeb24ebe7",
+      "relation_family": "temporal",
+      "predicate_raw": "preceded",
+      "canonical_predicate_id": "can:04466e951c149f1a0b8b1224",
+      "temporal_kind": "precedence",
+      "description": "The consumer's statement to the caller is narrated after the caller's personal questions.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "if she was a senior citizen. Consumer told him",
+          "start_char": 208,
+          "end_char": 254,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel8",
+        "response_sha256": "30cca078af9f6ee67c637ceebea415059c4c5a3d39e8f8ef6adccff3e2f799a3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:19be8d11ec845cdcba085ca57c007139",
+      "source_id": "event:e9e0614a866857d8987da6a81dfb76d9",
+      "target_id": "event:688c80db74ed526e91b65ffbab391821",
+      "relation_family": "interaction",
+      "predicate_raw": "asked about the truth of",
+      "canonical_predicate_id": "can:1c1b1bc982459efbf01cdc70",
+      "temporal_kind": null,
+      "description": "The caller's question concerned whether the consumer owned her house.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "personal questions about if she owned her house",
+          "start_char": 156,
+          "end_char": 203,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel9",
+        "response_sha256": "30cca078af9f6ee67c637ceebea415059c4c5a3d39e8f8ef6adccff3e2f799a3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:e5e52a80a5d7590a9970a295aa41ef85",
+      "source_id": "event:0a1dc26fdeb158bca89a060a67026379",
+      "target_id": "event:5f72dfbc44f550a08614dabdb62b7950",
+      "relation_family": "interaction",
+      "predicate_raw": "asked about the truth of",
+      "canonical_predicate_id": "can:1c1b1bc982459efbf01cdc70",
+      "temporal_kind": null,
+      "description": "The caller's question concerned whether the consumer was a senior citizen.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "if she was a senior citizen",
+          "start_char": 208,
+          "end_char": 235,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel10",
+        "response_sha256": "30cca078af9f6ee67c637ceebea415059c4c5a3d39e8f8ef6adccff3e2f799a3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:da5e0cdc6295521493cce04e39e1bf45",
+      "source_id": "event:8aab5bfc6d80596598925c9eeb24ebe7",
+      "target_id": "event:7507068005b65c10aca9f9a990c9bbda",
+      "relation_family": "interaction",
+      "predicate_raw": "communicated the content of",
+      "canonical_predicate_id": "can:4044dda9db2c6b595c7d89d3",
+      "temporal_kind": null,
+      "description": "The consumer's statement conveyed that she was contacting the BBB.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Consumer told him she was contacting the BBB.",
+          "start_char": 237,
+          "end_char": 282,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel11",
+        "response_sha256": "30cca078af9f6ee67c637ceebea415059c4c5a3d39e8f8ef6adccff3e2f799a3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:003d1958b6715e0e80a1f61be5bbfa7e",
+      "source_id": "event:8aab5bfc6d80596598925c9eeb24ebe7",
+      "target_id": "event:52b91ba5c3905025b564a3b6e32f9e85",
+      "relation_family": "interaction",
+      "predicate_raw": "responded to",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The consumer's statement to the caller occurred as a response within the phone interaction.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "Consumer was contacted by phone",
+          "start_char": 0,
+          "end_char": 31,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "Consumer told him she was contacting the BBB.",
+          "start_char": 237,
+          "end_char": 282,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel12",
+        "response_sha256": "30cca078af9f6ee67c637ceebea415059c4c5a3d39e8f8ef6adccff3e2f799a3",
+        "response_attempt": 1
+      }
+    }
+  ],
+  "unresolved": [
+    {
+      "stage": "refinement",
+      "record_type": "stage",
+      "reason": "refinement_transaction_rejected",
+      "raw_record": {
+        "failure_type": "ValueError",
+        "detail": "refined_graph_invalid:[{'code': 'invalid_endpoint', 'edge_id': 'edge:e381924b72805f51a8c3c71fe96f81b3'}]"
+      },
+      "related_ids": []
+    }
+  ]
+}

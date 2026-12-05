@@ -1,0 +1,1399 @@
+{
+  "report_id": "246597",
+  "narrative_sha256": "1f55ee3aff6e96647fbeafd06788637e58190b4d97447e188e4dda8fb280d878",
+  "schema_version": "sskg_event_graph_v0.1",
+  "status": "partial",
+  "nodes": [
+    {
+      "node_id": "entity:fb6246f582ac52019a6eef67dcaf4424",
+      "node_class": "Entity",
+      "local_id": "ent_narrator",
+      "label": "Narrator",
+      "description": "The person receiving the calls, speaking to the callers, and blocking a number.",
+      "entity_type_raw": "person",
+      "canonical_type_id": "can:17607268da7cce488bb52adc",
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "I tell them I am way to young to qualify for such, remove my number from all call lists. I then block the number.",
+          "start_char": 172,
+          "end_char": 285,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent_narrator",
+        "response_sha256": "ccb0e81ccba53263e69c8c7529ceaf2ff4f51602de22beb1865896fd6a93a0a8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:993c6342fb5259319e135a908e74a418",
+      "node_class": "Entity",
+      "local_id": "ent_callers",
+      "label": "Callers",
+      "description": "Callers described as a male and a female with heavy Indian accents; the narrator says the voices sound like the same man or woman across numbers.",
+      "entity_type_raw": "person_group",
+      "canonical_type_id": null,
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "There is a male and female with heavy Indian accents. No matter what number it sounds like thr same man or woman Every time.",
+          "start_char": 47,
+          "end_char": 171,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent_callers",
+        "response_sha256": "ccb0e81ccba53263e69c8c7529ceaf2ff4f51602de22beb1865896fd6a93a0a8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:08c219e0c8455265b468289953a88d32",
+      "node_class": "Entity",
+      "local_id": "ent_initial_number",
+      "label": "Initially reported phone number",
+      "description": "The number described as calling and later blocked by the narrator.",
+      "entity_type_raw": "phone_number",
+      "canonical_type_id": "can:cbd9e23feca156d46fab0e36",
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "This number calls wanting to give me Medicare.",
+          "start_char": 0,
+          "end_char": 46,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent_initial_number",
+        "response_sha256": "ccb0e81ccba53263e69c8c7529ceaf2ff4f51602de22beb1865896fd6a93a0a8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:d87efc084e3358b58a04fffeccccadde",
+      "node_class": "Entity",
+      "local_id": "ent_later_numbers",
+      "label": "Similar callback numbers",
+      "description": "Numbers used for callbacks, described as differing by a digit or two from the last blocked number.",
+      "entity_type_raw": "phone_number_group",
+      "canonical_type_id": "can:513de6ad4a756bd651bda1f2",
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "Then they always call back from a similar phone number a digit or 2 off from said last blocked number.",
+          "start_char": 286,
+          "end_char": 388,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent_later_numbers",
+        "response_sha256": "ccb0e81ccba53263e69c8c7529ceaf2ff4f51602de22beb1865896fd6a93a0a8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:9af79a2a7cd454f4a571b1082112944d",
+      "node_class": "Entity",
+      "local_id": "ent_medicare",
+      "label": "Medicare",
+      "description": "The program the callers are described as wanting to give to the narrator.",
+      "entity_type_raw": "program",
+      "canonical_type_id": "can:1df09f6c7e3df0abc4248fb5",
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "This number calls wanting to give me Medicare.",
+          "start_char": 0,
+          "end_char": 46,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent_medicare",
+        "response_sha256": "ccb0e81ccba53263e69c8c7529ceaf2ff4f51602de22beb1865896fd6a93a0a8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:e0d0a71d95755078a586e70862de97dd",
+      "node_class": "Event",
+      "local_id": "ev_incoming_calls",
+      "label": "Incoming calls about Medicare",
+      "description": "The callers call the narrator, reportedly wanting to give the narrator Medicare.",
+      "event_type_raw": "phone_call",
+      "canonical_type_id": "can:f281b06a0a4cd289d42c9b72",
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent_narrator",
+        "source_entity_id": "entity:fb6246f582ac52019a6eef67dcaf4424"
+      },
+      "polarity": "positive",
+      "speech_act": "call",
+      "speaker_local_id": "ent_callers",
+      "speaker_id": "entity:993c6342fb5259319e135a908e74a418",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "This number calls wanting to give me Medicare.",
+          "start_char": 0,
+          "end_char": 46,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "There is a male and female with heavy Indian accents.",
+          "start_char": 47,
+          "end_char": 100,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_incoming_calls",
+        "response_sha256": "ccb0e81ccba53263e69c8c7529ceaf2ff4f51602de22beb1865896fd6a93a0a8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:fb7f61e3244d5f1c82d7cd83d19e584c",
+      "node_class": "Event",
+      "local_id": "ev_medicare_intention",
+      "label": "Intended provision of Medicare",
+      "description": "The callers are described as wanting to give Medicare to the narrator; the narrative does not establish that it was provided.",
+      "event_type_raw": "provision",
+      "canonical_type_id": "can:0e2d899085574e4c81f31efa",
+      "event_kind": "proposition",
+      "realization_status": "unknown",
+      "modality": "intended",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "ent_narrator",
+        "source_entity_id": "entity:fb6246f582ac52019a6eef67dcaf4424"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "This number calls wanting to give me Medicare.",
+          "start_char": 0,
+          "end_char": 46,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_medicare_intention",
+        "response_sha256": "ccb0e81ccba53263e69c8c7529ceaf2ff4f51602de22beb1865896fd6a93a0a8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:33364aacd60d50ad87ba0997f34c0323",
+      "node_class": "Event",
+      "local_id": "ev_narrator_statement",
+      "label": "Narrator says they are too young to qualify",
+      "description": "The narrator tells the callers that they are too young to qualify.",
+      "event_type_raw": "statement",
+      "canonical_type_id": "can:4111a4ccbd6f3d4ccffe2036",
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent_narrator",
+        "source_entity_id": "entity:fb6246f582ac52019a6eef67dcaf4424"
+      },
+      "polarity": "positive",
+      "speech_act": "statement",
+      "speaker_local_id": "ent_narrator",
+      "speaker_id": "entity:fb6246f582ac52019a6eef67dcaf4424",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "I tell them I am way to young to qualify for such",
+          "start_char": 172,
+          "end_char": 221,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_narrator_statement",
+        "response_sha256": "ccb0e81ccba53263e69c8c7529ceaf2ff4f51602de22beb1865896fd6a93a0a8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:f571e2a452c75853944f95f46eaf659b",
+      "node_class": "Event",
+      "local_id": "ev_too_young_content",
+      "label": "Narrator is too young to qualify",
+      "description": "The proposition conveyed by the narrator's statement; it is not independently established beyond the narrator's account.",
+      "event_type_raw": "qualification",
+      "canonical_type_id": "can:24db0c1c01c36ee2a6d88ca3",
+      "event_kind": "proposition",
+      "realization_status": "unknown",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent_narrator",
+        "source_entity_id": "entity:fb6246f582ac52019a6eef67dcaf4424"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "I am way to young to qualify for such",
+          "start_char": 184,
+          "end_char": 221,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_too_young_content",
+        "response_sha256": "ccb0e81ccba53263e69c8c7529ceaf2ff4f51602de22beb1865896fd6a93a0a8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:e2235d5b25905c598480879fb0077508",
+      "node_class": "Event",
+      "local_id": "ev_removal_request",
+      "label": "Request to remove the narrator's number from call lists",
+      "description": "The narrator asks the callers to remove their number from all call lists.",
+      "event_type_raw": "request",
+      "canonical_type_id": "can:fc27c6e333008b75419a4f8c",
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent_narrator",
+        "source_entity_id": "entity:fb6246f582ac52019a6eef67dcaf4424"
+      },
+      "polarity": "positive",
+      "speech_act": "request",
+      "speaker_local_id": "ent_narrator",
+      "speaker_id": "entity:fb6246f582ac52019a6eef67dcaf4424",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "remove my number from all call lists",
+          "start_char": 223,
+          "end_char": 259,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_removal_request",
+        "response_sha256": "ccb0e81ccba53263e69c8c7529ceaf2ff4f51602de22beb1865896fd6a93a0a8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:699b2108323f523785cd704795f95909",
+      "node_class": "Event",
+      "local_id": "ev_requested_removal",
+      "label": "Requested removal from call lists",
+      "description": "Removal of the narrator's number from all call lists is requested; whether it occurs is not stated.",
+      "event_type_raw": "removal",
+      "canonical_type_id": "can:107a95f5ccf9aa92c81a4692",
+      "event_kind": "occurrence",
+      "realization_status": "unknown",
+      "modality": "requested",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent_narrator",
+        "source_entity_id": "entity:fb6246f582ac52019a6eef67dcaf4424"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "remove my number from all call lists",
+          "start_char": 223,
+          "end_char": 259,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_requested_removal",
+        "response_sha256": "ccb0e81ccba53263e69c8c7529ceaf2ff4f51602de22beb1865896fd6a93a0a8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:b9da6f3b3bc75e27aa6204074fbf21f6",
+      "node_class": "Event",
+      "local_id": "ev_block_number",
+      "label": "Narrator blocks the number",
+      "description": "The narrator blocks the number after telling the callers they are too young to qualify and asking for removal from call lists.",
+      "event_type_raw": "blocking",
+      "canonical_type_id": "can:5b0732f3e184dad5f3023d46",
+      "event_kind": "occurrence",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent_narrator",
+        "source_entity_id": "entity:fb6246f582ac52019a6eef67dcaf4424"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [
+        {
+          "quote": "Then",
+          "start_char": 286,
+          "end_char": 290,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "I then block the number.",
+          "start_char": 261,
+          "end_char": 285,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_block_number",
+        "response_sha256": "ccb0e81ccba53263e69c8c7529ceaf2ff4f51602de22beb1865896fd6a93a0a8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:ade0f571dbe7582bb7cb61247e7e4247",
+      "node_class": "Event",
+      "local_id": "ev_callback_calls",
+      "label": "Callbacks from similar numbers",
+      "description": "The callers call back from numbers described as similar to the last blocked number, with calls occurring back to back.",
+      "event_type_raw": "phone_call",
+      "canonical_type_id": "can:f281b06a0a4cd289d42c9b72",
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent_narrator",
+        "source_entity_id": "entity:fb6246f582ac52019a6eef67dcaf4424"
+      },
+      "polarity": "positive",
+      "speech_act": "call",
+      "speaker_local_id": "ent_callers",
+      "speaker_id": "entity:993c6342fb5259319e135a908e74a418",
+      "temporal_mentions": [
+        {
+          "quote": "Then",
+          "start_char": 286,
+          "end_char": 290,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "duration_text": null,
+      "frequency_text": "always",
+      "evidence": [
+        {
+          "quote": "Then they always call back from a similar phone number a digit or 2 off from said last blocked number.",
+          "start_char": 286,
+          "end_char": 388,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "They call back to back.",
+          "start_char": 389,
+          "end_char": 412,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_callback_calls",
+        "response_sha256": "ccb0e81ccba53263e69c8c7529ceaf2ff4f51602de22beb1865896fd6a93a0a8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:9cc578fafd1d5d5ab396b49c7c832a89",
+      "node_class": "Event",
+      "local_id": "ev_harassment_characterization",
+      "label": "Narrator characterizes the calls as harassment",
+      "description": "The narrator labels the reported calling pattern as harassment.",
+      "event_type_raw": "characterization",
+      "canonical_type_id": "can:71c95b94dfd952135a50494b",
+      "event_kind": "proposition",
+      "realization_status": "unknown",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "believed",
+        "source_entity_local_id": "ent_narrator",
+        "source_entity_id": "entity:fb6246f582ac52019a6eef67dcaf4424"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "Harassment.",
+          "start_char": 413,
+          "end_char": 424,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_harassment_characterization",
+        "response_sha256": "ccb0e81ccba53263e69c8c7529ceaf2ff4f51602de22beb1865896fd6a93a0a8",
+        "response_attempt": 1
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "edge:449b4529e2265d5d879fbf2cd3e39d37",
+      "source_id": "event:e0d0a71d95755078a586e70862de97dd",
+      "target_id": "entity:993c6342fb5259319e135a908e74a418",
+      "relation_family": "semantic_role",
+      "predicate_raw": "caller",
+      "canonical_predicate_id": "can:209820c655cb507487dc64bd",
+      "temporal_kind": null,
+      "description": "Role 'caller' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "This number calls wanting to give me Medicare.",
+          "start_char": 0,
+          "end_char": 46,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_incoming_calls:1",
+        "response_sha256": "ccb0e81ccba53263e69c8c7529ceaf2ff4f51602de22beb1865896fd6a93a0a8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:1c662e2797715eb18e32980f0eaf7883",
+      "source_id": "event:e0d0a71d95755078a586e70862de97dd",
+      "target_id": "entity:fb6246f582ac52019a6eef67dcaf4424",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": "can:766a8edd04ff79d35a8d0334",
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "This number calls wanting to give me Medicare.",
+          "start_char": 0,
+          "end_char": 46,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_incoming_calls:2",
+        "response_sha256": "ccb0e81ccba53263e69c8c7529ceaf2ff4f51602de22beb1865896fd6a93a0a8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:94deeba854435e139e91fe58eb30e345",
+      "source_id": "event:e0d0a71d95755078a586e70862de97dd",
+      "target_id": "entity:08c219e0c8455265b468289953a88d32",
+      "relation_family": "semantic_role",
+      "predicate_raw": "calling_number",
+      "canonical_predicate_id": "can:9b3675ff1256f3c0eae79960",
+      "temporal_kind": null,
+      "description": "Role 'calling_number' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "This number calls wanting to give me Medicare.",
+          "start_char": 0,
+          "end_char": 46,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_incoming_calls:3",
+        "response_sha256": "ccb0e81ccba53263e69c8c7529ceaf2ff4f51602de22beb1865896fd6a93a0a8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:86f5c6c4798c598aac818be9a9f73c16",
+      "source_id": "event:e0d0a71d95755078a586e70862de97dd",
+      "target_id": "entity:993c6342fb5259319e135a908e74a418",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "This number calls wanting to give me Medicare.",
+          "start_char": 0,
+          "end_char": 46,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_incoming_calls:speaker_ref",
+        "response_sha256": "ccb0e81ccba53263e69c8c7529ceaf2ff4f51602de22beb1865896fd6a93a0a8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:44d8b366908b5069b232cf170ff00927",
+      "source_id": "event:fb7f61e3244d5f1c82d7cd83d19e584c",
+      "target_id": "entity:993c6342fb5259319e135a908e74a418",
+      "relation_family": "semantic_role",
+      "predicate_raw": "intended_provider",
+      "canonical_predicate_id": "can:427aa8ecdb1f9b2f05965b3b",
+      "temporal_kind": null,
+      "description": "Role 'intended_provider' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "This number calls wanting to give me Medicare.",
+          "start_char": 0,
+          "end_char": 46,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_medicare_intention:1",
+        "response_sha256": "ccb0e81ccba53263e69c8c7529ceaf2ff4f51602de22beb1865896fd6a93a0a8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:8c208bce84a05cf5b1bf65a7e3e65bc2",
+      "source_id": "event:fb7f61e3244d5f1c82d7cd83d19e584c",
+      "target_id": "entity:fb6246f582ac52019a6eef67dcaf4424",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": "can:766a8edd04ff79d35a8d0334",
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "This number calls wanting to give me Medicare.",
+          "start_char": 0,
+          "end_char": 46,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_medicare_intention:2",
+        "response_sha256": "ccb0e81ccba53263e69c8c7529ceaf2ff4f51602de22beb1865896fd6a93a0a8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:e36ae1e86a115f3da12a4eaaaa0459f7",
+      "source_id": "event:fb7f61e3244d5f1c82d7cd83d19e584c",
+      "target_id": "entity:9af79a2a7cd454f4a571b1082112944d",
+      "relation_family": "semantic_role",
+      "predicate_raw": "intended_subject",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'intended_subject' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "This number calls wanting to give me Medicare.",
+          "start_char": 0,
+          "end_char": 46,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_medicare_intention:3",
+        "response_sha256": "ccb0e81ccba53263e69c8c7529ceaf2ff4f51602de22beb1865896fd6a93a0a8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:b66a568f30085fd5a5872ca839cc497c",
+      "source_id": "event:33364aacd60d50ad87ba0997f34c0323",
+      "target_id": "entity:fb6246f582ac52019a6eef67dcaf4424",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Role 'speaker' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I tell them I am way to young to qualify for such",
+          "start_char": 172,
+          "end_char": 221,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_narrator_statement:1",
+        "response_sha256": "ccb0e81ccba53263e69c8c7529ceaf2ff4f51602de22beb1865896fd6a93a0a8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:a156cff72c975ee3beae97de53c759ad",
+      "source_id": "event:33364aacd60d50ad87ba0997f34c0323",
+      "target_id": "entity:993c6342fb5259319e135a908e74a418",
+      "relation_family": "semantic_role",
+      "predicate_raw": "addressee",
+      "canonical_predicate_id": "can:a9decfacd57a878f47647a57",
+      "temporal_kind": null,
+      "description": "Role 'addressee' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I tell them I am way to young to qualify for such",
+          "start_char": 172,
+          "end_char": 221,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_narrator_statement:2",
+        "response_sha256": "ccb0e81ccba53263e69c8c7529ceaf2ff4f51602de22beb1865896fd6a93a0a8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:c38dda9cb3a65b1aa4fd6e1c658fb9ad",
+      "source_id": "event:33364aacd60d50ad87ba0997f34c0323",
+      "target_id": "entity:fb6246f582ac52019a6eef67dcaf4424",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I tell them I am way to young to qualify for such",
+          "start_char": 172,
+          "end_char": 221,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_narrator_statement:speaker_ref",
+        "response_sha256": "ccb0e81ccba53263e69c8c7529ceaf2ff4f51602de22beb1865896fd6a93a0a8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:f318694284465f2c9ad7a4488f59b86f",
+      "source_id": "event:f571e2a452c75853944f95f46eaf659b",
+      "target_id": "entity:fb6246f582ac52019a6eef67dcaf4424",
+      "relation_family": "semantic_role",
+      "predicate_raw": "person_who_says_they_are_ineligible",
+      "canonical_predicate_id": "can:c8339b000a4b515f68a7c671",
+      "temporal_kind": null,
+      "description": "Role 'person_who_says_they_are_ineligible' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I am way to young to qualify for such",
+          "start_char": 184,
+          "end_char": 221,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_too_young_content:1",
+        "response_sha256": "ccb0e81ccba53263e69c8c7529ceaf2ff4f51602de22beb1865896fd6a93a0a8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:d2922268f4925127a2d21dcb07c0de24",
+      "source_id": "event:e2235d5b25905c598480879fb0077508",
+      "target_id": "entity:fb6246f582ac52019a6eef67dcaf4424",
+      "relation_family": "semantic_role",
+      "predicate_raw": "requester",
+      "canonical_predicate_id": "can:6a8fda6888ec8013802372e0",
+      "temporal_kind": null,
+      "description": "Role 'requester' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "remove my number from all call lists",
+          "start_char": 223,
+          "end_char": 259,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_removal_request:1",
+        "response_sha256": "ccb0e81ccba53263e69c8c7529ceaf2ff4f51602de22beb1865896fd6a93a0a8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:700c935d6d1c5408ba5f11fcfc5aec6f",
+      "source_id": "event:e2235d5b25905c598480879fb0077508",
+      "target_id": "entity:993c6342fb5259319e135a908e74a418",
+      "relation_family": "semantic_role",
+      "predicate_raw": "addressee",
+      "canonical_predicate_id": "can:a9decfacd57a878f47647a57",
+      "temporal_kind": null,
+      "description": "Role 'addressee' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I tell them I am way to young to qualify for such, remove my number from all call lists.",
+          "start_char": 172,
+          "end_char": 260,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_removal_request:2",
+        "response_sha256": "ccb0e81ccba53263e69c8c7529ceaf2ff4f51602de22beb1865896fd6a93a0a8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:fa88e76257785ce78b00a5a14a7e70ff",
+      "source_id": "event:e2235d5b25905c598480879fb0077508",
+      "target_id": "entity:08c219e0c8455265b468289953a88d32",
+      "relation_family": "semantic_role",
+      "predicate_raw": "number_to_be_removed",
+      "canonical_predicate_id": "can:94446f0e4f02aaeb51461e77",
+      "temporal_kind": null,
+      "description": "Role 'number_to_be_removed' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "remove my number from all call lists",
+          "start_char": 223,
+          "end_char": 259,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_removal_request:3",
+        "response_sha256": "ccb0e81ccba53263e69c8c7529ceaf2ff4f51602de22beb1865896fd6a93a0a8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:90a85f036332530980daa8498455aef1",
+      "source_id": "event:e2235d5b25905c598480879fb0077508",
+      "target_id": "entity:fb6246f582ac52019a6eef67dcaf4424",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "remove my number from all call lists",
+          "start_char": 223,
+          "end_char": 259,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_removal_request:speaker_ref",
+        "response_sha256": "ccb0e81ccba53263e69c8c7529ceaf2ff4f51602de22beb1865896fd6a93a0a8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:6745eb3d8d9c576cb3c48b4a4b80c93a",
+      "source_id": "event:699b2108323f523785cd704795f95909",
+      "target_id": "entity:08c219e0c8455265b468289953a88d32",
+      "relation_family": "semantic_role",
+      "predicate_raw": "number_to_be_removed",
+      "canonical_predicate_id": "can:94446f0e4f02aaeb51461e77",
+      "temporal_kind": null,
+      "description": "Role 'number_to_be_removed' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "remove my number from all call lists",
+          "start_char": 223,
+          "end_char": 259,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_requested_removal:1",
+        "response_sha256": "ccb0e81ccba53263e69c8c7529ceaf2ff4f51602de22beb1865896fd6a93a0a8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:d6ec7c152fe35820beda6625363bb557",
+      "source_id": "event:699b2108323f523785cd704795f95909",
+      "target_id": "entity:993c6342fb5259319e135a908e74a418",
+      "relation_family": "semantic_role",
+      "predicate_raw": "requested_actor",
+      "canonical_predicate_id": "can:3e27921fdef5db8948a7d413",
+      "temporal_kind": null,
+      "description": "Role 'requested_actor' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "remove my number from all call lists",
+          "start_char": 223,
+          "end_char": 259,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_requested_removal:2",
+        "response_sha256": "ccb0e81ccba53263e69c8c7529ceaf2ff4f51602de22beb1865896fd6a93a0a8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:a821fe51da395c67adce90359a1d34d4",
+      "source_id": "event:b9da6f3b3bc75e27aa6204074fbf21f6",
+      "target_id": "entity:fb6246f582ac52019a6eef67dcaf4424",
+      "relation_family": "semantic_role",
+      "predicate_raw": "person_blocking",
+      "canonical_predicate_id": "can:19a02232f5012d7ef8f5da96",
+      "temporal_kind": null,
+      "description": "Role 'person_blocking' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I then block the number.",
+          "start_char": 261,
+          "end_char": 285,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_block_number:1",
+        "response_sha256": "ccb0e81ccba53263e69c8c7529ceaf2ff4f51602de22beb1865896fd6a93a0a8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:3713591860205f178884f420eabd1853",
+      "source_id": "event:b9da6f3b3bc75e27aa6204074fbf21f6",
+      "target_id": "entity:08c219e0c8455265b468289953a88d32",
+      "relation_family": "semantic_role",
+      "predicate_raw": "number_blocked",
+      "canonical_predicate_id": "can:cd16d3cb7957434b5bd14b7d",
+      "temporal_kind": null,
+      "description": "Role 'number_blocked' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I then block the number.",
+          "start_char": 261,
+          "end_char": 285,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_block_number:2",
+        "response_sha256": "ccb0e81ccba53263e69c8c7529ceaf2ff4f51602de22beb1865896fd6a93a0a8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:f9612abaf4af5e6b87b1359f95efd1d8",
+      "source_id": "event:ade0f571dbe7582bb7cb61247e7e4247",
+      "target_id": "entity:993c6342fb5259319e135a908e74a418",
+      "relation_family": "semantic_role",
+      "predicate_raw": "caller",
+      "canonical_predicate_id": "can:209820c655cb507487dc64bd",
+      "temporal_kind": null,
+      "description": "Role 'caller' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Then they always call back",
+          "start_char": 286,
+          "end_char": 312,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_callback_calls:1",
+        "response_sha256": "ccb0e81ccba53263e69c8c7529ceaf2ff4f51602de22beb1865896fd6a93a0a8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:8008c8e231df5360a39fb989eadb7a88",
+      "source_id": "event:ade0f571dbe7582bb7cb61247e7e4247",
+      "target_id": "entity:fb6246f582ac52019a6eef67dcaf4424",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": "can:766a8edd04ff79d35a8d0334",
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Then they always call back",
+          "start_char": 286,
+          "end_char": 312,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_callback_calls:2",
+        "response_sha256": "ccb0e81ccba53263e69c8c7529ceaf2ff4f51602de22beb1865896fd6a93a0a8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:95e54ecdd01c51f3bd292154796424a0",
+      "source_id": "event:ade0f571dbe7582bb7cb61247e7e4247",
+      "target_id": "entity:d87efc084e3358b58a04fffeccccadde",
+      "relation_family": "semantic_role",
+      "predicate_raw": "calling_numbers",
+      "canonical_predicate_id": "can:503742d9021016e39474d53d",
+      "temporal_kind": null,
+      "description": "Role 'calling_numbers' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "from a similar phone number a digit or 2 off from said last blocked number",
+          "start_char": 313,
+          "end_char": 387,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_callback_calls:3",
+        "response_sha256": "ccb0e81ccba53263e69c8c7529ceaf2ff4f51602de22beb1865896fd6a93a0a8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:2809495869f357149ba12d356e482e1e",
+      "source_id": "event:ade0f571dbe7582bb7cb61247e7e4247",
+      "target_id": "entity:993c6342fb5259319e135a908e74a418",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Then they always call back from a similar phone number a digit or 2 off from said last blocked number.",
+          "start_char": 286,
+          "end_char": 388,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_callback_calls:speaker_ref",
+        "response_sha256": "ccb0e81ccba53263e69c8c7529ceaf2ff4f51602de22beb1865896fd6a93a0a8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:20679e6c5c15548ba8d3052e6428c490",
+      "source_id": "event:9cc578fafd1d5d5ab396b49c7c832a89",
+      "target_id": "entity:fb6246f582ac52019a6eef67dcaf4424",
+      "relation_family": "semantic_role",
+      "predicate_raw": "characterizer",
+      "canonical_predicate_id": "can:f8f005731e3b9c3fe58f6d41",
+      "temporal_kind": null,
+      "description": "Role 'characterizer' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Harassment.",
+          "start_char": 413,
+          "end_char": 424,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_harassment_characterization:1",
+        "response_sha256": "ccb0e81ccba53263e69c8c7529ceaf2ff4f51602de22beb1865896fd6a93a0a8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:e518f218ae6856bebc4c28597cd27294",
+      "source_id": "event:e0d0a71d95755078a586e70862de97dd",
+      "target_id": "event:33364aacd60d50ad87ba0997f34c0323",
+      "relation_family": "interaction",
+      "predicate_raw": "narrator responds to the callers",
+      "canonical_predicate_id": "can:05c8a08d196c27160e469407",
+      "temporal_kind": null,
+      "description": "The narrator tells the callers they are too young to qualify in the context of the incoming calls.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "This number calls wanting to give me Medicare.",
+          "start_char": 0,
+          "end_char": 46,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "I tell them I am way to young to qualify for such",
+          "start_char": 172,
+          "end_char": 221,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel_call_statement_response",
+        "response_sha256": "ccb0e81ccba53263e69c8c7529ceaf2ff4f51602de22beb1865896fd6a93a0a8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:f8a9d34466dd52a0b2c9b59e3239718e",
+      "source_id": "event:33364aacd60d50ad87ba0997f34c0323",
+      "target_id": "event:f571e2a452c75853944f95f46eaf659b",
+      "relation_family": "interaction",
+      "predicate_raw": "statement conveys proposition",
+      "canonical_predicate_id": "can:22f1ceec5e0048bb4c3c991d",
+      "temporal_kind": null,
+      "description": "The narrator's statement conveys that they are too young to qualify.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I tell them I am way to young to qualify for such",
+          "start_char": 172,
+          "end_char": 221,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel_statement_content",
+        "response_sha256": "ccb0e81ccba53263e69c8c7529ceaf2ff4f51602de22beb1865896fd6a93a0a8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:f02dcfb122d05ce7914f79ca7e252dc8",
+      "source_id": "event:e2235d5b25905c598480879fb0077508",
+      "target_id": "event:699b2108323f523785cd704795f95909",
+      "relation_family": "interaction",
+      "predicate_raw": "request seeks removal",
+      "canonical_predicate_id": "can:bc3aad29492ce317b8eddf5b",
+      "temporal_kind": null,
+      "description": "The narrator's request asks the callers to remove the number from all call lists.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "remove my number from all call lists",
+          "start_char": 223,
+          "end_char": 259,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel_request_content",
+        "response_sha256": "ccb0e81ccba53263e69c8c7529ceaf2ff4f51602de22beb1865896fd6a93a0a8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:6f892ea6d061504fa2ab69510417d0e9",
+      "source_id": "event:e2235d5b25905c598480879fb0077508",
+      "target_id": "event:b9da6f3b3bc75e27aa6204074fbf21f6",
+      "relation_family": "temporal",
+      "predicate_raw": "precedes",
+      "canonical_predicate_id": "can:04466e951c149f1a0b8b1224",
+      "temporal_kind": "precedence",
+      "description": "The narrator makes the request before blocking the number.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "I tell them I am way to young to qualify for such, remove my number from all call lists. I then block the number.",
+          "start_char": 172,
+          "end_char": 285,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel_request_precedes_block",
+        "response_sha256": "ccb0e81ccba53263e69c8c7529ceaf2ff4f51602de22beb1865896fd6a93a0a8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:ecf30414f2b25c7985a62b21f12f1d7f",
+      "source_id": "event:33364aacd60d50ad87ba0997f34c0323",
+      "target_id": "event:b9da6f3b3bc75e27aa6204074fbf21f6",
+      "relation_family": "temporal",
+      "predicate_raw": "precedes",
+      "canonical_predicate_id": "can:04466e951c149f1a0b8b1224",
+      "temporal_kind": "precedence",
+      "description": "The narrator's statement to the callers precedes blocking the number.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "I tell them I am way to young to qualify for such, remove my number from all call lists. I then block the number.",
+          "start_char": 172,
+          "end_char": 285,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel_statement_precedes_block",
+        "response_sha256": "ccb0e81ccba53263e69c8c7529ceaf2ff4f51602de22beb1865896fd6a93a0a8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:c3d6d39b0e2e5d79a4fe7189dff851dc",
+      "source_id": "event:b9da6f3b3bc75e27aa6204074fbf21f6",
+      "target_id": "event:ade0f571dbe7582bb7cb61247e7e4247",
+      "relation_family": "temporal",
+      "predicate_raw": "precedes",
+      "canonical_predicate_id": "can:04466e951c149f1a0b8b1224",
+      "temporal_kind": "precedence",
+      "description": "The callers' callbacks occur after the narrator blocks the number.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I then block the number. Then they always call back from a similar phone number a digit or 2 off from said last blocked number.",
+          "start_char": 261,
+          "end_char": 388,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel_block_precedes_callbacks",
+        "response_sha256": "ccb0e81ccba53263e69c8c7529ceaf2ff4f51602de22beb1865896fd6a93a0a8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:a088c9d431c95ef3875f3fc3b87af917",
+      "source_id": "entity:d87efc084e3358b58a04fffeccccadde",
+      "target_id": "entity:08c219e0c8455265b468289953a88d32",
+      "relation_family": "entity_relation",
+      "predicate_raw": "is similar to the last blocked number by a digit or two",
+      "canonical_predicate_id": "can:92da3659504e9db14147a691",
+      "temporal_kind": null,
+      "description": "The numbers used for callbacks are described as differing by a digit or two from the last blocked number.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "from a similar phone number a digit or 2 off from said last blocked number",
+          "start_char": 313,
+          "end_char": 387,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel_number_similarity",
+        "response_sha256": "ccb0e81ccba53263e69c8c7529ceaf2ff4f51602de22beb1865896fd6a93a0a8",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:aa1bb84936d8531fbffba54fb3748755",
+      "source_id": "event:9cc578fafd1d5d5ab396b49c7c832a89",
+      "target_id": "event:ade0f571dbe7582bb7cb61247e7e4247",
+      "relation_family": "other",
+      "predicate_raw": "characterizes as harassment",
+      "canonical_predicate_id": "can:8c289e4670af22c48a381543",
+      "temporal_kind": null,
+      "description": "The narrator's harassment characterization applies to the reported repeated calls.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "Then they always call back from a similar phone number a digit or 2 off from said last blocked number. They call back to back. Harassment.",
+          "start_char": 286,
+          "end_char": 424,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel_harassment_characterizes_calls",
+        "response_sha256": "ccb0e81ccba53263e69c8c7529ceaf2ff4f51602de22beb1865896fd6a93a0a8",
+        "response_attempt": 1
+      }
+    }
+  ],
+  "unresolved": [
+    {
+      "stage": "pass2",
+      "record_type": "relation",
+      "reason": "relation_family_endpoint_classes",
+      "raw_record": {
+        "local_id": "rel_call_intended_provision",
+        "source_ref": "ev_incoming_calls",
+        "target_ref": "ev_medicare_intention",
+        "predicate_raw": "calls are described as being made with the intention of giving Medicare",
+        "relation_family": "semantic_role",
+        "description": "The incoming calls are described as having the intended purpose of giving Medicare to the narrator.",
+        "certainty": "explicit",
+        "evidence": [
+          {
+            "quote": "This number calls wanting to give me Medicare."
+          }
+        ]
+      },
+      "related_ids": [
+        "ev_incoming_calls",
+        "ev_medicare_intention"
+      ]
+    },
+    {
+      "stage": "refinement",
+      "record_type": "stage",
+      "reason": "refinement_transaction_rejected",
+      "raw_record": {
+        "failure_type": "ValueError",
+        "detail": "refined_graph_invalid:[{'code': 'invalid_endpoint', 'edge_id': 'edge:fa88e76257785ce78b00a5a14a7e70ff'}, {'code': 'invalid_endpoint', 'edge_id': 'edge:6745eb3d8d9c576cb3c48b4a4b80c93a'}]"
+      },
+      "related_ids": []
+    }
+  ]
+}

@@ -1,0 +1,2479 @@
+{
+  "report_id": "242194",
+  "narrative_sha256": "6308ece21693b0f0af2dfa18f445d23a9d016984586e824a089e79b074ce3f29",
+  "schema_version": "sskg_event_graph_v0.1",
+  "status": "partial",
+  "nodes": [
+    {
+      "node_id": "entity:99da403e20bc5203b18142441d7afd1a",
+      "node_class": "Entity",
+      "local_id": "ent_reporter",
+      "label": "Reporter",
+      "description": "The person who received the email and tried to respond.",
+      "entity_type_raw": "person",
+      "canonical_type_id": "can:17607268da7cce488bb52adc",
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "I did try to respond to the email",
+          "start_char": 185,
+          "end_char": 218,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent_reporter",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:28374dbf51925a4ebc4b814e50c6b29d",
+      "node_class": "Entity",
+      "local_id": "ent_scammer",
+      "label": "Scammer",
+      "description": "The person identified by the reporter as the sender of the email.",
+      "entity_type_raw": "person",
+      "canonical_type_id": "can:17607268da7cce488bb52adc",
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "Scammer said had access to my front camera my email and my contacts.",
+          "start_char": 0,
+          "end_char": 68,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent_scammer",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:6288915c02f752dc95592bd844e69624",
+      "node_class": "Entity",
+      "local_id": "ent_email",
+      "label": "Email",
+      "description": "The email the reporter received, containing claims, a payment demand, conditional statements, and a request not to reply.",
+      "entity_type_raw": "communication",
+      "canonical_type_id": "can:2e3502b0dc229c4163d88e5f",
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "This is the full email I received :",
+          "start_char": 274,
+          "end_char": 309,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent_email",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:8ddddda3c51a5098b8f1c4c3d4939b3d",
+      "node_class": "Entity",
+      "local_id": "ent_wallet",
+      "label": "Bitcoin wallet",
+      "description": "The Bitcoin wallet address named in the email as the destination for payment.",
+      "entity_type_raw": "account",
+      "canonical_type_id": "can:4909b6155474d57a3fda0255",
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "You must pay to my Bitcoin wallet 188rqWHkgRf8mXfn7sj3iHeXeJ324SvGtH 399 united states dollar in BTC.",
+          "start_char": 1077,
+          "end_char": 1178,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent_wallet",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:431f4e8f86955a39ae920beb0f99d224",
+      "node_class": "Entity",
+      "local_id": "ent_malware",
+      "label": "Rogue program",
+      "description": "A program the email claims is on the recipient's computer and can record activity and use the front camera.",
+      "entity_type_raw": "software",
+      "canonical_type_id": null,
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "The rogue program registers all the activity at your portable computer",
+          "start_char": 474,
+          "end_char": 544,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent_malware",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:b2451ea314965a7ea8b77dd809b11d58",
+      "node_class": "Entity",
+      "local_id": "ent_computer",
+      "label": "Recipient's computer",
+      "description": "The computer described in the email as having acquired badware.",
+      "entity_type_raw": "device",
+      "canonical_type_id": "can:f0d82cb445b5434d0bb21aae",
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "your notebook get badware",
+          "start_char": 404,
+          "end_char": 429,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent_computer",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:dea2aa217c235604847b02b452ea83b8",
+      "node_class": "Entity",
+      "local_id": "ent_contacts",
+      "label": "Recipient's contacts",
+      "description": "The recipient's contacts, described in the email as people who could receive the material.",
+      "entity_type_raw": "group",
+      "canonical_type_id": "can:6a05b089a2c86ef426c12331",
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "to all your acquainted near and dear",
+          "start_char": 994,
+          "end_char": 1030,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent_contacts",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:ba8b0b00de4b52348fb159bdb8152a68",
+      "node_class": "Entity",
+      "local_id": "ent_social",
+      "label": "Social media service",
+      "description": "Social media services mentioned in the email in connection with the sender's alleged access and threatened distribution.",
+      "entity_type_raw": "service",
+      "canonical_type_id": "can:6ed40466339e618a7155b137",
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "Well I possess login to yours out box and social media service.",
+          "start_char": 748,
+          "end_char": 811,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent_social",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:3311ff5f340b5169ac84f28d338e8c45",
+      "node_class": "Entity",
+      "local_id": "ent_website",
+      "label": "Hard-core website",
+      "description": "The kind of website the email says the recipient called on while using the computer.",
+      "entity_type_raw": "website",
+      "canonical_type_id": "can:6054dd52e546a517f3612d6d",
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "when you called on hard-core web site",
+          "start_char": 366,
+          "end_char": 403,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent_website",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:84fdf6e0f9d5528c90c63a892f31762c",
+      "node_class": "Event",
+      "local_id": "evt_email_received",
+      "label": "Reporter receives email",
+      "description": "The reporter received the email containing the sender's claims and demands.",
+      "event_type_raw": "email_received",
+      "canonical_type_id": "can:d471e2482e97c8dd2cba361e",
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent_reporter",
+        "source_entity_id": "entity:99da403e20bc5203b18142441d7afd1a"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": "ent_scammer",
+      "speaker_id": "entity:28374dbf51925a4ebc4b814e50c6b29d",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "This is the full email I received :",
+          "start_char": 274,
+          "end_char": 309,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_email_received",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:0ffbc66ca0af59529bfc957c06b9de45",
+      "node_class": "Event",
+      "local_id": "evt_access_claim",
+      "label": "Sender claims access to camera, email, and contacts",
+      "description": "The reporter says the scammer claimed to have access to the reporter's front camera, email, and contacts.",
+      "event_type_raw": "claim_of_access",
+      "canonical_type_id": "can:6aee3235a03a9846ec4349be",
+      "event_kind": "proposition",
+      "realization_status": "unknown",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "ent_reporter",
+        "source_entity_id": "entity:99da403e20bc5203b18142441d7afd1a"
+      },
+      "polarity": "positive",
+      "speech_act": "claim",
+      "speaker_local_id": "ent_scammer",
+      "speaker_id": "entity:28374dbf51925a4ebc4b814e50c6b29d",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "Scammer said had access to my front camera my email and my contacts.",
+          "start_char": 0,
+          "end_char": 68,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_access_claim",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:79716026a00e5a569a0dd8e27994ec83",
+      "node_class": "Event",
+      "local_id": "evt_malware_claim",
+      "label": "Email alleges badware on the recipient's computer",
+      "description": "The email alleges that the recipient's notebook acquired badware after visiting a hard-core website, attributing this to a browser vulnerability.",
+      "event_type_raw": "malware_infection",
+      "canonical_type_id": "can:576245c7d6b452103d541705",
+      "event_kind": "proposition",
+      "realization_status": "unknown",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "document_or_message",
+        "epistemic_status": "alleged",
+        "source_entity_local_id": "ent_email",
+        "source_entity_id": "entity:6288915c02f752dc95592bd844e69624"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": "ent_scammer",
+      "speaker_id": "entity:28374dbf51925a4ebc4b814e50c6b29d",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "when you called on hard-core web site your notebook get badware as a result vulnerability your Web browser.",
+          "start_char": 366,
+          "end_char": 473,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_malware_claim",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:5b360fa26aab5bf9ac51f5bf4ea54002",
+      "node_class": "Event",
+      "local_id": "evt_monitor_claim",
+      "label": "Email alleges the program registers computer activity",
+      "description": "The email alleges that the rogue program registers activity at the recipient's computer, including information about visited sites.",
+      "event_type_raw": "activity_monitoring",
+      "canonical_type_id": null,
+      "event_kind": "proposition",
+      "realization_status": "unknown",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "document_or_message",
+        "epistemic_status": "alleged",
+        "source_entity_local_id": "ent_email",
+        "source_entity_id": "entity:6288915c02f752dc95592bd844e69624"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": "ent_scammer",
+      "speaker_id": "entity:28374dbf51925a4ebc4b814e50c6b29d",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "The rogue program registers all the activity at your portable computer and among other things it is informed about ******* of the sites that you visit.",
+          "start_char": 474,
+          "end_char": 625,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_monitor_claim",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:3b6acc1247d3537195addb492116367b",
+      "node_class": "Event",
+      "local_id": "evt_malware_capabilities_claim",
+      "label": "Email claims the program can use the camera and remove contacts",
+      "description": "The email claims the malware can power the front camera and remove contact numbers from the recipient's email.",
+      "event_type_raw": "malware_capability",
+      "canonical_type_id": "can:065f04cf6e68d584175c61ad",
+      "event_kind": "proposition",
+      "realization_status": "unknown",
+      "modality": "possible",
+      "assertion": {
+        "source_kind": "document_or_message",
+        "epistemic_status": "alleged",
+        "source_entity_local_id": "ent_email",
+        "source_entity_id": "entity:6288915c02f752dc95592bd844e69624"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": "ent_scammer",
+      "speaker_id": "entity:28374dbf51925a4ebc4b814e50c6b29d",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "it can power front camera and remove all the contact numbers from your email.",
+          "start_char": 670,
+          "end_char": 747,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_malware_capabilities_claim",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:b400252a92aa573e8bb3ab9f357416fc",
+      "node_class": "Event",
+      "local_id": "evt_payment_request",
+      "label": "Sender demands $399 in Bitcoin",
+      "description": "The sender requests a payment of $399 in Bitcoin to the specified wallet.",
+      "event_type_raw": "payment_request",
+      "canonical_type_id": "can:b4faa27a777962c02f70b0ee",
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "document_or_message",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent_email",
+        "source_entity_id": "entity:6288915c02f752dc95592bd844e69624"
+      },
+      "polarity": "positive",
+      "speech_act": "request",
+      "speaker_local_id": "ent_scammer",
+      "speaker_id": "entity:28374dbf51925a4ebc4b814e50c6b29d",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "You must pay to my Bitcoin wallet 188rqWHkgRf8mXfn7sj3iHeXeJ324SvGtH 399 united states dollar in BTC.",
+          "start_char": 1077,
+          "end_char": 1178,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_payment_request",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:692f238c16c85062bb2c6b7ce416cbfa",
+      "node_class": "Event",
+      "local_id": "evt_make_payment",
+      "label": "Requested $399 Bitcoin payment",
+      "description": "The payment action requested by the sender; the narrative does not establish whether it occurred.",
+      "event_type_raw": "bitcoin_payment",
+      "canonical_type_id": "can:f82b2de10dc337d536123602",
+      "event_kind": "occurrence",
+      "realization_status": "unknown",
+      "modality": "requested",
+      "assertion": {
+        "source_kind": "document_or_message",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent_email",
+        "source_entity_id": "entity:6288915c02f752dc95592bd844e69624"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": "ent_scammer",
+      "speaker_id": "entity:28374dbf51925a4ebc4b814e50c6b29d",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "399 united states dollar in BTC.",
+          "start_char": 1146,
+          "end_char": 1178,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_make_payment",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:9b60aa5a7b805cb283964a4dd784980e",
+      "node_class": "Event",
+      "local_id": "evt_drop_material",
+      "label": "Sender promises to drop compromising evidence upon payment",
+      "description": "The sender says that upon receiving the payment, they shall 'drop' the compromising evidence; the exact intended meaning of 'drop' is unclear.",
+      "event_type_raw": "drop_evidence",
+      "canonical_type_id": null,
+      "event_kind": "proposition",
+      "realization_status": "unknown",
+      "modality": "promised",
+      "assertion": {
+        "source_kind": "document_or_message",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent_email",
+        "source_entity_id": "entity:6288915c02f752dc95592bd844e69624"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": "ent_scammer",
+      "speaker_id": "entity:28374dbf51925a4ebc4b814e50c6b29d",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "Upon receiving of that sum I shall drop compromising evidence on you",
+          "start_char": 1179,
+          "end_char": 1247,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_drop_material",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:887dbb178fd95e9eba4d3e2d21edabad",
+      "node_class": "Event",
+      "local_id": "evt_cease_contact",
+      "label": "Sender says the recipient should never hear from them again",
+      "description": "The sender says that after receiving payment, the recipient should never again hear from them.",
+      "event_type_raw": "cease_contact",
+      "canonical_type_id": "can:9a383ed4658d085a844e849a",
+      "event_kind": "proposition",
+      "realization_status": "unknown",
+      "modality": "promised",
+      "assertion": {
+        "source_kind": "document_or_message",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent_email",
+        "source_entity_id": "entity:6288915c02f752dc95592bd844e69624"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": "ent_scammer",
+      "speaker_id": "entity:28374dbf51925a4ebc4b814e50c6b29d",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "Upon receiving of that sum I shall drop compromising evidence on you and you should never again heard about me.",
+          "start_char": 1179,
+          "end_char": 1290,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_cease_contact",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:83c96b73a0165647be2270d880145348",
+      "node_class": "Event",
+      "local_id": "evt_nonpayment_condition",
+      "label": "Condition of not receiving the money within 23 hours",
+      "description": "The email sets a condition that the sender does not receive the money within 23 hours after the recipient reads the letter.",
+      "event_type_raw": "nonpayment_condition",
+      "canonical_type_id": null,
+      "event_kind": "proposition",
+      "realization_status": "unknown",
+      "modality": "conditional",
+      "assertion": {
+        "source_kind": "document_or_message",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent_email",
+        "source_entity_id": "entity:6288915c02f752dc95592bd844e69624"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": "ent_scammer",
+      "speaker_id": "entity:28374dbf51925a4ebc4b814e50c6b29d",
+      "temporal_mentions": [
+        {
+          "quote": "within 23 hours after reading the letter",
+          "start_char": 1329,
+          "end_char": 1369,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "duration_text": "23 hours",
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "within 23 hours after reading the letter",
+          "start_char": 1329,
+          "end_char": 1369,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_nonpayment_condition",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:2e1878722f71590390a69c113c50441b",
+      "node_class": "Event",
+      "local_id": "evt_threat_distribution",
+      "label": "Sender threatens to send material if payment is not received",
+      "description": "The sender conditionally threatens to send the material to the recipient's near and dear, collaborators, and through social media platforms.",
+      "event_type_raw": "threatened_distribution",
+      "canonical_type_id": "can:0a60dec0bcdd925f0a1509ea",
+      "event_kind": "proposition",
+      "realization_status": "unknown",
+      "modality": "conditional",
+      "assertion": {
+        "source_kind": "document_or_message",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent_email",
+        "source_entity_id": "entity:6288915c02f752dc95592bd844e69624"
+      },
+      "polarity": "positive",
+      "speech_act": "threat",
+      "speaker_local_id": "ent_scammer",
+      "speaker_id": "entity:28374dbf51925a4ebc4b814e50c6b29d",
+      "temporal_mentions": [
+        {
+          "quote": "within 23 hours after reading the letter",
+          "start_char": 1329,
+          "end_char": 1369,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "Failing this if I don’t get that cash within 23 hours after reading the letter I going to send all this weirdo ammunition against you to yours nearest and dearest and collaborates and as well through social media platforms for overall estimation of yours actions.",
+          "start_char": 1291,
+          "end_char": 1554,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_threat_distribution",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:754d4c161ee9563cba5ac95ef99ece47",
+      "node_class": "Event",
+      "local_id": "evt_no_reply_request",
+      "label": "Sender asks the recipient not to reply",
+      "description": "The sender asks the recipient not to reply to the mailing box.",
+      "event_type_raw": "no_reply_request",
+      "canonical_type_id": "can:80ca47b8ed87488e67dcffd3",
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "document_or_message",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent_email",
+        "source_entity_id": "entity:6288915c02f752dc95592bd844e69624"
+      },
+      "polarity": "positive",
+      "speech_act": "request",
+      "speaker_local_id": "ent_scammer",
+      "speaker_id": "entity:28374dbf51925a4ebc4b814e50c6b29d",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "Can you be so kind and and make no reply to this mailing box",
+          "start_char": 1693,
+          "end_char": 1753,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_no_reply_request",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:3932ff494ec55347981c7ee452d7e256",
+      "node_class": "Event",
+      "local_id": "evt_reporter_reply_attempt",
+      "label": "Reporter tries to respond to the email",
+      "description": "The reporter says they tried to respond to the email; the narrative does not establish whether a reply was successfully sent.",
+      "event_type_raw": "email_reply",
+      "canonical_type_id": "can:100cdee1f9abb576d4d6fffb",
+      "event_kind": "communication",
+      "realization_status": "attempted",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent_reporter",
+        "source_entity_id": "entity:99da403e20bc5203b18142441d7afd1a"
+      },
+      "polarity": "positive",
+      "speech_act": "reply",
+      "speaker_local_id": "ent_reporter",
+      "speaker_id": "entity:99da403e20bc5203b18142441d7afd1a",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "I did try to respond to the email",
+          "start_char": 185,
+          "end_char": 218,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_reporter_reply_attempt",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "edge:735f4ac129945283b2185de7daef8e9a",
+      "source_id": "event:84fdf6e0f9d5528c90c63a892f31762c",
+      "target_id": "entity:28374dbf51925a4ebc4b814e50c6b29d",
+      "relation_family": "semantic_role",
+      "predicate_raw": "sender",
+      "canonical_predicate_id": "can:b3004cf81da87c8cecb1af20",
+      "temporal_kind": null,
+      "description": "Role 'sender' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "This is the full email I received :",
+          "start_char": 274,
+          "end_char": 309,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_email_received:1",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:54f9d46c6b15550aae5087b75184e8a7",
+      "source_id": "event:84fdf6e0f9d5528c90c63a892f31762c",
+      "target_id": "entity:99da403e20bc5203b18142441d7afd1a",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": "can:766a8edd04ff79d35a8d0334",
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "This is the full email I received :",
+          "start_char": 274,
+          "end_char": 309,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_email_received:2",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:ffccd919100e5e739931e635d43c3bb8",
+      "source_id": "event:84fdf6e0f9d5528c90c63a892f31762c",
+      "target_id": "entity:6288915c02f752dc95592bd844e69624",
+      "relation_family": "semantic_role",
+      "predicate_raw": "message",
+      "canonical_predicate_id": "can:d4e6dfc6ea16965891390e2c",
+      "temporal_kind": null,
+      "description": "Role 'message' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "This is the full email I received :",
+          "start_char": 274,
+          "end_char": 309,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_email_received:3",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:b609501049e55ab1bede237be43332b0",
+      "source_id": "event:84fdf6e0f9d5528c90c63a892f31762c",
+      "target_id": "entity:28374dbf51925a4ebc4b814e50c6b29d",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "This is the full email I received :",
+          "start_char": 274,
+          "end_char": 309,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_email_received:speaker_ref",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:7e08219ab0c75d1688f8747e4bb958d5",
+      "source_id": "event:0ffbc66ca0af59529bfc957c06b9de45",
+      "target_id": "entity:28374dbf51925a4ebc4b814e50c6b29d",
+      "relation_family": "semantic_role",
+      "predicate_raw": "claimant",
+      "canonical_predicate_id": "can:38edb27c892ba039335f1aeb",
+      "temporal_kind": null,
+      "description": "Role 'claimant' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Scammer said had access to my front camera my email and my contacts.",
+          "start_char": 0,
+          "end_char": 68,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_access_claim:1",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:ba04ddb683a95a61959c078cfa1d51ee",
+      "source_id": "event:0ffbc66ca0af59529bfc957c06b9de45",
+      "target_id": "entity:99da403e20bc5203b18142441d7afd1a",
+      "relation_family": "semantic_role",
+      "predicate_raw": "person_claimed_to_be_accessed",
+      "canonical_predicate_id": "can:32b7ce1bca393725a597a73f",
+      "temporal_kind": null,
+      "description": "Role 'person_claimed_to_be_accessed' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "my front camera my email and my contacts",
+          "start_char": 27,
+          "end_char": 67,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_access_claim:2",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:96de333b32fb504fae2f2c7acc88ef60",
+      "source_id": "event:0ffbc66ca0af59529bfc957c06b9de45",
+      "target_id": "entity:28374dbf51925a4ebc4b814e50c6b29d",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Scammer said had access to my front camera my email and my contacts.",
+          "start_char": 0,
+          "end_char": 68,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_access_claim:speaker_ref",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:a1d7262f3d5b5cd9a43ab612650c21ac",
+      "source_id": "event:79716026a00e5a569a0dd8e27994ec83",
+      "target_id": "entity:b2451ea314965a7ea8b77dd809b11d58",
+      "relation_family": "semantic_role",
+      "predicate_raw": "affected_device",
+      "canonical_predicate_id": "can:2cb731cccaa434f6b0917475",
+      "temporal_kind": null,
+      "description": "Role 'affected_device' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "your notebook get badware",
+          "start_char": 404,
+          "end_char": 429,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_malware_claim:1",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:59599b2a64735d1c8e590bc0682141b8",
+      "source_id": "event:79716026a00e5a569a0dd8e27994ec83",
+      "target_id": "entity:3311ff5f340b5169ac84f28d338e8c45",
+      "relation_family": "semantic_role",
+      "predicate_raw": "alleged_source_website",
+      "canonical_predicate_id": "can:011f6dbd5d3f60685ffe731e",
+      "temporal_kind": null,
+      "description": "Role 'alleged_source_website' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "when you called on hard-core web site",
+          "start_char": 366,
+          "end_char": 403,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_malware_claim:2",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:a436df1febae54e1935123991c07c48b",
+      "source_id": "event:79716026a00e5a569a0dd8e27994ec83",
+      "target_id": "entity:28374dbf51925a4ebc4b814e50c6b29d",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "when you called on hard-core web site your notebook get badware as a result vulnerability your Web browser.",
+          "start_char": 366,
+          "end_char": 473,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_malware_claim:speaker_ref",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:451f357f27b95c03acc038c8c6c59a38",
+      "source_id": "event:5b360fa26aab5bf9ac51f5bf4ea54002",
+      "target_id": "entity:431f4e8f86955a39ae920beb0f99d224",
+      "relation_family": "semantic_role",
+      "predicate_raw": "alleged_actor",
+      "canonical_predicate_id": "can:af215134dd230ab0acd716d4",
+      "temporal_kind": null,
+      "description": "Role 'alleged_actor' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "The rogue program registers all the activity",
+          "start_char": 474,
+          "end_char": 518,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_monitor_claim:1",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:68fc5cbeb3d551e7adcdb552756b32d4",
+      "source_id": "event:5b360fa26aab5bf9ac51f5bf4ea54002",
+      "target_id": "entity:b2451ea314965a7ea8b77dd809b11d58",
+      "relation_family": "semantic_role",
+      "predicate_raw": "affected_device",
+      "canonical_predicate_id": "can:2cb731cccaa434f6b0917475",
+      "temporal_kind": null,
+      "description": "Role 'affected_device' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "at your portable computer",
+          "start_char": 519,
+          "end_char": 544,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_monitor_claim:2",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:7e2ff7f60551562f9236c388a9f9dc61",
+      "source_id": "event:5b360fa26aab5bf9ac51f5bf4ea54002",
+      "target_id": "entity:28374dbf51925a4ebc4b814e50c6b29d",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "The rogue program registers all the activity at your portable computer and among other things it is informed about ******* of the sites that you visit.",
+          "start_char": 474,
+          "end_char": 625,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_monitor_claim:speaker_ref",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:b2036aebbc2c5c04b4de0e4f6cc336b7",
+      "source_id": "event:3b6acc1247d3537195addb492116367b",
+      "target_id": "entity:431f4e8f86955a39ae920beb0f99d224",
+      "relation_family": "semantic_role",
+      "predicate_raw": "alleged_actor",
+      "canonical_predicate_id": "can:af215134dd230ab0acd716d4",
+      "temporal_kind": null,
+      "description": "Role 'alleged_actor' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "it can power front camera",
+          "start_char": 670,
+          "end_char": 695,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_malware_capabilities_claim:1",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:cd78b38efaa55295a0fe8ced5e725991",
+      "source_id": "event:3b6acc1247d3537195addb492116367b",
+      "target_id": "entity:99da403e20bc5203b18142441d7afd1a",
+      "relation_family": "semantic_role",
+      "predicate_raw": "person_affected",
+      "canonical_predicate_id": "can:5de3feccbc366c039b839e2a",
+      "temporal_kind": null,
+      "description": "Role 'person_affected' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "your email",
+          "start_char": 736,
+          "end_char": 746,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_malware_capabilities_claim:2",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:4cf2245028f55e459c41d75bb1b61a2c",
+      "source_id": "event:3b6acc1247d3537195addb492116367b",
+      "target_id": "entity:28374dbf51925a4ebc4b814e50c6b29d",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "it can power front camera and remove all the contact numbers from your email.",
+          "start_char": 670,
+          "end_char": 747,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_malware_capabilities_claim:speaker_ref",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:f51d317623885d3d9af27924c4802d30",
+      "source_id": "event:b400252a92aa573e8bb3ab9f357416fc",
+      "target_id": "entity:28374dbf51925a4ebc4b814e50c6b29d",
+      "relation_family": "semantic_role",
+      "predicate_raw": "requester",
+      "canonical_predicate_id": "can:6a8fda6888ec8013802372e0",
+      "temporal_kind": null,
+      "description": "Role 'requester' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "You must pay",
+          "start_char": 1077,
+          "end_char": 1089,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_payment_request:1",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:916d3ed7b97e5b07a5bf83b7cb571d4a",
+      "source_id": "event:b400252a92aa573e8bb3ab9f357416fc",
+      "target_id": "entity:99da403e20bc5203b18142441d7afd1a",
+      "relation_family": "semantic_role",
+      "predicate_raw": "requested_payer",
+      "canonical_predicate_id": "can:d621fb6138d5c487b8750f5a",
+      "temporal_kind": null,
+      "description": "Role 'requested_payer' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "You must pay",
+          "start_char": 1077,
+          "end_char": 1089,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_payment_request:2",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:7487edf165635abfada1053df4f3c041",
+      "source_id": "event:b400252a92aa573e8bb3ab9f357416fc",
+      "target_id": "entity:8ddddda3c51a5098b8f1c4c3d4939b3d",
+      "relation_family": "semantic_role",
+      "predicate_raw": "payment_destination",
+      "canonical_predicate_id": "can:f504989d445aa03c40ce4111",
+      "temporal_kind": null,
+      "description": "Role 'payment_destination' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "my Bitcoin wallet 188rqWHkgRf8mXfn7sj3iHeXeJ324SvGtH",
+          "start_char": 1093,
+          "end_char": 1145,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_payment_request:3",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:6eb9f249abd8582eb24588ed0db09ef4",
+      "source_id": "event:b400252a92aa573e8bb3ab9f357416fc",
+      "target_id": "entity:28374dbf51925a4ebc4b814e50c6b29d",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "You must pay to my Bitcoin wallet 188rqWHkgRf8mXfn7sj3iHeXeJ324SvGtH 399 united states dollar in BTC.",
+          "start_char": 1077,
+          "end_char": 1178,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_payment_request:speaker_ref",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:ec99d5d68f2c52dfbf81ad6bda719bcf",
+      "source_id": "event:692f238c16c85062bb2c6b7ce416cbfa",
+      "target_id": "entity:99da403e20bc5203b18142441d7afd1a",
+      "relation_family": "semantic_role",
+      "predicate_raw": "payer",
+      "canonical_predicate_id": "can:89780cdbef24a185444bc735",
+      "temporal_kind": null,
+      "description": "Role 'payer' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "You must pay",
+          "start_char": 1077,
+          "end_char": 1089,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_make_payment:1",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:f2b25a53a1305c3980f5690e6190855f",
+      "source_id": "event:692f238c16c85062bb2c6b7ce416cbfa",
+      "target_id": "entity:8ddddda3c51a5098b8f1c4c3d4939b3d",
+      "relation_family": "semantic_role",
+      "predicate_raw": "payee_wallet",
+      "canonical_predicate_id": "can:a71686942669ba8ece996018",
+      "temporal_kind": null,
+      "description": "Role 'payee_wallet' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "my Bitcoin wallet 188rqWHkgRf8mXfn7sj3iHeXeJ324SvGtH",
+          "start_char": 1093,
+          "end_char": 1145,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_make_payment:2",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:8181850ba4e65b0e97e8c86fd722ca9e",
+      "source_id": "event:692f238c16c85062bb2c6b7ce416cbfa",
+      "target_id": "entity:28374dbf51925a4ebc4b814e50c6b29d",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "399 united states dollar in BTC.",
+          "start_char": 1146,
+          "end_char": 1178,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_make_payment:speaker_ref",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:7f68ded31a935390ab6674ab1b6d51f4",
+      "source_id": "event:9b60aa5a7b805cb283964a4dd784980e",
+      "target_id": "entity:28374dbf51925a4ebc4b814e50c6b29d",
+      "relation_family": "semantic_role",
+      "predicate_raw": "promisor",
+      "canonical_predicate_id": "can:1d28d7bd5f4e4861e221291b",
+      "temporal_kind": null,
+      "description": "Role 'promisor' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I shall drop compromising evidence",
+          "start_char": 1206,
+          "end_char": 1240,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_drop_material:1",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:793293612eaa5bd083c295ee7eed73e0",
+      "source_id": "event:9b60aa5a7b805cb283964a4dd784980e",
+      "target_id": "entity:28374dbf51925a4ebc4b814e50c6b29d",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Upon receiving of that sum I shall drop compromising evidence on you",
+          "start_char": 1179,
+          "end_char": 1247,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_drop_material:speaker_ref",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:96986abf69e65e438efd709a3b5d2e69",
+      "source_id": "event:887dbb178fd95e9eba4d3e2d21edabad",
+      "target_id": "entity:28374dbf51925a4ebc4b814e50c6b29d",
+      "relation_family": "semantic_role",
+      "predicate_raw": "person_ceasing_contact",
+      "canonical_predicate_id": "can:e1de9b511bd00b4bbbc55a1a",
+      "temporal_kind": null,
+      "description": "Role 'person_ceasing_contact' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "never again heard about me",
+          "start_char": 1263,
+          "end_char": 1289,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_cease_contact:1",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:44a45a8dfcc05ffe96eec56e40c24d8a",
+      "source_id": "event:887dbb178fd95e9eba4d3e2d21edabad",
+      "target_id": "entity:99da403e20bc5203b18142441d7afd1a",
+      "relation_family": "semantic_role",
+      "predicate_raw": "person_not_to_hear_from_sender",
+      "canonical_predicate_id": "can:4a4c0bc3b0d7f618e0ca8fdb",
+      "temporal_kind": null,
+      "description": "Role 'person_not_to_hear_from_sender' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "you should never again heard about me",
+          "start_char": 1252,
+          "end_char": 1289,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_cease_contact:2",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:8d59518f22be537ca4e9d26a5bb31b0a",
+      "source_id": "event:887dbb178fd95e9eba4d3e2d21edabad",
+      "target_id": "entity:28374dbf51925a4ebc4b814e50c6b29d",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Upon receiving of that sum I shall drop compromising evidence on you and you should never again heard about me.",
+          "start_char": 1179,
+          "end_char": 1290,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_cease_contact:speaker_ref",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:9b22ee4c6c0a583c9c46986029d09844",
+      "source_id": "event:83c96b73a0165647be2270d880145348",
+      "target_id": "entity:28374dbf51925a4ebc4b814e50c6b29d",
+      "relation_family": "semantic_role",
+      "predicate_raw": "person_who_does_not_receive_money",
+      "canonical_predicate_id": "can:aff7359d66ac1b8ae7b3734f",
+      "temporal_kind": null,
+      "description": "Role 'person_who_does_not_receive_money' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "if I don’t get that cash",
+          "start_char": 1304,
+          "end_char": 1328,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_nonpayment_condition:1",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:7abe35c51013506fa78c02338919f9e2",
+      "source_id": "event:83c96b73a0165647be2270d880145348",
+      "target_id": "entity:8ddddda3c51a5098b8f1c4c3d4939b3d",
+      "relation_family": "semantic_role",
+      "predicate_raw": "relevant_payment",
+      "canonical_predicate_id": "can:f55a8de189f740e1a5a54ee1",
+      "temporal_kind": null,
+      "description": "Role 'relevant_payment' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "that cash",
+          "start_char": 1319,
+          "end_char": 1328,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_nonpayment_condition:2",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:02fcc765fb855d878c38966c53342859",
+      "source_id": "event:83c96b73a0165647be2270d880145348",
+      "target_id": "entity:28374dbf51925a4ebc4b814e50c6b29d",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "within 23 hours after reading the letter",
+          "start_char": 1329,
+          "end_char": 1369,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_nonpayment_condition:speaker_ref",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:bb63f90f043b55008e9c0cd2408a5ddf",
+      "source_id": "event:2e1878722f71590390a69c113c50441b",
+      "target_id": "entity:28374dbf51925a4ebc4b814e50c6b29d",
+      "relation_family": "semantic_role",
+      "predicate_raw": "threatening_sender",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'threatening_sender' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I going to send",
+          "start_char": 1370,
+          "end_char": 1385,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_threat_distribution:1",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:0450e1d8133953baa4ab7205fd26640d",
+      "source_id": "event:2e1878722f71590390a69c113c50441b",
+      "target_id": "entity:dea2aa217c235604847b02b452ea83b8",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipients",
+      "canonical_predicate_id": "can:766a8edd04ff79d35a8d0334",
+      "temporal_kind": null,
+      "description": "Role 'recipients' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "to yours nearest and dearest and collaborates",
+          "start_char": 1425,
+          "end_char": 1470,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_threat_distribution:3",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:b458577872315efc8fb60678b65bdea1",
+      "source_id": "event:2e1878722f71590390a69c113c50441b",
+      "target_id": "entity:ba8b0b00de4b52348fb159bdb8152a68",
+      "relation_family": "semantic_role",
+      "predicate_raw": "distribution_channel",
+      "canonical_predicate_id": "can:7b7573ef955e9d4d4e61bcb6",
+      "temporal_kind": null,
+      "description": "Role 'distribution_channel' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "through social media platforms",
+          "start_char": 1483,
+          "end_char": 1513,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_threat_distribution:4",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:5d2480be4d9b5b4f95b69e733dfa8994",
+      "source_id": "event:2e1878722f71590390a69c113c50441b",
+      "target_id": "entity:28374dbf51925a4ebc4b814e50c6b29d",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Failing this if I don’t get that cash within 23 hours after reading the letter I going to send all this weirdo ammunition against you to yours nearest and dearest and collaborates and as well through social media platforms for overall estimation of yours actions.",
+          "start_char": 1291,
+          "end_char": 1554,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_threat_distribution:speaker_ref",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:ca8d81401e7a5318b442eac1704f4c4c",
+      "source_id": "event:754d4c161ee9563cba5ac95ef99ece47",
+      "target_id": "entity:28374dbf51925a4ebc4b814e50c6b29d",
+      "relation_family": "semantic_role",
+      "predicate_raw": "requester",
+      "canonical_predicate_id": "can:6a8fda6888ec8013802372e0",
+      "temporal_kind": null,
+      "description": "Role 'requester' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Can you be so kind",
+          "start_char": 1693,
+          "end_char": 1711,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_no_reply_request:1",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:680ab64b5a7a5eccb23cdb84529b41b2",
+      "source_id": "event:754d4c161ee9563cba5ac95ef99ece47",
+      "target_id": "entity:99da403e20bc5203b18142441d7afd1a",
+      "relation_family": "semantic_role",
+      "predicate_raw": "requested_recipient",
+      "canonical_predicate_id": "can:a1cde5ef72c2991d4545eee3",
+      "temporal_kind": null,
+      "description": "Role 'requested_recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "make no reply to this mailing box",
+          "start_char": 1720,
+          "end_char": 1753,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_no_reply_request:2",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:2f84d193669b5b588ebed3c7b33bf1bc",
+      "source_id": "event:754d4c161ee9563cba5ac95ef99ece47",
+      "target_id": "entity:28374dbf51925a4ebc4b814e50c6b29d",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Can you be so kind and and make no reply to this mailing box",
+          "start_char": 1693,
+          "end_char": 1753,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_no_reply_request:speaker_ref",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:43fbf64536d65c468e49a16231cd2660",
+      "source_id": "event:3932ff494ec55347981c7ee452d7e256",
+      "target_id": "entity:99da403e20bc5203b18142441d7afd1a",
+      "relation_family": "semantic_role",
+      "predicate_raw": "responder",
+      "canonical_predicate_id": "can:48107904baaa20d1d24215a9",
+      "temporal_kind": null,
+      "description": "Role 'responder' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I did try to respond",
+          "start_char": 185,
+          "end_char": 205,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_reporter_reply_attempt:1",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:63b2d6ec79ef5839a37b3ca2e0b23295",
+      "source_id": "event:3932ff494ec55347981c7ee452d7e256",
+      "target_id": "entity:6288915c02f752dc95592bd844e69624",
+      "relation_family": "semantic_role",
+      "predicate_raw": "message_replied_to",
+      "canonical_predicate_id": "can:64777813702f9a232d0d3f05",
+      "temporal_kind": null,
+      "description": "Role 'message_replied_to' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "respond to the email",
+          "start_char": 198,
+          "end_char": 218,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_reporter_reply_attempt:2",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:1a254799ddc353c2bc472733870f8a85",
+      "source_id": "event:3932ff494ec55347981c7ee452d7e256",
+      "target_id": "entity:99da403e20bc5203b18142441d7afd1a",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I did try to respond to the email",
+          "start_char": 185,
+          "end_char": 218,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt_reporter_reply_attempt:speaker_ref",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:cd5f27e219f451e483ffd928bb8dd390",
+      "source_id": "event:84fdf6e0f9d5528c90c63a892f31762c",
+      "target_id": "event:3932ff494ec55347981c7ee452d7e256",
+      "relation_family": "temporal",
+      "predicate_raw": "is received before the reporter tries to respond to it",
+      "canonical_predicate_id": "can:5b3d584c86d33492bd4ae183",
+      "temporal_kind": "precedence",
+      "description": "The email is received before the reporter's attempt to respond to it.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "This is the full email I received :",
+          "start_char": 274,
+          "end_char": 309,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "I did try to respond to the email",
+          "start_char": 185,
+          "end_char": 218,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel_received_before_reply",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:8792b13a3c3e51349c014aea2ea397b6",
+      "source_id": "event:84fdf6e0f9d5528c90c63a892f31762c",
+      "target_id": "event:0ffbc66ca0af59529bfc957c06b9de45",
+      "relation_family": "interaction",
+      "predicate_raw": "communicates",
+      "canonical_predicate_id": "can:4044dda9db2c6b595c7d89d3",
+      "temporal_kind": null,
+      "description": "The received email is the reported communication in which the sender made the access claim.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "Scammer said had access to my front camera my email and my contacts.",
+          "start_char": 0,
+          "end_char": 68,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "This is the full email I received :",
+          "start_char": 274,
+          "end_char": 309,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel_email_contains_access_claim",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:594942de73345851ab391346de7b5fd2",
+      "source_id": "event:84fdf6e0f9d5528c90c63a892f31762c",
+      "target_id": "event:79716026a00e5a569a0dd8e27994ec83",
+      "relation_family": "interaction",
+      "predicate_raw": "contains allegation",
+      "canonical_predicate_id": "can:6e71c867ad3261714ebdaec7",
+      "temporal_kind": null,
+      "description": "The malware-infection allegation appears in the received email.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "This is the full email I received :",
+          "start_char": 274,
+          "end_char": 309,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "your notebook get badware",
+          "start_char": 404,
+          "end_char": 429,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel_email_contains_malware_claim",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:ca5022e0e9785a54bebab8baa16d6d4a",
+      "source_id": "event:79716026a00e5a569a0dd8e27994ec83",
+      "target_id": "event:5b360fa26aab5bf9ac51f5bf4ea54002",
+      "relation_family": "dependency",
+      "predicate_raw": "is followed in the email by alleged monitoring capability",
+      "canonical_predicate_id": "can:328c85ba7efc8b5bd3a4e2e2",
+      "temporal_kind": null,
+      "description": "The email presents the alleged program on the computer as the actor that registers computer activity.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "your notebook get badware",
+          "start_char": 404,
+          "end_char": 429,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "The rogue program registers all the activity at your portable computer",
+          "start_char": 474,
+          "end_char": 544,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel_malware_claim_monitoring",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:12f947d55f835ea48a26fa7ac4069b0f",
+      "source_id": "event:84fdf6e0f9d5528c90c63a892f31762c",
+      "target_id": "event:3b6acc1247d3537195addb492116367b",
+      "relation_family": "interaction",
+      "predicate_raw": "contains allegation",
+      "canonical_predicate_id": "can:6e71c867ad3261714ebdaec7",
+      "temporal_kind": null,
+      "description": "The email alleges that the rogue program can use the camera and remove contact numbers.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "This is the full email I received :",
+          "start_char": 274,
+          "end_char": 309,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "it can power front camera and remove all the contact numbers from your email.",
+          "start_char": 670,
+          "end_char": 747,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel_email_contains_capability_claim",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:ac13d4c076a95653a71fa88f1b3d42bb",
+      "source_id": "event:84fdf6e0f9d5528c90c63a892f31762c",
+      "target_id": "event:b400252a92aa573e8bb3ab9f357416fc",
+      "relation_family": "interaction",
+      "predicate_raw": "communicates payment demand",
+      "canonical_predicate_id": "can:737e3e424ca4a1e5aaecd958",
+      "temporal_kind": null,
+      "description": "The received email conveys the sender's demand for Bitcoin payment.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "This is the full email I received :",
+          "start_char": 274,
+          "end_char": 309,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "You must pay to my Bitcoin wallet",
+          "start_char": 1077,
+          "end_char": 1110,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel_email_contains_payment_request",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:a6a8d378199f5abd8a7f8bb6ffa3cff3",
+      "source_id": "event:b400252a92aa573e8bb3ab9f357416fc",
+      "target_id": "event:692f238c16c85062bb2c6b7ce416cbfa",
+      "relation_family": "interaction",
+      "predicate_raw": "requests",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The communication requests the recipient to make the specified Bitcoin payment; it does not establish that payment occurred.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "You must pay",
+          "start_char": 1077,
+          "end_char": 1089,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "399 united states dollar in BTC.",
+          "start_char": 1146,
+          "end_char": 1178,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel_request_requests_payment",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:e3499c53be1d50bcbd5113c1da538645",
+      "source_id": "event:692f238c16c85062bb2c6b7ce416cbfa",
+      "target_id": "event:9b60aa5a7b805cb283964a4dd784980e",
+      "relation_family": "dependency",
+      "predicate_raw": "is stated as the condition for",
+      "canonical_predicate_id": "can:0bbcbf5f1c44b69bd0cf8b99",
+      "temporal_kind": null,
+      "description": "The promised dropping of evidence is conditioned on the sender receiving the payment.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Upon receiving of that sum I shall drop compromising evidence on you",
+          "start_char": 1179,
+          "end_char": 1247,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel_payment_enables_drop",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:01bfc5ceb77150f48c319f85df2e2d6e",
+      "source_id": "event:692f238c16c85062bb2c6b7ce416cbfa",
+      "target_id": "event:887dbb178fd95e9eba4d3e2d21edabad",
+      "relation_family": "dependency",
+      "predicate_raw": "is stated as the condition for",
+      "canonical_predicate_id": "can:0bbcbf5f1c44b69bd0cf8b99",
+      "temporal_kind": null,
+      "description": "The sender's statement that the recipient will not hear from them again is tied to receiving the payment.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Upon receiving of that sum",
+          "start_char": 1179,
+          "end_char": 1205,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "you should never again heard about me.",
+          "start_char": 1252,
+          "end_char": 1290,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel_payment_enables_cease_contact",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:20e0510e40615a67b6b32158e84a61bd",
+      "source_id": "event:83c96b73a0165647be2270d880145348",
+      "target_id": "event:2e1878722f71590390a69c113c50441b",
+      "relation_family": "dependency",
+      "predicate_raw": "is the condition for threatening to send",
+      "canonical_predicate_id": "can:7fc15f47b2e33fec6d304b65",
+      "temporal_kind": null,
+      "description": "The threatened distribution is conditional on the sender not receiving the money within the stated time.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "if I don’t get that cash within 23 hours after reading the letter",
+          "start_char": 1304,
+          "end_char": 1369,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "I going to send all this weirdo ammunition",
+          "start_char": 1370,
+          "end_char": 1412,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel_nonpayment_triggers_threat",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:fa94dbb7215f5101ac8adb1bf351e958",
+      "source_id": "event:84fdf6e0f9d5528c90c63a892f31762c",
+      "target_id": "event:754d4c161ee9563cba5ac95ef99ece47",
+      "relation_family": "interaction",
+      "predicate_raw": "contains request not to reply",
+      "canonical_predicate_id": "can:b2032b30164d9a10fa31e549",
+      "temporal_kind": null,
+      "description": "The received email includes the sender's request that the recipient not reply.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "This is the full email I received :",
+          "start_char": 274,
+          "end_char": 309,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "make no reply to this mailing box",
+          "start_char": 1720,
+          "end_char": 1753,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel_email_contains_no_reply",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:81e0c772788e5b46a4cc4b8006f6d5c2",
+      "source_id": "event:754d4c161ee9563cba5ac95ef99ece47",
+      "target_id": "event:3932ff494ec55347981c7ee452d7e256",
+      "relation_family": "interaction",
+      "predicate_raw": "is contrary to the requested nonreply",
+      "canonical_predicate_id": "can:ca3117ca31cd4982190fb90d",
+      "temporal_kind": null,
+      "description": "The reporter's attempt to respond conflicts with the sender's request not to reply; the narrative does not establish the precise timing of the attempt relative to reading that request.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "make no reply to this mailing box",
+          "start_char": 1720,
+          "end_char": 1753,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "I did try to respond to the email",
+          "start_char": 185,
+          "end_char": 218,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel_reply_after_no_reply_request",
+        "response_sha256": "8134c4345edf1637ac4c134406160c172fcfe3a9f05627e05eb1e173b124e19d",
+        "response_attempt": 1
+      }
+    }
+  ],
+  "unresolved": [
+    {
+      "stage": "pass1",
+      "record_type": "Entity",
+      "reason": "quote_not_found",
+      "raw_record": {
+        "local_id": "ent_material",
+        "entity_type": "content",
+        "name": "Compromising material",
+        "description": "Pictures, videos, or other material that the email claims exists and threatens to distribute.",
+        "evidence": {
+          "quote": "viral and pictures on which you ******* ******** and in the all together."
+        }
+      },
+      "related_ids": [
+        "ent_material"
+      ]
+    },
+    {
+      "stage": "pass1",
+      "record_type": "Event",
+      "reason": "quote_not_found",
+      "raw_record": {
+        "local_id": "evt_pictures_claim",
+        "event_type": "claim_pictures_taken",
+        "label": "Sender says pictures were taken",
+        "description": "The reporter reports that the scammer said pictures had been taken of the reporter; the remaining details are obscured in the narrative.",
+        "event_kind": "proposition",
+        "realization_status": "unknown",
+        "modality": "actual",
+        "assertion": {
+          "source_kind": "narrator",
+          "source_entity_ref": "ent_reporter",
+          "epistemic_status": "reported"
+        },
+        "polarity": "positive",
+        "speech_act": "claim",
+        "speaker_ref": "ent_scammer",
+        "arguments": [
+          {
+            "role": "claimant",
+            "entity_ref": "ent_scammer",
+            "evidence": {
+              "quote": "Scammer said"
+            }
+          },
+          {
+            "role": "subject_of_pictures",
+            "entity_ref": "ent_reporter",
+            "evidence": {
+              "quote": "pictures were taken of me"
+            }
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "Said that pictures were taken of me ******** ******."
+          }
+        ]
+      },
+      "related_ids": [
+        "evt_pictures_claim"
+      ]
+    },
+    {
+      "stage": "pass1",
+      "record_type": "Event",
+      "reason": "quote_not_found",
+      "raw_record": {
+        "local_id": "evt_login_material_claim",
+        "event_type": "claim_of_access_and_possession",
+        "label": "Sender claims logins and compromising material",
+        "description": "In the email, the sender claims to possess login access to the recipient's outbox and social media service, and claims to have viral material and pictures.",
+        "event_kind": "proposition",
+        "realization_status": "unknown",
+        "modality": "actual",
+        "assertion": {
+          "source_kind": "document_or_message",
+          "source_entity_ref": "ent_email",
+          "epistemic_status": "alleged"
+        },
+        "polarity": "positive",
+        "speech_act": "claim",
+        "speaker_ref": "ent_scammer",
+        "arguments": [
+          {
+            "role": "claimant",
+            "entity_ref": "ent_scammer",
+            "evidence": {
+              "quote": "I possess login"
+            }
+          },
+          {
+            "role": "service",
+            "entity_ref": "ent_social",
+            "evidence": {
+              "quote": "social media service"
+            }
+          },
+          {
+            "role": "claimed_material",
+            "entity_ref": "ent_material",
+            "evidence": {
+              "quote": "viral and pictures"
+            }
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "Well I possess login to yours out box and social media service."
+          },
+          {
+            "quote": "In such a way I have at my disposal viral and pictures on which you ******* ******** and in the all together."
+          }
+        ]
+      },
+      "related_ids": [
+        "evt_login_material_claim"
+      ]
+    },
+    {
+      "stage": "pass1",
+      "record_type": "argument",
+      "reason": "unresolved_entity_reference",
+      "raw_record": {
+        "role": "subject",
+        "entity_ref": "ent_material",
+        "evidence": {
+          "quote": "compromising evidence on you"
+        }
+      },
+      "related_ids": [
+        "evt_drop_material",
+        "ent_material"
+      ]
+    },
+    {
+      "stage": "pass1",
+      "record_type": "argument",
+      "reason": "unresolved_entity_reference",
+      "raw_record": {
+        "role": "material_to_send",
+        "entity_ref": "ent_material",
+        "evidence": {
+          "quote": "all this weirdo ammunition"
+        }
+      },
+      "related_ids": [
+        "evt_threat_distribution",
+        "ent_material"
+      ]
+    },
+    {
+      "stage": "pass2",
+      "record_type": "event_inventory_issue",
+      "reason": "pass2_cannot_rewrite_event_inventory",
+      "raw_record": {
+        "issue": "The email's phrase 'I shall drop compromising evidence on you' has an unclear intended meaning; the extraction preserves the stated action without interpreting it as deleting, withholding, or distributing the evidence.",
+        "evidence": {
+          "quote": "I shall drop compromising evidence on you"
+        }
+      },
+      "related_ids": []
+    },
+    {
+      "stage": "pass2",
+      "record_type": "relation",
+      "reason": "unknown_or_rejected_endpoint",
+      "raw_record": {
+        "local_id": "rel_email_contains_pictures_claim",
+        "source_ref": "evt_email_received",
+        "target_ref": "evt_pictures_claim",
+        "predicate_raw": "communicates",
+        "relation_family": "interaction",
+        "description": "The reported statement about pictures is presented as part of the received email.",
+        "certainty": "strongly_supported",
+        "evidence": [
+          {
+            "quote": "Said that pictures were taken of me ******** ******."
+          },
+          {
+            "quote": "This is the full email I received :"
+          }
+        ]
+      },
+      "related_ids": [
+        "evt_email_received",
+        "evt_pictures_claim"
+      ]
+    },
+    {
+      "stage": "pass2",
+      "record_type": "relation",
+      "reason": "unknown_or_rejected_endpoint",
+      "raw_record": {
+        "local_id": "rel_email_contains_login_claim",
+        "source_ref": "evt_email_received",
+        "target_ref": "evt_login_material_claim",
+        "predicate_raw": "contains claim",
+        "relation_family": "interaction",
+        "description": "The email contains the sender's claims about possessing logins and compromising material.",
+        "certainty": "explicit",
+        "evidence": [
+          {
+            "quote": "This is the full email I received :"
+          },
+          {
+            "quote": "Well I possess login to yours out box and social media service."
+          }
+        ]
+      },
+      "related_ids": [
+        "evt_email_received",
+        "evt_login_material_claim"
+      ]
+    },
+    {
+      "stage": "pass2",
+      "record_type": "relation",
+      "reason": "unknown_or_rejected_endpoint",
+      "raw_record": {
+        "local_id": "rel_threat_material",
+        "source_ref": "evt_login_material_claim",
+        "target_ref": "evt_threat_distribution",
+        "predicate_raw": "claimed material is threatened for distribution",
+        "relation_family": "interaction",
+        "description": "The threatened distribution concerns the material the sender claimed to possess.",
+        "certainty": "strongly_supported",
+        "evidence": [
+          {
+            "quote": "I have at my disposal viral and pictures"
+          },
+          {
+            "quote": "I going to send all this weirdo ammunition"
+          }
+        ]
+      },
+      "related_ids": [
+        "evt_login_material_claim",
+        "evt_threat_distribution"
+      ]
+    },
+    {
+      "stage": "refinement",
+      "record_type": "stage",
+      "reason": "refinement_transaction_rejected",
+      "raw_record": {
+        "failure_type": "EvidenceError",
+        "detail": "quote_not_found: 'Said that pictures were taken of me ******** ******.'"
+      },
+      "related_ids": []
+    }
+  ]
+}

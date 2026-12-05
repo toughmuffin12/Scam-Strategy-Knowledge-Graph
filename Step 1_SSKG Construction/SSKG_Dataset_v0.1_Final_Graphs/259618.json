@@ -1,0 +1,655 @@
+{
+  "report_id": "259618",
+  "narrative_sha256": "6a293484743bb104f3c68f2fce7ddb34135eaee4fc074a12c1e7d5b1ea7cce14",
+  "schema_version": "sskg_event_graph_v0.1",
+  "status": "partial",
+  "nodes": [
+    {
+      "node_id": "entity:902a6a8ef67c56b4a2168c41e6b71c34",
+      "node_class": "Entity",
+      "local_id": "ent1",
+      "label": "PEPSI COLA ONLINE PROMO",
+      "description": "The sender name shown in the email header.",
+      "entity_type_raw": "organization",
+      "canonical_type_id": "can:39b8a450f419676707627828",
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "From:  \t\"PEPSI COLA ONLINE PROMO\"",
+          "start_char": 78,
+          "end_char": 111,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent1",
+        "response_sha256": "146c292e7658322bd40022280fa6c91a492d1118557e167b2916e3a9b3121763",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:7137e507d8b15987a137d23be636f567",
+      "node_class": "Entity",
+      "local_id": "ent2",
+      "label": "Email recipient (narrator)",
+      "description": "The narrator, to whom the email was sent.",
+      "entity_type_raw": "person",
+      "canonical_type_id": "can:17607268da7cce488bb52adc",
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "Below is the email that was sent to me:",
+          "start_char": 0,
+          "end_char": 39,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent2",
+        "response_sha256": "146c292e7658322bd40022280fa6c91a492d1118557e167b2916e3a9b3121763",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:ce0d369ed0335edd91356dad1d674eb9",
+      "node_class": "Entity",
+      "local_id": "ent3",
+      "label": "Pastor Jonathan Ortiz",
+      "description": "A person listed in the email with an email address, in the context of the instruction to contact the assigned fiduciary agent.",
+      "entity_type_raw": "person",
+      "canonical_type_id": "can:17607268da7cce488bb52adc",
+      "claimed_identity": "Pastor",
+      "evidence": [
+        {
+          "quote": "Pastor Jonathan Ortiz    jjjortiz@yahoo.com",
+          "start_char": 605,
+          "end_char": 648,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent3",
+        "response_sha256": "146c292e7658322bd40022280fa6c91a492d1118557e167b2916e3a9b3121763",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:f3a4ed9009045f18b8ce0090c4c3476d",
+      "node_class": "Entity",
+      "local_id": "ent4",
+      "label": "Anita Williams",
+      "description": "A person named at the end of the email and labeled “ANNOUNCER”; the narrative does not establish that she signed or sent the email.",
+      "entity_type_raw": "person",
+      "canonical_type_id": "can:17607268da7cce488bb52adc",
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "Anita Williams\nANNOUNCER",
+          "start_char": 649,
+          "end_char": 673,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "refinement",
+        "source_local_id": "0",
+        "response_sha256": null,
+        "response_attempt": null
+      }
+    },
+    {
+      "node_id": "event:333aedb74ea657f0861cd84beb54bd9d",
+      "node_class": "Event",
+      "local_id": "evt1",
+      "label": "Email sent to the narrator",
+      "description": "An email with the subject “WINNING TICKET NUMBERS !!!” was sent to the narrator. Its header gives a date and time, and its body contains a sweepstakes claim and an instruction to contact an agent.",
+      "event_type_raw": "email",
+      "canonical_type_id": "can:6a9c9d58573bf2af7729061e",
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent2",
+        "source_entity_id": "entity:7137e507d8b15987a137d23be636f567"
+      },
+      "polarity": "positive",
+      "speech_act": "email",
+      "speaker_local_id": "ent1",
+      "speaker_id": "entity:902a6a8ef67c56b4a2168c41e6b71c34",
+      "temporal_mentions": [
+        {
+          "quote": "Sun, September 9, 2018 3:49 am",
+          "start_char": 120,
+          "end_char": 150,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "Below is the email that was sent to me:",
+          "start_char": 0,
+          "end_char": 39,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "Subject:  \tWINNING TICKET NUMBERS !!!",
+          "start_char": 40,
+          "end_char": 77,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "Sun, September 9, 2018 3:49 am",
+          "start_char": 120,
+          "end_char": 150,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt1",
+        "response_sha256": "146c292e7658322bd40022280fa6c91a492d1118557e167b2916e3a9b3121763",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:acdeb75c35f756f481d10882135aad81",
+      "node_class": "Event",
+      "local_id": "evt2",
+      "label": "Claim that the recipient won a sweepstakes prize",
+      "description": "The email claims that the recipient was selected among the lucky winners of an ongoing Pepsi Cola online sweepstakes and won an award of $500,000.",
+      "event_type_raw": "sweepstakes_win",
+      "canonical_type_id": "can:8108c4eb3304b7812fb7a871",
+      "event_kind": "proposition",
+      "realization_status": "unknown",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "alleged",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:902a6a8ef67c56b4a2168c41e6b71c34"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "You have won in the ongoing Pepsi Cola random online sweepstakes, you were selected among the lucky winners to receive the award sum of $500,000.00 (Five Hundred Thousand United State Dollars)",
+          "start_char": 332,
+          "end_char": 524,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt2",
+        "response_sha256": "146c292e7658322bd40022280fa6c91a492d1118557e167b2916e3a9b3121763",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:a8c8a0f84df25a23ba12d7691cc1f8ca",
+      "node_class": "Event",
+      "local_id": "evt3",
+      "label": "Instruction to contact the assigned fiduciary agent",
+      "description": "The email instructs the recipient to contact the assigned fiduciary agent by email to obtain more information about the winnings.",
+      "event_type_raw": "instruction",
+      "canonical_type_id": "can:2515a7867cde73360b25e381",
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:902a6a8ef67c56b4a2168c41e6b71c34"
+      },
+      "polarity": "positive",
+      "speech_act": "instruction",
+      "speaker_local_id": "ent1",
+      "speaker_id": "entity:902a6a8ef67c56b4a2168c41e6b71c34",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "Contact your assigned fiduciary agent via email for more info on your winnings.",
+          "start_char": 525,
+          "end_char": 604,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt3",
+        "response_sha256": "146c292e7658322bd40022280fa6c91a492d1118557e167b2916e3a9b3121763",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:48c734ce821252ada130ebf241f01fd0",
+      "node_class": "Event",
+      "local_id": "evt4",
+      "label": "Requested contact with the fiduciary agent",
+      "description": "The recipient is asked to contact the assigned fiduciary agent by email. The narrative does not say that the recipient did so.",
+      "event_type_raw": "contact",
+      "canonical_type_id": "can:519bc0bcad0d8b21004a5d9f",
+      "event_kind": "occurrence",
+      "realization_status": "not_performed",
+      "modality": "requested",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:902a6a8ef67c56b4a2168c41e6b71c34"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "Contact your assigned fiduciary agent via email for more info on your winnings.",
+          "start_char": 525,
+          "end_char": 604,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt4",
+        "response_sha256": "146c292e7658322bd40022280fa6c91a492d1118557e167b2916e3a9b3121763",
+        "response_attempt": 1
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "edge:cc35fee42ccb5ed3b729900edce11be5",
+      "source_id": "event:333aedb74ea657f0861cd84beb54bd9d",
+      "target_id": "entity:902a6a8ef67c56b4a2168c41e6b71c34",
+      "relation_family": "semantic_role",
+      "predicate_raw": "sender",
+      "canonical_predicate_id": "can:b3004cf81da87c8cecb1af20",
+      "temporal_kind": null,
+      "description": "Role 'sender' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "From:  \t\"PEPSI COLA ONLINE PROMO\"",
+          "start_char": 78,
+          "end_char": 111,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt1:1",
+        "response_sha256": "146c292e7658322bd40022280fa6c91a492d1118557e167b2916e3a9b3121763",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:eaa5149860e1578c8b77e035ef52e422",
+      "source_id": "event:333aedb74ea657f0861cd84beb54bd9d",
+      "target_id": "entity:7137e507d8b15987a137d23be636f567",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": "can:766a8edd04ff79d35a8d0334",
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Below is the email that was sent to me:",
+          "start_char": 0,
+          "end_char": 39,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt1:2",
+        "response_sha256": "146c292e7658322bd40022280fa6c91a492d1118557e167b2916e3a9b3121763",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:6bfd78833c4d5413bbbac94b5e94a759",
+      "source_id": "event:333aedb74ea657f0861cd84beb54bd9d",
+      "target_id": "entity:902a6a8ef67c56b4a2168c41e6b71c34",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Below is the email that was sent to me:",
+          "start_char": 0,
+          "end_char": 39,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt1:speaker_ref",
+        "response_sha256": "146c292e7658322bd40022280fa6c91a492d1118557e167b2916e3a9b3121763",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:e768ab929d36550c8162708629d83ddf",
+      "source_id": "event:acdeb75c35f756f481d10882135aad81",
+      "target_id": "entity:7137e507d8b15987a137d23be636f567",
+      "relation_family": "semantic_role",
+      "predicate_raw": "claimed_winner",
+      "canonical_predicate_id": "can:82643917d0ed9ffcde1ca280",
+      "temporal_kind": null,
+      "description": "Role 'claimed_winner' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "you were selected among the lucky winners to receive the award sum of $500,000.00",
+          "start_char": 398,
+          "end_char": 479,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt2:1",
+        "response_sha256": "146c292e7658322bd40022280fa6c91a492d1118557e167b2916e3a9b3121763",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:e03d56d460ef563a874e8f7e936bcab1",
+      "source_id": "event:a8c8a0f84df25a23ba12d7691cc1f8ca",
+      "target_id": "entity:7137e507d8b15987a137d23be636f567",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": "can:766a8edd04ff79d35a8d0334",
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Contact your assigned fiduciary agent via email for more info on your winnings.",
+          "start_char": 525,
+          "end_char": 604,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt3:1",
+        "response_sha256": "146c292e7658322bd40022280fa6c91a492d1118557e167b2916e3a9b3121763",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:9c3953a92b195c14bc21c8e2049f82f5",
+      "source_id": "event:a8c8a0f84df25a23ba12d7691cc1f8ca",
+      "target_id": "entity:ce0d369ed0335edd91356dad1d674eb9",
+      "relation_family": "semantic_role",
+      "predicate_raw": "assigned_fiduciary_agent",
+      "canonical_predicate_id": "can:53c0f1c01f2caad0ba5a792e",
+      "temporal_kind": null,
+      "description": "The name and email address listed immediately after the instruction are strongly supported as the contact details for the assigned fiduciary agent.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "Contact your assigned fiduciary agent via email for more info on your winnings.\nPastor Jonathan Ortiz    jjjortiz@yahoo.com",
+          "start_char": 525,
+          "end_char": 648,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "refinement",
+        "source_local_id": "2",
+        "response_sha256": null,
+        "response_attempt": null
+      }
+    },
+    {
+      "edge_id": "edge:f5ef0aa7efa459ed9fac4f7a33fcd021",
+      "source_id": "event:a8c8a0f84df25a23ba12d7691cc1f8ca",
+      "target_id": "entity:902a6a8ef67c56b4a2168c41e6b71c34",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Contact your assigned fiduciary agent via email for more info on your winnings.",
+          "start_char": 525,
+          "end_char": 604,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt3:speaker_ref",
+        "response_sha256": "146c292e7658322bd40022280fa6c91a492d1118557e167b2916e3a9b3121763",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:de1dd67243865ba0bcf52156d6a021ad",
+      "source_id": "event:48c734ce821252ada130ebf241f01fd0",
+      "target_id": "entity:7137e507d8b15987a137d23be636f567",
+      "relation_family": "semantic_role",
+      "predicate_raw": "actor",
+      "canonical_predicate_id": "can:841ee2b8eb36f459e8160bce",
+      "temporal_kind": null,
+      "description": "Role 'actor' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Contact your assigned fiduciary agent via email for more info on your winnings.",
+          "start_char": 525,
+          "end_char": 604,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt4:1",
+        "response_sha256": "146c292e7658322bd40022280fa6c91a492d1118557e167b2916e3a9b3121763",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:926f71c76c1f5eadb6b866a7d6654c1e",
+      "source_id": "event:48c734ce821252ada130ebf241f01fd0",
+      "target_id": "entity:ce0d369ed0335edd91356dad1d674eb9",
+      "relation_family": "semantic_role",
+      "predicate_raw": "contact_target",
+      "canonical_predicate_id": "can:19e89b158825a377d53f4b46",
+      "temporal_kind": null,
+      "description": "The name and email address listed immediately after the instruction are strongly supported as the intended contact target.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "Contact your assigned fiduciary agent via email for more info on your winnings.\nPastor Jonathan Ortiz    jjjortiz@yahoo.com",
+          "start_char": 525,
+          "end_char": 648,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "refinement",
+        "source_local_id": "3",
+        "response_sha256": null,
+        "response_attempt": null
+      }
+    },
+    {
+      "edge_id": "edge:af4128e6f9dd55e39cf7029ad5d964ce",
+      "source_id": "event:333aedb74ea657f0861cd84beb54bd9d",
+      "target_id": "event:acdeb75c35f756f481d10882135aad81",
+      "relation_family": "interaction",
+      "predicate_raw": "communicates the claim that the recipient won",
+      "canonical_predicate_id": "can:497c7972ec61c99784bbed39",
+      "temporal_kind": null,
+      "description": "The email conveys the sweepstakes-winning claim.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Congratulations ! You have won in the ongoing Pepsi Cola random online sweepstakes, you were selected among the lucky winners to receive the award sum of $500,000.00",
+          "start_char": 314,
+          "end_char": 479,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel1",
+        "response_sha256": "146c292e7658322bd40022280fa6c91a492d1118557e167b2916e3a9b3121763",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:c8fc29e9f6735cc897f3b5a14ee89a86",
+      "source_id": "event:333aedb74ea657f0861cd84beb54bd9d",
+      "target_id": "event:a8c8a0f84df25a23ba12d7691cc1f8ca",
+      "relation_family": "interaction",
+      "predicate_raw": "contains instruction",
+      "canonical_predicate_id": "can:97d0d888797f216feb74bae5",
+      "temporal_kind": null,
+      "description": "The email contains an instruction to contact the assigned fiduciary agent.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Contact your assigned fiduciary agent via email for more info on your winnings.",
+          "start_char": 525,
+          "end_char": 604,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel2",
+        "response_sha256": "146c292e7658322bd40022280fa6c91a492d1118557e167b2916e3a9b3121763",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:b3dd49b93ae258199e8d570e86a9a632",
+      "source_id": "event:a8c8a0f84df25a23ba12d7691cc1f8ca",
+      "target_id": "event:48c734ce821252ada130ebf241f01fd0",
+      "relation_family": "interaction",
+      "predicate_raw": "requests",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The instruction requests that the recipient contact the fiduciary agent; it does not establish that the contact occurred.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Contact your assigned fiduciary agent via email for more info on your winnings.",
+          "start_char": 525,
+          "end_char": 604,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel3",
+        "response_sha256": "146c292e7658322bd40022280fa6c91a492d1118557e167b2916e3a9b3121763",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:87e62084673f57d5aa3e9f1df8f6a5d1",
+      "source_id": "event:48c734ce821252ada130ebf241f01fd0",
+      "target_id": "event:acdeb75c35f756f481d10882135aad81",
+      "relation_family": "interaction",
+      "predicate_raw": "seeks more information about",
+      "canonical_predicate_id": "can:0b1242781b4d7cdd38518b62",
+      "temporal_kind": null,
+      "description": "The requested contact is for obtaining more information about the claimed winnings.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "for more info on your winnings",
+          "start_char": 573,
+          "end_char": 603,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "refinement",
+        "source_local_id": "4",
+        "response_sha256": null,
+        "response_attempt": null
+      }
+    }
+  ],
+  "unresolved": [
+    {
+      "stage": "pass2",
+      "record_type": "relation",
+      "reason": "relation_family_endpoint_classes",
+      "raw_record": {
+        "local_id": "rel4",
+        "source_ref": "evt4",
+        "target_ref": "evt2",
+        "predicate_raw": "seeks more information about",
+        "relation_family": "semantic_role",
+        "description": "The requested contact is for the purpose of getting more information about the claimed winnings.",
+        "certainty": "explicit",
+        "evidence": [
+          {
+            "quote": "for more info on your winnings"
+          }
+        ]
+      },
+      "related_ids": [
+        "evt4",
+        "evt2"
+      ]
+    }
+  ]
+}

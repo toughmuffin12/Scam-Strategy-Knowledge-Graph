@@ -1,0 +1,2527 @@
+{
+  "report_id": "288212",
+  "narrative_sha256": "f3a5ec37a1f6ec3a597546f81530c8dff80685041ed72d3de98f0fa98ded4398",
+  "schema_version": "sskg_event_graph_v0.1",
+  "status": "partial",
+  "nodes": [
+    {
+      "node_id": "entity:e4703929be4a54ab82a4253c645175f1",
+      "node_class": "Entity",
+      "local_id": "p1",
+      "label": "Narrator",
+      "description": "The person who received and returned the calls and recounts the incident.",
+      "entity_type_raw": "person",
+      "canonical_type_id": "can:17607268da7cce488bb52adc",
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "This number called me at work",
+          "start_char": 0,
+          "end_char": 29,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "p1",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:98e3f1dcf059521c845182191ab60b6c",
+      "node_class": "Entity",
+      "local_id": "p2",
+      "label": "Caller",
+      "description": "The unidentified person who called the narrator, left a voicemail, and spoke during the returned call.",
+      "entity_type_raw": "person",
+      "canonical_type_id": "can:17607268da7cce488bb52adc",
+      "claimed_identity": "CRA (Canada Revenue Agency)",
+      "evidence": [
+        {
+          "quote": "This number called me at work claiming to be CRA (Canada Revenue Agency)",
+          "start_char": 0,
+          "end_char": 72,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "p2",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:d0c0e39882d053c7b5aaac13603f7556",
+      "node_class": "Entity",
+      "local_id": "p3",
+      "label": "CRA (Canada Revenue Agency)",
+      "description": "The government agency the caller claimed to represent; the narrative does not establish that the caller actually represented it.",
+      "entity_type_raw": "organization",
+      "canonical_type_id": "can:39b8a450f419676707627828",
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "claiming to be CRA (Canada Revenue Agency)",
+          "start_char": 30,
+          "end_char": 72,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "p3",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:a2918e47b89952a0bd4c716e46545ba1",
+      "node_class": "Event",
+      "local_id": "e1",
+      "label": "Caller phones narrator at work",
+      "description": "The caller called the narrator at work.",
+      "event_type_raw": "incoming_phone_call",
+      "canonical_type_id": "can:86a7b2a8220fb5fee6bb0e72",
+      "event_kind": "occurrence",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "p1",
+        "source_entity_id": "entity:e4703929be4a54ab82a4253c645175f1"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [
+        {
+          "quote": "at work",
+          "start_char": 22,
+          "end_char": 29,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "This number called me at work",
+          "start_char": 0,
+          "end_char": 29,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e1",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:d25243a086865b489217f688dd798149",
+      "node_class": "Event",
+      "local_id": "e2",
+      "label": "Caller claims to be CRA",
+      "description": "During the initial call, the caller claimed to be the Canada Revenue Agency.",
+      "event_type_raw": "claim_identity",
+      "canonical_type_id": "can:301dc1b022c5a67873df1959",
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "p1",
+        "source_entity_id": "entity:e4703929be4a54ab82a4253c645175f1"
+      },
+      "polarity": "positive",
+      "speech_act": "claim",
+      "speaker_local_id": "p2",
+      "speaker_id": "entity:98e3f1dcf059521c845182191ab60b6c",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "This number called me at work claiming to be CRA (Canada Revenue Agency)",
+          "start_char": 0,
+          "end_char": 72,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e2",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:73196a38acfc5ccc8f73051f7b9bddcb",
+      "node_class": "Event",
+      "local_id": "e3",
+      "label": "Narrator cannot answer initial call",
+      "description": "The narrator could not answer the incoming call.",
+      "event_type_raw": "not_answer_call",
+      "canonical_type_id": "can:a7b045c40721b6f3237cef80",
+      "event_kind": "occurrence",
+      "realization_status": "not_performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "p1",
+        "source_entity_id": "entity:e4703929be4a54ab82a4253c645175f1"
+      },
+      "polarity": "negative",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "I couldn’t answer",
+          "start_char": 77,
+          "end_char": 94,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e3",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:0f1107c15f7b57439cebdfd5d4c8ec39",
+      "node_class": "Event",
+      "local_id": "e4",
+      "label": "Caller leaves voicemail",
+      "description": "After the narrator could not answer, the caller left a voicemail.",
+      "event_type_raw": "voicemail",
+      "canonical_type_id": "can:e35e16d28bc6f7a481349d54",
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "p1",
+        "source_entity_id": "entity:e4703929be4a54ab82a4253c645175f1"
+      },
+      "polarity": "positive",
+      "speech_act": "voicemail",
+      "speaker_local_id": "p2",
+      "speaker_id": "entity:98e3f1dcf059521c845182191ab60b6c",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "but they left a voicemail",
+          "start_char": 95,
+          "end_char": 120,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e4",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:4015229ba7e25216947efe7bcdb67432",
+      "node_class": "Event",
+      "local_id": "e5",
+      "label": "Voicemail tells narrator to call back",
+      "description": "The voicemail communicated a request for the narrator to call the caller back.",
+      "event_type_raw": "request_callback",
+      "canonical_type_id": "can:5d23aa9bf00b230ac9f515be",
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "p1",
+        "source_entity_id": "entity:e4703929be4a54ab82a4253c645175f1"
+      },
+      "polarity": "positive",
+      "speech_act": "request",
+      "speaker_local_id": "p2",
+      "speaker_id": "entity:98e3f1dcf059521c845182191ab60b6c",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "they left a voicemail telling me to call them back",
+          "start_char": 99,
+          "end_char": 149,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e5",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:a445877895635cc9b5aac92742cf9fea",
+      "node_class": "Event",
+      "local_id": "e6",
+      "label": "Narrator returns the call while driving home",
+      "description": "The narrator called the caller back while driving home from work, using the car system.",
+      "event_type_raw": "callback",
+      "canonical_type_id": "can:ac1bf0be2ca6ddb876d4cfc6",
+      "event_kind": "occurrence",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "p1",
+        "source_entity_id": "entity:e4703929be4a54ab82a4253c645175f1"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [
+        {
+          "quote": "On my drive home from work",
+          "start_char": 151,
+          "end_char": 177,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "On my drive home from work I gave them a call where through my car system.",
+          "start_char": 151,
+          "end_char": 225,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e6",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:f0276d2096d85f4cb0a742fd01bbd59d",
+      "node_class": "Event",
+      "local_id": "e7",
+      "label": "Caller asks narrator's name",
+      "description": "During the returned call, the caller asked the narrator for their name.",
+      "event_type_raw": "ask_name",
+      "canonical_type_id": "can:dd2e4cb6bccb2d58eb9cf022",
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "p1",
+        "source_entity_id": "entity:e4703929be4a54ab82a4253c645175f1"
+      },
+      "polarity": "positive",
+      "speech_act": "question",
+      "speaker_local_id": "p2",
+      "speaker_id": "entity:98e3f1dcf059521c845182191ab60b6c",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "He asked for my name",
+          "start_char": 226,
+          "end_char": 246,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e7",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:1db69813cb0a5abcb4039c398085796b",
+      "node_class": "Event",
+      "local_id": "e8",
+      "label": "Caller says narrator owes money and has to appear in court",
+      "description": "The caller told the narrator that they owed money or something and had to appear in court; the narrator signals uncertainty about the exact content.",
+      "event_type_raw": "claim_debt_and_court",
+      "canonical_type_id": "can:19f8816614dad320c7f957db",
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "uncertain",
+        "source_entity_local_id": "p1",
+        "source_entity_id": "entity:e4703929be4a54ab82a4253c645175f1"
+      },
+      "polarity": "positive",
+      "speech_act": "claim",
+      "speaker_local_id": "p2",
+      "speaker_id": "entity:98e3f1dcf059521c845182191ab60b6c",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "then told me things like I owe money or something so I have to appear in court",
+          "start_char": 247,
+          "end_char": 325,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e8",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:bf9e4338bed15b8f9c285493dde7d79e",
+      "node_class": "Event",
+      "local_id": "e9",
+      "label": "Caller asks whether narrator has a lawyer",
+      "description": "The caller asked the narrator whether they had a lawyer.",
+      "event_type_raw": "ask_about_lawyer",
+      "canonical_type_id": "can:b802e43d49d357a414a4ca80",
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "p1",
+        "source_entity_id": "entity:e4703929be4a54ab82a4253c645175f1"
+      },
+      "polarity": "positive",
+      "speech_act": "question",
+      "speaker_local_id": "p2",
+      "speaker_id": "entity:98e3f1dcf059521c845182191ab60b6c",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "“Do you have a lawyer?”",
+          "start_char": 327,
+          "end_char": 350,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e9",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:321504fe83b15745bc6c9111519b5c91",
+      "node_class": "Event",
+      "local_id": "e10",
+      "label": "Narrator says they have no lawyer",
+      "description": "The narrator answered the caller's question by saying no.",
+      "event_type_raw": "answer_lawyer_question",
+      "canonical_type_id": "can:307ef33bf6e8c9bc248dcf90",
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "p1",
+        "source_entity_id": "entity:e4703929be4a54ab82a4253c645175f1"
+      },
+      "polarity": "positive",
+      "speech_act": "answer",
+      "speaker_local_id": "p1",
+      "speaker_id": "entity:e4703929be4a54ab82a4253c645175f1",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "I was like, ummmm NO!",
+          "start_char": 352,
+          "end_char": 373,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e10",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:40a94a05e2da59439fb28e62fc43b5ab",
+      "node_class": "Event",
+      "local_id": "e11",
+      "label": "Narrator asks what the caller is talking about",
+      "description": "The narrator reacted to the caller's statements by asking what the caller was talking about.",
+      "event_type_raw": "challenge_and_question",
+      "canonical_type_id": null,
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "p1",
+        "source_entity_id": "entity:e4703929be4a54ab82a4253c645175f1"
+      },
+      "polarity": "positive",
+      "speech_act": "question",
+      "speaker_local_id": "p1",
+      "speaker_id": "entity:e4703929be4a54ab82a4253c645175f1",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "What are you talking about?",
+          "start_char": 374,
+          "end_char": 401,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e11",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:78076a9baa675d63a0e0ffda0198ef42",
+      "node_class": "Event",
+      "local_id": "e12",
+      "label": "Caller says narrator has an arrest warrant",
+      "description": "The caller asked whether the narrator did not know and said there was a warrant out for the narrator's arrest.",
+      "event_type_raw": "claim_warrant",
+      "canonical_type_id": "can:fafb63ad8d691b2d8f4139eb",
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "p1",
+        "source_entity_id": "entity:e4703929be4a54ab82a4253c645175f1"
+      },
+      "polarity": "positive",
+      "speech_act": "claim",
+      "speaker_local_id": "p2",
+      "speaker_id": "entity:98e3f1dcf059521c845182191ab60b6c",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "“you didn’t know about this? You have a warrant out for your arrest!”",
+          "start_char": 419,
+          "end_char": 488,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e12",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:682fc3e094b85b6e9b24159e4f5bb969",
+      "node_class": "Event",
+      "local_id": "e13",
+      "label": "Narrator becomes worried",
+      "description": "The narrator reports being worried after the caller's warrant statement.",
+      "event_type_raw": "worry",
+      "canonical_type_id": "can:b89991b1e5b212d1e5756682",
+      "event_kind": "state",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "p1",
+        "source_entity_id": "entity:e4703929be4a54ab82a4253c645175f1"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "To that I was worried",
+          "start_char": 489,
+          "end_char": 510,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e13",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:b506df389ca35d9bb1b5f2ab4ffdc8ae",
+      "node_class": "Event",
+      "local_id": "e14",
+      "label": "Narrator repeats “What?”",
+      "description": "The narrator repeated “What?” while reacting to the caller's warrant statement.",
+      "event_type_raw": "repeat_question",
+      "canonical_type_id": null,
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "p1",
+        "source_entity_id": "entity:e4703929be4a54ab82a4253c645175f1"
+      },
+      "polarity": "positive",
+      "speech_act": "question",
+      "speaker_local_id": "p1",
+      "speaker_id": "entity:e4703929be4a54ab82a4253c645175f1",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "I repeated “What?” Again while kinda freaking out.",
+          "start_char": 575,
+          "end_char": 625,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e14",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:2b0909d6b8b35f8d8352838da45e215e",
+      "node_class": "Event",
+      "local_id": "e15",
+      "label": "Caller asks whether narrator is listening or deaf",
+      "description": "The caller responded by asking whether the narrator was listening and whether they were deaf.",
+      "event_type_raw": "rebuke_and_insult",
+      "canonical_type_id": "can:ce89681c7d1c8ec9fc63e443",
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "p1",
+        "source_entity_id": "entity:e4703929be4a54ab82a4253c645175f1"
+      },
+      "polarity": "positive",
+      "speech_act": "rebuke",
+      "speaker_local_id": "p2",
+      "speaker_id": "entity:98e3f1dcf059521c845182191ab60b6c",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "To that he replied “what? Are you not listening - are you deaf?”",
+          "start_char": 626,
+          "end_char": 690,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e15",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:bc16d3ce233655d99a8a2f55bc3b71c5",
+      "node_class": "Event",
+      "local_id": "e16",
+      "label": "Narrator says the warrant statement was rude",
+      "description": "The narrator told the caller that saying they had an arrest warrant was rude to someone who was freaking out.",
+      "event_type_raw": "object_to_rudeness",
+      "canonical_type_id": "can:34882327c7e8844381aa6ffe",
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "p1",
+        "source_entity_id": "entity:e4703929be4a54ab82a4253c645175f1"
+      },
+      "polarity": "positive",
+      "speech_act": "criticism",
+      "speaker_local_id": "p1",
+      "speaker_id": "entity:e4703929be4a54ab82a4253c645175f1",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "if you’re trying to tell me I have a WARRENT for my arrest, that’s very rude to say to someone freaking out",
+          "start_char": 719,
+          "end_char": 826,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e16",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:f2ba964aa1fd5780bb32cc7c32afe445",
+      "node_class": "Event",
+      "local_id": "e17",
+      "label": "Caller hangs up",
+      "description": "The caller ended the phone call after the narrator's response.",
+      "event_type_raw": "hang_up",
+      "canonical_type_id": "can:6a47c73a01de1be8308fbf83",
+      "event_kind": "occurrence",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "p1",
+        "source_entity_id": "entity:e4703929be4a54ab82a4253c645175f1"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "annnnd he hung up on me",
+          "start_char": 828,
+          "end_char": 851,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e17",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:45813092fb265d27bda8429e491daa8d",
+      "node_class": "Event",
+      "local_id": "e18",
+      "label": "Narrator assumes caller was going to try to get money",
+      "description": "The narrator says they assume the caller was going to try to get money from them; this is the narrator's inference, not an established action or intent.",
+      "event_type_raw": "belief_about_intended_money_extraction",
+      "canonical_type_id": "can:b44ab910b0f963fc5a5f60c1",
+      "event_kind": "proposition",
+      "realization_status": "unknown",
+      "modality": "intended",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "believed",
+        "source_entity_local_id": "p1",
+        "source_entity_id": "entity:e4703929be4a54ab82a4253c645175f1"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "so I assume they were going to try to get money out of me",
+          "start_char": 904,
+          "end_char": 961,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e18",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "edge:c2b66d1163485c489d13c50d14aae5f6",
+      "source_id": "event:a2918e47b89952a0bd4c716e46545ba1",
+      "target_id": "entity:98e3f1dcf059521c845182191ab60b6c",
+      "relation_family": "semantic_role",
+      "predicate_raw": "caller",
+      "canonical_predicate_id": "can:209820c655cb507487dc64bd",
+      "temporal_kind": null,
+      "description": "Role 'caller' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "This number called me at work",
+          "start_char": 0,
+          "end_char": 29,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e1:1",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:0a8ec22a22385c529a2554e7d930e884",
+      "source_id": "event:a2918e47b89952a0bd4c716e46545ba1",
+      "target_id": "entity:e4703929be4a54ab82a4253c645175f1",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": "can:766a8edd04ff79d35a8d0334",
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "called me at work",
+          "start_char": 12,
+          "end_char": 29,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e1:2",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:672ea52f73c75a4da0181b615d85ed94",
+      "source_id": "event:d25243a086865b489217f688dd798149",
+      "target_id": "entity:98e3f1dcf059521c845182191ab60b6c",
+      "relation_family": "semantic_role",
+      "predicate_raw": "claimant",
+      "canonical_predicate_id": "can:38edb27c892ba039335f1aeb",
+      "temporal_kind": null,
+      "description": "Role 'claimant' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "claiming to be CRA (Canada Revenue Agency)",
+          "start_char": 30,
+          "end_char": 72,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e2:1",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:5a4334ef563c5a8185f428c31e81c7e4",
+      "source_id": "event:d25243a086865b489217f688dd798149",
+      "target_id": "entity:d0c0e39882d053c7b5aaac13603f7556",
+      "relation_family": "semantic_role",
+      "predicate_raw": "claimed_identity",
+      "canonical_predicate_id": "can:c8d96e07e6c43cc19f0ac6a7",
+      "temporal_kind": null,
+      "description": "Role 'claimed_identity' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "claiming to be CRA (Canada Revenue Agency)",
+          "start_char": 30,
+          "end_char": 72,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e2:2",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:5e9fb8e71ece5a308212d61a4929c818",
+      "source_id": "event:d25243a086865b489217f688dd798149",
+      "target_id": "entity:98e3f1dcf059521c845182191ab60b6c",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "This number called me at work claiming to be CRA (Canada Revenue Agency)",
+          "start_char": 0,
+          "end_char": 72,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e2:speaker_ref",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:9d86058a81e5526aac0e9167cdb6eca3",
+      "source_id": "event:73196a38acfc5ccc8f73051f7b9bddcb",
+      "target_id": "entity:e4703929be4a54ab82a4253c645175f1",
+      "relation_family": "semantic_role",
+      "predicate_raw": "person_unable_to_answer",
+      "canonical_predicate_id": "can:3af0f0e55054e697cc7bd593",
+      "temporal_kind": null,
+      "description": "Role 'person_unable_to_answer' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I couldn’t answer",
+          "start_char": 77,
+          "end_char": 94,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e3:1",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:eea77edd64ed56b2853b0a045671044f",
+      "source_id": "event:0f1107c15f7b57439cebdfd5d4c8ec39",
+      "target_id": "entity:98e3f1dcf059521c845182191ab60b6c",
+      "relation_family": "semantic_role",
+      "predicate_raw": "caller",
+      "canonical_predicate_id": "can:209820c655cb507487dc64bd",
+      "temporal_kind": null,
+      "description": "Role 'caller' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "they left a voicemail",
+          "start_char": 99,
+          "end_char": 120,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e4:1",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:b86b71ce8fbb53a8b93c7c29b7e18c37",
+      "source_id": "event:0f1107c15f7b57439cebdfd5d4c8ec39",
+      "target_id": "entity:e4703929be4a54ab82a4253c645175f1",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": "can:766a8edd04ff79d35a8d0334",
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "they left a voicemail",
+          "start_char": 99,
+          "end_char": 120,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e4:2",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:8326681e44c955d99c632e90ac6dc710",
+      "source_id": "event:0f1107c15f7b57439cebdfd5d4c8ec39",
+      "target_id": "entity:98e3f1dcf059521c845182191ab60b6c",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "but they left a voicemail",
+          "start_char": 95,
+          "end_char": 120,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e4:speaker_ref",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:3fdd252df5345534b7f7f8764931d268",
+      "source_id": "event:4015229ba7e25216947efe7bcdb67432",
+      "target_id": "entity:98e3f1dcf059521c845182191ab60b6c",
+      "relation_family": "semantic_role",
+      "predicate_raw": "requester",
+      "canonical_predicate_id": "can:6a8fda6888ec8013802372e0",
+      "temporal_kind": null,
+      "description": "Role 'requester' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "telling me to call them back",
+          "start_char": 121,
+          "end_char": 149,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e5:1",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:da160d4a0e495566abe0f23e3fa4aa61",
+      "source_id": "event:4015229ba7e25216947efe7bcdb67432",
+      "target_id": "entity:e4703929be4a54ab82a4253c645175f1",
+      "relation_family": "semantic_role",
+      "predicate_raw": "requested_recipient",
+      "canonical_predicate_id": "can:a1cde5ef72c2991d4545eee3",
+      "temporal_kind": null,
+      "description": "Role 'requested_recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "telling me to call them back",
+          "start_char": 121,
+          "end_char": 149,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e5:2",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:9c5df0458570540c81cc06731e416ca8",
+      "source_id": "event:4015229ba7e25216947efe7bcdb67432",
+      "target_id": "entity:98e3f1dcf059521c845182191ab60b6c",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "they left a voicemail telling me to call them back",
+          "start_char": 99,
+          "end_char": 149,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e5:speaker_ref",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:410f0258f1c4588bb617e01d6d9bd2be",
+      "source_id": "event:a445877895635cc9b5aac92742cf9fea",
+      "target_id": "entity:e4703929be4a54ab82a4253c645175f1",
+      "relation_family": "semantic_role",
+      "predicate_raw": "caller",
+      "canonical_predicate_id": "can:209820c655cb507487dc64bd",
+      "temporal_kind": null,
+      "description": "Role 'caller' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I gave them a call",
+          "start_char": 178,
+          "end_char": 196,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e6:1",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:8f1a11333fd95638ae57aae55c00d720",
+      "source_id": "event:a445877895635cc9b5aac92742cf9fea",
+      "target_id": "entity:98e3f1dcf059521c845182191ab60b6c",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": "can:766a8edd04ff79d35a8d0334",
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I gave them a call",
+          "start_char": 178,
+          "end_char": 196,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e6:2",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:665380f50bd75fdc9c3d6eaa0870e209",
+      "source_id": "event:f0276d2096d85f4cb0a742fd01bbd59d",
+      "target_id": "entity:98e3f1dcf059521c845182191ab60b6c",
+      "relation_family": "semantic_role",
+      "predicate_raw": "questioner",
+      "canonical_predicate_id": "can:af4b98e34eb868fce4293f0e",
+      "temporal_kind": null,
+      "description": "Role 'questioner' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "He asked for my name",
+          "start_char": 226,
+          "end_char": 246,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e7:1",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:817dc3103c1f51be8a3f3c886f288f5b",
+      "source_id": "event:f0276d2096d85f4cb0a742fd01bbd59d",
+      "target_id": "entity:e4703929be4a54ab82a4253c645175f1",
+      "relation_family": "semantic_role",
+      "predicate_raw": "person_asked",
+      "canonical_predicate_id": "can:b99aa873ac6444d00767caf2",
+      "temporal_kind": null,
+      "description": "Role 'person_asked' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "He asked for my name",
+          "start_char": 226,
+          "end_char": 246,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e7:2",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:170aa7c12b615ec5bb764990dde465e9",
+      "source_id": "event:f0276d2096d85f4cb0a742fd01bbd59d",
+      "target_id": "entity:98e3f1dcf059521c845182191ab60b6c",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "He asked for my name",
+          "start_char": 226,
+          "end_char": 246,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e7:speaker_ref",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:6720ad1664cd5ba6b4ced087513873ee",
+      "source_id": "event:1db69813cb0a5abcb4039c398085796b",
+      "target_id": "entity:98e3f1dcf059521c845182191ab60b6c",
+      "relation_family": "semantic_role",
+      "predicate_raw": "claimant",
+      "canonical_predicate_id": "can:38edb27c892ba039335f1aeb",
+      "temporal_kind": null,
+      "description": "Role 'claimant' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "then told me things like I owe money or something",
+          "start_char": 247,
+          "end_char": 296,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e8:1",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:fc9f0c2dda4f59eeac6358efc0790744",
+      "source_id": "event:1db69813cb0a5abcb4039c398085796b",
+      "target_id": "entity:e4703929be4a54ab82a4253c645175f1",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": "can:766a8edd04ff79d35a8d0334",
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "then told me things like I owe money or something",
+          "start_char": 247,
+          "end_char": 296,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e8:2",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:2d1b3a556159583e96ef0912e23f713b",
+      "source_id": "event:1db69813cb0a5abcb4039c398085796b",
+      "target_id": "entity:98e3f1dcf059521c845182191ab60b6c",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "then told me things like I owe money or something so I have to appear in court",
+          "start_char": 247,
+          "end_char": 325,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e8:speaker_ref",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:c456943cd9565d2d913453158e6ab886",
+      "source_id": "event:bf9e4338bed15b8f9c285493dde7d79e",
+      "target_id": "entity:98e3f1dcf059521c845182191ab60b6c",
+      "relation_family": "semantic_role",
+      "predicate_raw": "questioner",
+      "canonical_predicate_id": "can:af4b98e34eb868fce4293f0e",
+      "temporal_kind": null,
+      "description": "Role 'questioner' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "“Do you have a lawyer?”",
+          "start_char": 327,
+          "end_char": 350,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e9:1",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:f35d85aa519156258d5c6723592f9466",
+      "source_id": "event:bf9e4338bed15b8f9c285493dde7d79e",
+      "target_id": "entity:e4703929be4a54ab82a4253c645175f1",
+      "relation_family": "semantic_role",
+      "predicate_raw": "person_asked",
+      "canonical_predicate_id": "can:b99aa873ac6444d00767caf2",
+      "temporal_kind": null,
+      "description": "Role 'person_asked' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "“Do you have a lawyer?”",
+          "start_char": 327,
+          "end_char": 350,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e9:2",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:b287e55ce2c151abb820630e8f5bef89",
+      "source_id": "event:bf9e4338bed15b8f9c285493dde7d79e",
+      "target_id": "entity:98e3f1dcf059521c845182191ab60b6c",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "“Do you have a lawyer?”",
+          "start_char": 327,
+          "end_char": 350,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e9:speaker_ref",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:5554ca54612459a78d449e2ff8622788",
+      "source_id": "event:321504fe83b15745bc6c9111519b5c91",
+      "target_id": "entity:e4703929be4a54ab82a4253c645175f1",
+      "relation_family": "semantic_role",
+      "predicate_raw": "respondent",
+      "canonical_predicate_id": "can:48107904baaa20d1d24215a9",
+      "temporal_kind": null,
+      "description": "Role 'respondent' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I was like, ummmm NO!",
+          "start_char": 352,
+          "end_char": 373,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e10:1",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:3731df7fb074512583337912617bbc71",
+      "source_id": "event:321504fe83b15745bc6c9111519b5c91",
+      "target_id": "entity:98e3f1dcf059521c845182191ab60b6c",
+      "relation_family": "semantic_role",
+      "predicate_raw": "questioner",
+      "canonical_predicate_id": "can:af4b98e34eb868fce4293f0e",
+      "temporal_kind": null,
+      "description": "Role 'questioner' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "“Do you have a lawyer?”",
+          "start_char": 327,
+          "end_char": 350,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e10:2",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:083091f1b4815e13a7f01288ad22ef82",
+      "source_id": "event:321504fe83b15745bc6c9111519b5c91",
+      "target_id": "entity:e4703929be4a54ab82a4253c645175f1",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I was like, ummmm NO!",
+          "start_char": 352,
+          "end_char": 373,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e10:speaker_ref",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:b98a62e15a32558494073abe4dbba7f5",
+      "source_id": "event:40a94a05e2da59439fb28e62fc43b5ab",
+      "target_id": "entity:e4703929be4a54ab82a4253c645175f1",
+      "relation_family": "semantic_role",
+      "predicate_raw": "questioner",
+      "canonical_predicate_id": "can:af4b98e34eb868fce4293f0e",
+      "temporal_kind": null,
+      "description": "Role 'questioner' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "What are you talking about?",
+          "start_char": 374,
+          "end_char": 401,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e11:1",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:8ed93addd6c751b9add3564d106c0f0b",
+      "source_id": "event:40a94a05e2da59439fb28e62fc43b5ab",
+      "target_id": "entity:98e3f1dcf059521c845182191ab60b6c",
+      "relation_family": "semantic_role",
+      "predicate_raw": "addressee",
+      "canonical_predicate_id": "can:a9decfacd57a878f47647a57",
+      "temporal_kind": null,
+      "description": "Role 'addressee' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "What are you talking about?",
+          "start_char": 374,
+          "end_char": 401,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e11:2",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:fd929143b2a35e24b788e5cc64990e32",
+      "source_id": "event:40a94a05e2da59439fb28e62fc43b5ab",
+      "target_id": "entity:e4703929be4a54ab82a4253c645175f1",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "What are you talking about?",
+          "start_char": 374,
+          "end_char": 401,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e11:speaker_ref",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:37e4516fddd156b0b47e76f9ed955ae2",
+      "source_id": "event:78076a9baa675d63a0e0ffda0198ef42",
+      "target_id": "entity:98e3f1dcf059521c845182191ab60b6c",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "“you didn’t know about this? You have a warrant out for your arrest!”",
+          "start_char": 419,
+          "end_char": 488,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e12:speaker_ref",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:6e4c03afeeb55e27b78d3949e2bd78b7",
+      "source_id": "event:682fc3e094b85b6e9b24159e4f5bb969",
+      "target_id": "entity:e4703929be4a54ab82a4253c645175f1",
+      "relation_family": "semantic_role",
+      "predicate_raw": "experiencer",
+      "canonical_predicate_id": "can:8a7e5cc8727fb6ef23ef3393",
+      "temporal_kind": null,
+      "description": "Role 'experiencer' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "To that I was worried",
+          "start_char": 489,
+          "end_char": 510,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e13:1",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:d0466bb0456a53dda024398809bf0547",
+      "source_id": "event:b506df389ca35d9bb1b5f2ab4ffdc8ae",
+      "target_id": "entity:e4703929be4a54ab82a4253c645175f1",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Role 'speaker' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I repeated “What?”",
+          "start_char": 575,
+          "end_char": 593,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e14:1",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:d16d2596d04753a990d39e9973f327bb",
+      "source_id": "event:b506df389ca35d9bb1b5f2ab4ffdc8ae",
+      "target_id": "entity:98e3f1dcf059521c845182191ab60b6c",
+      "relation_family": "semantic_role",
+      "predicate_raw": "addressee",
+      "canonical_predicate_id": "can:a9decfacd57a878f47647a57",
+      "temporal_kind": null,
+      "description": "Role 'addressee' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I repeated “What?”",
+          "start_char": 575,
+          "end_char": 593,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e14:2",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:98838170009b55fa8e23d68482b7267a",
+      "source_id": "event:b506df389ca35d9bb1b5f2ab4ffdc8ae",
+      "target_id": "entity:e4703929be4a54ab82a4253c645175f1",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I repeated “What?” Again while kinda freaking out.",
+          "start_char": 575,
+          "end_char": 625,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e14:speaker_ref",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:7eac4ab044d3512aacb23cd3b70839b3",
+      "source_id": "event:2b0909d6b8b35f8d8352838da45e215e",
+      "target_id": "entity:98e3f1dcf059521c845182191ab60b6c",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Role 'speaker' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "To that he replied",
+          "start_char": 626,
+          "end_char": 644,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e15:1",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:f74203def4aa52278f2f22010e83e78e",
+      "source_id": "event:2b0909d6b8b35f8d8352838da45e215e",
+      "target_id": "entity:e4703929be4a54ab82a4253c645175f1",
+      "relation_family": "semantic_role",
+      "predicate_raw": "addressee",
+      "canonical_predicate_id": "can:a9decfacd57a878f47647a57",
+      "temporal_kind": null,
+      "description": "Role 'addressee' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Are you not listening - are you deaf?",
+          "start_char": 652,
+          "end_char": 689,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e15:2",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:d95d34c1a7a15706a4ba84c8e94d5202",
+      "source_id": "event:2b0909d6b8b35f8d8352838da45e215e",
+      "target_id": "entity:98e3f1dcf059521c845182191ab60b6c",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "To that he replied “what? Are you not listening - are you deaf?”",
+          "start_char": 626,
+          "end_char": 690,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e15:speaker_ref",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:b07c749578095439bbf13faf9f9dd5c9",
+      "source_id": "event:bc16d3ce233655d99a8a2f55bc3b71c5",
+      "target_id": "entity:e4703929be4a54ab82a4253c645175f1",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Role 'speaker' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I was like “uhh.... if you’re trying to tell me",
+          "start_char": 699,
+          "end_char": 746,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e16:1",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:2468084a1e7c57d182fc1a6fa4626a15",
+      "source_id": "event:bc16d3ce233655d99a8a2f55bc3b71c5",
+      "target_id": "entity:98e3f1dcf059521c845182191ab60b6c",
+      "relation_family": "semantic_role",
+      "predicate_raw": "addressee",
+      "canonical_predicate_id": "can:a9decfacd57a878f47647a57",
+      "temporal_kind": null,
+      "description": "Role 'addressee' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "that’s very rude to say to someone freaking out",
+          "start_char": 779,
+          "end_char": 826,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e16:2",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:25a2038f48af5c59b6d0687842262ea9",
+      "source_id": "event:bc16d3ce233655d99a8a2f55bc3b71c5",
+      "target_id": "entity:e4703929be4a54ab82a4253c645175f1",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "if you’re trying to tell me I have a WARRENT for my arrest, that’s very rude to say to someone freaking out",
+          "start_char": 719,
+          "end_char": 826,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e16:speaker_ref",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:513c141cd7f45e15a149be6b680094cc",
+      "source_id": "event:f2ba964aa1fd5780bb32cc7c32afe445",
+      "target_id": "entity:98e3f1dcf059521c845182191ab60b6c",
+      "relation_family": "semantic_role",
+      "predicate_raw": "person_who_hung_up",
+      "canonical_predicate_id": "can:d85d5394297bcf7060f7a561",
+      "temporal_kind": null,
+      "description": "Role 'person_who_hung_up' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "he hung up on me",
+          "start_char": 835,
+          "end_char": 851,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e17:1",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:aa10a73169735fb1b19b6f7238992c9f",
+      "source_id": "event:f2ba964aa1fd5780bb32cc7c32afe445",
+      "target_id": "entity:e4703929be4a54ab82a4253c645175f1",
+      "relation_family": "semantic_role",
+      "predicate_raw": "other_call_participant",
+      "canonical_predicate_id": "can:396388ea2b1d28b256fa69e7",
+      "temporal_kind": null,
+      "description": "Role 'other_call_participant' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "he hung up on me",
+          "start_char": 835,
+          "end_char": 851,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e17:2",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:1bce6bfec6b455ff9ffec590e4f7f437",
+      "source_id": "event:45813092fb265d27bda8429e491daa8d",
+      "target_id": "entity:e4703929be4a54ab82a4253c645175f1",
+      "relation_family": "semantic_role",
+      "predicate_raw": "person_with_belief",
+      "canonical_predicate_id": "can:9a66a67a5992702acf6cb88a",
+      "temporal_kind": null,
+      "description": "Role 'person_with_belief' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I assume they were going to try to get money out of me",
+          "start_char": 907,
+          "end_char": 961,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e18:1",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:9c20436ee64f5995a2c35b7695373851",
+      "source_id": "event:45813092fb265d27bda8429e491daa8d",
+      "target_id": "entity:98e3f1dcf059521c845182191ab60b6c",
+      "relation_family": "semantic_role",
+      "predicate_raw": "person_believed_to_have_intended_money_extraction",
+      "canonical_predicate_id": "can:09e1c08a69358cec439331e4",
+      "temporal_kind": null,
+      "description": "Role 'person_believed_to_have_intended_money_extraction' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "they were going to try to get money out of me",
+          "start_char": 916,
+          "end_char": 961,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "e18:2",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:13a62737380855349fe5593138530b4c",
+      "source_id": "event:a2918e47b89952a0bd4c716e46545ba1",
+      "target_id": "event:d25243a086865b489217f688dd798149",
+      "relation_family": "interaction",
+      "predicate_raw": "occurred during the initial call",
+      "canonical_predicate_id": "can:3ed5448e6a0f874a1f279d3e",
+      "temporal_kind": null,
+      "description": "The caller's identity claim was made in the initial call.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "This number called me at work claiming to be CRA (Canada Revenue Agency)",
+          "start_char": 0,
+          "end_char": 72,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "r1",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:b2e3f9ad9aef58aab3b2b817a1efc15e",
+      "source_id": "event:73196a38acfc5ccc8f73051f7b9bddcb",
+      "target_id": "event:0f1107c15f7b57439cebdfd5d4c8ec39",
+      "relation_family": "temporal",
+      "predicate_raw": "was followed by voicemail",
+      "canonical_predicate_id": "can:706adee671fd11e0ce71dbfb",
+      "temporal_kind": "precedence",
+      "description": "The caller left the voicemail after the narrator could not answer.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I couldn’t answer but they left a voicemail",
+          "start_char": 77,
+          "end_char": 120,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "r3",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:7cf25a862c985748955eaade25f2ed06",
+      "source_id": "event:0f1107c15f7b57439cebdfd5d4c8ec39",
+      "target_id": "event:4015229ba7e25216947efe7bcdb67432",
+      "relation_family": "interaction",
+      "predicate_raw": "communicated request",
+      "canonical_predicate_id": "can:9b7fae353edc44b4f88cac35",
+      "temporal_kind": null,
+      "description": "The voicemail carried the caller's request for the narrator to call back.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "they left a voicemail telling me to call them back",
+          "start_char": 99,
+          "end_char": 149,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "r4",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:3480223bfa145df0992f91864d0b0970",
+      "source_id": "event:4015229ba7e25216947efe7bcdb67432",
+      "target_id": "event:a445877895635cc9b5aac92742cf9fea",
+      "relation_family": "dependency",
+      "predicate_raw": "prompted requested callback",
+      "canonical_predicate_id": "can:b9139a238384fad71947e135",
+      "temporal_kind": null,
+      "description": "The narrator's callback fulfilled the voicemail's request.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "telling me to call them back",
+          "start_char": 121,
+          "end_char": 149,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "On my drive home from work I gave them a call",
+          "start_char": 151,
+          "end_char": 196,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "r5",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:37164abcf47e5cb9a49e0963a831e459",
+      "source_id": "event:0f1107c15f7b57439cebdfd5d4c8ec39",
+      "target_id": "event:a445877895635cc9b5aac92742cf9fea",
+      "relation_family": "temporal",
+      "predicate_raw": "preceded callback",
+      "canonical_predicate_id": "can:405ea3db13ab5dcec0136584",
+      "temporal_kind": "precedence",
+      "description": "The voicemail preceded the narrator's return call.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "they left a voicemail",
+          "start_char": 99,
+          "end_char": 120,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "On my drive home from work I gave them a call",
+          "start_char": 151,
+          "end_char": 196,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "r6",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:e05f9dc1b92d52c090512fa3fe5d1f6d",
+      "source_id": "event:a445877895635cc9b5aac92742cf9fea",
+      "target_id": "event:f0276d2096d85f4cb0a742fd01bbd59d",
+      "relation_family": "temporal",
+      "predicate_raw": "began conversation with",
+      "canonical_predicate_id": "can:c3d1dcb739d6bc49fdec0134",
+      "temporal_kind": "precedence",
+      "description": "The caller's question about the narrator's name occurred during the returned call.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "I gave them a call",
+          "start_char": 178,
+          "end_char": 196,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "He asked for my name",
+          "start_char": 226,
+          "end_char": 246,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "r7",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:74a07a1593305448b5709b73c9e5167d",
+      "source_id": "event:f0276d2096d85f4cb0a742fd01bbd59d",
+      "target_id": "event:1db69813cb0a5abcb4039c398085796b",
+      "relation_family": "temporal",
+      "predicate_raw": "was followed by caller's claims",
+      "canonical_predicate_id": null,
+      "temporal_kind": "precedence",
+      "description": "After asking the narrator's name, the caller told them they owed money or had to appear in court.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "He asked for my name then told me things like I owe money or something",
+          "start_char": 226,
+          "end_char": 296,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "r8",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:d6609cf211e455ebaf4e6dd278434e7c",
+      "source_id": "event:1db69813cb0a5abcb4039c398085796b",
+      "target_id": "event:bf9e4338bed15b8f9c285493dde7d79e",
+      "relation_family": "temporal",
+      "predicate_raw": "was followed by question about lawyer",
+      "canonical_predicate_id": "can:e27e15c367c329e841c6131f",
+      "temporal_kind": "precedence",
+      "description": "The question about having a lawyer followed the caller's claims about money and court.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "then told me things like I owe money or something so I have to appear in court, “Do you have a lawyer?”",
+          "start_char": 247,
+          "end_char": 350,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "r9",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:4a76d1064ac15d47aac9f3e0ec38af8c",
+      "source_id": "event:321504fe83b15745bc6c9111519b5c91",
+      "target_id": "event:40a94a05e2da59439fb28e62fc43b5ab",
+      "relation_family": "temporal",
+      "predicate_raw": "was followed by narrator's challenge",
+      "canonical_predicate_id": "can:5bcfe59478a867e625c84b1d",
+      "temporal_kind": "precedence",
+      "description": "The narrator's question about what the caller was talking about followed their answer.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I was like, ummmm NO! What are you talking about?",
+          "start_char": 352,
+          "end_char": 401,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "r11",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:97dd361365c855f0b9dbc5295e1d9ab2",
+      "source_id": "event:40a94a05e2da59439fb28e62fc43b5ab",
+      "target_id": "event:78076a9baa675d63a0e0ffda0198ef42",
+      "relation_family": "interaction",
+      "predicate_raw": "was answered by continued caller statement",
+      "canonical_predicate_id": "can:f1128b71a105a7abc7939413",
+      "temporal_kind": null,
+      "description": "After the narrator challenged the caller, the caller continued with the claim about the narrator not knowing and having a warrant.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "What are you talking about? So he continued, “you didn’t know about this? You have a warrant out for your arrest!”",
+          "start_char": 374,
+          "end_char": 488,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "r12",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:41fa278e2d1f554e8640246606e2f65e",
+      "source_id": "event:78076a9baa675d63a0e0ffda0198ef42",
+      "target_id": "event:682fc3e094b85b6e9b24159e4f5bb969",
+      "relation_family": "causal",
+      "predicate_raw": "prompted worry",
+      "canonical_predicate_id": "can:0dbc9218804be7cd75572f29",
+      "temporal_kind": null,
+      "description": "The narrator explicitly links their worry to the caller's warrant statement.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "To that I was worried",
+          "start_char": 489,
+          "end_char": 510,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "You have a warrant out for your arrest!",
+          "start_char": 448,
+          "end_char": 487,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "r13",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:d6d322fb62735e33ae0d2555079ad501",
+      "source_id": "event:78076a9baa675d63a0e0ffda0198ef42",
+      "target_id": "event:b506df389ca35d9bb1b5f2ab4ffdc8ae",
+      "relation_family": "interaction",
+      "predicate_raw": "prompted repeated question",
+      "canonical_predicate_id": "can:4e16c8ccda96e568a4ebe7cc",
+      "temporal_kind": null,
+      "description": "The narrator repeated “What?” in response to the caller's warrant statement.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "To that I was worried",
+          "start_char": 489,
+          "end_char": 510,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "I repeated “What?” Again",
+          "start_char": 575,
+          "end_char": 599,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "r14",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:20264707c6bc5938925cd8263c9d7063",
+      "source_id": "event:b506df389ca35d9bb1b5f2ab4ffdc8ae",
+      "target_id": "event:2b0909d6b8b35f8d8352838da45e215e",
+      "relation_family": "interaction",
+      "predicate_raw": "received caller's rebuke",
+      "canonical_predicate_id": "can:2303d2c559020587d8432020",
+      "temporal_kind": null,
+      "description": "The caller's question about listening and deafness was a response to the narrator repeating “What?”.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I repeated “What?” Again",
+          "start_char": 575,
+          "end_char": 599,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "To that he replied “what? Are you not listening - are you deaf?”",
+          "start_char": 626,
+          "end_char": 690,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "r15",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:08645b6d00b35b0da65b2c6710efa180",
+      "source_id": "event:2b0909d6b8b35f8d8352838da45e215e",
+      "target_id": "event:bc16d3ce233655d99a8a2f55bc3b71c5",
+      "relation_family": "interaction",
+      "predicate_raw": "received narrator's objection",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The narrator's objection about rudeness followed the caller's rebuke.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "To that he replied “what? Are you not listening - are you deaf?”",
+          "start_char": 626,
+          "end_char": 690,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "To that I was like “uhh.... if you’re trying to tell me I have a WARRENT for my arrest, that’s very rude",
+          "start_char": 691,
+          "end_char": 795,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "r16",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:bc8a51188f285b15ad7ee0a22669aea3",
+      "source_id": "event:bc16d3ce233655d99a8a2f55bc3b71c5",
+      "target_id": "event:f2ba964aa1fd5780bb32cc7c32afe445",
+      "relation_family": "temporal",
+      "predicate_raw": "was followed by caller hanging up",
+      "canonical_predicate_id": "can:f107318169a672bb5186f14e",
+      "temporal_kind": "precedence",
+      "description": "The caller hung up after the narrator's objection.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "To that I was like “uhh.... if you’re trying to tell me I have a WARRENT for my arrest, that’s very rude to say to someone freaking out” annnnd he hung up on me.",
+          "start_char": 691,
+          "end_char": 852,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "r17",
+        "response_sha256": "bc9f9f602abd40c01fc6e8aa81e3500c2aa654f8cf24a89a22b40a2647c6cd5d",
+        "response_attempt": 1
+      }
+    }
+  ],
+  "unresolved": [
+    {
+      "stage": "pass1",
+      "record_type": "argument",
+      "reason": "quote_not_found",
+      "raw_record": {
+        "role": "claimant",
+        "entity_ref": "p2",
+        "evidence": {
+          "quote": "“You have a warrant out for your arrest!”"
+        }
+      },
+      "related_ids": [
+        "e12",
+        "p2"
+      ]
+    },
+    {
+      "stage": "pass1",
+      "record_type": "argument",
+      "reason": "quote_not_found",
+      "raw_record": {
+        "role": "recipient",
+        "entity_ref": "p1",
+        "evidence": {
+          "quote": "“You have a warrant out for your arrest!”"
+        }
+      },
+      "related_ids": [
+        "e12",
+        "p1"
+      ]
+    },
+    {
+      "stage": "pass2",
+      "record_type": "event_inventory_issue",
+      "reason": "pass2_cannot_rewrite_event_inventory",
+      "raw_record": {
+        "issue": "The narrator says the quoted dialogue is not exact and that the money-related content is approximate; the precise wording and details of the caller's statements are unresolved.",
+        "evidence": {
+          "quote": "This isn’t exactly what was said, but pretty close"
+        }
+      },
+      "related_ids": []
+    },
+    {
+      "stage": "pass2",
+      "record_type": "relation",
+      "reason": "quote_not_found",
+      "raw_record": {
+        "local_id": "r2",
+        "source_ref": "e1",
+        "target_ref": "e3",
+        "predicate_raw": "was not answered by",
+        "relation_family": "temporal",
+        "temporal_kind": "overlap",
+        "description": "The narrator's inability to answer pertains to the incoming call.",
+        "certainty": "explicit",
+        "evidence": [
+          {
+            "quote": "This number called me at work and I couldn’t answer"
+          }
+        ]
+      },
+      "related_ids": []
+    },
+    {
+      "stage": "pass2",
+      "record_type": "relation",
+      "reason": "quote_not_found",
+      "raw_record": {
+        "local_id": "r10",
+        "source_ref": "e9",
+        "target_ref": "e10",
+        "predicate_raw": "received answer",
+        "relation_family": "interaction",
+        "description": "The narrator's “NO!” was an answer to the caller's lawyer question.",
+        "certainty": "explicit",
+        "evidence": [
+          {
+            "quote": "“Do you have a lawyer?” I was like, ummmm NO!"
+          }
+        ]
+      },
+      "related_ids": []
+    },
+    {
+      "stage": "pass2",
+      "record_type": "relation",
+      "reason": "ambiguous_relation_abstained",
+      "raw_record": {
+        "local_id": "r18",
+        "source_ref": "e18",
+        "target_ref": "e2",
+        "predicate_raw": "belief concerns caller's alleged identity and conduct",
+        "relation_family": "other",
+        "description": "The narrator's stated assumption about seeking money is an inference about the caller, whose initial claimed identity as CRA is not independently verified.",
+        "certainty": "ambiguous",
+        "evidence": [
+          {
+            "quote": "claiming to be CRA (Canada Revenue Agency)"
+          },
+          {
+            "quote": "so I assume they were going to try to get money out of me"
+          }
+        ]
+      },
+      "related_ids": [
+        "e18",
+        "e2"
+      ]
+    },
+    {
+      "stage": "refinement",
+      "record_type": "stage",
+      "reason": "refinement_transaction_rejected",
+      "raw_record": {
+        "failure_type": "EvidenceError",
+        "detail": "quote_not_found: '“Do you have a lawyer?” I was like, ummmm NO!'"
+      },
+      "related_ids": []
+    }
+  ]
+}

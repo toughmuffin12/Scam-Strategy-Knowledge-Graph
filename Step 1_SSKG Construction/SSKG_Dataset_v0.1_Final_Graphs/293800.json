@@ -1,0 +1,1331 @@
+{
+  "report_id": "293800",
+  "narrative_sha256": "d72a57ae4c21ad74bc3e6935bd86f52468088b39c3fad8ff1fc1fdc7f92d21bc",
+  "schema_version": "sskg_event_graph_v0.1",
+  "status": "partial",
+  "nodes": [
+    {
+      "node_id": "entity:12419c406e2055b29b8b9c8600a2ef2f",
+      "node_class": "Entity",
+      "local_id": "ent_consumer",
+      "label": "consumer",
+      "description": "The consumer who was told about sweepstakes winnings and responded to the caller.",
+      "entity_type_raw": "person",
+      "canonical_type_id": "can:17607268da7cce488bb52adc",
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "Told consumer",
+          "start_char": 0,
+          "end_char": 13,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent_consumer",
+        "response_sha256": "3bb0fb6ac4331b788bf09b5991356d25d234378f09bc0d5a69d96cf64e3661a5",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:b9f1ed8025f753a7b101fbc75228f605",
+      "node_class": "Entity",
+      "local_id": "ent_caller",
+      "label": "caller",
+      "description": "The caller who told the consumer about the winnings, described a card-purchase requirement, and hung up.",
+      "entity_type_raw": "person",
+      "canonical_type_id": "can:17607268da7cce488bb52adc",
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "The caller hung up.",
+          "start_char": 253,
+          "end_char": 272,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent_caller",
+        "response_sha256": "3bb0fb6ac4331b788bf09b5991356d25d234378f09bc0d5a69d96cf64e3661a5",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:feb5ebdaae895d259d1557c71cc170d8",
+      "node_class": "Entity",
+      "local_id": "ent_cards",
+      "label": "I-Tune cards",
+      "description": "Cards the consumer was told they needed to buy, in the amount of $2,500.00.",
+      "entity_type_raw": "good",
+      "canonical_type_id": "can:761f4f8133d2785e0a57a45b",
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "go and buy I-Tune cards in the amount of $2,500.00",
+          "start_char": 110,
+          "end_char": 160,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent_cards",
+        "response_sha256": "3bb0fb6ac4331b788bf09b5991356d25d234378f09bc0d5a69d96cf64e3661a5",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:b056a3047397528faba6c5822bfe8ae6",
+      "node_class": "Entity",
+      "local_id": "ent_winnings",
+      "label": "sweepstakes winnings",
+      "description": "Millions in purported sweepstakes winnings that the caller said the consumer had won.",
+      "entity_type_raw": "money",
+      "canonical_type_id": "can:c2ac1d8faf5dc90d94055dee",
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "they had won millions in the sweepstakes",
+          "start_char": 14,
+          "end_char": 54,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent_winnings",
+        "response_sha256": "3bb0fb6ac4331b788bf09b5991356d25d234378f09bc0d5a69d96cf64e3661a5",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:24fa13a6a2bf5bf088c92112d934eae4",
+      "node_class": "Entity",
+      "local_id": "ent_money",
+      "label": "money to collect the winnings",
+      "description": "Money the consumer was told they could collect and referred to in their objection.",
+      "entity_type_raw": "money",
+      "canonical_type_id": "can:c2ac1d8faf5dc90d94055dee",
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "in order to collect it",
+          "start_char": 229,
+          "end_char": 251,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent_money",
+        "response_sha256": "3bb0fb6ac4331b788bf09b5991356d25d234378f09bc0d5a69d96cf64e3661a5",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:f7f491271bd35c0e9690e990594923b6",
+      "node_class": "Event",
+      "local_id": "ev_win_telling",
+      "label": "Caller tells consumer they won sweepstakes",
+      "description": "The caller told the consumer that they had won millions in the sweepstakes.",
+      "event_type_raw": "communication",
+      "canonical_type_id": "can:2204263750a7e42df06403da",
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": null,
+        "source_entity_id": null
+      },
+      "polarity": "positive",
+      "speech_act": "telling",
+      "speaker_local_id": "ent_caller",
+      "speaker_id": "entity:b9f1ed8025f753a7b101fbc75228f605",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "Told consumer they had won millions in the sweepstakes.",
+          "start_char": 0,
+          "end_char": 55,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_win_telling",
+        "response_sha256": "3bb0fb6ac4331b788bf09b5991356d25d234378f09bc0d5a69d96cf64e3661a5",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:5709280fcf9251c6931171bedd20ede4",
+      "node_class": "Event",
+      "local_id": "ev_winnings_claim",
+      "label": "Consumer had won millions",
+      "description": "The content of the caller's claim that the consumer had won millions in the sweepstakes; the narrative does not independently establish that the consumer actually won.",
+      "event_type_raw": "claim",
+      "canonical_type_id": "can:64b6e7297e67517b8d50e7d0",
+      "event_kind": "proposition",
+      "realization_status": "unknown",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "alleged",
+        "source_entity_local_id": "ent_caller",
+        "source_entity_id": "entity:b9f1ed8025f753a7b101fbc75228f605"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": "ent_caller",
+      "speaker_id": "entity:b9f1ed8025f753a7b101fbc75228f605",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "Told consumer they had won millions in the sweepstakes.",
+          "start_char": 0,
+          "end_char": 55,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_winnings_claim",
+        "response_sha256": "3bb0fb6ac4331b788bf09b5991356d25d234378f09bc0d5a69d96cf64e3661a5",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:3b501992e2df5fd28eced77da36fcddb",
+      "node_class": "Event",
+      "local_id": "ev_purchase_instruction",
+      "label": "Caller describes card purchase as necessary to collect winnings",
+      "description": "The caller communicated that, in order to collect the money, the consumer needed to buy I-Tune cards totaling $2,500.00.",
+      "event_type_raw": "communication",
+      "canonical_type_id": "can:2204263750a7e42df06403da",
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": null,
+        "source_entity_id": null
+      },
+      "polarity": "positive",
+      "speech_act": "instruction",
+      "speaker_local_id": "ent_caller",
+      "speaker_id": "entity:b9f1ed8025f753a7b101fbc75228f605",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "In order for them to collect the money they needed to go and buy I-Tune cards in the amount of $2,500.00.",
+          "start_char": 56,
+          "end_char": 161,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_purchase_instruction",
+        "response_sha256": "3bb0fb6ac4331b788bf09b5991356d25d234378f09bc0d5a69d96cf64e3661a5",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:1e68ba5ba9f6547e9a6f476b48712d3f",
+      "node_class": "Event",
+      "local_id": "ev_buy_cards",
+      "label": "Consumer buy I-Tune cards",
+      "description": "The caller presented buying I-Tune cards totaling $2,500.00 as something the consumer needed to do; whether the consumer bought them is not stated.",
+      "event_type_raw": "purchase",
+      "canonical_type_id": "can:eb8721cca9d08ee9f59f8de0",
+      "event_kind": "occurrence",
+      "realization_status": "unknown",
+      "modality": "requested",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "ent_caller",
+        "source_entity_id": "entity:b9f1ed8025f753a7b101fbc75228f605"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "they needed to go and buy I-Tune cards in the amount of $2,500.00",
+          "start_char": 95,
+          "end_char": 160,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "refinement",
+        "source_local_id": "0",
+        "response_sha256": null,
+        "response_attempt": null
+      }
+    },
+    {
+      "node_id": "event:1743ab40b70653f6b9f8bcef92352029",
+      "node_class": "Event",
+      "local_id": "ev_collect_money",
+      "label": "Consumer collect winnings",
+      "description": "Collection of the money was presented as the goal of buying the cards; whether the consumer collected it is not stated.",
+      "event_type_raw": "collection",
+      "canonical_type_id": "can:7a3fcdab7b1952504b84c741",
+      "event_kind": "occurrence",
+      "realization_status": "unknown",
+      "modality": "conditional",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "ent_caller",
+        "source_entity_id": "entity:b9f1ed8025f753a7b101fbc75228f605"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "In order for them to collect the money",
+          "start_char": 56,
+          "end_char": 94,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "refinement",
+        "source_local_id": "1",
+        "response_sha256": null,
+        "response_attempt": null
+      }
+    },
+    {
+      "node_id": "event:ecb07b7336fe5796a6a777b4bf07617a",
+      "node_class": "Event",
+      "local_id": "ev_consumer_objection",
+      "label": "Consumer objects to having to send money",
+      "description": "The consumer told the caller that, if they had won, they should not have to send the caller money in order to collect it.",
+      "event_type_raw": "communication",
+      "canonical_type_id": "can:2204263750a7e42df06403da",
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": null,
+        "source_entity_id": null
+      },
+      "polarity": "positive",
+      "speech_act": "objection",
+      "speaker_local_id": "ent_consumer",
+      "speaker_id": "entity:12419c406e2055b29b8b9c8600a2ef2f",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "The consumer told them if I won I shouldn't have to send you money in order to collect it.",
+          "start_char": 162,
+          "end_char": 252,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_consumer_objection",
+        "response_sha256": "3bb0fb6ac4331b788bf09b5991356d25d234378f09bc0d5a69d96cf64e3661a5",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:fd3435ff54715f1ab731457c7c5343ca",
+      "node_class": "Event",
+      "local_id": "ev_objection_content",
+      "label": "Consumer need not send money to collect winnings",
+      "description": "The consumer's conditional objection that, if they had won, sending money to the caller should not be necessary to collect the winnings.",
+      "event_type_raw": "proposition",
+      "canonical_type_id": "can:0cc2850113e53cc14458b6f1",
+      "event_kind": "proposition",
+      "realization_status": "unknown",
+      "modality": "conditional",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent_consumer",
+        "source_entity_id": "entity:12419c406e2055b29b8b9c8600a2ef2f"
+      },
+      "polarity": "negative",
+      "speech_act": null,
+      "speaker_local_id": "ent_consumer",
+      "speaker_id": "entity:12419c406e2055b29b8b9c8600a2ef2f",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "if I won I shouldn't have to send you money in order to collect it",
+          "start_char": 185,
+          "end_char": 251,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_objection_content",
+        "response_sha256": "3bb0fb6ac4331b788bf09b5991356d25d234378f09bc0d5a69d96cf64e3661a5",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:ffdba0ea9b84558db09de9de4dd847ac",
+      "node_class": "Event",
+      "local_id": "ev_caller_hangs_up",
+      "label": "Caller hangs up",
+      "description": "The caller ended the call after the consumer's objection.",
+      "event_type_raw": "hang_up",
+      "canonical_type_id": "can:6a47c73a01de1be8308fbf83",
+      "event_kind": "occurrence",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": null,
+        "source_entity_id": null
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "The caller hung up.",
+          "start_char": 253,
+          "end_char": 272,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_caller_hangs_up",
+        "response_sha256": "3bb0fb6ac4331b788bf09b5991356d25d234378f09bc0d5a69d96cf64e3661a5",
+        "response_attempt": 1
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "edge:32c96c84e92558958bde454934a6d54b",
+      "source_id": "event:f7f491271bd35c0e9690e990594923b6",
+      "target_id": "entity:b9f1ed8025f753a7b101fbc75228f605",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Role 'speaker' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Told consumer",
+          "start_char": 0,
+          "end_char": 13,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_win_telling:1",
+        "response_sha256": "3bb0fb6ac4331b788bf09b5991356d25d234378f09bc0d5a69d96cf64e3661a5",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:f92bf06dba3a515da47a1db555cfcaa2",
+      "source_id": "event:f7f491271bd35c0e9690e990594923b6",
+      "target_id": "entity:12419c406e2055b29b8b9c8600a2ef2f",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": "can:766a8edd04ff79d35a8d0334",
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Told consumer",
+          "start_char": 0,
+          "end_char": 13,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_win_telling:2",
+        "response_sha256": "3bb0fb6ac4331b788bf09b5991356d25d234378f09bc0d5a69d96cf64e3661a5",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:c1a0fdd70a1b58968bcd47de1227c554",
+      "source_id": "event:f7f491271bd35c0e9690e990594923b6",
+      "target_id": "entity:b056a3047397528faba6c5822bfe8ae6",
+      "relation_family": "semantic_role",
+      "predicate_raw": "subject_of_claim",
+      "canonical_predicate_id": "can:3b05b8008d862466ead3522c",
+      "temporal_kind": null,
+      "description": "Role 'subject_of_claim' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "they had won millions in the sweepstakes",
+          "start_char": 14,
+          "end_char": 54,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_win_telling:3",
+        "response_sha256": "3bb0fb6ac4331b788bf09b5991356d25d234378f09bc0d5a69d96cf64e3661a5",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:d3154fadcf4551748e2f5be757ca012a",
+      "source_id": "event:f7f491271bd35c0e9690e990594923b6",
+      "target_id": "entity:b9f1ed8025f753a7b101fbc75228f605",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Told consumer they had won millions in the sweepstakes.",
+          "start_char": 0,
+          "end_char": 55,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_win_telling:speaker_ref",
+        "response_sha256": "3bb0fb6ac4331b788bf09b5991356d25d234378f09bc0d5a69d96cf64e3661a5",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:d7a683099f865f0da12d1007e46fbcc7",
+      "source_id": "event:5709280fcf9251c6931171bedd20ede4",
+      "target_id": "entity:12419c406e2055b29b8b9c8600a2ef2f",
+      "relation_family": "semantic_role",
+      "predicate_raw": "claimed_winner",
+      "canonical_predicate_id": "can:82643917d0ed9ffcde1ca280",
+      "temporal_kind": null,
+      "description": "Role 'claimed_winner' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "they had won millions",
+          "start_char": 14,
+          "end_char": 35,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_winnings_claim:1",
+        "response_sha256": "3bb0fb6ac4331b788bf09b5991356d25d234378f09bc0d5a69d96cf64e3661a5",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:452ab3cc3fc454fe950bde72bea1efed",
+      "source_id": "event:5709280fcf9251c6931171bedd20ede4",
+      "target_id": "entity:b056a3047397528faba6c5822bfe8ae6",
+      "relation_family": "semantic_role",
+      "predicate_raw": "purported_prize",
+      "canonical_predicate_id": "can:324936c449705e2fe4ce7665",
+      "temporal_kind": null,
+      "description": "Role 'purported_prize' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "millions in the sweepstakes",
+          "start_char": 27,
+          "end_char": 54,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_winnings_claim:2",
+        "response_sha256": "3bb0fb6ac4331b788bf09b5991356d25d234378f09bc0d5a69d96cf64e3661a5",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:a4fbc57dbd3f573eb648cdf481c9c6a3",
+      "source_id": "event:5709280fcf9251c6931171bedd20ede4",
+      "target_id": "entity:b9f1ed8025f753a7b101fbc75228f605",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Told consumer they had won millions in the sweepstakes.",
+          "start_char": 0,
+          "end_char": 55,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_winnings_claim:speaker_ref",
+        "response_sha256": "3bb0fb6ac4331b788bf09b5991356d25d234378f09bc0d5a69d96cf64e3661a5",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:f0ffb88806495dc6ac5b9f9f7d45d80e",
+      "source_id": "event:3b501992e2df5fd28eced77da36fcddb",
+      "target_id": "entity:b9f1ed8025f753a7b101fbc75228f605",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Role 'speaker' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "they needed to go and buy",
+          "start_char": 95,
+          "end_char": 120,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_purchase_instruction:1",
+        "response_sha256": "3bb0fb6ac4331b788bf09b5991356d25d234378f09bc0d5a69d96cf64e3661a5",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:45e4b5344e055f1984bfaf69866e1f7e",
+      "source_id": "event:3b501992e2df5fd28eced77da36fcddb",
+      "target_id": "entity:12419c406e2055b29b8b9c8600a2ef2f",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": "can:766a8edd04ff79d35a8d0334",
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "In order for them to collect the money they needed to go and buy",
+          "start_char": 56,
+          "end_char": 120,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_purchase_instruction:2",
+        "response_sha256": "3bb0fb6ac4331b788bf09b5991356d25d234378f09bc0d5a69d96cf64e3661a5",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:c49aa16d613e591a9ab98e1f66da646d",
+      "source_id": "event:3b501992e2df5fd28eced77da36fcddb",
+      "target_id": "entity:feb5ebdaae895d259d1557c71cc170d8",
+      "relation_family": "semantic_role",
+      "predicate_raw": "required_goods",
+      "canonical_predicate_id": "can:d1e17cfb366c1c8b4119decd",
+      "temporal_kind": null,
+      "description": "Role 'required_goods' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "buy I-Tune cards in the amount of $2,500.00",
+          "start_char": 117,
+          "end_char": 160,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_purchase_instruction:3",
+        "response_sha256": "3bb0fb6ac4331b788bf09b5991356d25d234378f09bc0d5a69d96cf64e3661a5",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:a7c1beb7c5765c349a7afa4cd5b11d52",
+      "source_id": "event:3b501992e2df5fd28eced77da36fcddb",
+      "target_id": "entity:24fa13a6a2bf5bf088c92112d934eae4",
+      "relation_family": "semantic_role",
+      "predicate_raw": "collection_goal",
+      "canonical_predicate_id": "can:29d9e1f3848a0557e3841258",
+      "temporal_kind": null,
+      "description": "Role 'collection_goal' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "In order for them to collect the money",
+          "start_char": 56,
+          "end_char": 94,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_purchase_instruction:4",
+        "response_sha256": "3bb0fb6ac4331b788bf09b5991356d25d234378f09bc0d5a69d96cf64e3661a5",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:4cadf325cf95530a8ca1efbe5f672c68",
+      "source_id": "event:3b501992e2df5fd28eced77da36fcddb",
+      "target_id": "entity:b9f1ed8025f753a7b101fbc75228f605",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "In order for them to collect the money they needed to go and buy I-Tune cards in the amount of $2,500.00.",
+          "start_char": 56,
+          "end_char": 161,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_purchase_instruction:speaker_ref",
+        "response_sha256": "3bb0fb6ac4331b788bf09b5991356d25d234378f09bc0d5a69d96cf64e3661a5",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:f6c6048ac213566daae4415ff82d3a5d",
+      "source_id": "event:1e68ba5ba9f6547e9a6f476b48712d3f",
+      "target_id": "entity:12419c406e2055b29b8b9c8600a2ef2f",
+      "relation_family": "semantic_role",
+      "predicate_raw": "buyer",
+      "canonical_predicate_id": "can:96afdea308b1eac98eb0ebd9",
+      "temporal_kind": null,
+      "description": "Role 'buyer' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "they needed to go and buy",
+          "start_char": 95,
+          "end_char": 120,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_buy_cards:1",
+        "response_sha256": "3bb0fb6ac4331b788bf09b5991356d25d234378f09bc0d5a69d96cf64e3661a5",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:c10e7262f7df570e8c2a38faa6c9e7fc",
+      "source_id": "event:1e68ba5ba9f6547e9a6f476b48712d3f",
+      "target_id": "entity:feb5ebdaae895d259d1557c71cc170d8",
+      "relation_family": "semantic_role",
+      "predicate_raw": "goods",
+      "canonical_predicate_id": "can:09dc89011683d0240c3717b3",
+      "temporal_kind": null,
+      "description": "Role 'goods' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "buy I-Tune cards in the amount of $2,500.00",
+          "start_char": 117,
+          "end_char": 160,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_buy_cards:2",
+        "response_sha256": "3bb0fb6ac4331b788bf09b5991356d25d234378f09bc0d5a69d96cf64e3661a5",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:ead7279be4975c6a9e3567d733b8852e",
+      "source_id": "event:1743ab40b70653f6b9f8bcef92352029",
+      "target_id": "entity:12419c406e2055b29b8b9c8600a2ef2f",
+      "relation_family": "semantic_role",
+      "predicate_raw": "collector",
+      "canonical_predicate_id": "can:914b258dda133533b2f014b6",
+      "temporal_kind": null,
+      "description": "Role 'collector' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "for them to collect the money",
+          "start_char": 65,
+          "end_char": 94,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_collect_money:1",
+        "response_sha256": "3bb0fb6ac4331b788bf09b5991356d25d234378f09bc0d5a69d96cf64e3661a5",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:69c925d3e3065c28a4d35fe65cd4b53e",
+      "source_id": "event:1743ab40b70653f6b9f8bcef92352029",
+      "target_id": "entity:24fa13a6a2bf5bf088c92112d934eae4",
+      "relation_family": "semantic_role",
+      "predicate_raw": "object_to_collect",
+      "canonical_predicate_id": "can:29d9e1f3848a0557e3841258",
+      "temporal_kind": null,
+      "description": "Role 'object_to_collect' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "collect the money",
+          "start_char": 77,
+          "end_char": 94,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_collect_money:2",
+        "response_sha256": "3bb0fb6ac4331b788bf09b5991356d25d234378f09bc0d5a69d96cf64e3661a5",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:6ec16d1d059859ceac0787b3929d802e",
+      "source_id": "event:ecb07b7336fe5796a6a777b4bf07617a",
+      "target_id": "entity:12419c406e2055b29b8b9c8600a2ef2f",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Role 'speaker' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "The consumer told them",
+          "start_char": 162,
+          "end_char": 184,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_consumer_objection:1",
+        "response_sha256": "3bb0fb6ac4331b788bf09b5991356d25d234378f09bc0d5a69d96cf64e3661a5",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:947d8d5137335ad69e6351d3c5943aa6",
+      "source_id": "event:ecb07b7336fe5796a6a777b4bf07617a",
+      "target_id": "entity:b9f1ed8025f753a7b101fbc75228f605",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": "can:766a8edd04ff79d35a8d0334",
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I shouldn't have to send you money",
+          "start_char": 194,
+          "end_char": 228,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_consumer_objection:2",
+        "response_sha256": "3bb0fb6ac4331b788bf09b5991356d25d234378f09bc0d5a69d96cf64e3661a5",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:95fb3e6d09b8597b85e308b470e92e8e",
+      "source_id": "event:ecb07b7336fe5796a6a777b4bf07617a",
+      "target_id": "entity:24fa13a6a2bf5bf088c92112d934eae4",
+      "relation_family": "semantic_role",
+      "predicate_raw": "money_discussed",
+      "canonical_predicate_id": "can:a82d66b853f5836f0e62f46b",
+      "temporal_kind": null,
+      "description": "Role 'money_discussed' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "in order to collect it",
+          "start_char": 229,
+          "end_char": 251,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_consumer_objection:3",
+        "response_sha256": "3bb0fb6ac4331b788bf09b5991356d25d234378f09bc0d5a69d96cf64e3661a5",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:12b73edc097f5303bc872669db4b2adb",
+      "source_id": "event:ecb07b7336fe5796a6a777b4bf07617a",
+      "target_id": "entity:12419c406e2055b29b8b9c8600a2ef2f",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "The consumer told them if I won I shouldn't have to send you money in order to collect it.",
+          "start_char": 162,
+          "end_char": 252,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_consumer_objection:speaker_ref",
+        "response_sha256": "3bb0fb6ac4331b788bf09b5991356d25d234378f09bc0d5a69d96cf64e3661a5",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:fe3228fbf9f25533a393b1e292541316",
+      "source_id": "event:fd3435ff54715f1ab731457c7c5343ca",
+      "target_id": "entity:12419c406e2055b29b8b9c8600a2ef2f",
+      "relation_family": "semantic_role",
+      "predicate_raw": "person_discussed",
+      "canonical_predicate_id": "can:94dbdcc3dbfd6af55efb63b3",
+      "temporal_kind": null,
+      "description": "Role 'person_discussed' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "if I won",
+          "start_char": 185,
+          "end_char": 193,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_objection_content:1",
+        "response_sha256": "3bb0fb6ac4331b788bf09b5991356d25d234378f09bc0d5a69d96cf64e3661a5",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:7276e5dda2e85253a4ad060028530ce4",
+      "source_id": "event:fd3435ff54715f1ab731457c7c5343ca",
+      "target_id": "entity:b9f1ed8025f753a7b101fbc75228f605",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient_of_money",
+      "canonical_predicate_id": "can:de64f952d90c2669be3993de",
+      "temporal_kind": null,
+      "description": "Role 'recipient_of_money' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "send you money",
+          "start_char": 214,
+          "end_char": 228,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_objection_content:2",
+        "response_sha256": "3bb0fb6ac4331b788bf09b5991356d25d234378f09bc0d5a69d96cf64e3661a5",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:1871e66c53c45b2fa3f502666a4c7269",
+      "source_id": "event:fd3435ff54715f1ab731457c7c5343ca",
+      "target_id": "entity:24fa13a6a2bf5bf088c92112d934eae4",
+      "relation_family": "semantic_role",
+      "predicate_raw": "money_discussed",
+      "canonical_predicate_id": "can:a82d66b853f5836f0e62f46b",
+      "temporal_kind": null,
+      "description": "Role 'money_discussed' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "send you money in order to collect it",
+          "start_char": 214,
+          "end_char": 251,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_objection_content:3",
+        "response_sha256": "3bb0fb6ac4331b788bf09b5991356d25d234378f09bc0d5a69d96cf64e3661a5",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:97f97217a8a552818392836a6e8a3f1f",
+      "source_id": "event:fd3435ff54715f1ab731457c7c5343ca",
+      "target_id": "entity:12419c406e2055b29b8b9c8600a2ef2f",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "if I won I shouldn't have to send you money in order to collect it",
+          "start_char": 185,
+          "end_char": 251,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_objection_content:speaker_ref",
+        "response_sha256": "3bb0fb6ac4331b788bf09b5991356d25d234378f09bc0d5a69d96cf64e3661a5",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:9f709c73155b5339a2515cd947aace33",
+      "source_id": "event:ffdba0ea9b84558db09de9de4dd847ac",
+      "target_id": "entity:b9f1ed8025f753a7b101fbc75228f605",
+      "relation_family": "semantic_role",
+      "predicate_raw": "actor",
+      "canonical_predicate_id": "can:841ee2b8eb36f459e8160bce",
+      "temporal_kind": null,
+      "description": "Role 'actor' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "The caller hung up.",
+          "start_char": 253,
+          "end_char": 272,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_caller_hangs_up:1",
+        "response_sha256": "3bb0fb6ac4331b788bf09b5991356d25d234378f09bc0d5a69d96cf64e3661a5",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:7cb93c5e2068501b94d3a71a6e1bf10b",
+      "source_id": "event:f7f491271bd35c0e9690e990594923b6",
+      "target_id": "event:5709280fcf9251c6931171bedd20ede4",
+      "relation_family": "interaction",
+      "predicate_raw": "communicates the claim that",
+      "canonical_predicate_id": "can:3ce8484e04ee08f9ce4f3e17",
+      "temporal_kind": null,
+      "description": "The caller's telling conveys the proposition that the consumer had won millions.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Told consumer they had won millions in the sweepstakes.",
+          "start_char": 0,
+          "end_char": 55,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel_tells_claim",
+        "response_sha256": "3bb0fb6ac4331b788bf09b5991356d25d234378f09bc0d5a69d96cf64e3661a5",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:fbaa5e50f0bc515abfd31490ff89d897",
+      "source_id": "event:f7f491271bd35c0e9690e990594923b6",
+      "target_id": "event:3b501992e2df5fd28eced77da36fcddb",
+      "relation_family": "temporal",
+      "predicate_raw": "is followed by the card-purchase requirement",
+      "canonical_predicate_id": "can:67825aafaab945dc9b87acbb",
+      "temporal_kind": "precedence",
+      "description": "The narrative presents the caller's statement about the winnings before the card-purchase requirement.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "Told consumer they had won millions in the sweepstakes. In order for them to collect the money they needed to go and buy I-Tune cards in the amount of $2,500.00.",
+          "start_char": 0,
+          "end_char": 161,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel_claim_then_requirement",
+        "response_sha256": "3bb0fb6ac4331b788bf09b5991356d25d234378f09bc0d5a69d96cf64e3661a5",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:a760b0f09ce75538a58dcc2fd3c66d10",
+      "source_id": "event:3b501992e2df5fd28eced77da36fcddb",
+      "target_id": "event:1e68ba5ba9f6547e9a6f476b48712d3f",
+      "relation_family": "interaction",
+      "predicate_raw": "requests or directs",
+      "canonical_predicate_id": "can:bc3aad29492ce317b8eddf5b",
+      "temporal_kind": null,
+      "description": "The caller's communicated requirement presents buying the cards as an action for the consumer to take; it does not establish that the purchase occurred.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "they needed to go and buy I-Tune cards in the amount of $2,500.00",
+          "start_char": 95,
+          "end_char": 160,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel_instruction_purchase",
+        "response_sha256": "3bb0fb6ac4331b788bf09b5991356d25d234378f09bc0d5a69d96cf64e3661a5",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:66b114947f0f5c9fa237ffc64082163f",
+      "source_id": "event:1e68ba5ba9f6547e9a6f476b48712d3f",
+      "target_id": "event:1743ab40b70653f6b9f8bcef92352029",
+      "relation_family": "dependency",
+      "predicate_raw": "is presented as necessary in order to",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The caller presented buying the cards as a prerequisite to the consumer collecting the money.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "In order for them to collect the money they needed to go and buy I-Tune cards",
+          "start_char": 56,
+          "end_char": 133,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel_purchase_required_for_collection",
+        "response_sha256": "3bb0fb6ac4331b788bf09b5991356d25d234378f09bc0d5a69d96cf64e3661a5",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:4d19aaa10e5055c58f8d8a78e668737e",
+      "source_id": "event:ecb07b7336fe5796a6a777b4bf07617a",
+      "target_id": "event:3b501992e2df5fd28eced77da36fcddb",
+      "relation_family": "interaction",
+      "predicate_raw": "objects to the requirement in",
+      "canonical_predicate_id": "can:8f317e5f56a97f9804cc99a9",
+      "temporal_kind": null,
+      "description": "The consumer's objection addresses the caller's instruction to buy cards in order to collect the money.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "In order for them to collect the money they needed to go and buy I-Tune cards",
+          "start_char": 56,
+          "end_char": 133,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "The consumer told them if I won I shouldn't have to send you money in order to collect it.",
+          "start_char": 162,
+          "end_char": 252,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel_objection_responds",
+        "response_sha256": "3bb0fb6ac4331b788bf09b5991356d25d234378f09bc0d5a69d96cf64e3661a5",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:909979bb6d07517384337dc2094d4282",
+      "source_id": "event:ecb07b7336fe5796a6a777b4bf07617a",
+      "target_id": "event:fd3435ff54715f1ab731457c7c5343ca",
+      "relation_family": "interaction",
+      "predicate_raw": "communicates the objection that",
+      "canonical_predicate_id": "can:718944747b3a8138e9c5d16e",
+      "temporal_kind": null,
+      "description": "The consumer's communication conveys their conditional objection to sending money to collect the winnings.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "The consumer told them if I won I shouldn't have to send you money in order to collect it.",
+          "start_char": 162,
+          "end_char": 252,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel_objection_conveys",
+        "response_sha256": "3bb0fb6ac4331b788bf09b5991356d25d234378f09bc0d5a69d96cf64e3661a5",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:9d897c591a9b5f04aed49056a41d25e8",
+      "source_id": "event:ecb07b7336fe5796a6a777b4bf07617a",
+      "target_id": "event:ffdba0ea9b84558db09de9de4dd847ac",
+      "relation_family": "temporal",
+      "predicate_raw": "is followed by",
+      "canonical_predicate_id": "can:34a8430cef25bf53774de4be",
+      "temporal_kind": "precedence",
+      "description": "The caller's hang-up is narrated after the consumer's objection.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "The consumer told them if I won I shouldn't have to send you money in order to collect it. The caller hung up.",
+          "start_char": 162,
+          "end_char": 272,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel_objection_then_hangup",
+        "response_sha256": "3bb0fb6ac4331b788bf09b5991356d25d234378f09bc0d5a69d96cf64e3661a5",
+        "response_attempt": 1
+      }
+    }
+  ],
+  "unresolved": [
+    {
+      "stage": "pass2",
+      "record_type": "relation",
+      "reason": "ambiguous_relation_abstained",
+      "raw_record": {
+        "local_id": "rel_hangup_response",
+        "source_ref": "ev_caller_hangs_up",
+        "target_ref": "ev_consumer_objection",
+        "predicate_raw": "occurs in response to",
+        "relation_family": "interaction",
+        "description": "The caller hung up immediately after the consumer's objection, indicating a response in the conversational exchange without establishing a specific motive.",
+        "certainty": "ambiguous",
+        "evidence": [
+          {
+            "quote": "The consumer told them if I won I shouldn't have to send you money in order to collect it. The caller hung up."
+          }
+        ]
+      },
+      "related_ids": [
+        "ev_caller_hangs_up",
+        "ev_consumer_objection"
+      ]
+    },
+    {
+      "stage": "refinement",
+      "record_type": "issue",
+      "reason": "unresolved_review_item",
+      "raw_record": {
+        "issue": "The caller hung up after the consumer's objection in the narrative, but whether the hang-up was a response to the objection or had any particular motive is not established.",
+        "evidence_quotes": [
+          "The consumer told them if I won I shouldn't have to send you money in order to collect it. The caller hung up."
+        ]
+      },
+      "related_ids": []
+    }
+  ]
+}

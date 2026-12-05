@@ -1,0 +1,844 @@
+{
+  "report_id": "238128",
+  "narrative_sha256": "e6d03a77e1b50a8859450d8ef6e7f4c72a66f6e0f98b79f5d6cc440b1393daaa",
+  "schema_version": "sskg_event_graph_v0.1",
+  "status": "partial",
+  "nodes": [
+    {
+      "node_id": "entity:4f391394b56a5aa78ddf2d53ebd4ecd6",
+      "node_class": "Entity",
+      "local_id": "ent1",
+      "label": "Narrator",
+      "description": "The person who received the voicemail and reports not answering.",
+      "entity_type_raw": "person",
+      "canonical_type_id": "can:17607268da7cce488bb52adc",
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "I did not answer",
+          "start_char": 223,
+          "end_char": 239,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent1",
+        "response_sha256": "4ddd3d0bd3c2a608967d0797676a9d85df472510071fbc7aec69e4c6302dd53e",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:09c034821728559cbc41244cf82ed051",
+      "node_class": "Entity",
+      "local_id": "ent2",
+      "label": "Unidentified robocaller",
+      "description": "The unidentified source of the voicemail.",
+      "entity_type_raw": "caller",
+      "canonical_type_id": "can:2bb50ab3633ecb0ef02f4102",
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "A voice mail (robocall) was left on my cell phone from 646-355-3669",
+          "start_char": 12,
+          "end_char": 79,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent2",
+        "response_sha256": "4ddd3d0bd3c2a608967d0797676a9d85df472510071fbc7aec69e4c6302dd53e",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:6be289a63ede5ae4a5e17843ec68defc",
+      "node_class": "Entity",
+      "local_id": "ent3",
+      "label": "646-355-3669",
+      "description": "The number from which the voicemail came.",
+      "entity_type_raw": "phone_number",
+      "canonical_type_id": "can:cbd9e23feca156d46fab0e36",
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "from 646-355-3669",
+          "start_char": 62,
+          "end_char": 79,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent3",
+        "response_sha256": "4ddd3d0bd3c2a608967d0797676a9d85df472510071fbc7aec69e4c6302dd53e",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:7ebe6908ae0a59959e427e5a53a9c9ee",
+      "node_class": "Entity",
+      "local_id": "ent4",
+      "label": "Local police",
+      "description": "The police whom the voicemail claimed would take the narrator into custody.",
+      "entity_type_raw": "institution",
+      "canonical_type_id": "can:79492d43d7dcda0c7ed24c61",
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "by the local police",
+          "start_char": 118,
+          "end_char": 137,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent4",
+        "response_sha256": "4ddd3d0bd3c2a608967d0797676a9d85df472510071fbc7aec69e4c6302dd53e",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:01aadfdc734d54e789fbb37c41724ffa",
+      "node_class": "Entity",
+      "local_id": "ent5",
+      "label": "New York",
+      "description": "The location displayed for the number.",
+      "entity_type_raw": "location",
+      "canonical_type_id": "can:28e9590a866ea78ffefe605f",
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "The number showed as New York.",
+          "start_char": 191,
+          "end_char": 221,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent5",
+        "response_sha256": "4ddd3d0bd3c2a608967d0797676a9d85df472510071fbc7aec69e4c6302dd53e",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:70391f9b5d8752d99a609a00f0f2721a",
+      "node_class": "Event",
+      "local_id": "ev1",
+      "label": "Robocall voicemail left",
+      "description": "An unidentified robocaller left a voicemail for the narrator.",
+      "event_type_raw": "voicemail",
+      "canonical_type_id": "can:e35e16d28bc6f7a481349d54",
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:4f391394b56a5aa78ddf2d53ebd4ecd6"
+      },
+      "polarity": "positive",
+      "speech_act": "leave voicemail",
+      "speaker_local_id": "ent2",
+      "speaker_id": "entity:09c034821728559cbc41244cf82ed051",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "A voice mail (robocall) was left on my cell phone from 646-355-3669",
+          "start_char": 12,
+          "end_char": 79,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev1",
+        "response_sha256": "4ddd3d0bd3c2a608967d0797676a9d85df472510071fbc7aec69e4c6302dd53e",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:34bb11bb6e615de49027c3d460885729",
+      "node_class": "Event",
+      "local_id": "ev2",
+      "label": "Claimed future custody",
+      "description": "The voicemail claimed that the narrator would be taken into custody by local police.",
+      "event_type_raw": "custody",
+      "canonical_type_id": null,
+      "event_kind": "occurrence",
+      "realization_status": "not_performed",
+      "modality": "possible",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "alleged",
+        "source_entity_local_id": "ent2",
+        "source_entity_id": "entity:09c034821728559cbc41244cf82ed051"
+      },
+      "polarity": "positive",
+      "speech_act": "claim",
+      "speaker_local_id": "ent2",
+      "speaker_id": "entity:09c034821728559cbc41244cf82ed051",
+      "temporal_mentions": [
+        {
+          "quote": "would be taken into custody",
+          "start_char": 90,
+          "end_char": 117,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "stating I would be taken into custody by the local police",
+          "start_char": 80,
+          "end_char": 137,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev2",
+        "response_sha256": "4ddd3d0bd3c2a608967d0797676a9d85df472510071fbc7aec69e4c6302dd53e",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:c115bbb94975563d914dde6042ad1464",
+      "node_class": "Event",
+      "local_id": "ev4",
+      "label": "Narrator did not answer",
+      "description": "The narrator reports not answering the call.",
+      "event_type_raw": "nonresponse",
+      "canonical_type_id": "can:fce32c2486cc2f0312f8dc2d",
+      "event_kind": "occurrence",
+      "realization_status": "not_performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:4f391394b56a5aa78ddf2d53ebd4ecd6"
+      },
+      "polarity": "negative",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "I did not answer",
+          "start_char": 223,
+          "end_char": 239,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev4",
+        "response_sha256": "4ddd3d0bd3c2a608967d0797676a9d85df472510071fbc7aec69e4c6302dd53e",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:2b792d3f730d5120a7c579be2a098538",
+      "node_class": "Event",
+      "local_id": "ev5",
+      "label": "Several out-of-state calls received",
+      "description": "The narrator reports receiving several calls from out of state on a daily basis.",
+      "event_type_raw": "incoming_calls",
+      "canonical_type_id": "can:b89c90f29bbd03db066a2faa",
+      "event_kind": "occurrence",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:4f391394b56a5aa78ddf2d53ebd4ecd6"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": "daily",
+      "evidence": [
+        {
+          "quote": "I am getting several calls from out of state daily",
+          "start_char": 243,
+          "end_char": 293,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev5",
+        "response_sha256": "4ddd3d0bd3c2a608967d0797676a9d85df472510071fbc7aec69e4c6302dd53e",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:0822bcac56b2585fa4e031f4b6fb3a4a",
+      "node_class": "Event",
+      "local_id": "ev6",
+      "label": "Calls appear suspicious to narrator",
+      "description": "The narrator assesses the several out-of-state calls as suspicious.",
+      "event_type_raw": "suspicion_assessment",
+      "canonical_type_id": "can:f347c56469ca7cce7745729b",
+      "event_kind": "state",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "believed",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:4f391394b56a5aa78ddf2d53ebd4ecd6"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "I am getting several calls from out of state daily that look suspicious.",
+          "start_char": 243,
+          "end_char": 315,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev6",
+        "response_sha256": "4ddd3d0bd3c2a608967d0797676a9d85df472510071fbc7aec69e4c6302dd53e",
+        "response_attempt": 1
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "edge:8dc8dc606cd95c3390bf3906382a80dc",
+      "source_id": "event:70391f9b5d8752d99a609a00f0f2721a",
+      "target_id": "entity:09c034821728559cbc41244cf82ed051",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Role 'speaker' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "A voice mail (robocall) was left",
+          "start_char": 12,
+          "end_char": 44,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev1:1",
+        "response_sha256": "4ddd3d0bd3c2a608967d0797676a9d85df472510071fbc7aec69e4c6302dd53e",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:713dbbcc40ea54b796f3a610fb33ef27",
+      "source_id": "event:70391f9b5d8752d99a609a00f0f2721a",
+      "target_id": "entity:4f391394b56a5aa78ddf2d53ebd4ecd6",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": "can:766a8edd04ff79d35a8d0334",
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "on my cell phone",
+          "start_char": 45,
+          "end_char": 61,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev1:2",
+        "response_sha256": "4ddd3d0bd3c2a608967d0797676a9d85df472510071fbc7aec69e4c6302dd53e",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:9b466ffce95257af97f6ebbee8fa45b0",
+      "source_id": "event:70391f9b5d8752d99a609a00f0f2721a",
+      "target_id": "entity:6be289a63ede5ae4a5e17843ec68defc",
+      "relation_family": "semantic_role",
+      "predicate_raw": "originating_number",
+      "canonical_predicate_id": "can:091cd0cb89f9e24b76a5a0a7",
+      "temporal_kind": null,
+      "description": "Role 'originating_number' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "from 646-355-3669",
+          "start_char": 62,
+          "end_char": 79,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev1:3",
+        "response_sha256": "4ddd3d0bd3c2a608967d0797676a9d85df472510071fbc7aec69e4c6302dd53e",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:6dced6ad413053de966c7c38cdbac4fe",
+      "source_id": "event:70391f9b5d8752d99a609a00f0f2721a",
+      "target_id": "entity:09c034821728559cbc41244cf82ed051",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "A voice mail (robocall) was left on my cell phone from 646-355-3669",
+          "start_char": 12,
+          "end_char": 79,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev1:speaker_ref",
+        "response_sha256": "4ddd3d0bd3c2a608967d0797676a9d85df472510071fbc7aec69e4c6302dd53e",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:87da18c979e95c16bc6a65d1110d99a3",
+      "source_id": "event:34bb11bb6e615de49027c3d460885729",
+      "target_id": "entity:4f391394b56a5aa78ddf2d53ebd4ecd6",
+      "relation_family": "semantic_role",
+      "predicate_raw": "person_to_be_taken_into_custody",
+      "canonical_predicate_id": "can:4c9e095734c9656b4881a58e",
+      "temporal_kind": null,
+      "description": "Role 'person_to_be_taken_into_custody' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I would be taken into custody",
+          "start_char": 88,
+          "end_char": 117,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev2:1",
+        "response_sha256": "4ddd3d0bd3c2a608967d0797676a9d85df472510071fbc7aec69e4c6302dd53e",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:1a4f83c9de975dea8c0a9436fcdaf5ea",
+      "source_id": "event:34bb11bb6e615de49027c3d460885729",
+      "target_id": "entity:7ebe6908ae0a59959e427e5a53a9c9ee",
+      "relation_family": "semantic_role",
+      "predicate_raw": "asserted_agent",
+      "canonical_predicate_id": "can:634b854908524c9481339dda",
+      "temporal_kind": null,
+      "description": "Role 'asserted_agent' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "by the local police",
+          "start_char": 118,
+          "end_char": 137,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev2:2",
+        "response_sha256": "4ddd3d0bd3c2a608967d0797676a9d85df472510071fbc7aec69e4c6302dd53e",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:67f3f5b31ac0545d8ca9157d728b0a4a",
+      "source_id": "event:34bb11bb6e615de49027c3d460885729",
+      "target_id": "entity:09c034821728559cbc41244cf82ed051",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "stating I would be taken into custody by the local police",
+          "start_char": 80,
+          "end_char": 137,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev2:speaker_ref",
+        "response_sha256": "4ddd3d0bd3c2a608967d0797676a9d85df472510071fbc7aec69e4c6302dd53e",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:396ae2db03ee538da1663fbf63d54d67",
+      "source_id": "event:c115bbb94975563d914dde6042ad1464",
+      "target_id": "entity:4f391394b56a5aa78ddf2d53ebd4ecd6",
+      "relation_family": "semantic_role",
+      "predicate_raw": "person_who_did_not_answer",
+      "canonical_predicate_id": "can:6ef65beead6111e11e97289d",
+      "temporal_kind": null,
+      "description": "Role 'person_who_did_not_answer' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I did not answer",
+          "start_char": 223,
+          "end_char": 239,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev4:1",
+        "response_sha256": "4ddd3d0bd3c2a608967d0797676a9d85df472510071fbc7aec69e4c6302dd53e",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:884fde380725501e8406216a4fb7cd5f",
+      "source_id": "event:2b792d3f730d5120a7c579be2a098538",
+      "target_id": "entity:4f391394b56a5aa78ddf2d53ebd4ecd6",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": "can:766a8edd04ff79d35a8d0334",
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I am getting several calls from out of state daily",
+          "start_char": 243,
+          "end_char": 293,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev5:1",
+        "response_sha256": "4ddd3d0bd3c2a608967d0797676a9d85df472510071fbc7aec69e4c6302dd53e",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:712bed5f035d529eacf6eaebb6ea968c",
+      "source_id": "event:0822bcac56b2585fa4e031f4b6fb3a4a",
+      "target_id": "entity:4f391394b56a5aa78ddf2d53ebd4ecd6",
+      "relation_family": "semantic_role",
+      "predicate_raw": "assessor",
+      "canonical_predicate_id": "can:c28a3850f60a999895ceeb93",
+      "temporal_kind": null,
+      "description": "Role 'assessor' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "that look suspicious",
+          "start_char": 294,
+          "end_char": 314,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev6:1",
+        "response_sha256": "4ddd3d0bd3c2a608967d0797676a9d85df472510071fbc7aec69e4c6302dd53e",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:ecc9d10a71645230bb35e6f51309cbd0",
+      "source_id": "event:70391f9b5d8752d99a609a00f0f2721a",
+      "target_id": "event:34bb11bb6e615de49027c3d460885729",
+      "relation_family": "interaction",
+      "predicate_raw": "voicemail communicates the claim that the narrator would be taken into custody",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The custody claim was conveyed in the voicemail.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "A voice mail (robocall) was left on my cell phone",
+          "start_char": 12,
+          "end_char": 61,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "stating I would be taken into custody by the local police",
+          "start_char": 80,
+          "end_char": 137,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel1",
+        "response_sha256": "4ddd3d0bd3c2a608967d0797676a9d85df472510071fbc7aec69e4c6302dd53e",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:a049e45f854c5f6da29cda56e16f1df7",
+      "source_id": "event:c115bbb94975563d914dde6042ad1464",
+      "target_id": "event:70391f9b5d8752d99a609a00f0f2721a",
+      "relation_family": "temporal",
+      "predicate_raw": "unanswered call is followed by voicemail being left",
+      "canonical_predicate_id": "can:706adee671fd11e0ce71dbfb",
+      "temporal_kind": "precedence",
+      "description": "The narrator's nonresponse is associated with the call resulting in a voicemail being left.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "A voice mail (robocall) was left on my cell phone",
+          "start_char": 12,
+          "end_char": 61,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "I did not answer",
+          "start_char": 223,
+          "end_char": 239,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel4",
+        "response_sha256": "4ddd3d0bd3c2a608967d0797676a9d85df472510071fbc7aec69e4c6302dd53e",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:bd9e979cae835627b3454637b5f2b162",
+      "source_id": "event:0822bcac56b2585fa4e031f4b6fb3a4a",
+      "target_id": "event:c115bbb94975563d914dde6042ad1464",
+      "relation_family": "causal",
+      "predicate_raw": "provides the stated reason for not answering",
+      "canonical_predicate_id": "can:6fa4f90f98651e73416f88ce",
+      "temporal_kind": null,
+      "description": "The narrator links the suspicious appearance of the recurring calls to not answering.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "I did not answer as I am getting several calls from out of state daily that look suspicious.",
+          "start_char": 223,
+          "end_char": 315,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel6",
+        "response_sha256": "4ddd3d0bd3c2a608967d0797676a9d85df472510071fbc7aec69e4c6302dd53e",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:913ad87ec64859efa56292e89cbe1ac8",
+      "source_id": "entity:6be289a63ede5ae4a5e17843ec68defc",
+      "target_id": "entity:01aadfdc734d54e789fbb37c41724ffa",
+      "relation_family": "entity_relation",
+      "predicate_raw": "displayed_as",
+      "canonical_predicate_id": "can:7120c6997cb97bfd39a5bd1d",
+      "temporal_kind": null,
+      "description": "The number was displayed as New York.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "The number showed as New York.",
+          "start_char": 191,
+          "end_char": 221,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel7",
+        "response_sha256": "4ddd3d0bd3c2a608967d0797676a9d85df472510071fbc7aec69e4c6302dd53e",
+        "response_attempt": 1
+      }
+    }
+  ],
+  "unresolved": [
+    {
+      "stage": "pass1",
+      "record_type": "Event",
+      "reason": "quote_not_found",
+      "raw_record": {
+        "local_id": "ev3",
+        "event_type": "allegation",
+        "label": "Claimed existence of four serious allegations",
+        "description": "The voicemail asserted that four serious allegations existed against the narrator.",
+        "event_kind": "proposition",
+        "realization_status": "unknown",
+        "modality": "actual",
+        "assertion": {
+          "source_kind": "quoted_actor",
+          "source_entity_ref": "ent2",
+          "epistemic_status": "alleged"
+        },
+        "polarity": "positive",
+        "speech_act": "claim",
+        "speaker_ref": "ent2",
+        "arguments": [
+          {
+            "role": "person_mentioned_against",
+            "entity_ref": "ent1",
+            "evidence": {
+              "quote": "against me"
+            }
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "there were 4 serious allegations against me"
+          }
+        ]
+      },
+      "related_ids": [
+        "ev3"
+      ]
+    },
+    {
+      "stage": "pass2",
+      "record_type": "relation",
+      "reason": "unknown_or_rejected_endpoint",
+      "raw_record": {
+        "local_id": "rel2",
+        "source_ref": "ev1",
+        "target_ref": "ev3",
+        "predicate_raw": "voicemail communicates the claim that four serious allegations existed",
+        "relation_family": "interaction",
+        "description": "The claim about four serious allegations was conveyed in the voicemail.",
+        "certainty": "explicit",
+        "evidence": [
+          {
+            "quote": "A voice mail (robocall) was left on my cell phone"
+          },
+          {
+            "quote": "because they were 4 serious allegations against me"
+          }
+        ]
+      },
+      "related_ids": [
+        "ev1",
+        "ev3"
+      ]
+    },
+    {
+      "stage": "pass2",
+      "record_type": "relation",
+      "reason": "unknown_or_rejected_endpoint",
+      "raw_record": {
+        "local_id": "rel3",
+        "source_ref": "ev3",
+        "target_ref": "ev2",
+        "predicate_raw": "is stated as the reason for",
+        "relation_family": "causal",
+        "description": "Within the voicemail's claim, the alleged serious allegations are given as the reason for the threatened custody.",
+        "certainty": "explicit",
+        "evidence": [
+          {
+            "quote": "I would be taken into custody by the local police because they were 4 serious allegations against me."
+          }
+        ]
+      },
+      "related_ids": [
+        "ev3",
+        "ev2"
+      ]
+    },
+    {
+      "stage": "pass2",
+      "record_type": "relation",
+      "reason": "relation_family_endpoint_classes",
+      "raw_record": {
+        "local_id": "rel5",
+        "source_ref": "ev5",
+        "target_ref": "ev6",
+        "predicate_raw": "calls are assessed as suspicious",
+        "relation_family": "semantic_role",
+        "description": "The repeated out-of-state calls are the calls the narrator considers suspicious.",
+        "certainty": "explicit",
+        "evidence": [
+          {
+            "quote": "I am getting several calls from out of state daily that look suspicious."
+          }
+        ]
+      },
+      "related_ids": [
+        "ev5",
+        "ev6"
+      ]
+    },
+    {
+      "stage": "refinement",
+      "record_type": "stage",
+      "reason": "refinement_transaction_rejected",
+      "raw_record": {
+        "failure_type": "ValueError",
+        "detail": "refined_graph_invalid:[{'code': 'invalid_endpoint', 'edge_id': 'edge:22e747717e395150b9a6a69b8236c3ef'}, {'code': 'invalid_endpoint', 'edge_id': 'edge:be46b54e9b6d52608ed3ad90ed789282'}]"
+      },
+      "related_ids": []
+    }
+  ]
+}

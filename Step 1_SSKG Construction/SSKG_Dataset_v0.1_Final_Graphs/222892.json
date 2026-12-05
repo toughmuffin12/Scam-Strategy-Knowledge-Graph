@@ -1,0 +1,1803 @@
+{
+  "report_id": "222892",
+  "narrative_sha256": "ae274459ffe03e8373b85090365c1e6b61b45214b3e43923e68a8b4dbdb685e3",
+  "schema_version": "sskg_event_graph_v0.1",
+  "status": "partial",
+  "nodes": [
+    {
+      "node_id": "entity:6aa7376ca6175826a63f050b4f21d0a0",
+      "node_class": "Entity",
+      "local_id": "ent_company",
+      "label": "the company",
+      "description": "The company described as making calls from several different phone numbers.",
+      "entity_type_raw": "organization",
+      "canonical_type_id": "can:39b8a450f419676707627828",
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "This company calls from several different numbers",
+          "start_char": 0,
+          "end_char": 49,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent_company",
+        "response_sha256": "df270bac1697160fa3d40949f698ee9cbbae85cb09a0cbe2fa05dc8141632082",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:03466a3ebf7c51fab74c5bd8ad8621ad",
+      "node_class": "Entity",
+      "local_id": "ent_recipient",
+      "label": "the person called",
+      "description": "The person addressed as “you” who may press 2, refuse information collection, or call back.",
+      "entity_type_raw": "person",
+      "canonical_type_id": "can:17607268da7cce488bb52adc",
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "If you say no",
+          "start_char": 304,
+          "end_char": 317,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent_recipient",
+        "response_sha256": "df270bac1697160fa3d40949f698ee9cbbae85cb09a0cbe2fa05dc8141632082",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:e4f8489315a3558682ad69f599640291",
+      "node_class": "Entity",
+      "local_id": "ent_automatic_system",
+      "label": "automatic system",
+      "description": "The automated system at the start of the call.",
+      "entity_type_raw": "system",
+      "canonical_type_id": "can:270f1c53fd58e8ad35373381",
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "It starts with an automatic system",
+          "start_char": 95,
+          "end_char": 129,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent_automatic_system",
+        "response_sha256": "df270bac1697160fa3d40949f698ee9cbbae85cb09a0cbe2fa05dc8141632082",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:659c980b824656529411bada7608d60c",
+      "node_class": "Entity",
+      "local_id": "ent_agent",
+      "label": "agent",
+      "description": "The agent to whom the call connects after the recipient pushes 2.",
+      "entity_type_raw": "person",
+      "canonical_type_id": "can:17607268da7cce488bb52adc",
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "it connects you to a \"agent\"",
+          "start_char": 151,
+          "end_char": 179,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent_agent",
+        "response_sha256": "df270bac1697160fa3d40949f698ee9cbbae85cb09a0cbe2fa05dc8141632082",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:510c2fe7ec395b09a8d9be86ad71cbe9",
+      "node_class": "Entity",
+      "local_id": "ent_phone_numbers",
+      "label": "caller phone numbers",
+      "description": "The several caller numbers used for outgoing calls; a number used for calling back is described as out of service.",
+      "entity_type_raw": "communication_endpoint",
+      "canonical_type_id": "can:cba04b53850b6b1f72867174",
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "from several different numbers",
+          "start_char": 19,
+          "end_char": 49,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent_phone_numbers",
+        "response_sha256": "df270bac1697160fa3d40949f698ee9cbbae85cb09a0cbe2fa05dc8141632082",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:252af418c7b85b85a225dd9212b54afe",
+      "node_class": "Event",
+      "local_id": "ev_incoming_call",
+      "label": "Company calls the recipient",
+      "description": "The company calls the recipient from several different numbers using the area code of the recipient's phone.",
+      "event_type_raw": "call",
+      "canonical_type_id": "can:644e59ca9d2f80c0aa6734c0",
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": null,
+        "source_entity_id": null
+      },
+      "polarity": "positive",
+      "speech_act": "call",
+      "speaker_local_id": "ent_company",
+      "speaker_id": "entity:6aa7376ca6175826a63f050b4f21d0a0",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "This company calls from several different numbers with the area code that your phone is using.",
+          "start_char": 0,
+          "end_char": 94,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_incoming_call",
+        "response_sha256": "df270bac1697160fa3d40949f698ee9cbbae85cb09a0cbe2fa05dc8141632082",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:fcd72b48a7c85c868f39e3e70ce586d1",
+      "node_class": "Event",
+      "local_id": "ev_automated_start",
+      "label": "Call starts with an automatic system",
+      "description": "The call begins with an automatic system.",
+      "event_type_raw": "call_phase",
+      "canonical_type_id": "can:00d686617b6c7541b7669e0d",
+      "event_kind": "occurrence",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": null,
+        "source_entity_id": null
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "It starts with an automatic system",
+          "start_char": 95,
+          "end_char": 129,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_automated_start",
+        "response_sha256": "df270bac1697160fa3d40949f698ee9cbbae85cb09a0cbe2fa05dc8141632082",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:c213667a85455fa3a48147654e34ff46",
+      "node_class": "Event",
+      "local_id": "ev_press_two",
+      "label": "Recipient pushes 2",
+      "description": "The recipient pushes 2 during the automated call process.",
+      "event_type_raw": "button_press",
+      "canonical_type_id": "can:893c26d52c0dcf1814ccf475",
+      "event_kind": "occurrence",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": null,
+        "source_entity_id": null
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [
+        {
+          "quote": "after you push 2",
+          "start_char": 134,
+          "end_char": 150,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "after you push 2",
+          "start_char": 134,
+          "end_char": 150,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_press_two",
+        "response_sha256": "df270bac1697160fa3d40949f698ee9cbbae85cb09a0cbe2fa05dc8141632082",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:42e6cf2a9bab56849e6e7c7393d08665",
+      "node_class": "Event",
+      "local_id": "ev_connect_agent",
+      "label": "Recipient is connected to an agent",
+      "description": "After the recipient pushes 2, the call connects the recipient to an agent.",
+      "event_type_raw": "connection",
+      "canonical_type_id": "can:3a3e28b9ffadeeafea6b0ad0",
+      "event_kind": "occurrence",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": null,
+        "source_entity_id": null
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [
+        {
+          "quote": "after you push 2",
+          "start_char": 134,
+          "end_char": 150,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "after you push 2 it connects you to a \"agent\"",
+          "start_char": 134,
+          "end_char": 179,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_connect_agent",
+        "response_sha256": "df270bac1697160fa3d40949f698ee9cbbae85cb09a0cbe2fa05dc8141632082",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:7d39820ec2c1503b81eec50b16a4de8e",
+      "node_class": "Event",
+      "local_id": "ev_loan_claim",
+      "label": "Agent tells recipient they are approved for a loan",
+      "description": "The agent tells the recipient that they have been approved for a loan.",
+      "event_type_raw": "claim",
+      "canonical_type_id": "can:64b6e7297e67517b8d50e7d0",
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": null,
+        "source_entity_id": null
+      },
+      "polarity": "positive",
+      "speech_act": "claim",
+      "speaker_local_id": "ent_agent",
+      "speaker_id": "entity:659c980b824656529411bada7608d60c",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "once you are connected to an agent they tell you that you have bee approved for a loan",
+          "start_char": 180,
+          "end_char": 266,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_loan_claim",
+        "response_sha256": "df270bac1697160fa3d40949f698ee9cbbae85cb09a0cbe2fa05dc8141632082",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:efc28ca3569b53abbf57f05fe3a69958",
+      "node_class": "Event",
+      "local_id": "ev_loan_approval_proposition",
+      "label": "Recipient is represented as approved for a loan",
+      "description": "The proposition communicated by the agent is that the recipient has been approved for a loan; the narrative reports the agent's claim and does not independently establish its truth.",
+      "event_type_raw": "loan_approval",
+      "canonical_type_id": null,
+      "event_kind": "proposition",
+      "realization_status": "unknown",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "ent_agent",
+        "source_entity_id": "entity:659c980b824656529411bada7608d60c"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": "ent_agent",
+      "speaker_id": "entity:659c980b824656529411bada7608d60c",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "they tell you that you have bee approved for a loan",
+          "start_char": 215,
+          "end_char": 266,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_loan_approval_proposition",
+        "response_sha256": "df270bac1697160fa3d40949f698ee9cbbae85cb09a0cbe2fa05dc8141632082",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:0d685b23c7df57c2a01cec99daad5235",
+      "node_class": "Event",
+      "local_id": "ev_information_request",
+      "label": "Agent asks to collect the recipient's information",
+      "description": "The agent asks whether they can collect the recipient's information.",
+      "event_type_raw": "request",
+      "canonical_type_id": "can:fc27c6e333008b75419a4f8c",
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": null,
+        "source_entity_id": null
+      },
+      "polarity": "positive",
+      "speech_act": "request",
+      "speaker_local_id": "ent_agent",
+      "speaker_id": "entity:659c980b824656529411bada7608d60c",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "they tell you that you have bee approved for a loan and can we collect your information.",
+          "start_char": 215,
+          "end_char": 303,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_information_request",
+        "response_sha256": "df270bac1697160fa3d40949f698ee9cbbae85cb09a0cbe2fa05dc8141632082",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:bd2f7c35d4c75a9d9bdea4dad58bec33",
+      "node_class": "Event",
+      "local_id": "ev_collect_information",
+      "label": "Collection of recipient information",
+      "description": "The agent's requested action is to collect the recipient's information. The narrative does not establish that collection occurs.",
+      "event_type_raw": "information_collection",
+      "canonical_type_id": "can:6a7ea910bc54160aee1d4352",
+      "event_kind": "occurrence",
+      "realization_status": "not_performed",
+      "modality": "requested",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "ent_agent",
+        "source_entity_id": "entity:659c980b824656529411bada7608d60c"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": "ent_agent",
+      "speaker_id": "entity:659c980b824656529411bada7608d60c",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "can we collect your information",
+          "start_char": 271,
+          "end_char": 302,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_collect_information",
+        "response_sha256": "df270bac1697160fa3d40949f698ee9cbbae85cb09a0cbe2fa05dc8141632082",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:9fe18196f3655e559dc1dd9c265e2641",
+      "node_class": "Event",
+      "local_id": "ev_refusal",
+      "label": "Recipient says no",
+      "description": "In the stated conditional branch, the recipient refuses.",
+      "event_type_raw": "refusal",
+      "canonical_type_id": "can:0c3dc6e96ac6c8a66595818a",
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "conditional",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": null,
+        "source_entity_id": null
+      },
+      "polarity": "negative",
+      "speech_act": "refusal",
+      "speaker_local_id": "ent_recipient",
+      "speaker_id": "entity:03466a3ebf7c51fab74c5bd8ad8621ad",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "If you say no",
+          "start_char": 304,
+          "end_char": 317,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_refusal",
+        "response_sha256": "df270bac1697160fa3d40949f698ee9cbbae85cb09a0cbe2fa05dc8141632082",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:e02a6db997f25d14bc681e017bed9271",
+      "node_class": "Event",
+      "local_id": "ev_hang_up",
+      "label": "Caller hangs up",
+      "description": "In the branch where the recipient says no, the caller hangs up.",
+      "event_type_raw": "call_termination",
+      "canonical_type_id": "can:49a3e93cd950ed635a9ac9e4",
+      "event_kind": "occurrence",
+      "realization_status": "performed",
+      "modality": "conditional",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": null,
+        "source_entity_id": null
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "If you say no they hang up on you",
+          "start_char": 304,
+          "end_char": 337,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_hang_up",
+        "response_sha256": "df270bac1697160fa3d40949f698ee9cbbae85cb09a0cbe2fa05dc8141632082",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:8fbe035343455c52960d773eb20decc5",
+      "node_class": "Event",
+      "local_id": "ev_callback",
+      "label": "Company calls the recipient back",
+      "description": "In the refusal branch, the company calls the recipient again a few minutes later.",
+      "event_type_raw": "call",
+      "canonical_type_id": "can:644e59ca9d2f80c0aa6734c0",
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "conditional",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": null,
+        "source_entity_id": null
+      },
+      "polarity": "positive",
+      "speech_act": "callback",
+      "speaker_local_id": "ent_company",
+      "speaker_id": "entity:6aa7376ca6175826a63f050b4f21d0a0",
+      "temporal_mentions": [
+        {
+          "quote": "a few minutes later",
+          "start_char": 347,
+          "end_char": 366,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "but then a few minutes later call you back",
+          "start_char": 338,
+          "end_char": 380,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_callback",
+        "response_sha256": "df270bac1697160fa3d40949f698ee9cbbae85cb09a0cbe2fa05dc8141632082",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:80f24c5c58285cb59391bc544049ebf0",
+      "node_class": "Event",
+      "local_id": "ev_recipient_callback_attempt",
+      "label": "Recipient tries to call back",
+      "description": "The recipient may attempt to return the call.",
+      "event_type_raw": "call_attempt",
+      "canonical_type_id": "can:b906eaf5981b2c01a4209b56",
+      "event_kind": "communication",
+      "realization_status": "attempted",
+      "modality": "conditional",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": null,
+        "source_entity_id": null
+      },
+      "polarity": "positive",
+      "speech_act": "callback attempt",
+      "speaker_local_id": "ent_recipient",
+      "speaker_id": "entity:03466a3ebf7c51fab74c5bd8ad8621ad",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "If you try to call back",
+          "start_char": 382,
+          "end_char": 405,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_recipient_callback_attempt",
+        "response_sha256": "df270bac1697160fa3d40949f698ee9cbbae85cb09a0cbe2fa05dc8141632082",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:a072387cc16c585f844c83d2df447c09",
+      "node_class": "Event",
+      "local_id": "ev_number_out_of_service",
+      "label": "Caller number is out of service",
+      "description": "The number used for the call is described as out of service when the recipient tries to call back.",
+      "event_type_raw": "service_state",
+      "canonical_type_id": "can:aae6cc09d6bbf53e10f5891e",
+      "event_kind": "state",
+      "realization_status": "performed",
+      "modality": "conditional",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": null,
+        "source_entity_id": null
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "If you try to call back the number is out of service.",
+          "start_char": 382,
+          "end_char": 435,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_number_out_of_service",
+        "response_sha256": "df270bac1697160fa3d40949f698ee9cbbae85cb09a0cbe2fa05dc8141632082",
+        "response_attempt": 1
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "edge:7c81d490681e5a398033f51f19dedcf6",
+      "source_id": "event:252af418c7b85b85a225dd9212b54afe",
+      "target_id": "entity:6aa7376ca6175826a63f050b4f21d0a0",
+      "relation_family": "semantic_role",
+      "predicate_raw": "caller",
+      "canonical_predicate_id": "can:209820c655cb507487dc64bd",
+      "temporal_kind": null,
+      "description": "Role 'caller' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "This company calls",
+          "start_char": 0,
+          "end_char": 18,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_incoming_call:1",
+        "response_sha256": "df270bac1697160fa3d40949f698ee9cbbae85cb09a0cbe2fa05dc8141632082",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:822d2e817c4f5e1189cdbb5dbaa742d9",
+      "source_id": "event:252af418c7b85b85a225dd9212b54afe",
+      "target_id": "entity:03466a3ebf7c51fab74c5bd8ad8621ad",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": "can:766a8edd04ff79d35a8d0334",
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "your phone is using",
+          "start_char": 74,
+          "end_char": 93,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_incoming_call:2",
+        "response_sha256": "df270bac1697160fa3d40949f698ee9cbbae85cb09a0cbe2fa05dc8141632082",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:d534576d2d085a4a854c7059f6b06cdc",
+      "source_id": "event:252af418c7b85b85a225dd9212b54afe",
+      "target_id": "entity:510c2fe7ec395b09a8d9be86ad71cbe9",
+      "relation_family": "semantic_role",
+      "predicate_raw": "originating_numbers",
+      "canonical_predicate_id": "can:d88e063470a865b845b559fd",
+      "temporal_kind": null,
+      "description": "Role 'originating_numbers' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "from several different numbers",
+          "start_char": 19,
+          "end_char": 49,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_incoming_call:3",
+        "response_sha256": "df270bac1697160fa3d40949f698ee9cbbae85cb09a0cbe2fa05dc8141632082",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:c73f0db8665f54a3a07a4bb2b24157fc",
+      "source_id": "event:252af418c7b85b85a225dd9212b54afe",
+      "target_id": "entity:6aa7376ca6175826a63f050b4f21d0a0",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "This company calls from several different numbers with the area code that your phone is using.",
+          "start_char": 0,
+          "end_char": 94,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_incoming_call:speaker_ref",
+        "response_sha256": "df270bac1697160fa3d40949f698ee9cbbae85cb09a0cbe2fa05dc8141632082",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:7a94cf6ac1595532bd8c9dee8756a2b6",
+      "source_id": "event:fcd72b48a7c85c868f39e3e70ce586d1",
+      "target_id": "entity:e4f8489315a3558682ad69f599640291",
+      "relation_family": "semantic_role",
+      "predicate_raw": "system",
+      "canonical_predicate_id": "can:979bbe2ded3fe9c17f550764",
+      "temporal_kind": null,
+      "description": "Role 'system' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "It starts with an automatic system",
+          "start_char": 95,
+          "end_char": 129,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_automated_start:1",
+        "response_sha256": "df270bac1697160fa3d40949f698ee9cbbae85cb09a0cbe2fa05dc8141632082",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:bfbc2e979cfd512f823d4c83a4eb4b11",
+      "source_id": "event:c213667a85455fa3a48147654e34ff46",
+      "target_id": "entity:03466a3ebf7c51fab74c5bd8ad8621ad",
+      "relation_family": "semantic_role",
+      "predicate_raw": "person_pressing",
+      "canonical_predicate_id": "can:0a848f876d18fe9a352999fb",
+      "temporal_kind": null,
+      "description": "Role 'person_pressing' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "after you push 2",
+          "start_char": 134,
+          "end_char": 150,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_press_two:1",
+        "response_sha256": "df270bac1697160fa3d40949f698ee9cbbae85cb09a0cbe2fa05dc8141632082",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:ffd0523c14e654fa812388b7bcae6e18",
+      "source_id": "event:42e6cf2a9bab56849e6e7c7393d08665",
+      "target_id": "entity:03466a3ebf7c51fab74c5bd8ad8621ad",
+      "relation_family": "semantic_role",
+      "predicate_raw": "connected_person",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'connected_person' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "it connects you",
+          "start_char": 151,
+          "end_char": 166,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_connect_agent:1",
+        "response_sha256": "df270bac1697160fa3d40949f698ee9cbbae85cb09a0cbe2fa05dc8141632082",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:3af00ed246fc5cb9983d4af276fa9a41",
+      "source_id": "event:42e6cf2a9bab56849e6e7c7393d08665",
+      "target_id": "entity:659c980b824656529411bada7608d60c",
+      "relation_family": "semantic_role",
+      "predicate_raw": "agent",
+      "canonical_predicate_id": "can:841ee2b8eb36f459e8160bce",
+      "temporal_kind": null,
+      "description": "Role 'agent' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "to a \"agent\"",
+          "start_char": 167,
+          "end_char": 179,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_connect_agent:2",
+        "response_sha256": "df270bac1697160fa3d40949f698ee9cbbae85cb09a0cbe2fa05dc8141632082",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:b7581fc1b10d573ab18b1fd61eecb842",
+      "source_id": "event:7d39820ec2c1503b81eec50b16a4de8e",
+      "target_id": "entity:659c980b824656529411bada7608d60c",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Role 'speaker' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "they tell you",
+          "start_char": 215,
+          "end_char": 228,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_loan_claim:1",
+        "response_sha256": "df270bac1697160fa3d40949f698ee9cbbae85cb09a0cbe2fa05dc8141632082",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:db3b75dbf5f555bb8b6c93b2fb64aa7a",
+      "source_id": "event:7d39820ec2c1503b81eec50b16a4de8e",
+      "target_id": "entity:03466a3ebf7c51fab74c5bd8ad8621ad",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": "can:766a8edd04ff79d35a8d0334",
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "tell you",
+          "start_char": 220,
+          "end_char": 228,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_loan_claim:2",
+        "response_sha256": "df270bac1697160fa3d40949f698ee9cbbae85cb09a0cbe2fa05dc8141632082",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:9818eeb5d64e5d9ebd2a1bd90d702267",
+      "source_id": "event:7d39820ec2c1503b81eec50b16a4de8e",
+      "target_id": "entity:659c980b824656529411bada7608d60c",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "once you are connected to an agent they tell you that you have bee approved for a loan",
+          "start_char": 180,
+          "end_char": 266,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_loan_claim:speaker_ref",
+        "response_sha256": "df270bac1697160fa3d40949f698ee9cbbae85cb09a0cbe2fa05dc8141632082",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:14e0ae1c962952a89258e492b5cfcaf0",
+      "source_id": "event:efc28ca3569b53abbf57f05fe3a69958",
+      "target_id": "entity:03466a3ebf7c51fab74c5bd8ad8621ad",
+      "relation_family": "semantic_role",
+      "predicate_raw": "person_claimed_to_be_approved",
+      "canonical_predicate_id": "can:591b8fd1845ea9a5796481e7",
+      "temporal_kind": null,
+      "description": "Role 'person_claimed_to_be_approved' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "you have bee approved for a loan",
+          "start_char": 234,
+          "end_char": 266,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_loan_approval_proposition:1",
+        "response_sha256": "df270bac1697160fa3d40949f698ee9cbbae85cb09a0cbe2fa05dc8141632082",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:56cb3f70f03855c1aa532f9cd9b2be95",
+      "source_id": "event:efc28ca3569b53abbf57f05fe3a69958",
+      "target_id": "entity:659c980b824656529411bada7608d60c",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "they tell you that you have bee approved for a loan",
+          "start_char": 215,
+          "end_char": 266,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_loan_approval_proposition:speaker_ref",
+        "response_sha256": "df270bac1697160fa3d40949f698ee9cbbae85cb09a0cbe2fa05dc8141632082",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:4a502c379b4659b0bb8459d7df4abdab",
+      "source_id": "event:0d685b23c7df57c2a01cec99daad5235",
+      "target_id": "entity:659c980b824656529411bada7608d60c",
+      "relation_family": "semantic_role",
+      "predicate_raw": "requester",
+      "canonical_predicate_id": "can:6a8fda6888ec8013802372e0",
+      "temporal_kind": null,
+      "description": "Role 'requester' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "can we collect your information",
+          "start_char": 271,
+          "end_char": 302,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_information_request:1",
+        "response_sha256": "df270bac1697160fa3d40949f698ee9cbbae85cb09a0cbe2fa05dc8141632082",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:8e900ddbaede58b6b3ed5961b2c24469",
+      "source_id": "event:0d685b23c7df57c2a01cec99daad5235",
+      "target_id": "entity:03466a3ebf7c51fab74c5bd8ad8621ad",
+      "relation_family": "semantic_role",
+      "predicate_raw": "person_asked",
+      "canonical_predicate_id": "can:b99aa873ac6444d00767caf2",
+      "temporal_kind": null,
+      "description": "Role 'person_asked' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "your information",
+          "start_char": 286,
+          "end_char": 302,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_information_request:2",
+        "response_sha256": "df270bac1697160fa3d40949f698ee9cbbae85cb09a0cbe2fa05dc8141632082",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:5b22fe904ea05d098996890c44aa48b7",
+      "source_id": "event:0d685b23c7df57c2a01cec99daad5235",
+      "target_id": "entity:659c980b824656529411bada7608d60c",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "they tell you that you have bee approved for a loan and can we collect your information.",
+          "start_char": 215,
+          "end_char": 303,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_information_request:speaker_ref",
+        "response_sha256": "df270bac1697160fa3d40949f698ee9cbbae85cb09a0cbe2fa05dc8141632082",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:6d96e46f0cac5566a9e5bdebdcd9756e",
+      "source_id": "event:bd2f7c35d4c75a9d9bdea4dad58bec33",
+      "target_id": "entity:659c980b824656529411bada7608d60c",
+      "relation_family": "semantic_role",
+      "predicate_raw": "collector",
+      "canonical_predicate_id": "can:914b258dda133533b2f014b6",
+      "temporal_kind": null,
+      "description": "Role 'collector' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "can we collect",
+          "start_char": 271,
+          "end_char": 285,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_collect_information:1",
+        "response_sha256": "df270bac1697160fa3d40949f698ee9cbbae85cb09a0cbe2fa05dc8141632082",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:ac5b1fffd9da57369338422f31eb845f",
+      "source_id": "event:bd2f7c35d4c75a9d9bdea4dad58bec33",
+      "target_id": "entity:03466a3ebf7c51fab74c5bd8ad8621ad",
+      "relation_family": "semantic_role",
+      "predicate_raw": "information_provider",
+      "canonical_predicate_id": "can:80d93ae3a768b2fbfe05fa32",
+      "temporal_kind": null,
+      "description": "Role 'information_provider' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "your information",
+          "start_char": 286,
+          "end_char": 302,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_collect_information:2",
+        "response_sha256": "df270bac1697160fa3d40949f698ee9cbbae85cb09a0cbe2fa05dc8141632082",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:536d404badf15bed8bcea87b71403bb3",
+      "source_id": "event:bd2f7c35d4c75a9d9bdea4dad58bec33",
+      "target_id": "entity:659c980b824656529411bada7608d60c",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "can we collect your information",
+          "start_char": 271,
+          "end_char": 302,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_collect_information:speaker_ref",
+        "response_sha256": "df270bac1697160fa3d40949f698ee9cbbae85cb09a0cbe2fa05dc8141632082",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:4d76e269dd9059a98a988c9796f17cd3",
+      "source_id": "event:9fe18196f3655e559dc1dd9c265e2641",
+      "target_id": "entity:03466a3ebf7c51fab74c5bd8ad8621ad",
+      "relation_family": "semantic_role",
+      "predicate_raw": "person_refusing",
+      "canonical_predicate_id": "can:efafdb174dda9e8a8fd8da67",
+      "temporal_kind": null,
+      "description": "Role 'person_refusing' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "If you say no",
+          "start_char": 304,
+          "end_char": 317,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_refusal:1",
+        "response_sha256": "df270bac1697160fa3d40949f698ee9cbbae85cb09a0cbe2fa05dc8141632082",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:d71a90334da15592a575753bb2fb643a",
+      "source_id": "event:9fe18196f3655e559dc1dd9c265e2641",
+      "target_id": "entity:03466a3ebf7c51fab74c5bd8ad8621ad",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "If you say no",
+          "start_char": 304,
+          "end_char": 317,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_refusal:speaker_ref",
+        "response_sha256": "df270bac1697160fa3d40949f698ee9cbbae85cb09a0cbe2fa05dc8141632082",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:4876861d9ac15070878f6f9e6ab3071d",
+      "source_id": "event:e02a6db997f25d14bc681e017bed9271",
+      "target_id": "entity:6aa7376ca6175826a63f050b4f21d0a0",
+      "relation_family": "semantic_role",
+      "predicate_raw": "caller",
+      "canonical_predicate_id": "can:209820c655cb507487dc64bd",
+      "temporal_kind": null,
+      "description": "Role 'caller' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "they hang up on you",
+          "start_char": 318,
+          "end_char": 337,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_hang_up:1",
+        "response_sha256": "df270bac1697160fa3d40949f698ee9cbbae85cb09a0cbe2fa05dc8141632082",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:75204bde28825c43aa01412e649773ff",
+      "source_id": "event:e02a6db997f25d14bc681e017bed9271",
+      "target_id": "entity:03466a3ebf7c51fab74c5bd8ad8621ad",
+      "relation_family": "semantic_role",
+      "predicate_raw": "person_hung_up_on",
+      "canonical_predicate_id": "can:d85d5394297bcf7060f7a561",
+      "temporal_kind": null,
+      "description": "Role 'person_hung_up_on' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "hang up on you",
+          "start_char": 323,
+          "end_char": 337,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_hang_up:2",
+        "response_sha256": "df270bac1697160fa3d40949f698ee9cbbae85cb09a0cbe2fa05dc8141632082",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:5ddea7153c5c5e6b9d2b3fe7094a27a7",
+      "source_id": "event:8fbe035343455c52960d773eb20decc5",
+      "target_id": "entity:6aa7376ca6175826a63f050b4f21d0a0",
+      "relation_family": "semantic_role",
+      "predicate_raw": "caller",
+      "canonical_predicate_id": "can:209820c655cb507487dc64bd",
+      "temporal_kind": null,
+      "description": "Role 'caller' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "call you back",
+          "start_char": 367,
+          "end_char": 380,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_callback:1",
+        "response_sha256": "df270bac1697160fa3d40949f698ee9cbbae85cb09a0cbe2fa05dc8141632082",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:828b8f3ef4425a7199d784c83893a31d",
+      "source_id": "event:8fbe035343455c52960d773eb20decc5",
+      "target_id": "entity:03466a3ebf7c51fab74c5bd8ad8621ad",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": "can:766a8edd04ff79d35a8d0334",
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "call you back",
+          "start_char": 367,
+          "end_char": 380,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_callback:2",
+        "response_sha256": "df270bac1697160fa3d40949f698ee9cbbae85cb09a0cbe2fa05dc8141632082",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:22055af7f6fb580fb4b3d572ddfe3e30",
+      "source_id": "event:8fbe035343455c52960d773eb20decc5",
+      "target_id": "entity:6aa7376ca6175826a63f050b4f21d0a0",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "but then a few minutes later call you back",
+          "start_char": 338,
+          "end_char": 380,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_callback:speaker_ref",
+        "response_sha256": "df270bac1697160fa3d40949f698ee9cbbae85cb09a0cbe2fa05dc8141632082",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:9a013340647253ae97c651659360027a",
+      "source_id": "event:80f24c5c58285cb59391bc544049ebf0",
+      "target_id": "entity:03466a3ebf7c51fab74c5bd8ad8621ad",
+      "relation_family": "semantic_role",
+      "predicate_raw": "caller",
+      "canonical_predicate_id": "can:209820c655cb507487dc64bd",
+      "temporal_kind": null,
+      "description": "Role 'caller' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "If you try to call back",
+          "start_char": 382,
+          "end_char": 405,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_recipient_callback_attempt:1",
+        "response_sha256": "df270bac1697160fa3d40949f698ee9cbbae85cb09a0cbe2fa05dc8141632082",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:0a91d02bad7d5a29b83f6104c9a1bba3",
+      "source_id": "event:80f24c5c58285cb59391bc544049ebf0",
+      "target_id": "entity:510c2fe7ec395b09a8d9be86ad71cbe9",
+      "relation_family": "semantic_role",
+      "predicate_raw": "number_called",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'number_called' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "the number is out of service",
+          "start_char": 406,
+          "end_char": 434,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_recipient_callback_attempt:2",
+        "response_sha256": "df270bac1697160fa3d40949f698ee9cbbae85cb09a0cbe2fa05dc8141632082",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:930b31d48d44580cb7fc4afdbb7e458e",
+      "source_id": "event:80f24c5c58285cb59391bc544049ebf0",
+      "target_id": "entity:03466a3ebf7c51fab74c5bd8ad8621ad",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": "can:7fbc08babef5dbbac7248ff0",
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "If you try to call back",
+          "start_char": 382,
+          "end_char": 405,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_recipient_callback_attempt:speaker_ref",
+        "response_sha256": "df270bac1697160fa3d40949f698ee9cbbae85cb09a0cbe2fa05dc8141632082",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:e6a3ebb3eb7a50fabfabbda1663d99c8",
+      "source_id": "event:a072387cc16c585f844c83d2df447c09",
+      "target_id": "entity:510c2fe7ec395b09a8d9be86ad71cbe9",
+      "relation_family": "semantic_role",
+      "predicate_raw": "number_in_state",
+      "canonical_predicate_id": "can:8c85814922dad39a3f96ed1f",
+      "temporal_kind": null,
+      "description": "Role 'number_in_state' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "the number is out of service",
+          "start_char": 406,
+          "end_char": 434,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev_number_out_of_service:1",
+        "response_sha256": "df270bac1697160fa3d40949f698ee9cbbae85cb09a0cbe2fa05dc8141632082",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:2e91b842450c5e17a37fc28e9150849b",
+      "source_id": "event:252af418c7b85b85a225dd9212b54afe",
+      "target_id": "event:fcd72b48a7c85c868f39e3e70ce586d1",
+      "relation_family": "temporal",
+      "predicate_raw": "begins with",
+      "canonical_predicate_id": "can:cc68e2952301367558b4c59f",
+      "temporal_kind": "immediate_precedence",
+      "description": "The incoming call begins with the automatic-system phase.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "It starts with an automatic system",
+          "start_char": 95,
+          "end_char": 129,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel_call_automation",
+        "response_sha256": "df270bac1697160fa3d40949f698ee9cbbae85cb09a0cbe2fa05dc8141632082",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:22d4e51d33bd5aa4bd0d5af08cc4b401",
+      "source_id": "event:fcd72b48a7c85c868f39e3e70ce586d1",
+      "target_id": "event:c213667a85455fa3a48147654e34ff46",
+      "relation_family": "temporal",
+      "predicate_raw": "is followed by the recipient pushing 2",
+      "canonical_predicate_id": "can:accee7e9e80e6fdb7f7398fe",
+      "temporal_kind": "precedence",
+      "description": "The recipient pushes 2 after the automatic-system phase begins.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "It starts with an automatic system and after you push 2",
+          "start_char": 95,
+          "end_char": 150,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel_automation_press",
+        "response_sha256": "df270bac1697160fa3d40949f698ee9cbbae85cb09a0cbe2fa05dc8141632082",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:111a1a504b82539f84b59f00004475a7",
+      "source_id": "event:c213667a85455fa3a48147654e34ff46",
+      "target_id": "event:42e6cf2a9bab56849e6e7c7393d08665",
+      "relation_family": "temporal",
+      "predicate_raw": "leads to connection",
+      "canonical_predicate_id": "can:392c47ec804375d4a40b6c30",
+      "temporal_kind": "immediate_precedence",
+      "description": "Pushing 2 precedes the connection to an agent.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "after you push 2 it connects you to a \"agent\"",
+          "start_char": 134,
+          "end_char": 179,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel_press_connect",
+        "response_sha256": "df270bac1697160fa3d40949f698ee9cbbae85cb09a0cbe2fa05dc8141632082",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:43b22cc79f8052b4acd4b1d0f0e14061",
+      "source_id": "event:42e6cf2a9bab56849e6e7c7393d08665",
+      "target_id": "event:7d39820ec2c1503b81eec50b16a4de8e",
+      "relation_family": "temporal",
+      "predicate_raw": "agent tells recipient after connection",
+      "canonical_predicate_id": "can:1da852bdf290a88b73ba97c2",
+      "temporal_kind": "precedence",
+      "description": "The agent communicates the loan-approval claim once the recipient is connected.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "once you are connected to an agent they tell you",
+          "start_char": 180,
+          "end_char": 228,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel_connect_claim",
+        "response_sha256": "df270bac1697160fa3d40949f698ee9cbbae85cb09a0cbe2fa05dc8141632082",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:6ba0f07bb02b5b41869904bb73a57f76",
+      "source_id": "event:7d39820ec2c1503b81eec50b16a4de8e",
+      "target_id": "event:efc28ca3569b53abbf57f05fe3a69958",
+      "relation_family": "interaction",
+      "predicate_raw": "asserts proposition",
+      "canonical_predicate_id": "can:369644195af1f77e4beeb2b3",
+      "temporal_kind": null,
+      "description": "The loan-approval proposition is the content of the agent's claim.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "they tell you that you have bee approved for a loan",
+          "start_char": 215,
+          "end_char": 266,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel_claim_proposition",
+        "response_sha256": "df270bac1697160fa3d40949f698ee9cbbae85cb09a0cbe2fa05dc8141632082",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:3e5b80d4258e5ac7ba32b8c924982bac",
+      "source_id": "event:7d39820ec2c1503b81eec50b16a4de8e",
+      "target_id": "event:0d685b23c7df57c2a01cec99daad5235",
+      "relation_family": "temporal",
+      "predicate_raw": "is followed by request",
+      "canonical_predicate_id": "can:a7c0508a011a23be1d40b281",
+      "temporal_kind": "precedence",
+      "description": "The agent's loan-approval statement is followed by the question about collecting information.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "they tell you that you have bee approved for a loan and can we collect your information",
+          "start_char": 215,
+          "end_char": 302,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel_claim_request",
+        "response_sha256": "df270bac1697160fa3d40949f698ee9cbbae85cb09a0cbe2fa05dc8141632082",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:17ca156c0a455465983f60752a7ac439",
+      "source_id": "event:0d685b23c7df57c2a01cec99daad5235",
+      "target_id": "event:bd2f7c35d4c75a9d9bdea4dad58bec33",
+      "relation_family": "interaction",
+      "predicate_raw": "requests performance of",
+      "canonical_predicate_id": "can:d6a697693dade9ba8524b5a2",
+      "temporal_kind": null,
+      "description": "The agent's request concerns collecting the recipient's information; the request does not establish that collection occurs.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "can we collect your information",
+          "start_char": 271,
+          "end_char": 302,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel_request_content",
+        "response_sha256": "df270bac1697160fa3d40949f698ee9cbbae85cb09a0cbe2fa05dc8141632082",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:9b581e918f3b5c6cac91dcfbe2632e43",
+      "source_id": "event:0d685b23c7df57c2a01cec99daad5235",
+      "target_id": "event:9fe18196f3655e559dc1dd9c265e2641",
+      "relation_family": "interaction",
+      "predicate_raw": "is answered by refusal",
+      "canonical_predicate_id": "can:d7455d74a296e219032e3b86",
+      "temporal_kind": null,
+      "description": "The recipient's conditional refusal responds to the agent's request to collect information.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "can we collect your information. If you say no",
+          "start_char": 271,
+          "end_char": 317,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel_request_refusal",
+        "response_sha256": "df270bac1697160fa3d40949f698ee9cbbae85cb09a0cbe2fa05dc8141632082",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:267b79cedd2c5cc09071a303e118c09e",
+      "source_id": "event:9fe18196f3655e559dc1dd9c265e2641",
+      "target_id": "event:e02a6db997f25d14bc681e017bed9271",
+      "relation_family": "causal",
+      "predicate_raw": "triggers hang-up in conditional branch",
+      "canonical_predicate_id": "can:fb00dd9a91b922e3ff7747b7",
+      "temporal_kind": null,
+      "description": "When the recipient says no, the caller hangs up.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "If you say no they hang up on you",
+          "start_char": 304,
+          "end_char": 337,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel_refusal_hangup",
+        "response_sha256": "df270bac1697160fa3d40949f698ee9cbbae85cb09a0cbe2fa05dc8141632082",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:3a880f0694fb5452b5e9fecade6a5e0b",
+      "source_id": "event:e02a6db997f25d14bc681e017bed9271",
+      "target_id": "event:8fbe035343455c52960d773eb20decc5",
+      "relation_family": "temporal",
+      "predicate_raw": "is followed a few minutes later by callback",
+      "canonical_predicate_id": null,
+      "temporal_kind": "precedence",
+      "description": "The caller calls the recipient back a few minutes after hanging up.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "they hang up on you but then a few minutes later call you back",
+          "start_char": 318,
+          "end_char": 380,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel_hangup_callback",
+        "response_sha256": "df270bac1697160fa3d40949f698ee9cbbae85cb09a0cbe2fa05dc8141632082",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:a3d2658a53935c14a6615d0e5bae7b2a",
+      "source_id": "event:252af418c7b85b85a225dd9212b54afe",
+      "target_id": "event:80f24c5c58285cb59391bc544049ebf0",
+      "relation_family": "interaction",
+      "predicate_raw": "is returned by attempted call",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The recipient's conditional attempt to call back is directed at the caller number associated with the incoming call.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "This company calls from several different numbers",
+          "start_char": 0,
+          "end_char": 49,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "If you try to call back the number",
+          "start_char": 382,
+          "end_char": 416,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel_incoming_call_callback_attempt",
+        "response_sha256": "df270bac1697160fa3d40949f698ee9cbbae85cb09a0cbe2fa05dc8141632082",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:da80b7c93a405a389d068a6bdc86d6c2",
+      "source_id": "event:80f24c5c58285cb59391bc544049ebf0",
+      "target_id": "event:a072387cc16c585f844c83d2df447c09",
+      "relation_family": "dependency",
+      "predicate_raw": "encounters number out of service",
+      "canonical_predicate_id": "can:04e95d79106048279def66d4",
+      "temporal_kind": null,
+      "description": "The out-of-service state is described in the conditional context of the recipient trying to return the call.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "If you try to call back the number is out of service.",
+          "start_char": 382,
+          "end_char": 435,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel_attempt_number_state",
+        "response_sha256": "df270bac1697160fa3d40949f698ee9cbbae85cb09a0cbe2fa05dc8141632082",
+        "response_attempt": 1
+      }
+    }
+  ],
+  "unresolved": [
+    {
+      "stage": "assembly",
+      "record_type": "graph",
+      "reason": "post_assembly_validation_failed",
+      "raw_record": [
+        {
+          "code": "nonactual_modality_marked_performed",
+          "node_id": "event:9fe18196f3655e559dc1dd9c265e2641"
+        },
+        {
+          "code": "nonactual_modality_marked_performed",
+          "node_id": "event:e02a6db997f25d14bc681e017bed9271"
+        },
+        {
+          "code": "nonactual_modality_marked_performed",
+          "node_id": "event:8fbe035343455c52960d773eb20decc5"
+        },
+        {
+          "code": "nonactual_modality_marked_performed",
+          "node_id": "event:a072387cc16c585f844c83d2df447c09"
+        }
+      ]
+    }
+  ]
+}
