@@ -14,7 +14,7 @@ combined features.
   comparison, including aggregate and per-tactic metrics.
 
 The source graphs and narratives remain in Step 1 and are read without
-modification from `../sample_release/data/`.
+modification from `../Step 1_SSKG Construction using EventRAG/data/`.
 
 ## Reproduce
 

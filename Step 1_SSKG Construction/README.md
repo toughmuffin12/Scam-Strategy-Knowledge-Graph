@@ -19,7 +19,7 @@ flowchart LR
   G --> X[Downstream graph-learning export]
 ```
 
-The repository root retains the original pre-consolidation project files. All SSKG construction and evaluation materials added by this project are grouped under this directory. The downstream embedding/evaluation implementation is included in [`Step 2_SSKG Embeddings and Evaluation`](Step%202_SSKG%20Embeddings%20and%20Evaluation/README.md).
+The repository root retains its original files and the separately uploaded `Step 2_SSKG Embeddings and Evaluation/` folder. This directory groups the SSKG construction materials added by our project; the separate Step 2 folder is preserved at the root and is not part of this package.
 
 The graph-learning interface is a downstream data interface, not a fifth construction stage. Stage 1 is EventRAG-inspired in its event-centric graph representation; the project does **not** run EventRAG's RAG retrieval/QA pipeline. Stages 2 and 3 are EDC-inspired; the official EDC source code is not embedded in this repository. The exact Event Frame and relation contracts are documented in [graph representation](docs/graph_representation.md) and enforced by `schemas/`.
 
