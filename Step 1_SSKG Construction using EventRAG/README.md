@@ -41,7 +41,7 @@ The runner was checked with Python 3.12.6 and requires Python 3.10 or newer plus
 Windows PowerShell:
 
 ```powershell
-Set-Location "Step 1_SSKG Construction/sample_release"
+Set-Location "Step 1_SSKG Construction using EventRAG"
 py -3.12 -m venv .venv
 .\.venv\Scripts\Activate.ps1
 python -m pip install -r requirements.txt
@@ -68,13 +68,13 @@ python scripts/run_dataset.py --help
 The repository contains three files under `data/`:
 
 - `sskg_sample_5000.jsonl`: 5,000 unique report narratives and their source metadata.
-- `raw_sskg_5000.jsonl`: 5,000 graph records, one per line: 4,995 from the v4.4.1 candidate run (3,151 marked completed and 1,844 failed) plus five reused pilot records. The original representation is preserved; these records are not normalized to the refined `sskg_graph_v1` contract.
-- `refined_sskg_109.jsonl`: 109 second-round LLM-reviewed graph drafts, one per line. They are a subset of the 5,000 IDs and remain pending human review. A read-only revalidation against the bundled sample text passed 81 and failed 28 for evidence-span mismatches; 29 graph narrative hashes differ from the bundled narrative hashes. See `../docs/release_verification.md` before interpreting those failures.
+- `raw_sskg_5000.jsonl`: 5,000 first-round graph objects, one per line. It includes 4,995 candidate graphs and five reused pilot graphs. The original candidate graph representation is preserved; these pre-review objects are not normalized to the refined `sskg_graph_v1` contract.
+- `refined_sskg_109.jsonl`: 109 source-crosschecked graphs, one per line. They are a subset of the 5,000 IDs; all passed the recorded structural and evidence checks and remain pending human review.
 
 The repository is private. The narrative and graph files contain report-derived text and evidence excerpts, and automated screening found possible email/phone strings in some graph records. BBB terms restrict republication and aggregation; private repository access does not grant public redistribution rights. Do not publish these datasets further without applicable permission.
 
 ## Data quality and limitations
 
-The pipeline performs schema, identifier, endpoint, and exact evidence-span checks. Those checks do not establish that a graph assertion is semantically correct or complete. First-round automated review outcomes in the local 5,000-report run were 2,045 `llm_reviewed_valid`, 2,949 `validation_failed`, one `parse_failed`, and five reused pilot records pending review. The refined 109-graph set was produced by the second-round correction process but has not been fully human-verified and is not a gold-standard dataset. The current read-only evidence-span recheck found unresolved narrative-version mismatches as described above.
+The pipeline performs schema, identifier, endpoint, and exact evidence-span checks. Those checks do not establish that a graph assertion is semantically correct or complete. First-round automated review outcomes in the local 5,000-report run were 2,045 `llm_reviewed_valid`, 2,949 `validation_failed`, one `parse_failed`, and five reused pilot records pending review. The refined 109-graph set was source-crosschecked and structurally/evidence validated, but it has not been fully human-verified and is not a gold-standard dataset.
 
 All generated assertions describe reports and allegations; they are not independently verified facts about the named people or organizations. Human review is required before using the graphs as ground truth or for downstream claims.

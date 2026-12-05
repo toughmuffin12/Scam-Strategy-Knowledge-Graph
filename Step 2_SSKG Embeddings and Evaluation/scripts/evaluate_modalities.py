@@ -20,7 +20,7 @@ from sklearn.multiclass import OneVsRestClassifier
 
 STEP2_ROOT = Path(__file__).resolve().parents[1]
 REPO_ROOT = STEP2_ROOT.parent
-STEP1_DATA = REPO_ROOT / "Step 1_SSKG Construction" / "sample_release" / "data"
+STEP1_DATA = REPO_ROOT / "Step 1_SSKG Construction using EventRAG" / "data"
 SOURCE_PATH = STEP1_DATA / "sskg_sample_5000.jsonl"
 EMBEDDINGS_PATH = STEP2_ROOT / "results" / "refined_sskg_109_embeddings.jsonl"
 OUTPUT_PATH = STEP2_ROOT / "results" / "refined_sskg_109_modality_metrics.json"

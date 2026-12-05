@@ -97,7 +97,7 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--references", type=pathlib.Path, default=ROOT / "references/pilot_a_annotations.csv")
     parser.add_argument("--manifest", type=pathlib.Path, default=ROOT / "experiments/pilot_001/manifest.csv")
-    parser.add_argument("--output-dir", type=pathlib.Path, default=pathlib.Path(__file__).with_name("templates"))
+    parser.add_argument("--output-dir", type=pathlib.Path, default=pathlib.Path(__file__).with_name("evaluation_templates"))
     args = parser.parse_args()
     print(json.dumps(prepare(args.references, args.manifest, args.output_dir), indent=2))
 

@@ -48,4 +48,4 @@ This ten-report comparison is exploratory. Schema validity and graph size do not
 - `run_comparison.py`: approval-gated resumable runner.
 - `freeze_manifest.py`, `frozen_manifest.json`, `hash_manifest.json`: frozen inputs/code verification.
 - `authorization_amendment.json`, `approval_template.json`: recorded approvals.
-- `templates/`: blinded review materials; `evaluation_key_internal.json` is internal only.
+- `evaluation_templates/`: blinded review materials; `evaluation_key_internal.json` is internal only.
