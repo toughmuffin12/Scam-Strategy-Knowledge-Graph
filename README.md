@@ -296,11 +296,15 @@ The implementation and outputs are grouped under
 [Step 1 SSKG Construction using EventRAG](<Step 1_SSKG Construction using EventRAG/README.md>):
 
 - `data/sskg_sample_5000.jsonl` contains 5,000 unique source reports.
-- `data/raw_sskg_5000.jsonl` contains 5,000 first-round graph objects: 4,995
-  candidate graphs and five reused pilot graphs.
-- `data/refined_sskg_109.jsonl` contains 109 source-crosschecked graphs. Their
-  IDs are a subset of the 5,000 reports; all passed structural and evidence
-  validation and remain pending human review.
+- `data/raw_sskg_5000.jsonl` contains 5,000 graph records: 4,995 from the
+  v4.4.1 run (3,151 marked completed and 1,844 marked failed) and five reused
+  development-pilot records.
+- `data/refined_sskg_109.jsonl` contains 109 second-round LLM-reviewed graph
+  drafts, all pending human review. A read-only revalidation against the bundled
+  sample narratives passed 81 and failed 28 for exact evidence offsets (128
+  node and 51 edge span errors). The graph narrative hash differs from the
+  bundled sample hash for 29 reports, so those offset failures require source
+  version reconciliation before being interpreted as graph errors.
 
 The raw graphs retain their original first-round representation and are not
 normalized to the refined `sskg_graph_v1` contract. The report runner uses the
