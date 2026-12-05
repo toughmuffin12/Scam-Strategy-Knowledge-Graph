@@ -1,0 +1,89 @@
+{
+  "experiment_id": "pilot_A_stage1_joint_vs_two_pass_v1",
+  "status": "prepared_not_executed",
+  "sample_manifest": "manifest.csv",
+  "sample_seed": 2027,
+  "arms": {
+    "joint": {
+      "calls_per_report": 1
+    },
+    "two_pass": {
+      "calls_per_report": 2
+    }
+  },
+  "shared_later_stages": [
+    "semantic_definition",
+    "cross_graph_canonicalization",
+    "evidence_grounded_refinement"
+  ],
+  "model_candidate": "gpt-6.2-astra",
+  "model_preflight_required_at_execution": true,
+  "model_access_status": "public_model_endpoint_and_schema_support_verified; account-specific availability pending approved in-run preflight",
+  "model_selection_rationale": "Select the current flagship reasoning model for the semantic extraction comparison; use medium reasoning effort to balance extraction quality and cost. Both arms share the same model and parameters.",
+  "do_not_silently_substitute_model": true,
+  "endpoint": "https://api.openai.com/v1/chat/completions",
+  "max_completion_tokens": 8192,
+  "reasoning_effort": "medium",
+  "temperature": "omitted",
+  "top_p": "omitted",
+  "response_format": "strict_json_schema",
+  "timeouts_seconds": {
+    "connect": 10,
+    "read": 180,
+    "write": 60,
+    "pool": 60
+  },
+  "max_attempts": 2,
+  "retryable_http_statuses": [
+    429,
+    500,
+    502,
+    503,
+    504
+  ],
+  "timeouts_retried": false,
+  "embeddings": {
+    "provider": "none in pilot v0.1",
+    "candidate_retrieval": "deterministic lexical top-5",
+    "download": false
+  },
+  "prices_usd_per_million_tokens": {
+    "input": 8.0,
+    "output": 40.0
+  },
+  "price_source": "https://developers.openai.com/api/docs/pricing",
+  "price_check_date": "2026-12-04",
+  "cached_input_discount_assumed": false,
+  "batch_api_discount_assumed": false,
+  "spending_cap_usd": null,
+  "proposed_spending_cap_usd": 25.0,
+  "human_reference_required_before_execution": true,
+  "approval_required_before_paid_execution": true,
+  "human_review_status": "researcher_accepted_llm_assisted_reference; not gold",
+  "stages": [
+    "stage1_only"
+  ],
+  "reference_file": "references/pilot_a_annotations.csv",
+  "reference_matching_rules": "reports/PILOT_A_ANNOTATION_GUIDE.md",
+  "planning_estimates": {
+    "generation_calls": 30,
+    "input_tokens": 170000,
+    "output_tokens": 90000,
+    "retry_fraction": 1.0,
+    "retry_note": "Upper-bound allowance: one full retry of every assumed call, matching max_attempts=2."
+  },
+  "planned_max_logical_requests": 30,
+  "planned_max_request_attempts_including_retries": 60,
+  "provider_preflight_plan": {
+    "mode": "first_report_actual_extraction_calls_and_reuse",
+    "report_id": "395918",
+    "schemas": ["joint_output.schema.json", "pass1_output.schema.json", "pass2_output.schema.json"],
+    "logical_requests": 3,
+    "included_in_pilot_request_limit": true,
+    "stop_if_any_schema_or_response_validation_fails": true
+  },
+  "execution_gate": "frozen sample/reference/config hashes + explicit spend/attempt approval; first report's actual Joint/Pass1/Pass2 outputs serve as schema preflight and are reused",
+  "model_identifier_type": "documented_model_alias; returned model identifier recorded per response",
+  "model_lifecycle_note": "Public official docs currently list GPT-6.2 Astra as supported; recheck on execution day. Account-specific access is not yet verified.",
+  "price_note": "Official standard pricing checked 2026-12-04: USD 8 per million input tokens and USD 40 per million output tokens. No cached-input, Batch, Fast, background, or volume discount assumed."
+}

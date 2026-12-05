@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://sskg.local/schemas/joint_output.schema.json",
+  "type": "object", "additionalProperties": false,
+  "required": ["report_id", "narrative_sha256", "entities", "events", "relations", "event_inventory_issues"],
+  "properties": {
+    "report_id": {"type": "string"}, "narrative_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "entities": {"type": "array", "items": {"type": "object", "additionalProperties": false, "required": ["local_id", "entity_type", "name", "description", "evidence"], "properties": {"local_id": {"type": "string"}, "entity_type": {"type": "string"}, "name": {"type": "string"}, "description": {"type": "string"}, "claimed_identity": {"type": ["string", "null"]}, "evidence": {"$ref": "event_frame.schema.json#/$defs/evidence"}}}},
+    "events": {"type": "array", "items": {"$ref": "event_frame.schema.json"}},
+    "relations": {"$ref": "pass2_output.schema.json#/properties/relations"},
+    "event_inventory_issues": {"type": "array", "items": {"type": "object", "required": ["issue", "evidence"], "properties": {"issue": {"type": "string"}, "evidence": {"$ref": "event_frame.schema.json#/$defs/evidence"}}}}
+  }
+}

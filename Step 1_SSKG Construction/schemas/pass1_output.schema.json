@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://sskg.local/schemas/pass1_output.schema.json",
+  "type": "object", "additionalProperties": false,
+  "required": ["report_id", "narrative_sha256", "entities", "events"],
+  "properties": {
+    "report_id": {"type": "string", "minLength": 1},
+    "narrative_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "entities": {"type": "array", "items": {"type": "object", "additionalProperties": false, "required": ["local_id", "entity_type", "name", "description", "evidence"], "properties": {"local_id": {"type": "string", "minLength": 1}, "entity_type": {"type": "string", "minLength": 1}, "name": {"type": "string", "minLength": 1}, "description": {"type": "string"}, "claimed_identity": {"type": ["string", "null"]}, "evidence": {"$ref": "event_frame.schema.json#/$defs/evidence"}}}},
+    "events": {"type": "array", "items": {"$ref": "event_frame.schema.json"}}
+  }
+}

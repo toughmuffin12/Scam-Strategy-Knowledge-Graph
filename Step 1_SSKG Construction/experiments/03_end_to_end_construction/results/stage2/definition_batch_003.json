@@ -1,0 +1,2076 @@
+{
+  "definitions": [
+    {
+      "definition_id": "d1",
+      "semantic_class": "relation_predicate",
+      "raw_label": "expected_payment_date_precedes_account_issue",
+      "definition": "The expected payment date occurs before an account issue is observed; source is the expected-payment event and target is the account-issue event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Payment expected November 29; account issue observed December 1."
+      ],
+      "near_miss_distinctions": [
+        "Temporal ordering only; does not itself assert that payment was made or missed."
+      ],
+      "evidence_context_ids": [
+        "edge:39cdbecd50945536960ca4b0a811ce5b"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::expected_payment_date_precedes_account_issue::Event>Event"
+    },
+    {
+      "definition_id": "d2",
+      "semantic_class": "relation_predicate",
+      "raw_label": "expected_payment_date_precedes_notice_of_nonpayment",
+      "definition": "The expected payment date precedes the person's later noticing that payment had not arrived; source is the expected-payment event, target the notice event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Noticing nonpayment after the stated payday."
+      ],
+      "near_miss_distinctions": [
+        "Orders the expected date before the notice, not necessarily the first moment payment was absent."
+      ],
+      "evidence_context_ids": [
+        "edge:3c5e7f49ea453ba81c27c4b8f8f3eba"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::expected_payment_date_precedes_notice_of_nonpayment::Event>Event"
+    },
+    {
+      "definition_id": "d3",
+      "semantic_class": "relation_predicate",
+      "raw_label": "failed_login_blocked_intended_clock_in",
+      "definition": "A failed login prevents an intended clock-in; source is the failed-login event and target the intended clock-in event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Could not log in online to clock into work."
+      ],
+      "near_miss_distinctions": [
+        "Indicates obstruction, unlike merely ordering login before clock-in or stating login's purpose."
+      ],
+      "evidence_context_ids": [
+        "edge:617b4127923a5f16a9f758c634bbe255"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::failed_login_blocked_intended_clock_in::Event>Event"
+    },
+    {
+      "definition_id": "d4",
+      "semantic_class": "relation_predicate",
+      "raw_label": "followed by accusation",
+      "definition": "The source event is narrated before an accusation event, with the label marking local sequence; applicability is limited to event pairs in the account.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "The seller was upset, then called the narrator a scammer."
+      ],
+      "near_miss_distinctions": [
+        "Does not itself assert that the first event caused the accusation."
+      ],
+      "evidence_context_ids": [
+        "edge:8620b4b7a70c5698ae8411582a19e227"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::followed by accusation::Event>Event"
+    },
+    {
+      "definition_id": "d5",
+      "semantic_class": "relation_predicate",
+      "raw_label": "followed_by_full_refund_request",
+      "definition": "An explanation of nonreceipt is followed in the same exchange by a request for a full refund; source is explanation, target request.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Explained nothing had arrived and requested a full refund."
+      ],
+      "near_miss_distinctions": [
+        "A request is not a refund payment or its acceptance."
+      ],
+      "evidence_context_ids": [
+        "edge:2fc0798826405507b5f74c9e230fa9b8"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::followed_by_full_refund_request::Event>Event"
+    },
+    {
+      "definition_id": "d6",
+      "semantic_class": "relation_predicate",
+      "raw_label": "followed_by_support_contact",
+      "definition": "A support-contact event occurs after the preceding event, here a second nonreceipt; source is the antecedent event and target the contact.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "After not receiving the resend, the narrator reached out to them."
+      ],
+      "near_miss_distinctions": [
+        "Temporal follow-on does not necessarily encode motivation."
+      ],
+      "evidence_context_ids": [
+        "edge:47566b9f718e52bdac5d36153c7747da"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::followed_by_support_contact::Event>Event"
+    },
+    {
+      "definition_id": "d7",
+      "semantic_class": "relation_predicate",
+      "raw_label": "inspection precedes sending packages back out in the described work",
+      "definition": "In the described work sequence, package inspection comes before sending packages back out; source is inspection, target sending.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Inspecting packages and sending them back out."
+      ],
+      "near_miss_distinctions": [
+        "Describes task order, not proof that either task was actually performed."
+      ],
+      "evidence_context_ids": [
+        "edge:0c00a24965d25d178cd7b55e0debccf5"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::inspection precedes sending packages back out in the described work::Event>Event"
+    },
+    {
+      "definition_id": "d8",
+      "semantic_class": "relation_predicate",
+      "raw_label": "instructs as part of alternative route",
+      "definition": "An instruction event directs a recipient to perform an action offered as an alternative route; source is the directive, target the directed action.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Copy the link into Safari and open it."
+      ],
+      "near_miss_distinctions": [
+        "The target is an instructed action, not an action established as completed."
+      ],
+      "evidence_context_ids": [
+        "edge:e8ccd85297095c03b5ae577ce2b8e877"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::instructs as part of alternative route::Event>Event"
+    },
+    {
+      "definition_id": "d9",
+      "semantic_class": "relation_predicate",
+      "raw_label": "instructs",
+      "definition": "A communication directs its recipient to perform an action; source is the instruction event and target the instructed event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Exit the text; open it again; reply with Y; click the link."
+      ],
+      "near_miss_distinctions": [
+        "Instruction does not entail compliance or occurrence; unlike a prerequisite relation, no ordering is required by this label."
+      ],
+      "evidence_context_ids": [
+        "edge:1eb0714533875ee7b5f4ade1eeb2ab42",
+        "edge:85a205985eba52aabaf386e988eccaef",
+        "edge:8e33ef78fcf45bfb80df2ea2107ba9e0",
+        "edge:ca472c9e4e9659eea2c7ce091752aefe"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::instructs::Event>Event"
+    },
+    {
+      "definition_id": "d10",
+      "semantic_class": "relation_predicate",
+      "raw_label": "intended_dispute_targets_charge",
+      "definition": "An intended dispute is directed at a charge; source is the dispute event and target the charge event or charge being disputed.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Will dispute the charge."
+      ],
+      "near_miss_distinctions": [
+        "Expresses intended action, not a completed dispute or a finding that the charge is invalid."
+      ],
+      "evidence_context_ids": [
+        "edge:873b2b08b9b35eccbf08706760746df6"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::intended_dispute_targets_charge::Event>Event"
+    },
+    {
+      "definition_id": "d11",
+      "semantic_class": "relation_predicate",
+      "raw_label": "is instructed as a prerequisite to",
+      "definition": "One action is instructed as a step that must precede another; source is the prerequisite action and target the action dependent on it.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Copy the link into Safari before opening it."
+      ],
+      "near_miss_distinctions": [
+        "Encodes an instructed dependency/order, not evidence either action occurred."
+      ],
+      "evidence_context_ids": [
+        "edge:27a19a3ecf6a5b52b8c6009c9f4ed67a"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::is instructed as a prerequisite to::Event>Event"
+    },
+    {
+      "definition_id": "d12",
+      "semantic_class": "relation_predicate",
+      "raw_label": "is instructed to occur before",
+      "definition": "The source action is directed to occur before the target action in an instruction; the order is prescribed, not necessarily enacted.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Reply with Y, then exit the message."
+      ],
+      "near_miss_distinctions": [
+        "Unlike ordinary precedes, this is instructional ordering rather than observed chronology."
+      ],
+      "evidence_context_ids": [
+        "edge:7a4131bf71225022a3e912bebe68d21c"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::is instructed to occur before::Event>Event"
+    },
+    {
+      "definition_id": "d13",
+      "semantic_class": "relation_predicate",
+      "raw_label": "is receipt of the message containing",
+      "definition": "The target event is content included in a message-receipt event; source is receipt and target is the message's stated content.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Received a text containing a request, instructions, a promise, or an eligibility claim."
+      ],
+      "near_miss_distinctions": [
+        "Content relation does not establish that claims in the message are true or that instructed acts occurred."
+      ],
+      "evidence_context_ids": [
+        "edge:1ff6ab11b6b75ae08c76751ebbbb6848",
+        "edge:9b483766633754e481c2a931f77cf071",
+        "edge:ff643eeffa9257c592f170d1d972bdad",
+        "edge:6be7b5049c465ac5ab7702c8b7ea8ce5"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::is receipt of the message containing::Event>Event"
+    },
+    {
+      "definition_id": "d14",
+      "semantic_class": "relation_predicate",
+      "raw_label": "is sister website of",
+      "definition": "The source entity is described as a sister website of the target entity, indicating a claimed or perceived related website relationship.",
+      "domain": [
+        "Entity"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "A second website described as the sister website of the first."
+      ],
+      "near_miss_distinctions": [
+        "Does not specify ownership, operator identity, or the precise corporate relationship."
+      ],
+      "evidence_context_ids": [
+        "edge:8ffe1df88b2d5a6b837714f5b9cd386a"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::is sister website of::Entity>Entity"
+    },
+    {
+      "definition_id": "d15",
+      "semantic_class": "relation_predicate",
+      "raw_label": "led to finding",
+      "definition": "A search or other source event serves as the means by which a finding event occurs; source is the enabling event, target the finding.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A reverse picture search led to finding another website."
+      ],
+      "near_miss_distinctions": [
+        "Stronger than mere temporal precedence: the search is represented as the means of finding."
+      ],
+      "evidence_context_ids": [
+        "edge:dc9236b08e6f50cf9b8805fd0283c370"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::led to finding::Event>Event"
+    },
+    {
+      "definition_id": "d16",
+      "semantic_class": "relation_predicate",
+      "raw_label": "loan obligation precedes ongoing repayment",
+      "definition": "A loan-signing or loan-obligation event precedes ongoing repayment events; source is the obligation, target repayment.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Signing tuition loans before students are left paying monthly."
+      ],
+      "near_miss_distinctions": [
+        "Temporal relation does not by itself identify the purpose of the loan."
+      ],
+      "evidence_context_ids": [
+        "edge:3e758e83c8a75ac6aaeb33c26c84b2c9"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::loan obligation precedes ongoing repayment::Event>Event"
+    },
+    {
+      "definition_id": "d17",
+      "semantic_class": "relation_predicate",
+      "raw_label": "loan taken to pay for attending the bootcamp",
+      "definition": "The loan event is undertaken for the purpose of paying for bootcamp attendance; source is taking the loan, target the attendance event it funds.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A tuition loan taken to pay to attend a six-month bootcamp."
+      ],
+      "near_miss_distinctions": [
+        "Purpose relation, not a claim that attendance or successful completion is verified."
+      ],
+      "evidence_context_ids": [
+        "edge:9e5f1b301f385f95b599b58cdd7cfb82"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::loan taken to pay for attending the bootcamp::Event>Event"
+    },
+    {
+      "definition_id": "d18",
+      "semantic_class": "relation_predicate",
+      "raw_label": "login_attempt_failed",
+      "definition": "A login-failure event is the outcome of a login-attempt event; source is the attempt and target its failure outcome.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Tried to log into the dashboard; it would not allow login."
+      ],
+      "near_miss_distinctions": [
+        "Does not specify what intended task the login was for or what caused failure."
+      ],
+      "evidence_context_ids": [
+        "edge:fed803518fa35ed687ded9aeb9ff4064"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::login_attempt_failed::Event>Event"
+    },
+    {
+      "definition_id": "d19",
+      "semantic_class": "relation_predicate",
+      "raw_label": "login_was_for_intended_clock_in",
+      "definition": "The login attempt is undertaken for the intended purpose of clocking into work; source is login and target clock-in.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Logging into the dashboard to clock into work."
+      ],
+      "near_miss_distinctions": [
+        "Purpose does not assert the login succeeded or the clock-in occurred."
+      ],
+      "evidence_context_ids": [
+        "edge:e7b276c70ead56e18b633fcf5373bffc"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::login_was_for_intended_clock_in::Event>Event"
+    },
+    {
+      "definition_id": "d20",
+      "semantic_class": "relation_predicate",
+      "raw_label": "lookup/check occurred before any money was sent",
+      "definition": "A lookup or check occurs before the contemplated money-sending event; source is the check and target the prospective sending event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Checking online before sending money."
+      ],
+      "near_miss_distinctions": [
+        "The example explicitly does not establish that money was subsequently sent."
+      ],
+      "evidence_context_ids": [
+        "edge:2bbd40abe2d65dd097b6ff8bd2bcad9d"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::lookup/check occurred before any money was sent::Event>Event"
+    },
+    {
+      "definition_id": "d21",
+      "semantic_class": "relation_predicate",
+      "raw_label": "motivated_decision",
+      "definition": "The source condition or event is given as a reason motivating the target decision.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Very low prices prompted the decision to place an order."
+      ],
+      "near_miss_distinctions": [
+        "Encodes a stated reason, not merely that the condition preceded the decision."
+      ],
+      "evidence_context_ids": [
+        "edge:9e66bc33c3fe521fbbbcfd226081e30e"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::motivated_decision::Event>Event"
+    },
+    {
+      "definition_id": "d22",
+      "semantic_class": "relation_predicate",
+      "raw_label": "occurred before",
+      "definition": "The source event occurred earlier than the target event in the narrative chronology.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Several weeks of job applications preceded receipt of a text."
+      ],
+      "near_miss_distinctions": [
+        "Temporal precedence alone does not imply causation or purpose."
+      ],
+      "evidence_context_ids": [
+        "edge:86662b38b21a598d8f94e327612050be"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::occurred before::Event>Event"
+    },
+    {
+      "definition_id": "d23",
+      "semantic_class": "relation_predicate",
+      "raw_label": "occurred while searching",
+      "definition": "The target event or discovery occurs during the source search activity; source is searching, target the event encountered.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Encountered a site while searching for the desired puppy type."
+      ],
+      "near_miss_distinctions": [
+        "Indicates temporal overlap/context, not that the search caused the site's existence."
+      ],
+      "evidence_context_ids": [
+        "edge:5590264253275a4bb52ba95959622ce0"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::occurred while searching::Event>Event"
+    },
+    {
+      "definition_id": "d24",
+      "semantic_class": "relation_predicate",
+      "raw_label": "offer_rejected",
+      "definition": "The source event is an offer that the target event records as declined by the recipient.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A 70% partial refund was offered and declined."
+      ],
+      "near_miss_distinctions": [
+        "Rejection does not imply the offer was later accepted or that another refund was made."
+      ],
+      "evidence_context_ids": [
+        "edge:b15118227f8c5bb79b6f049c0c1fa7f0"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::offer_rejected::Event>Event"
+    },
+    {
+      "definition_id": "d25",
+      "semantic_class": "relation_predicate",
+      "raw_label": "payment was promised for work performed",
+      "definition": "A promised payment is presented as compensation for work already performed; source is the work event and target the promised-payment event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A paycheck promised for work performed over a month and two weeks."
+      ],
+      "near_miss_distinctions": [
+        "A promise does not establish that payment was actually made."
+      ],
+      "evidence_context_ids": [
+        "edge:69ca252c937e50b499f539eec808080c"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::payment was promised for work performed::Event>Event"
+    },
+    {
+      "definition_id": "d26",
+      "semantic_class": "relation_predicate",
+      "raw_label": "persuaded students to sign",
+      "definition": "A persuasion event leads students as its intended targets to sign; source is persuasion, target the signing action.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Students were persuaded to sign tuition loans."
+      ],
+      "near_miss_distinctions": [
+        "Does not alone establish whether the persuasion was successful for every student or whether it was truthful."
+      ],
+      "evidence_context_ids": [
+        "edge:1cf27ec150125f77aba74a7917d7778a"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::persuaded students to sign::Event>Event"
+    },
+    {
+      "definition_id": "d27",
+      "semantic_class": "relation_predicate",
+      "raw_label": "pictures were sent until the buyers chose the puppy",
+      "definition": "Picture-sending continued up to the buyers' selection; source is sending pictures and target the choice event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Pictures were sent by email until buyers chose one puppy."
+      ],
+      "near_miss_distinctions": [
+        "Marks a duration endpoint, not necessarily that picture-sending caused the choice."
+      ],
+      "evidence_context_ids": [
+        "edge:efc41b3b2405539e9450c3988f922d81"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::pictures were sent until the buyers chose the puppy::Event>Event"
+    },
+    {
+      "definition_id": "d28",
+      "semantic_class": "relation_predicate",
+      "raw_label": "preceded the reported background check",
+      "definition": "The source event is narrated before the reported background-check event; here sending identification preceded the check.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "ID images were sent before a background check was reported."
+      ],
+      "near_miss_distinctions": [
+        "Narrative order does not establish the check's scope or accuracy."
+      ],
+      "evidence_context_ids": [
+        "edge:1cda2b408a6151ceb94550f8167e621e"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::preceded the reported background check::Event>Event"
+    },
+    {
+      "definition_id": "d29",
+      "semantic_class": "relation_predicate",
+      "raw_label": "preceded",
+      "definition": "The source event is earlier than the target event in the account; observed instances cover ordinary narrative temporal ordering.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A photo request before an upset reaction; ending one transaction before repeating the procedure."
+      ],
+      "near_miss_distinctions": [
+        "Unlike causal or purpose relations, it asserts ordering only; supplied cases vary in interval and event type."
+      ],
+      "evidence_context_ids": [
+        "edge:c2c99257e0b25bc78930eb253c978f49",
+        "edge:2bf7e0c474395a3c873e753ecf7f4e5c",
+        "edge:8c8093fba80c5cd9a36ff4ea28f60a9f",
+        "edge:18f79115cd335f1f8fb249cc9ea0dc64",
+        "edge:4a4b1045ae8354b0be01353668319174"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::preceded::Event>Event"
+    },
+    {
+      "definition_id": "d30",
+      "semantic_class": "relation_predicate",
+      "raw_label": "preceded_second_delivery_message",
+      "definition": "The earlier customer-service agreement precedes the arrival of a second delivery-related message.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A resend was agreed to; about two weeks later another message arrived."
+      ],
+      "near_miss_distinctions": [
+        "The label orders events and does not establish that the resend itself was delivered."
+      ],
+      "evidence_context_ids": [
+        "edge:3850606353e05ab38854cee88d2f0879"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::preceded_second_delivery_message::Event>Event"
+    },
+    {
+      "definition_id": "d31",
+      "semantic_class": "relation_predicate",
+      "raw_label": "precedes",
+      "definition": "The source event is presented as occurring before the target event. Examples include payment before confirmation, payment before post-payment questions, and payment before alleged failure to ship.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Paying before a confirmation email or subsequent events."
+      ],
+      "near_miss_distinctions": [
+        "Temporal order only; the supplied instances differ in whether the later event is a communication, questions, or non-shipment, so no narrower shared causal sense is supported."
+      ],
+      "evidence_context_ids": [
+        "edge:bc431f20495e507b9b8db3801c1a66eb",
+        "edge:41e0aba077ae58a7b35baae1e724b994",
+        "edge:3cd08cdbe2a852a2ae542aee9d61dd26"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::precedes::Event>Event"
+    },
+    {
+      "definition_id": "d32",
+      "semantic_class": "relation_predicate",
+      "raw_label": "precedes_nonreceipt_state",
+      "definition": "A sale event occurs before the later reported state of not having received the merchandise.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Sale of shoes followed by a report of nonreceipt after ten days."
+      ],
+      "near_miss_distinctions": [
+        "The relation does not itself establish the cause of nonreceipt."
+      ],
+      "evidence_context_ids": [
+        "edge:f75c6b5e0f945d2d830fb2fbc3e3a102"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::precedes_nonreceipt_state::Event>Event"
+    },
+    {
+      "definition_id": "d33",
+      "semantic_class": "relation_predicate",
+      "raw_label": "procedure repeated as",
+      "definition": "The source event is identified as part of a procedure repeated in the target interaction or procedure.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A photo request was part of the procedure repeated on a sister website."
+      ],
+      "near_miss_distinctions": [
+        "Indicates procedural correspondence, not merely chronological succession or exact identity of every step."
+      ],
+      "evidence_context_ids": [
+        "edge:d1932da3dcf05585b6322f9cc5bd7974"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::procedure repeated as::Event>Event"
+    },
+    {
+      "definition_id": "d34",
+      "semantic_class": "relation_predicate",
+      "raw_label": "promise_content_is_payment",
+      "definition": "A payment event is the content of a promise event; source is the promise, target the promised payment.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A promise to pay the expected paycheck."
+      ],
+      "near_miss_distinctions": [
+        "Content relation does not establish payment or distinguish a promise from its fulfillment."
+      ],
+      "evidence_context_ids": [
+        "edge:aa70b8f414cf518aa5cd0c6c17cd6ece"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::promise_content_is_payment::Event>Event"
+    },
+    {
+      "definition_id": "d35",
+      "semantic_class": "relation_predicate",
+      "raw_label": "promised the proposition that students would have a six-figure career",
+      "definition": "The source promise communicates the proposition that students would have a six-figure career; the proposition is not asserted as realized.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "They promised students a six-figure career."
+      ],
+      "near_miss_distinctions": [
+        "Promise content is not evidence that the promised outcome occurred."
+      ],
+      "evidence_context_ids": [
+        "edge:dd9324a0a5fa5571b1664c3b41f1b26b"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::promised the proposition that students would have a six-figure career::Event>Event"
+    },
+    {
+      "definition_id": "d36",
+      "semantic_class": "relation_predicate",
+      "raw_label": "promises",
+      "definition": "A promise event commits to or represents a future event as forthcoming; source is the promise and target its promised action or outcome.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A text promises a deposit or paper check within one to two business days."
+      ],
+      "near_miss_distinctions": [
+        "A promise is not the fulfillment of the promised event and does not establish truth or reliability."
+      ],
+      "evidence_context_ids": [
+        "edge:09ab823a11a852aea470972fb7e2e8fb"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::promises::Event>Event"
+    },
+    {
+      "definition_id": "d37",
+      "semantic_class": "relation_predicate",
+      "raw_label": "prompted a question about the arrangement",
+      "definition": "Information about an arrangement precedes and elicits a question about how or why it is conducted; source is the information, target the question.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "After job duties were explained, the narrator asked why the process worked that way."
+      ],
+      "near_miss_distinctions": [
+        "The question need not be answered or indicate that the arrangement changed."
+      ],
+      "evidence_context_ids": [
+        "edge:815e08f640d959dd9ae505a3a09397c5"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::prompted a question about the arrangement::Event>Event"
+    },
+    {
+      "definition_id": "d38",
+      "semantic_class": "relation_predicate",
+      "raw_label": "prompted investigation",
+      "definition": "The source event or perception motivates a subsequent investigation; source is the trigger and target the investigation.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Something seemed unusual, so the narrator looked into the company."
+      ],
+      "near_miss_distinctions": [
+        "Motivational relation, stronger than mere chronological succession."
+      ],
+      "evidence_context_ids": [
+        "edge:0a949a2208f15ed19ace51f77196e3c6"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::prompted investigation::Event>Event"
+    },
+    {
+      "definition_id": "d39",
+      "semantic_class": "relation_predicate",
+      "raw_label": "prompted response",
+      "definition": "A request event elicits a response event, in these instances an upset reaction; source is the prompting request and target the response.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A request for a puppy photo was followed by the seller becoming upset."
+      ],
+      "near_miss_distinctions": [
+        "The observed reaction follows and is associated with the request; the label does not prove the request was its sole cause."
+      ],
+      "evidence_context_ids": [
+        "edge:1b575d1cc3d750fbb9f9a8fc488b6c62",
+        "edge:5454b6890c02582991b0b3b24fe0edb4"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::prompted response::Event>Event"
+    },
+    {
+      "definition_id": "d40",
+      "semantic_class": "relation_predicate",
+      "raw_label": "prompted_bank_contact",
+      "definition": "Frustration or lack of resolution motivates the narrator's subsequent contact with a bank; source is the motivating situation, target bank contact.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Frustrated by no resolution, the narrator contacted the bank."
+      ],
+      "near_miss_distinctions": [
+        "Specifically bank contact, not generic support contact; motivation is explicit."
+      ],
+      "evidence_context_ids": [
+        "edge:8a408c5845ff5ef5b69c0145c8264ae7"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::prompted_bank_contact::Event>Event"
+    },
+    {
+      "definition_id": "d41",
+      "semantic_class": "relation_predicate",
+      "raw_label": "prompted_contact",
+      "definition": "A problem or nonreceipt situation prompts the narrator to contact a service party; source is the motivating problem, target contact.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "After receiving nothing, the narrator contacted customer service."
+      ],
+      "near_miss_distinctions": [
+        "Generic contact relation; unlike the bank-specific label, the target here is customer service."
+      ],
+      "evidence_context_ids": [
+        "edge:381d3987a9f85a0ca288873197d7020c"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::prompted_contact::Event>Event"
+    },
+    {
+      "definition_id": "d42",
+      "semantic_class": "relation_predicate",
+      "raw_label": "red flags influenced the choice of card",
+      "definition": "Perceived warning signs influence the narrator's decision to use a prepaid debit card; source is the warning signs, target the card choice.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Having red flags from the outset, the narrator gave them a prepaid debit card."
+      ],
+      "near_miss_distinctions": [
+        "Influence does not establish that the card choice was caused solely by the warning signs."
+      ],
+      "evidence_context_ids": [
+        "edge:1a4ed40ccb9b5cb2ac62f303f0746f7a"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::red flags influenced the choice of card::Event>Event"
+    },
+    {
+      "definition_id": "d43",
+      "semantic_class": "relation_predicate",
+      "raw_label": "refused a personal check and wanted PayPal instead",
+      "definition": "A refusal of a personal-check payment is paired with a preference or demand for PayPal; source is refusal, target the alternative payment preference.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Refused a personal check and wanted money by PayPal."
+      ],
+      "near_miss_distinctions": [
+        "Does not establish that PayPal payment occurred."
+      ],
+      "evidence_context_ids": [
+        "edge:5480b0a760dd5f758591e9430f586a3b"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::refused a personal check and wanted PayPal instead::Event>Event"
+    },
+    {
+      "definition_id": "d44",
+      "semantic_class": "relation_predicate",
+      "raw_label": "repayment is payment on the tuition loan",
+      "definition": "A repayment event is identified as payment on the tuition loan; source is repayment and target the loan obligation it services.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Monthly payments are associated with a student tuition loan."
+      ],
+      "near_miss_distinctions": [
+        "Identifies the repayment's object, not the loan's purpose or the timing of its origination."
+      ],
+      "evidence_context_ids": [
+        "edge:bb9c6b10cd7d5a68ab6a4eccf3458c01"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::repayment is payment on the tuition loan::Event>Event"
+    },
+    {
+      "definition_id": "d45",
+      "semantic_class": "relation_predicate",
+      "raw_label": "repeated_messages_did_not_resolve_dispute",
+      "definition": "Repeated messages are contrasted with the dispute remaining unresolved; source is the message-sending activity and target the unresolved-dispute state.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Fifteen messages to support, followed by continued lack of resolution."
+      ],
+      "near_miss_distinctions": [
+        "The label reports lack of resolution despite repetition; it does not specify why the messages failed."
+      ],
+      "evidence_context_ids": [
+        "edge:848eca964e0051e29a79597b7afd28ed"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::repeated_messages_did_not_resolve_dispute::Event>Event"
+    },
+    {
+      "definition_id": "d46",
+      "semantic_class": "relation_predicate",
+      "raw_label": "reported_charge_amount_exceeds_total_bill",
+      "definition": "The charge amount reported on a statement, considered with its fee, is greater than the stated total bill; source is reported charge and target total bill.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Statement shows $70.94 plus $1.41 fee, against a $62.95 total bill."
+      ],
+      "near_miss_distinctions": [
+        "Compares reported amounts; it does not establish the cause or validity of the discrepancy."
+      ],
+      "evidence_context_ids": [
+        "edge:7427ce26bf6458fa8d12abb393009e8e"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::reported_charge_amount_exceeds_total_bill::Event>Event"
+    },
+    {
+      "definition_id": "d47",
+      "semantic_class": "relation_predicate",
+      "raw_label": "request_content_is_return_contact",
+      "definition": "A return call or email is the requested content/action in a request for help; source is the request, target the requested contact event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Asking someone to call back or email."
+      ],
+      "near_miss_distinctions": [
+        "The request does not establish that the return contact occurred."
+      ],
+      "evidence_context_ids": [
+        "edge:5f0980191f085846aaa179865c6985e4"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::request_content_is_return_contact::Event>Event"
+    },
+    {
+      "definition_id": "d48",
+      "semantic_class": "relation_predicate",
+      "raw_label": "requested that readers perform",
+      "definition": "A communication requests that its audience perform the target action; source is the request, target the requested event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Please read this article for additional details."
+      ],
+      "near_miss_distinctions": [
+        "Request does not entail compliance."
+      ],
+      "evidence_context_ids": [
+        "edge:2aaa268504a85dc6b5cf18fe444b6cd0"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::requested that readers perform::Event>Event"
+    },
+    {
+      "definition_id": "d49",
+      "semantic_class": "relation_predicate",
+      "raw_label": "requested_full_refund_but_received_only_partial_amount",
+      "definition": "The narrator's full-refund request contrasts with a later report of receiving only a partial amount; source is the request and target the reported receipt.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Requested a full refund; reported receiving only $12.14."
+      ],
+      "near_miss_distinctions": [
+        "The evidence does not establish that the amount fulfilled a previously declined partial-refund offer."
+      ],
+      "evidence_context_ids": [
+        "edge:fd913ecd49fb5e6db008319c62af6e5e"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::requested_full_refund_but_received_only_partial_amount::Event>Event"
+    },
+    {
+      "definition_id": "d50",
+      "semantic_class": "relation_predicate",
+      "raw_label": "requests that the audience not buy",
+      "definition": "A warning or request directs the audience not to perform a purchase; source is the communication and target the non-purchase action.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Don't buy anything from them."
+      ],
+      "near_miss_distinctions": [
+        "Expresses a requested prohibition, not proof that the audience refrained from buying."
+      ],
+      "evidence_context_ids": [
+        "edge:8474a7aab9a457a2bf7f61e81ae578d0"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::requests that the audience not buy::Event>Event"
+    },
+    {
+      "definition_id": "d51",
+      "semantic_class": "relation_predicate",
+      "raw_label": "requests the content of",
+      "definition": "A request event asks for the content described by the target event; source is the request and target the requested content/action.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Requesting a photo of a puppy with the narrator's name shown."
+      ],
+      "near_miss_distinctions": [
+        "The requested content is not thereby supplied; instances concern requested photos."
+      ],
+      "evidence_context_ids": [
+        "edge:be690b8f4b2f5de99875e3375a6073be",
+        "edge:c0cd482e8f385c6ca849189a11469d6c"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::requests the content of::Event>Event"
+    },
+    {
+      "definition_id": "d52",
+      "semantic_class": "relation_predicate",
+      "raw_label": "requests",
+      "definition": "A source communication requests that a recipient perform the target action or provide the target content.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A text asks its recipient to provide accurate personal information."
+      ],
+      "near_miss_distinctions": [
+        "Request does not entail that the target action occurred or that requested content was provided."
+      ],
+      "evidence_context_ids": [
+        "edge:692027427f735108a7b664830a7b3863"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::requests::Event>Event"
+    },
+    {
+      "definition_id": "d53",
+      "semantic_class": "relation_predicate",
+      "raw_label": "sale_has_total_bill",
+      "definition": "A total-bill event or amount is associated with a sale; source is the sale and target its stated bill.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A running-shoe sale with a stated total bill of $62.95."
+      ],
+      "near_miss_distinctions": [
+        "Does not compare the bill with the amount actually charged."
+      ],
+      "evidence_context_ids": [
+        "edge:6389efdd1cb25ece995b57eac1b5393f"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::sale_has_total_bill::Event>Event"
+    },
+    {
+      "definition_id": "d54",
+      "semantic_class": "relation_predicate",
+      "raw_label": "search returned four other sites",
+      "definition": "A lookup event yields four additional sites as its results; source is the search, target the returned-site event/result.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A phone-number lookup returned four other sites, described as being in Arabic."
+      ],
+      "near_miss_distinctions": [
+        "Result association does not establish that the sites were relevant or verified."
+      ],
+      "evidence_context_ids": [
+        "edge:d710084127525c84a2c9c2be893821a9"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::search returned four other sites::Event>Event"
+    },
+    {
+      "definition_id": "d55",
+      "semantic_class": "relation_predicate",
+      "raw_label": "search returned sites reporting the person as a scammer",
+      "definition": "A search yields sites containing reports that characterize the person as a scammer; source is the search and target those reported-site results.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A phone-number search yielded hits that called the person a scammer."
+      ],
+      "near_miss_distinctions": [
+        "The relation concerns reported search results, not proof that the characterization is true."
+      ],
+      "evidence_context_ids": [
+        "edge:50fe9ce53782534dadd06e3250b7302a"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::search returned sites reporting the person as a scammer::Event>Event"
+    },
+    {
+      "definition_id": "d56",
+      "semantic_class": "relation_predicate",
+      "raw_label": "statement_reports_charge",
+      "definition": "A statement event reports a charge amount or fee; source is the statement and target the reported charge event/content.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A credit-card statement shows a charge and transaction fee."
+      ],
+      "near_miss_distinctions": [
+        "Reporting is not the same as independently verifying the charge."
+      ],
+      "evidence_context_ids": [
+        "edge:1dffa77580985f5998b2338e1cc6ab76"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::statement_reports_charge::Event>Event"
+    },
+    {
+      "definition_id": "d57",
+      "semantic_class": "relation_predicate",
+      "raw_label": "supported the scam conclusion",
+      "definition": "Evidence or another person's account contributes support to the narrator's conclusion that an experience was a scam; source is the supporting evidence, target the conclusion.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Reading another person's account of the same experience supported the narrator's conclusion."
+      ],
+      "near_miss_distinctions": [
+        "Support for a conclusion does not establish the conclusion as independently verified fact."
+      ],
+      "evidence_context_ids": [
+        "edge:fe7ba73353c65e3798d2f4b7999dec1d"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::supported the scam conclusion::Event>Event"
+    },
+    {
+      "definition_id": "d58",
+      "semantic_class": "relation_predicate",
+      "raw_label": "triggered suspicion",
+      "definition": "A source event or information gives rise to suspicion in the target event or state; source is the trigger, target suspicion.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "An email about receiving other correspondence made the arrangement seem suspicious."
+      ],
+      "near_miss_distinctions": [
+        "Suspicion is not confirmation that a scam occurred."
+      ],
+      "evidence_context_ids": [
+        "edge:737440d4e481529cab5ddff2eb1c2075"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::triggered suspicion::Event>Event"
+    },
+    {
+      "definition_id": "d59",
+      "semantic_class": "relation_predicate",
+      "raw_label": "used to appear as university employees in the persuasion process",
+      "definition": "Use of a fake university email is linked to appearing as university employees during persuasion; source is use of the email, target the appearance/persuasion process.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "A fake UConn email was used to appear as university employees and persuade students."
+      ],
+      "near_miss_distinctions": [
+        "The link is supported by the narrative but does not specify every causal step or establish actual university employment."
+      ],
+      "evidence_context_ids": [
+        "edge:97d1ec1884885abaa7586c9ffc102403"
+      ],
+      "uncertainty": "medium",
+      "context_key": "relation_predicate::used to appear as university employees in the persuasion process::Event>Event"
+    },
+    {
+      "definition_id": "d60",
+      "semantic_class": "relation_predicate",
+      "raw_label": "was accompanied by an unsuccessful online search",
+      "definition": "An investigation event is accompanied by an unsuccessful online search for information; source is the investigation, target the failed search.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Looking into a company, while finding nothing about it online."
+      ],
+      "near_miss_distinctions": [
+        "The unsuccessful search does not prove that no information existed anywhere."
+      ],
+      "evidence_context_ids": [
+        "edge:615700ec54fd53e68ad02377e5fcacf9"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::was accompanied by an unsuccessful online search::Event>Event"
+    },
+    {
+      "definition_id": "d61",
+      "semantic_class": "relation_predicate",
+      "raw_label": "was answered by",
+      "definition": "A question event receives a response or answer event; source is the question and target the answer.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Asked why the process worked that way; representatives explained their shipping rationale."
+      ],
+      "near_miss_distinctions": [
+        "Does not assess whether the answer was accurate or satisfactory."
+      ],
+      "evidence_context_ids": [
+        "edge:07867616b5375a6f8eba40aa3aa88ca4"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::was answered by::Event>Event"
+    },
+    {
+      "definition_id": "d62",
+      "semantic_class": "relation_predicate",
+      "raw_label": "was followed by a call about the job",
+      "definition": "A job-application event is followed by a call concerning a job; source is application, target the call.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Submitted an application on Indeed and someone called about a packaging job."
+      ],
+      "near_miss_distinctions": [
+        "Sequence does not establish that the application caused the call or that the job was legitimate."
+      ],
+      "evidence_context_ids": [
+        "edge:7ae6772bb72f58d68731a68c7caedf0e"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::was followed by a call about the job::Event>Event"
+    },
+    {
+      "definition_id": "d63",
+      "semantic_class": "relation_predicate",
+      "raw_label": "was followed by onboarding directions",
+      "definition": "A welcome or acceptance communication is followed by onboarding directions; source is welcome/acceptance, target directions.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "After congratulations and welcome messages, representatives sent directions."
+      ],
+      "near_miss_distinctions": [
+        "Temporal sequence does not establish a formal employment relationship."
+      ],
+      "evidence_context_ids": [
+        "edge:74d2908fb10a589eb53f4ace74ef6aeb"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::was followed by onboarding directions::Event>Event"
+    },
+    {
+      "definition_id": "d64",
+      "semantic_class": "relation_predicate",
+      "raw_label": "was refused by withholding the requested information",
+      "definition": "A request is not complied with because the requested information is withheld; source is the request, target the withholding/non-provision event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Representatives repeatedly asked for banking information; narrator did not provide it."
+      ],
+      "near_miss_distinctions": [
+        "Refusal here is noncompliance through withholding, not necessarily an explicit verbal refusal."
+      ],
+      "evidence_context_ids": [
+        "edge:eff76a7c0fa05adc9fd4b6a4ad97dd39"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::was refused by withholding the requested information::Event>Event"
+    },
+    {
+      "definition_id": "d65",
+      "semantic_class": "relation_predicate",
+      "raw_label": "was used as a comparison point for the registration date",
+      "definition": "A text-message/job-offer date serves as a comparison point for the website registration date, which was earlier by about seven days; source is the reference event and target the registration event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Event"
+      ],
+      "positive_examples": [
+        "Website registered about seven days before the text message and job offer."
+      ],
+      "near_miss_distinctions": [
+        "The label expresses date comparison, not proof that the recent registration was fraudulent."
+      ],
+      "evidence_context_ids": [
+        "edge:bbda0f79643258f7aaedef5900dcb4f3"
+      ],
+      "uncertainty": "low",
+      "context_key": "relation_predicate::was used as a comparison point for the registration date::Event>Event"
+    },
+    {
+      "definition_id": "d66",
+      "semantic_class": "semantic_role",
+      "raw_label": "account",
+      "definition": "The account entity associated with the event, apparently an account affected or involved in the reported event; exact event-role nuance is not distinguishable from the single phrase.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "“my account was earse[d]”"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from affected_account, which explicitly marks the account as affected; this label's precise role is underspecified."
+      ],
+      "evidence_context_ids": [
+        "edge:09529cbec52a544f91cd93da8203a68a",
+        "edge:19f82a6daf8855349c1cd3ef0c6e6c36"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::account::Event>Entity"
+    },
+    {
+      "definition_id": "d67",
+      "semantic_class": "semantic_role",
+      "raw_label": "accused person",
+      "definition": "The person whom an accusation event identifies or describes as culpable; here the narrator is called a scammer.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "“Called me the scammer.”"
+      ],
+      "near_miss_distinctions": [
+        "Distinct from accuser, the entity making the accusation."
+      ],
+      "evidence_context_ids": [
+        "edge:823b1cfdf6745090a897f0cee9843fa8"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::accused person::Event>Entity"
+    },
+    {
+      "definition_id": "d68",
+      "semantic_class": "semantic_role",
+      "raw_label": "accused_entity",
+      "definition": "The entity characterized as fraudulent or otherwise accused in an accusation event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "“This company is a fake.”"
+      ],
+      "near_miss_distinctions": [
+        "The label marks the target of an accusation, not the accuser or proof of the allegation."
+      ],
+      "evidence_context_ids": [
+        "edge:b749166d59925d69b205b5d6edb051c3"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::accused_entity::Event>Entity"
+    },
+    {
+      "definition_id": "d69",
+      "semantic_class": "semantic_role",
+      "raw_label": "accused_organization",
+      "definition": "The organization or organizations accused of the practices described by the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Practices attributed in the complaint to EdX and 2U."
+      ],
+      "near_miss_distinctions": [
+        "Marks accused organizations, not necessarily a proven actor or a person accused."
+      ],
+      "evidence_context_ids": [
+        "edge:98f70985b6f650d0968f7ad86b8c9002",
+        "edge:6ea1aa2b0c6b5462804ad700008aef98"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::accused_organization::Event>Entity"
+    },
+    {
+      "definition_id": "d70",
+      "semantic_class": "semantic_role",
+      "raw_label": "accuser",
+      "definition": "The entity making or voicing an accusation in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "The upset seller called the narrator a scammer."
+      ],
+      "near_miss_distinctions": [
+        "Distinct from the accused person, who is the target of the accusation."
+      ],
+      "evidence_context_ids": [
+        "edge:662e7d8edb385ee592f430fc530ff3d8"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::accuser::Event>Entity"
+    },
+    {
+      "definition_id": "d71",
+      "semantic_class": "semantic_role",
+      "raw_label": "actor",
+      "definition": "The entity represented as performing the action in the event; here the named organizations used a fake email.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "EdX and 2U used a fake UConn email."
+      ],
+      "near_miss_distinctions": [
+        "Unlike alleged_actor, this label does not itself mark the actor's status as alleged."
+      ],
+      "evidence_context_ids": [
+        "edge:ce5e37828d56587ab36392d06e7043c6",
+        "edge:13444850d6445acab58cfc1e5ea64ef4"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::actor::Event>Entity"
+    },
+    {
+      "definition_id": "d72",
+      "semantic_class": "semantic_role",
+      "raw_label": "addressee",
+      "definition": "The entity to whom a question, communication, or request is directed.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Asked them why; questions to a company; request for someone to help."
+      ],
+      "near_miss_distinctions": [
+        "May be an individual or organization; distinct from the speaker/requester, and examples do not fix a narrower addressee type."
+      ],
+      "evidence_context_ids": [
+        "edge:980a2d2ceb405f6da3dc7fa6375c3ac9",
+        "edge:cc96cf7a838e5646bdc89c21e40bb181",
+        "edge:a2aed798dcb65c138912d29b823e7ca0"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::addressee::Event>Entity"
+    },
+    {
+      "definition_id": "d73",
+      "semantic_class": "semantic_role",
+      "raw_label": "affected_account",
+      "definition": "The account entity that undergoes or is impacted by the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "“my account was earse[d]”"
+      ],
+      "near_miss_distinctions": [
+        "More specifically marks an impacted account than the broader account role."
+      ],
+      "evidence_context_ids": [
+        "edge:c6d1178448745bb1bf9a2f3a94a0e8fd"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::affected_account::Event>Entity"
+    },
+    {
+      "definition_id": "d74",
+      "semantic_class": "semantic_role",
+      "raw_label": "affected_candidates",
+      "definition": "Candidates who experience the effects of the event described, here denial associated with attending specified courses.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Candidates who attended EdX and 2U courses were denied."
+      ],
+      "near_miss_distinctions": [
+        "Narrowly identifies candidates, unlike the broader affected_people role."
+      ],
+      "evidence_context_ids": [
+        "edge:15efc06039b45a15bbf0b9bb98783161"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::affected_candidates::Event>Entity"
+    },
+    {
+      "definition_id": "d75",
+      "semantic_class": "semantic_role",
+      "raw_label": "affected_people",
+      "definition": "People who experience an effect or consequence of the event, including students or people whose credit scores drop.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "People experienced substantial credit-score drops; students were bankrupt."
+      ],
+      "near_miss_distinctions": [
+        "Broad affected group; distinct from affected_person, which is singular and specifically represented as an individual."
+      ],
+      "evidence_context_ids": [
+        "edge:dbf8f52cbb725432bd21cc363896d954",
+        "edge:c6ddbe6659aa50b28dedc76e2a0090b8"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::affected_people::Event>Entity"
+    },
+    {
+      "definition_id": "d76",
+      "semantic_class": "semantic_role",
+      "raw_label": "affected_person",
+      "definition": "The individual experiencing the feeling or effect associated with the event; here a person frustrated by the lack of resolution.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "The frustrated narrator."
+      ],
+      "near_miss_distinctions": [
+        "Singular person-level role; not the broader group marked affected_people."
+      ],
+      "evidence_context_ids": [
+        "edge:679cd82cc27f50829676ac62476e1c37"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::affected_person::Event>Entity"
+    },
+    {
+      "definition_id": "d77",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_actor",
+      "definition": "The entity alleged to perform the action in an event, with the allegation explicitly framed as unverified.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "“they dont trick and scam someone eles”"
+      ],
+      "near_miss_distinctions": [
+        "Preserves allegation status, unlike a bare actor role."
+      ],
+      "evidence_context_ids": [
+        "edge:81523c3c87c557be8c1deda458a0c215"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::alleged_actor::Event>Entity"
+    },
+    {
+      "definition_id": "d78",
+      "semantic_class": "semantic_role",
+      "raw_label": "alleged_victim",
+      "definition": "The entity represented as the alleged target or recipient of harm in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "“like they did me”"
+      ],
+      "near_miss_distinctions": [
+        "Marks the alleged harmed party, not the alleged actor; allegation status remains."
+      ],
+      "evidence_context_ids": [
+        "edge:74fe62e1828851ea9f2f109536003c40"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::alleged_victim::Event>Entity"
+    },
+    {
+      "definition_id": "d79",
+      "semantic_class": "semantic_role",
+      "raw_label": "amount",
+      "definition": "A monetary quantity associated with the event; the supplied instance is a stated 950.00 amount.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "“950.00”"
+      ],
+      "near_miss_distinctions": [
+        "No evidence specifies whether this amount is a price, payment, loss, or another monetary role."
+      ],
+      "evidence_context_ids": [
+        "edge:351e5c4832ba5e49b8051c23e4a94249"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::amount::Event>Entity"
+    },
+    {
+      "definition_id": "d80",
+      "semantic_class": "semantic_role",
+      "raw_label": "applicant",
+      "definition": "The person or entity undertaking an application event, including applying to jobs or submitting a job application.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Filled out a job application; spent weeks applying to jobs."
+      ],
+      "near_miss_distinctions": [
+        "Applicant is the party applying, not the recipient reviewing the application."
+      ],
+      "evidence_context_ids": [
+        "edge:6ddb0131830e55b29cfaa91e48e87523",
+        "edge:c6fdc2f12bc952eaa974a0f1d4b17338"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::applicant::Event>Entity"
+    },
+    {
+      "definition_id": "d81",
+      "semantic_class": "semantic_role",
+      "raw_label": "article",
+      "definition": "The article entity requested as reading material or reference in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "“Please read this article as reference for additional details.”"
+      ],
+      "near_miss_distinctions": [
+        "Identifies the referenced article, not the reader or requester."
+      ],
+      "evidence_context_ids": [
+        "edge:ebf3ea3d4c59503c8f708b078076eb4f"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::article::Event>Entity"
+    },
+    {
+      "definition_id": "d82",
+      "semantic_class": "semantic_role",
+      "raw_label": "asserting_party",
+      "definition": "The entity presenting or insisting on a claim in the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "“they insisted”"
+      ],
+      "near_miss_distinctions": [
+        "Marks the party asserting the claim, not necessarily the party that verifies or accepts it."
+      ],
+      "evidence_context_ids": [
+        "edge:7724f37f451650acbc5b62cfdaa6c793"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::asserting_party::Event>Entity"
+    },
+    {
+      "definition_id": "d83",
+      "semantic_class": "semantic_role",
+      "raw_label": "attendee",
+      "definition": "The entity that attends the course or event referenced by the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Candidates who attended EdX and 2U courses."
+      ],
+      "near_miss_distinctions": [
+        "Marks attendance, not course provider or applicant status."
+      ],
+      "evidence_context_ids": [
+        "edge:387c6364ccd4560eaee53f8d15026315"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::attendee::Event>Entity"
+    },
+    {
+      "definition_id": "d84",
+      "semantic_class": "semantic_role",
+      "raw_label": "attributed_actor",
+      "definition": "The entity to which an action or treatment is attributed in the event; here cybersecurity employers are attributed with black-labeling people.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Being “black labeled” by cybersecurity employers."
+      ],
+      "near_miss_distinctions": [
+        "Attribution reports who is said to perform the action and does not establish that it occurred."
+      ],
+      "evidence_context_ids": [
+        "edge:2d101c0135bf5fe2b85ce1b23349b45d"
+      ],
+      "uncertainty": "medium",
+      "context_key": "semantic_role::attributed_actor::Event>Entity"
+    },
+    {
+      "definition_id": "d85",
+      "semantic_class": "semantic_role",
+      "raw_label": "basis",
+      "definition": "The entity or informational material serving as a basis for the event's claim or evaluation; the excerpt associates reviews with this role.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "“along with reviews”"
+      ],
+      "near_miss_distinctions": [
+        "The short evidence does not specify exactly which judgment or claim the reviews support."
+      ],
+      "evidence_context_ids": [
+        "edge:cec5cf4d64ee51ada0ab5a0743d240a5"
+      ],
+      "uncertainty": "high",
+      "context_key": "semantic_role::basis::Event>Entity"
+    },
+    {
+      "definition_id": "d86",
+      "semantic_class": "semantic_role",
+      "raw_label": "basis_for_commission",
+      "definition": "The package-sending activity or unit on which a commission payment is based.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "“40 dollars evdry package sent out on commision”"
+      ],
+      "near_miss_distinctions": [
+        "Specifies the basis of commission, not the recipient of the commission or total amount earned."
+      ],
+      "evidence_context_ids": [
+        "edge:a11d6ba15b7952989dea9842277e86c1"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::basis_for_commission::Event>Entity"
+    },
+    {
+      "definition_id": "d87",
+      "semantic_class": "semantic_role",
+      "raw_label": "believer",
+      "definition": "The entity holding the belief or thought expressed by the event; examples include both initial belief and later belief about suspicions.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "“I thought this was real”; “I believe”; “my thoughts were right on track.”"
+      ],
+      "near_miss_distinctions": [
+        "Identifies the holder of a belief, not the content believed or the truth of that content."
+      ],
+      "evidence_context_ids": [
+        "edge:bc3181887b7e566990943fb21b82ca08",
+        "edge:8ffa61f9356559aba41598e598c01570",
+        "edge:3075bfca99da5fc080ba86013208c60e",
+        "edge:b86a994a03de59b4ace858de4663b879"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::believer::Event>Entity"
+    },
+    {
+      "definition_id": "d88",
+      "semantic_class": "semantic_role",
+      "raw_label": "beneficiary",
+      "definition": "The entity intended to benefit from or receive a favorable outcome in the event; examples concern students receiving justice or a career opportunity.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "Students to receive justice; a six-figure career promised to students."
+      ],
+      "near_miss_distinctions": [
+        "Beneficiary is the intended recipient of a benefit, not necessarily the actor or the person who ultimately receives it."
+      ],
+      "evidence_context_ids": [
+        "edge:8b1a8a66cd5a574b8f0e5d09de7ddb9d",
+        "edge:b7c8b50b3fd75150ba0b29ea06105ac0"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::beneficiary::Event>Entity"
+    },
+    {
+      "definition_id": "d89",
+      "semantic_class": "semantic_role",
+      "raw_label": "bill",
+      "definition": "The bill entity or stated total bill associated with the event.",
+      "domain": [
+        "Event"
+      ],
+      "range": [
+        "Entity"
+      ],
+      "positive_examples": [
+        "“total bill came out to $62.95”"
+      ],
+      "near_miss_distinctions": [
+        "Identifies the bill, not the charge later shown on a statement or the amount of a discrepancy."
+      ],
+      "evidence_context_ids": [
+        "edge:c52949de0ca75668b1ba607b6fbf9a21"
+      ],
+      "uncertainty": "low",
+      "context_key": "semantic_role::bill::Event>Entity"
+    }
+  ]
+}

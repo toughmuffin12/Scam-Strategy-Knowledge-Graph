@@ -1,0 +1,13 @@
+# Method References and Implementation Provenance
+
+1. Zairun Yang, Yilin Wang, Zhengyan Shi, Yuan Yao, Lei Liang, Keyan Ding, Emine Yilmaz, Huajun Chen, and Qiang Zhang. 2025. **EventRAG: Enhancing LLM Generation with Event Knowledge Graphs.** ACL 2025, pp. 16967–16979. [ACL Anthology](https://aclanthology.org/2025.acl-long.830/), [paper PDF](https://aclanthology.org/2025.acl-long.830.pdf), DOI: 10.18653/v1/2025.acl-long.830.
+   - Official code: [Ryaang/EventRAG](https://github.com/Ryaang/EventRAG), locally pinned at commit `96a9de960bf4939c7b2d6e7350c5bbc95232517e` (2025-02-16). Read-only inspection locations include `eventrag/operate.py` entity/relation extraction, merge and `extract_entities`; `eventrag/README.md` storage/runtime configuration.
+2. Bowen Zhang and Harold Soh. 2024. **Extract, Define, Canonicalize: An LLM-based Framework for Knowledge Graph Construction.** EMNLP 2024, pp. 9820–9836. [ACL Anthology](https://aclanthology.org/2024.emnlp-main.548/), [paper PDF](https://aclanthology.org/2024.emnlp-main.548.pdf), DOI: 10.18653/v1/2024.emnlp-main.548.
+   - Official code: [clear-nus/edc](https://github.com/clear-nus/edc). Locally inspected official snapshot reports Git commit `02aad17e2fc1e9845c84746b384e7fd3160edc1a`; implementation locations include `edc/edc_framework.py`, `edc/schema_definition.py`, and `edc/schema_canonicalization.py`.
+3. OpenAI API pricing. [Official API pricing documentation](https://developers.openai.com/api/docs/pricing), checked 2026-12-04. It lists `gpt-4o-mini` standard input/output prices as $0.15/$0.60 per million tokens and labels the model deprecated at the time of check. Refresh before execution.
+
+4. OpenAI Structured Outputs and model lifecycle. The official [Structured Outputs guide](https://developers.openai.com/api/docs/guides/structured-outputs) documents strict schema requirements and Chat Completions support. The official [deprecations page](https://developers.openai.com/api/docs/deprecations), checked 2026-12-04, lists the dated `gpt-4o-mini-2024-07-18` shutdown for 2027-01-14. This establishes documentation compatibility only; it does not verify the project account, alias resolution, or actual endpoint acceptance.
+
+5. Consolidated remediation provenance. The complete supplied audit is preserved as `reports/METHOD_AUDIT_REPORT.md`; per-finding dispositions and offline test results are in `reports/AUDIT_FINDING_DISPOSITION.csv` and `reports/REGRESSION_TEST_RESULTS.md`. The current source-backed Pilot A dry-run record is represented in `experiments/pilot_001/frozen_pilot_a_run_manifest.json`; no provider was contacted.
+
+The design documents distinguish published method claims from this project's proposed adaptations. No experimental performance claim is made here.

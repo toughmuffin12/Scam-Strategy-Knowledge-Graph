@@ -1,0 +1,172 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "sskg:canonical-schema:1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "types",
+    "predicates",
+    "mappings"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string"
+    },
+    "types": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "canonical_id",
+          "semantic_class",
+          "definition",
+          "member_raw_labels",
+          "raw_label",
+          "signature"
+        ],
+        "properties": {
+          "canonical_id": {
+            "type": "string"
+          },
+          "semantic_class": {
+            "enum": [
+              "event_type",
+              "entity_type",
+              "semantic_role"
+            ]
+          },
+          "definition": {
+            "type": "string"
+          },
+          "member_raw_labels": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "raw_label": {
+            "type": "string"
+          },
+          "signature": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "predicates": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "canonical_id",
+          "definition",
+          "domain",
+          "range",
+          "member_raw_labels",
+          "direction_note",
+          "raw_label",
+          "signature"
+        ],
+        "properties": {
+          "canonical_id": {
+            "type": "string"
+          },
+          "definition": {
+            "type": "string"
+          },
+          "domain": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "Event",
+                "Entity"
+              ]
+            }
+          },
+          "range": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "Event",
+                "Entity"
+              ]
+            }
+          },
+          "member_raw_labels": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "direction_note": {
+            "type": "string"
+          },
+          "raw_label": {
+            "type": "string"
+          },
+          "signature": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "mappings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "context_key",
+          "raw_label",
+          "semantic_class",
+          "decision",
+          "canonical_id",
+          "evidence",
+          "review_status"
+        ],
+        "properties": {
+          "raw_label": {
+            "type": "string"
+          },
+          "semantic_class": {
+            "type": "string"
+          },
+          "decision": {
+            "enum": [
+              "seed",
+              "equivalent",
+              "related",
+              "broader",
+              "narrower",
+              "inverse",
+              "distinct",
+              "uncertain",
+              "unmapped",
+              "unresolved_invalid_candidate"
+            ]
+          },
+          "canonical_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "evidence": {
+            "type": "string"
+          },
+          "review_status": {
+            "enum": [
+              "proposed",
+              "accepted",
+              "rejected",
+              "pending"
+            ]
+          },
+          "context_key": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

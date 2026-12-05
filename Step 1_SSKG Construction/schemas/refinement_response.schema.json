@@ -1,0 +1,468 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://sskg.local/schemas/refinement_response.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "operations",
+    "unresolved"
+  ],
+  "properties": {
+    "operations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "operation",
+          "target_id",
+          "record",
+          "reason",
+          "evidence"
+        ],
+        "properties": {
+          "operation": {
+            "enum": [
+              "ADD",
+              "MODIFY",
+              "DELETE",
+              "NO_OP"
+            ]
+          },
+          "target_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "record": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/entity_node"
+              },
+              {
+                "$ref": "#/$defs/event_node"
+              },
+              {
+                "$ref": "#/$defs/edge"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/quote"
+            }
+          }
+        }
+      }
+    },
+    "unresolved": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "issue",
+          "evidence"
+        ],
+        "properties": {
+          "issue": {
+            "type": "string",
+            "minLength": 1
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/quote"
+            }
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "quote": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "quote"
+      ],
+      "properties": {
+        "quote": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "entity_node": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "node_id",
+        "node_class",
+        "local_id",
+        "label",
+        "description",
+        "entity_type_raw",
+        "canonical_type_id",
+        "claimed_identity",
+        "evidence",
+        "provenance"
+      ],
+      "properties": {
+        "node_id": {
+          "const": "__PROGRAM_ASSIGNED__"
+        },
+        "node_class": {
+          "const": "Entity"
+        },
+        "local_id": {
+          "type": "string"
+        },
+        "label": {
+          "type": "string"
+        },
+        "description": {
+          "type": "string"
+        },
+        "entity_type_raw": {
+          "type": "string"
+        },
+        "canonical_type_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "claimed_identity": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "evidence": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/quote"
+          }
+        },
+        "provenance": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "stage",
+            "source_local_id",
+            "response_sha256"
+          ],
+          "properties": {
+            "stage": {
+              "const": "__PROGRAM_ASSIGNED__"
+            },
+            "source_local_id": {
+              "const": "__PROGRAM_ASSIGNED__"
+            },
+            "response_sha256": {
+              "const": "__PROGRAM_ASSIGNED__"
+            }
+          }
+        }
+      }
+    },
+    "event_node": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "node_id",
+        "node_class",
+        "local_id",
+        "label",
+        "description",
+        "event_type_raw",
+        "canonical_type_id",
+        "event_kind",
+        "realization_status",
+        "modality",
+        "assertion",
+        "polarity",
+        "speech_act",
+        "speaker_local_id",
+        "speaker_id",
+        "temporal_mentions",
+        "duration_text",
+        "frequency_text",
+        "evidence",
+        "provenance"
+      ],
+      "properties": {
+        "node_id": {
+          "const": "__PROGRAM_ASSIGNED__"
+        },
+        "node_class": {
+          "const": "Event"
+        },
+        "local_id": {
+          "type": "string"
+        },
+        "label": {
+          "type": "string"
+        },
+        "description": {
+          "type": "string"
+        },
+        "event_type_raw": {
+          "type": "string"
+        },
+        "canonical_type_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "event_kind": {
+          "enum": [
+            "occurrence",
+            "communication",
+            "proposition",
+            "state"
+          ]
+        },
+        "realization_status": {
+          "enum": [
+            "performed",
+            "attempted",
+            "not_performed",
+            "unknown"
+          ]
+        },
+        "modality": {
+          "enum": [
+            "actual",
+            "requested",
+            "promised",
+            "intended",
+            "conditional",
+            "hypothetical",
+            "possible",
+            "unknown"
+          ]
+        },
+        "assertion": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "source_kind",
+            "epistemic_status",
+            "source_entity_local_id",
+            "source_entity_id"
+          ],
+          "properties": {
+            "source_kind": {
+              "enum": [
+                "narrator",
+                "quoted_actor",
+                "third_party",
+                "document_or_message",
+                "unknown"
+              ]
+            },
+            "epistemic_status": {
+              "enum": [
+                "asserted",
+                "reported",
+                "alleged",
+                "believed",
+                "uncertain",
+                "unknown"
+              ]
+            },
+            "source_entity_local_id": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "source_entity_id": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          }
+        },
+        "polarity": {
+          "enum": [
+            "positive",
+            "negative",
+            "uncertain"
+          ]
+        },
+        "speech_act": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "speaker_local_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "speaker_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "temporal_mentions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/quote"
+          }
+        },
+        "duration_text": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "frequency_text": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "evidence": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/quote"
+          }
+        },
+        "provenance": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "stage",
+            "source_local_id",
+            "response_sha256"
+          ],
+          "properties": {
+            "stage": {
+              "const": "__PROGRAM_ASSIGNED__"
+            },
+            "source_local_id": {
+              "const": "__PROGRAM_ASSIGNED__"
+            },
+            "response_sha256": {
+              "const": "__PROGRAM_ASSIGNED__"
+            }
+          }
+        }
+      }
+    },
+    "edge": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "edge_id",
+        "source_id",
+        "target_id",
+        "relation_family",
+        "predicate_raw",
+        "canonical_predicate_id",
+        "temporal_kind",
+        "description",
+        "certainty",
+        "evidence",
+        "provenance"
+      ],
+      "properties": {
+        "edge_id": {
+          "const": "__PROGRAM_ASSIGNED__"
+        },
+        "source_id": {
+          "type": "string"
+        },
+        "target_id": {
+          "type": "string"
+        },
+        "relation_family": {
+          "enum": [
+            "temporal",
+            "interaction",
+            "dependency",
+            "causal",
+            "semantic_role",
+            "entity_relation",
+            "other"
+          ]
+        },
+        "predicate_raw": {
+          "type": "string"
+        },
+        "canonical_predicate_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "temporal_kind": {
+          "enum": [
+            "precedence",
+            "immediate_precedence",
+            "overlap",
+            "unknown",
+            null
+          ]
+        },
+        "description": {
+          "type": "string"
+        },
+        "certainty": {
+          "enum": [
+            "explicit",
+            "strongly_supported",
+            "ambiguous"
+          ]
+        },
+        "evidence": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/quote"
+          }
+        },
+        "provenance": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "stage",
+            "source_local_id",
+            "response_sha256"
+          ],
+          "properties": {
+            "stage": {
+              "const": "__PROGRAM_ASSIGNED__"
+            },
+            "source_local_id": {
+              "const": "__PROGRAM_ASSIGNED__"
+            },
+            "response_sha256": {
+              "const": "__PROGRAM_ASSIGNED__"
+            }
+          }
+        }
+      }
+    }
+  }
+}
