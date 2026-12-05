@@ -1,0 +1,996 @@
+{
+  "report_id": "285324",
+  "narrative_sha256": "d34c104b31b50cb274e25bb763d928c3d33bb7071ca8b77be4d037db78f2a0d0",
+  "schema_version": "sskg_event_graph_v0.1",
+  "status": "partial",
+  "nodes": [
+    {
+      "node_id": "entity:b598fb2ac4ee554c9ceab42d8b92bf74",
+      "node_class": "Entity",
+      "local_id": "ent1",
+      "label": "Narrator",
+      "description": "The person reporting the charges, contact attempts, and ongoing issue.",
+      "entity_type_raw": "person",
+      "canonical_type_id": null,
+      "claimed_identity": "Customer/account holder",
+      "evidence": [
+        {
+          "quote": "I was charged my acct twice",
+          "start_char": 0,
+          "end_char": 27,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent1",
+        "response_sha256": "8650e2e7d2aedb8a312237099dcc5b5ac401ef955448a73d68c9da82ab9c15dd",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:162dc96cd3865882a63c9ec6f8018db9",
+      "node_class": "Entity",
+      "local_id": "ent2",
+      "label": "Unnamed company",
+      "description": "The company the narrator says they contacted and attributes the charges and attempted withdrawals to.",
+      "entity_type_raw": "organization",
+      "canonical_type_id": null,
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "this company",
+          "start_char": 79,
+          "end_char": 91,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent2",
+        "response_sha256": "8650e2e7d2aedb8a312237099dcc5b5ac401ef955448a73d68c9da82ab9c15dd",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:23fb65ba2c0b57f19a29c3251aef155e",
+      "node_class": "Entity",
+      "local_id": "ent3",
+      "label": "Company website",
+      "description": "The website associated with the company that the narrator says they had not heard of.",
+      "entity_type_raw": "website",
+      "canonical_type_id": null,
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "their website",
+          "start_char": 62,
+          "end_char": 75,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent3",
+        "response_sha256": "8650e2e7d2aedb8a312237099dcc5b5ac401ef955448a73d68c9da82ab9c15dd",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:8bceee08a2875c8e943d3e0df6095e0e",
+      "node_class": "Event",
+      "local_id": "ev1",
+      "label": "Account charged twice",
+      "description": "The narrator reports that their account was charged twice for $156.00; the wording does not establish whether $156.00 is the total or the amount of each charge.",
+      "event_type_raw": "financial_charge",
+      "canonical_type_id": null,
+      "event_kind": "occurrence",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:b598fb2ac4ee554c9ceab42d8b92bf74"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": "twice",
+      "evidence": [
+        {
+          "quote": "I was charged my acct twice of $156.00.",
+          "start_char": 0,
+          "end_char": 39,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev1",
+        "response_sha256": "8650e2e7d2aedb8a312237099dcc5b5ac401ef955448a73d68c9da82ab9c15dd",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:e45c7c1b20fb54188c7118d585703e86",
+      "node_class": "Event",
+      "local_id": "ev2",
+      "label": "Unfamiliar with company and website",
+      "description": "The narrator states they had never heard of the company's website or the company.",
+      "event_type_raw": "familiarity_state",
+      "canonical_type_id": null,
+      "event_kind": "state",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:b598fb2ac4ee554c9ceab42d8b92bf74"
+      },
+      "polarity": "negative",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": "never",
+      "evidence": [
+        {
+          "quote": "I have never heard of their website or this company.",
+          "start_char": 40,
+          "end_char": 92,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev2",
+        "response_sha256": "8650e2e7d2aedb8a312237099dcc5b5ac401ef955448a73d68c9da82ab9c15dd",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:a71cb4323af05640a7e504c85f7028b6",
+      "node_class": "Event",
+      "local_id": "ev3",
+      "label": "Narrator contacted company",
+      "description": "The narrator reports contacting the company.",
+      "event_type_raw": "contact",
+      "canonical_type_id": null,
+      "event_kind": "occurrence",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:b598fb2ac4ee554c9ceab42d8b92bf74"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "When I contacted them",
+          "start_char": 93,
+          "end_char": 114,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev3",
+        "response_sha256": "8650e2e7d2aedb8a312237099dcc5b5ac401ef955448a73d68c9da82ab9c15dd",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:76d91742dba05c20996b045bd46c5631",
+      "node_class": "Event",
+      "local_id": "ev4",
+      "label": "Narrator left repeated voicemails",
+      "description": "The narrator reports leaving voicemail messages for the company repeatedly.",
+      "event_type_raw": "voicemail",
+      "canonical_type_id": null,
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:b598fb2ac4ee554c9ceab42d8b92bf74"
+      },
+      "polarity": "positive",
+      "speech_act": "voicemail message",
+      "speaker_local_id": "ent1",
+      "speaker_id": "entity:b598fb2ac4ee554c9ceab42d8b92bf74",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": "Voice mail after voicemail",
+      "evidence": [
+        {
+          "quote": "Voice mail after voicemail",
+          "start_char": 143,
+          "end_char": 169,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev4",
+        "response_sha256": "8650e2e7d2aedb8a312237099dcc5b5ac401ef955448a73d68c9da82ab9c15dd",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:01ac47f34760517487a780d954b82b6e",
+      "node_class": "Event",
+      "local_id": "ev6",
+      "label": "Narrator has been dealing with the issue since November",
+      "description": "The narrator reports an ongoing issue beginning in November; the narrative does not specify a year.",
+      "event_type_raw": "ongoing_issue",
+      "canonical_type_id": null,
+      "event_kind": "state",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:b598fb2ac4ee554c9ceab42d8b92bf74"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [
+        {
+          "quote": "since November",
+          "start_char": 233,
+          "end_char": 247,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "duration_text": "since November",
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "I have been dealing with this issue since November",
+          "start_char": 197,
+          "end_char": 247,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev6",
+        "response_sha256": "8650e2e7d2aedb8a312237099dcc5b5ac401ef955448a73d68c9da82ab9c15dd",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:33a2a6958b3d5959b5ff76f495ee3e5c",
+      "node_class": "Event",
+      "local_id": "ev7",
+      "label": "Company repeatedly tried to take money from account",
+      "description": "The narrator reports that the company continued trying to take money from the account; the wording supports attempted withdrawals, not completed withdrawals.",
+      "event_type_raw": "attempted_withdrawal",
+      "canonical_type_id": null,
+      "event_kind": "occurrence",
+      "realization_status": "attempted",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:b598fb2ac4ee554c9ceab42d8b92bf74"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": "keep taking",
+      "evidence": [
+        {
+          "quote": "they try to keep taking money out of my acct",
+          "start_char": 252,
+          "end_char": 296,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev7",
+        "response_sha256": "8650e2e7d2aedb8a312237099dcc5b5ac401ef955448a73d68c9da82ab9c15dd",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:737bd4008b1a55b1995511a58ca67fb4",
+      "node_class": "Event",
+      "local_id": "ev8",
+      "label": "Narrator did not authorize the withdrawals",
+      "description": "The narrator states that they never authorized the company to take money from the account.",
+      "event_type_raw": "authorization",
+      "canonical_type_id": null,
+      "event_kind": "proposition",
+      "realization_status": "not_performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:b598fb2ac4ee554c9ceab42d8b92bf74"
+      },
+      "polarity": "negative",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": "never",
+      "evidence": [
+        {
+          "quote": "I never authorized them to do so.",
+          "start_char": 298,
+          "end_char": 331,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev8",
+        "response_sha256": "8650e2e7d2aedb8a312237099dcc5b5ac401ef955448a73d68c9da82ab9c15dd",
+        "response_attempt": 1
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "edge:f4330227a06157cea79baaf403db91f0",
+      "source_id": "event:8bceee08a2875c8e943d3e0df6095e0e",
+      "target_id": "entity:b598fb2ac4ee554c9ceab42d8b92bf74",
+      "relation_family": "semantic_role",
+      "predicate_raw": "charged_party",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'charged_party' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I was charged my acct",
+          "start_char": 0,
+          "end_char": 21,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev1:1",
+        "response_sha256": "8650e2e7d2aedb8a312237099dcc5b5ac401ef955448a73d68c9da82ab9c15dd",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:1f3359eead215e1aaf205bd5ba4d94a6",
+      "source_id": "event:8bceee08a2875c8e943d3e0df6095e0e",
+      "target_id": "entity:162dc96cd3865882a63c9ec6f8018db9",
+      "relation_family": "semantic_role",
+      "predicate_raw": "attributed_charging_party",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'attributed_charging_party' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I was charged my acct twice",
+          "start_char": 0,
+          "end_char": 27,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev1:3",
+        "response_sha256": "8650e2e7d2aedb8a312237099dcc5b5ac401ef955448a73d68c9da82ab9c15dd",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:018e0b388fe55264829040188cc1ee02",
+      "source_id": "event:e45c7c1b20fb54188c7118d585703e86",
+      "target_id": "entity:b598fb2ac4ee554c9ceab42d8b92bf74",
+      "relation_family": "semantic_role",
+      "predicate_raw": "person_without_prior_familiarity",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'person_without_prior_familiarity' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I have never heard",
+          "start_char": 40,
+          "end_char": 58,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev2:1",
+        "response_sha256": "8650e2e7d2aedb8a312237099dcc5b5ac401ef955448a73d68c9da82ab9c15dd",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:4c5b63ac1c3d5d639266e9856bb5c491",
+      "source_id": "event:e45c7c1b20fb54188c7118d585703e86",
+      "target_id": "entity:162dc96cd3865882a63c9ec6f8018db9",
+      "relation_family": "semantic_role",
+      "predicate_raw": "unfamiliar_company",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'unfamiliar_company' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "this company",
+          "start_char": 79,
+          "end_char": 91,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev2:2",
+        "response_sha256": "8650e2e7d2aedb8a312237099dcc5b5ac401ef955448a73d68c9da82ab9c15dd",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:773e9a987a0e51668fa18649de83dcea",
+      "source_id": "event:e45c7c1b20fb54188c7118d585703e86",
+      "target_id": "entity:23fb65ba2c0b57f19a29c3251aef155e",
+      "relation_family": "semantic_role",
+      "predicate_raw": "unfamiliar_website",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'unfamiliar_website' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "their website",
+          "start_char": 62,
+          "end_char": 75,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev2:3",
+        "response_sha256": "8650e2e7d2aedb8a312237099dcc5b5ac401ef955448a73d68c9da82ab9c15dd",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:96499a06bceb5202862e4d37131ed794",
+      "source_id": "event:a71cb4323af05640a7e504c85f7028b6",
+      "target_id": "entity:b598fb2ac4ee554c9ceab42d8b92bf74",
+      "relation_family": "semantic_role",
+      "predicate_raw": "contacting_party",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'contacting_party' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I contacted them",
+          "start_char": 98,
+          "end_char": 114,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev3:1",
+        "response_sha256": "8650e2e7d2aedb8a312237099dcc5b5ac401ef955448a73d68c9da82ab9c15dd",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:efd3ab24c67956d1b515977eadc44034",
+      "source_id": "event:a71cb4323af05640a7e504c85f7028b6",
+      "target_id": "entity:162dc96cd3865882a63c9ec6f8018db9",
+      "relation_family": "semantic_role",
+      "predicate_raw": "contacted_party",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'contacted_party' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I contacted them",
+          "start_char": 98,
+          "end_char": 114,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev3:2",
+        "response_sha256": "8650e2e7d2aedb8a312237099dcc5b5ac401ef955448a73d68c9da82ab9c15dd",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:4576705f26ed5281b3eb0a5ca333591a",
+      "source_id": "event:76d91742dba05c20996b045bd46c5631",
+      "target_id": "entity:b598fb2ac4ee554c9ceab42d8b92bf74",
+      "relation_family": "semantic_role",
+      "predicate_raw": "caller",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'caller' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Voice mail after voicemail",
+          "start_char": 143,
+          "end_char": 169,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev4:1",
+        "response_sha256": "8650e2e7d2aedb8a312237099dcc5b5ac401ef955448a73d68c9da82ab9c15dd",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:9611d155029359259dd222a5236c3df3",
+      "source_id": "event:76d91742dba05c20996b045bd46c5631",
+      "target_id": "entity:b598fb2ac4ee554c9ceab42d8b92bf74",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Voice mail after voicemail",
+          "start_char": 143,
+          "end_char": 169,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev4:speaker_ref",
+        "response_sha256": "8650e2e7d2aedb8a312237099dcc5b5ac401ef955448a73d68c9da82ab9c15dd",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:1ef5f9cb57c85fa59dc4fb6920daa45b",
+      "source_id": "event:01ac47f34760517487a780d954b82b6e",
+      "target_id": "entity:b598fb2ac4ee554c9ceab42d8b92bf74",
+      "relation_family": "semantic_role",
+      "predicate_raw": "person_dealing_with_issue",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'person_dealing_with_issue' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I have been dealing with this issue",
+          "start_char": 197,
+          "end_char": 232,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev6:1",
+        "response_sha256": "8650e2e7d2aedb8a312237099dcc5b5ac401ef955448a73d68c9da82ab9c15dd",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:074e3db908c9569bbd920864cc1a63de",
+      "source_id": "event:33a2a6958b3d5959b5ff76f495ee3e5c",
+      "target_id": "entity:162dc96cd3865882a63c9ec6f8018db9",
+      "relation_family": "semantic_role",
+      "predicate_raw": "attempting_party",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'attempting_party' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "they try to keep taking money",
+          "start_char": 252,
+          "end_char": 281,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev7:1",
+        "response_sha256": "8650e2e7d2aedb8a312237099dcc5b5ac401ef955448a73d68c9da82ab9c15dd",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:9fbf3543237d5972a93879796aeb20e7",
+      "source_id": "event:737bd4008b1a55b1995511a58ca67fb4",
+      "target_id": "entity:b598fb2ac4ee554c9ceab42d8b92bf74",
+      "relation_family": "semantic_role",
+      "predicate_raw": "person_who_did_not_authorize",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'person_who_did_not_authorize' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I never authorized",
+          "start_char": 298,
+          "end_char": 316,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev8:1",
+        "response_sha256": "8650e2e7d2aedb8a312237099dcc5b5ac401ef955448a73d68c9da82ab9c15dd",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:5542cf355b2f5991b5f988d0371ca704",
+      "source_id": "event:737bd4008b1a55b1995511a58ca67fb4",
+      "target_id": "entity:162dc96cd3865882a63c9ec6f8018db9",
+      "relation_family": "semantic_role",
+      "predicate_raw": "party_whose_action_was_not_authorized",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'party_whose_action_was_not_authorized' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "authorized them",
+          "start_char": 306,
+          "end_char": 321,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev8:2",
+        "response_sha256": "8650e2e7d2aedb8a312237099dcc5b5ac401ef955448a73d68c9da82ab9c15dd",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:73cf9ee090d75b239c7cce0bee48a38c",
+      "source_id": "entity:162dc96cd3865882a63c9ec6f8018db9",
+      "target_id": "entity:23fb65ba2c0b57f19a29c3251aef155e",
+      "relation_family": "entity_relation",
+      "predicate_raw": "has website",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The website is referred to as belonging to or being associated with the company.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "their website or this company",
+          "start_char": 62,
+          "end_char": 91,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel1",
+        "response_sha256": "8650e2e7d2aedb8a312237099dcc5b5ac401ef955448a73d68c9da82ab9c15dd",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:e126f265d83857afbbd63f7c7ffe2bf1",
+      "source_id": "event:8bceee08a2875c8e943d3e0df6095e0e",
+      "target_id": "event:a71cb4323af05640a7e504c85f7028b6",
+      "relation_family": "causal",
+      "predicate_raw": "prompted contact about the charge",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The narrator's contact is presented in the context of the reported account charge and is strongly supported as a response to it.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "I was charged my acct twice of $156.00.",
+          "start_char": 0,
+          "end_char": 39,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "When I contacted them",
+          "start_char": 93,
+          "end_char": 114,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel2",
+        "response_sha256": "8650e2e7d2aedb8a312237099dcc5b5ac401ef955448a73d68c9da82ab9c15dd",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:04040ded350555ddbcd721d2f25cf26a",
+      "source_id": "event:33a2a6958b3d5959b5ff76f495ee3e5c",
+      "target_id": "event:01ac47f34760517487a780d954b82b6e",
+      "relation_family": "other",
+      "predicate_raw": "forms part of the ongoing issue",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The repeated attempted withdrawals are presented as part of the issue the narrator has been dealing with since November.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "I have been dealing with this issue since November and they try to keep taking money out of my acct.",
+          "start_char": 197,
+          "end_char": 297,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel5",
+        "response_sha256": "8650e2e7d2aedb8a312237099dcc5b5ac401ef955448a73d68c9da82ab9c15dd",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:cd5702df85be5cd0bd8af78e4b0dfaa7",
+      "source_id": "event:33a2a6958b3d5959b5ff76f495ee3e5c",
+      "target_id": "event:737bd4008b1a55b1995511a58ca67fb4",
+      "relation_family": "other",
+      "predicate_raw": "was not authorized by",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The narrator's statement of non-authorization applies to the company's attempts to take money from the account.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "they try to keep taking money out of my acct. I never authorized them to do so.",
+          "start_char": 252,
+          "end_char": 331,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel6",
+        "response_sha256": "8650e2e7d2aedb8a312237099dcc5b5ac401ef955448a73d68c9da82ab9c15dd",
+        "response_attempt": 1
+      }
+    }
+  ],
+  "unresolved": [
+    {
+      "stage": "pass1",
+      "record_type": "Entity",
+      "reason": "ambiguous_quote",
+      "raw_record": {
+        "local_id": "ent4",
+        "entity_type": "financial_account",
+        "name": "Narrator's account",
+        "description": "The narrator's account that was charged and from which the company allegedly tried to take money.",
+        "evidence": {
+          "quote": "my acct"
+        }
+      },
+      "related_ids": [
+        "ent4"
+      ]
+    },
+    {
+      "stage": "pass1",
+      "record_type": "Event",
+      "reason": "ambiguous_quote",
+      "raw_record": {
+        "local_id": "ev5",
+        "event_type": "call_return",
+        "label": "Company never returned narrator's calls",
+        "description": "The narrator reports that the company did not return their calls.",
+        "event_kind": "occurrence",
+        "realization_status": "not_performed",
+        "modality": "actual",
+        "assertion": {
+          "source_kind": "narrator",
+          "source_entity_ref": "ent1",
+          "epistemic_status": "asserted"
+        },
+        "polarity": "negative",
+        "arguments": [
+          {
+            "role": "party_that_did_not_return_call",
+            "entity_ref": "ent2",
+            "evidence": {
+              "quote": "they never return my call"
+            }
+          },
+          {
+            "role": "caller_awaiting_return",
+            "entity_ref": "ent1",
+            "evidence": {
+              "quote": "my call"
+            }
+          }
+        ],
+        "frequency_text": "never",
+        "evidence": [
+          {
+            "quote": "they never return my call"
+          }
+        ]
+      },
+      "related_ids": [
+        "ev5"
+      ]
+    },
+    {
+      "stage": "pass1",
+      "record_type": "argument",
+      "reason": "unresolved_entity_reference",
+      "raw_record": {
+        "role": "charged_account",
+        "entity_ref": "ent4",
+        "evidence": {
+          "quote": "my acct"
+        }
+      },
+      "related_ids": [
+        "ev1",
+        "ent4"
+      ]
+    },
+    {
+      "stage": "pass1",
+      "record_type": "argument",
+      "reason": "ambiguous_quote",
+      "raw_record": {
+        "role": "intended_recipient",
+        "entity_ref": "ent2",
+        "evidence": {
+          "quote": "they never return my call"
+        }
+      },
+      "related_ids": [
+        "ev4",
+        "ent2"
+      ]
+    },
+    {
+      "stage": "pass1",
+      "record_type": "argument",
+      "reason": "unresolved_entity_reference",
+      "raw_record": {
+        "role": "account_target",
+        "entity_ref": "ent4",
+        "evidence": {
+          "quote": "out of my acct"
+        }
+      },
+      "related_ids": [
+        "ev7",
+        "ent4"
+      ]
+    },
+    {
+      "stage": "pass1",
+      "record_type": "argument",
+      "reason": "unresolved_entity_reference",
+      "raw_record": {
+        "role": "account_concerned",
+        "entity_ref": "ent4",
+        "evidence": {
+          "quote": "out of my acct"
+        }
+      },
+      "related_ids": [
+        "ev8",
+        "ent4"
+      ]
+    },
+    {
+      "stage": "pass2",
+      "record_type": "relation",
+      "reason": "unknown_or_rejected_endpoint",
+      "raw_record": {
+        "local_id": "rel3",
+        "source_ref": "ev3",
+        "target_ref": "ev5",
+        "predicate_raw": "was not followed by a returned call",
+        "relation_family": "interaction",
+        "description": "The company did not return the narrator's call after the narrator contacted them.",
+        "certainty": "explicit",
+        "evidence": [
+          {
+            "quote": "When I contacted them, they never return my call."
+          }
+        ]
+      },
+      "related_ids": [
+        "ev3",
+        "ev5"
+      ]
+    },
+    {
+      "stage": "pass2",
+      "record_type": "relation",
+      "reason": "unknown_or_rejected_endpoint",
+      "raw_record": {
+        "local_id": "rel4",
+        "source_ref": "ev4",
+        "target_ref": "ev5",
+        "predicate_raw": "voicemails were not answered with a returned call",
+        "relation_family": "interaction",
+        "description": "The repeated voicemail messages are part of the calls the narrator says the company never returned.",
+        "certainty": "strongly_supported",
+        "evidence": [
+          {
+            "quote": "Voice mail after voicemail they never return my call."
+          }
+        ]
+      },
+      "related_ids": [
+        "ev4",
+        "ev5"
+      ]
+    }
+  ]
+}

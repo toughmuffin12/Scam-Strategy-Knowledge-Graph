@@ -1,0 +1,1578 @@
+{
+  "report_id": "309843",
+  "narrative_sha256": "daefd32514e64e8679e4b95bc9f9dd668afff9362b971aea45ad20dad26a70f4",
+  "schema_version": "sskg_event_graph_v0.1",
+  "status": "partial",
+  "nodes": [
+    {
+      "node_id": "entity:80e0aec5a61d5a3a8b012a03735896c3",
+      "node_class": "Entity",
+      "local_id": "ent1",
+      "label": "Narrator",
+      "description": "The first-person caller who pressed 1, did not provide the requested information, and asked about the call.",
+      "entity_type_raw": "person",
+      "canonical_type_id": null,
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "Knowing it was likely a scam, pressed 1",
+          "start_char": 125,
+          "end_char": 164,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent1",
+        "response_sha256": "52fee7bee8caebea24cb23e1d960a40a9b96c3e85d4be48f120dfc065e3b517a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:cd1cbe4b403151648b0a3b4c7b10348f",
+      "node_class": "Entity",
+      "local_id": "ent2",
+      "label": "Recorded message",
+      "description": "A recorded message that stated the narrator's Social Security number had been suspended and prompted the listener to press 1 for more information.",
+      "entity_type_raw": "communication_source",
+      "canonical_type_id": null,
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "Recorded message indicating my social security number had been suspended due to suspicious activity; press 1 for more info.",
+          "start_char": 0,
+          "end_char": 123,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent2",
+        "response_sha256": "52fee7bee8caebea24cb23e1d960a40a9b96c3e85d4be48f120dfc065e3b517a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:6f3c41968095530d9d0ed403722030ee",
+      "node_class": "Entity",
+      "local_id": "ent3",
+      "label": "Woman",
+      "description": "The woman who answered after the narrator pressed 1, requested the narrator's information, and later hung up.",
+      "entity_type_raw": "person",
+      "canonical_type_id": null,
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "woman answered asking for my full name and SS#",
+          "start_char": 166,
+          "end_char": 212,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent3",
+        "response_sha256": "52fee7bee8caebea24cb23e1d960a40a9b96c3e85d4be48f120dfc065e3b517a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:8e0a72aa2f30584b83986d733ab9a860",
+      "node_class": "Entity",
+      "local_id": "ent4",
+      "label": "Narrator's full name and Social Security number",
+      "description": "The information the woman requested from the narrator.",
+      "entity_type_raw": "personal information",
+      "canonical_type_id": null,
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "asking for my full name and SS#",
+          "start_char": 181,
+          "end_char": 212,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent4",
+        "response_sha256": "52fee7bee8caebea24cb23e1d960a40a9b96c3e85d4be48f120dfc065e3b517a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:9208e7f7769b574ca5664b2bcf236170",
+      "node_class": "Event",
+      "local_id": "ev1",
+      "label": "Recorded message states that the SSN was suspended",
+      "description": "The recorded message indicated that the narrator's Social Security number had been suspended because of suspicious activity; this is represented as a claim, not as an established fact.",
+      "event_type_raw": "message_claim",
+      "canonical_type_id": null,
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "document_or_message",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "ent2",
+        "source_entity_id": "entity:cd1cbe4b403151648b0a3b4c7b10348f"
+      },
+      "polarity": "positive",
+      "speech_act": "claim",
+      "speaker_local_id": "ent2",
+      "speaker_id": "entity:cd1cbe4b403151648b0a3b4c7b10348f",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "Recorded message indicating my social security number had been suspended due to suspicious activity",
+          "start_char": 0,
+          "end_char": 99,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev1",
+        "response_sha256": "52fee7bee8caebea24cb23e1d960a40a9b96c3e85d4be48f120dfc065e3b517a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:92787bf9457d5a6f81ea57ef0f7155b3",
+      "node_class": "Event",
+      "local_id": "ev2",
+      "label": "Narrator's SSN was suspended due to suspicious activity",
+      "description": "The proposition conveyed by the recorded message; its truth is not independently established in the narrative.",
+      "event_type_raw": "proposition",
+      "canonical_type_id": null,
+      "event_kind": "proposition",
+      "realization_status": "unknown",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "document_or_message",
+        "epistemic_status": "alleged",
+        "source_entity_local_id": "ent2",
+        "source_entity_id": "entity:cd1cbe4b403151648b0a3b4c7b10348f"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "my social security number had been suspended due to suspicious activity",
+          "start_char": 28,
+          "end_char": 99,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev2",
+        "response_sha256": "52fee7bee8caebea24cb23e1d960a40a9b96c3e85d4be48f120dfc065e3b517a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:d88d3f7a6444556293e7393348f0c6db",
+      "node_class": "Event",
+      "local_id": "ev3",
+      "label": "Recorded message prompts listener to press 1",
+      "description": "The recorded message instructed the listener to press 1 to get more information.",
+      "event_type_raw": "instruction",
+      "canonical_type_id": null,
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "document_or_message",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "ent2",
+        "source_entity_id": "entity:cd1cbe4b403151648b0a3b4c7b10348f"
+      },
+      "polarity": "positive",
+      "speech_act": "instruction",
+      "speaker_local_id": "ent2",
+      "speaker_id": "entity:cd1cbe4b403151648b0a3b4c7b10348f",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "press 1 for more info",
+          "start_char": 101,
+          "end_char": 122,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev3",
+        "response_sha256": "52fee7bee8caebea24cb23e1d960a40a9b96c3e85d4be48f120dfc065e3b517a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:d3f1c7ad64575e01b816d79076c36bc2",
+      "node_class": "Event",
+      "local_id": "ev4",
+      "label": "Narrator believes the call is likely a scam",
+      "description": "The narrator regarded the call as likely to be a scam before pressing 1.",
+      "event_type_raw": "belief",
+      "canonical_type_id": null,
+      "event_kind": "state",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "believed",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:80e0aec5a61d5a3a8b012a03735896c3"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "Knowing it was likely a scam",
+          "start_char": 125,
+          "end_char": 153,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev4",
+        "response_sha256": "52fee7bee8caebea24cb23e1d960a40a9b96c3e85d4be48f120dfc065e3b517a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:97af1a0757b453daa1d035eea33af49d",
+      "node_class": "Event",
+      "local_id": "ev5",
+      "label": "Narrator presses 1",
+      "description": "Despite believing the call was likely a scam, the narrator pressed 1.",
+      "event_type_raw": "action",
+      "canonical_type_id": null,
+      "event_kind": "occurrence",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:80e0aec5a61d5a3a8b012a03735896c3"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "Knowing it was likely a scam, pressed 1",
+          "start_char": 125,
+          "end_char": 164,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev5",
+        "response_sha256": "52fee7bee8caebea24cb23e1d960a40a9b96c3e85d4be48f120dfc065e3b517a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:f9c068a866425de3ae0f5c4a9e46301a",
+      "node_class": "Event",
+      "local_id": "ev6",
+      "label": "Woman answers",
+      "description": "A woman answered after the narrator pressed 1.",
+      "event_type_raw": "answering",
+      "canonical_type_id": null,
+      "event_kind": "occurrence",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:80e0aec5a61d5a3a8b012a03735896c3"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "pressed 1; woman answered",
+          "start_char": 155,
+          "end_char": 180,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev6",
+        "response_sha256": "52fee7bee8caebea24cb23e1d960a40a9b96c3e85d4be48f120dfc065e3b517a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:3d54524ddb29582ca030acbf5ac26f4c",
+      "node_class": "Event",
+      "local_id": "ev7",
+      "label": "Woman asks for the narrator's full name and SSN",
+      "description": "The woman asked the narrator to provide their full name and Social Security number.",
+      "event_type_raw": "request",
+      "canonical_type_id": null,
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "ent3",
+        "source_entity_id": "entity:6f3c41968095530d9d0ed403722030ee"
+      },
+      "polarity": "positive",
+      "speech_act": "request",
+      "speaker_local_id": "ent3",
+      "speaker_id": "entity:6f3c41968095530d9d0ed403722030ee",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "woman answered asking for my full name and SS#",
+          "start_char": 166,
+          "end_char": 212,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev7",
+        "response_sha256": "52fee7bee8caebea24cb23e1d960a40a9b96c3e85d4be48f120dfc065e3b517a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:60e9a81c1a6e5eca8a1e06f8f903f3dd",
+      "node_class": "Event",
+      "local_id": "ev8",
+      "label": "Narrator does not provide the requested information",
+      "description": "The narrator did not provide the requested full name and Social Security number.",
+      "event_type_raw": "non_provision",
+      "canonical_type_id": null,
+      "event_kind": "occurrence",
+      "realization_status": "not_performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:80e0aec5a61d5a3a8b012a03735896c3"
+      },
+      "polarity": "negative",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "I did not provide the info",
+          "start_char": 215,
+          "end_char": 241,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev8",
+        "response_sha256": "52fee7bee8caebea24cb23e1d960a40a9b96c3e85d4be48f120dfc065e3b517a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:fa9d02b8a85c58b5a02b837771da8815",
+      "node_class": "Event",
+      "local_id": "ev9",
+      "label": "Narrator asks what the call is about",
+      "description": "Instead of providing the requested information, the narrator asked what the call was about.",
+      "event_type_raw": "inquiry",
+      "canonical_type_id": null,
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:80e0aec5a61d5a3a8b012a03735896c3"
+      },
+      "polarity": "positive",
+      "speech_act": "question",
+      "speaker_local_id": "ent1",
+      "speaker_id": "entity:80e0aec5a61d5a3a8b012a03735896c3",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "but, asked what the call was about",
+          "start_char": 242,
+          "end_char": 276,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev9",
+        "response_sha256": "52fee7bee8caebea24cb23e1d960a40a9b96c3e85d4be48f120dfc065e3b517a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:7383f1ce963153aa8e75c0c67d4205f8",
+      "node_class": "Event",
+      "local_id": "ev10",
+      "label": "Woman raises her voice and says the information must come first",
+      "description": "The woman raised her voice and indicated that the narrator needed to provide the requested information first.",
+      "event_type_raw": "response",
+      "canonical_type_id": null,
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "ent3",
+        "source_entity_id": "entity:6f3c41968095530d9d0ed403722030ee"
+      },
+      "polarity": "positive",
+      "speech_act": "directive",
+      "speaker_local_id": "ent3",
+      "speaker_id": "entity:6f3c41968095530d9d0ed403722030ee",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "Raised her voice and indicated I needed to provide the requested info first",
+          "start_char": 279,
+          "end_char": 354,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev10",
+        "response_sha256": "52fee7bee8caebea24cb23e1d960a40a9b96c3e85d4be48f120dfc065e3b517a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:6c43d93d9cb55fbd8dd702e9f7380dc1",
+      "node_class": "Event",
+      "local_id": "ev11",
+      "label": "Woman says providing the information is required first",
+      "description": "The content of the woman's statement is that the narrator needed to provide the requested information before proceeding with the inquiry.",
+      "event_type_raw": "proposition",
+      "canonical_type_id": null,
+      "event_kind": "proposition",
+      "realization_status": "unknown",
+      "modality": "requested",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "ent3",
+        "source_entity_id": "entity:6f3c41968095530d9d0ed403722030ee"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "I needed to provide the requested info first",
+          "start_char": 310,
+          "end_char": 354,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev11",
+        "response_sha256": "52fee7bee8caebea24cb23e1d960a40a9b96c3e85d4be48f120dfc065e3b517a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:0cd2c34c1c9e5034a26d2e3a3e6fdf15",
+      "node_class": "Event",
+      "local_id": "ev12",
+      "label": "Narrator starts to inquire about the purpose",
+      "description": "After the woman's response, the narrator started to inquire about the purpose of the call.",
+      "event_type_raw": "inquiry",
+      "canonical_type_id": null,
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:80e0aec5a61d5a3a8b012a03735896c3"
+      },
+      "polarity": "positive",
+      "speech_act": "question",
+      "speaker_local_id": "ent1",
+      "speaker_id": "entity:80e0aec5a61d5a3a8b012a03735896c3",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "When I started to inquire the purpose",
+          "start_char": 357,
+          "end_char": 394,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev12",
+        "response_sha256": "52fee7bee8caebea24cb23e1d960a40a9b96c3e85d4be48f120dfc065e3b517a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:8cb765971e045617ad34b311081d845c",
+      "node_class": "Event",
+      "local_id": "ev13",
+      "label": "Woman hangs up",
+      "description": "The woman ended the call when the narrator started to inquire about its purpose.",
+      "event_type_raw": "disconnection",
+      "canonical_type_id": null,
+      "event_kind": "occurrence",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:80e0aec5a61d5a3a8b012a03735896c3"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "When I started to inquire the purpose, she hung up on me",
+          "start_char": 357,
+          "end_char": 413,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev13",
+        "response_sha256": "52fee7bee8caebea24cb23e1d960a40a9b96c3e85d4be48f120dfc065e3b517a",
+        "response_attempt": 1
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "edge:02b4c983785f565896a524561728a117",
+      "source_id": "event:9208e7f7769b574ca5664b2bcf236170",
+      "target_id": "entity:80e0aec5a61d5a3a8b012a03735896c3",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "my social security number had been suspended",
+          "start_char": 28,
+          "end_char": 72,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev1:1",
+        "response_sha256": "52fee7bee8caebea24cb23e1d960a40a9b96c3e85d4be48f120dfc065e3b517a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:92af654fdb555b078c7fe2de2a05fccd",
+      "source_id": "event:9208e7f7769b574ca5664b2bcf236170",
+      "target_id": "entity:cd1cbe4b403151648b0a3b4c7b10348f",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Recorded message indicating my social security number had been suspended due to suspicious activity",
+          "start_char": 0,
+          "end_char": 99,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev1:speaker_ref",
+        "response_sha256": "52fee7bee8caebea24cb23e1d960a40a9b96c3e85d4be48f120dfc065e3b517a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:64621827b35e545695292bf6a021e98a",
+      "source_id": "event:92787bf9457d5a6f81ea57ef0f7155b3",
+      "target_id": "entity:80e0aec5a61d5a3a8b012a03735896c3",
+      "relation_family": "semantic_role",
+      "predicate_raw": "affected_person",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'affected_person' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "my social security number had been suspended",
+          "start_char": 28,
+          "end_char": 72,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev2:1",
+        "response_sha256": "52fee7bee8caebea24cb23e1d960a40a9b96c3e85d4be48f120dfc065e3b517a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:bd85e109cdfb58c0ae22d2a546cbc488",
+      "source_id": "event:d88d3f7a6444556293e7393348f0c6db",
+      "target_id": "entity:80e0aec5a61d5a3a8b012a03735896c3",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "press 1 for more info",
+          "start_char": 101,
+          "end_char": 122,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev3:1",
+        "response_sha256": "52fee7bee8caebea24cb23e1d960a40a9b96c3e85d4be48f120dfc065e3b517a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:86c5b47e15235dea9aef78ef711a9ed6",
+      "source_id": "event:d88d3f7a6444556293e7393348f0c6db",
+      "target_id": "entity:cd1cbe4b403151648b0a3b4c7b10348f",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "press 1 for more info",
+          "start_char": 101,
+          "end_char": 122,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev3:speaker_ref",
+        "response_sha256": "52fee7bee8caebea24cb23e1d960a40a9b96c3e85d4be48f120dfc065e3b517a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:1d555079245c5e77a693021b4d69cc7f",
+      "source_id": "event:d3f1c7ad64575e01b816d79076c36bc2",
+      "target_id": "entity:80e0aec5a61d5a3a8b012a03735896c3",
+      "relation_family": "semantic_role",
+      "predicate_raw": "believer",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'believer' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Knowing it was likely a scam",
+          "start_char": 125,
+          "end_char": 153,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev4:1",
+        "response_sha256": "52fee7bee8caebea24cb23e1d960a40a9b96c3e85d4be48f120dfc065e3b517a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:f3a4a2eb59b25ee283464c9c38132a56",
+      "source_id": "event:97af1a0757b453daa1d035eea33af49d",
+      "target_id": "entity:80e0aec5a61d5a3a8b012a03735896c3",
+      "relation_family": "semantic_role",
+      "predicate_raw": "actor",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'actor' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "pressed 1",
+          "start_char": 155,
+          "end_char": 164,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev5:1",
+        "response_sha256": "52fee7bee8caebea24cb23e1d960a40a9b96c3e85d4be48f120dfc065e3b517a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:e6da8079c360588fab1f6ad8ecba2f25",
+      "source_id": "event:f9c068a866425de3ae0f5c4a9e46301a",
+      "target_id": "entity:6f3c41968095530d9d0ed403722030ee",
+      "relation_family": "semantic_role",
+      "predicate_raw": "answerer",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'answerer' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "woman answered",
+          "start_char": 166,
+          "end_char": 180,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev6:1",
+        "response_sha256": "52fee7bee8caebea24cb23e1d960a40a9b96c3e85d4be48f120dfc065e3b517a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:0970a7359aab5e139f5097a94e61cbe6",
+      "source_id": "event:3d54524ddb29582ca030acbf5ac26f4c",
+      "target_id": "entity:80e0aec5a61d5a3a8b012a03735896c3",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "asking for my full name and SS#",
+          "start_char": 181,
+          "end_char": 212,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev7:1",
+        "response_sha256": "52fee7bee8caebea24cb23e1d960a40a9b96c3e85d4be48f120dfc065e3b517a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:1065160ef7b35133952a6d4153144323",
+      "source_id": "event:3d54524ddb29582ca030acbf5ac26f4c",
+      "target_id": "entity:8e0a72aa2f30584b83986d733ab9a860",
+      "relation_family": "semantic_role",
+      "predicate_raw": "requested_information",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'requested_information' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "my full name and SS#",
+          "start_char": 192,
+          "end_char": 212,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev7:2",
+        "response_sha256": "52fee7bee8caebea24cb23e1d960a40a9b96c3e85d4be48f120dfc065e3b517a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:5b65c450019859498a066fd9a396a4df",
+      "source_id": "event:3d54524ddb29582ca030acbf5ac26f4c",
+      "target_id": "entity:6f3c41968095530d9d0ed403722030ee",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "woman answered asking for my full name and SS#",
+          "start_char": 166,
+          "end_char": 212,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev7:speaker_ref",
+        "response_sha256": "52fee7bee8caebea24cb23e1d960a40a9b96c3e85d4be48f120dfc065e3b517a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:650b029ca86551b899b674625289af8a",
+      "source_id": "event:60e9a81c1a6e5eca8a1e06f8f903f3dd",
+      "target_id": "entity:80e0aec5a61d5a3a8b012a03735896c3",
+      "relation_family": "semantic_role",
+      "predicate_raw": "actor",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'actor' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I did not provide the info",
+          "start_char": 215,
+          "end_char": 241,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev8:1",
+        "response_sha256": "52fee7bee8caebea24cb23e1d960a40a9b96c3e85d4be48f120dfc065e3b517a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:7b43031bda0b5c4e8e4fe7ff5a6f5e56",
+      "source_id": "event:60e9a81c1a6e5eca8a1e06f8f903f3dd",
+      "target_id": "entity:8e0a72aa2f30584b83986d733ab9a860",
+      "relation_family": "semantic_role",
+      "predicate_raw": "information_not_provided",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'information_not_provided' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "the info",
+          "start_char": 233,
+          "end_char": 241,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev8:2",
+        "response_sha256": "52fee7bee8caebea24cb23e1d960a40a9b96c3e85d4be48f120dfc065e3b517a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:b9091112590d56cabf641f10cf10f187",
+      "source_id": "event:fa9d02b8a85c58b5a02b837771da8815",
+      "target_id": "entity:6f3c41968095530d9d0ed403722030ee",
+      "relation_family": "semantic_role",
+      "predicate_raw": "addressee",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'addressee' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "asked what the call was about",
+          "start_char": 247,
+          "end_char": 276,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev9:1",
+        "response_sha256": "52fee7bee8caebea24cb23e1d960a40a9b96c3e85d4be48f120dfc065e3b517a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:cae7eb387de155b89984f843304e579b",
+      "source_id": "event:fa9d02b8a85c58b5a02b837771da8815",
+      "target_id": "entity:80e0aec5a61d5a3a8b012a03735896c3",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "but, asked what the call was about",
+          "start_char": 242,
+          "end_char": 276,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev9:speaker_ref",
+        "response_sha256": "52fee7bee8caebea24cb23e1d960a40a9b96c3e85d4be48f120dfc065e3b517a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:a36cf61901a65307879c3c246a9fd2d4",
+      "source_id": "event:7383f1ce963153aa8e75c0c67d4205f8",
+      "target_id": "entity:80e0aec5a61d5a3a8b012a03735896c3",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I needed to provide the requested info first",
+          "start_char": 310,
+          "end_char": 354,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev10:1",
+        "response_sha256": "52fee7bee8caebea24cb23e1d960a40a9b96c3e85d4be48f120dfc065e3b517a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:9c7d4ffa0cc15dc1b0a8951a363a03b5",
+      "source_id": "event:7383f1ce963153aa8e75c0c67d4205f8",
+      "target_id": "entity:8e0a72aa2f30584b83986d733ab9a860",
+      "relation_family": "semantic_role",
+      "predicate_raw": "requested_information",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'requested_information' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "the requested info",
+          "start_char": 330,
+          "end_char": 348,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev10:2",
+        "response_sha256": "52fee7bee8caebea24cb23e1d960a40a9b96c3e85d4be48f120dfc065e3b517a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:32e60eb3413959259f3c2f45bfb8f2e7",
+      "source_id": "event:7383f1ce963153aa8e75c0c67d4205f8",
+      "target_id": "entity:6f3c41968095530d9d0ed403722030ee",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Raised her voice and indicated I needed to provide the requested info first",
+          "start_char": 279,
+          "end_char": 354,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev10:speaker_ref",
+        "response_sha256": "52fee7bee8caebea24cb23e1d960a40a9b96c3e85d4be48f120dfc065e3b517a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:024e2ca19a355a43942ef207a1585b6b",
+      "source_id": "event:6c43d93d9cb55fbd8dd702e9f7380dc1",
+      "target_id": "entity:80e0aec5a61d5a3a8b012a03735896c3",
+      "relation_family": "semantic_role",
+      "predicate_raw": "person_expected_to_provide_information",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'person_expected_to_provide_information' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I needed to provide the requested info first",
+          "start_char": 310,
+          "end_char": 354,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev11:1",
+        "response_sha256": "52fee7bee8caebea24cb23e1d960a40a9b96c3e85d4be48f120dfc065e3b517a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:f17bb7cd2107508a8809ddb35395eadf",
+      "source_id": "event:6c43d93d9cb55fbd8dd702e9f7380dc1",
+      "target_id": "entity:8e0a72aa2f30584b83986d733ab9a860",
+      "relation_family": "semantic_role",
+      "predicate_raw": "information",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'information' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "the requested info",
+          "start_char": 330,
+          "end_char": 348,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev11:2",
+        "response_sha256": "52fee7bee8caebea24cb23e1d960a40a9b96c3e85d4be48f120dfc065e3b517a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:fc10e665d1a550b8ba508f21762f72f8",
+      "source_id": "event:0cd2c34c1c9e5034a26d2e3a3e6fdf15",
+      "target_id": "entity:6f3c41968095530d9d0ed403722030ee",
+      "relation_family": "semantic_role",
+      "predicate_raw": "addressee",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'addressee' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "When I started to inquire the purpose",
+          "start_char": 357,
+          "end_char": 394,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev12:1",
+        "response_sha256": "52fee7bee8caebea24cb23e1d960a40a9b96c3e85d4be48f120dfc065e3b517a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:a8d6a71cace25eb0827eb82d7146b108",
+      "source_id": "event:0cd2c34c1c9e5034a26d2e3a3e6fdf15",
+      "target_id": "entity:80e0aec5a61d5a3a8b012a03735896c3",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "When I started to inquire the purpose",
+          "start_char": 357,
+          "end_char": 394,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev12:speaker_ref",
+        "response_sha256": "52fee7bee8caebea24cb23e1d960a40a9b96c3e85d4be48f120dfc065e3b517a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:e1e5069886ba53eb879c0e1a19d1c740",
+      "source_id": "event:8cb765971e045617ad34b311081d845c",
+      "target_id": "entity:6f3c41968095530d9d0ed403722030ee",
+      "relation_family": "semantic_role",
+      "predicate_raw": "actor",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'actor' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "she hung up on me",
+          "start_char": 396,
+          "end_char": 413,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev13:1",
+        "response_sha256": "52fee7bee8caebea24cb23e1d960a40a9b96c3e85d4be48f120dfc065e3b517a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:06867e9737465749a32d2f0cceee0f1b",
+      "source_id": "event:8cb765971e045617ad34b311081d845c",
+      "target_id": "entity:80e0aec5a61d5a3a8b012a03735896c3",
+      "relation_family": "semantic_role",
+      "predicate_raw": "other_call_participant",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'other_call_participant' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "hung up on me",
+          "start_char": 400,
+          "end_char": 413,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev13:2",
+        "response_sha256": "52fee7bee8caebea24cb23e1d960a40a9b96c3e85d4be48f120dfc065e3b517a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:9325f89ace6056579b5fb48dcb65c0e6",
+      "source_id": "event:9208e7f7769b574ca5664b2bcf236170",
+      "target_id": "event:92787bf9457d5a6f81ea57ef0f7155b3",
+      "relation_family": "interaction",
+      "predicate_raw": "communicates the proposition that",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The recorded message conveys the proposition that the narrator's SSN was suspended due to suspicious activity.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Recorded message indicating my social security number had been suspended due to suspicious activity",
+          "start_char": 0,
+          "end_char": 99,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel1",
+        "response_sha256": "52fee7bee8caebea24cb23e1d960a40a9b96c3e85d4be48f120dfc065e3b517a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:93e90fbed8a85ebbbfe3f34d2aa88bb8",
+      "source_id": "event:9208e7f7769b574ca5664b2bcf236170",
+      "target_id": "event:d88d3f7a6444556293e7393348f0c6db",
+      "relation_family": "temporal",
+      "predicate_raw": "then prompts the listener to",
+      "canonical_predicate_id": null,
+      "temporal_kind": "precedence",
+      "description": "The message's suspension claim is presented before its instruction to press 1.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Recorded message indicating my social security number had been suspended due to suspicious activity; press 1 for more info.",
+          "start_char": 0,
+          "end_char": 123,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel2",
+        "response_sha256": "52fee7bee8caebea24cb23e1d960a40a9b96c3e85d4be48f120dfc065e3b517a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:9b6e8cb98f5c584fb9e9d5663999f9ff",
+      "source_id": "event:d3f1c7ad64575e01b816d79076c36bc2",
+      "target_id": "event:97af1a0757b453daa1d035eea33af49d",
+      "relation_family": "temporal",
+      "predicate_raw": "is a belief held before",
+      "canonical_predicate_id": null,
+      "temporal_kind": "precedence",
+      "description": "The narrator's belief that the call was likely a scam is stated as the context for pressing 1.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Knowing it was likely a scam, pressed 1",
+          "start_char": 125,
+          "end_char": 164,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel4",
+        "response_sha256": "52fee7bee8caebea24cb23e1d960a40a9b96c3e85d4be48f120dfc065e3b517a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:3f315b7f13675e72ac5e9f97ee13ef04",
+      "source_id": "event:97af1a0757b453daa1d035eea33af49d",
+      "target_id": "event:f9c068a866425de3ae0f5c4a9e46301a",
+      "relation_family": "temporal",
+      "predicate_raw": "is followed by the answer",
+      "canonical_predicate_id": null,
+      "temporal_kind": "immediate_precedence",
+      "description": "The woman answered after the narrator pressed 1.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "pressed 1; woman answered",
+          "start_char": 155,
+          "end_char": 180,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel5",
+        "response_sha256": "52fee7bee8caebea24cb23e1d960a40a9b96c3e85d4be48f120dfc065e3b517a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:0058cb4699e95d9c86cb3838666c0af0",
+      "source_id": "event:f9c068a866425de3ae0f5c4a9e46301a",
+      "target_id": "event:3d54524ddb29582ca030acbf5ac26f4c",
+      "relation_family": "temporal",
+      "predicate_raw": "is followed by a request from the answerer",
+      "canonical_predicate_id": null,
+      "temporal_kind": "immediate_precedence",
+      "description": "After answering, the woman asked for the narrator's full name and SSN.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "woman answered asking for my full name and SS#",
+          "start_char": 166,
+          "end_char": 212,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel6",
+        "response_sha256": "52fee7bee8caebea24cb23e1d960a40a9b96c3e85d4be48f120dfc065e3b517a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:05376f24ed545b72b8607aeacaa5d90e",
+      "source_id": "event:3d54524ddb29582ca030acbf5ac26f4c",
+      "target_id": "event:fa9d02b8a85c58b5a02b837771da8815",
+      "relation_family": "interaction",
+      "predicate_raw": "is followed instead by an inquiry",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Rather than provide the requested information, the narrator asked what the call was about.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "I did not provide the info but, asked what the call was about",
+          "start_char": 215,
+          "end_char": 276,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel8",
+        "response_sha256": "52fee7bee8caebea24cb23e1d960a40a9b96c3e85d4be48f120dfc065e3b517a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:4aa1fcdeedbb55b8b9bcc39d224908c7",
+      "source_id": "event:7383f1ce963153aa8e75c0c67d4205f8",
+      "target_id": "event:6c43d93d9cb55fbd8dd702e9f7380dc1",
+      "relation_family": "interaction",
+      "predicate_raw": "communicates the proposition",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The woman's communication conveys the proposition that the narrator needed to provide the requested information first.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "indicated I needed to provide the requested info first",
+          "start_char": 300,
+          "end_char": 354,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel10",
+        "response_sha256": "52fee7bee8caebea24cb23e1d960a40a9b96c3e85d4be48f120dfc065e3b517a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:2b66e5a1fab95e7c86667c5b1c207c80",
+      "source_id": "event:6c43d93d9cb55fbd8dd702e9f7380dc1",
+      "target_id": "event:0cd2c34c1c9e5034a26d2e3a3e6fdf15",
+      "relation_family": "dependency",
+      "predicate_raw": "states as a prerequisite to",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The woman's reported requirement makes providing the information a prerequisite to proceeding with the narrator's inquiry; this is her stated requirement, not an established procedural fact.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I needed to provide the requested info first",
+          "start_char": 310,
+          "end_char": 354,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "When I started to inquire the purpose",
+          "start_char": 357,
+          "end_char": 394,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel11",
+        "response_sha256": "52fee7bee8caebea24cb23e1d960a40a9b96c3e85d4be48f120dfc065e3b517a",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:95465c5fbb6e58d9b1b20645f4fa98d9",
+      "source_id": "event:0cd2c34c1c9e5034a26d2e3a3e6fdf15",
+      "target_id": "event:8cb765971e045617ad34b311081d845c",
+      "relation_family": "causal",
+      "predicate_raw": "elicits the call termination",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The woman's hanging up is presented as occurring when the narrator started to inquire about the purpose.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "When I started to inquire the purpose, she hung up on me",
+          "start_char": 357,
+          "end_char": 413,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel13",
+        "response_sha256": "52fee7bee8caebea24cb23e1d960a40a9b96c3e85d4be48f120dfc065e3b517a",
+        "response_attempt": 1
+      }
+    }
+  ],
+  "unresolved": [
+    {
+      "stage": "pass2",
+      "record_type": "relation",
+      "reason": "quote_not_found",
+      "raw_record": {
+        "local_id": "rel3",
+        "source_ref": "ev3",
+        "target_ref": "ev5",
+        "predicate_raw": "prompts the response",
+        "relation_family": "interaction",
+        "description": "The narrator's pressing 1 responds to the recorded message's instruction to press 1.",
+        "certainty": "explicit",
+        "evidence": [
+          {
+            "quote": "press 1 for more info. Knowing it was likely a scam, pressed 1"
+          }
+        ]
+      },
+      "related_ids": []
+    },
+    {
+      "stage": "pass2",
+      "record_type": "relation",
+      "reason": "quote_not_found",
+      "raw_record": {
+        "local_id": "rel7",
+        "source_ref": "ev7",
+        "target_ref": "ev8",
+        "predicate_raw": "is not fulfilled by providing",
+        "relation_family": "interaction",
+        "description": "The narrator did not provide the information that the woman requested.",
+        "certainty": "explicit",
+        "evidence": [
+          {
+            "quote": "asking for my full name and SS#. I did not provide the info"
+          }
+        ]
+      },
+      "related_ids": []
+    },
+    {
+      "stage": "pass2",
+      "record_type": "relation",
+      "reason": "quote_not_found",
+      "raw_record": {
+        "local_id": "rel9",
+        "source_ref": "ev9",
+        "target_ref": "ev10",
+        "predicate_raw": "receives the woman's response",
+        "relation_family": "interaction",
+        "description": "The woman's raised-voice statement followed the narrator's inquiry about the call.",
+        "certainty": "strongly_supported",
+        "evidence": [
+          {
+            "quote": "asked what the call was about. Raised her voice and indicated I needed to provide the requested info first"
+          }
+        ]
+      },
+      "related_ids": []
+    },
+    {
+      "stage": "pass2",
+      "record_type": "relation",
+      "reason": "quote_not_found",
+      "raw_record": {
+        "local_id": "rel12",
+        "source_ref": "ev10",
+        "target_ref": "ev12",
+        "predicate_raw": "is followed by renewed inquiry",
+        "relation_family": "temporal",
+        "temporal_kind": "precedence",
+        "description": "The narrator started to inquire about the purpose after the woman's raised-voice response.",
+        "certainty": "explicit",
+        "evidence": [
+          {
+            "quote": "Raised her voice and indicated I needed to provide the requested info first. When I started to inquire the purpose"
+          }
+        ]
+      },
+      "related_ids": []
+    }
+  ]
+}

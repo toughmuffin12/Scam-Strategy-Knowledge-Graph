@@ -13,8 +13,7 @@ combined features.
 - `results/refined_sskg_109_modality_metrics.json`: the cross-validation
   comparison, including aggregate and per-tactic metrics.
 
-The source graphs and narratives remain in Step 1 and are read without
-modification from `../Step 1_SSKG Construction using EventRAG/data/`.
+The former Step 1 data path was retired when the construction folder was replaced by the consolidated strategy-discovery framework. That folder contains 625 original Stage 1 graphs; it is not the separate 109-graph refined collection referenced by this Step 2 experiment. Reproduction of the 109-graph experiment requires its separately authorized local dataset, which is not bundled here.
 
 ## Reproduce
 

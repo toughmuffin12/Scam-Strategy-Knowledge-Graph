@@ -1,0 +1,889 @@
+{
+  "report_id": "315492",
+  "narrative_sha256": "437873628eefde6065f8e0e4b380757d23ad0f94f51f52fea620060f35acd3dd",
+  "schema_version": "sskg_event_graph_v0.1",
+  "status": "complete",
+  "nodes": [
+    {
+      "node_id": "entity:f623f652fc6356d9bfba035bc607931c",
+      "node_class": "Entity",
+      "local_id": "ent1",
+      "label": "Robocall caller",
+      "description": "The unidentified source that called the cell phone and left the voicemail.",
+      "entity_type_raw": "communication_source",
+      "canonical_type_id": null,
+      "claimed_identity": "Department of Social Security administration",
+      "evidence": [
+        {
+          "quote": "Robo call to cell phone left voicemail",
+          "start_char": 0,
+          "end_char": 38,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent1",
+        "response_sha256": "e320befe94dfe35834ea4571d4664eda7e1d59a11656addbf1129f230e548c5c",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:ae2a88108d535a38a0dff68098c0ccd7",
+      "node_class": "Entity",
+      "local_id": "ent2",
+      "label": "Unnamed cell phone recipient",
+      "description": "The person addressed as “you” in the voicemail; not otherwise identified.",
+      "entity_type_raw": "person",
+      "canonical_type_id": null,
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "your Social Security number",
+          "start_char": 221,
+          "end_char": 248,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent2",
+        "response_sha256": "e320befe94dfe35834ea4571d4664eda7e1d59a11656addbf1129f230e548c5c",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:b93012c119775928b52b4265c353072f",
+      "node_class": "Entity",
+      "local_id": "ent3",
+      "label": "Department of Social Security administration",
+      "description": "The department the caller identified itself as representing; the narrative does not verify this identity.",
+      "entity_type_raw": "organization",
+      "canonical_type_id": null,
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "This call is from the Department of Social Security administration",
+          "start_char": 48,
+          "end_char": 114,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent3",
+        "response_sha256": "e320befe94dfe35834ea4571d4664eda7e1d59a11656addbf1129f230e548c5c",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:0967c6971c3c5d70b280f39c7fb97e3b",
+      "node_class": "Entity",
+      "local_id": "ent4",
+      "label": "Social Security number",
+      "description": "The recipient’s Social Security number, which the voicemail claimed had been suspended.",
+      "entity_type_raw": "identifier",
+      "canonical_type_id": null,
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "we just suspended your Social Security number",
+          "start_char": 203,
+          "end_char": 248,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent4",
+        "response_sha256": "e320befe94dfe35834ea4571d4664eda7e1d59a11656addbf1129f230e548c5c",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:dbd45df750775ee2ba4e28479ddad29b",
+      "node_class": "Entity",
+      "local_id": "ent5",
+      "label": "Suspicious activity",
+      "description": "Activity that the caller claimed had been found.",
+      "entity_type_raw": "activity",
+      "canonical_type_id": null,
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "we found some suspicious activity",
+          "start_char": 257,
+          "end_char": 290,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent5",
+        "response_sha256": "e320befe94dfe35834ea4571d4664eda7e1d59a11656addbf1129f230e548c5c",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:02e28aa17b5b5f4189274210118be317",
+      "node_class": "Entity",
+      "local_id": "ent6",
+      "label": "Case",
+      "description": "The case for which the caller said information could be obtained by pressing #1.",
+      "entity_type_raw": "case",
+      "canonical_type_id": null,
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "for information about the case press #1",
+          "start_char": 292,
+          "end_char": 331,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent6",
+        "response_sha256": "e320befe94dfe35834ea4571d4664eda7e1d59a11656addbf1129f230e548c5c",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:359a7f71008059fe94e945cf6d4028ef",
+      "node_class": "Event",
+      "local_id": "ev1",
+      "label": "Robocall leaves voicemail",
+      "description": "The robocall called the recipient’s cell phone and left a voicemail.",
+      "event_type_raw": "voicemail_call",
+      "canonical_type_id": null,
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": null,
+        "source_entity_id": null
+      },
+      "polarity": "positive",
+      "speech_act": "voicemail",
+      "speaker_local_id": "ent1",
+      "speaker_id": "entity:f623f652fc6356d9bfba035bc607931c",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "Robo call to cell phone left voicemail",
+          "start_char": 0,
+          "end_char": 38,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev1",
+        "response_sha256": "e320befe94dfe35834ea4571d4664eda7e1d59a11656addbf1129f230e548c5c",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:5a0e01155f5a58d4ade4ada5b444efb4",
+      "node_class": "Event",
+      "local_id": "ev2",
+      "label": "Caller claims suspicious activity was found",
+      "description": "The voicemail asserts that the caller or its represented department found suspicious activity; this is not independently established by the narrative.",
+      "event_type_raw": "finding",
+      "canonical_type_id": null,
+      "event_kind": "proposition",
+      "realization_status": "unknown",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:f623f652fc6356d9bfba035bc607931c"
+      },
+      "polarity": "positive",
+      "speech_act": "claim",
+      "speaker_local_id": "ent1",
+      "speaker_id": "entity:f623f652fc6356d9bfba035bc607931c",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "we found some suspicious activity",
+          "start_char": 257,
+          "end_char": 290,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev2",
+        "response_sha256": "e320befe94dfe35834ea4571d4664eda7e1d59a11656addbf1129f230e548c5c",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:046bef8e4d715ea0a3b2cdcc80ed398d",
+      "node_class": "Event",
+      "local_id": "ev3",
+      "label": "Caller claims Social Security number was suspended",
+      "description": "The voicemail asserts that the recipient’s Social Security number had been suspended; the claimed suspension is not independently established by the narrative.",
+      "event_type_raw": "suspension",
+      "canonical_type_id": null,
+      "event_kind": "state",
+      "realization_status": "unknown",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:f623f652fc6356d9bfba035bc607931c"
+      },
+      "polarity": "positive",
+      "speech_act": "claim",
+      "speaker_local_id": "ent1",
+      "speaker_id": "entity:f623f652fc6356d9bfba035bc607931c",
+      "temporal_mentions": [
+        {
+          "quote": "just",
+          "start_char": 206,
+          "end_char": 210,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "we just suspended your Social Security number",
+          "start_char": 203,
+          "end_char": 248,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev3",
+        "response_sha256": "e320befe94dfe35834ea4571d4664eda7e1d59a11656addbf1129f230e548c5c",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:37f9c42f12335260b70237c433514a07",
+      "node_class": "Event",
+      "local_id": "ev4",
+      "label": "Caller instructs recipient to press #1",
+      "description": "The voicemail directs the recipient to press #1 for information about the case.",
+      "event_type_raw": "instruction",
+      "canonical_type_id": null,
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:f623f652fc6356d9bfba035bc607931c"
+      },
+      "polarity": "positive",
+      "speech_act": "instruction",
+      "speaker_local_id": "ent1",
+      "speaker_id": "entity:f623f652fc6356d9bfba035bc607931c",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "for information about the case press #1",
+          "start_char": 292,
+          "end_char": 331,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev4",
+        "response_sha256": "e320befe94dfe35834ea4571d4664eda7e1d59a11656addbf1129f230e548c5c",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:e83a91048545516b9dd3e6506949c75c",
+      "node_class": "Event",
+      "local_id": "ev5",
+      "label": "Recipient pressing #1",
+      "description": "The action the caller instructed the recipient to perform; the narrative does not say whether it occurred.",
+      "event_type_raw": "press_key",
+      "canonical_type_id": null,
+      "event_kind": "occurrence",
+      "realization_status": "unknown",
+      "modality": "requested",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:f623f652fc6356d9bfba035bc607931c"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "for information about the case press #1",
+          "start_char": 292,
+          "end_char": 331,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev5",
+        "response_sha256": "e320befe94dfe35834ea4571d4664eda7e1d59a11656addbf1129f230e548c5c",
+        "response_attempt": 1
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "edge:50e266925cfb5e68bde21761ace7b88b",
+      "source_id": "event:359a7f71008059fe94e945cf6d4028ef",
+      "target_id": "entity:f623f652fc6356d9bfba035bc607931c",
+      "relation_family": "semantic_role",
+      "predicate_raw": "caller",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'caller' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Robo call to cell phone",
+          "start_char": 0,
+          "end_char": 23,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev1:1",
+        "response_sha256": "e320befe94dfe35834ea4571d4664eda7e1d59a11656addbf1129f230e548c5c",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:5e0bd7b114795593846edd105f662963",
+      "source_id": "event:359a7f71008059fe94e945cf6d4028ef",
+      "target_id": "entity:ae2a88108d535a38a0dff68098c0ccd7",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Robo call to cell phone",
+          "start_char": 0,
+          "end_char": 23,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev1:2",
+        "response_sha256": "e320befe94dfe35834ea4571d4664eda7e1d59a11656addbf1129f230e548c5c",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:eccb5768e72d5e37a75a6a48f44ffe22",
+      "source_id": "event:359a7f71008059fe94e945cf6d4028ef",
+      "target_id": "entity:b93012c119775928b52b4265c353072f",
+      "relation_family": "semantic_role",
+      "predicate_raw": "claimed_identity",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'claimed_identity' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "This call is from the Department of Social Security administration",
+          "start_char": 48,
+          "end_char": 114,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev1:3",
+        "response_sha256": "e320befe94dfe35834ea4571d4664eda7e1d59a11656addbf1129f230e548c5c",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:0935f6cb5bd851c5abd29c5f324609a8",
+      "source_id": "event:359a7f71008059fe94e945cf6d4028ef",
+      "target_id": "entity:f623f652fc6356d9bfba035bc607931c",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Robo call to cell phone left voicemail",
+          "start_char": 0,
+          "end_char": 38,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev1:speaker_ref",
+        "response_sha256": "e320befe94dfe35834ea4571d4664eda7e1d59a11656addbf1129f230e548c5c",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:77137b88ce405ff68b29b99f04d76cce",
+      "source_id": "event:5a0e01155f5a58d4ade4ada5b444efb4",
+      "target_id": "entity:f623f652fc6356d9bfba035bc607931c",
+      "relation_family": "semantic_role",
+      "predicate_raw": "claimed_finder",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'claimed_finder' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "we found some suspicious activity",
+          "start_char": 257,
+          "end_char": 290,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev2:1",
+        "response_sha256": "e320befe94dfe35834ea4571d4664eda7e1d59a11656addbf1129f230e548c5c",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:7fdff24ea92151deb01c03912c026528",
+      "source_id": "event:5a0e01155f5a58d4ade4ada5b444efb4",
+      "target_id": "entity:dbd45df750775ee2ba4e28479ddad29b",
+      "relation_family": "semantic_role",
+      "predicate_raw": "activity_found",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'activity_found' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "we found some suspicious activity",
+          "start_char": 257,
+          "end_char": 290,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev2:2",
+        "response_sha256": "e320befe94dfe35834ea4571d4664eda7e1d59a11656addbf1129f230e548c5c",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:d667775541685220867e66a5e17c22fd",
+      "source_id": "event:5a0e01155f5a58d4ade4ada5b444efb4",
+      "target_id": "entity:f623f652fc6356d9bfba035bc607931c",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "we found some suspicious activity",
+          "start_char": 257,
+          "end_char": 290,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev2:speaker_ref",
+        "response_sha256": "e320befe94dfe35834ea4571d4664eda7e1d59a11656addbf1129f230e548c5c",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:71b2844fbd34525888ed6e60d9739915",
+      "source_id": "event:046bef8e4d715ea0a3b2cdcc80ed398d",
+      "target_id": "entity:0967c6971c3c5d70b280f39c7fb97e3b",
+      "relation_family": "semantic_role",
+      "predicate_raw": "affected_identifier",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'affected_identifier' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "we just suspended your Social Security number",
+          "start_char": 203,
+          "end_char": 248,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev3:1",
+        "response_sha256": "e320befe94dfe35834ea4571d4664eda7e1d59a11656addbf1129f230e548c5c",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:14d8c6f051965372a9232bb58446d305",
+      "source_id": "event:046bef8e4d715ea0a3b2cdcc80ed398d",
+      "target_id": "entity:f623f652fc6356d9bfba035bc607931c",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "we just suspended your Social Security number",
+          "start_char": 203,
+          "end_char": 248,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev3:speaker_ref",
+        "response_sha256": "e320befe94dfe35834ea4571d4664eda7e1d59a11656addbf1129f230e548c5c",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:5d07bc44e9c0558885378da38f76d992",
+      "source_id": "event:37f9c42f12335260b70237c433514a07",
+      "target_id": "entity:ae2a88108d535a38a0dff68098c0ccd7",
+      "relation_family": "semantic_role",
+      "predicate_raw": "instructed_recipient",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'instructed_recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "for information about the case press #1",
+          "start_char": 292,
+          "end_char": 331,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev4:1",
+        "response_sha256": "e320befe94dfe35834ea4571d4664eda7e1d59a11656addbf1129f230e548c5c",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:e714ec5f722a5d72b4cdc1d747717f74",
+      "source_id": "event:37f9c42f12335260b70237c433514a07",
+      "target_id": "entity:02e28aa17b5b5f4189274210118be317",
+      "relation_family": "semantic_role",
+      "predicate_raw": "topic_of_information",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'topic_of_information' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "for information about the case press #1",
+          "start_char": 292,
+          "end_char": 331,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev4:2",
+        "response_sha256": "e320befe94dfe35834ea4571d4664eda7e1d59a11656addbf1129f230e548c5c",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:1f0054339f3e54018aed4cfd18c060e6",
+      "source_id": "event:37f9c42f12335260b70237c433514a07",
+      "target_id": "entity:f623f652fc6356d9bfba035bc607931c",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "for information about the case press #1",
+          "start_char": 292,
+          "end_char": 331,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev4:speaker_ref",
+        "response_sha256": "e320befe94dfe35834ea4571d4664eda7e1d59a11656addbf1129f230e548c5c",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:79f3531d59745295a264355ee75fcec6",
+      "source_id": "event:e83a91048545516b9dd3e6506949c75c",
+      "target_id": "entity:ae2a88108d535a38a0dff68098c0ccd7",
+      "relation_family": "semantic_role",
+      "predicate_raw": "requested_actor",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'requested_actor' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "for information about the case press #1",
+          "start_char": 292,
+          "end_char": 331,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev5:1",
+        "response_sha256": "e320befe94dfe35834ea4571d4664eda7e1d59a11656addbf1129f230e548c5c",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:181dd61a700c539a99f0fac8cf3b5cc7",
+      "source_id": "entity:f623f652fc6356d9bfba035bc607931c",
+      "target_id": "entity:b93012c119775928b52b4265c353072f",
+      "relation_family": "entity_relation",
+      "predicate_raw": "claims to be from",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The caller identifies itself as being from the named department; the identity is only claimed in the voicemail.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "This call is from the Department of Social Security administration",
+          "start_char": 48,
+          "end_char": 114,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel1",
+        "response_sha256": "e320befe94dfe35834ea4571d4664eda7e1d59a11656addbf1129f230e548c5c",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:93264a67985f5780be22c669a77740fe",
+      "source_id": "event:359a7f71008059fe94e945cf6d4028ef",
+      "target_id": "event:5a0e01155f5a58d4ade4ada5b444efb4",
+      "relation_family": "interaction",
+      "predicate_raw": "voicemail asserts",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The voicemail conveys the claim that suspicious activity was found.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "left voicemail stating \"This call is from the Department of Social Security administration, the reason you have received this phone call from our department is to inform you that we just suspended your Social Security number because we found some suspicious activity, for information about the case press #1.\"",
+          "start_char": 24,
+          "end_char": 333,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel2",
+        "response_sha256": "e320befe94dfe35834ea4571d4664eda7e1d59a11656addbf1129f230e548c5c",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:83c6d4a9fc5956eb84ecb206988a2c65",
+      "source_id": "event:359a7f71008059fe94e945cf6d4028ef",
+      "target_id": "event:046bef8e4d715ea0a3b2cdcc80ed398d",
+      "relation_family": "interaction",
+      "predicate_raw": "voicemail asserts",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The voicemail conveys the claim that the recipient’s Social Security number was suspended.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "left voicemail stating \"This call is from the Department of Social Security administration, the reason you have received this phone call from our department is to inform you that we just suspended your Social Security number because we found some suspicious activity, for information about the case press #1.\"",
+          "start_char": 24,
+          "end_char": 333,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel3",
+        "response_sha256": "e320befe94dfe35834ea4571d4664eda7e1d59a11656addbf1129f230e548c5c",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:8d95b5424de950f3838d97cb67954212",
+      "source_id": "event:359a7f71008059fe94e945cf6d4028ef",
+      "target_id": "event:37f9c42f12335260b70237c433514a07",
+      "relation_family": "interaction",
+      "predicate_raw": "voicemail contains instruction",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The instruction to press #1 is part of the voicemail left by the caller.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "left voicemail stating \"This call is from the Department of Social Security administration, the reason you have received this phone call from our department is to inform you that we just suspended your Social Security number because we found some suspicious activity, for information about the case press #1.\"",
+          "start_char": 24,
+          "end_char": 333,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel4",
+        "response_sha256": "e320befe94dfe35834ea4571d4664eda7e1d59a11656addbf1129f230e548c5c",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:8ee9630584c250ba947a646cda4848f4",
+      "source_id": "event:37f9c42f12335260b70237c433514a07",
+      "target_id": "event:e83a91048545516b9dd3e6506949c75c",
+      "relation_family": "interaction",
+      "predicate_raw": "requests performance of",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The caller’s instruction requests that the recipient press #1; this does not establish that the recipient did so.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "for information about the case press #1",
+          "start_char": 292,
+          "end_char": 331,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel5",
+        "response_sha256": "e320befe94dfe35834ea4571d4664eda7e1d59a11656addbf1129f230e548c5c",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:d4150cd456795c3ebf8941c560b58cec",
+      "source_id": "event:5a0e01155f5a58d4ade4ada5b444efb4",
+      "target_id": "event:046bef8e4d715ea0a3b2cdcc80ed398d",
+      "relation_family": "causal",
+      "predicate_raw": "is claimed as the reason for",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The voicemail presents the finding of suspicious activity as the reason for the claimed suspension.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "we just suspended your Social Security number because we found some suspicious activity",
+          "start_char": 203,
+          "end_char": 290,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel6",
+        "response_sha256": "e320befe94dfe35834ea4571d4664eda7e1d59a11656addbf1129f230e548c5c",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:2536a7e84d2f5277af648bc6ba26c17e",
+      "source_id": "event:5a0e01155f5a58d4ade4ada5b444efb4",
+      "target_id": "event:046bef8e4d715ea0a3b2cdcc80ed398d",
+      "relation_family": "temporal",
+      "predicate_raw": "precedes",
+      "canonical_predicate_id": null,
+      "temporal_kind": "precedence",
+      "description": "The finding of suspicious activity is presented as occurring before the suspension it is said to explain.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "we just suspended your Social Security number because we found some suspicious activity",
+          "start_char": 203,
+          "end_char": 290,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel7",
+        "response_sha256": "e320befe94dfe35834ea4571d4664eda7e1d59a11656addbf1129f230e548c5c",
+        "response_attempt": 1
+      }
+    }
+  ],
+  "unresolved": []
+}

@@ -1,0 +1,1123 @@
+{
+  "report_id": "232108",
+  "narrative_sha256": "27efa3b9888c5132d646938c4a93006d18d685cecdce4ef2f2a03b8a9cbaa563",
+  "schema_version": "sskg_event_graph_v0.1",
+  "status": "partial",
+  "nodes": [
+    {
+      "node_id": "entity:3b3d7f592db057038e7f4ba8efeeae0f",
+      "node_class": "Entity",
+      "local_id": "ent1",
+      "label": "Narrator",
+      "description": "The person who received the call, looked up the phone number, and recognized the call as a scam.",
+      "entity_type_raw": "person",
+      "canonical_type_id": null,
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "I received a call",
+          "start_char": 0,
+          "end_char": 17,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent1",
+        "response_sha256": "a8f00fce6c80ae80712c2635db4d32f3ceabf6b3573925c6db9734285b59b80f",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:23f85e1d574e52e6a7602f3475659a73",
+      "node_class": "Entity",
+      "local_id": "ent2",
+      "label": "Unknown caller",
+      "description": "The unidentified caller who said the narrator owed money to the IRS and made a statement about an arrest warrant.",
+      "entity_type_raw": "person",
+      "canonical_type_id": null,
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "received a call from the number above stating",
+          "start_char": 2,
+          "end_char": 47,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent2",
+        "response_sha256": "a8f00fce6c80ae80712c2635db4d32f3ceabf6b3573925c6db9734285b59b80f",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:983659a73ee15da68e46e34f8b9b1d5d",
+      "node_class": "Entity",
+      "local_id": "ent3",
+      "label": "IRS",
+      "description": "The organization the caller claimed the narrator owed money to.",
+      "entity_type_raw": "organization",
+      "canonical_type_id": null,
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "I owed money to the IRS",
+          "start_char": 53,
+          "end_char": 76,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent3",
+        "response_sha256": "a8f00fce6c80ae80712c2635db4d32f3ceabf6b3573925c6db9734285b59b80f",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:69de3ed8ee8851548d5fd2e12b532f16",
+      "node_class": "Entity",
+      "local_id": "ent4",
+      "label": "Number above",
+      "description": "The phone number from which the narrator received the call and which the narrator looked up.",
+      "entity_type_raw": "phone number",
+      "canonical_type_id": null,
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "I looked up the phone number",
+          "start_char": 196,
+          "end_char": 224,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent4",
+        "response_sha256": "a8f00fce6c80ae80712c2635db4d32f3ceabf6b3573925c6db9734285b59b80f",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:9117d54cfab4500e998a8433509b39ed",
+      "node_class": "Event",
+      "local_id": "ev1",
+      "label": "Narrator receives a call",
+      "description": "The narrator received a call from the number above.",
+      "event_type_raw": "call",
+      "canonical_type_id": null,
+      "event_kind": "occurrence",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:3b3d7f592db057038e7f4ba8efeeae0f"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "I received a call from the number above",
+          "start_char": 0,
+          "end_char": 39,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev1",
+        "response_sha256": "a8f00fce6c80ae80712c2635db4d32f3ceabf6b3573925c6db9734285b59b80f",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:0e59d599dd735c34b2fcde14325b4ab5",
+      "node_class": "Event",
+      "local_id": "ev2",
+      "label": "Caller says narrator owes money to the IRS",
+      "description": "During the call, the caller stated that the narrator owed money to the IRS; the debt is presented as the caller's claim, not as an independently established fact.",
+      "event_type_raw": "claim",
+      "canonical_type_id": null,
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "third_party",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "ent2",
+        "source_entity_id": "entity:23f85e1d574e52e6a7602f3475659a73"
+      },
+      "polarity": "positive",
+      "speech_act": "claim",
+      "speaker_local_id": "ent2",
+      "speaker_id": "entity:23f85e1d574e52e6a7602f3475659a73",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "stating that I owed money to the IRS",
+          "start_char": 40,
+          "end_char": 76,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev2",
+        "response_sha256": "a8f00fce6c80ae80712c2635db4d32f3ceabf6b3573925c6db9734285b59b80f",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:574220c0f4575c7482757491bcea38aa",
+      "node_class": "Event",
+      "local_id": "ev3",
+      "label": "Alleged debt to the IRS",
+      "description": "The proposition communicated by the caller that the narrator owed money to the IRS.",
+      "event_type_raw": "debt",
+      "canonical_type_id": null,
+      "event_kind": "proposition",
+      "realization_status": "unknown",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "third_party",
+        "epistemic_status": "alleged",
+        "source_entity_local_id": "ent2",
+        "source_entity_id": "entity:23f85e1d574e52e6a7602f3475659a73"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "I owed money to the IRS",
+          "start_char": 53,
+          "end_char": 76,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev3",
+        "response_sha256": "a8f00fce6c80ae80712c2635db4d32f3ceabf6b3573925c6db9734285b59b80f",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:e795abd29317564ca8eab2bcc2fcec69",
+      "node_class": "Event",
+      "local_id": "ev6",
+      "label": "Conditional non-callback",
+      "description": "The condition described by the caller in which the narrator did not call the number back for collections. The narrative does not establish whether the narrator ultimately called back.",
+      "event_type_raw": "not_calling_back",
+      "canonical_type_id": null,
+      "event_kind": "occurrence",
+      "realization_status": "unknown",
+      "modality": "conditional",
+      "assertion": {
+        "source_kind": "third_party",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "ent2",
+        "source_entity_id": "entity:23f85e1d574e52e6a7602f3475659a73"
+      },
+      "polarity": "negative",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "if I did not call the number back for collections",
+          "start_char": 123,
+          "end_char": 172,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev6",
+        "response_sha256": "a8f00fce6c80ae80712c2635db4d32f3ceabf6b3573925c6db9734285b59b80f",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:bf4750b049da5aab85ff82986cb2a927",
+      "node_class": "Event",
+      "local_id": "ev7",
+      "label": "Narrator looks up the phone number",
+      "description": "The narrator looked up the phone number from which the call came.",
+      "event_type_raw": "lookup",
+      "canonical_type_id": null,
+      "event_kind": "occurrence",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:3b3d7f592db057038e7f4ba8efeeae0f"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "I looked up the phone number",
+          "start_char": 196,
+          "end_char": 224,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev7",
+        "response_sha256": "a8f00fce6c80ae80712c2635db4d32f3ceabf6b3573925c6db9734285b59b80f",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:f9e3c43b900d532d9b5418b9660ae217",
+      "node_class": "Event",
+      "local_id": "ev8",
+      "label": "Phone number had been reported before",
+      "description": "The narrator reports that the phone number had previously been reported.",
+      "event_type_raw": "prior_reporting",
+      "canonical_type_id": null,
+      "event_kind": "state",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:3b3d7f592db057038e7f4ba8efeeae0f"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [
+        {
+          "quote": "before",
+          "start_char": 248,
+          "end_char": 254,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "it's been reported before",
+          "start_char": 229,
+          "end_char": 254,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev8",
+        "response_sha256": "a8f00fce6c80ae80712c2635db4d32f3ceabf6b3573925c6db9734285b59b80f",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:0a622757496c5a2d8ae522e34c84ce04",
+      "node_class": "Event",
+      "local_id": "ev9",
+      "label": "Narrator recognizes the call as a scam",
+      "description": "The narrator says they know the call is a scam.",
+      "event_type_raw": "belief",
+      "canonical_type_id": null,
+      "event_kind": "state",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "believed",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:3b3d7f592db057038e7f4ba8efeeae0f"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "I know this is a scam",
+          "start_char": 174,
+          "end_char": 195,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev9",
+        "response_sha256": "a8f00fce6c80ae80712c2635db4d32f3ceabf6b3573925c6db9734285b59b80f",
+        "response_attempt": 1
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "edge:ab5a32b8c7205f099d92603a1a2b19f9",
+      "source_id": "event:9117d54cfab4500e998a8433509b39ed",
+      "target_id": "entity:3b3d7f592db057038e7f4ba8efeeae0f",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I received a call",
+          "start_char": 0,
+          "end_char": 17,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev1:1",
+        "response_sha256": "a8f00fce6c80ae80712c2635db4d32f3ceabf6b3573925c6db9734285b59b80f",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:829951cff47556c8ba7ad991e7fa32d7",
+      "source_id": "event:9117d54cfab4500e998a8433509b39ed",
+      "target_id": "entity:23f85e1d574e52e6a7602f3475659a73",
+      "relation_family": "semantic_role",
+      "predicate_raw": "caller",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'caller' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "from the number above stating",
+          "start_char": 18,
+          "end_char": 47,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev1:2",
+        "response_sha256": "a8f00fce6c80ae80712c2635db4d32f3ceabf6b3573925c6db9734285b59b80f",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:0d1c7ef796f75aa4a99ba63c63ca0859",
+      "source_id": "event:9117d54cfab4500e998a8433509b39ed",
+      "target_id": "entity:69de3ed8ee8851548d5fd2e12b532f16",
+      "relation_family": "semantic_role",
+      "predicate_raw": "origin_number",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'origin_number' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "from the number above",
+          "start_char": 18,
+          "end_char": 39,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev1:3",
+        "response_sha256": "a8f00fce6c80ae80712c2635db4d32f3ceabf6b3573925c6db9734285b59b80f",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:262811242f0354e3a0c151cdf3ee03e9",
+      "source_id": "event:0e59d599dd735c34b2fcde14325b4ab5",
+      "target_id": "entity:23f85e1d574e52e6a7602f3475659a73",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'speaker' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "stating that I owed money",
+          "start_char": 40,
+          "end_char": 65,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev2:1",
+        "response_sha256": "a8f00fce6c80ae80712c2635db4d32f3ceabf6b3573925c6db9734285b59b80f",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:4f86c9f591a55ec3af10a3657b799ec6",
+      "source_id": "event:0e59d599dd735c34b2fcde14325b4ab5",
+      "target_id": "entity:3b3d7f592db057038e7f4ba8efeeae0f",
+      "relation_family": "semantic_role",
+      "predicate_raw": "alleged_debtor",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'alleged_debtor' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I owed money",
+          "start_char": 53,
+          "end_char": 65,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev2:2",
+        "response_sha256": "a8f00fce6c80ae80712c2635db4d32f3ceabf6b3573925c6db9734285b59b80f",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:d207edc6bd7b50f984920dd5b37f6b1b",
+      "source_id": "event:0e59d599dd735c34b2fcde14325b4ab5",
+      "target_id": "entity:983659a73ee15da68e46e34f8b9b1d5d",
+      "relation_family": "semantic_role",
+      "predicate_raw": "alleged_creditor",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'alleged_creditor' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "money to the IRS",
+          "start_char": 60,
+          "end_char": 76,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev2:3",
+        "response_sha256": "a8f00fce6c80ae80712c2635db4d32f3ceabf6b3573925c6db9734285b59b80f",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:ca8ecbbe03a15885a805db17ff9290fb",
+      "source_id": "event:0e59d599dd735c34b2fcde14325b4ab5",
+      "target_id": "entity:23f85e1d574e52e6a7602f3475659a73",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "stating that I owed money to the IRS",
+          "start_char": 40,
+          "end_char": 76,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev2:speaker_ref",
+        "response_sha256": "a8f00fce6c80ae80712c2635db4d32f3ceabf6b3573925c6db9734285b59b80f",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:7b905b5beb9c54abb75a9f91f56d7744",
+      "source_id": "event:574220c0f4575c7482757491bcea38aa",
+      "target_id": "entity:3b3d7f592db057038e7f4ba8efeeae0f",
+      "relation_family": "semantic_role",
+      "predicate_raw": "alleged_debtor",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'alleged_debtor' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I owed money",
+          "start_char": 53,
+          "end_char": 65,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev3:1",
+        "response_sha256": "a8f00fce6c80ae80712c2635db4d32f3ceabf6b3573925c6db9734285b59b80f",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:7dee0d09a4c059b0b0a339dfc2490ff7",
+      "source_id": "event:574220c0f4575c7482757491bcea38aa",
+      "target_id": "entity:983659a73ee15da68e46e34f8b9b1d5d",
+      "relation_family": "semantic_role",
+      "predicate_raw": "alleged_creditor",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'alleged_creditor' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "to the IRS",
+          "start_char": 66,
+          "end_char": 76,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev3:2",
+        "response_sha256": "a8f00fce6c80ae80712c2635db4d32f3ceabf6b3573925c6db9734285b59b80f",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:9b2beaa3883e53eaa5557e9892e882cd",
+      "source_id": "event:e795abd29317564ca8eab2bcc2fcec69",
+      "target_id": "entity:3b3d7f592db057038e7f4ba8efeeae0f",
+      "relation_family": "semantic_role",
+      "predicate_raw": "person_not_calling",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'person_not_calling' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "if I did not call",
+          "start_char": 123,
+          "end_char": 140,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev6:1",
+        "response_sha256": "a8f00fce6c80ae80712c2635db4d32f3ceabf6b3573925c6db9734285b59b80f",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:6c41d4c7533a585386aaf7ad8d5fa0f4",
+      "source_id": "event:e795abd29317564ca8eab2bcc2fcec69",
+      "target_id": "entity:69de3ed8ee8851548d5fd2e12b532f16",
+      "relation_family": "semantic_role",
+      "predicate_raw": "number_not_called_back",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'number_not_called_back' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "the number back",
+          "start_char": 141,
+          "end_char": 156,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev6:2",
+        "response_sha256": "a8f00fce6c80ae80712c2635db4d32f3ceabf6b3573925c6db9734285b59b80f",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:f13ea99f75a25627ab59add80447371a",
+      "source_id": "event:bf4750b049da5aab85ff82986cb2a927",
+      "target_id": "entity:3b3d7f592db057038e7f4ba8efeeae0f",
+      "relation_family": "semantic_role",
+      "predicate_raw": "person_looking_up",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'person_looking_up' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I looked up",
+          "start_char": 196,
+          "end_char": 207,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev7:1",
+        "response_sha256": "a8f00fce6c80ae80712c2635db4d32f3ceabf6b3573925c6db9734285b59b80f",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:e17eeb2da12c5c3ab4f74b9ed0fc0e72",
+      "source_id": "event:bf4750b049da5aab85ff82986cb2a927",
+      "target_id": "entity:69de3ed8ee8851548d5fd2e12b532f16",
+      "relation_family": "semantic_role",
+      "predicate_raw": "number_looked_up",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'number_looked_up' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "the phone number",
+          "start_char": 208,
+          "end_char": 224,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev7:2",
+        "response_sha256": "a8f00fce6c80ae80712c2635db4d32f3ceabf6b3573925c6db9734285b59b80f",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:1c287f77af375c68b701dfc51f2ebf95",
+      "source_id": "event:f9e3c43b900d532d9b5418b9660ae217",
+      "target_id": "entity:69de3ed8ee8851548d5fd2e12b532f16",
+      "relation_family": "semantic_role",
+      "predicate_raw": "number_reported",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'number_reported' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "it's been reported before",
+          "start_char": 229,
+          "end_char": 254,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev8:1",
+        "response_sha256": "a8f00fce6c80ae80712c2635db4d32f3ceabf6b3573925c6db9734285b59b80f",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:8328f5738b8458898332820f0f444452",
+      "source_id": "event:0a622757496c5a2d8ae522e34c84ce04",
+      "target_id": "entity:3b3d7f592db057038e7f4ba8efeeae0f",
+      "relation_family": "semantic_role",
+      "predicate_raw": "person_holding_belief",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'person_holding_belief' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I know this is a scam",
+          "start_char": 174,
+          "end_char": 195,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev9:1",
+        "response_sha256": "a8f00fce6c80ae80712c2635db4d32f3ceabf6b3573925c6db9734285b59b80f",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:5c9134a51d595c06aa34eb16c45c1fe1",
+      "source_id": "event:9117d54cfab4500e998a8433509b39ed",
+      "target_id": "event:0e59d599dd735c34b2fcde14325b4ab5",
+      "relation_family": "interaction",
+      "predicate_raw": "caller made the claim during the received call",
+      "canonical_predicate_id": null,
+      "temporal_kind": "overlap",
+      "description": "The caller's claim about the alleged IRS debt was communicated during the call.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I received a call from the number above stating that I owed money to the IRS",
+          "start_char": 0,
+          "end_char": 76,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel1",
+        "response_sha256": "a8f00fce6c80ae80712c2635db4d32f3ceabf6b3573925c6db9734285b59b80f",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:5755683eb4e25b4bbacecffe5470c215",
+      "source_id": "event:0e59d599dd735c34b2fcde14325b4ab5",
+      "target_id": "event:574220c0f4575c7482757491bcea38aa",
+      "relation_family": "interaction",
+      "predicate_raw": "asserts",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The communication conveys the proposition that the narrator owed money to the IRS.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "stating that I owed money to the IRS",
+          "start_char": 40,
+          "end_char": 76,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel2",
+        "response_sha256": "a8f00fce6c80ae80712c2635db4d32f3ceabf6b3573925c6db9734285b59b80f",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:85d491ed0e61502e9c4dd76373adb149",
+      "source_id": "event:9117d54cfab4500e998a8433509b39ed",
+      "target_id": "event:bf4750b049da5aab85ff82986cb2a927",
+      "relation_family": "temporal",
+      "predicate_raw": "preceded",
+      "canonical_predicate_id": null,
+      "temporal_kind": "precedence",
+      "description": "The narrator looked up the phone number after receiving the call.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "I received a call from the number above",
+          "start_char": 0,
+          "end_char": 39,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "I looked up the phone number",
+          "start_char": 196,
+          "end_char": 224,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel6",
+        "response_sha256": "a8f00fce6c80ae80712c2635db4d32f3ceabf6b3573925c6db9734285b59b80f",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:555b93731071512aba80d5edf1bb65b5",
+      "source_id": "event:f9e3c43b900d532d9b5418b9660ae217",
+      "target_id": "event:bf4750b049da5aab85ff82986cb2a927",
+      "relation_family": "temporal",
+      "predicate_raw": "occurred before the lookup",
+      "canonical_predicate_id": null,
+      "temporal_kind": "precedence",
+      "description": "The reported prior reports of the number predated the narrator's lookup.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I looked up the phone number",
+          "start_char": 196,
+          "end_char": 224,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "it's been reported before",
+          "start_char": 229,
+          "end_char": 254,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel7",
+        "response_sha256": "a8f00fce6c80ae80712c2635db4d32f3ceabf6b3573925c6db9734285b59b80f",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:ca6107e61d925a14bbb3b1a858bf8073",
+      "source_id": "event:bf4750b049da5aab85ff82986cb2a927",
+      "target_id": "event:f9e3c43b900d532d9b5418b9660ae217",
+      "relation_family": "dependency",
+      "predicate_raw": "lookup yielded information about prior reports",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The narrator's lookup is the stated context for learning that the phone number had been reported before.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "I looked up the phone number and it's been reported before",
+          "start_char": 196,
+          "end_char": 254,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel8",
+        "response_sha256": "a8f00fce6c80ae80712c2635db4d32f3ceabf6b3573925c6db9734285b59b80f",
+        "response_attempt": 1
+      }
+    }
+  ],
+  "unresolved": [
+    {
+      "stage": "pass1",
+      "record_type": "Event",
+      "reason": "quote_not_found",
+      "raw_record": {
+        "local_id": "ev4",
+        "event_type": "claim",
+        "label": "Caller states an arrest warrant was issued in narrator's name",
+        "description": "The caller stated that an arrest warrant was issued in the narrator's name if the narrator did not call the number back for collections.",
+        "event_kind": "communication",
+        "realization_status": "performed",
+        "modality": "actual",
+        "assertion": {
+          "source_kind": "third_party",
+          "source_entity_ref": "ent2",
+          "epistemic_status": "reported"
+        },
+        "polarity": "positive",
+        "speech_act": "claim",
+        "speaker_ref": "ent2",
+        "arguments": [
+          {
+            "role": "speaker",
+            "entity_ref": "ent2",
+            "evidence": {
+              "quote": "An arrest warrant was issued in my name"
+            }
+          },
+          {
+            "role": "person_named",
+            "entity_ref": "ent1",
+            "evidence": {
+              "quote": "in my name"
+            }
+          },
+          {
+            "role": "callback_number",
+            "entity_ref": "ent4",
+            "evidence": {
+              "quote": "call the number back"
+            }
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "An arrest warrant was issued in my name if I did not call the number back for collections"
+          }
+        ]
+      },
+      "related_ids": [
+        "ev4"
+      ]
+    },
+    {
+      "stage": "pass1",
+      "record_type": "Event",
+      "reason": "quote_not_found",
+      "raw_record": {
+        "local_id": "ev5",
+        "event_type": "arrest_warrant_issuance",
+        "label": "Conditional arrest-warrant proposition",
+        "description": "The caller's proposition that an arrest warrant had been issued in the narrator's name, conditioned on the narrator not calling the number back.",
+        "event_kind": "proposition",
+        "realization_status": "unknown",
+        "modality": "conditional",
+        "assertion": {
+          "source_kind": "third_party",
+          "source_entity_ref": "ent2",
+          "epistemic_status": "alleged"
+        },
+        "polarity": "positive",
+        "arguments": [
+          {
+            "role": "person_named",
+            "entity_ref": "ent1",
+            "evidence": {
+              "quote": "issued in my name"
+            }
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "An arrest warrant was issued in my name"
+          },
+          {
+            "quote": "if I did not call the number back for collections"
+          }
+        ]
+      },
+      "related_ids": [
+        "ev5"
+      ]
+    },
+    {
+      "stage": "pass2",
+      "record_type": "relation",
+      "reason": "unknown_or_rejected_endpoint",
+      "raw_record": {
+        "local_id": "rel3",
+        "source_ref": "ev1",
+        "target_ref": "ev4",
+        "predicate_raw": "caller made the warrant claim during the received call",
+        "relation_family": "interaction",
+        "temporal_kind": "overlap",
+        "description": "The caller's statement about an arrest warrant was part of the call.",
+        "certainty": "explicit",
+        "evidence": [
+          {
+            "quote": "I received a call from the number above stating"
+          },
+          {
+            "quote": "An arrest warrant was issued in my name"
+          }
+        ]
+      },
+      "related_ids": [
+        "ev1",
+        "ev4"
+      ]
+    },
+    {
+      "stage": "pass2",
+      "record_type": "relation",
+      "reason": "unknown_or_rejected_endpoint",
+      "raw_record": {
+        "local_id": "rel4",
+        "source_ref": "ev4",
+        "target_ref": "ev5",
+        "predicate_raw": "asserts",
+        "relation_family": "interaction",
+        "description": "The caller's communication conveys the conditional proposition about an arrest warrant.",
+        "certainty": "explicit",
+        "evidence": [
+          {
+            "quote": "An arrest warrant was issued in my name if I did not call the number back"
+          }
+        ]
+      },
+      "related_ids": [
+        "ev4",
+        "ev5"
+      ]
+    },
+    {
+      "stage": "pass2",
+      "record_type": "relation",
+      "reason": "unknown_or_rejected_endpoint",
+      "raw_record": {
+        "local_id": "rel5",
+        "source_ref": "ev5",
+        "target_ref": "ev6",
+        "predicate_raw": "is conditioned on not calling back",
+        "relation_family": "dependency",
+        "description": "The warrant proposition is presented as conditional on the narrator not calling the number back.",
+        "certainty": "explicit",
+        "evidence": [
+          {
+            "quote": "An arrest warrant was issued in my name if I did not call the number back for collections"
+          }
+        ]
+      },
+      "related_ids": [
+        "ev5",
+        "ev6"
+      ]
+    },
+    {
+      "stage": "pass2",
+      "record_type": "relation",
+      "reason": "ambiguous_relation_abstained",
+      "raw_record": {
+        "local_id": "rel9",
+        "source_ref": "ev7",
+        "target_ref": "ev9",
+        "predicate_raw": "supports the narrator's scam assessment",
+        "relation_family": "causal",
+        "description": "The lookup and discovery of prior reports are presented alongside the narrator's scam assessment as supporting context, though the narrative does not explicitly state a causal link.",
+        "certainty": "ambiguous",
+        "evidence": [
+          {
+            "quote": "I know this is a scam I looked up the phone number and it's been reported before"
+          }
+        ]
+      },
+      "related_ids": [
+        "ev7",
+        "ev9"
+      ]
+    }
+  ]
+}

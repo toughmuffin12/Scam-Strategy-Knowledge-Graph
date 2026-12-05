@@ -1,0 +1,2387 @@
+{
+  "report_id": "204673",
+  "narrative_sha256": "9281bccf92f516ca32d0a4b09119fc84f088dcf6930d346f8a80de0960afc903",
+  "schema_version": "sskg_event_graph_v0.1",
+  "status": "partial",
+  "nodes": [
+    {
+      "node_id": "entity:e5ffd67691ea501da8c84f23873d6346",
+      "node_class": "Entity",
+      "local_id": "ent1",
+      "label": "Narrator",
+      "description": "The person who received the initial call, contacted their electric company, and called the caller back.",
+      "entity_type_raw": "person",
+      "canonical_type_id": null,
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "I hung up and called my company.",
+          "start_char": 91,
+          "end_char": 123,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent1",
+        "response_sha256": "561124a6114cba4d9aae17340a554b0628483a74b7c096474bc5c1d0838366f3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:9d828217d2175c7487ae37364d78e92a",
+      "node_class": "Entity",
+      "local_id": "ent2",
+      "label": "Caller",
+      "description": "The person who called claiming the narrator's power would be shut off, gave differing amounts, and later hung up.",
+      "entity_type_raw": "person",
+      "canonical_type_id": null,
+      "claimed_identity": "Electric company",
+      "evidence": [
+        {
+          "quote": "They called saying they were the electric company",
+          "start_char": 0,
+          "end_char": 49,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent2",
+        "response_sha256": "561124a6114cba4d9aae17340a554b0628483a74b7c096474bc5c1d0838366f3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:96e7856eee695d249afeb3c9688b6c23",
+      "node_class": "Event",
+      "local_id": "evt1",
+      "label": "Caller contacts narrator",
+      "description": "The caller phoned the narrator and said the narrator's power was going to be shut off.",
+      "event_type_raw": "phone_call",
+      "canonical_type_id": null,
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:e5ffd67691ea501da8c84f23873d6346"
+      },
+      "polarity": "positive",
+      "speech_act": "claim",
+      "speaker_local_id": "ent2",
+      "speaker_id": "entity:9d828217d2175c7487ae37364d78e92a",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "They called saying they were the electric company that my power was going to get shut off.",
+          "start_char": 0,
+          "end_char": 90,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt1",
+        "response_sha256": "561124a6114cba4d9aae17340a554b0628483a74b7c096474bc5c1d0838366f3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:9355c0fda6c659fb9bd3e4aca0b4d23a",
+      "node_class": "Event",
+      "local_id": "evt2",
+      "label": "Claimed impending power shutoff",
+      "description": "The caller's communicated proposition that the narrator's power was going to be shut off.",
+      "event_type_raw": "power_shutoff",
+      "canonical_type_id": null,
+      "event_kind": "proposition",
+      "realization_status": "unknown",
+      "modality": "possible",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "ent2",
+        "source_entity_id": "entity:9d828217d2175c7487ae37364d78e92a"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": "ent2",
+      "speaker_id": "entity:9d828217d2175c7487ae37364d78e92a",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "my power was going to get shut off",
+          "start_char": 55,
+          "end_char": 89,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt2",
+        "response_sha256": "561124a6114cba4d9aae17340a554b0628483a74b7c096474bc5c1d0838366f3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:fb44d25363f45d55a2e64fb08e5f2e2c",
+      "node_class": "Event",
+      "local_id": "evt3",
+      "label": "Caller previously states amount of $5,920",
+      "description": "A reported earlier statement by the caller that the narrator owed $5,920.",
+      "event_type_raw": "amount_claim",
+      "canonical_type_id": null,
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:e5ffd67691ea501da8c84f23873d6346"
+      },
+      "polarity": "positive",
+      "speech_act": "claim",
+      "speaker_local_id": "ent2",
+      "speaker_id": "entity:9d828217d2175c7487ae37364d78e92a",
+      "temporal_mentions": [
+        {
+          "quote": "Previously",
+          "start_char": 263,
+          "end_char": 273,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "Previously he said ($5,920).",
+          "start_char": 263,
+          "end_char": 291,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt3",
+        "response_sha256": "561124a6114cba4d9aae17340a554b0628483a74b7c096474bc5c1d0838366f3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:19607acd3b6958508dbca7583301bed9",
+      "node_class": "Event",
+      "local_id": "evt4",
+      "label": "Claimed amount owed: $5,920",
+      "description": "The proposition conveyed in the caller's earlier amount claim.",
+      "event_type_raw": "amount_owed",
+      "canonical_type_id": null,
+      "event_kind": "proposition",
+      "realization_status": "unknown",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "ent2",
+        "source_entity_id": "entity:9d828217d2175c7487ae37364d78e92a"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": "ent2",
+      "speaker_id": "entity:9d828217d2175c7487ae37364d78e92a",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "Previously he said ($5,920).",
+          "start_char": 263,
+          "end_char": 291,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt4",
+        "response_sha256": "561124a6114cba4d9aae17340a554b0628483a74b7c096474bc5c1d0838366f3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:858335ba07f55ac38603eace9861d94e",
+      "node_class": "Event",
+      "local_id": "evt5",
+      "label": "Narrator ends initial call",
+      "description": "The narrator hung up after receiving the caller's call.",
+      "event_type_raw": "hang_up",
+      "canonical_type_id": null,
+      "event_kind": "occurrence",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:e5ffd67691ea501da8c84f23873d6346"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "I hung up",
+          "start_char": 91,
+          "end_char": 100,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt5",
+        "response_sha256": "561124a6114cba4d9aae17340a554b0628483a74b7c096474bc5c1d0838366f3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:2c01f43611b7551389ee03d00cde23e3",
+      "node_class": "Event",
+      "local_id": "evt6",
+      "label": "Narrator calls electric company",
+      "description": "The narrator called their electric company to check the caller's claim.",
+      "event_type_raw": "phone_call",
+      "canonical_type_id": null,
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:e5ffd67691ea501da8c84f23873d6346"
+      },
+      "polarity": "positive",
+      "speech_act": "inquiry",
+      "speaker_local_id": "ent1",
+      "speaker_id": "entity:e5ffd67691ea501da8c84f23873d6346",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "I hung up and called my company.",
+          "start_char": 91,
+          "end_char": 123,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt6",
+        "response_sha256": "561124a6114cba4d9aae17340a554b0628483a74b7c096474bc5c1d0838366f3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:bd59d64f776a5c33ae1bcd7d2b7dcb22",
+      "node_class": "Event",
+      "local_id": "evt7",
+      "label": "Electric company responds",
+      "description": "The narrator's electric company told the narrator that the account was up to date and the earlier call was a scam.",
+      "event_type_raw": "company_response",
+      "canonical_type_id": null,
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "third_party",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "ent3",
+        "source_entity_id": null
+      },
+      "polarity": "positive",
+      "speech_act": "inform",
+      "speaker_local_id": "ent3",
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "They said i was up to date and it was a scam.",
+          "start_char": 124,
+          "end_char": 169,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt7",
+        "response_sha256": "561124a6114cba4d9aae17340a554b0628483a74b7c096474bc5c1d0838366f3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:4f8b98c4d83a55b3bac5263aa7b7597a",
+      "node_class": "Event",
+      "local_id": "evt8",
+      "label": "Company reports account is up to date",
+      "description": "The company's reported proposition that the narrator's account was current.",
+      "event_type_raw": "account_status",
+      "canonical_type_id": null,
+      "event_kind": "proposition",
+      "realization_status": "unknown",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "third_party",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "ent3",
+        "source_entity_id": null
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": "ent3",
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "i was up to date",
+          "start_char": 134,
+          "end_char": 150,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt8",
+        "response_sha256": "561124a6114cba4d9aae17340a554b0628483a74b7c096474bc5c1d0838366f3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:031525c0242a574ca8246fe060a3ceb7",
+      "node_class": "Event",
+      "local_id": "evt9",
+      "label": "Company says the call was a scam",
+      "description": "The electric company's reported assessment of the caller's earlier call.",
+      "event_type_raw": "scam_assessment",
+      "canonical_type_id": null,
+      "event_kind": "proposition",
+      "realization_status": "unknown",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "third_party",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "ent3",
+        "source_entity_id": null
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": "ent3",
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "it was a scam",
+          "start_char": 155,
+          "end_char": 168,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt9",
+        "response_sha256": "561124a6114cba4d9aae17340a554b0628483a74b7c096474bc5c1d0838366f3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:c29365dba22a5e21afe7b8efc12ec2e5",
+      "node_class": "Event",
+      "local_id": "evt10",
+      "label": "Narrator calls caller back",
+      "description": "After contacting the electric company, the narrator called the original caller back.",
+      "event_type_raw": "phone_call",
+      "canonical_type_id": null,
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:e5ffd67691ea501da8c84f23873d6346"
+      },
+      "polarity": "positive",
+      "speech_act": "call",
+      "speaker_local_id": "ent1",
+      "speaker_id": "entity:e5ffd67691ea501da8c84f23873d6346",
+      "temporal_mentions": [],
+      "duration_text": "for a while",
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "I called back and messed with the guy for a while",
+          "start_char": 170,
+          "end_char": 219,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt10",
+        "response_sha256": "561124a6114cba4d9aae17340a554b0628483a74b7c096474bc5c1d0838366f3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:19f388429f7d57c5ab613db4d4d35951",
+      "node_class": "Event",
+      "local_id": "evt11",
+      "label": "Narrator says they do not know how much they owe",
+      "description": "During the callback, the narrator told the caller they did not know how much they owed.",
+      "event_type_raw": "statement",
+      "canonical_type_id": null,
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:e5ffd67691ea501da8c84f23873d6346"
+      },
+      "polarity": "positive",
+      "speech_act": "claim",
+      "speaker_local_id": "ent1",
+      "speaker_id": "entity:e5ffd67691ea501da8c84f23873d6346",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "telling him i didn't know how much i owed",
+          "start_char": 220,
+          "end_char": 261,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt11",
+        "response_sha256": "561124a6114cba4d9aae17340a554b0628483a74b7c096474bc5c1d0838366f3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:399213caf29557efa314fffdfd95ac9a",
+      "node_class": "Event",
+      "local_id": "evt12",
+      "label": "Narrator claims not to know amount owed",
+      "description": "The proposition conveyed by the narrator's statement to the caller.",
+      "event_type_raw": "knowledge_claim",
+      "canonical_type_id": null,
+      "event_kind": "proposition",
+      "realization_status": "unknown",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:e5ffd67691ea501da8c84f23873d6346"
+      },
+      "polarity": "negative",
+      "speech_act": null,
+      "speaker_local_id": "ent1",
+      "speaker_id": "entity:e5ffd67691ea501da8c84f23873d6346",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "i didn't know how much i owed",
+          "start_char": 232,
+          "end_char": 261,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt12",
+        "response_sha256": "561124a6114cba4d9aae17340a554b0628483a74b7c096474bc5c1d0838366f3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:7f7681f83623503e919969ae17c4fd4f",
+      "node_class": "Event",
+      "local_id": "evt13",
+      "label": "Caller states amount of $1,480",
+      "description": "The caller's later statement that the amount owed was $1,480.",
+      "event_type_raw": "amount_claim",
+      "canonical_type_id": null,
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:e5ffd67691ea501da8c84f23873d6346"
+      },
+      "polarity": "positive",
+      "speech_act": "claim",
+      "speaker_local_id": "ent2",
+      "speaker_id": "entity:9d828217d2175c7487ae37364d78e92a",
+      "temporal_mentions": [
+        {
+          "quote": "Now",
+          "start_char": 292,
+          "end_char": 295,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "Now he said it was ($1,480).",
+          "start_char": 292,
+          "end_char": 320,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt13",
+        "response_sha256": "561124a6114cba4d9aae17340a554b0628483a74b7c096474bc5c1d0838366f3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:b855fc6834045f5ba2666192778c3bae",
+      "node_class": "Event",
+      "local_id": "evt14",
+      "label": "Claimed amount owed: $1,480",
+      "description": "The proposition conveyed in the caller's later amount claim.",
+      "event_type_raw": "amount_owed",
+      "canonical_type_id": null,
+      "event_kind": "proposition",
+      "realization_status": "unknown",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "ent2",
+        "source_entity_id": "entity:9d828217d2175c7487ae37364d78e92a"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": "ent2",
+      "speaker_id": "entity:9d828217d2175c7487ae37364d78e92a",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "Now he said it was ($1,480).",
+          "start_char": 292,
+          "end_char": 320,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt14",
+        "response_sha256": "561124a6114cba4d9aae17340a554b0628483a74b7c096474bc5c1d0838366f3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:24406ab8bc175f65b4b90e824c94dd46",
+      "node_class": "Event",
+      "local_id": "evt15",
+      "label": "Narrator calls out caller",
+      "description": "The narrator challenged the caller after hearing the changed amount.",
+      "event_type_raw": "challenge",
+      "canonical_type_id": null,
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:e5ffd67691ea501da8c84f23873d6346"
+      },
+      "polarity": "positive",
+      "speech_act": "challenge",
+      "speaker_local_id": "ent1",
+      "speaker_id": "entity:e5ffd67691ea501da8c84f23873d6346",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "I called him out.",
+          "start_char": 321,
+          "end_char": 338,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt15",
+        "response_sha256": "561124a6114cba4d9aae17340a554b0628483a74b7c096474bc5c1d0838366f3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:aa526e8dec1a52dbb9e7582be0b6f45e",
+      "node_class": "Event",
+      "local_id": "evt16",
+      "label": "Caller becomes angry",
+      "description": "The narrator reports that the caller became angry after being called out.",
+      "event_type_raw": "anger",
+      "canonical_type_id": null,
+      "event_kind": "state",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:e5ffd67691ea501da8c84f23873d6346"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "He got pissed",
+          "start_char": 339,
+          "end_char": 352,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt16",
+        "response_sha256": "561124a6114cba4d9aae17340a554b0628483a74b7c096474bc5c1d0838366f3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:ca31242c403d543297064fde66b60603",
+      "node_class": "Event",
+      "local_id": "evt17",
+      "label": "Caller ends callback",
+      "description": "The caller hung up after becoming angry.",
+      "event_type_raw": "hang_up",
+      "canonical_type_id": null,
+      "event_kind": "occurrence",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:e5ffd67691ea501da8c84f23873d6346"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "He got pissed and hung up.",
+          "start_char": 339,
+          "end_char": 365,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt17",
+        "response_sha256": "561124a6114cba4d9aae17340a554b0628483a74b7c096474bc5c1d0838366f3",
+        "response_attempt": 1
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "edge:82803d8f034c5e6e9f349ac445cbbc3b",
+      "source_id": "event:96e7856eee695d249afeb3c9688b6c23",
+      "target_id": "entity:e5ffd67691ea501da8c84f23873d6346",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "They called saying they were the electric company",
+          "start_char": 0,
+          "end_char": 49,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt1:1",
+        "response_sha256": "561124a6114cba4d9aae17340a554b0628483a74b7c096474bc5c1d0838366f3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:d4d862610e16529088281b137f62d977",
+      "source_id": "event:96e7856eee695d249afeb3c9688b6c23",
+      "target_id": "entity:9d828217d2175c7487ae37364d78e92a",
+      "relation_family": "semantic_role",
+      "predicate_raw": "caller",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'caller' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "They called saying they were the electric company",
+          "start_char": 0,
+          "end_char": 49,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt1:2",
+        "response_sha256": "561124a6114cba4d9aae17340a554b0628483a74b7c096474bc5c1d0838366f3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:70055a37fd3d55d6878ef26917d5baf1",
+      "source_id": "event:96e7856eee695d249afeb3c9688b6c23",
+      "target_id": "entity:9d828217d2175c7487ae37364d78e92a",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "They called saying they were the electric company that my power was going to get shut off.",
+          "start_char": 0,
+          "end_char": 90,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt1:speaker_ref",
+        "response_sha256": "561124a6114cba4d9aae17340a554b0628483a74b7c096474bc5c1d0838366f3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:33a23304e3295cc9b61db3a7d4801b07",
+      "source_id": "event:9355c0fda6c659fb9bd3e4aca0b4d23a",
+      "target_id": "entity:e5ffd67691ea501da8c84f23873d6346",
+      "relation_family": "semantic_role",
+      "predicate_raw": "affected_person",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'affected_person' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "my power was going to get shut off",
+          "start_char": 55,
+          "end_char": 89,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt2:1",
+        "response_sha256": "561124a6114cba4d9aae17340a554b0628483a74b7c096474bc5c1d0838366f3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:52ae8464e9e051fc8aeb655fe31de3be",
+      "source_id": "event:9355c0fda6c659fb9bd3e4aca0b4d23a",
+      "target_id": "entity:9d828217d2175c7487ae37364d78e92a",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "my power was going to get shut off",
+          "start_char": 55,
+          "end_char": 89,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt2:speaker_ref",
+        "response_sha256": "561124a6114cba4d9aae17340a554b0628483a74b7c096474bc5c1d0838366f3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:ffea7356328f503099f840d06a8c4ce0",
+      "source_id": "event:fb44d25363f45d55a2e64fb08e5f2e2c",
+      "target_id": "entity:e5ffd67691ea501da8c84f23873d6346",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Previously he said ($5,920).",
+          "start_char": 263,
+          "end_char": 291,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt3:1",
+        "response_sha256": "561124a6114cba4d9aae17340a554b0628483a74b7c096474bc5c1d0838366f3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:b8d514fddadf5889beff6dac8fc8ad83",
+      "source_id": "event:fb44d25363f45d55a2e64fb08e5f2e2c",
+      "target_id": "entity:9d828217d2175c7487ae37364d78e92a",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'speaker' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Previously he said ($5,920).",
+          "start_char": 263,
+          "end_char": 291,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt3:2",
+        "response_sha256": "561124a6114cba4d9aae17340a554b0628483a74b7c096474bc5c1d0838366f3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:d4e061a19f535a348e90c00ef9901cf7",
+      "source_id": "event:fb44d25363f45d55a2e64fb08e5f2e2c",
+      "target_id": "entity:9d828217d2175c7487ae37364d78e92a",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Previously he said ($5,920).",
+          "start_char": 263,
+          "end_char": 291,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt3:speaker_ref",
+        "response_sha256": "561124a6114cba4d9aae17340a554b0628483a74b7c096474bc5c1d0838366f3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:ebd082e86dab5a77ad254fd82e135512",
+      "source_id": "event:19607acd3b6958508dbca7583301bed9",
+      "target_id": "entity:e5ffd67691ea501da8c84f23873d6346",
+      "relation_family": "semantic_role",
+      "predicate_raw": "person_said_to_owe",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'person_said_to_owe' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Previously he said ($5,920).",
+          "start_char": 263,
+          "end_char": 291,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt4:1",
+        "response_sha256": "561124a6114cba4d9aae17340a554b0628483a74b7c096474bc5c1d0838366f3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:133836011add5497b6e920d6520412de",
+      "source_id": "event:19607acd3b6958508dbca7583301bed9",
+      "target_id": "entity:9d828217d2175c7487ae37364d78e92a",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Previously he said ($5,920).",
+          "start_char": 263,
+          "end_char": 291,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt4:speaker_ref",
+        "response_sha256": "561124a6114cba4d9aae17340a554b0628483a74b7c096474bc5c1d0838366f3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:bd5f4e18e80b5b2d8419a171c8f9bba3",
+      "source_id": "event:858335ba07f55ac38603eace9861d94e",
+      "target_id": "entity:e5ffd67691ea501da8c84f23873d6346",
+      "relation_family": "semantic_role",
+      "predicate_raw": "person_hanging_up",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'person_hanging_up' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I hung up",
+          "start_char": 91,
+          "end_char": 100,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt5:1",
+        "response_sha256": "561124a6114cba4d9aae17340a554b0628483a74b7c096474bc5c1d0838366f3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:80668fab28dd598eab0d699820ac87d0",
+      "source_id": "event:2c01f43611b7551389ee03d00cde23e3",
+      "target_id": "entity:e5ffd67691ea501da8c84f23873d6346",
+      "relation_family": "semantic_role",
+      "predicate_raw": "caller",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'caller' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "called my company",
+          "start_char": 105,
+          "end_char": 122,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt6:1",
+        "response_sha256": "561124a6114cba4d9aae17340a554b0628483a74b7c096474bc5c1d0838366f3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:17aeae2b44f05ab5b949b90a571a489c",
+      "source_id": "event:2c01f43611b7551389ee03d00cde23e3",
+      "target_id": "entity:e5ffd67691ea501da8c84f23873d6346",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I hung up and called my company.",
+          "start_char": 91,
+          "end_char": 123,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt6:speaker_ref",
+        "response_sha256": "561124a6114cba4d9aae17340a554b0628483a74b7c096474bc5c1d0838366f3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:6a752926da8455f3aa9c9b71d92c4bad",
+      "source_id": "event:bd59d64f776a5c33ae1bcd7d2b7dcb22",
+      "target_id": "entity:e5ffd67691ea501da8c84f23873d6346",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "They said i was up to date and it was a scam.",
+          "start_char": 124,
+          "end_char": 169,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt7:1",
+        "response_sha256": "561124a6114cba4d9aae17340a554b0628483a74b7c096474bc5c1d0838366f3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:21c7c0510f5254e681e0c5cf331a5a8d",
+      "source_id": "event:4f8b98c4d83a55b3bac5263aa7b7597a",
+      "target_id": "entity:e5ffd67691ea501da8c84f23873d6346",
+      "relation_family": "semantic_role",
+      "predicate_raw": "account_holder",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'account_holder' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "i was up to date",
+          "start_char": 134,
+          "end_char": 150,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt8:1",
+        "response_sha256": "561124a6114cba4d9aae17340a554b0628483a74b7c096474bc5c1d0838366f3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:41786fc10a0b52f6b45af68592ae09be",
+      "source_id": "event:031525c0242a574ca8246fe060a3ceb7",
+      "target_id": "entity:9d828217d2175c7487ae37364d78e92a",
+      "relation_family": "semantic_role",
+      "predicate_raw": "subject_of_assessment",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'subject_of_assessment' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "it was a scam",
+          "start_char": 155,
+          "end_char": 168,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt9:1",
+        "response_sha256": "561124a6114cba4d9aae17340a554b0628483a74b7c096474bc5c1d0838366f3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:4bbf6badd3ee507494a07a3cf84f65b5",
+      "source_id": "event:c29365dba22a5e21afe7b8efc12ec2e5",
+      "target_id": "entity:e5ffd67691ea501da8c84f23873d6346",
+      "relation_family": "semantic_role",
+      "predicate_raw": "caller",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'caller' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I called back",
+          "start_char": 170,
+          "end_char": 183,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt10:1",
+        "response_sha256": "561124a6114cba4d9aae17340a554b0628483a74b7c096474bc5c1d0838366f3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:71d018307d2755bcb800bc008343059a",
+      "source_id": "event:c29365dba22a5e21afe7b8efc12ec2e5",
+      "target_id": "entity:9d828217d2175c7487ae37364d78e92a",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I called back and messed with the guy",
+          "start_char": 170,
+          "end_char": 207,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt10:2",
+        "response_sha256": "561124a6114cba4d9aae17340a554b0628483a74b7c096474bc5c1d0838366f3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:239523aae36753858e517d071dfa514c",
+      "source_id": "event:c29365dba22a5e21afe7b8efc12ec2e5",
+      "target_id": "entity:e5ffd67691ea501da8c84f23873d6346",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I called back and messed with the guy for a while",
+          "start_char": 170,
+          "end_char": 219,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt10:speaker_ref",
+        "response_sha256": "561124a6114cba4d9aae17340a554b0628483a74b7c096474bc5c1d0838366f3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:c565f8fca66854e8a62674a7f9ec006a",
+      "source_id": "event:19f388429f7d57c5ab613db4d4d35951",
+      "target_id": "entity:9d828217d2175c7487ae37364d78e92a",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "telling him i didn't know how much i owed",
+          "start_char": 220,
+          "end_char": 261,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt11:1",
+        "response_sha256": "561124a6114cba4d9aae17340a554b0628483a74b7c096474bc5c1d0838366f3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:45448e82f09e560fb14405d98d4194f6",
+      "source_id": "event:19f388429f7d57c5ab613db4d4d35951",
+      "target_id": "entity:e5ffd67691ea501da8c84f23873d6346",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "telling him i didn't know how much i owed",
+          "start_char": 220,
+          "end_char": 261,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt11:speaker_ref",
+        "response_sha256": "561124a6114cba4d9aae17340a554b0628483a74b7c096474bc5c1d0838366f3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:d01b1817972853128e2a77018ed326a7",
+      "source_id": "event:399213caf29557efa314fffdfd95ac9a",
+      "target_id": "entity:e5ffd67691ea501da8c84f23873d6346",
+      "relation_family": "semantic_role",
+      "predicate_raw": "person_lacking_knowledge",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'person_lacking_knowledge' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "i didn't know how much i owed",
+          "start_char": 232,
+          "end_char": 261,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt12:1",
+        "response_sha256": "561124a6114cba4d9aae17340a554b0628483a74b7c096474bc5c1d0838366f3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:f464c3c0fd2b5a63a79c3437ea7f74cf",
+      "source_id": "event:399213caf29557efa314fffdfd95ac9a",
+      "target_id": "entity:e5ffd67691ea501da8c84f23873d6346",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "i didn't know how much i owed",
+          "start_char": 232,
+          "end_char": 261,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt12:speaker_ref",
+        "response_sha256": "561124a6114cba4d9aae17340a554b0628483a74b7c096474bc5c1d0838366f3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:52eab8c34ca8578f85b7abc4eaad97b2",
+      "source_id": "event:7f7681f83623503e919969ae17c4fd4f",
+      "target_id": "entity:9d828217d2175c7487ae37364d78e92a",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'speaker' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Now he said it was ($1,480).",
+          "start_char": 292,
+          "end_char": 320,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt13:1",
+        "response_sha256": "561124a6114cba4d9aae17340a554b0628483a74b7c096474bc5c1d0838366f3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:1ca7de9cd6105362a4ddac40b4e98b02",
+      "source_id": "event:7f7681f83623503e919969ae17c4fd4f",
+      "target_id": "entity:e5ffd67691ea501da8c84f23873d6346",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Now he said it was ($1,480).",
+          "start_char": 292,
+          "end_char": 320,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt13:2",
+        "response_sha256": "561124a6114cba4d9aae17340a554b0628483a74b7c096474bc5c1d0838366f3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:7762f13c856250e199645bf4004ea860",
+      "source_id": "event:7f7681f83623503e919969ae17c4fd4f",
+      "target_id": "entity:9d828217d2175c7487ae37364d78e92a",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Now he said it was ($1,480).",
+          "start_char": 292,
+          "end_char": 320,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt13:speaker_ref",
+        "response_sha256": "561124a6114cba4d9aae17340a554b0628483a74b7c096474bc5c1d0838366f3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:05307b9ee3e65f779c1ca27e3d80d5d7",
+      "source_id": "event:b855fc6834045f5ba2666192778c3bae",
+      "target_id": "entity:e5ffd67691ea501da8c84f23873d6346",
+      "relation_family": "semantic_role",
+      "predicate_raw": "person_said_to_owe",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'person_said_to_owe' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Now he said it was ($1,480).",
+          "start_char": 292,
+          "end_char": 320,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt14:1",
+        "response_sha256": "561124a6114cba4d9aae17340a554b0628483a74b7c096474bc5c1d0838366f3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:696e9bcfb94559c58dfaa7610f37c875",
+      "source_id": "event:b855fc6834045f5ba2666192778c3bae",
+      "target_id": "entity:9d828217d2175c7487ae37364d78e92a",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Now he said it was ($1,480).",
+          "start_char": 292,
+          "end_char": 320,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt14:speaker_ref",
+        "response_sha256": "561124a6114cba4d9aae17340a554b0628483a74b7c096474bc5c1d0838366f3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:ebc0f29f48605e0c8038417a3f7b027e",
+      "source_id": "event:24406ab8bc175f65b4b90e824c94dd46",
+      "target_id": "entity:e5ffd67691ea501da8c84f23873d6346",
+      "relation_family": "semantic_role",
+      "predicate_raw": "person_challenging",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'person_challenging' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I called him out.",
+          "start_char": 321,
+          "end_char": 338,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt15:1",
+        "response_sha256": "561124a6114cba4d9aae17340a554b0628483a74b7c096474bc5c1d0838366f3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:a7bc27f820c25d0b8dbd0576000d3546",
+      "source_id": "event:24406ab8bc175f65b4b90e824c94dd46",
+      "target_id": "entity:9d828217d2175c7487ae37364d78e92a",
+      "relation_family": "semantic_role",
+      "predicate_raw": "person_challenged",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'person_challenged' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I called him out.",
+          "start_char": 321,
+          "end_char": 338,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt15:2",
+        "response_sha256": "561124a6114cba4d9aae17340a554b0628483a74b7c096474bc5c1d0838366f3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:b901f1e6a3a6532fa45b38d2dfe8768b",
+      "source_id": "event:24406ab8bc175f65b4b90e824c94dd46",
+      "target_id": "entity:e5ffd67691ea501da8c84f23873d6346",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I called him out.",
+          "start_char": 321,
+          "end_char": 338,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt15:speaker_ref",
+        "response_sha256": "561124a6114cba4d9aae17340a554b0628483a74b7c096474bc5c1d0838366f3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:04d8cdbdf9615d699a5ca03fdce59073",
+      "source_id": "event:aa526e8dec1a52dbb9e7582be0b6f45e",
+      "target_id": "entity:9d828217d2175c7487ae37364d78e92a",
+      "relation_family": "semantic_role",
+      "predicate_raw": "person_angry",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'person_angry' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "He got pissed",
+          "start_char": 339,
+          "end_char": 352,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt16:1",
+        "response_sha256": "561124a6114cba4d9aae17340a554b0628483a74b7c096474bc5c1d0838366f3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:7edab1d8870b5d1a89aef06fa617e823",
+      "source_id": "event:96e7856eee695d249afeb3c9688b6c23",
+      "target_id": "event:9355c0fda6c659fb9bd3e4aca0b4d23a",
+      "relation_family": "interaction",
+      "predicate_raw": "communicates_content",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The caller's initial call included the claim that the narrator's power was going to be shut off.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "They called saying",
+          "start_char": 0,
+          "end_char": 18,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "my power was going to get shut off",
+          "start_char": 55,
+          "end_char": 89,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel1",
+        "response_sha256": "561124a6114cba4d9aae17340a554b0628483a74b7c096474bc5c1d0838366f3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:3ae387766f065ebbadf03aaa7504cef7",
+      "source_id": "event:96e7856eee695d249afeb3c9688b6c23",
+      "target_id": "event:858335ba07f55ac38603eace9861d94e",
+      "relation_family": "temporal",
+      "predicate_raw": "precedes",
+      "canonical_predicate_id": null,
+      "temporal_kind": "precedence",
+      "description": "The caller's call occurred before the narrator hung up.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "They called saying they were the electric company",
+          "start_char": 0,
+          "end_char": 49,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "I hung up",
+          "start_char": 91,
+          "end_char": 100,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel2",
+        "response_sha256": "561124a6114cba4d9aae17340a554b0628483a74b7c096474bc5c1d0838366f3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:fb2fe378649f568e9a7302e761ee3694",
+      "source_id": "event:fb44d25363f45d55a2e64fb08e5f2e2c",
+      "target_id": "event:19607acd3b6958508dbca7583301bed9",
+      "relation_family": "interaction",
+      "predicate_raw": "communicates_content",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The caller's $5,920 statement conveyed the proposition that this was the amount owed.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Previously he said ($5,920).",
+          "start_char": 263,
+          "end_char": 291,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel3",
+        "response_sha256": "561124a6114cba4d9aae17340a554b0628483a74b7c096474bc5c1d0838366f3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:c5236dd7c79c58a5bd4c20d7cadcd955",
+      "source_id": "event:fb44d25363f45d55a2e64fb08e5f2e2c",
+      "target_id": "event:7f7681f83623503e919969ae17c4fd4f",
+      "relation_family": "temporal",
+      "predicate_raw": "precedes",
+      "canonical_predicate_id": null,
+      "temporal_kind": "precedence",
+      "description": "The caller's $5,920 statement was earlier than the caller's later $1,480 statement.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Previously he said ($5,920).",
+          "start_char": 263,
+          "end_char": 291,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "Now he said it was ($1,480).",
+          "start_char": 292,
+          "end_char": 320,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel4",
+        "response_sha256": "561124a6114cba4d9aae17340a554b0628483a74b7c096474bc5c1d0838366f3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:67b17b2fe4f25c30a0ed96c14b0ced4c",
+      "source_id": "event:bd59d64f776a5c33ae1bcd7d2b7dcb22",
+      "target_id": "event:4f8b98c4d83a55b3bac5263aa7b7597a",
+      "relation_family": "interaction",
+      "predicate_raw": "communicates_content",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The company told the narrator that the account was up to date.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "They said i was up to date",
+          "start_char": 124,
+          "end_char": 150,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel6",
+        "response_sha256": "561124a6114cba4d9aae17340a554b0628483a74b7c096474bc5c1d0838366f3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:db66082811fa5ee68e53b0241ae5cefa",
+      "source_id": "event:bd59d64f776a5c33ae1bcd7d2b7dcb22",
+      "target_id": "event:031525c0242a574ca8246fe060a3ceb7",
+      "relation_family": "interaction",
+      "predicate_raw": "communicates_content",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The company also said that the earlier call was a scam.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "They said",
+          "start_char": 124,
+          "end_char": 133,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "it was a scam",
+          "start_char": 155,
+          "end_char": 168,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel7",
+        "response_sha256": "561124a6114cba4d9aae17340a554b0628483a74b7c096474bc5c1d0838366f3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:e86c56c4f2f050e08501f4859cbaf7e6",
+      "source_id": "event:858335ba07f55ac38603eace9861d94e",
+      "target_id": "event:2c01f43611b7551389ee03d00cde23e3",
+      "relation_family": "temporal",
+      "predicate_raw": "precedes",
+      "canonical_predicate_id": null,
+      "temporal_kind": "precedence",
+      "description": "The narrator hung up before calling their electric company.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I hung up and called my company.",
+          "start_char": 91,
+          "end_char": 123,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel8",
+        "response_sha256": "561124a6114cba4d9aae17340a554b0628483a74b7c096474bc5c1d0838366f3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:28cbe539fbbc519bb922578dfb48c4db",
+      "source_id": "event:c29365dba22a5e21afe7b8efc12ec2e5",
+      "target_id": "event:19f388429f7d57c5ab613db4d4d35951",
+      "relation_family": "interaction",
+      "predicate_raw": "includes_communication",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "During the callback, the narrator told the caller they did not know how much they owed.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I called back and messed with the guy for a while telling him i didn't know how much i owed.",
+          "start_char": 170,
+          "end_char": 262,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel10",
+        "response_sha256": "561124a6114cba4d9aae17340a554b0628483a74b7c096474bc5c1d0838366f3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:946ca46c58bf5e85a58ec94664538e19",
+      "source_id": "event:19f388429f7d57c5ab613db4d4d35951",
+      "target_id": "event:399213caf29557efa314fffdfd95ac9a",
+      "relation_family": "interaction",
+      "predicate_raw": "communicates_content",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The narrator's statement conveyed that they did not know how much they owed.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "telling him i didn't know how much i owed",
+          "start_char": 220,
+          "end_char": 261,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel11",
+        "response_sha256": "561124a6114cba4d9aae17340a554b0628483a74b7c096474bc5c1d0838366f3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:34477b73548a5cbfbe48f3b5c5803f62",
+      "source_id": "event:c29365dba22a5e21afe7b8efc12ec2e5",
+      "target_id": "event:7f7681f83623503e919969ae17c4fd4f",
+      "relation_family": "interaction",
+      "predicate_raw": "includes_communication",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The caller's later amount statement occurred during the callback.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "I called back and messed with the guy for a while",
+          "start_char": 170,
+          "end_char": 219,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "Now he said it was ($1,480).",
+          "start_char": 292,
+          "end_char": 320,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel12",
+        "response_sha256": "561124a6114cba4d9aae17340a554b0628483a74b7c096474bc5c1d0838366f3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:ef67f28600525fba901af0ae37fefbc3",
+      "source_id": "event:7f7681f83623503e919969ae17c4fd4f",
+      "target_id": "event:b855fc6834045f5ba2666192778c3bae",
+      "relation_family": "interaction",
+      "predicate_raw": "communicates_content",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The caller's statement conveyed the claimed amount of $1,480.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Now he said it was ($1,480).",
+          "start_char": 292,
+          "end_char": 320,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel13",
+        "response_sha256": "561124a6114cba4d9aae17340a554b0628483a74b7c096474bc5c1d0838366f3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:8e32c9f90261524aa4d92e0ea4e68ff6",
+      "source_id": "event:7f7681f83623503e919969ae17c4fd4f",
+      "target_id": "event:24406ab8bc175f65b4b90e824c94dd46",
+      "relation_family": "interaction",
+      "predicate_raw": "prompts_challenge",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The narrator called the caller out after the caller gave the changed amount.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "Now he said it was ($1,480). I called him out.",
+          "start_char": 292,
+          "end_char": 338,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel14",
+        "response_sha256": "561124a6114cba4d9aae17340a554b0628483a74b7c096474bc5c1d0838366f3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:bd4369c3bba35b819def7953a3762838",
+      "source_id": "event:24406ab8bc175f65b4b90e824c94dd46",
+      "target_id": "event:aa526e8dec1a52dbb9e7582be0b6f45e",
+      "relation_family": "temporal",
+      "predicate_raw": "precedes",
+      "canonical_predicate_id": null,
+      "temporal_kind": "precedence",
+      "description": "The caller became angry after the narrator called him out.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "I called him out. He got pissed",
+          "start_char": 321,
+          "end_char": 352,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel15",
+        "response_sha256": "561124a6114cba4d9aae17340a554b0628483a74b7c096474bc5c1d0838366f3",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:f0482f8e75dd588bbf0501d5ca2d570c",
+      "source_id": "event:aa526e8dec1a52dbb9e7582be0b6f45e",
+      "target_id": "event:ca31242c403d543297064fde66b60603",
+      "relation_family": "temporal",
+      "predicate_raw": "precedes",
+      "canonical_predicate_id": null,
+      "temporal_kind": "precedence",
+      "description": "The caller's anger preceded the caller hanging up.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "He got pissed and hung up.",
+          "start_char": 339,
+          "end_char": 365,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel16",
+        "response_sha256": "561124a6114cba4d9aae17340a554b0628483a74b7c096474bc5c1d0838366f3",
+        "response_attempt": 1
+      }
+    }
+  ],
+  "unresolved": [
+    {
+      "stage": "pass1",
+      "record_type": "Entity",
+      "reason": "quote_not_found",
+      "raw_record": {
+        "local_id": "ent3",
+        "entity_type": "organization",
+        "name": "Narrator's electric company",
+        "description": "The narrator's actual electric company, which said the narrator was up to date and that the call was a scam.",
+        "evidence": {
+          "quote": "I called my company. They said i was up to date and it was a scam."
+        }
+      },
+      "related_ids": [
+        "ent3"
+      ]
+    },
+    {
+      "stage": "pass1",
+      "record_type": "event_source",
+      "reason": "unresolved_assertion_source_reference",
+      "raw_record": {
+        "local_id": "evt7",
+        "event_type": "company_response",
+        "label": "Electric company responds",
+        "description": "The narrator's electric company told the narrator that the account was up to date and the earlier call was a scam.",
+        "event_kind": "communication",
+        "realization_status": "performed",
+        "modality": "actual",
+        "assertion": {
+          "source_kind": "third_party",
+          "source_entity_ref": "ent3",
+          "epistemic_status": "reported"
+        },
+        "polarity": "positive",
+        "speech_act": "inform",
+        "speaker_ref": "ent3",
+        "arguments": [
+          {
+            "role": "recipient",
+            "entity_ref": "ent1",
+            "evidence": {
+              "quote": "They said i was up to date and it was a scam."
+            }
+          },
+          {
+            "role": "speaker",
+            "entity_ref": "ent3",
+            "evidence": {
+              "quote": "I called my company. They said"
+            }
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "They said i was up to date and it was a scam."
+          }
+        ]
+      },
+      "related_ids": [
+        "evt7",
+        "ent3"
+      ]
+    },
+    {
+      "stage": "pass1",
+      "record_type": "event_speaker",
+      "reason": "unresolved_speaker_reference",
+      "raw_record": {
+        "local_id": "evt7",
+        "event_type": "company_response",
+        "label": "Electric company responds",
+        "description": "The narrator's electric company told the narrator that the account was up to date and the earlier call was a scam.",
+        "event_kind": "communication",
+        "realization_status": "performed",
+        "modality": "actual",
+        "assertion": {
+          "source_kind": "third_party",
+          "source_entity_ref": "ent3",
+          "epistemic_status": "reported"
+        },
+        "polarity": "positive",
+        "speech_act": "inform",
+        "speaker_ref": "ent3",
+        "arguments": [
+          {
+            "role": "recipient",
+            "entity_ref": "ent1",
+            "evidence": {
+              "quote": "They said i was up to date and it was a scam."
+            }
+          },
+          {
+            "role": "speaker",
+            "entity_ref": "ent3",
+            "evidence": {
+              "quote": "I called my company. They said"
+            }
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "They said i was up to date and it was a scam."
+          }
+        ]
+      },
+      "related_ids": [
+        "evt7",
+        "ent3"
+      ]
+    },
+    {
+      "stage": "pass1",
+      "record_type": "event_source",
+      "reason": "unresolved_assertion_source_reference",
+      "raw_record": {
+        "local_id": "evt8",
+        "event_type": "account_status",
+        "label": "Company reports account is up to date",
+        "description": "The company's reported proposition that the narrator's account was current.",
+        "event_kind": "proposition",
+        "realization_status": "unknown",
+        "modality": "actual",
+        "assertion": {
+          "source_kind": "third_party",
+          "source_entity_ref": "ent3",
+          "epistemic_status": "reported"
+        },
+        "polarity": "positive",
+        "speaker_ref": "ent3",
+        "arguments": [
+          {
+            "role": "account_holder",
+            "entity_ref": "ent1",
+            "evidence": {
+              "quote": "i was up to date"
+            }
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "i was up to date"
+          }
+        ]
+      },
+      "related_ids": [
+        "evt8",
+        "ent3"
+      ]
+    },
+    {
+      "stage": "pass1",
+      "record_type": "event_speaker",
+      "reason": "unresolved_speaker_reference",
+      "raw_record": {
+        "local_id": "evt8",
+        "event_type": "account_status",
+        "label": "Company reports account is up to date",
+        "description": "The company's reported proposition that the narrator's account was current.",
+        "event_kind": "proposition",
+        "realization_status": "unknown",
+        "modality": "actual",
+        "assertion": {
+          "source_kind": "third_party",
+          "source_entity_ref": "ent3",
+          "epistemic_status": "reported"
+        },
+        "polarity": "positive",
+        "speaker_ref": "ent3",
+        "arguments": [
+          {
+            "role": "account_holder",
+            "entity_ref": "ent1",
+            "evidence": {
+              "quote": "i was up to date"
+            }
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "i was up to date"
+          }
+        ]
+      },
+      "related_ids": [
+        "evt8",
+        "ent3"
+      ]
+    },
+    {
+      "stage": "pass1",
+      "record_type": "event_source",
+      "reason": "unresolved_assertion_source_reference",
+      "raw_record": {
+        "local_id": "evt9",
+        "event_type": "scam_assessment",
+        "label": "Company says the call was a scam",
+        "description": "The electric company's reported assessment of the caller's earlier call.",
+        "event_kind": "proposition",
+        "realization_status": "unknown",
+        "modality": "actual",
+        "assertion": {
+          "source_kind": "third_party",
+          "source_entity_ref": "ent3",
+          "epistemic_status": "reported"
+        },
+        "polarity": "positive",
+        "speaker_ref": "ent3",
+        "arguments": [
+          {
+            "role": "subject_of_assessment",
+            "entity_ref": "ent2",
+            "evidence": {
+              "quote": "it was a scam"
+            }
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "it was a scam"
+          }
+        ]
+      },
+      "related_ids": [
+        "evt9",
+        "ent3"
+      ]
+    },
+    {
+      "stage": "pass1",
+      "record_type": "event_speaker",
+      "reason": "unresolved_speaker_reference",
+      "raw_record": {
+        "local_id": "evt9",
+        "event_type": "scam_assessment",
+        "label": "Company says the call was a scam",
+        "description": "The electric company's reported assessment of the caller's earlier call.",
+        "event_kind": "proposition",
+        "realization_status": "unknown",
+        "modality": "actual",
+        "assertion": {
+          "source_kind": "third_party",
+          "source_entity_ref": "ent3",
+          "epistemic_status": "reported"
+        },
+        "polarity": "positive",
+        "speaker_ref": "ent3",
+        "arguments": [
+          {
+            "role": "subject_of_assessment",
+            "entity_ref": "ent2",
+            "evidence": {
+              "quote": "it was a scam"
+            }
+          }
+        ],
+        "evidence": [
+          {
+            "quote": "it was a scam"
+          }
+        ]
+      },
+      "related_ids": [
+        "evt9",
+        "ent3"
+      ]
+    },
+    {
+      "stage": "pass1",
+      "record_type": "argument",
+      "reason": "unresolved_entity_reference",
+      "raw_record": {
+        "role": "recipient",
+        "entity_ref": "ent3",
+        "evidence": {
+          "quote": "called my company"
+        }
+      },
+      "related_ids": [
+        "evt6",
+        "ent3"
+      ]
+    },
+    {
+      "stage": "pass1",
+      "record_type": "argument",
+      "reason": "unresolved_entity_reference",
+      "raw_record": {
+        "role": "speaker",
+        "entity_ref": "ent3",
+        "evidence": {
+          "quote": "I called my company. They said"
+        }
+      },
+      "related_ids": [
+        "evt7",
+        "ent3"
+      ]
+    },
+    {
+      "stage": "pass1",
+      "record_type": "event_reference",
+      "reason": "unresolved_entity_reference",
+      "raw_record": {
+        "field": "speaker_ref",
+        "value": "ent3"
+      },
+      "related_ids": [
+        "evt7",
+        "ent3"
+      ]
+    },
+    {
+      "stage": "pass1",
+      "record_type": "event_reference",
+      "reason": "unresolved_entity_reference",
+      "raw_record": {
+        "field": "speaker_ref",
+        "value": "ent3"
+      },
+      "related_ids": [
+        "evt8",
+        "ent3"
+      ]
+    },
+    {
+      "stage": "pass1",
+      "record_type": "event_reference",
+      "reason": "unresolved_entity_reference",
+      "raw_record": {
+        "field": "speaker_ref",
+        "value": "ent3"
+      },
+      "related_ids": [
+        "evt9",
+        "ent3"
+      ]
+    },
+    {
+      "stage": "pass1",
+      "record_type": "argument",
+      "reason": "ambiguous_quote",
+      "raw_record": {
+        "role": "person_hanging_up",
+        "entity_ref": "ent2",
+        "evidence": {
+          "quote": "hung up"
+        }
+      },
+      "related_ids": [
+        "evt17",
+        "ent2"
+      ]
+    },
+    {
+      "stage": "pass2",
+      "record_type": "relation",
+      "reason": "quote_not_found",
+      "raw_record": {
+        "local_id": "rel5",
+        "source_ref": "evt6",
+        "target_ref": "evt7",
+        "predicate_raw": "receives_response",
+        "relation_family": "interaction",
+        "description": "The electric company's reported information followed the narrator's call to the company.",
+        "certainty": "strongly_supported",
+        "evidence": [
+          {
+            "quote": "I called my company. They said"
+          }
+        ]
+      },
+      "related_ids": []
+    },
+    {
+      "stage": "pass2",
+      "record_type": "relation",
+      "reason": "quote_not_found",
+      "raw_record": {
+        "local_id": "rel9",
+        "source_ref": "evt6",
+        "target_ref": "evt10",
+        "predicate_raw": "precedes",
+        "relation_family": "temporal",
+        "temporal_kind": "precedence",
+        "description": "The narrator called the electric company before calling the original caller back.",
+        "certainty": "strongly_supported",
+        "evidence": [
+          {
+            "quote": "I called my company."
+          },
+          {
+            "quote": "I called back"
+          }
+        ]
+      },
+      "related_ids": []
+    }
+  ]
+}

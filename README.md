@@ -1,6 +1,5 @@
 # Scam-Strategy-Knowledge-Graph
-LLM-assisted construction and validation of one scam strategy graph per report.
-The current scope excludes graph learning and outcome prediction.
+This private course-project repository contains several independent Scam Strategy Knowledge Graph (SSKG) research components. The root scripts below remain a standalone report-level extraction example. The consolidated strategy-discovery methodology is in [`SSKG-based Scam Strategy Discovery`](SSKG-based%20Scam%20Strategy%20Discovery/README.md).
 
 The script follows five steps: load descriptions, ask the LLM for nodes and
 edges, save the result as JSON, validate it, and build a NetworkX graph.

@@ -1,0 +1,1467 @@
+{
+  "report_id": "287182",
+  "narrative_sha256": "f662f61f1b72539c618fa1cb539896d09591a26d59c5eb5998c09b427182cd02",
+  "schema_version": "sskg_event_graph_v0.1",
+  "status": "partial",
+  "nodes": [
+    {
+      "node_id": "entity:c331d8a732385e4bb52c78f82b93a7c2",
+      "node_class": "Entity",
+      "local_id": "ent1",
+      "label": "Narrator",
+      "description": "The first-person reviewer who clicked the ad, placed the order, and contacted the company.",
+      "entity_type_raw": "person",
+      "canonical_type_id": null,
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "I clicked on an ad",
+          "start_char": 0,
+          "end_char": 18,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent1",
+        "response_sha256": "b07fea1b5cf88d64f5c9b0704e576fa9c3889629bad4ba5a9d2ae46cf7ab7ea2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:c8be989396f15195b55ce75402688ec5",
+      "node_class": "Entity",
+      "local_id": "ent2",
+      "label": "Company",
+      "description": "The company contacted by the narrator about canceling the order; its specific name is not stated in the narrative.",
+      "entity_type_raw": "organization",
+      "canonical_type_id": null,
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "I contacted the company",
+          "start_char": 116,
+          "end_char": 139,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent2",
+        "response_sha256": "b07fea1b5cf88d64f5c9b0704e576fa9c3889629bad4ba5a9d2ae46cf7ab7ea2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:4fe52356eddd5a33b0f90b4d70a9053d",
+      "node_class": "Entity",
+      "local_id": "ent3",
+      "label": "Ad",
+      "description": "An advertisement that stated a price of $3.95USD for the order.",
+      "entity_type_raw": "advertisement",
+      "canonical_type_id": null,
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "an ad advertising a price of $3.95USD for my order",
+          "start_char": 13,
+          "end_char": 63,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent3",
+        "response_sha256": "b07fea1b5cf88d64f5c9b0704e576fa9c3889629bad4ba5a9d2ae46cf7ab7ea2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:a75f753bcc2f5916b2eb654ce2492153",
+      "node_class": "Entity",
+      "local_id": "ent5",
+      "label": "$3.95USD",
+      "description": "The price advertised for the order.",
+      "entity_type_raw": "monetary_amount",
+      "canonical_type_id": null,
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "$3.95USD",
+          "start_char": 42,
+          "end_char": 50,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent5",
+        "response_sha256": "b07fea1b5cf88d64f5c9b0704e576fa9c3889629bad4ba5a9d2ae46cf7ab7ea2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:7b4892ecdf0358dfa8b44e548b6f2d47",
+      "node_class": "Entity",
+      "local_id": "ent6",
+      "label": "$199.99USD",
+      "description": "The amount the narrator says they were charged.",
+      "entity_type_raw": "monetary_amount",
+      "canonical_type_id": null,
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "$199.99USD",
+          "start_char": 104,
+          "end_char": 114,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent6",
+        "response_sha256": "b07fea1b5cf88d64f5c9b0704e576fa9c3889629bad4ba5a9d2ae46cf7ab7ea2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:3e677928cb9153f9b7ba7a4fbefd2800",
+      "node_class": "Event",
+      "local_id": "ev1",
+      "label": "Ad advertised the $3.95USD price",
+      "description": "The ad communicated a price of $3.95USD for the narrator's order.",
+      "event_type_raw": "advertisement",
+      "canonical_type_id": null,
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "document_or_message",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent3",
+        "source_entity_id": "entity:4fe52356eddd5a33b0f90b4d70a9053d"
+      },
+      "polarity": "positive",
+      "speech_act": "advertisement",
+      "speaker_local_id": "ent3",
+      "speaker_id": "entity:4fe52356eddd5a33b0f90b4d70a9053d",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "an ad advertising a price of $3.95USD for my order",
+          "start_char": 13,
+          "end_char": 63,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev1",
+        "response_sha256": "b07fea1b5cf88d64f5c9b0704e576fa9c3889629bad4ba5a9d2ae46cf7ab7ea2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:47c596fee8155aec8b24747eab39f266",
+      "node_class": "Event",
+      "local_id": "ev2",
+      "label": "Advertised price was $3.95USD",
+      "description": "The content of the ad's price communication: the order was advertised at $3.95USD.",
+      "event_type_raw": "price_proposition",
+      "canonical_type_id": null,
+      "event_kind": "proposition",
+      "realization_status": "unknown",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "document_or_message",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent3",
+        "source_entity_id": "entity:4fe52356eddd5a33b0f90b4d70a9053d"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "an ad advertising a price of $3.95USD for my order",
+          "start_char": 13,
+          "end_char": 63,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev2",
+        "response_sha256": "b07fea1b5cf88d64f5c9b0704e576fa9c3889629bad4ba5a9d2ae46cf7ab7ea2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:34af9a1783225e95887b8e8a07b98116",
+      "node_class": "Event",
+      "local_id": "ev3",
+      "label": "Narrator clicked the ad",
+      "description": "The narrator clicked on the advertisement.",
+      "event_type_raw": "click",
+      "canonical_type_id": null,
+      "event_kind": "occurrence",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:c331d8a732385e4bb52c78f82b93a7c2"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "I clicked on an ad",
+          "start_char": 0,
+          "end_char": 18,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev3",
+        "response_sha256": "b07fea1b5cf88d64f5c9b0704e576fa9c3889629bad4ba5a9d2ae46cf7ab7ea2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:f87adc4481085b2eb1b2507fcac89bd7",
+      "node_class": "Event",
+      "local_id": "ev4",
+      "label": "Narrator placed the order",
+      "description": "The narrator placed the order that was advertised and later discussed with the company.",
+      "event_type_raw": "place_order",
+      "canonical_type_id": null,
+      "event_kind": "occurrence",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:c331d8a732385e4bb52c78f82b93a7c2"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "When I placed the order",
+          "start_char": 65,
+          "end_char": 88,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev4",
+        "response_sha256": "b07fea1b5cf88d64f5c9b0704e576fa9c3889629bad4ba5a9d2ae46cf7ab7ea2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:b92369f6ca435969a1a9636adb9658c1",
+      "node_class": "Event",
+      "local_id": "ev5",
+      "label": "Narrator was charged $199.99USD",
+      "description": "The narrator reports being charged $199.99USD when placing the order; the narrative does not explicitly identify who imposed the charge.",
+      "event_type_raw": "charge",
+      "canonical_type_id": null,
+      "event_kind": "occurrence",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:c331d8a732385e4bb52c78f82b93a7c2"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [
+        {
+          "quote": "When I placed the order",
+          "start_char": 65,
+          "end_char": 88,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "When I placed the order, I was charged $199.99USD",
+          "start_char": 65,
+          "end_char": 114,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev5",
+        "response_sha256": "b07fea1b5cf88d64f5c9b0704e576fa9c3889629bad4ba5a9d2ae46cf7ab7ea2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:a318d9c2a6f750d1a6ac14de0f567016",
+      "node_class": "Event",
+      "local_id": "ev6",
+      "label": "Narrator contacted the company to have the order canceled",
+      "description": "The narrator contacted the company with the purpose of having the order canceled.",
+      "event_type_raw": "contact_and_request",
+      "canonical_type_id": null,
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:c331d8a732385e4bb52c78f82b93a7c2"
+      },
+      "polarity": "positive",
+      "speech_act": "request",
+      "speaker_local_id": "ent1",
+      "speaker_id": "entity:c331d8a732385e4bb52c78f82b93a7c2",
+      "temporal_mentions": [
+        {
+          "quote": "immediately",
+          "start_char": 140,
+          "end_char": 151,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "I contacted the company immediately to have my order canceled",
+          "start_char": 116,
+          "end_char": 177,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev6",
+        "response_sha256": "b07fea1b5cf88d64f5c9b0704e576fa9c3889629bad4ba5a9d2ae46cf7ab7ea2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:0bbeb867ca165e5fb4958bc845e0107f",
+      "node_class": "Event",
+      "local_id": "ev7",
+      "label": "Cancellation of the order was requested",
+      "description": "The narrator's requested action was to cancel the order; the narrative does not state that cancellation was performed.",
+      "event_type_raw": "cancel_order",
+      "canonical_type_id": null,
+      "event_kind": "occurrence",
+      "realization_status": "unknown",
+      "modality": "requested",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:c331d8a732385e4bb52c78f82b93a7c2"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "to have my order canceled",
+          "start_char": 152,
+          "end_char": 177,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev7",
+        "response_sha256": "b07fea1b5cf88d64f5c9b0704e576fa9c3889629bad4ba5a9d2ae46cf7ab7ea2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:f4bd4458f1fc5dad92cd1d47f03952ba",
+      "node_class": "Event",
+      "local_id": "ev8",
+      "label": "Company told narrator nothing could be done for the order",
+      "description": "The company communicated a response to the narrator concerning the order and cancellation request.",
+      "event_type_raw": "response",
+      "canonical_type_id": null,
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:c331d8a732385e4bb52c78f82b93a7c2"
+      },
+      "polarity": "positive",
+      "speech_act": "response",
+      "speaker_local_id": "ent2",
+      "speaker_id": "entity:c8be989396f15195b55ce75402688ec5",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "I contacted the company immediately to have my order canceled and was told there was nothing I could do for this order",
+          "start_char": 116,
+          "end_char": 234,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev8",
+        "response_sha256": "b07fea1b5cf88d64f5c9b0704e576fa9c3889629bad4ba5a9d2ae46cf7ab7ea2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:ef078a3537905ca19c7693962a673749",
+      "node_class": "Event",
+      "local_id": "ev9",
+      "label": "Company said nothing could be done for the order",
+      "description": "The reported content of the company's response was that there was nothing the narrator could do for this order.",
+      "event_type_raw": "inability_proposition",
+      "canonical_type_id": null,
+      "event_kind": "proposition",
+      "realization_status": "unknown",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "ent2",
+        "source_entity_id": "entity:c8be989396f15195b55ce75402688ec5"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "was told there was nothing I could do for this order",
+          "start_char": 182,
+          "end_char": 234,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev9",
+        "response_sha256": "b07fea1b5cf88d64f5c9b0704e576fa9c3889629bad4ba5a9d2ae46cf7ab7ea2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:afde11c9cc3556ccbd2516a766f4dd31",
+      "node_class": "Event",
+      "local_id": "ev10",
+      "label": "Narrator characterized the incident as a scam",
+      "description": "The narrator asserted that the incident was a scam.",
+      "event_type_raw": "scam_characterization",
+      "canonical_type_id": null,
+      "event_kind": "proposition",
+      "realization_status": "unknown",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:c331d8a732385e4bb52c78f82b93a7c2"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "This is a scam",
+          "start_char": 236,
+          "end_char": 250,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev10",
+        "response_sha256": "b07fea1b5cf88d64f5c9b0704e576fa9c3889629bad4ba5a9d2ae46cf7ab7ea2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:53aaed748ec65cb9a95684215603f45d",
+      "node_class": "Event",
+      "local_id": "ev11",
+      "label": "Narrator characterized the ad as very misleading",
+      "description": "The narrator asserted that the advertisement was very misleading.",
+      "event_type_raw": "misleading_characterization",
+      "canonical_type_id": null,
+      "event_kind": "proposition",
+      "realization_status": "unknown",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:c331d8a732385e4bb52c78f82b93a7c2"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "This is a scam and very misleading",
+          "start_char": 236,
+          "end_char": 270,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev11",
+        "response_sha256": "b07fea1b5cf88d64f5c9b0704e576fa9c3889629bad4ba5a9d2ae46cf7ab7ea2",
+        "response_attempt": 1
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "edge:4aa29c8a46f2535ba9a9b82e02a4d6b8",
+      "source_id": "event:3e677928cb9153f9b7ba7a4fbefd2800",
+      "target_id": "entity:4fe52356eddd5a33b0f90b4d70a9053d",
+      "relation_family": "semantic_role",
+      "predicate_raw": "advertisement",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'advertisement' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "an ad advertising a price of $3.95USD",
+          "start_char": 13,
+          "end_char": 50,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev1:1",
+        "response_sha256": "b07fea1b5cf88d64f5c9b0704e576fa9c3889629bad4ba5a9d2ae46cf7ab7ea2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:5da52ae4669c5710bb8815e2ac580b32",
+      "source_id": "event:3e677928cb9153f9b7ba7a4fbefd2800",
+      "target_id": "entity:a75f753bcc2f5916b2eb654ce2492153",
+      "relation_family": "semantic_role",
+      "predicate_raw": "advertised_price",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'advertised_price' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "a price of $3.95USD",
+          "start_char": 31,
+          "end_char": 50,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev1:2",
+        "response_sha256": "b07fea1b5cf88d64f5c9b0704e576fa9c3889629bad4ba5a9d2ae46cf7ab7ea2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:04f83b03678d5b17b3e7fe7711d90a8b",
+      "source_id": "event:3e677928cb9153f9b7ba7a4fbefd2800",
+      "target_id": "entity:4fe52356eddd5a33b0f90b4d70a9053d",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "an ad advertising a price of $3.95USD for my order",
+          "start_char": 13,
+          "end_char": 63,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev1:speaker_ref",
+        "response_sha256": "b07fea1b5cf88d64f5c9b0704e576fa9c3889629bad4ba5a9d2ae46cf7ab7ea2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:f32c94860c0d572a99b4204cb3c3dc95",
+      "source_id": "event:47c596fee8155aec8b24747eab39f266",
+      "target_id": "entity:a75f753bcc2f5916b2eb654ce2492153",
+      "relation_family": "semantic_role",
+      "predicate_raw": "price",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'price' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "a price of $3.95USD",
+          "start_char": 31,
+          "end_char": 50,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev2:2",
+        "response_sha256": "b07fea1b5cf88d64f5c9b0704e576fa9c3889629bad4ba5a9d2ae46cf7ab7ea2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:682f830a6b635f1ba39e1814676ffec7",
+      "source_id": "event:34af9a1783225e95887b8e8a07b98116",
+      "target_id": "entity:c331d8a732385e4bb52c78f82b93a7c2",
+      "relation_family": "semantic_role",
+      "predicate_raw": "actor",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'actor' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I clicked",
+          "start_char": 0,
+          "end_char": 9,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev3:1",
+        "response_sha256": "b07fea1b5cf88d64f5c9b0704e576fa9c3889629bad4ba5a9d2ae46cf7ab7ea2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:b249656f380c5c8daffa7d0752a2dbb6",
+      "source_id": "event:34af9a1783225e95887b8e8a07b98116",
+      "target_id": "entity:4fe52356eddd5a33b0f90b4d70a9053d",
+      "relation_family": "semantic_role",
+      "predicate_raw": "target",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'target' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "on an ad",
+          "start_char": 10,
+          "end_char": 18,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev3:2",
+        "response_sha256": "b07fea1b5cf88d64f5c9b0704e576fa9c3889629bad4ba5a9d2ae46cf7ab7ea2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:609959d9af4e5931a019f27d0981aa42",
+      "source_id": "event:f87adc4481085b2eb1b2507fcac89bd7",
+      "target_id": "entity:c331d8a732385e4bb52c78f82b93a7c2",
+      "relation_family": "semantic_role",
+      "predicate_raw": "actor",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'actor' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I placed the order",
+          "start_char": 70,
+          "end_char": 88,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev4:1",
+        "response_sha256": "b07fea1b5cf88d64f5c9b0704e576fa9c3889629bad4ba5a9d2ae46cf7ab7ea2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:4025f044d51c504ca1e87f700b642ebe",
+      "source_id": "event:b92369f6ca435969a1a9636adb9658c1",
+      "target_id": "entity:c331d8a732385e4bb52c78f82b93a7c2",
+      "relation_family": "semantic_role",
+      "predicate_raw": "person_charged",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'person_charged' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I was charged",
+          "start_char": 90,
+          "end_char": 103,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev5:1",
+        "response_sha256": "b07fea1b5cf88d64f5c9b0704e576fa9c3889629bad4ba5a9d2ae46cf7ab7ea2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:d71051a7968751f19bbf199002b282d0",
+      "source_id": "event:b92369f6ca435969a1a9636adb9658c1",
+      "target_id": "entity:7b4892ecdf0358dfa8b44e548b6f2d47",
+      "relation_family": "semantic_role",
+      "predicate_raw": "amount",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'amount' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "$199.99USD",
+          "start_char": 104,
+          "end_char": 114,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev5:2",
+        "response_sha256": "b07fea1b5cf88d64f5c9b0704e576fa9c3889629bad4ba5a9d2ae46cf7ab7ea2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:e200797c5cdf53d8840fe948e57e2a83",
+      "source_id": "event:a318d9c2a6f750d1a6ac14de0f567016",
+      "target_id": "entity:c331d8a732385e4bb52c78f82b93a7c2",
+      "relation_family": "semantic_role",
+      "predicate_raw": "requester",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'requester' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I contacted",
+          "start_char": 116,
+          "end_char": 127,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev6:1",
+        "response_sha256": "b07fea1b5cf88d64f5c9b0704e576fa9c3889629bad4ba5a9d2ae46cf7ab7ea2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:4258865af0dc51f1a5f006e67b39a5ce",
+      "source_id": "event:a318d9c2a6f750d1a6ac14de0f567016",
+      "target_id": "entity:c8be989396f15195b55ce75402688ec5",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "the company",
+          "start_char": 128,
+          "end_char": 139,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev6:2",
+        "response_sha256": "b07fea1b5cf88d64f5c9b0704e576fa9c3889629bad4ba5a9d2ae46cf7ab7ea2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:295816f4eb915b4f8110b12d8a4e981e",
+      "source_id": "event:a318d9c2a6f750d1a6ac14de0f567016",
+      "target_id": "entity:c331d8a732385e4bb52c78f82b93a7c2",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I contacted the company immediately to have my order canceled",
+          "start_char": 116,
+          "end_char": 177,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev6:speaker_ref",
+        "response_sha256": "b07fea1b5cf88d64f5c9b0704e576fa9c3889629bad4ba5a9d2ae46cf7ab7ea2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:7e56321e77f850bc99dd23c00af17abd",
+      "source_id": "event:0bbeb867ca165e5fb4958bc845e0107f",
+      "target_id": "entity:c8be989396f15195b55ce75402688ec5",
+      "relation_family": "semantic_role",
+      "predicate_raw": "requested_actor",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'requested_actor' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "to have my order canceled",
+          "start_char": 152,
+          "end_char": 177,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev7:1",
+        "response_sha256": "b07fea1b5cf88d64f5c9b0704e576fa9c3889629bad4ba5a9d2ae46cf7ab7ea2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:66982832b37152e990c189a7b635fde1",
+      "source_id": "event:f4bd4458f1fc5dad92cd1d47f03952ba",
+      "target_id": "entity:c8be989396f15195b55ce75402688ec5",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'speaker' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "was told",
+          "start_char": 182,
+          "end_char": 190,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev8:1",
+        "response_sha256": "b07fea1b5cf88d64f5c9b0704e576fa9c3889629bad4ba5a9d2ae46cf7ab7ea2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:50baecfd98d355f5bcd334d6c33af3d9",
+      "source_id": "event:f4bd4458f1fc5dad92cd1d47f03952ba",
+      "target_id": "entity:c331d8a732385e4bb52c78f82b93a7c2",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I contacted the company immediately",
+          "start_char": 116,
+          "end_char": 151,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev8:2",
+        "response_sha256": "b07fea1b5cf88d64f5c9b0704e576fa9c3889629bad4ba5a9d2ae46cf7ab7ea2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:fdccedfd90365b09b20c8e31dc6e29a3",
+      "source_id": "event:f4bd4458f1fc5dad92cd1d47f03952ba",
+      "target_id": "entity:c8be989396f15195b55ce75402688ec5",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I contacted the company immediately to have my order canceled and was told there was nothing I could do for this order",
+          "start_char": 116,
+          "end_char": 234,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev8:speaker_ref",
+        "response_sha256": "b07fea1b5cf88d64f5c9b0704e576fa9c3889629bad4ba5a9d2ae46cf7ab7ea2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:a8b967158cd059d2b2bd237c553a7885",
+      "source_id": "event:ef078a3537905ca19c7693962a673749",
+      "target_id": "entity:c331d8a732385e4bb52c78f82b93a7c2",
+      "relation_family": "semantic_role",
+      "predicate_raw": "person_described_as_unable_to_act",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'person_described_as_unable_to_act' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "nothing I could do",
+          "start_char": 201,
+          "end_char": 219,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev9:1",
+        "response_sha256": "b07fea1b5cf88d64f5c9b0704e576fa9c3889629bad4ba5a9d2ae46cf7ab7ea2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:7f30241613c654f582bc76ee9b70167c",
+      "source_id": "event:53aaed748ec65cb9a95684215603f45d",
+      "target_id": "entity:4fe52356eddd5a33b0f90b4d70a9053d",
+      "relation_family": "semantic_role",
+      "predicate_raw": "characterized_advertisement",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'characterized_advertisement' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "very misleading",
+          "start_char": 255,
+          "end_char": 270,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev11:1",
+        "response_sha256": "b07fea1b5cf88d64f5c9b0704e576fa9c3889629bad4ba5a9d2ae46cf7ab7ea2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:3df6791205fe58eb95462f1e38c87f4f",
+      "source_id": "event:3e677928cb9153f9b7ba7a4fbefd2800",
+      "target_id": "event:47c596fee8155aec8b24747eab39f266",
+      "relation_family": "interaction",
+      "predicate_raw": "communicates_price_proposition",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The advertisement communicates the proposition that the order price is $3.95USD.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "an ad advertising a price of $3.95USD for my order",
+          "start_char": 13,
+          "end_char": 63,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel1",
+        "response_sha256": "b07fea1b5cf88d64f5c9b0704e576fa9c3889629bad4ba5a9d2ae46cf7ab7ea2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:531d3587b45c5517add9d141f3dc5084",
+      "source_id": "event:34af9a1783225e95887b8e8a07b98116",
+      "target_id": "event:f87adc4481085b2eb1b2507fcac89bd7",
+      "relation_family": "temporal",
+      "predicate_raw": "precedes",
+      "canonical_predicate_id": null,
+      "temporal_kind": "precedence",
+      "description": "The narrator clicked the ad before placing the order, as supported by the narrated sequence of the order process.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "I clicked on an ad advertising a price of $3.95USD for my order. When I placed the order",
+          "start_char": 0,
+          "end_char": 88,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel3",
+        "response_sha256": "b07fea1b5cf88d64f5c9b0704e576fa9c3889629bad4ba5a9d2ae46cf7ab7ea2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:783d5d38775f57e3a6a7f4e6f9b04ec0",
+      "source_id": "event:f87adc4481085b2eb1b2507fcac89bd7",
+      "target_id": "event:b92369f6ca435969a1a9636adb9658c1",
+      "relation_family": "temporal",
+      "predicate_raw": "overlaps_with",
+      "canonical_predicate_id": null,
+      "temporal_kind": "overlap",
+      "description": "The charge occurred when the narrator placed the order.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "When I placed the order, I was charged $199.99USD",
+          "start_char": 65,
+          "end_char": 114,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel4",
+        "response_sha256": "b07fea1b5cf88d64f5c9b0704e576fa9c3889629bad4ba5a9d2ae46cf7ab7ea2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:e51dfba3e4a85603b6ec34a3bc0b7877",
+      "source_id": "event:b92369f6ca435969a1a9636adb9658c1",
+      "target_id": "event:a318d9c2a6f750d1a6ac14de0f567016",
+      "relation_family": "temporal",
+      "predicate_raw": "immediately_precedes",
+      "canonical_predicate_id": null,
+      "temporal_kind": "immediate_precedence",
+      "description": "The narrator contacted the company immediately after the charge/order event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I was charged $199.99USD. I contacted the company immediately",
+          "start_char": 90,
+          "end_char": 151,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel5",
+        "response_sha256": "b07fea1b5cf88d64f5c9b0704e576fa9c3889629bad4ba5a9d2ae46cf7ab7ea2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:608442756f115722899f033b89ed541a",
+      "source_id": "event:a318d9c2a6f750d1a6ac14de0f567016",
+      "target_id": "event:0bbeb867ca165e5fb4958bc845e0107f",
+      "relation_family": "interaction",
+      "predicate_raw": "requests",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The contact with the company conveyed the request to have the order canceled.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I contacted the company immediately to have my order canceled",
+          "start_char": 116,
+          "end_char": 177,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel6",
+        "response_sha256": "b07fea1b5cf88d64f5c9b0704e576fa9c3889629bad4ba5a9d2ae46cf7ab7ea2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:77d8adb6e8b25bb69716f869dfc35a44",
+      "source_id": "event:f4bd4458f1fc5dad92cd1d47f03952ba",
+      "target_id": "event:a318d9c2a6f750d1a6ac14de0f567016",
+      "relation_family": "interaction",
+      "predicate_raw": "responds_to",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The company's communication was a response following the narrator's contact.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I contacted the company immediately to have my order canceled and was told",
+          "start_char": 116,
+          "end_char": 190,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel7",
+        "response_sha256": "b07fea1b5cf88d64f5c9b0704e576fa9c3889629bad4ba5a9d2ae46cf7ab7ea2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:5192fcf2bba95eaeb6eb8b3330dbec4b",
+      "source_id": "event:f4bd4458f1fc5dad92cd1d47f03952ba",
+      "target_id": "event:ef078a3537905ca19c7693962a673749",
+      "relation_family": "interaction",
+      "predicate_raw": "communicates_content",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The company's response conveyed the proposition that nothing could be done for the order.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "was told there was nothing I could do for this order",
+          "start_char": 182,
+          "end_char": 234,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel8",
+        "response_sha256": "b07fea1b5cf88d64f5c9b0704e576fa9c3889629bad4ba5a9d2ae46cf7ab7ea2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:50a4f4f0788055fc8740ff78f0a31e90",
+      "source_id": "event:53aaed748ec65cb9a95684215603f45d",
+      "target_id": "entity:4fe52356eddd5a33b0f90b4d70a9053d",
+      "relation_family": "semantic_role",
+      "predicate_raw": "characterizes_as_misleading",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The narrator's misleading characterization concerns the advertisement.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "an ad advertising a price of $3.95USD",
+          "start_char": 13,
+          "end_char": 50,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "This is a scam and very misleading",
+          "start_char": 236,
+          "end_char": 270,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel10",
+        "response_sha256": "b07fea1b5cf88d64f5c9b0704e576fa9c3889629bad4ba5a9d2ae46cf7ab7ea2",
+        "response_attempt": 1
+      }
+    }
+  ],
+  "unresolved": [
+    {
+      "stage": "pass1",
+      "record_type": "Entity",
+      "reason": "ambiguous_quote",
+      "raw_record": {
+        "local_id": "ent4",
+        "entity_type": "order",
+        "name": "Narrator's order",
+        "description": "The order placed by the narrator and subsequently discussed in the cancellation request.",
+        "evidence": {
+          "quote": "my order"
+        }
+      },
+      "related_ids": [
+        "ent4"
+      ]
+    },
+    {
+      "stage": "pass1",
+      "record_type": "argument",
+      "reason": "unresolved_entity_reference",
+      "raw_record": {
+        "role": "price_for_order",
+        "entity_ref": "ent4",
+        "evidence": {
+          "quote": "a price of $3.95USD for my order"
+        }
+      },
+      "related_ids": [
+        "ev2",
+        "ent4"
+      ]
+    },
+    {
+      "stage": "pass1",
+      "record_type": "argument",
+      "reason": "unresolved_entity_reference",
+      "raw_record": {
+        "role": "order",
+        "entity_ref": "ent4",
+        "evidence": {
+          "quote": "the order"
+        }
+      },
+      "related_ids": [
+        "ev4",
+        "ent4"
+      ]
+    },
+    {
+      "stage": "pass1",
+      "record_type": "argument",
+      "reason": "unresolved_entity_reference",
+      "raw_record": {
+        "role": "associated_order",
+        "entity_ref": "ent4",
+        "evidence": {
+          "quote": "When I placed the order, I was charged"
+        }
+      },
+      "related_ids": [
+        "ev5",
+        "ent4"
+      ]
+    },
+    {
+      "stage": "pass1",
+      "record_type": "argument",
+      "reason": "unresolved_entity_reference",
+      "raw_record": {
+        "role": "order_concerned",
+        "entity_ref": "ent4",
+        "evidence": {
+          "quote": "my order canceled"
+        }
+      },
+      "related_ids": [
+        "ev6",
+        "ent4"
+      ]
+    },
+    {
+      "stage": "pass1",
+      "record_type": "argument",
+      "reason": "unresolved_entity_reference",
+      "raw_record": {
+        "role": "order",
+        "entity_ref": "ent4",
+        "evidence": {
+          "quote": "my order canceled"
+        }
+      },
+      "related_ids": [
+        "ev7",
+        "ent4"
+      ]
+    },
+    {
+      "stage": "pass1",
+      "record_type": "argument",
+      "reason": "unresolved_entity_reference",
+      "raw_record": {
+        "role": "order_concerned",
+        "entity_ref": "ent4",
+        "evidence": {
+          "quote": "for this order"
+        }
+      },
+      "related_ids": [
+        "ev8",
+        "ent4"
+      ]
+    },
+    {
+      "stage": "pass1",
+      "record_type": "argument",
+      "reason": "unresolved_entity_reference",
+      "raw_record": {
+        "role": "order",
+        "entity_ref": "ent4",
+        "evidence": {
+          "quote": "for this order"
+        }
+      },
+      "related_ids": [
+        "ev9",
+        "ent4"
+      ]
+    },
+    {
+      "stage": "pass1",
+      "record_type": "argument",
+      "reason": "unresolved_entity_reference",
+      "raw_record": {
+        "role": "characterized_incident",
+        "entity_ref": "ent4",
+        "evidence": {
+          "quote": "This is a scam"
+        }
+      },
+      "related_ids": [
+        "ev10",
+        "ent4"
+      ]
+    },
+    {
+      "stage": "pass2",
+      "record_type": "relation",
+      "reason": "relation_family_endpoint_classes",
+      "raw_record": {
+        "local_id": "rel2",
+        "source_ref": "ev3",
+        "target_ref": "ent3",
+        "predicate_raw": "clicks_on",
+        "relation_family": "interaction",
+        "description": "The narrator's click was directed at the ad.",
+        "certainty": "explicit",
+        "evidence": [
+          {
+            "quote": "I clicked on an ad"
+          }
+        ]
+      },
+      "related_ids": [
+        "ev3",
+        "ent3"
+      ]
+    },
+    {
+      "stage": "pass2",
+      "record_type": "relation",
+      "reason": "unknown_or_rejected_endpoint",
+      "raw_record": {
+        "local_id": "rel9",
+        "source_ref": "ev10",
+        "target_ref": "ent4",
+        "predicate_raw": "characterizes_as_scam",
+        "relation_family": "semantic_role",
+        "description": "The narrator's scam characterization concerns the order or incident.",
+        "certainty": "strongly_supported",
+        "evidence": [
+          {
+            "quote": "This is a scam"
+          }
+        ]
+      },
+      "related_ids": [
+        "ev10",
+        "ent4"
+      ]
+    }
+  ]
+}

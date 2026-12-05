@@ -1,0 +1,1366 @@
+{
+  "report_id": "266185",
+  "narrative_sha256": "d42c6768095e5ca0ffcd74c0771191e55acc69e3b2de00773cbfb91a3b4564c5",
+  "schema_version": "sskg_event_graph_v0.1",
+  "status": "partial",
+  "nodes": [
+    {
+      "node_id": "entity:829e1bccee84557db18564cb5af067e7",
+      "node_class": "Entity",
+      "local_id": "ent1",
+      "label": "Katie",
+      "description": "The caller who introduces herself as Katie.",
+      "entity_type_raw": "person",
+      "canonical_type_id": null,
+      "claimed_identity": "Katie",
+      "evidence": [
+        {
+          "quote": "Hello this is Katie",
+          "start_char": 11,
+          "end_char": 30,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent1",
+        "response_sha256": "7774acaf30630c877886463eee4469f6c02ad000edcea1822d2ab3767ad5e74d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:f958f2bc32c159ffbe0b37b702a1ce05",
+      "node_class": "Entity",
+      "local_id": "ent2",
+      "label": "health care enrollment center",
+      "description": "The organization the caller says she is calling from.",
+      "entity_type_raw": "organization",
+      "canonical_type_id": null,
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "I'm calling from the health care enrollment center",
+          "start_char": 35,
+          "end_char": 85,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent2",
+        "response_sha256": "7774acaf30630c877886463eee4469f6c02ad000edcea1822d2ab3767ad5e74d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:bef98a435e835c989fd6a08a88e1a64e",
+      "node_class": "Entity",
+      "local_id": "ent3",
+      "label": "call recipient",
+      "description": "The person addressed by the caller as “you.”",
+      "entity_type_raw": "person",
+      "canonical_type_id": null,
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "Are you looking for affordable insurance coverage",
+          "start_char": 365,
+          "end_char": 414,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent3",
+        "response_sha256": "7774acaf30630c877886463eee4469f6c02ad000edcea1822d2ab3767ad5e74d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:51ab5c5923f35df9b06ed5b59b029a9a",
+      "node_class": "Entity",
+      "local_id": "ent4",
+      "label": "insurance specialist",
+      "description": "The specialist whom the caller says she will transfer the recipient to.",
+      "entity_type_raw": "person",
+      "canonical_type_id": null,
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "an insurance specialist",
+          "start_char": 312,
+          "end_char": 335,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent4",
+        "response_sha256": "7774acaf30630c877886463eee4469f6c02ad000edcea1822d2ab3767ad5e74d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:a5df35db4d0d51a7bcb30047f3692d01",
+      "node_class": "Event",
+      "local_id": "ev1",
+      "label": "Robocall",
+      "description": "A phone call in which Katie addresses the recipient.",
+      "event_type_raw": "phone_call",
+      "canonical_type_id": null,
+      "event_kind": "occurrence",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": null,
+        "source_entity_id": null
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "Robo call-",
+          "start_char": 0,
+          "end_char": 10,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "I'm calling",
+          "start_char": 35,
+          "end_char": 46,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev1",
+        "response_sha256": "7774acaf30630c877886463eee4469f6c02ad000edcea1822d2ab3767ad5e74d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:76b946b7cc3a51219d5715a3a9a27c14",
+      "node_class": "Event",
+      "local_id": "ev2",
+      "label": "Caller introduces herself and states affiliation",
+      "description": "Katie says she is Katie and is calling from the health care enrollment center.",
+      "event_type_raw": "identity_and_affiliation_statement",
+      "canonical_type_id": null,
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:829e1bccee84557db18564cb5af067e7"
+      },
+      "polarity": "positive",
+      "speech_act": "self-introduction and affiliation claim",
+      "speaker_local_id": "ent1",
+      "speaker_id": "entity:829e1bccee84557db18564cb5af067e7",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "Hello this is Katie and I'm calling from the health care enrollment center",
+          "start_char": 11,
+          "end_char": 85,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev2",
+        "response_sha256": "7774acaf30630c877886463eee4469f6c02ad000edcea1822d2ab3767ad5e74d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:a22cbf13f157566bb024eecab396ba20",
+      "node_class": "Event",
+      "local_id": "ev3",
+      "label": "Caller says the call concerns an insurance inquiry",
+      "description": "Katie says the call is in regard to the recipient's inquiry for health insurance.",
+      "event_type_raw": "purpose_statement",
+      "canonical_type_id": null,
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:829e1bccee84557db18564cb5af067e7"
+      },
+      "polarity": "positive",
+      "speech_act": "statement",
+      "speaker_local_id": "ent1",
+      "speaker_id": "entity:829e1bccee84557db18564cb5af067e7",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "in regards to your inquiry for health insurance",
+          "start_char": 86,
+          "end_char": 133,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev3",
+        "response_sha256": "7774acaf30630c877886463eee4469f6c02ad000edcea1822d2ab3767ad5e74d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:0a96fa23e5f65982a5aca4a623ddcd28",
+      "node_class": "Event",
+      "local_id": "ev4",
+      "label": "Recipient's health insurance inquiry",
+      "description": "An inquiry for health insurance attributed to the recipient by Katie; the narrative does not independently establish that it occurred.",
+      "event_type_raw": "inquiry",
+      "canonical_type_id": null,
+      "event_kind": "occurrence",
+      "realization_status": "unknown",
+      "modality": "unknown",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:829e1bccee84557db18564cb5af067e7"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "your inquiry for health insurance",
+          "start_char": 100,
+          "end_char": 133,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev4",
+        "response_sha256": "7774acaf30630c877886463eee4469f6c02ad000edcea1822d2ab3767ad5e74d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:c94e5ec301fa53b29f12aabcdc6a9379",
+      "node_class": "Event",
+      "local_id": "ev5",
+      "label": "Caller mentions confusion about health-care changes",
+      "description": "Katie says there has been a lot of confusion associated with changes happening with health care.",
+      "event_type_raw": "confusion_claim",
+      "canonical_type_id": null,
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:829e1bccee84557db18564cb5af067e7"
+      },
+      "polarity": "positive",
+      "speech_act": "claim",
+      "speaker_local_id": "ent1",
+      "speaker_id": "entity:829e1bccee84557db18564cb5af067e7",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "we know there been a lot of confusion with all the changes happening with health care",
+          "start_char": 134,
+          "end_char": 219,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev5",
+        "response_sha256": "7774acaf30630c877886463eee4469f6c02ad000edcea1822d2ab3767ad5e74d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:ee9c5f66f9f35eb4a6b27e593b5d631f",
+      "node_class": "Event",
+      "local_id": "ev6",
+      "label": "Caller says they are there to help",
+      "description": "Katie states that she and the represented organization are there to help.",
+      "event_type_raw": "offer_of_assistance",
+      "canonical_type_id": null,
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:829e1bccee84557db18564cb5af067e7"
+      },
+      "polarity": "positive",
+      "speech_act": "offer",
+      "speaker_local_id": "ent1",
+      "speaker_id": "entity:829e1bccee84557db18564cb5af067e7",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "we are here to help",
+          "start_char": 224,
+          "end_char": 243,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev6",
+        "response_sha256": "7774acaf30630c877886463eee4469f6c02ad000edcea1822d2ab3767ad5e74d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:41f644b177ee561c8e7a34bc2aa9462c",
+      "node_class": "Event",
+      "local_id": "ev7",
+      "label": "Caller says she will ask questions and then transfer the recipient",
+      "description": "Katie says she has a few quick questions and will get the recipient over to an insurance specialist afterward.",
+      "event_type_raw": "commitment_statement",
+      "canonical_type_id": null,
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:829e1bccee84557db18564cb5af067e7"
+      },
+      "polarity": "positive",
+      "speech_act": "promise",
+      "speaker_local_id": "ent1",
+      "speaker_id": "entity:829e1bccee84557db18564cb5af067e7",
+      "temporal_mentions": [],
+      "duration_text": "a few quick questions",
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "I just have a few quick questions then I will get you right over to an insurance specialist",
+          "start_char": 244,
+          "end_char": 335,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev7",
+        "response_sha256": "7774acaf30630c877886463eee4469f6c02ad000edcea1822d2ab3767ad5e74d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:cc0658c6c1dc51f5ae2230a28915029f",
+      "node_class": "Event",
+      "local_id": "ev8",
+      "label": "Caller asks whether the recipient seeks affordable coverage",
+      "description": "Katie asks the recipient whether they are looking for affordable insurance coverage.",
+      "event_type_raw": "question",
+      "canonical_type_id": null,
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:829e1bccee84557db18564cb5af067e7"
+      },
+      "polarity": "positive",
+      "speech_act": "question",
+      "speaker_local_id": "ent1",
+      "speaker_id": "entity:829e1bccee84557db18564cb5af067e7",
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "Are you looking for affordable insurance coverage",
+          "start_char": 365,
+          "end_char": 414,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev8",
+        "response_sha256": "7774acaf30630c877886463eee4469f6c02ad000edcea1822d2ab3767ad5e74d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:5968d5fecaee5da2a2e9937d2f7fde6a",
+      "node_class": "Event",
+      "local_id": "ev9",
+      "label": "Recipient's possible interest in affordable coverage",
+      "description": "The state of the recipient looking for affordable insurance coverage is queried, not asserted as fact.",
+      "event_type_raw": "coverage_interest",
+      "canonical_type_id": null,
+      "event_kind": "proposition",
+      "realization_status": "unknown",
+      "modality": "unknown",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "uncertain",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:829e1bccee84557db18564cb5af067e7"
+      },
+      "polarity": "uncertain",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "Are you looking for affordable insurance coverage",
+          "start_char": 365,
+          "end_char": 414,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev9",
+        "response_sha256": "7774acaf30630c877886463eee4469f6c02ad000edcea1822d2ab3767ad5e74d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:349f734c0c7d5f9dac07bbca5f137d1d",
+      "node_class": "Event",
+      "local_id": "ev10",
+      "label": "Planned questions for the recipient",
+      "description": "The questioning Katie says she will do before transferring the recipient; the question about affordable coverage is presented as the first one.",
+      "event_type_raw": "questioning",
+      "canonical_type_id": null,
+      "event_kind": "occurrence",
+      "realization_status": "unknown",
+      "modality": "intended",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:829e1bccee84557db18564cb5af067e7"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": "a few quick questions",
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "I just have a few quick questions",
+          "start_char": 244,
+          "end_char": 277,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "let’s start with an easy one",
+          "start_char": 336,
+          "end_char": 364,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev10",
+        "response_sha256": "7774acaf30630c877886463eee4469f6c02ad000edcea1822d2ab3767ad5e74d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:f6b61621798b5a66a22a97d2addfd9a4",
+      "node_class": "Event",
+      "local_id": "ev11",
+      "label": "Promised transfer to an insurance specialist",
+      "description": "Katie says she will get the recipient over to an insurance specialist after asking questions; the transfer is not reported as completed.",
+      "event_type_raw": "transfer",
+      "canonical_type_id": null,
+      "event_kind": "occurrence",
+      "realization_status": "not_performed",
+      "modality": "promised",
+      "assertion": {
+        "source_kind": "quoted_actor",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:829e1bccee84557db18564cb5af067e7"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "then I will get you right over to an insurance specialist",
+          "start_char": 278,
+          "end_char": 335,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev11",
+        "response_sha256": "7774acaf30630c877886463eee4469f6c02ad000edcea1822d2ab3767ad5e74d",
+        "response_attempt": 1
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "edge:8a9b1f4f497057ddb71525d1f7e9f6b1",
+      "source_id": "event:a5df35db4d0d51a7bcb30047f3692d01",
+      "target_id": "entity:829e1bccee84557db18564cb5af067e7",
+      "relation_family": "semantic_role",
+      "predicate_raw": "caller",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'caller' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "this is Katie and I'm calling",
+          "start_char": 17,
+          "end_char": 46,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev1:1",
+        "response_sha256": "7774acaf30630c877886463eee4469f6c02ad000edcea1822d2ab3767ad5e74d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:2d2d93a1c5795aa28684f97147b15277",
+      "source_id": "event:a5df35db4d0d51a7bcb30047f3692d01",
+      "target_id": "entity:bef98a435e835c989fd6a08a88e1a64e",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "your inquiry",
+          "start_char": 100,
+          "end_char": 112,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev1:2",
+        "response_sha256": "7774acaf30630c877886463eee4469f6c02ad000edcea1822d2ab3767ad5e74d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:38570d4a70815eeea901ce66a9a09d7d",
+      "source_id": "event:76b946b7cc3a51219d5715a3a9a27c14",
+      "target_id": "entity:f958f2bc32c159ffbe0b37b702a1ce05",
+      "relation_family": "semantic_role",
+      "predicate_raw": "claimed_affiliation",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'claimed_affiliation' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I'm calling from the health care enrollment center",
+          "start_char": 35,
+          "end_char": 85,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev2:1",
+        "response_sha256": "7774acaf30630c877886463eee4469f6c02ad000edcea1822d2ab3767ad5e74d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:a5af0a0d4f24597d9957300d7d8687e1",
+      "source_id": "event:76b946b7cc3a51219d5715a3a9a27c14",
+      "target_id": "entity:bef98a435e835c989fd6a08a88e1a64e",
+      "relation_family": "semantic_role",
+      "predicate_raw": "addressee",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'addressee' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Hello",
+          "start_char": 11,
+          "end_char": 16,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev2:2",
+        "response_sha256": "7774acaf30630c877886463eee4469f6c02ad000edcea1822d2ab3767ad5e74d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:574355b2318c5f8ba7bb462abff53dd9",
+      "source_id": "event:76b946b7cc3a51219d5715a3a9a27c14",
+      "target_id": "entity:829e1bccee84557db18564cb5af067e7",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Hello this is Katie and I'm calling from the health care enrollment center",
+          "start_char": 11,
+          "end_char": 85,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev2:speaker_ref",
+        "response_sha256": "7774acaf30630c877886463eee4469f6c02ad000edcea1822d2ab3767ad5e74d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:2101807def0851d68c17c5bb87ab9a84",
+      "source_id": "event:a22cbf13f157566bb024eecab396ba20",
+      "target_id": "entity:bef98a435e835c989fd6a08a88e1a64e",
+      "relation_family": "semantic_role",
+      "predicate_raw": "inquiry_subject",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'inquiry_subject' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "your inquiry for health insurance",
+          "start_char": 100,
+          "end_char": 133,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev3:1",
+        "response_sha256": "7774acaf30630c877886463eee4469f6c02ad000edcea1822d2ab3767ad5e74d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:81ca2e06dc3e5443b2040f6839f69d27",
+      "source_id": "event:a22cbf13f157566bb024eecab396ba20",
+      "target_id": "entity:829e1bccee84557db18564cb5af067e7",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "in regards to your inquiry for health insurance",
+          "start_char": 86,
+          "end_char": 133,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev3:speaker_ref",
+        "response_sha256": "7774acaf30630c877886463eee4469f6c02ad000edcea1822d2ab3767ad5e74d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:ab0a9dbb596c52e592a51d905360a4f6",
+      "source_id": "event:0a96fa23e5f65982a5aca4a623ddcd28",
+      "target_id": "entity:bef98a435e835c989fd6a08a88e1a64e",
+      "relation_family": "semantic_role",
+      "predicate_raw": "inquirer",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'inquirer' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "your inquiry",
+          "start_char": 100,
+          "end_char": 112,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev4:1",
+        "response_sha256": "7774acaf30630c877886463eee4469f6c02ad000edcea1822d2ab3767ad5e74d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:05f0e3cc425551dc802fdc71f4c9a3a6",
+      "source_id": "event:c94e5ec301fa53b29f12aabcdc6a9379",
+      "target_id": "entity:bef98a435e835c989fd6a08a88e1a64e",
+      "relation_family": "semantic_role",
+      "predicate_raw": "topic",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'topic' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "we know there been a lot of confusion",
+          "start_char": 134,
+          "end_char": 171,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev5:1",
+        "response_sha256": "7774acaf30630c877886463eee4469f6c02ad000edcea1822d2ab3767ad5e74d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:346dffe941d557b4a69d769072bf91b0",
+      "source_id": "event:c94e5ec301fa53b29f12aabcdc6a9379",
+      "target_id": "entity:829e1bccee84557db18564cb5af067e7",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "we know there been a lot of confusion with all the changes happening with health care",
+          "start_char": 134,
+          "end_char": 219,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev5:speaker_ref",
+        "response_sha256": "7774acaf30630c877886463eee4469f6c02ad000edcea1822d2ab3767ad5e74d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:cbb8920cc7465e32ab17f61cd9b91097",
+      "source_id": "event:ee9c5f66f9f35eb4a6b27e593b5d631f",
+      "target_id": "entity:bef98a435e835c989fd6a08a88e1a64e",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "we are here to help",
+          "start_char": 224,
+          "end_char": 243,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev6:1",
+        "response_sha256": "7774acaf30630c877886463eee4469f6c02ad000edcea1822d2ab3767ad5e74d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:61559d761d4e5da0b2899ed10b18d706",
+      "source_id": "event:ee9c5f66f9f35eb4a6b27e593b5d631f",
+      "target_id": "entity:829e1bccee84557db18564cb5af067e7",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "we are here to help",
+          "start_char": 224,
+          "end_char": 243,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev6:speaker_ref",
+        "response_sha256": "7774acaf30630c877886463eee4469f6c02ad000edcea1822d2ab3767ad5e74d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:8c615d255ad7584ea3a25f8d0321582f",
+      "source_id": "event:41f644b177ee561c8e7a34bc2aa9462c",
+      "target_id": "entity:bef98a435e835c989fd6a08a88e1a64e",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "get you right over",
+          "start_char": 290,
+          "end_char": 308,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev7:1",
+        "response_sha256": "7774acaf30630c877886463eee4469f6c02ad000edcea1822d2ab3767ad5e74d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:b009d8b7163e51d0ab8ed276a1e58234",
+      "source_id": "event:41f644b177ee561c8e7a34bc2aa9462c",
+      "target_id": "entity:51ab5c5923f35df9b06ed5b59b029a9a",
+      "relation_family": "semantic_role",
+      "predicate_raw": "intended_destination",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'intended_destination' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "to an insurance specialist",
+          "start_char": 309,
+          "end_char": 335,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev7:2",
+        "response_sha256": "7774acaf30630c877886463eee4469f6c02ad000edcea1822d2ab3767ad5e74d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:fd7d5d4db42354ee81eb6e2ce32264eb",
+      "source_id": "event:41f644b177ee561c8e7a34bc2aa9462c",
+      "target_id": "entity:829e1bccee84557db18564cb5af067e7",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I just have a few quick questions then I will get you right over to an insurance specialist",
+          "start_char": 244,
+          "end_char": 335,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev7:speaker_ref",
+        "response_sha256": "7774acaf30630c877886463eee4469f6c02ad000edcea1822d2ab3767ad5e74d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:9e495300d6085f11bc23a6eae0611248",
+      "source_id": "event:cc0658c6c1dc51f5ae2230a28915029f",
+      "target_id": "entity:bef98a435e835c989fd6a08a88e1a64e",
+      "relation_family": "semantic_role",
+      "predicate_raw": "addressee",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'addressee' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Are you looking",
+          "start_char": 365,
+          "end_char": 380,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev8:1",
+        "response_sha256": "7774acaf30630c877886463eee4469f6c02ad000edcea1822d2ab3767ad5e74d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:5234a4ebe5ed5a3f85028fe9245078de",
+      "source_id": "event:cc0658c6c1dc51f5ae2230a28915029f",
+      "target_id": "entity:829e1bccee84557db18564cb5af067e7",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Are you looking for affordable insurance coverage",
+          "start_char": 365,
+          "end_char": 414,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev8:speaker_ref",
+        "response_sha256": "7774acaf30630c877886463eee4469f6c02ad000edcea1822d2ab3767ad5e74d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:aeb05ba3b47654ce963ee3d2dd11b3d0",
+      "source_id": "event:5968d5fecaee5da2a2e9937d2f7fde6a",
+      "target_id": "entity:bef98a435e835c989fd6a08a88e1a64e",
+      "relation_family": "semantic_role",
+      "predicate_raw": "person_queried_about",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'person_queried_about' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Are you looking",
+          "start_char": 365,
+          "end_char": 380,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev9:1",
+        "response_sha256": "7774acaf30630c877886463eee4469f6c02ad000edcea1822d2ab3767ad5e74d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:8f990b3aa48c53898c1a89533a396796",
+      "source_id": "event:349f734c0c7d5f9dac07bbca5f137d1d",
+      "target_id": "entity:829e1bccee84557db18564cb5af067e7",
+      "relation_family": "semantic_role",
+      "predicate_raw": "questioner",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'questioner' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I just have a few quick questions",
+          "start_char": 244,
+          "end_char": 277,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev10:1",
+        "response_sha256": "7774acaf30630c877886463eee4469f6c02ad000edcea1822d2ab3767ad5e74d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:8737367031e956c58afeddd26f3dea8d",
+      "source_id": "event:f6b61621798b5a66a22a97d2addfd9a4",
+      "target_id": "entity:829e1bccee84557db18564cb5af067e7",
+      "relation_family": "semantic_role",
+      "predicate_raw": "transferrer",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'transferrer' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I will get you right over",
+          "start_char": 283,
+          "end_char": 308,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev11:1",
+        "response_sha256": "7774acaf30630c877886463eee4469f6c02ad000edcea1822d2ab3767ad5e74d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:e598124d25bc5bacbd7d8cc3957ef339",
+      "source_id": "event:f6b61621798b5a66a22a97d2addfd9a4",
+      "target_id": "entity:bef98a435e835c989fd6a08a88e1a64e",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "get you right over",
+          "start_char": 290,
+          "end_char": 308,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev11:2",
+        "response_sha256": "7774acaf30630c877886463eee4469f6c02ad000edcea1822d2ab3767ad5e74d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:a172f6d287a8558780d600059fe8f006",
+      "source_id": "event:f6b61621798b5a66a22a97d2addfd9a4",
+      "target_id": "entity:51ab5c5923f35df9b06ed5b59b029a9a",
+      "relation_family": "semantic_role",
+      "predicate_raw": "destination",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'destination' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "to an insurance specialist",
+          "start_char": 309,
+          "end_char": 335,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ev11:3",
+        "response_sha256": "7774acaf30630c877886463eee4469f6c02ad000edcea1822d2ab3767ad5e74d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:30c6fe75b7645e50a2650d2bb96d2cce",
+      "source_id": "event:76b946b7cc3a51219d5715a3a9a27c14",
+      "target_id": "event:a5df35db4d0d51a7bcb30047f3692d01",
+      "relation_family": "interaction",
+      "predicate_raw": "occurs within",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Katie's introduction and affiliation statement occurs during the call.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "Robo call- Hello this is Katie",
+          "start_char": 0,
+          "end_char": 30,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "I'm calling from the health care enrollment center",
+          "start_char": 35,
+          "end_char": 85,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel1",
+        "response_sha256": "7774acaf30630c877886463eee4469f6c02ad000edcea1822d2ab3767ad5e74d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:bdfaf595069658fcaf724a897f4cc158",
+      "source_id": "event:c94e5ec301fa53b29f12aabcdc6a9379",
+      "target_id": "event:ee9c5f66f9f35eb4a6b27e593b5d631f",
+      "relation_family": "temporal",
+      "predicate_raw": "followed by",
+      "canonical_predicate_id": null,
+      "temporal_kind": "precedence",
+      "description": "In the caller's turn, the mention of confusion is followed by her statement that they are there to help.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "there been a lot of confusion with all the changes happening with health care and we are here to help",
+          "start_char": 142,
+          "end_char": 243,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel3",
+        "response_sha256": "7774acaf30630c877886463eee4469f6c02ad000edcea1822d2ab3767ad5e74d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:49ef4a37ff4c5753b65b890963e66542",
+      "source_id": "event:41f644b177ee561c8e7a34bc2aa9462c",
+      "target_id": "event:349f734c0c7d5f9dac07bbca5f137d1d",
+      "relation_family": "interaction",
+      "predicate_raw": "announces planned questioning",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The caller's commitment statement presents the questions as an upcoming step.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I just have a few quick questions",
+          "start_char": 244,
+          "end_char": 277,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel4",
+        "response_sha256": "7774acaf30630c877886463eee4469f6c02ad000edcea1822d2ab3767ad5e74d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:a3f68a8e3db659d399e0d9672dbbe4fa",
+      "source_id": "event:41f644b177ee561c8e7a34bc2aa9462c",
+      "target_id": "event:f6b61621798b5a66a22a97d2addfd9a4",
+      "relation_family": "interaction",
+      "predicate_raw": "promises",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The caller's commitment statement promises a transfer to an insurance specialist.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "then I will get you right over to an insurance specialist",
+          "start_char": 278,
+          "end_char": 335,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel5",
+        "response_sha256": "7774acaf30630c877886463eee4469f6c02ad000edcea1822d2ab3767ad5e74d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:e79e0c22f3c252a893fdfc44ec9e9deb",
+      "source_id": "event:349f734c0c7d5f9dac07bbca5f137d1d",
+      "target_id": "event:f6b61621798b5a66a22a97d2addfd9a4",
+      "relation_family": "temporal",
+      "predicate_raw": "is to precede",
+      "canonical_predicate_id": null,
+      "temporal_kind": "precedence",
+      "description": "The promised questioning is to occur before the promised transfer.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I just have a few quick questions then I will get you right over",
+          "start_char": 244,
+          "end_char": 308,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel6",
+        "response_sha256": "7774acaf30630c877886463eee4469f6c02ad000edcea1822d2ab3767ad5e74d",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:d55f3cfbfe9d52c3b207cecc9cf11b6a",
+      "source_id": "event:cc0658c6c1dc51f5ae2230a28915029f",
+      "target_id": "event:5968d5fecaee5da2a2e9937d2f7fde6a",
+      "relation_family": "interaction",
+      "predicate_raw": "asks about",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The question asks about the proposition that the recipient is looking for affordable insurance coverage.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Are you looking for affordable insurance coverage",
+          "start_char": 365,
+          "end_char": 414,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel7",
+        "response_sha256": "7774acaf30630c877886463eee4469f6c02ad000edcea1822d2ab3767ad5e74d",
+        "response_attempt": 1
+      }
+    }
+  ],
+  "unresolved": [
+    {
+      "stage": "pass1",
+      "record_type": "argument",
+      "reason": "ambiguous_quote",
+      "raw_record": {
+        "role": "person_questioned",
+        "entity_ref": "ent3",
+        "evidence": {
+          "quote": "you"
+        }
+      },
+      "related_ids": [
+        "ev10",
+        "ent3"
+      ]
+    },
+    {
+      "stage": "pass2",
+      "record_type": "relation",
+      "reason": "relation_family_endpoint_classes",
+      "raw_record": {
+        "local_id": "rel2",
+        "source_ref": "ev3",
+        "target_ref": "ev4",
+        "predicate_raw": "refers to",
+        "relation_family": "semantic_role",
+        "description": "The purpose statement refers to the recipient's purported health insurance inquiry.",
+        "certainty": "explicit",
+        "evidence": [
+          {
+            "quote": "in regards to your inquiry for health insurance"
+          }
+        ]
+      },
+      "related_ids": [
+        "ev3",
+        "ev4"
+      ]
+    },
+    {
+      "stage": "pass2",
+      "record_type": "relation",
+      "reason": "relation_family_endpoint_classes",
+      "raw_record": {
+        "local_id": "rel8",
+        "source_ref": "ev8",
+        "target_ref": "ev10",
+        "predicate_raw": "is an instance of",
+        "relation_family": "semantic_role",
+        "description": "The question about affordable coverage is the easy first question in the announced questioning.",
+        "certainty": "strongly_supported",
+        "evidence": [
+          {
+            "quote": "let’s start with an easy one Are you looking for affordable insurance coverage"
+          },
+          {
+            "quote": "I just have a few quick questions"
+          }
+        ]
+      },
+      "related_ids": [
+        "ev8",
+        "ev10"
+      ]
+    }
+  ]
+}

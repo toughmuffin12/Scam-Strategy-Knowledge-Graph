@@ -1,0 +1,1010 @@
+{
+  "report_id": "239016",
+  "narrative_sha256": "4a3ffd9112273b9f946a49a55358482999ddcc86e9f2c7d6d3fa9abe420a3339",
+  "schema_version": "sskg_event_graph_v0.1",
+  "status": "partial",
+  "nodes": [
+    {
+      "node_id": "entity:7bed7bc043935cbd9ceebd76d9b373c8",
+      "node_class": "Entity",
+      "local_id": "ent1",
+      "label": "Narrator",
+      "description": "The person who receives the calls and reports the incident.",
+      "entity_type_raw": "person",
+      "canonical_type_id": null,
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "I have repeatedly received phone calls on my landline",
+          "start_char": 0,
+          "end_char": 53,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent1",
+        "response_sha256": "c374390009f5beec03f6a6f63f8da67f0c428254f2b85ba6520f78f80dc06dc2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:eb5848aabdeb573a8ebe3229cef68832",
+      "node_class": "Entity",
+      "local_id": "ent2",
+      "label": "Caller using caller ID “Apple Inc.”",
+      "description": "The caller reported as repeatedly calling the narrator; the displayed caller ID is not established as the caller's actual identity.",
+      "entity_type_raw": "unknown caller",
+      "canonical_type_id": null,
+      "claimed_identity": "Apple Inc.",
+      "evidence": [
+        {
+          "quote": "from a caller using the ID \"Apple Inc.\"",
+          "start_char": 54,
+          "end_char": 93,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent2",
+        "response_sha256": "c374390009f5beec03f6a6f63f8da67f0c428254f2b85ba6520f78f80dc06dc2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "entity:1ed4a45884195f66afb5d4788df59b2e",
+      "node_class": "Entity",
+      "local_id": "ent3",
+      "label": "Narrator's landline",
+      "description": "The landline on which the narrator receives the calls.",
+      "entity_type_raw": "telephone",
+      "canonical_type_id": null,
+      "claimed_identity": null,
+      "evidence": [
+        {
+          "quote": "on my landline",
+          "start_char": 39,
+          "end_char": 53,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "ent3",
+        "response_sha256": "c374390009f5beec03f6a6f63f8da67f0c428254f2b85ba6520f78f80dc06dc2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:2005ed64a1ee5293b238dea3efc2d9ec",
+      "node_class": "Event",
+      "local_id": "evt1",
+      "label": "Recurring calls to the narrator",
+      "description": "A recurring pattern in which the caller calls the narrator several times over the course of a day.",
+      "event_type_raw": "recurring_phone_calls",
+      "canonical_type_id": null,
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:7bed7bc043935cbd9ceebd76d9b373c8"
+      },
+      "polarity": "positive",
+      "speech_act": "phone call",
+      "speaker_local_id": "ent2",
+      "speaker_id": "entity:eb5848aabdeb573a8ebe3229cef68832",
+      "temporal_mentions": [],
+      "duration_text": "over the course of a day",
+      "frequency_text": "repeatedly; several times over the course of a day",
+      "evidence": [
+        {
+          "quote": "I have repeatedly received phone calls on my landline from a caller using the ID \"Apple Inc.\"",
+          "start_char": 0,
+          "end_char": 93,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "Whenever they do call me, they always call me several times over the course of a day.",
+          "start_char": 399,
+          "end_char": 484,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt1",
+        "response_sha256": "c374390009f5beec03f6a6f63f8da67f0c428254f2b85ba6520f78f80dc06dc2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:629552acd5d55cf598d3d10c58e07212",
+      "node_class": "Event",
+      "local_id": "evt2",
+      "label": "Narrator understands caller is known for scam calls",
+      "description": "The narrator's understanding that this caller is known for scam phone calls; this is not independently established as fact.",
+      "event_type_raw": "belief_about_reputation",
+      "canonical_type_id": null,
+      "event_kind": "proposition",
+      "realization_status": "unknown",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "believed",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:7bed7bc043935cbd9ceebd76d9b373c8"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "I understand that this is a caller known for scam phone calls.",
+          "start_char": 95,
+          "end_char": 157,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt2",
+        "response_sha256": "c374390009f5beec03f6a6f63f8da67f0c428254f2b85ba6520f78f80dc06dc2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:84ca7f8d3f7857ad982256c5dfa792c7",
+      "node_class": "Event",
+      "local_id": "evt3",
+      "label": "Calls on two recalled occasions",
+      "description": "On two occasions recalled by the narrator, the caller made several calls in one day.",
+      "event_type_raw": "past_call_episodes",
+      "canonical_type_id": null,
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "reported",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:7bed7bc043935cbd9ceebd76d9b373c8"
+      },
+      "polarity": "positive",
+      "speech_act": "phone calls",
+      "speaker_local_id": "ent2",
+      "speaker_id": "entity:eb5848aabdeb573a8ebe3229cef68832",
+      "temporal_mentions": [
+        {
+          "quote": "On two occasions that I recall",
+          "start_char": 159,
+          "end_char": 189,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "duration_text": "in one day",
+      "frequency_text": "On two occasions; several calls in one day on each recalled occasion",
+      "evidence": [
+        {
+          "quote": "On two occasions that I recall, I have received several calls in one day from this caller.",
+          "start_char": 159,
+          "end_char": 249,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt3",
+        "response_sha256": "c374390009f5beec03f6a6f63f8da67f0c428254f2b85ba6520f78f80dc06dc2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:e6993c377a33567e98f1524e529bfdec",
+      "node_class": "Event",
+      "local_id": "evt4",
+      "label": "At least eight calls today",
+      "description": "The caller called the narrator at least eight times today.",
+      "event_type_raw": "phone_calls",
+      "canonical_type_id": null,
+      "event_kind": "communication",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:7bed7bc043935cbd9ceebd76d9b373c8"
+      },
+      "polarity": "positive",
+      "speech_act": "phone calls",
+      "speaker_local_id": "ent2",
+      "speaker_id": "entity:eb5848aabdeb573a8ebe3229cef68832",
+      "temporal_mentions": [
+        {
+          "quote": "Today",
+          "start_char": 251,
+          "end_char": 256,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "duration_text": null,
+      "frequency_text": "at least eight times",
+      "evidence": [
+        {
+          "quote": "Today, they have called me at least eight times",
+          "start_char": 251,
+          "end_char": 298,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt4",
+        "response_sha256": "c374390009f5beec03f6a6f63f8da67f0c428254f2b85ba6520f78f80dc06dc2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:be1ce5c2dd5452ed8248dedeba61f21d",
+      "node_class": "Event",
+      "local_id": "evt5",
+      "label": "Caller hung up",
+      "description": "The caller hung up after or during today's calls, as described by the narrator.",
+      "event_type_raw": "call_termination",
+      "canonical_type_id": null,
+      "event_kind": "occurrence",
+      "realization_status": "performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:7bed7bc043935cbd9ceebd76d9b373c8"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [
+        {
+          "quote": "Today",
+          "start_char": 251,
+          "end_char": 256,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "Today, they have called me at least eight times and have hung up",
+          "start_char": 251,
+          "end_char": 315,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt5",
+        "response_sha256": "c374390009f5beec03f6a6f63f8da67f0c428254f2b85ba6520f78f80dc06dc2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:02985741b93c5ed4a69e994e4161b848",
+      "node_class": "Event",
+      "local_id": "evt6",
+      "label": "No message left",
+      "description": "No message was left in connection with the caller's calls.",
+      "event_type_raw": "message_leaving",
+      "canonical_type_id": null,
+      "event_kind": "occurrence",
+      "realization_status": "not_performed",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:7bed7bc043935cbd9ceebd76d9b373c8"
+      },
+      "polarity": "negative",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [
+        {
+          "quote": "Today",
+          "start_char": 251,
+          "end_char": 256,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "have hung up without leaving a message",
+          "start_char": 303,
+          "end_char": 341,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt6",
+        "response_sha256": "c374390009f5beec03f6a6f63f8da67f0c428254f2b85ba6520f78f80dc06dc2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "node_id": "event:10c3e0d52c8a5e71b88438704a5cf51a",
+      "node_class": "Event",
+      "local_id": "evt7",
+      "label": "Narrator finds the calls invasive and frustrating",
+      "description": "The narrator describes dealing with the calls as extremely invasive and frustrating.",
+      "event_type_raw": "emotional_and_evaluative_state",
+      "canonical_type_id": null,
+      "event_kind": "state",
+      "realization_status": "unknown",
+      "modality": "actual",
+      "assertion": {
+        "source_kind": "narrator",
+        "epistemic_status": "asserted",
+        "source_entity_local_id": "ent1",
+        "source_entity_id": "entity:7bed7bc043935cbd9ceebd76d9b373c8"
+      },
+      "polarity": "positive",
+      "speech_act": null,
+      "speaker_local_id": null,
+      "speaker_id": null,
+      "temporal_mentions": [],
+      "duration_text": null,
+      "frequency_text": null,
+      "evidence": [
+        {
+          "quote": "It's extremely invasive and frustrating to deal with.",
+          "start_char": 344,
+          "end_char": 397,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt7",
+        "response_sha256": "c374390009f5beec03f6a6f63f8da67f0c428254f2b85ba6520f78f80dc06dc2",
+        "response_attempt": 1
+      }
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "edge:a3b7e41723d757729b80c55dfca47da9",
+      "source_id": "event:2005ed64a1ee5293b238dea3efc2d9ec",
+      "target_id": "entity:eb5848aabdeb573a8ebe3229cef68832",
+      "relation_family": "semantic_role",
+      "predicate_raw": "caller",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'caller' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "from a caller using the ID \"Apple Inc.\"",
+          "start_char": 54,
+          "end_char": 93,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt1:1",
+        "response_sha256": "c374390009f5beec03f6a6f63f8da67f0c428254f2b85ba6520f78f80dc06dc2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:5b18e4cafb1150399c4bb5526ca219ac",
+      "source_id": "event:2005ed64a1ee5293b238dea3efc2d9ec",
+      "target_id": "entity:7bed7bc043935cbd9ceebd76d9b373c8",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I have repeatedly received phone calls",
+          "start_char": 0,
+          "end_char": 38,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt1:2",
+        "response_sha256": "c374390009f5beec03f6a6f63f8da67f0c428254f2b85ba6520f78f80dc06dc2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:1fbfffb2c2925edf805d1ecf08a7979b",
+      "source_id": "event:2005ed64a1ee5293b238dea3efc2d9ec",
+      "target_id": "entity:1ed4a45884195f66afb5d4788df59b2e",
+      "relation_family": "semantic_role",
+      "predicate_raw": "device",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'device' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "on my landline",
+          "start_char": 39,
+          "end_char": 53,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt1:3",
+        "response_sha256": "c374390009f5beec03f6a6f63f8da67f0c428254f2b85ba6520f78f80dc06dc2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:a065073681305cc58d25ee6c8bdb299f",
+      "source_id": "event:2005ed64a1ee5293b238dea3efc2d9ec",
+      "target_id": "entity:eb5848aabdeb573a8ebe3229cef68832",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I have repeatedly received phone calls on my landline from a caller using the ID \"Apple Inc.\"",
+          "start_char": 0,
+          "end_char": 93,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt1:speaker_ref",
+        "response_sha256": "c374390009f5beec03f6a6f63f8da67f0c428254f2b85ba6520f78f80dc06dc2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:58432c5150f05fa891fcbbefd5b121e4",
+      "source_id": "event:629552acd5d55cf598d3d10c58e07212",
+      "target_id": "entity:eb5848aabdeb573a8ebe3229cef68832",
+      "relation_family": "semantic_role",
+      "predicate_raw": "subject",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'subject' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "this is a caller known for scam phone calls",
+          "start_char": 113,
+          "end_char": 156,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt2:1",
+        "response_sha256": "c374390009f5beec03f6a6f63f8da67f0c428254f2b85ba6520f78f80dc06dc2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:ebe4b25374ea5a90872adc92636555c3",
+      "source_id": "event:84ca7f8d3f7857ad982256c5dfa792c7",
+      "target_id": "entity:eb5848aabdeb573a8ebe3229cef68832",
+      "relation_family": "semantic_role",
+      "predicate_raw": "caller",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'caller' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "from this caller",
+          "start_char": 232,
+          "end_char": 248,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt3:1",
+        "response_sha256": "c374390009f5beec03f6a6f63f8da67f0c428254f2b85ba6520f78f80dc06dc2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:989d3767798b58e3bfb75ccb29ba1a46",
+      "source_id": "event:84ca7f8d3f7857ad982256c5dfa792c7",
+      "target_id": "entity:7bed7bc043935cbd9ceebd76d9b373c8",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "I have received several calls in one day from this caller",
+          "start_char": 191,
+          "end_char": 248,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt3:2",
+        "response_sha256": "c374390009f5beec03f6a6f63f8da67f0c428254f2b85ba6520f78f80dc06dc2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:722778ad3a67525e9fa44b02185854ba",
+      "source_id": "event:84ca7f8d3f7857ad982256c5dfa792c7",
+      "target_id": "entity:1ed4a45884195f66afb5d4788df59b2e",
+      "relation_family": "semantic_role",
+      "predicate_raw": "device",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'device' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "on my landline",
+          "start_char": 39,
+          "end_char": 53,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt3:3",
+        "response_sha256": "c374390009f5beec03f6a6f63f8da67f0c428254f2b85ba6520f78f80dc06dc2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:02343194e32759d7a02f8cd51cced83e",
+      "source_id": "event:84ca7f8d3f7857ad982256c5dfa792c7",
+      "target_id": "entity:eb5848aabdeb573a8ebe3229cef68832",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "On two occasions that I recall, I have received several calls in one day from this caller.",
+          "start_char": 159,
+          "end_char": 249,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt3:speaker_ref",
+        "response_sha256": "c374390009f5beec03f6a6f63f8da67f0c428254f2b85ba6520f78f80dc06dc2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:ca4e57e6cb255fddb0eb047e2215dba6",
+      "source_id": "event:e6993c377a33567e98f1524e529bfdec",
+      "target_id": "entity:eb5848aabdeb573a8ebe3229cef68832",
+      "relation_family": "semantic_role",
+      "predicate_raw": "caller",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'caller' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "they have called me at least eight times",
+          "start_char": 258,
+          "end_char": 298,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt4:1",
+        "response_sha256": "c374390009f5beec03f6a6f63f8da67f0c428254f2b85ba6520f78f80dc06dc2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:bf816f26b7ba5c24ad9a48a0abe8f3e4",
+      "source_id": "event:e6993c377a33567e98f1524e529bfdec",
+      "target_id": "entity:7bed7bc043935cbd9ceebd76d9b373c8",
+      "relation_family": "semantic_role",
+      "predicate_raw": "recipient",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'recipient' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "they have called me at least eight times",
+          "start_char": 258,
+          "end_char": 298,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt4:2",
+        "response_sha256": "c374390009f5beec03f6a6f63f8da67f0c428254f2b85ba6520f78f80dc06dc2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:128ea2d78e475472b8109b433d8b8049",
+      "source_id": "event:e6993c377a33567e98f1524e529bfdec",
+      "target_id": "entity:1ed4a45884195f66afb5d4788df59b2e",
+      "relation_family": "semantic_role",
+      "predicate_raw": "device",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'device' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "on my landline",
+          "start_char": 39,
+          "end_char": 53,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt4:3",
+        "response_sha256": "c374390009f5beec03f6a6f63f8da67f0c428254f2b85ba6520f78f80dc06dc2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:8585e62baa105135a07f83f836ec5013",
+      "source_id": "event:e6993c377a33567e98f1524e529bfdec",
+      "target_id": "entity:eb5848aabdeb573a8ebe3229cef68832",
+      "relation_family": "semantic_role",
+      "predicate_raw": "speaker",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Entity identified as speaker for this event.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Today, they have called me at least eight times",
+          "start_char": 251,
+          "end_char": 298,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt4:speaker_ref",
+        "response_sha256": "c374390009f5beec03f6a6f63f8da67f0c428254f2b85ba6520f78f80dc06dc2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:7723a8359e4654869a2649da6fe66a76",
+      "source_id": "event:02985741b93c5ed4a69e994e4161b848",
+      "target_id": "entity:eb5848aabdeb573a8ebe3229cef68832",
+      "relation_family": "semantic_role",
+      "predicate_raw": "would_be_actor",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'would_be_actor' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "without leaving a message",
+          "start_char": 316,
+          "end_char": 341,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt6:1",
+        "response_sha256": "c374390009f5beec03f6a6f63f8da67f0c428254f2b85ba6520f78f80dc06dc2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:79fa093de30e5f08843bd8cd5e596ede",
+      "source_id": "event:10c3e0d52c8a5e71b88438704a5cf51a",
+      "target_id": "entity:7bed7bc043935cbd9ceebd76d9b373c8",
+      "relation_family": "semantic_role",
+      "predicate_raw": "experiencer",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Role 'experiencer' linking this event to its entity argument.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "It's extremely invasive and frustrating to deal with.",
+          "start_char": 344,
+          "end_char": 397,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass1",
+        "source_local_id": "evt7:1",
+        "response_sha256": "c374390009f5beec03f6a6f63f8da67f0c428254f2b85ba6520f78f80dc06dc2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:4b3aef63595156f89032872a6b4d6d33",
+      "source_id": "event:84ca7f8d3f7857ad982256c5dfa792c7",
+      "target_id": "event:e6993c377a33567e98f1524e529bfdec",
+      "relation_family": "temporal",
+      "predicate_raw": "occurred before",
+      "canonical_predicate_id": null,
+      "temporal_kind": "precedence",
+      "description": "The two recalled call occasions preceded the calls described as happening today.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "On two occasions that I recall",
+          "start_char": 159,
+          "end_char": 189,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "Today, they have called me at least eight times",
+          "start_char": 251,
+          "end_char": 298,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel1",
+        "response_sha256": "c374390009f5beec03f6a6f63f8da67f0c428254f2b85ba6520f78f80dc06dc2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:a578c1b0ce3b5e6ca7a898dc567c4143",
+      "source_id": "event:2005ed64a1ee5293b238dea3efc2d9ec",
+      "target_id": "event:84ca7f8d3f7857ad982256c5dfa792c7",
+      "relation_family": "other",
+      "predicate_raw": "pattern exemplified by",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The recalled occasions are instances of the reported recurring pattern of several calls in a day.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "I have repeatedly received phone calls",
+          "start_char": 0,
+          "end_char": 38,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "On two occasions that I recall, I have received several calls in one day from this caller.",
+          "start_char": 159,
+          "end_char": 249,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "Whenever they do call me, they always call me several times over the course of a day.",
+          "start_char": 399,
+          "end_char": 484,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel2",
+        "response_sha256": "c374390009f5beec03f6a6f63f8da67f0c428254f2b85ba6520f78f80dc06dc2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:9c863ab9e8ab5dcaa74f0ae357913165",
+      "source_id": "event:2005ed64a1ee5293b238dea3efc2d9ec",
+      "target_id": "event:e6993c377a33567e98f1524e529bfdec",
+      "relation_family": "other",
+      "predicate_raw": "pattern exemplified by",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "Today's repeated calls are an instance of the recurring pattern of several calls over the course of a day.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "I have repeatedly received phone calls",
+          "start_char": 0,
+          "end_char": 38,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "Today, they have called me at least eight times",
+          "start_char": 251,
+          "end_char": 298,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "Whenever they do call me, they always call me several times over the course of a day.",
+          "start_char": 399,
+          "end_char": 484,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel3",
+        "response_sha256": "c374390009f5beec03f6a6f63f8da67f0c428254f2b85ba6520f78f80dc06dc2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:6daf999818bc5ea48c5049ea8a278038",
+      "source_id": "event:e6993c377a33567e98f1524e529bfdec",
+      "target_id": "event:be1ce5c2dd5452ed8248dedeba61f21d",
+      "relation_family": "other",
+      "predicate_raw": "calls ended with hang-ups",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The narrator reports that the caller hung up in connection with today's calls.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "Today, they have called me at least eight times and have hung up",
+          "start_char": 251,
+          "end_char": 315,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel4",
+        "response_sha256": "c374390009f5beec03f6a6f63f8da67f0c428254f2b85ba6520f78f80dc06dc2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:2b61f3bbeb005780af7dcd4dedd1a6e9",
+      "source_id": "event:be1ce5c2dd5452ed8248dedeba61f21d",
+      "target_id": "event:02985741b93c5ed4a69e994e4161b848",
+      "relation_family": "other",
+      "predicate_raw": "hang-ups occurred without a message being left",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The reported hang-ups were accompanied by no message being left.",
+      "certainty": "explicit",
+      "evidence": [
+        {
+          "quote": "have hung up without leaving a message",
+          "start_char": 303,
+          "end_char": 341,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel5",
+        "response_sha256": "c374390009f5beec03f6a6f63f8da67f0c428254f2b85ba6520f78f80dc06dc2",
+        "response_attempt": 1
+      }
+    },
+    {
+      "edge_id": "edge:b2559fa34f195d0cb7343a0d3c79136a",
+      "source_id": "event:e6993c377a33567e98f1524e529bfdec",
+      "target_id": "event:10c3e0d52c8a5e71b88438704a5cf51a",
+      "relation_family": "causal",
+      "predicate_raw": "calls are the subject of the narrator's negative evaluation",
+      "canonical_predicate_id": null,
+      "temporal_kind": null,
+      "description": "The narrator's invasive and frustrating evaluation concerns dealing with the calls.",
+      "certainty": "strongly_supported",
+      "evidence": [
+        {
+          "quote": "Today, they have called me at least eight times",
+          "start_char": 251,
+          "end_char": 298,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        },
+        {
+          "quote": "It's extremely invasive and frustrating to deal with.",
+          "start_char": 344,
+          "end_char": 397,
+          "offset_unit": "unicode_codepoint",
+          "end_inclusive": false
+        }
+      ],
+      "provenance": {
+        "stage": "pass2",
+        "source_local_id": "rel6",
+        "response_sha256": "c374390009f5beec03f6a6f63f8da67f0c428254f2b85ba6520f78f80dc06dc2",
+        "response_attempt": 1
+      }
+    }
+  ],
+  "unresolved": [
+    {
+      "stage": "pass1",
+      "record_type": "argument",
+      "reason": "quote_not_found",
+      "raw_record": {
+        "role": "actor",
+        "entity_ref": "ent2",
+        "evidence": {
+          "quote": "they have hung up"
+        }
+      },
+      "related_ids": [
+        "evt5",
+        "ent2"
+      ]
+    }
+  ]
+}
