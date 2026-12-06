@@ -1,0 +1,629 @@
+{
+  "task": "multi-label prediction of source psychological_tactics from graphs in joint",
+  "sample_size": 625,
+  "target_labels": [
+    {
+      "label": "Authority and Impersonation",
+      "positive": 597,
+      "negative": 28
+    },
+    {
+      "label": "Consistency",
+      "positive": 55,
+      "negative": 570
+    },
+    {
+      "label": "Fear and Intimidation",
+      "positive": 436,
+      "negative": 189
+    },
+    {
+      "label": "Liking",
+      "positive": 53,
+      "negative": 572
+    },
+    {
+      "label": "Phantom Riches",
+      "positive": 182,
+      "negative": 443
+    },
+    {
+      "label": "Pretext and Trust",
+      "positive": 68,
+      "negative": 557
+    },
+    {
+      "label": "Reciprocity",
+      "positive": 21,
+      "negative": 604
+    },
+    {
+      "label": "Social Proof",
+      "positive": 23,
+      "negative": 602
+    },
+    {
+      "label": "Urgency and Scarcity",
+      "positive": 79,
+      "negative": 546
+    }
+  ],
+  "excluded_labels": [],
+  "feature_models": {
+    "report_embedding": "Model2Vec embedding of source narrative with logistic regression (Step 2 baseline)",
+    "rgcn": "2-layer R-GCN over typed SSKG edges, mean-pooled graph vector",
+    "rgcn_plus_report": "R-GCN pooled graph vector concatenated with the narrative embedding"
+  },
+  "graph_input": {
+    "node_features": "Model2Vec label+description embedding plus one-hot categorical node attributes",
+    "categories": {
+      "node_class": [
+        "event",
+        "entity",
+        "OTHER",
+        "none"
+      ],
+      "realization_status": [
+        "performed",
+        "unknown",
+        "not_performed",
+        "attempted",
+        "OTHER",
+        "none"
+      ],
+      "modality": [
+        "actual",
+        "requested",
+        "intended",
+        "conditional",
+        "possible",
+        "unknown",
+        "promised",
+        "hypothetical",
+        "OTHER",
+        "none"
+      ],
+      "polarity": [
+        "positive",
+        "negative",
+        "uncertain",
+        "OTHER",
+        "none"
+      ],
+      "speech_act": [
+        "request",
+        "claim",
+        "question",
+        "instruction",
+        "offer",
+        "promise",
+        "call",
+        "contact",
+        "OTHER",
+        "none"
+      ]
+    },
+    "relations": [
+      "SEMANTIC_ROLE",
+      "INTERACTION",
+      "TEMPORAL",
+      "DEPENDENCY",
+      "CAUSAL",
+      "ENTITY_RELATION",
+      "OTHER"
+    ],
+    "reverse_edges": "each relation has a separate reverse type",
+    "skipped_empty_reports": 0
+  },
+  "embedding_model": "minishlab/potion-base-8M",
+  "gnn": {
+    "hidden_dim": 64,
+    "num_bases": 4,
+    "dropout": 0.3,
+    "epochs": 40,
+    "batch_size": 64,
+    "learning_rate": 0.01,
+    "weight_decay": 0.0005,
+    "loss": "binary cross-entropy with per-tactic pos_weight from the training fold, threshold=0.5"
+  },
+  "cross_validation": {
+    "method": "10 repeats of shuffled 5-fold CV",
+    "seeds": "4200-4209",
+    "training": "out-of-fold predictions only"
+  },
+  "metrics": "mean and standard deviation across 10 complete out-of-fold repetitions",
+  "scores": {
+    "majority_baseline": {
+      "macro_f1": {
+        "mean": 0.19988365633782443,
+        "std": 2.925694557147251e-17
+      },
+      "micro_f1": {
+        "mean": 0.7474674384949349,
+        "std": 0.0
+      },
+      "macro_average_precision": {
+        "mean": 0.256332411476796,
+        "std": 0.0022454140246772115
+      },
+      "hamming_loss": {
+        "mean": 0.12408888888888889,
+        "std": 0.0
+      },
+      "exact_match_accuracy": {
+        "mean": 0.5152,
+        "std": 0.0
+      }
+    },
+    "report_embedding": {
+      "macro_f1": {
+        "mean": 0.5148764041124748,
+        "std": 0.0077821286889930615
+      },
+      "micro_f1": {
+        "mean": 0.7222855279463763,
+        "std": 0.004599400399489839
+      },
+      "macro_average_precision": {
+        "mean": 0.5445100684470241,
+        "std": 0.00525801980471443
+      },
+      "hamming_loss": {
+        "mean": 0.1677866666666667,
+        "std": 0.0029992445322214725
+      },
+      "exact_match_accuracy": {
+        "mean": 0.27999999999999997,
+        "std": 0.007273696905059117
+      }
+    },
+    "rgcn": {
+      "macro_f1": {
+        "mean": 0.4520986133371661,
+        "std": 0.012794450200181214
+      },
+      "micro_f1": {
+        "mean": 0.7104762536915314,
+        "std": 0.016821999015173884
+      },
+      "macro_average_precision": {
+        "mean": 0.45672356419609345,
+        "std": 0.011507366196775571
+      },
+      "hamming_loss": {
+        "mean": 0.15639111111111112,
+        "std": 0.010455204334112195
+      },
+      "exact_match_accuracy": {
+        "mean": 0.36719999999999997,
+        "std": 0.030162817433979132
+      }
+    },
+    "rgcn_plus_report": {
+      "macro_f1": {
+        "mean": 0.45502273564901624,
+        "std": 0.010592692192254836
+      },
+      "micro_f1": {
+        "mean": 0.6894597574682905,
+        "std": 0.0224057830709688
+      },
+      "macro_average_precision": {
+        "mean": 0.45493973496526385,
+        "std": 0.007270007552394432
+      },
+      "hamming_loss": {
+        "mean": 0.17141333333333336,
+        "std": 0.014882169849315265
+      },
+      "exact_match_accuracy": {
+        "mean": 0.33727999999999997,
+        "std": 0.03909591624027588
+      }
+    }
+  },
+  "per_label_scores": {
+    "report_embedding": {
+      "Authority and Impersonation": {
+        "f1": {
+          "mean": 0.9214992976765617,
+          "std": 0.003639564986179251
+        },
+        "precision": {
+          "mean": 0.9707062713090524,
+          "std": 0.0021303218924838747
+        },
+        "recall": {
+          "mean": 0.8770519262981574,
+          "std": 0.005538625021836861
+        }
+      },
+      "Consistency": {
+        "f1": {
+          "mean": 0.42283711113565403,
+          "std": 0.015968487774569343
+        },
+        "precision": {
+          "mean": 0.29970465448409433,
+          "std": 0.011019040151887831
+        },
+        "recall": {
+          "mean": 0.7181818181818183,
+          "std": 0.034550770457549645
+        }
+      },
+      "Fear and Intimidation": {
+        "f1": {
+          "mean": 0.8680012676468347,
+          "std": 0.0037804713153568796
+        },
+        "precision": {
+          "mean": 0.9129662401046452,
+          "std": 0.0052431554760649325
+        },
+        "recall": {
+          "mean": 0.8272935779816514,
+          "std": 0.006120984373470372
+        }
+      },
+      "Liking": {
+        "f1": {
+          "mean": 0.312501201902016,
+          "std": 0.019354507130681983
+        },
+        "precision": {
+          "mean": 0.2132838199760642,
+          "std": 0.0133786812027452
+        },
+        "recall": {
+          "mean": 0.5849056603773585,
+          "std": 0.039777077486394696
+        }
+      },
+      "Phantom Riches": {
+        "f1": {
+          "mean": 0.7510498781964513,
+          "std": 0.008566394150896812
+        },
+        "precision": {
+          "mean": 0.6838195577719148,
+          "std": 0.007967276383207425
+        },
+        "recall": {
+          "mean": 0.8329670329670329,
+          "std": 0.010425091187368276
+        }
+      },
+      "Pretext and Trust": {
+        "f1": {
+          "mean": 0.3717999159377571,
+          "std": 0.015276652833188692
+        },
+        "precision": {
+          "mean": 0.2572697888464702,
+          "std": 0.01088168020196238
+        },
+        "recall": {
+          "mean": 0.6705882352941177,
+          "std": 0.031157350160922952
+        }
+      },
+      "Reciprocity": {
+        "f1": {
+          "mean": 0.17750978838176773,
+          "std": 0.03690085315440572
+        },
+        "precision": {
+          "mean": 0.11984645228993544,
+          "std": 0.025266650856156325
+        },
+        "recall": {
+          "mean": 0.34285714285714286,
+          "std": 0.07027283689263064
+        }
+      },
+      "Social Proof": {
+        "f1": {
+          "mean": 0.3511434598722495,
+          "std": 0.030372284623684725
+        },
+        "precision": {
+          "mean": 0.2523139726350472,
+          "std": 0.022889177621547272
+        },
+        "recall": {
+          "mean": 0.5782608695652173,
+          "std": 0.05041312211862635
+        }
+      },
+      "Urgency and Scarcity": {
+        "f1": {
+          "mean": 0.4575457162629812,
+          "std": 0.019982553855552424
+        },
+        "precision": {
+          "mean": 0.3414160297383262,
+          "std": 0.01630363099542456
+        },
+        "recall": {
+          "mean": 0.6936708860759493,
+          "std": 0.027860884420623077
+        }
+      }
+    },
+    "rgcn": {
+      "Authority and Impersonation": {
+        "f1": {
+          "mean": 0.8746653678719504,
+          "std": 0.017545320096660183
+        },
+        "precision": {
+          "mean": 0.9726248483435398,
+          "std": 0.005070682140310216
+        },
+        "recall": {
+          "mean": 0.795142378559464,
+          "std": 0.03031625277555526
+        }
+      },
+      "Consistency": {
+        "f1": {
+          "mean": 0.34102677188128694,
+          "std": 0.033758124899115116
+        },
+        "precision": {
+          "mean": 0.2883794970414296,
+          "std": 0.045542549752056224
+        },
+        "recall": {
+          "mean": 0.4290909090909091,
+          "std": 0.05698259041717892
+        }
+      },
+      "Fear and Intimidation": {
+        "f1": {
+          "mean": 0.8471887678828516,
+          "std": 0.013879595968566463
+        },
+        "precision": {
+          "mean": 0.8789683320690234,
+          "std": 0.014495543051543177
+        },
+        "recall": {
+          "mean": 0.8185779816513762,
+          "std": 0.032027161001157885
+        }
+      },
+      "Liking": {
+        "f1": {
+          "mean": 0.2519425517859151,
+          "std": 0.027663472445601342
+        },
+        "precision": {
+          "mean": 0.2267292936238703,
+          "std": 0.04583821134050489
+        },
+        "recall": {
+          "mean": 0.2943396226415094,
+          "std": 0.04190775156970485
+        }
+      },
+      "Phantom Riches": {
+        "f1": {
+          "mean": 0.6861659177844845,
+          "std": 0.018298649332664348
+        },
+        "precision": {
+          "mean": 0.6432992403607904,
+          "std": 0.03984902944048123
+        },
+        "recall": {
+          "mean": 0.7395604395604396,
+          "std": 0.045911918993944305
+        }
+      },
+      "Pretext and Trust": {
+        "f1": {
+          "mean": 0.32931987702300924,
+          "std": 0.019076678678863746
+        },
+        "precision": {
+          "mean": 0.28369313458581785,
+          "std": 0.01894538707107476
+        },
+        "recall": {
+          "mean": 0.39558823529411763,
+          "std": 0.03887721580176146
+        }
+      },
+      "Reciprocity": {
+        "f1": {
+          "mean": 0.1088497703648432,
+          "std": 0.039029801113766596
+        },
+        "precision": {
+          "mean": 0.11268036057509741,
+          "std": 0.05395662911344392
+        },
+        "recall": {
+          "mean": 0.12380952380952381,
+          "std": 0.05589465670367939
+        }
+      },
+      "Social Proof": {
+        "f1": {
+          "mean": 0.23518119307599714,
+          "std": 0.060288165855427275
+        },
+        "precision": {
+          "mean": 0.21812403126635224,
+          "std": 0.05394530707480613
+        },
+        "recall": {
+          "mean": 0.2695652173913043,
+          "std": 0.08647208052276116
+        }
+      },
+      "Urgency and Scarcity": {
+        "f1": {
+          "mean": 0.3945473023641566,
+          "std": 0.04684217217170572
+        },
+        "precision": {
+          "mean": 0.33816406461170956,
+          "std": 0.04445345365007886
+        },
+        "recall": {
+          "mean": 0.4772151898734177,
+          "std": 0.0640044195451013
+        }
+      }
+    },
+    "rgcn_plus_report": {
+      "Authority and Impersonation": {
+        "f1": {
+          "mean": 0.8554432303669868,
+          "std": 0.03615606601435132
+        },
+        "precision": {
+          "mean": 0.9724837301096464,
+          "std": 0.003228523497578069
+        },
+        "recall": {
+          "mean": 0.7653266331658292,
+          "std": 0.055095327507296406
+        }
+      },
+      "Consistency": {
+        "f1": {
+          "mean": 0.3534217097953458,
+          "std": 0.02445260848857432
+        },
+        "precision": {
+          "mean": 0.27634439319433773,
+          "std": 0.022301864522831814
+        },
+        "recall": {
+          "mean": 0.4963636363636364,
+          "std": 0.05816287570429126
+        }
+      },
+      "Fear and Intimidation": {
+        "f1": {
+          "mean": 0.8404591338463978,
+          "std": 0.012507685911362518
+        },
+        "precision": {
+          "mean": 0.8820027686181945,
+          "std": 0.01068761887499322
+        },
+        "recall": {
+          "mean": 0.8029816513761467,
+          "std": 0.02216993563517838
+        }
+      },
+      "Liking": {
+        "f1": {
+          "mean": 0.2615310471674442,
+          "std": 0.022401497291201528
+        },
+        "precision": {
+          "mean": 0.20810162584363084,
+          "std": 0.019103964127216967
+        },
+        "recall": {
+          "mean": 0.36603773584905663,
+          "std": 0.07865407899805527
+        }
+      },
+      "Phantom Riches": {
+        "f1": {
+          "mean": 0.6795525588976798,
+          "std": 0.023491730891681214
+        },
+        "precision": {
+          "mean": 0.6241395945184687,
+          "std": 0.030847777352761525
+        },
+        "recall": {
+          "mean": 0.7467032967032967,
+          "std": 0.025830020381413535
+        }
+      },
+      "Pretext and Trust": {
+        "f1": {
+          "mean": 0.30078002547771027,
+          "std": 0.023967173775692276
+        },
+        "precision": {
+          "mean": 0.24282987115064397,
+          "std": 0.02818953848951301
+        },
+        "recall": {
+          "mean": 0.40441176470588236,
+          "std": 0.05933195312210883
+        }
+      },
+      "Reciprocity": {
+        "f1": {
+          "mean": 0.13886601060648138,
+          "std": 0.03191091226265022
+        },
+        "precision": {
+          "mean": 0.13263896528908461,
+          "std": 0.04935753196666758
+        },
+        "recall": {
+          "mean": 0.17142857142857143,
+          "std": 0.05589465670367939
+        }
+      },
+      "Social Proof": {
+        "f1": {
+          "mean": 0.27218142145927726,
+          "std": 0.05307328739947119
+        },
+        "precision": {
+          "mean": 0.22696585982164735,
+          "std": 0.0521816303762391
+        },
+        "recall": {
+          "mean": 0.34782608695652173,
+          "std": 0.06797703999744102
+        }
+      },
+      "Urgency and Scarcity": {
+        "f1": {
+          "mean": 0.39296948322382247,
+          "std": 0.023112574637849246
+        },
+        "precision": {
+          "mean": 0.3218730439208493,
+          "std": 0.02877577736348904
+        },
+        "recall": {
+          "mean": 0.5113924050632911,
+          "std": 0.05410065966185522
+        }
+      }
+    }
+  },
+  "paired_macro_f1_differences_vs_report": {
+    "rgcn": {
+      "mean": -0.06277779077530873,
+      "std": 0.011288217306735801
+    },
+    "rgcn_plus_report": {
+      "mean": -0.05985366846345862,
+      "std": 0.010763835130235166
+    }
+  },
+  "caveats": [
+    "Exploratory only: small graph sets are too small for a reliable generalization claim.",
+    "Only labels with at least 15 positive and negative examples were scored.",
+    "Labels are inherited from the source dataset and were not independently validated here.",
+    "Node features are text embeddings derived from the same narrative, so graph and report signals overlap.",
+    "Relations and categories outside the most frequent set are grouped as OTHER; graphs are LLM-generated and not human-verified.",
+    "Stage 1 graphs are unrefined extraction output; most are marked partial."
+  ]
+}
