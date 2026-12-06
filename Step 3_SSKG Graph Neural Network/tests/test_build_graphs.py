@@ -7,7 +7,18 @@ import unittest
 REPO = pathlib.Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(REPO / "scripts"))
 
-from build_graphs import NONE, OTHER, build_vocabularies, graph_structure, load_graphs, relation_name
+from build_graphs import (
+    NONE,
+    OTHER,
+    RESULTS,
+    build_vocabularies,
+    default_output,
+    drop_outcome_events,
+    graph_structure,
+    is_outcome_event,
+    load_graphs,
+    relation_name,
+)
 
 
 def stage1_record():
@@ -106,6 +117,48 @@ class BuildGraphTests(unittest.TestCase):
             (report_folder / "raw_graph.json").write_text(json.dumps(stage1_record()), encoding="utf-8")
             records = load_graphs(pathlib.Path(folder))
         self.assertEqual([record["report_id"] for record in records], ["fixture"])
+
+    def test_outcome_events_are_payments_that_happened_or_did_not(self):
+        def event(label, **fields):
+            return {"node_id": "e", "node_class": "Event", "label": label, **fields}
+
+        self.assertTrue(is_outcome_event(event("Paid 720 USD by Western Union", modality="actual")))
+        self.assertTrue(is_outcome_event(event("Narrator did not pay", modality="actual", realization_status="not_performed")))
+        self.assertTrue(is_outcome_event(event("Sent $50")))
+        self.assertFalse(is_outcome_event(event("caller asks for payment", modality="actual", speech_act="request")))
+        self.assertFalse(is_outcome_event(event("send gift cards", modality="requested")))
+        self.assertFalse(is_outcome_event(event("Will receive a refund", modality="promised")))
+        self.assertFalse(is_outcome_event(event("Caller transfers the narrator", modality="actual")))
+        self.assertFalse(is_outcome_event({"node_id": "a", "node_class": "Entity", "label": "PayPal"}))
+
+    def test_dropping_outcome_events_removes_their_edges(self):
+        record = stage1_record()
+        record["nodes"].append(
+            {"node_id": "d", "node_class": "Event", "label": "Victim paid the caller", "modality": "actual"}
+        )
+        record["edges"].append({"source_id": "c", "target_id": "d", "relation_family": "temporal"})
+        masked, removed = drop_outcome_events(record)
+        self.assertEqual(removed, 1)
+        self.assertEqual([node["node_id"] for node in masked["nodes"]], ["a", "b", "c"])
+        self.assertNotIn("d", {edge["target_id"] for edge in masked["edges"]})
+        self.assertEqual(len(record["nodes"]), 4, "the input record is not changed")
+
+    def test_folder_of_graph_learning_files_loads_their_original_records(self):
+        import torch
+        from torch_geometric.data import Data
+
+        record = stage1_record()
+        with tempfile.TemporaryDirectory() as folder:
+            graph = Data(x=torch.zeros(3, 4), report_id="fixture")
+            graph.node_attributes = record["nodes"]
+            graph.edge_attributes = record["edges"]
+            torch.save(graph, pathlib.Path(folder) / "fixture.pt")
+            records = load_graphs(pathlib.Path(folder))
+        self.assertEqual(records, [{"report_id": "fixture", "nodes": record["nodes"], "edges": record["edges"]}])
+
+    def test_outputs_are_named_by_graph_count(self):
+        self.assertEqual(default_output(625, masked=False), RESULTS / "stage1_625_graphs.pt")
+        self.assertEqual(default_output(2238, masked=True), RESULTS / "stage1_2238_graphs_outcome_masked.pt")
 
     def test_graph_with_no_nodes_is_rejected(self):
         with self.assertRaisesRegex(ValueError, "no nodes"):

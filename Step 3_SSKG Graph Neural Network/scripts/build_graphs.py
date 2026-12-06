@@ -3,6 +3,7 @@ from __future__ import annotations
 import argparse
 import json
 import pathlib
+import re
 from collections import Counter
 from typing import Any
 
@@ -10,8 +11,9 @@ from typing import Any
 STEP3_ROOT = pathlib.Path(__file__).resolve().parents[1]
 REPO_ROOT = STEP3_ROOT.parent
 DISCOVERY_DATA = REPO_ROOT / "SSKG-based Scam Strategy Discovery" / "data"
-DEFAULT_INPUT = DISCOVERY_DATA / "stage1_raw" / "stage1" / "joint"
-DEFAULT_OUTPUT = STEP3_ROOT / "results" / "stage1_625_graphs.pt"
+# The 2,238-graph snapshot shared by the strategy-discovery framework.
+DEFAULT_INPUT = DISCOVERY_DATA / "stage1_graph_learning" / "graphs"
+RESULTS = STEP3_ROOT / "results"
 DEFAULT_MODEL = "minishlab/potion-base-8M"
 TOP_RELATIONS = 10
 TOP_CATEGORIES = 8
@@ -30,6 +32,15 @@ CATEGORICAL_FIELDS = {
 }
 
 
+# Payment words that mark an event as the victim paying (or not paying), which
+# is the outcome Q4 predicts.
+PAYMENT_PATTERN = re.compile(
+    r"\b(pa(y|ys|id|ying|yment|yments)|wire[ds]?|wiring|gift ?cards?|bitcoin|crypto\w*|zelle|venmo|cash ?app"
+    r"|paypal|money ?orders?|deposit(ed|ing)?|purchas(e|ed|es|ing)|bought|refund\w*|charged)\b|\$\d",
+    re.IGNORECASE,
+)
+
+
 def report_id(record: dict[str, Any]) -> str:
     """Current graphs store report_id at the top level; earlier graphs under graph.report_id."""
     value = record.get("report_id") or (record.get("graph") or {}).get("report_id")
@@ -38,11 +49,29 @@ def report_id(record: dict[str, Any]) -> str:
     return str(value)
 
 
+def load_graph_learning_file(path: pathlib.Path) -> dict[str, Any]:
+    """One graph from the strategy-discovery graph-learning snapshot (a PyTorch Geometric file).
+
+    Those files keep the original Stage 1 node and edge records in
+    node_attributes and edge_attributes; only those records are used, so the
+    graph is converted exactly like a raw_graph.json file. They are pickled
+    objects, so load them only from the project's own repository.
+    """
+    import torch
+
+    graph = torch.load(path, map_location="cpu", weights_only=False)
+    return {"report_id": graph.report_id, "nodes": graph.node_attributes, "edges": graph.edge_attributes}
+
+
 def load_graphs(path: pathlib.Path) -> list[dict[str, Any]]:
-    """Load a folder of <report_id>/raw_graph.json files, or a JSONL file with one graph per line."""
+    """Load a folder of <report_id>/raw_graph.json files, a folder of graph-learning
+    <report_id>.pt files, or a JSONL file with one graph per line."""
     if path.is_dir():
-        files = sorted(path.glob("*/raw_graph.json"))
-        records = [json.loads(file.read_text(encoding="utf-8")) for file in files]
+        json_files = sorted(path.glob("*/raw_graph.json"))
+        if json_files:
+            records = [json.loads(file.read_text(encoding="utf-8")) for file in json_files]
+        else:
+            records = [load_graph_learning_file(file) for file in sorted(path.glob("*.pt"))]
     else:
         with path.open(encoding="utf-8") as source:
             records = [json.loads(line) for line in source if line.strip()]
@@ -63,6 +92,35 @@ def node_value(node: dict[str, Any], feature: str) -> str:
         if isinstance(value, str) and value.strip():
             return value.strip().lower()
     return NONE
+
+
+def is_outcome_event(node: dict[str, Any]) -> bool:
+    """An event about money changing hands that is not a request, offer or promise.
+
+    "Paid 720 USD by Western Union" is an outcome; "caller asks for payment"
+    (a request) and "will receive a refund" (promised) are kept as strategy.
+    """
+    return (
+        node_value(node, "node_class") == "event"
+        and node_value(node, "modality") in ("actual", "unknown", NONE)
+        and node_value(node, "speech_act") == NONE
+        and bool(PAYMENT_PATTERN.search(str(node.get("label") or "")))
+    )
+
+
+def drop_outcome_events(record: dict[str, Any]) -> tuple[dict[str, Any], int]:
+    """A copy of the graph without outcome events and the edges that touch them."""
+    removed = {node["node_id"] for node in record["nodes"] if is_outcome_event(node)}
+    masked = {
+        **record,
+        "nodes": [node for node in record["nodes"] if node["node_id"] not in removed],
+        "edges": [
+            edge
+            for edge in record["edges"]
+            if edge.get("source_id") not in removed and edge.get("target_id") not in removed
+        ],
+    }
+    return masked, len(removed)
 
 
 def relation_name(edge: dict[str, Any]) -> str:
@@ -193,6 +251,12 @@ def build_graphs(
     }
 
 
+def default_output(graph_count: int, masked: bool) -> pathlib.Path:
+    """Name outputs by graph count, so different inputs never overwrite each other."""
+    suffix = "_outcome_masked" if masked else ""
+    return RESULTS / f"stage1_{graph_count}_graphs{suffix}.pt"
+
+
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(
         description="Convert SSKG graphs into typed graphs for the Step 3 R-GCN."
@@ -201,9 +265,21 @@ def parse_args() -> argparse.Namespace:
         "--input",
         type=pathlib.Path,
         default=DEFAULT_INPUT,
-        help="A folder of <report_id>/raw_graph.json files, or a JSONL file with one graph per line.",
+        help=(
+            "A folder of graph-learning <report_id>.pt files (default: the 2,238-graph snapshot), "
+            "a folder of <report_id>/raw_graph.json files, or a JSONL file with one graph per line."
+        ),
     )
-    parser.add_argument("--output", type=pathlib.Path, default=DEFAULT_OUTPUT)
+    parser.add_argument(
+        "--output",
+        type=pathlib.Path,
+        help="Default: results/stage1_<graph count>_graphs.pt, with _outcome_masked added by --drop-outcome-events.",
+    )
+    parser.add_argument(
+        "--drop-outcome-events",
+        action="store_true",
+        help="Remove events where money was or was not paid (not requests or promises), for loss prediction.",
+    )
     parser.add_argument("--model", default=DEFAULT_MODEL)
     parser.add_argument("--top-relations", type=int, default=TOP_RELATIONS)
     parser.add_argument("--top-categories", type=int, default=TOP_CATEGORIES)
@@ -218,6 +294,11 @@ def main() -> None:
     import torch
 
     records = load_graphs(args.input.resolve())
+    dropped_events = 0
+    if args.drop_outcome_events:
+        masked = [drop_outcome_events(record) for record in records]
+        records = [record for record, _ in masked]
+        dropped_events = sum(count for _, count in masked)
     usable = [record for record in records if record["nodes"]]
     skipped_reports = len(records) - len(usable)
     if not usable:
@@ -226,12 +307,15 @@ def main() -> None:
     dataset = build_graphs(usable, args.model, args.top_relations, args.top_categories)
     dataset["input"] = args.input.name
     dataset["skipped_empty_reports"] = skipped_reports
+    dataset["dropped_outcome_events"] = dropped_events
 
-    output_path = args.output.resolve()
+    output_path = (args.output or default_output(len(dataset["graphs"]), args.drop_outcome_events)).resolve()
     output_path.parent.mkdir(parents=True, exist_ok=True)
     torch.save(dataset, output_path)
     print(f"Built {len(dataset['graphs'])} graphs from {args.input.name} -> {output_path}")
     print(f"Skipped {skipped_reports} empty reports and {dataset['skipped_edges']} edges with unknown endpoints.")
+    if args.drop_outcome_events:
+        print(f"Removed {dropped_events} outcome events (money paid or not paid) and their edges.")
     for feature, options in dataset["categories"].items():
         print(f"{feature}: {', '.join(options)}")
     print(f"Relations: {', '.join(dataset['relations'])} (each also has a reverse type)")

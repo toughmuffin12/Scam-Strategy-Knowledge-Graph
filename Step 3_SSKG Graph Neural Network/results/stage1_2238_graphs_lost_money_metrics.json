@@ -1,0 +1,590 @@
+{
+  "task": "prediction of whether the victim lost money (BBB dollars_lost_num > 0) from graphs in stage1_2238_graphs.pt",
+  "target": "lost_money",
+  "sample_size": 2238,
+  "target_labels": [
+    {
+      "label": "Lost money",
+      "positive": 992,
+      "negative": 1246
+    }
+  ],
+  "excluded_labels": [],
+  "feature_models": {
+    "scam_type_only": "BBB scam type (one column per type) with the same logistic regression",
+    "report_embedding": "Model2Vec embedding of source narrative with logistic regression (Step 2 baseline)",
+    "node_average": "mean of each graph's node features with the same logistic regression (no message passing)",
+    "rgcn_early_stop": "graph-only R-GCN trained on 80% of each training fold, stopped on the other 20%",
+    "late_fusion": "average of report_embedding and rgcn_early_stop probabilities, threshold 0.5"
+  },
+  "graph_input": {
+    "node_features": "Model2Vec label+description embedding plus one-hot categorical node attributes",
+    "categories": {
+      "node_class": [
+        "event",
+        "entity",
+        "OTHER",
+        "none"
+      ],
+      "realization_status": [
+        "performed",
+        "unknown",
+        "not_performed",
+        "attempted",
+        "OTHER",
+        "none"
+      ],
+      "modality": [
+        "actual",
+        "requested",
+        "intended",
+        "possible",
+        "conditional",
+        "promised",
+        "unknown",
+        "hypothetical",
+        "OTHER",
+        "none"
+      ],
+      "polarity": [
+        "positive",
+        "negative",
+        "uncertain",
+        "OTHER",
+        "none"
+      ],
+      "speech_act": [
+        "request",
+        "claim",
+        "question",
+        "instruction",
+        "offer",
+        "promise",
+        "call",
+        "contact",
+        "OTHER",
+        "none"
+      ]
+    },
+    "relations": [
+      "SEMANTIC_ROLE",
+      "INTERACTION",
+      "TEMPORAL",
+      "DEPENDENCY",
+      "CAUSAL",
+      "ENTITY_RELATION",
+      "OTHER"
+    ],
+    "reverse_edges": "each relation has a separate reverse type",
+    "skipped_empty_reports": 0,
+    "dropped_outcome_events": 0
+  },
+  "embedding_model": "minishlab/potion-base-8M",
+  "gnn": {
+    "hidden_dim": 64,
+    "num_bases": 4,
+    "dropout": 0.3,
+    "epochs": 40,
+    "batch_size": 64,
+    "learning_rate": 0.01,
+    "weight_decay": 0.0005,
+    "loss": "binary cross-entropy with per-tactic pos_weight from the training fold, threshold=0.5",
+    "early_stopping": {
+      "validation_fraction": 0.2,
+      "max_epochs": 100,
+      "patience": 10,
+      "criterion": "lowest validation loss",
+      "threshold_grid": "0.05-0.95 in steps of 0.05, best F1 per tactic",
+      "kept_epoch": {
+        "mean": 5.6,
+        "std": 2.3804761428476167
+      }
+    }
+  },
+  "cross_validation": {
+    "method": "5 repeats of shuffled 5-fold CV",
+    "seeds": "4200-4204",
+    "training": "out-of-fold predictions only"
+  },
+  "metrics": "mean and standard deviation across 5 complete out-of-fold repetitions",
+  "scores": {
+    "majority_baseline": {
+      "macro_f1": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "micro_f1": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "macro_average_precision": {
+        "mean": 0.4296540901054395,
+        "std": 0.004545491802657204
+      },
+      "macro_auc": {
+        "mean": 0.4759655089835862,
+        "std": 0.008073302330623854
+      },
+      "hamming_loss": {
+        "mean": 0.44325290437890974,
+        "std": 0.0
+      },
+      "exact_match_accuracy": {
+        "mean": 0.5567470956210903,
+        "std": 0.0
+      }
+    },
+    "scam_type_only": {
+      "macro_f1": {
+        "mean": 0.6769320576146225,
+        "std": 0.0048910610544453436
+      },
+      "micro_f1": {
+        "mean": 0.6769320576146225,
+        "std": 0.0048910610544453436
+      },
+      "macro_average_precision": {
+        "mean": 0.6944072642560903,
+        "std": 0.00505657527934429
+      },
+      "macro_auc": {
+        "mean": 0.7661621220162584,
+        "std": 0.0021767485644620744
+      },
+      "hamming_loss": {
+        "mean": 0.27238605898123325,
+        "std": 0.0011215281857025125
+      },
+      "exact_match_accuracy": {
+        "mean": 0.7276139410187669,
+        "std": 0.0011215281857025192
+      }
+    },
+    "report_embedding": {
+      "macro_f1": {
+        "mean": 0.7803028117813027,
+        "std": 0.002393183985461308
+      },
+      "micro_f1": {
+        "mean": 0.7803028117813027,
+        "std": 0.002393183985461308
+      },
+      "macro_average_precision": {
+        "mean": 0.8180262563481143,
+        "std": 0.0032413127956256605
+      },
+      "macro_auc": {
+        "mean": 0.8761612967949051,
+        "std": 0.001247085361532027
+      },
+      "hamming_loss": {
+        "mean": 0.2001787310098302,
+        "std": 0.0018692136428375276
+      },
+      "exact_match_accuracy": {
+        "mean": 0.7998212689901698,
+        "std": 0.0018692136428375026
+      }
+    },
+    "node_average": {
+      "macro_f1": {
+        "mean": 0.7934834573653334,
+        "std": 0.0017589297173253948
+      },
+      "micro_f1": {
+        "mean": 0.7934834573653334,
+        "std": 0.0017589297173253948
+      },
+      "macro_average_precision": {
+        "mean": 0.8070527324057373,
+        "std": 0.001372872365370765
+      },
+      "macro_auc": {
+        "mean": 0.879593084968674,
+        "std": 0.0009544013339572304
+      },
+      "hamming_loss": {
+        "mean": 0.1903485254691689,
+        "std": 0.0014819592450202855
+      },
+      "exact_match_accuracy": {
+        "mean": 0.8096514745308312,
+        "std": 0.0014819592450202729
+      }
+    },
+    "rgcn_early_stop": {
+      "macro_f1": {
+        "mean": 0.8102378418748526,
+        "std": 0.003552198403669945
+      },
+      "micro_f1": {
+        "mean": 0.8102378418748526,
+        "std": 0.003552198403669945
+      },
+      "macro_average_precision": {
+        "mean": 0.8257876287691175,
+        "std": 0.0032823494796397653
+      },
+      "macro_auc": {
+        "mean": 0.8939946538600942,
+        "std": 0.002020276536967003
+      },
+      "hamming_loss": {
+        "mean": 0.17569258266309204,
+        "std": 0.005243326331262186
+      },
+      "exact_match_accuracy": {
+        "mean": 0.8243074173369079,
+        "std": 0.005243326331262179
+      }
+    },
+    "late_fusion": {
+      "macro_f1": {
+        "mean": 0.8196207034096357,
+        "std": 0.00583014597332167
+      },
+      "micro_f1": {
+        "mean": 0.8196207034096357,
+        "std": 0.00583014597332167
+      },
+      "macro_average_precision": {
+        "mean": 0.8345192898834796,
+        "std": 0.002329981867766099
+      },
+      "macro_auc": {
+        "mean": 0.8991357828923523,
+        "std": 0.0010780829672232374
+      },
+      "hamming_loss": {
+        "mean": 0.16613047363717606,
+        "std": 0.00647051924190196
+      },
+      "exact_match_accuracy": {
+        "mean": 0.8338695263628241,
+        "std": 0.0064705192419019725
+      }
+    }
+  },
+  "per_label_scores": {
+    "scam_type_only": {
+      "Lost money": {
+        "f1": {
+          "mean": 0.6769320576146225,
+          "std": 0.0048910610544453436
+        },
+        "precision": {
+          "mean": 0.7137038857265419,
+          "std": 0.005547847888404988
+        },
+        "recall": {
+          "mean": 0.6439516129032259,
+          "std": 0.01301535828353175
+        }
+      }
+    },
+    "report_embedding": {
+      "Lost money": {
+        "f1": {
+          "mean": 0.7803028117813027,
+          "std": 0.002393183985461308
+        },
+        "precision": {
+          "mean": 0.7597392588750516,
+          "std": 0.001474498085371751
+        },
+        "recall": {
+          "mean": 0.802016129032258,
+          "std": 0.003943065970888703
+        }
+      }
+    },
+    "node_average": {
+      "Lost money": {
+        "f1": {
+          "mean": 0.7934834573653334,
+          "std": 0.0017589297173253948
+        },
+        "precision": {
+          "mean": 0.764288138623433,
+          "std": 0.0013394487361687326
+        },
+        "recall": {
+          "mean": 0.825,
+          "std": 0.0026287106472591493
+        }
+      }
+    },
+    "rgcn_early_stop": {
+      "Lost money": {
+        "f1": {
+          "mean": 0.8102378418748526,
+          "std": 0.003552198403669945
+        },
+        "precision": {
+          "mean": 0.7777350203594968,
+          "std": 0.016047303966770305
+        },
+        "recall": {
+          "mean": 0.8461693548387096,
+          "std": 0.017970711589305927
+        }
+      }
+    },
+    "late_fusion": {
+      "Lost money": {
+        "f1": {
+          "mean": 0.8196207034096357,
+          "std": 0.00583014597332167
+        },
+        "precision": {
+          "mean": 0.7903661758497476,
+          "std": 0.013632968191771054
+        },
+        "recall": {
+          "mean": 0.8514112903225806,
+          "std": 0.012358558513126531
+        }
+      }
+    }
+  },
+  "paired_macro_f1_differences_vs_report": {
+    "scam_type_only": {
+      "mean": -0.10337075416668032,
+      "std": 0.0065055233594874876
+    },
+    "node_average": {
+      "mean": 0.013180645584030714,
+      "std": 0.0036407795533763723
+    },
+    "rgcn_early_stop": {
+      "mean": 0.0299350300935499,
+      "std": 0.005072561702568436
+    },
+    "late_fusion": {
+      "mean": 0.03931789162833295,
+      "std": 0.006121433370926751
+    }
+  },
+  "paired_macro_auc_differences_vs_report": {
+    "scam_type_only": {
+      "mean": -0.10999917477864656,
+      "std": 0.002979272643226765
+    },
+    "node_average": {
+      "mean": 0.0034317881737689236,
+      "std": 0.0015346277594493532
+    },
+    "rgcn_early_stop": {
+      "mean": 0.017833357065189247,
+      "std": 0.002484911006024048
+    },
+    "late_fusion": {
+      "mean": 0.022974486097447323,
+      "std": 0.0014523801541258443
+    }
+  },
+  "per_repeat": {
+    "macro_f1": {
+      "majority_baseline": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scam_type_only": [
+        0.6789862724392819,
+        0.6819364914107235,
+        0.6702586206896551,
+        0.6800422386483632,
+        0.6734366648850882
+      ],
+      "report_embedding": [
+        0.7800097991180793,
+        0.7779960707269156,
+        0.7797443461160275,
+        0.7794117647058824,
+        0.7843520782396088
+      ],
+      "node_average": [
+        0.7916464303059738,
+        0.7951573849878935,
+        0.7955426356589147,
+        0.7928190198932556,
+        0.7922518159806295
+      ],
+      "rgcn_early_stop": [
+        0.8060836501901141,
+        0.8158530691155147,
+        0.8105560791705938,
+        0.8093578894972623,
+        0.8093385214007782
+      ],
+      "late_fusion": [
+        0.8094548962855764,
+        0.8202409638554217,
+        0.8233046800382043,
+        0.8234126984126984,
+        0.8216902784562775
+      ]
+    },
+    "macro_average_precision": {
+      "majority_baseline": [
+        0.4270986595519335,
+        0.42882732662142176,
+        0.4295255027426016,
+        0.4255250567892294,
+        0.4372939048220111
+      ],
+      "scam_type_only": [
+        0.6897663687510867,
+        0.6919061500098547,
+        0.7026476737252905,
+        0.6955864656050654,
+        0.6921296631891541
+      ],
+      "report_embedding": [
+        0.8212923781104792,
+        0.8183580747588073,
+        0.812595123240312,
+        0.8191289639777172,
+        0.818756741653256
+      ],
+      "node_average": [
+        0.8071542717270331,
+        0.8089861099400562,
+        0.8054152749082493,
+        0.8075718471303077,
+        0.8061361583230406
+      ],
+      "rgcn_early_stop": [
+        0.8211396332285649,
+        0.829355189820638,
+        0.8260453587594356,
+        0.8282433723619593,
+        0.8241545896749899
+      ],
+      "late_fusion": [
+        0.8366956845738086,
+        0.8370648025493583,
+        0.831776164099975,
+        0.8342427827187213,
+        0.8328170154755349
+      ]
+    },
+    "macro_auc": {
+      "majority_baseline": [
+        0.4748089046238286,
+        0.47288298361207476,
+        0.473415736809403,
+        0.46886407471651215,
+        0.48985584515611247
+      ],
+      "scam_type_only": [
+        0.7669874242738052,
+        0.7630510375135917,
+        0.7686601155957127,
+        0.7649765540050742,
+        0.7671354786931083
+      ],
+      "report_embedding": [
+        0.876771798788381,
+        0.8765007702065966,
+        0.8740040710920105,
+        0.8763462434629524,
+        0.8771836004245844
+      ],
+      "node_average": [
+        0.879414125200642,
+        0.8812223308134416,
+        0.8792547442137421,
+        0.8793720550924247,
+        0.8787021695231192
+      ],
+      "rgcn_early_stop": [
+        0.8906355175270543,
+        0.8958740550406461,
+        0.8940464324548232,
+        0.8952025513902553,
+        0.8942147128876923
+      ],
+      "late_fusion": [
+        0.8975738492207322,
+        0.900205658105939,
+        0.898526089939419,
+        0.8998941774970227,
+        0.8994791396986486
+      ]
+    },
+    "paired_macro_f1_differences_vs_report": {
+      "scam_type_only": [
+        -0.10102352667879744,
+        -0.09605957931619202,
+        -0.10948572542637236,
+        -0.09936952605751914,
+        -0.1109154133545206
+      ],
+      "node_average": [
+        0.011636631187894486,
+        0.01716131426097789,
+        0.0157982895428872,
+        0.01340725518737329,
+        0.007899737741020707
+      ],
+      "rgcn_early_stop": [
+        0.02607385107203475,
+        0.03785699838859913,
+        0.030811733054566304,
+        0.029946124791379924,
+        0.02498644316116938
+      ],
+      "late_fusion": [
+        0.029445097167497103,
+        0.0422448931285061,
+        0.04356033392217684,
+        0.044000933706816014,
+        0.03733820021666867
+      ]
+    },
+    "paired_macro_auc_differences_vs_report": {
+      "scam_type_only": [
+        -0.10978437451457579,
+        -0.11344973269300485,
+        -0.10534395549629783,
+        -0.11136968945787817,
+        -0.11004812173147616
+      ],
+      "node_average": [
+        0.0026423264122610313,
+        0.004721560606845032,
+        0.005250673121731553,
+        0.0030258116294722415,
+        0.001518569098534761
+      ],
+      "rgcn_early_stop": [
+        0.013863718738673314,
+        0.019373284834049542,
+        0.020042361362812677,
+        0.018856307927302862,
+        0.017031112463107845
+      ],
+      "late_fusion": [
+        0.020802050432351282,
+        0.02370488789934244,
+        0.024522018847408455,
+        0.023547934034070295,
+        0.022295539274064136
+      ]
+    }
+  },
+  "caveats": [
+    "Exploratory only: small graph sets are too small for a reliable generalization claim.",
+    "Only labels with at least 15 positive and negative examples were scored.",
+    "A blank dollars_lost is read as no money lost; it may also mean the amount was not reported.",
+    "The narrative is not masked and usually states the outcome, so report_embedding and late_fusion see it.",
+    "Outcome events removed from the graphs: 0 (0 means unmasked graphs; see build_graphs.py --drop-outcome-events).",
+    "Node features are text embeddings derived from the same narrative, so graph and report signals overlap.",
+    "Relations and categories outside the most frequent set are grouped as OTHER; graphs are LLM-generated and not human-verified.",
+    "Stage 1 graphs are unrefined extraction output; most are marked partial."
+  ]
+}
