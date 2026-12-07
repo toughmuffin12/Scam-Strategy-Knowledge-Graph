@@ -61,6 +61,16 @@ def graph_vectors(dataset: dict[str, Any]) -> tuple[list[str], np.ndarray]:
     return report_ids, vectors / np.where(norms > 0, norms, 1)
 
 
+def strategy_vectors(path: pathlib.Path) -> tuple[list[str], np.ndarray]:
+    """Vectors saved by strategy_vectors.py (the tactic-trained R-GCN), normalized to unit length."""
+    import torch
+
+    saved = torch.load(path.resolve(), weights_only=True)
+    vectors = saved["vectors"].numpy()
+    norms = np.linalg.norm(vectors, axis=1, keepdims=True)
+    return list(saved["report_ids"]), vectors / np.where(norms > 0, norms, 1)
+
+
 def cluster(vectors: np.ndarray, method: str, k: int) -> np.ndarray:
     if method == "kmeans":
         return KMeans(n_clusters=k, random_state=SEED, n_init=10).fit_predict(vectors)
@@ -228,6 +238,11 @@ def parse_args() -> argparse.Namespace:
     )
     parser.add_argument("--graphs", type=pathlib.Path, default=DEFAULT_GRAPHS)
     parser.add_argument(
+        "--vectors",
+        type=pathlib.Path,
+        help="Cluster these strategy vectors (from strategy_vectors.py) instead of averaged node text.",
+    )
+    parser.add_argument(
         "--output", type=pathlib.Path, help="Default: results/<graphs file name>_q2_loss_by_cluster.json."
     )
     parser.add_argument("--k", type=int, help="Use this number of clusters instead of choosing k by silhouette.")
@@ -269,9 +284,16 @@ def main() -> None:
     args = parse_args()
     if args.k is not None and args.k < 2:
         raise SystemExit("--k must be at least 2.")
-    import torch
+    if args.vectors:
+        report_ids, vectors = strategy_vectors(args.vectors)
+        vector_description = "strategy vector: mean-pooled hidden layer of the R-GCN trained on tactics, unit length"
+        input_name = args.vectors
+    else:
+        import torch
 
-    report_ids, vectors = graph_vectors(torch.load(args.graphs.resolve(), weights_only=True))
+        report_ids, vectors = graph_vectors(torch.load(args.graphs.resolve(), weights_only=True))
+        vector_description = "mean of node text embeddings (Model2Vec), unit length; categorical attributes excluded"
+        input_name = args.graphs
     id_set = set(report_ids)
     tactics = load_tactics(SOURCE_PATH, id_set)
     amounts, scam_types = load_bbb(args.loss_csv.resolve(), id_set)
@@ -290,15 +312,15 @@ def main() -> None:
     analysis = analyze(report_ids, labels_by_method, lost, amounts, tactics, scam_types)
     for method in CLUSTER_METHODS:
         analysis["methods"][method]["silhouette_by_k"] = silhouettes[method]
-    analysis["graphs"] = args.graphs.name
-    analysis["graph_vector"] = "mean of node text embeddings (Model2Vec), unit length; categorical attributes excluded"
+    analysis["graphs"] = input_name.name
+    analysis["graph_vector"] = vector_description
     analysis["notes"] = [
         "A blank dollars_lost is read as no money lost; it may also mean the amount was not reported.",
         "Expected rates: the overall loss rate of reports with the same number of tactics, or the same scam type.",
         "z-scores treat reports as independent and are not corrected for testing many clusters; treat |z| < 3 as weak.",
         "Unless the graphs were built with --drop-outcome-events, node text includes the victim's own payments.",
     ]
-    output_path = (args.output or STEP3_ROOT / "results" / f"{args.graphs.stem}_q2_loss_by_cluster.json").resolve()
+    output_path = (args.output or STEP3_ROOT / "results" / f"{input_name.stem}_q2_loss_by_cluster.json").resolve()
     output_path.parent.mkdir(parents=True, exist_ok=True)
     output_path.write_text(json.dumps(analysis, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print_summary(analysis)

@@ -1,0 +1,333 @@
+{
+  "task": "predict whether the victim lost money (BBB dollars_lost_num > 0)",
+  "graphs": "stage1_2238_graphs_outcome_masked.pt",
+  "dropped_outcome_events": 1986,
+  "reports": 2238,
+  "overall_loss_rate": 0.44325290437890974,
+  "scam_type_reports": {
+    "Debt Collections": 558,
+    "Employment": 197,
+    "Online Purchase": 619,
+    "Phishing": 146
+  },
+  "scam_type_loss_rate": {
+    "Debt Collections": 0.3225806451612903,
+    "Employment": 0.17258883248730963,
+    "Online Purchase": 0.778675282714055,
+    "Phishing": 0.1232876712328767
+  },
+  "text_masking": {
+    "evidence_spans_removed": 2161,
+    "reports_with_text_removed": 1085,
+    "share_of_characters_removed": 0.05314967707604612,
+    "reports_mentioning_a_dollar_amount": {
+      "before": 948,
+      "after": 686
+    }
+  },
+  "models": {
+    "scam_type_only": "logistic regression on the BBB scam type",
+    "masked_text": "Model2Vec embedding of the narrative with the evidence text of every removed payment event cut out, logistic regression",
+    "sskg": "graph-only R-GCN (train_gnn.py rgcn_early_stop) on outcome-masked graphs",
+    "masked_text_plus_sskg": "average of the masked_text and sskg probabilities"
+  },
+  "cross_validation": "5 repeats of shuffled 5-fold CV, same seeds as train_gnn.py",
+  "scores": {
+    "scam_type_only": {
+      "auc": {
+        "mean": 0.7661621220162584,
+        "std": 0.0021767485644620744
+      },
+      "auc_within_type": {
+        "Debt Collections": {
+          "mean": 0.5,
+          "std": 0.0
+        },
+        "Employment": {
+          "mean": 0.5,
+          "std": 0.0
+        },
+        "Online Purchase": {
+          "mean": 0.5,
+          "std": 0.0
+        },
+        "Phishing": {
+          "mean": 0.5,
+          "std": 0.0
+        }
+      }
+    },
+    "masked_text": {
+      "auc": {
+        "mean": 0.8625580891109615,
+        "std": 0.0012369706840397795
+      },
+      "auc_within_type": {
+        "Debt Collections": {
+          "mean": 0.8757124477726614,
+          "std": 0.0026845310367298544
+        },
+        "Employment": {
+          "mean": 0.828031794927648,
+          "std": 0.007238871048582421
+        },
+        "Online Purchase": {
+          "mean": 0.6887296551556382,
+          "std": 0.0034363649013252405
+        },
+        "Phishing": {
+          "mean": 0.7320041953359937,
+          "std": 0.00944986677889647
+        }
+      }
+    },
+    "sskg": {
+      "auc": {
+        "mean": 0.8828886307150624,
+        "std": 0.002242406566927882
+      },
+      "auc_within_type": {
+        "Debt Collections": {
+          "mean": 0.9182157009379246,
+          "std": 0.0026659210176048958
+        },
+        "Employment": {
+          "mean": 0.8548924107598017,
+          "std": 0.013013977317016315
+        },
+        "Online Purchase": {
+          "mean": 0.6820637732195415,
+          "std": 0.009619628078292832
+        },
+        "Phishing": {
+          "mean": 0.8469478538556343,
+          "std": 0.019103203956218406
+        }
+      }
+    },
+    "masked_text_plus_sskg": {
+      "auc": {
+        "mean": 0.8894135426914513,
+        "std": 0.0015163827056391033
+      },
+      "auc_within_type": {
+        "Debt Collections": {
+          "mean": 0.9144916901694614,
+          "std": 0.001694503033448777
+        },
+        "Employment": {
+          "mean": 0.8692413093808135,
+          "std": 0.012358729183834977
+        },
+        "Online Purchase": {
+          "mean": 0.6981332477639832,
+          "std": 0.0054150986846699615
+        },
+        "Phishing": {
+          "mean": 0.8152882193372502,
+          "std": 0.01051812500168566
+        }
+      }
+    }
+  },
+  "sskg_minus_masked_text_auc": {
+    "mean": 0.02033054160410086,
+    "std": 0.0027029967887360127,
+    "repeats_sskg_ahead": 5
+  },
+  "per_repeat": {
+    "scam_type_only": [
+      {
+        "auc": 0.7669874242738052,
+        "auc_within_type": {
+          "Debt Collections": 0.5,
+          "Employment": 0.5,
+          "Online Purchase": 0.5,
+          "Phishing": 0.5
+        }
+      },
+      {
+        "auc": 0.7630510375135917,
+        "auc_within_type": {
+          "Debt Collections": 0.5,
+          "Employment": 0.5,
+          "Online Purchase": 0.5,
+          "Phishing": 0.5
+        }
+      },
+      {
+        "auc": 0.7686601155957127,
+        "auc_within_type": {
+          "Debt Collections": 0.5,
+          "Employment": 0.5,
+          "Online Purchase": 0.5,
+          "Phishing": 0.5
+        }
+      },
+      {
+        "auc": 0.7649765540050742,
+        "auc_within_type": {
+          "Debt Collections": 0.5,
+          "Employment": 0.5,
+          "Online Purchase": 0.5,
+          "Phishing": 0.5
+        }
+      },
+      {
+        "auc": 0.7671354786931083,
+        "auc_within_type": {
+          "Debt Collections": 0.5,
+          "Employment": 0.5,
+          "Online Purchase": 0.5,
+          "Phishing": 0.5
+        }
+      }
+    ],
+    "masked_text": [
+      {
+        "auc": 0.8630569435095532,
+        "auc_within_type": {
+          "Debt Collections": 0.8786376033355314,
+          "Employment": 0.8328107553366175,
+          "Online Purchase": 0.6898583469988724,
+          "Phishing": 0.7242090570719603
+        }
+      },
+      {
+        "auc": 0.8623765404131932,
+        "auc_within_type": {
+          "Debt Collections": 0.8758909486605251,
+          "Employment": 0.8346736375079399,
+          "Online Purchase": 0.6898150386088859,
+          "Phishing": 0.7248469370356838
+        }
+      },
+      {
+        "auc": 0.8605141290840367,
+        "auc_within_type": {
+          "Debt Collections": 0.876310947662,
+          "Employment": 0.8231809795074533,
+          "Online Purchase": 0.6903001962667198,
+          "Phishing": 0.7272222222222222
+        }
+      },
+      {
+        "auc": 0.8637130753896339,
+        "auc_within_type": {
+          "Debt Collections": 0.871309189454791,
+          "Employment": 0.8177632596987434,
+          "Online Purchase": 0.6910298493290101,
+          "Phishing": 0.7455875247810732
+        }
+      },
+      {
+        "auc": 0.8631297571583908,
+        "auc_within_type": {
+          "Debt Collections": 0.8764135497504595,
+          "Employment": 0.8317303425874855,
+          "Online Purchase": 0.682644844574703,
+          "Phishing": 0.7381552355690287
+        }
+      }
+    ],
+    "sskg": [
+      {
+        "auc": 0.879647937917465,
+        "auc_within_type": {
+          "Debt Collections": 0.9198196575934308,
+          "Employment": 0.8533487958401752,
+          "Online Purchase": 0.6721519399617432,
+          "Phishing": 0.8420839241403758
+        }
+      },
+      {
+        "auc": 0.8814828418681717,
+        "auc_within_type": {
+          "Debt Collections": 0.9193856658009416,
+          "Employment": 0.8715744398883933,
+          "Online Purchase": 0.675920647347492,
+          "Phishing": 0.848027621483376
+        }
+      },
+      {
+        "auc": 0.8844083324703568,
+        "auc_within_type": {
+          "Debt Collections": 0.9139696009572666,
+          "Employment": 0.8585683427313014,
+          "Online Purchase": 0.6808138725742292,
+          "Phishing": 0.8558974358974358
+        }
+      },
+      {
+        "auc": 0.8849196460933051,
+        "auc_within_type": {
+          "Debt Collections": 0.9173125792312137,
+          "Employment": 0.835329468555275,
+          "Online Purchase": 0.6971534076986484,
+          "Phishing": 0.8702636968766001
+        }
+      },
+      {
+        "auc": 0.8839843952260136,
+        "auc_within_type": {
+          "Debt Collections": 0.9205910011067701,
+          "Employment": 0.8556410067838639,
+          "Online Purchase": 0.6842789985155947,
+          "Phishing": 0.818466590880384
+        }
+      }
+    ],
+    "masked_text_plus_sskg": [
+      {
+        "auc": 0.8875239476000621,
+        "auc_within_type": {
+          "Debt Collections": 0.9150660637349807,
+          "Employment": 0.8650796387520525,
+          "Online Purchase": 0.6958867819639936,
+          "Phishing": 0.8055247843554296
+        }
+      },
+      {
+        "auc": 0.8898645018899187,
+        "auc_within_type": {
+          "Debt Collections": 0.9141436136012515,
+          "Employment": 0.886423809606949,
+          "Online Purchase": 0.6956921280252498,
+          "Phishing": 0.8145977509844518
+        }
+      },
+      {
+        "auc": 0.8883451237508413,
+        "auc_within_type": {
+          "Debt Collections": 0.9139082445739894,
+          "Employment": 0.8537940785577047,
+          "Online Purchase": 0.6956435961254999,
+          "Phishing": 0.8114672364672364
+        }
+      },
+      {
+        "auc": 0.8914219049345001,
+        "auc_within_type": {
+          "Debt Collections": 0.9123648237831311,
+          "Employment": 0.865123737059221,
+          "Online Purchase": 0.707818290257613,
+          "Phishing": 0.8331549752517494
+        }
+      },
+      {
+        "auc": 0.8899122352819344,
+        "auc_within_type": {
+          "Debt Collections": 0.9169757051539547,
+          "Employment": 0.8757852829281403,
+          "Online Purchase": 0.6956254424475595,
+          "Phishing": 0.811696349627384
+        }
+      }
+    ]
+  },
+  "notes": [
+    "Within-type AUC is computed per test fold and averaged, so scam_type_only scores 0.5 there.",
+    "Text masking cuts only what the graph masking removed; outcome words outside those events stay.",
+    "A blank dollars_lost is read as no money lost; it may also mean the amount was not reported."
+  ]
+}

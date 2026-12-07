@@ -143,11 +143,15 @@ class RGCN(torch.nn.Module):
         self.report_dim = report_dim
         self.output = torch.nn.Linear(HIDDEN_DIM + report_dim, num_labels)
 
-    def forward(self, batch: Data) -> torch.Tensor:
+    def strategy_vector(self, batch: Data) -> torch.Tensor:
+        """The mean-pooled graph vector: one HIDDEN_DIM vector per report."""
         x = F.relu(self.conv1(batch.x, batch.edge_index, batch.edge_type))
         x = F.dropout(x, DROPOUT, self.training)
         x = F.relu(self.conv2(x, batch.edge_index, batch.edge_type))
-        pooled = global_mean_pool(x, batch.batch)
+        return global_mean_pool(x, batch.batch)
+
+    def forward(self, batch: Data) -> torch.Tensor:
+        pooled = self.strategy_vector(batch)
         if self.report_dim:
             pooled = torch.cat((pooled, batch.report), dim=1)
         return self.output(F.dropout(pooled, DROPOUT, self.training))
@@ -223,6 +227,16 @@ def train_with_early_stopping(
     Returns test probabilities, per-tactic thresholds tuned on the validation
     reports, and the epoch that was kept.
     """
+    model, validation_indices, best_epoch = fit_with_early_stopping(graphs, train_indices, num_relations, seed)
+    y_validation = torch.cat([graphs[index].y for index in validation_indices]).numpy().astype(int)
+    thresholds = tune_thresholds(y_validation, predict(model, graphs, validation_indices))
+    return predict(model, graphs, test_indices), thresholds, best_epoch
+
+
+def fit_with_early_stopping(
+    graphs: list[Data], train_indices: np.ndarray, num_relations: int, seed: int
+) -> tuple[RGCN, np.ndarray, int]:
+    """The early-stopped graph-only R-GCN, the validation indices it stopped on, and the kept epoch."""
     fit_indices, validation_indices = train_test_split(
         train_indices, test_size=VALIDATION_FRACTION, random_state=seed
     )
@@ -266,9 +280,7 @@ def train_with_early_stopping(
                 break
 
     model.load_state_dict(best_state)
-    y_validation = validation_batch.y.numpy().astype(int)
-    thresholds = tune_thresholds(y_validation, predict(model, graphs, validation_indices))
-    return predict(model, graphs, test_indices), thresholds, best_epoch
+    return model, validation_indices, best_epoch
 
 
 def default_output(graphs: pathlib.Path, target: str) -> pathlib.Path:
